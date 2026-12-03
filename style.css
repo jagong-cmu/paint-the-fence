@@ -133,13 +133,17 @@ body::after { /* CRT scanlines */
 .hud-value { font-size: 1.15rem; color: var(--gold); white-space: nowrap; }
 .hud-value small { font-size: 0.7rem; color: var(--muted); }
 .hud-title { text-align: center; }
-h1 {
+h1 { /* dark plate: red straight on the blue sky is ~1.4:1 */
+  display: inline-block;
   margin: 0;
+  padding: 10px 14px 8px;
   font-family: var(--pixel);
   font-weight: 400;
-  font-size: clamp(1rem, 3.4vw, 2rem);
+  font-size: clamp(1rem, 3.2vw, 1.9rem);
   color: var(--red-hi);
-  text-shadow: 3px 3px 0 #000, -1px -1px 0 #000;
+  background: var(--panel);
+  text-shadow: 3px 3px 0 #6b0a1c;
+  box-shadow: 0 -3px var(--edge), 0 3px var(--edge), -3px 0 var(--edge), 3px 0 var(--edge), inset 0 3px var(--hi);
 }
 #subtitle { margin: 6px 0 8px; font-size: 1.15rem; color: #fff; text-shadow: 2px 2px 0 #000; text-transform: uppercase; letter-spacing: 0.06em; }
 .pips { list-style: none; display: flex; justify-content: center; gap: 6px; padding: 0; margin: 0; }
