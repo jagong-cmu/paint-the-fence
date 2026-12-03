@@ -41,7 +41,7 @@ body {
   min-height: 100vh;
   font-family: var(--body);
   font-size: 1.35rem;
-  line-height: 1.25;
+  line-height: 1.4;
   background: var(--bg);
   color: var(--ink);
 }
@@ -132,8 +132,8 @@ main {
 }
 .readout p { margin: 0; white-space: nowrap; }
 .score { font-size: 0.95rem; color: var(--gold); }
-.score small, .final small { font-size: 0.55em; color: var(--muted); }
-.feet { font-size: 0.5rem; color: var(--ink); }
+.score small, .final small { font-size: 0.7rem; color: var(--muted); }
+.feet { font-size: 0.7rem; color: var(--ink); }
 
 /* ---- The Fence ---- */
 .fence-art { display: block; width: 100%; max-width: 384px; margin: 4px auto 20px; }
@@ -162,7 +162,7 @@ main {
 .pip { width: 16px; height: 16px; background: var(--c, var(--well)); box-shadow: 0 0 0 2px var(--edge); }
 .pip.current { background: var(--well); box-shadow: 0 0 0 2px var(--gold); }
 
-.eyebrow { font-family: var(--pixel); font-size: 0.6rem; color: var(--gold); margin: 0 0 14px; letter-spacing: 0.1em; text-transform: uppercase; }
+.eyebrow { font-family: var(--pixel); font-size: 0.7rem; color: var(--gold); margin: 0 0 14px; letter-spacing: 0.1em; text-transform: uppercase; }
 .prompt { font-size: clamp(0.95rem, 3vw, 1.3rem); line-height: 1.6; min-height: 3.2em; }
 .timer { height: 12px; background: var(--well); margin: 8px 0 22px; }
 #bar { height: 100%; background: repeating-linear-gradient(90deg, var(--red-hi) 0 10px, transparent 10px 12px); }
@@ -206,7 +206,7 @@ a { color: var(--gold); }
   background: var(--c, var(--miss));
   color: var(--edge);
   font-family: var(--pixel);
-  font-size: 0.55rem;
+  font-size: 0.7rem;
   text-transform: uppercase;
   white-space: nowrap;
   box-shadow: 0 -2px var(--edge), 0 2px var(--edge), -2px 0 var(--edge), 2px 0 var(--edge);
