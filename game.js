@@ -1,7 +1,9 @@
 import PROMPTS from './prompts.js';
-import { ROUNDS, SECONDS, MAX_SCORE, TIERS, TIER_ORDER, MISS, band, judge, dayNumber, dailyPrompts, randomPrompts, shareText } from './logic.js';
+import { ROUNDS, SECONDS, MAX_SCORE, TIERS, TIER_ORDER, MISS, BANDS, band, judge, dayNumber, dailyPrompts, randomPrompts, shareText } from './logic.js';
 
 const $ = (id) => document.getElementById(id);
+const NS = 'http://www.w3.org/2000/svg';
+const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const params = new URLSearchParams(location.search);
 const unlimited = params.has('unlimited');
 const today = dayNumber(new Date());
@@ -13,6 +15,8 @@ const prompts = unlimited ? randomPrompts(PROMPTS) : dailyPrompts(PROMPTS, day);
 let results = (!unlimited && load()) || [];
 let timer = 0;
 let deadline = 0;
+let walkTimer = 0;
+let paintRun = 0;
 
 function load() {
   try { return JSON.parse(localStorage.getItem(saveKey)); } catch { return null; }
@@ -30,15 +34,107 @@ function el(tag, className, text) {
   if (text != null) e.textContent = text;
   return e;
 }
-
-function paintFence() {
-  $('fence').replaceChildren(...results.filter((r) => r.points).map((r) => {
-    const coat = el('div', `coat ${r.tier}`);
-    coat.style.flexBasis = `${(r.points / MAX_SCORE) * 100}%`;
-    return coat;
-  }));
-  $('score').textContent = total();
+function svgEl(tag, attrs = {}, text) {
+  const e = document.createElementNS(NS, tag);
+  for (const [k, v] of Object.entries(attrs)) e.setAttribute(k, v);
+  if (text != null) e.textContent = text;
+  return e;
 }
+
+// --- Walking to the Sky: the climber's height on the pole is the running score ---
+
+const POLE = [{ x: 40, y: 424 }, { x: 178, y: 28 }]; // matches the .pole <line> in index.html
+const along = (t) => ({ x: POLE[0].x + t * (POLE[1].x - POLE[0].x), y: POLE[0].y + t * (POLE[1].y - POLE[0].y) });
+
+function figure(cls) {
+  const g = svgEl('g', { class: `walker ${cls}` });
+  const body = svgEl('g', { class: 'body' });
+  g.append(body);
+  body.append(
+    svgEl('circle', { cy: -21, r: 3.6 }),
+    svgEl('line', { y1: -17, y2: -8 }),
+    svgEl('line', { class: 'arm a', y1: -15, y2: -9 }),
+    svgEl('line', { class: 'arm b', y1: -15, y2: -9 }),
+    svgEl('line', { class: 'leg a', y1: -8, y2: 0 }),
+    svgEl('line', { class: 'leg b', y1: -8, y2: 0 }),
+  );
+  return g;
+}
+
+function buildSky() {
+  for (const t of [0.26, 0.44, 0.62, 0.8, 0.94]) {
+    const p = along(t);
+    const f = figure('statue');
+    f.setAttribute('transform', `translate(${p.x} ${p.y})`);
+    $('walkers').append(f);
+  }
+  const marks = [...BANDS.filter((b) => b.min > 0).map((b) => [b.min, b.tier]), [MAX_SCORE, 'scotty']];
+  for (const [v, tier] of marks) {
+    const p = along(v / MAX_SCORE);
+    $('marks').append(
+      svgEl('line', { class: 'tick', x1: p.x - 4, y1: p.y, x2: p.x - 11, y2: p.y }),
+      svgEl('circle', { class: tier, cx: p.x - 15, cy: p.y, r: 3 }),
+      svgEl('text', { x: p.x - 21, y: p.y + 3.5, 'text-anchor': 'end' }, v === MAX_SCORE ? 'sky' : v),
+    );
+  }
+  const me = figure('me');
+  me.id = 'me';
+  me.append(svgEl('text', { y: -36, 'text-anchor': 'middle' }, 'you'));
+  $('sky').append(me);
+}
+
+function climb(r) {
+  const score = total();
+  const p = along(Math.min(score, MAX_SCORE) / MAX_SCORE);
+  const me = $('me');
+  const pos = `translate(${p.x}px, ${p.y}px)`;
+  $('score').textContent = score;
+  $('feet').textContent = Math.round((Math.min(score, MAX_SCORE) / MAX_SCORE) * 100);
+  if (!r?.points || reduceMotion) {
+    me.style.transition = 'none';
+    me.style.transform = pos;
+    me.getBoundingClientRect(); // commit the jump before transitions come back
+    me.style.transition = '';
+    return;
+  }
+  const ms = 700 + r.points * 14; // a 100-point gem walks for ~2s
+  me.style.transitionDuration = `${ms}ms`;
+  me.classList.add('walking');
+  me.style.transform = pos;
+  clearTimeout(walkTimer);
+  walkTimer = setTimeout(() => me.classList.remove('walking'), ms);
+  const pop = svgEl('text', { class: `float ${r.tier}`, x: p.x + 9, y: p.y - 16 }, `+${r.points}`);
+  pop.addEventListener('animationend', () => pop.remove());
+  $('sky').append(pop);
+}
+
+// --- The Fence: a roller lays the new tier's color over the previous coat ---
+
+function paintCoat(tier, prevTier) {
+  const run = ++paintRun;
+  const W = 320;
+  const color = `var(--${tier ?? 'miss'})`;
+  $('old-coat').style.fill = prevTier ? `var(--${prevTier})` : 'var(--fence-base)';
+  $('new-coat').style.fill = color;
+  $('drips').style.fill = color;
+  $('roller').style.fill = tier ? color : 'var(--fence-base)'; // a miss rolls a dry brush
+  $('fence-text').textContent = tier ? TIERS[tier].name.toUpperCase() : '';
+  $('drips').classList.remove('drip');
+  const start = performance.now();
+  const dur = reduceMotion ? 0 : 1500;
+  const step = (now) => {
+    if (run !== paintRun) return; // a newer coat took over
+    const t = dur ? Math.min(1, (now - start) / dur) : 1;
+    const x = -30 + ((1 - Math.cos(Math.PI * t)) / 2) * (W + 60);
+    $('brush').setAttribute('transform', `translate(${x} 0)`);
+    $('wet-edge').setAttribute('width', tier ? Math.max(0, x) : 0);
+    if (t < 1) requestAnimationFrame(step);
+    else if (tier) $('drips').classList.add('drip');
+  };
+  requestAnimationFrame(step);
+}
+
+// --- Rounds ---
 
 function startRound() {
   const n = results.length;
@@ -64,20 +160,22 @@ function submit() {
   if ($('play').hidden) return;
   clearInterval(timer);
   const p = prompts[results.length];
+  const prevTier = results.findLast((x) => x.tier)?.tier;
   const r = { ...judge(p, $('answer').value), gem: p.scotty.split('|')[0] };
   results.push(r);
   save();
-  paintFence();
 
   const tier = r.tier ? TIERS[r.tier] : MISS;
   $('reveal-tier').textContent = tier.name;
   $('reveal-tier').className = `badge ${r.tier ?? 'miss'}`;
   $('reveal-answer').textContent = r.answer ? `“${r.answer}”` : '(no answer)';
-  $('reveal-points').textContent = `+${r.points} coats`;
-  $('reveal-blurb').textContent = r.tier ? tier.blurb : r.answer ? "Not on our list. Didn't stick to the Fence." : 'The clock beat you to it.';
-  $('next').textContent = results.length === ROUNDS ? 'See your fence' : 'Next prompt';
+  $('reveal-points').textContent = `+${r.points}`;
+  $('reveal-blurb').textContent = r.tier ? tier.blurb : r.answer ? "Not on our list. The paint didn't stick." : 'The clock beat you to it.';
+  $('next').textContent = results.length === ROUNDS ? 'See your climb' : 'Next prompt';
   show('reveal');
   $('next').focus();
+  paintCoat(r.tier, prevTier);
+  setTimeout(() => climb(r), reduceMotion ? 0 : 1100); // paint first, then walk
 }
 
 function summary() {
@@ -99,10 +197,10 @@ function summary() {
 
 $('subtitle').textContent = unlimited
   ? 'Unlimited · random CMU prompts, play as much as you like'
-  : `Daily fence ${label} · ${ROUNDS} prompts · ${SECONDS}s each`;
+  : `Daily climb ${label} · ${ROUNDS} prompts · ${SECONDS}s each`;
 document.querySelectorAll('.alt-mode').forEach((a) => {
   a.href = unlimited ? './' : './?unlimited';
-  a.textContent = unlimited ? "Play today's fence" : 'Play unlimited ∞';
+  a.textContent = unlimited ? "Play today's climb" : 'Play unlimited ∞';
 });
 if (unlimited) $('summary').querySelector('.alt-mode').replaceWith(Object.assign(el('a', '', 'Another round ∞'), { href: './?unlimited' }));
 $('legend').replaceChildren(...TIER_ORDER.map((t) => {
@@ -128,9 +226,10 @@ $('share').addEventListener('click', async () => {
   }
 });
 
-paintFence();
+buildSky();
+climb();
 if (results.length === ROUNDS) summary();
 else {
-  $('begin').textContent = results.length ? 'Keep painting' : 'Start painting';
+  $('begin').textContent = results.length ? 'Keep climbing' : 'Start climbing';
   show('start');
 }

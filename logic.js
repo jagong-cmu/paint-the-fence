@@ -16,7 +16,7 @@ export const TIERS = {
 export const TIER_ORDER = Object.keys(TIERS);
 export const MISS = { name: 'Off the Fence', points: 0, emoji: '⬛' };
 
-const BANDS = [
+export const BANDS = [
   { min: 450, tier: 'scotty', verdict: 'You ARE campus lore.' },
   { min: 351, tier: 'tenured', verdict: 'Someone give this person an office in Gates.' },
   { min: 251, tier: 'grad', verdict: 'Deep in the stacks of Hunt.' },

@@ -1,6 +1,9 @@
 # Paint the Fence
 
-A daily CMU & Pittsburgh trivia game. Seven prompts a day, 25 seconds each: name the **rarest** correct answer you can. Obvious answers barely cover the Fence; deep cuts lay down thick coats.
+A daily CMU & Pittsburgh trivia game. Seven prompts a day, 25 seconds each: name the **rarest** correct answer you can.
+
+- **Walking to the Sky** is the score meter. You're a figure on the sculpture's steel pole on the Cut, and every point carries you higher. 700 points puts you at the top of the roughly 100-foot pole. The pole is marked at the score bands.
+- **The Fence** shows the tier of each answer. A roller paints a fresh coat in that tier's color over the previous coat, with the tier name painted across it, and the paint drips. A miss rolls a dry brush.
 
 Fan-made. Not affiliated with Carnegie Mellon University.
 
@@ -67,7 +70,9 @@ This project borrows those mechanics. Its theme, art and copy are its own.
 
 ## Status
 
-Done: daily mode, unlimited, archive by URL, typo-tolerant matching, progress saved per day (a reload can't reroll an answer), share text, a 28-prompt bank (4 days' worth), and a phone layout.
+Done: daily mode, unlimited, archive by URL, typo-tolerant matching, progress saved per day (a reload can't reroll an answer), share text, a 28-prompt bank (4 days' worth), the Walking to the Sky climb and Fence painting animations (both respect reduced-motion), and a phone layout.
+
+The art is simple stylized SVG drawn in code, with no images or likenesses. The painted lettering uses the Permanent Marker font from Google Fonts.
 
 Content caveat: the answers and tiers were written from general knowledge. They need review by actual CMU students, especially the dining spots, the residence names and the company list.
 
