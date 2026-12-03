@@ -1,0 +1,82 @@
+# Paint the Fence
+
+A daily CMU & Pittsburgh trivia game. Seven prompts a day, 25 seconds each: name the **rarest** correct answer you can. Obvious answers barely cover the Fence; deep cuts lay down thick coats.
+
+Fan-made. Not affiliated with Carnegie Mellon University.
+
+## Play locally
+
+No build step and no dependencies. The browser loads ES modules directly.
+
+```sh
+npm start   # serves on http://localhost:8080
+npm test    # game rules + prompt-bank validation (node:test)
+```
+
+URL options: `?unlimited` gives a random set with no daily limit. `?day=N` replays daily fence N (archive).
+
+## How scoring works
+
+Each prompt has a hidden list of accepted answers, sorted into tiers:
+
+| Tier | Points | Meaning |
+|---|---|---|
+| Freshman | 10 | The answer everyone blurts out |
+| Try-Hard | 15 | The "obscure" pick everyone reaches for, a trap |
+| Upperclassman | 30 | Solid |
+| Grad Student | 60 | Genuinely uncommon |
+| Tenured | 80 | Deep cut |
+| Scotty's Pick | 100 | The one hidden gem per prompt |
+| Off the Fence | 0 | Not on the list, or the timer ran out |
+
+The maximum is 700 per day. Final bands: 0–150 Freshman, 151–250 Upperclassman, 251–350 Grad Student, 351–449 Tenured, 450+ Scotty's Pick.
+
+Matching is generous:
+- case, punctuation, accents and a leading "the" are ignored;
+- every answer has aliases (`Gates|GHC|Gates Hillman`);
+- small typos are forgiven: 1 edit for 5+ characters, 2 edits for 9+;
+- typos are never forgiven on anything containing digits, since 15-112 and 15-122 are different courses.
+
+## Adding prompts
+
+Edit `prompts.js`. Each answer is `"Canonical|alias|alias"`, and `scotty` is a single string:
+
+```js
+{
+  q: 'Name a Pittsburgh bridge',
+  freshman: ['Fort Pitt Bridge'],
+  tryhard: ['Hot Metal Bridge'],
+  upper: ['Smithfield Street Bridge|Smithfield Bridge'],
+  grad: [...], tenured: [...],
+  scotty: 'Panther Hollow Bridge',
+}
+```
+
+`npm test` fails if two different answers in a prompt normalize to the same text, or if a prompt is missing its gem.
+
+## Research notes: the game this is modeled on
+
+Mechanics observed on krillion.io (Dec 2026):
+- **Daily mode**: 7 prompts per day, the same for everyone, 25s each, one play per day, numbered days.
+- **Tiered rarity scoring**: 10 / 15 / 30 / 60 / 80 / 100. The 15-point tier is deliberately the "too clever" trap. Each prompt has one designated gem answer. Answers not on the list score 0.
+- The **answer bank** is built from dictionaries and wiki lists, then cleaned. Rarity comes from frequency data plus manual review. Autocorrect is generous and matches aliases.
+- **Share grid**: one emoji square per prompt.
+- Other modes: **Unlimited**, **Archive**, **Themed packs**, and **Party**, a real-time multiplayer hot-potato mode. In Party, a hidden fuse lasts 10–30s, passing hands the remaining time to the next player (minimum 8s), lives are on, and the last player standing wins.
+
+This project borrows those mechanics. Its theme, art and copy are its own.
+
+## Status
+
+Done: daily mode, unlimited, archive by URL, typo-tolerant matching, progress saved per day (a reload can't reroll an answer), share text, a 28-prompt bank (4 days' worth), and a phone layout.
+
+Content caveat: the answers and tiers were written from general knowledge. They need review by actual CMU students, especially the dining spots, the residence names and the company list.
+
+## Roadmap
+
+1. **Content**: grow the bank to 100+ prompts. Get students to review the tiers.
+2. **Real rarity**: log submitted answers to a small backend and re-tier from actual frequencies. Also show "X% of players said this".
+3. **Pinned schedule**: right now, adding prompts reshuffles every day, past days included. Switch to a dated schedule file once people play the archive.
+4. **Stats and streaks**: localStorage first, accounts later.
+5. **Party mode**: real-time multiplayer. Needs a WebSocket server (e.g. PartyKit, Cloudflare Durable Objects or Supabase Realtime).
+6. **Themed packs**: e.g. SCS-only, Drama, Buggy history.
+7. **Deploy**: GitHub Pages works as-is, since the repo root is the site.
