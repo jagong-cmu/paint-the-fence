@@ -66,11 +66,15 @@ export function judge(prompt, input) {
   // Typo tolerance, but never on numbers: 15-112 and 15-122 are different courses.
   if (!hit && q.length >= 5 && !/\d/.test(q)) {
     let best = (q.length >= 9 ? 2 : 1) + 1;
+    let tie = false;
     for (const e of all) {
       if (/\d/.test(e.key)) continue;
       const d = lev(q, e.key);
-      if (d < best) [best, hit] = [d, e];
+      if (d < best) [best, hit, tie] = [d, e, false];
+      else if (d === best && hit && hit.answer !== e.answer) tie = true;
     }
+    // "romer" is one edit from Romero and from Bomer: too close to call, so it misses.
+    if (tie) hit = null;
   }
   return hit
     ? { tier: hit.tier, answer: hit.answer, points: TIERS[hit.tier].points }

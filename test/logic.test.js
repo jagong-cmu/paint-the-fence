@@ -19,6 +19,8 @@ test('judge: typo tolerance, but not on numbers or tiny words', () => {
   assert.equal(judge(courses, '15 112').tier, 'freshman');
   assert.equal(judge(courses, '15-113').tier, null);
   assert.equal(judge(bridges, 'zzz').tier, null);
+  const alums = PROMPTS.find((p) => p.q === 'Name a famous CMU alum or professor');
+  assert.equal(judge(alums, 'romer').tier, null, 'one edit from Romero and Bomer: ambiguous, so a miss');
 });
 
 test('judge: blank and unknown answers miss', () => {
@@ -39,6 +41,26 @@ test('prompt bank is well-formed', () => {
       seen.set(e.key, e.answer);
     }
   }
+});
+
+test('a one-letter typo never lands on a different answer', () => {
+  const problems = [];
+  for (const p of PROMPTS) {
+    const all = entries(p);
+    const keys = new Set(all.map((e) => e.key));
+    for (const e of all) {
+      if (e.key.length < 6 || /\d/.test(e.key)) continue;
+      for (const typo of [e.key.slice(0, -1), e.key.slice(0, 2) + e.key.slice(3)]) {
+        const got = judge(p, typo);
+        if (got.tier && got.answer !== e.answer && !keys.has(typo)) problems.push(`${p.q}: "${typo}" (typo of ${e.answer}) → ${got.answer}`);
+      }
+    }
+  }
+  assert.deepEqual(problems, []);
+});
+
+test('daily schedule: every day for a year has 7 distinct prompts', () => {
+  for (let d = 1; d <= 365; d++) assert.equal(new Set(dailyPrompts(PROMPTS, d)).size, ROUNDS, `day ${d}`);
 });
 
 test('daily prompts: 7 distinct, deterministic, change by day', () => {

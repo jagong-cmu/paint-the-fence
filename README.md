@@ -10,11 +10,14 @@ Fan-made. Not affiliated with Carnegie Mellon University.
 
 ## Play locally
 
-No build step and no dependencies. The browser loads ES modules directly.
+No build step and no runtime dependencies. The browser loads ES modules directly.
 
 ```sh
-npm start   # serves on http://localhost:8080
-npm test    # game rules + prompt-bank validation (node:test)
+npm start         # serves on http://localhost:8080 (zero-dependency scripts/serve.js)
+npm test          # game rules + prompt-bank validation (node:test)
+npm install       # once, for the browser tests (Playwright)
+npm run test:e2e  # every gameplay flow in Chromium, desktop + phone (e2e/)
+npm run test:all  # both
 ```
 
 URL options: `?unlimited` gives a random set with no daily limit. `?day=N` replays daily fence N (archive).
@@ -39,7 +42,8 @@ Matching is generous:
 - case, punctuation, accents and a leading "the" are ignored;
 - every answer has aliases (`Gates|GHC|Gates Hillman`);
 - small typos are forgiven: 1 edit for 5+ characters, 2 edits for 9+;
-- typos are never forgiven on anything containing digits, since 15-112 and 15-122 are different courses.
+- typos are never forgiven on anything containing digits, since 15-112 and 15-122 are different courses;
+- a typo equally close to two different answers ("romer": Romero or Bomer?) is a miss, not a coin flip.
 
 ## Adding prompts
 
@@ -56,7 +60,9 @@ Edit `prompts.js`. Each answer is `"Canonical|alias|alias"`, and `scotty` is a s
 }
 ```
 
-`npm test` fails if two different answers in a prompt normalize to the same text, or if a prompt is missing its gem.
+`npm test` fails if two different answers in a prompt normalize to the same text, if a one-letter typo of one answer would score as a different answer, or if a prompt is missing its gem.
+
+Note: adding prompts reshuffles the whole daily schedule, past days included. Fine before launch; pin the schedule before people play archives.
 
 ## Research notes: the game this is modeled on
 
