@@ -13,48 +13,34 @@
   <script type="module" src="game.js"></script>
 </head>
 <body>
-  <header>
-    <h1>Paint the Fence</h1>
-    <p id="subtitle"></p>
+  <!-- The whole screen is the game world: sky, campus, the Cut, and Walking to the Sky. Built in game.js. -->
+  <svg id="world" class="world" shape-rendering="crispEdges" aria-hidden="true"></svg>
+
+  <header class="hud">
+    <div class="hud-panel px-sm">
+      <span class="hud-label">Height</span>
+      <span class="hud-value"><span id="feet">0</span><small> FT</small></span>
+    </div>
+    <div class="hud-title">
+      <h1>Paint the Fence</h1>
+      <p id="subtitle"></p>
+      <ol id="pips" class="pips" aria-hidden="true"></ol>
+    </div>
+    <div class="hud-panel px-sm">
+      <span class="hud-label">Score</span>
+      <span class="hud-value"><span id="score">0</span><small>/700</small></span>
+    </div>
   </header>
 
   <main>
-    <aside class="climb px" aria-label="Your climb up Walking to the Sky">
-      <!-- Walking to the Sky, as pixel art. 1 viewBox unit = 1 art pixel. Pole endpoints live in POLE (game.js). -->
-      <svg id="sky" viewBox="0 0 100 230" shape-rendering="crispEdges" aria-hidden="true">
-        <g id="clouds" class="clouds"></g>
-        <g id="campus" class="campus">
-          <rect x="0" y="192" width="26" height="18"/>
-          <rect x="4" y="186" width="10" height="6"/>
-          <rect x="58" y="186" width="42" height="24"/>
-          <rect x="70" y="180" width="18" height="6"/>
-          <rect x="74" y="176" width="10" height="4"/>
-          <rect x="78" y="170" width="2" height="6"/>
-        </g>
-        <rect class="grass-edge" y="210" width="100" height="1"/>
-        <path id="pole" class="pole"/>
-        <path id="pole-shine" class="pole-shine"/>
-        <g id="marks"></g>
-        <g id="walkers"></g>
-      </svg>
-      <div class="readout px-sm">
-        <p class="score"><span id="score">0</span><small>/700</small></p>
-        <p class="feet"><span id="feet">0</span> FT UP</p>
-      </div>
-    </aside>
-
     <section class="card px">
-      <ol id="pips" class="pips" aria-hidden="true" hidden></ol>
-
       <div id="start" class="screen">
         <h2>How to play</h2>
         <ul class="rules">
-          <li>7 CMU &amp; Pittsburgh prompts a day, the same for everyone.</li>
-          <li>25 seconds to name one answer.</li>
-          <li>Obvious answers barely leave the ground. Rare ones climb you up Walking to the Sky.</li>
-          <li>The pick that feels clever? Half of Gates thought of it too.</li>
-          <li>Every prompt hides one Scotty's Pick, worth 100.</li>
-          <li>700 points puts you at the top of the 100-foot pole. One climb a day.</li>
+          <li>7 CMU &amp; Pittsburgh prompts a day, 25 seconds each.</li>
+          <li>Name one answer. The rarer it is, the higher you climb Walking to the Sky.</li>
+          <li>Each answer paints the Fence in its tier's color. The "clever" pick is a trap.</li>
+          <li>Every prompt hides one Scotty's Pick, worth 100. 700 tops the pole.</li>
         </ul>
         <ol class="legend" id="legend"></ol>
         <button id="begin" class="btn">Start climbing</button>
@@ -74,45 +60,16 @@
       </div>
 
       <div id="reveal" class="screen" hidden>
-        <!-- The Fence, as pixel art: each answer rolls a fresh coat in its tier's color over the last one. -->
-        <svg class="fence-art" viewBox="0 0 160 66" shape-rendering="crispEdges" aria-hidden="true">
-          <defs>
-            <clipPath id="fence-shape">
-              <rect x="5" y="11" width="150" height="38"/><rect x="6" y="10" width="148" height="40"/>
-              <rect x="11" y="1" width="13" height="61"/><rect x="12" y="0" width="11" height="62"/>
-              <rect x="73" y="1" width="13" height="61"/><rect x="74" y="0" width="11" height="62"/>
-              <rect x="136" y="1" width="13" height="61"/><rect x="137" y="0" width="11" height="62"/>
-            </clipPath>
-            <clipPath id="wet"><rect id="wet-edge" width="0" height="66"/></clipPath>
-          </defs>
-          <g clip-path="url(#fence-shape)">
-            <rect id="old-coat" width="160" height="66"/>
-            <g clip-path="url(#wet)">
-              <rect id="new-coat" width="160" height="66"/>
-              <text class="fence-text shadow" x="81" y="35" text-anchor="middle"></text>
-              <text class="fence-text" x="80" y="34" text-anchor="middle"></text>
-            </g>
-            <g class="lumps"><rect x="28" y="13" width="14" height="1"/><rect x="92" y="12" width="22" height="1"/><rect x="40" y="46" width="18" height="1"/><rect x="112" y="45" width="10" height="1"/></g>
-            <rect class="groove" x="5" y="29" width="150" height="1"/>
-          </g>
-          <g id="drips"><rect x="44" y="48" width="3" height="11"/><rect x="104" y="48" width="2" height="8"/><rect x="118" y="48" width="3" height="12"/></g>
-          <rect class="fence-grass" y="60" width="160" height="6"/>
-          <rect class="grass-edge" y="60" width="160" height="1"/>
-          <g id="brush" transform="translate(-12 0)">
-            <rect class="handle" x="4" y="26" width="6" height="2"/>
-            <rect class="handle" x="8" y="26" width="2" height="30"/>
-            <rect class="grip" x="7" y="54" width="4" height="9"/>
-            <rect id="roller" x="-4" y="4" width="8" height="46"/>
-            <rect class="roller-edge" x="2" y="4" width="2" height="46"/>
-          </g>
-        </svg>
-        <div aria-live="polite">
-          <span id="reveal-tier" class="badge"></span>
+        <p class="eyebrow" id="reveal-round"></p>
+        <p class="reveal-prompt" id="reveal-prompt"></p>
+        <p id="painting" class="painting">Painting the Fence<span class="dots">...</span></p>
+        <div id="result" aria-live="polite">
+          <span id="reveal-tier" class="badge" hidden></span>
           <p id="reveal-answer" class="reveal-answer"></p>
           <p id="reveal-points" class="reveal-points"></p>
           <p id="reveal-blurb" class="muted"></p>
         </div>
-        <button id="next" class="btn"></button>
+        <button id="next" class="btn" hidden></button>
       </div>
 
       <div id="summary" class="screen" hidden>
@@ -127,6 +84,40 @@
     </section>
   </main>
 
-  <footer>Fan-made. Not affiliated with Carnegie Mellon University.</footer>
+  <div id="stage" class="stage">
+    <!-- The Fence on the Cut: each answer rolls a fresh coat in its tier's color over the last one. -->
+    <svg id="fence" class="fence-art" viewBox="0 0 160 66" shape-rendering="crispEdges" aria-hidden="true">
+      <defs>
+        <clipPath id="fence-shape">
+          <rect x="5" y="11" width="150" height="38"/><rect x="6" y="10" width="148" height="40"/>
+          <rect x="11" y="1" width="13" height="61"/><rect x="12" y="0" width="11" height="62"/>
+          <rect x="73" y="1" width="13" height="61"/><rect x="74" y="0" width="11" height="62"/>
+          <rect x="136" y="1" width="13" height="61"/><rect x="137" y="0" width="11" height="62"/>
+        </clipPath>
+        <clipPath id="wet"><rect id="wet-edge" width="0" height="66"/></clipPath>
+      </defs>
+      <rect class="fence-shadow" x="8" y="61" width="146" height="3"/>
+      <g clip-path="url(#fence-shape)">
+        <rect id="old-coat" width="160" height="66"/>
+        <g id="old-label" class="fence-label"><text class="shadow" x="81" y="35" text-anchor="middle"/><text x="80" y="34" text-anchor="middle"/></g>
+        <g clip-path="url(#wet)">
+          <rect id="new-coat" width="160" height="66"/>
+          <g id="new-label" class="fence-label"><text class="shadow" x="81" y="35" text-anchor="middle"/><text x="80" y="34" text-anchor="middle"/></g>
+        </g>
+        <g class="lumps"><rect x="28" y="13" width="14" height="1"/><rect x="92" y="12" width="22" height="1"/><rect x="40" y="46" width="18" height="1"/><rect x="112" y="45" width="10" height="1"/></g>
+        <rect class="groove" x="5" y="29" width="150" height="1"/>
+      </g>
+      <g id="drips"><rect x="44" y="48" width="3" height="11"/><rect x="104" y="48" width="2" height="8"/><rect x="118" y="48" width="3" height="12"/></g>
+      <g id="splats"></g>
+      <g id="brush" transform="translate(-12 0)" visibility="hidden">
+        <rect class="handle" x="4" y="26" width="6" height="2"/>
+        <rect class="handle" x="8" y="26" width="2" height="30"/>
+        <rect class="grip" x="7" y="54" width="4" height="9"/>
+        <rect id="roller" x="-4" y="4" width="8" height="46"/>
+        <rect class="roller-edge" x="2" y="4" width="2" height="46"/>
+      </g>
+    </svg>
+    <footer>Fan-made. Not affiliated with Carnegie Mellon University.</footer>
+  </div>
 </body>
 </html>

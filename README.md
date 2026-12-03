@@ -2,8 +2,9 @@
 
 A daily CMU & Pittsburgh trivia game. Seven prompts a day, 25 seconds each: name the **rarest** correct answer you can.
 
+- **The whole screen is the game world.** It's a pixel-art scene: a banded sky with a sun and drifting clouds, hills, a Cathedral of Learning-style tower, a row of campus buildings, and the Cut's lawn. The UI floats over it, with a top bar showing height, score and 7 progress squares.
 - **Walking to the Sky** is the score meter. You're a figure on the sculpture's steel pole on the Cut, and every point carries you higher. 700 points puts you at the top of the roughly 100-foot pole. The pole is marked at the score bands.
-- **The Fence** shows the tier of each answer. A roller paints a fresh coat in that tier's color over the previous coat, with the tier name painted across it, and the paint drips. A miss rolls a dry brush.
+- **The Fence** stands on the lawn and shows the tier of each answer. A roller paints a fresh coat in that tier's color over the previous coat, throwing pixel splatter, and the paint drips. The result card appears only once the paint lands. A Scotty's Pick adds a gold burst and a shake. A miss rolls a dry brush. The paint always plays, because it's how the result is shown; with reduced motion on, it's a short wipe without splatter.
 
 Fan-made. Not affiliated with Carnegie Mellon University.
 

@@ -18,6 +18,7 @@ let deadline = 0;
 let paintRun = 0;
 let climbRun = 0;
 let meT = 0; // climber's position along the pole, 0..1
+let G = null; // current world geometry, rebuilt on resize
 
 function load() {
   try { return JSON.parse(localStorage.getItem(saveKey)); } catch { return null; }
@@ -27,10 +28,9 @@ function save() {
   try { localStorage.setItem(saveKey, JSON.stringify(results)); } catch { /* private mode: progress just isn't kept */ }
 }
 const total = () => results.reduce((s, r) => s + r.points, 0);
-
 function show(id) {
   document.querySelectorAll('.screen').forEach((s) => (s.hidden = s.id !== id));
-  $('pips').hidden = id !== 'play' && id !== 'reveal';
+  document.body.classList.toggle('tall', id === 'start' || id === 'summary'); // long screens may cover the lawn
 }
 
 function el(tag, className, text) {
@@ -45,6 +45,16 @@ function svgEl(tag, attrs = {}, text) {
   if (text != null) e.textContent = text;
   return e;
 }
+const R = (x, y, width, height, cls) => svgEl('rect', { x, y, width, height, class: cls });
+
+function mulberry32(a) {
+  return () => {
+    a = (a + 0x6d2b79f5) | 0;
+    let t = Math.imul(a ^ (a >>> 15), 1 | a);
+    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
 
 // --- Pixel sprites: one string per row, '.' is transparent, each run of a letter becomes one rect ---
 
@@ -52,69 +62,160 @@ const SPRITES = {
   stride: ['.hh..', '.hh..', '..#..', '.###.', '#.#.#', '..#..', '..#..', '.#.#.', '.#.#.', '#...#'],
   stand: ['.hh..', '.hh..', '..#..', '.###.', '.###.', '..#..', '..#..', '..#..', '.##..', '.#.#.'],
   cloud: ['....####......', '..#########.#.', '.############.', '##############'],
+  puff: ['..####..', '.######.', '########'],
+  tree: ['..###..', '.#####.', '#######', '#######', '.#####.', '...t...', '...t...', '...t...'],
 };
-const PIXEL_CLASS = { '#': 'px-body', h: 'px-head' };
+const PIXEL_CLASS = { '#': 'px-body', h: 'px-head', t: 'px-trunk' };
 
-function sprite(rows, x0, y0, cls) {
+function sprite(rows, x0, y0, cls, s = 1) {
   const g = svgEl('g', cls ? { class: cls } : {});
   rows.forEach((row, y) => {
     for (const m of row.matchAll(/([^.])\1*/g)) {
-      g.append(svgEl('rect', { x: x0 + m.index, y: y0 + y, width: m[0].length, height: 1, class: PIXEL_CLASS[m[1]] }));
+      g.append(R(x0 + m.index * s, y0 + y * s, m[0].length * s, s, PIXEL_CLASS[m[1]]));
     }
   });
   return g;
 }
 
 function walker(cls) {
+  const { s } = G;
   const g = svgEl('g', { class: `walker ${cls}` });
-  g.append(sprite(SPRITES.stride, -2, -10, 'frame-a'), sprite(SPRITES.stand, -2, -10, 'frame-b'));
+  g.append(sprite(SPRITES.stride, -2 * s, -10 * s, 'frame-a', s), sprite(SPRITES.stand, -2 * s, -10 * s, 'frame-b', s));
   return g;
 }
 
-// --- Walking to the Sky: the climber's height on the pole is the running score ---
+// --- The world: sized so one art pixel is u screen pixels, rebuilt on resize ---
 
-const POLE = [{ x: 20, y: 211 }, { x: 89, y: 14 }]; // base on the grass, top in the sky
-const along = (t) => ({ x: POLE[0].x + t * (POLE[1].x - POLE[0].x), y: POLE[0].y + t * (POLE[1].y - POLE[0].y) });
+function layout() {
+  const vw = innerWidth;
+  const vh = innerHeight;
+  const narrow = vw < 700;
+  const u = Math.max(2, Math.round(Math.min(vw / 320, vh / 200)));
+  const W = Math.ceil(vw / u);
+  const H = Math.ceil(vh / u);
+  const lawn = Math.max(14, Math.round(H * 0.13));
+  const ground = H - lawn;
+  const pole = [
+    { x: Math.round(W * (narrow ? 0.04 : 0.09)), y: ground + Math.round(lawn * 0.25) },
+    { x: Math.round(W * (narrow ? 0.13 : 0.24)), y: Math.round(H * (narrow ? 0.2 : 0.16)) },
+  ];
+  G = { u, W, H, lawn, ground, pole, narrow, s: u <= 2 ? 2 : 1, fs: Math.ceil(12 / u) };
 
-function buildSky() {
-  let pole = '';
+  const showFence = vh >= 520; // a phone keyboard leaves no room for the Fence
+  const p = Math.max(1, Math.min(u, Math.floor((narrow ? vw - 24 : vw * 0.6) / 160), Math.floor((vh * 0.28) / 66)));
+  const fenceBottom = Math.round(lawn * u * 0.3);
+  const root = document.documentElement;
+  root.style.setProperty('--fence-w', `${160 * p}px`);
+  root.style.setProperty('--fence-bottom', `${fenceBottom}px`);
+  root.style.setProperty('--stage-h', showFence ? `${66 * p + fenceBottom + 8}px` : '0px');
+  root.style.setProperty('--pole-col', `${(pole[1].x + 8 * G.s) * u}px`);
+  root.classList.toggle('no-stage', !showFence);
+
+  buildWorld();
+  placeMe(meT, false);
+}
+
+function buildWorld() {
+  const { W, H, u, lawn, ground, pole, narrow, s, fs } = G;
+  const rand = mulberry32(1900); // CMU's founding year: the same campus every load
+  const world = $('world');
+  world.setAttribute('viewBox', `0 0 ${W} ${H}`);
+  world.style.width = `${W * u}px`;
+  world.style.height = `${H * u}px`;
+
+  const sky = svgEl('g');
+  for (let i = 0; i < 6; i++) sky.append(R(0, Math.floor((ground * i) / 6), W, Math.ceil(ground / 6) + 1, `sky-${i + 1}`));
+
+  const sun = svgEl('g', { class: 'sun' });
+  const r = Math.max(5, Math.round(H * (narrow ? 0.025 : 0.045)));
+  const [cx, cy] = [Math.round(W * (narrow ? 0.86 : 0.94)), Math.round(H * (narrow ? 0.2 : 0.3))];
+  for (let dy = -r; dy <= r; dy++) {
+    const half = Math.round(Math.sqrt(r * r - dy * dy));
+    sun.append(R(cx - half, cy + dy, half * 2 + 1, 1));
+  }
+
+  const clouds = svgEl('g');
+  for (let i = 0; i < (narrow ? 4 : 7); i++) {
+    const big = rand() > 0.4;
+    const c = sprite(big ? SPRITES.cloud : SPRITES.puff, -40, Math.round(H * (0.06 + rand() * 0.42)), 'cloud', big ? 2 : 1 + s);
+    const dur = 70 + rand() * 80;
+    c.style.cssText = `--dx:${W + 60}px; animation-duration:${dur}s; animation-delay:-${rand() * dur}s; animation-timing-function:steps(${W + 60})`;
+    clouds.append(c);
+  }
+
+  const hills = svgEl('g', { class: 'hills' });
+  for (let x = 0; x < W; x += 2) {
+    const top = ground - 22 - Math.round(9 * Math.sin(x / 31) + 5 * Math.sin(x / 11 + 2));
+    hills.append(R(x, top, 2, ground - top));
+  }
+
+  // A Gothic tower on the skyline: the Cathedral of Learning, visible across Schenley Park.
+  const tower = svgEl('g', { class: 'far' });
+  const tx = Math.round(W * (narrow ? 0.72 : 0.31));
+  let ty = ground - 18;
+  for (const [w, h] of [[16, 10], [12, 22], [10, 16], [8, 10], [6, 6], [4, 4], [2, 3]]) {
+    ty -= h;
+    tower.append(R(tx - w / 2, ty, w, h));
+  }
+
+  const town = svgEl('g');
+  for (let x = -4, k = 0; x < W; k++) {
+    const bw = 12 + Math.floor(rand() * 20);
+    const bh = 10 + Math.floor(rand() * Math.min(24, ground * 0.18));
+    const y = ground - bh;
+    town.append(R(x, y, bw, bh, `bldg b${k % 2}`), R(x - 1, y, bw + 2, 2, 'roof'));
+    if (k % 5 === 2) for (let i = 0; i < 6; i++) town.append(R(x + Math.floor(bw / 2) - (6 - i), y - i - 1, (6 - i) * 2, 1, 'roof'));
+    for (let wy = y + 4; wy < ground - 3; wy += 5) {
+      for (let wx = x + 2; wx < x + bw - 3; wx += 4) if (rand() > 0.3) town.append(R(wx, wy, 2, 2, 'win'));
+    }
+    x += bw + Math.floor(rand() * 3);
+  }
+
+  const trees = svgEl('g', { class: 'tree' });
+  for (const f of narrow ? [0.3, 0.9] : [0.03, 0.33, 0.5, 0.95]) trees.append(sprite(SPRITES.tree, Math.round(W * f), ground - 7 * s * 2, '', s * 2));
+
+  const lawnG = svgEl('g');
+  lawnG.append(R(0, ground, W, lawn, 'grass'), R(0, ground, W, 1, 'grass-hi'), R(0, ground + Math.round(lawn * 0.42), W, 2, 'walkway'));
+  for (let i = 0; i < W / 2; i++) lawnG.append(R(Math.floor(rand() * W), ground + 2 + Math.floor(rand() * (lawn - 3)), 1, 1, 'tuft'));
+
+  // Walking to the Sky
+  let polePath = '';
   let shine = '';
-  for (let y = POLE[1].y; y <= POLE[0].y; y++) {
-    const x = Math.round(along((POLE[0].y - y) / (POLE[0].y - POLE[1].y)).x);
-    pole += `M${x - 1} ${y}h3v1h-3z`;
+  for (let y = pole[1].y; y <= pole[0].y; y++) {
+    const x = Math.round(along((pole[0].y - y) / (pole[0].y - pole[1].y)).x);
+    polePath += `M${x - s} ${y}h${2 * s + 1}v1h-${2 * s + 1}z`;
     shine += `M${x} ${y}h1v1h-1z`;
   }
-  $('pole').setAttribute('d', pole);
-  $('pole-shine').setAttribute('d', shine);
+  const poleG = svgEl('g');
+  poleG.append(svgEl('path', { class: 'pole', d: polePath }), svgEl('path', { class: 'pole-shine', d: shine }));
 
-  for (const [x, y] of [[6, 30], [56, 78], [14, 132]]) $('clouds').append(sprite(SPRITES.cloud, x, y));
-  for (let y = 195; y < 208; y += 6) for (let x = 3; x < 24; x += 6) $('campus').append(svgEl('rect', { class: 'window', x, y, width: 2, height: 2 }));
-  for (let y = 190; y < 208; y += 6) for (let x = 61; x < 98; x += 6) $('campus').append(svgEl('rect', { class: 'window', x, y, width: 2, height: 2 }));
+  const marks = svgEl('g', { class: 'marks' });
+  for (const [v, tier] of [...BANDS.filter((b) => b.min > 0).map((b) => [b.min, b.tier]), [MAX_SCORE, 'scotty']]) {
+    const m = along(v / MAX_SCORE);
+    const [x, y] = [Math.round(m.x), Math.round(m.y)];
+    marks.append(R(x - 3 * s - 3, y, 3, 1, 'tick'), R(x - 3 * s - 6, y - 1, 2, 2, `dot ${tier}`));
+    if (!narrow) marks.append(svgEl('text', { x: x - 3 * s - 8, y: y + Math.ceil(fs / 2), 'text-anchor': 'end', 'font-size': fs }, v === MAX_SCORE ? 'SKY' : v));
+  }
 
+  const statues = svgEl('g');
   for (const t of [0.26, 0.44, 0.62, 0.8, 0.94]) {
     const p = along(t);
     const w = walker('statue');
     w.setAttribute('transform', `translate(${Math.round(p.x)} ${Math.round(p.y)})`);
-    $('walkers').append(w);
-  }
-
-  const marks = [...BANDS.filter((b) => b.min > 0).map((b) => [b.min, b.tier]), [MAX_SCORE, 'scotty']];
-  for (const [v, tier] of marks) {
-    const p = along(v / MAX_SCORE);
-    const x = Math.round(p.x);
-    const y = Math.round(p.y);
-    $('marks').append(
-      svgEl('rect', { class: 'tick', x: x - 6, y, width: 3, height: 1 }),
-      svgEl('rect', { class: `dot ${tier}`, x: x - 9, y: y - 1, width: 2, height: 2 }),
-      svgEl('text', { x: x - 11, y: y + 2, 'text-anchor': 'end' }, v === MAX_SCORE ? 'SKY' : v),
-    );
+    statues.append(w);
   }
 
   const me = walker('');
   me.id = 'me';
-  me.append(svgEl('text', { y: -12, 'text-anchor': 'middle' }, 'YOU'));
-  $('sky').append(me);
+  me.append(svgEl('text', { y: -10 * s - 3, 'text-anchor': 'middle', 'font-size': fs }, 'YOU'));
+
+  world.replaceChildren(sky, sun, clouds, hills, tower, town, lawnG, trees, poleG, marks, statues, me);
 }
+
+const along = (t) => {
+  const [a, b] = G.pole;
+  return { x: a.x + t * (b.x - a.x), y: a.y + t * (b.y - a.y) };
+};
 
 function placeMe(t, striding) {
   const p = along(t);
@@ -134,9 +235,9 @@ function climb(r) {
     return;
   }
   const p = along(target);
-  const pop = svgEl('text', { class: `float ${r.tier}`, x: Math.round(p.x) + 5, y: Math.round(p.y) - 8 }, `+${r.points}`);
+  const pop = svgEl('text', { class: `float ${r.tier}`, x: Math.round(p.x) + 4 * G.s, y: Math.round(p.y) - 8 * G.s, 'font-size': G.fs * 1.5 }, `+${r.points}`);
   pop.addEventListener('animationend', () => pop.remove());
-  $('sky').append(pop);
+  $('world').append(pop);
 
   const from = meT;
   const start = performance.now();
@@ -153,25 +254,63 @@ function climb(r) {
 
 // --- The Fence: a roller lays the new tier's color over the previous coat ---
 
-function paintCoat(tier, prevTier) {
+function setLabel(id, text) {
+  $(id).querySelectorAll('text').forEach((t) => (t.textContent = text.toUpperCase()));
+}
+
+function setFence(tier) {
+  $('old-coat').style.fill = tier ? `var(--${tier})` : 'var(--fence-base)';
+  setLabel('old-label', tier ? TIERS[tier].name : 'Paint me');
+  $('wet-edge').setAttribute('width', 0);
+}
+
+function splat(x, color, n) {
+  for (let i = 0; i < n; i++) {
+    const p = R(Math.round(x + Math.random() * 8 - 3), Math.round(6 + Math.random() * 44), 2, 2, 'splat');
+    p.style.fill = color;
+    p.style.setProperty('--dx', `${Math.round(Math.random() * 20 - 10)}px`);
+    p.style.setProperty('--dy', `${Math.round(-4 - Math.random() * 14)}px`);
+    p.addEventListener('animationend', () => p.remove());
+    $('splats').append(p);
+  }
+}
+
+// Always animates: the paint is how the result is shown. Reduced motion gets a short, splatter-free wipe.
+function paintCoat(tier, prevTier, done) {
   const run = ++paintRun;
-  const color = `var(--${tier ?? 'miss'})`;
-  $('old-coat').style.fill = prevTier ? `var(--${prevTier})` : 'var(--fence-base)';
+  const color = tier ? `var(--${tier})` : 'transparent';
+  setFence(prevTier);
+  $('fence').classList.remove('gem');
   $('new-coat').style.fill = color;
+  setLabel('new-label', tier ? TIERS[tier].name : '');
   $('drips').style.fill = color;
   $('roller').style.fill = tier ? color : 'var(--fence-base)'; // a miss rolls a dry brush
-  document.querySelectorAll('.fence-text').forEach((t) => (t.textContent = tier ? TIERS[tier].name.toUpperCase() : ''));
   $('drips').classList.remove('drip');
+  $('brush').setAttribute('visibility', 'visible');
+  const dur = reduceMotion ? 700 : 1800;
   const start = performance.now();
-  const dur = reduceMotion ? 0 : 1500;
+  let lastSplat = -99;
   const step = (now) => {
     if (run !== paintRun) return; // a newer coat took over
-    const t = dur ? Math.min(1, (now - start) / dur) : 1;
+    const t = Math.min(1, (now - start) / dur);
     const x = Math.round((-12 + ((1 - Math.cos(Math.PI * t)) / 2) * 184) / 2) * 2; // 2-pixel steps
     $('brush').setAttribute('transform', `translate(${x} 0)`);
     $('wet-edge').setAttribute('width', tier ? Math.max(0, x) : 0);
-    if (t < 1) requestAnimationFrame(step);
-    else if (tier) $('drips').classList.add('drip');
+    if (tier && !reduceMotion && x > 0 && x < 160 && x - lastSplat >= 6) {
+      lastSplat = x;
+      splat(x, color, 3);
+    }
+    if (t < 1) {
+      requestAnimationFrame(step);
+      return;
+    }
+    $('brush').setAttribute('visibility', 'hidden');
+    if (tier) $('drips').classList.add('drip');
+    if (tier === 'scotty' && !reduceMotion) {
+      $('fence').classList.add('gem');
+      for (let i = 0; i < 8; i++) splat(10 + i * 19, 'var(--gold)', 2);
+    }
+    done();
   };
   requestAnimationFrame(step);
 }
@@ -180,7 +319,7 @@ function paintCoat(tier, prevTier) {
 
 function renderPips() {
   $('pips').replaceChildren(...prompts.map((_, i) =>
-    el('li', i < results.length ? `pip ${results[i].tier ?? 'miss'}` : i === results.length ? 'pip current' : 'pip')));
+    el('li', i < results.length ? `pip ${results[i].tier ?? 'miss'}` : i === results.length && !$('play').hidden ? 'pip current' : 'pip')));
 }
 
 function startRound() {
@@ -189,8 +328,8 @@ function startRound() {
   $('prompt').textContent = prompts[n].q;
   $('answer').value = '';
   $('paint').disabled = true;
-  renderPips();
   show('play');
+  renderPips();
   $('answer').focus();
   deadline = performance.now() + SECONDS * 1000;
   tick();
@@ -207,24 +346,36 @@ function tick() {
 function submit() {
   if ($('play').hidden) return;
   clearInterval(timer);
+  $('answer').blur(); // drops the phone keyboard so the Fence has room
   const p = prompts[results.length];
   const prevTier = results.findLast((x) => x.tier)?.tier;
   const r = { ...judge(p, $('answer').value), gem: p.scotty.split('|')[0] };
   results.push(r);
   save();
 
-  const tier = r.tier ? TIERS[r.tier] : MISS;
-  $('reveal-tier').textContent = tier.name;
-  $('reveal-tier').className = `badge ${r.tier ?? 'miss'}`;
-  $('reveal-answer').textContent = r.answer ? `“${r.answer}”` : '(no answer)';
-  $('reveal-points').textContent = `+${r.points}`;
-  $('reveal-blurb').textContent = r.tier ? tier.blurb : r.answer ? "Not on our list. The paint didn't stick." : 'The clock beat you to it.';
-  $('next').textContent = results.length === ROUNDS ? 'See your climb' : 'Next prompt';
-  renderPips();
+  $('reveal-round').textContent = `Prompt ${results.length} of ${ROUNDS}`;
+  $('reveal-prompt').textContent = p.q;
+  for (const id of ['reveal-answer', 'reveal-points', 'reveal-blurb']) $(id).textContent = '';
+  $('reveal-tier').hidden = true;
+  $('painting').hidden = false;
+  $('next').hidden = true;
   show('reveal');
-  $('next').focus();
-  paintCoat(r.tier, prevTier);
-  setTimeout(() => climb(r), reduceMotion ? 0 : 1100); // paint first, then walk
+
+  paintCoat(r.tier, prevTier, () => {
+    const tier = r.tier ? TIERS[r.tier] : MISS;
+    $('painting').hidden = true;
+    $('reveal-tier').textContent = tier.name;
+    $('reveal-tier').className = `badge ${r.tier ?? 'miss'}`;
+    $('reveal-tier').hidden = false;
+    $('reveal-answer').textContent = r.answer ? `“${r.answer}”` : '(no answer)';
+    $('reveal-points').textContent = `+${r.points}`;
+    $('reveal-blurb').textContent = r.tier ? tier.blurb : r.answer ? "Not on our list. The paint didn't stick." : 'The clock beat you to it.';
+    $('next').textContent = results.length === ROUNDS ? 'See your climb' : 'Next prompt';
+    $('next').hidden = false;
+    $('next').focus();
+    renderPips();
+    climb(r);
+  });
 }
 
 function summary() {
@@ -242,10 +393,11 @@ function summary() {
     return li;
   }));
   show('summary');
+  renderPips();
 }
 
 $('subtitle').textContent = unlimited
-  ? 'Unlimited · random CMU prompts, play as much as you like'
+  ? 'Unlimited · random CMU prompts'
   : `Daily climb ${label} · ${ROUNDS} prompts · ${SECONDS}s each`;
 document.querySelectorAll('.alt-mode').forEach((a) => {
   a.href = unlimited ? './' : './?unlimited';
@@ -275,10 +427,18 @@ $('share').addEventListener('click', async () => {
   }
 });
 
-buildSky();
+let resizeTimer = 0;
+addEventListener('resize', () => {
+  clearTimeout(resizeTimer);
+  resizeTimer = setTimeout(layout, 150);
+});
+
+layout();
 climb();
+setFence(results.findLast((x) => x.tier)?.tier);
 if (results.length === ROUNDS) summary();
 else {
   $('begin').textContent = results.length ? 'Keep climbing' : 'Start climbing';
   show('start');
+  renderPips();
 }
