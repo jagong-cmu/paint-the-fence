@@ -21,6 +21,9 @@ test('judge: typo tolerance, but not on numbers or tiny words', () => {
   assert.equal(judge(bridges, 'zzz').tier, null);
   const alums = PROMPTS.find((p) => p.q === 'Name a famous CMU alum or professor');
   assert.equal(judge(alums, 'romer').tier, null, 'one edit from Romero and Bomer: ambiguous, so a miss');
+  const langs = PROMPTS.find((p) => p.q.startsWith('Name a programming language'));
+  assert.equal(judge(langs, 'c++').answer, 'C++');
+  assert.equal(judge(langs, 'C').answer, 'C');
 });
 
 test('judge: blank and unknown answers miss', () => {

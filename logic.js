@@ -31,6 +31,8 @@ export function norm(s) {
     .normalize('NFD')
     .replace(/[̀-ͯ]/g, '')
     .replace(/&/g, 'and')
+    .replace(/\+/g, 'plus') // C++ is not C
+    .replace(/#/g, 'sharp')
     .replace(/^\s*the\s+/, '')
     .replace(/[^a-z0-9]/g, '');
 }
