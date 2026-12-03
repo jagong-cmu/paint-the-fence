@@ -5,10 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Paint the Fence</title>
   <meta name="description" content="A daily CMU & Pittsburgh trivia game: name the rarest answer you can.">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' rx='3' fill='%23c41230'/><rect x='3' y='3' width='2' height='10' fill='%23fff'/><rect x='7' y='3' width='2' height='10' fill='%23fff'/><rect x='11' y='3' width='2' height='10' fill='%23fff'/></svg>">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' shape-rendering='crispEdges'><rect width='16' height='16' fill='%23c41230'/><rect x='3' y='3' width='2' height='10' fill='%23fff'/><rect x='7' y='3' width='2' height='10' fill='%23fff'/><rect x='11' y='3' width='2' height='10' fill='%23fff'/></svg>">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Permanent+Marker&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap">
   <link rel="stylesheet" href="style.css">
   <script type="module" src="game.js"></script>
 </head>
@@ -19,33 +19,33 @@
   </header>
 
   <main>
-    <aside class="climb" aria-label="Your climb up Walking to the Sky">
-      <!-- Walking to the Sky: figures stride up a steel pole on the Cut. Pole endpoints must match POLE in game.js. -->
-      <svg id="sky" viewBox="0 0 200 460" aria-hidden="true">
-        <g class="clouds">
-          <ellipse cx="40" cy="70" rx="26" ry="9"/><ellipse cx="58" cy="64" rx="16" ry="9"/>
-          <ellipse cx="130" cy="170" rx="30" ry="9"/><ellipse cx="112" cy="165" rx="14" ry="8"/>
-          <ellipse cx="50" cy="280" rx="22" ry="7"/>
+    <aside class="climb px" aria-label="Your climb up Walking to the Sky">
+      <!-- Walking to the Sky, as pixel art. 1 viewBox unit = 1 art pixel. Pole endpoints live in POLE (game.js). -->
+      <svg id="sky" viewBox="0 0 100 230" shape-rendering="crispEdges" aria-hidden="true">
+        <g id="clouds" class="clouds"></g>
+        <g id="campus" class="campus">
+          <rect x="0" y="192" width="26" height="18"/>
+          <rect x="4" y="186" width="10" height="6"/>
+          <rect x="58" y="186" width="42" height="24"/>
+          <rect x="70" y="180" width="18" height="6"/>
+          <rect x="74" y="176" width="10" height="4"/>
+          <rect x="78" y="170" width="2" height="6"/>
         </g>
-        <g class="campus">
-          <rect x="-10" y="384" width="62" height="40"/>
-          <rect x="6" y="370" width="22" height="16"/>
-          <rect x="112" y="372" width="98" height="52"/>
-          <path d="M140 372 a20 20 0 0 1 40 0z"/>
-          <rect x="157" y="342" width="6" height="12"/>
-        </g>
-        <line class="pole" x1="40" y1="424" x2="178" y2="28"/>
-        <line class="pole-shine" x1="41.6" y1="423" x2="179.3" y2="28.5"/>
+        <rect class="grass-edge" y="210" width="100" height="1"/>
+        <path id="pole" class="pole"/>
+        <path id="pole-shine" class="pole-shine"/>
         <g id="marks"></g>
         <g id="walkers"></g>
       </svg>
-      <div class="readout">
-        <p class="score"><span id="score">0</span> <small>/ 700</small></p>
-        <p class="feet"><span id="feet">0</span> ft up</p>
+      <div class="readout px-sm">
+        <p class="score"><span id="score">0</span><small>/700</small></p>
+        <p class="feet"><span id="feet">0</span> FT UP</p>
       </div>
     </aside>
 
-    <section class="card">
+    <section class="card px">
+      <ol id="pips" class="pips" aria-hidden="true" hidden></ol>
+
       <div id="start" class="screen">
         <h2>How to play</h2>
         <ul class="rules">
@@ -57,55 +57,53 @@
           <li>700 points puts you at the top of the 100-foot pole. One climb a day.</li>
         </ul>
         <ol class="legend" id="legend"></ol>
-        <button id="begin" class="primary">Start climbing</button>
+        <button id="begin" class="btn">Start climbing</button>
         <p class="links"><a class="alt-mode" href="./?unlimited"></a></p>
       </div>
 
       <div id="play" class="screen" hidden>
         <p class="eyebrow" id="round"></p>
         <h2 id="prompt" class="prompt"></h2>
-        <div class="timer" aria-hidden="true"><div id="bar"></div></div>
+        <div class="timer px-sm" aria-hidden="true"><div id="bar"></div></div>
         <form id="form">
           <label for="answer" class="sr-only">Your answer</label>
-          <input id="answer" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="80" placeholder="type one answer…">
-          <button id="paint" class="primary" disabled>Paint</button>
+          <input id="answer" class="px-sm" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="80" placeholder="type one answer…">
+          <button id="paint" class="btn" disabled>Paint</button>
         </form>
         <p class="clock"><span id="clock">25</span>s left</p>
       </div>
 
       <div id="reveal" class="screen" hidden>
-        <!-- The Fence: each answer rolls a fresh coat in its tier's color over the last one. -->
-        <svg class="fence-art" viewBox="0 0 320 132" aria-hidden="true">
+        <!-- The Fence, as pixel art: each answer rolls a fresh coat in its tier's color over the last one. -->
+        <svg class="fence-art" viewBox="0 0 160 66" shape-rendering="crispEdges" aria-hidden="true">
           <defs>
             <clipPath id="fence-shape">
-              <rect x="10" y="20" width="300" height="80" rx="14"/>
-              <rect x="22" y="2" width="26" height="124" rx="11"/>
-              <rect x="147" y="2" width="26" height="124" rx="11"/>
-              <rect x="272" y="2" width="26" height="124" rx="11"/>
+              <rect x="5" y="11" width="150" height="38"/><rect x="6" y="10" width="148" height="40"/>
+              <rect x="11" y="1" width="13" height="61"/><rect x="12" y="0" width="11" height="62"/>
+              <rect x="73" y="1" width="13" height="61"/><rect x="74" y="0" width="11" height="62"/>
+              <rect x="136" y="1" width="13" height="61"/><rect x="137" y="0" width="11" height="62"/>
             </clipPath>
-            <clipPath id="wet"><rect id="wet-edge" width="0" height="132"/></clipPath>
+            <clipPath id="wet"><rect id="wet-edge" width="0" height="66"/></clipPath>
           </defs>
           <g clip-path="url(#fence-shape)">
-            <rect id="old-coat" width="320" height="132"/>
+            <rect id="old-coat" width="160" height="66"/>
             <g clip-path="url(#wet)">
-              <rect id="new-coat" width="320" height="132"/>
-              <text id="fence-text" class="fence-text" x="160" y="64" text-anchor="middle"></text>
+              <rect id="new-coat" width="160" height="66"/>
+              <text class="fence-text shadow" x="81" y="35" text-anchor="middle"></text>
+              <text class="fence-text" x="80" y="34" text-anchor="middle"></text>
             </g>
-            <g class="lumps">
-              <ellipse cx="60" cy="26" rx="34" ry="6"/><ellipse cx="200" cy="22" rx="48" ry="5"/>
-              <ellipse cx="120" cy="88" rx="40" ry="5"/><ellipse cx="270" cy="84" rx="28" ry="5"/>
-            </g>
-            <line class="groove" x1="10" y1="60" x2="310" y2="60"/>
+            <g class="lumps"><rect x="28" y="13" width="14" height="1"/><rect x="92" y="12" width="22" height="1"/><rect x="40" y="46" width="18" height="1"/><rect x="112" y="45" width="10" height="1"/></g>
+            <rect class="groove" x="5" y="29" width="150" height="1"/>
           </g>
-          <g id="drips">
-            <rect x="80" y="92" width="7" height="20" rx="3.5"/>
-            <rect x="210" y="92" width="6" height="15" rx="3"/>
-            <rect x="238" y="92" width="8" height="24" rx="4"/>
-          </g>
-          <rect class="fence-grass" y="121" width="320" height="11" rx="4"/>
-          <g id="brush" transform="translate(-30 0)">
-            <path class="handle" d="M8 56 h14 v70"/>
-            <rect id="roller" x="-8" y="6" width="16" height="96" rx="7"/>
+          <g id="drips"><rect x="44" y="48" width="3" height="11"/><rect x="104" y="48" width="2" height="8"/><rect x="118" y="48" width="3" height="12"/></g>
+          <rect class="fence-grass" y="60" width="160" height="6"/>
+          <rect class="grass-edge" y="60" width="160" height="1"/>
+          <g id="brush" transform="translate(-12 0)">
+            <rect class="handle" x="4" y="26" width="6" height="2"/>
+            <rect class="handle" x="8" y="26" width="2" height="30"/>
+            <rect class="grip" x="7" y="54" width="4" height="9"/>
+            <rect id="roller" x="-4" y="4" width="8" height="46"/>
+            <rect class="roller-edge" x="2" y="4" width="2" height="46"/>
           </g>
         </svg>
         <div aria-live="polite">
@@ -114,15 +112,15 @@
           <p id="reveal-points" class="reveal-points"></p>
           <p id="reveal-blurb" class="muted"></p>
         </div>
-        <button id="next" class="primary"></button>
+        <button id="next" class="btn"></button>
       </div>
 
       <div id="summary" class="screen" hidden>
         <p class="eyebrow">Your climb</p>
-        <p class="final"><span id="final-score"></span> <small>/ 700</small></p>
+        <p class="final"><span id="final-score"></span><small>/700</small></p>
         <p><span id="final-band" class="badge"></span> <span id="verdict"></span></p>
         <ol id="recap" class="recap"></ol>
-        <button id="share" class="primary">Copy results</button>
+        <button id="share" class="btn">Copy results</button>
         <p id="share-status" class="muted share-status" role="status"></p>
         <p class="links"><a class="alt-mode" href="./?unlimited"></a></p>
       </div>

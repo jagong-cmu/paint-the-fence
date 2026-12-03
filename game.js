@@ -15,8 +15,9 @@ const prompts = unlimited ? randomPrompts(PROMPTS) : dailyPrompts(PROMPTS, day);
 let results = (!unlimited && load()) || [];
 let timer = 0;
 let deadline = 0;
-let walkTimer = 0;
 let paintRun = 0;
+let climbRun = 0;
+let meT = 0; // climber's position along the pole, 0..1
 
 function load() {
   try { return JSON.parse(localStorage.getItem(saveKey)); } catch { return null; }
@@ -26,7 +27,11 @@ function save() {
   try { localStorage.setItem(saveKey, JSON.stringify(results)); } catch { /* private mode: progress just isn't kept */ }
 }
 const total = () => results.reduce((s, r) => s + r.points, 0);
-const show = (id) => document.querySelectorAll('.screen').forEach((s) => (s.hidden = s.id !== id));
+
+function show(id) {
+  document.querySelectorAll('.screen').forEach((s) => (s.hidden = s.id !== id));
+  $('pips').hidden = id !== 'play' && id !== 'reveal';
+}
 
 function el(tag, className, text) {
   const e = document.createElement(tag);
@@ -41,91 +46,128 @@ function svgEl(tag, attrs = {}, text) {
   return e;
 }
 
-// --- Walking to the Sky: the climber's height on the pole is the running score ---
+// --- Pixel sprites: one string per row, '.' is transparent, each run of a letter becomes one rect ---
 
-const POLE = [{ x: 40, y: 424 }, { x: 178, y: 28 }]; // matches the .pole <line> in index.html
-const along = (t) => ({ x: POLE[0].x + t * (POLE[1].x - POLE[0].x), y: POLE[0].y + t * (POLE[1].y - POLE[0].y) });
+const SPRITES = {
+  stride: ['.hh..', '.hh..', '..#..', '.###.', '#.#.#', '..#..', '..#..', '.#.#.', '.#.#.', '#...#'],
+  stand: ['.hh..', '.hh..', '..#..', '.###.', '.###.', '..#..', '..#..', '..#..', '.##..', '.#.#.'],
+  cloud: ['....####......', '..#########.#.', '.############.', '##############'],
+};
+const PIXEL_CLASS = { '#': 'px-body', h: 'px-head' };
 
-function figure(cls) {
-  const g = svgEl('g', { class: `walker ${cls}` });
-  const body = svgEl('g', { class: 'body' });
-  g.append(body);
-  body.append(
-    svgEl('circle', { cy: -21, r: 3.6 }),
-    svgEl('line', { y1: -17, y2: -8 }),
-    svgEl('line', { class: 'arm a', y1: -15, y2: -9 }),
-    svgEl('line', { class: 'arm b', y1: -15, y2: -9 }),
-    svgEl('line', { class: 'leg a', y1: -8, y2: 0 }),
-    svgEl('line', { class: 'leg b', y1: -8, y2: 0 }),
-  );
+function sprite(rows, x0, y0, cls) {
+  const g = svgEl('g', cls ? { class: cls } : {});
+  rows.forEach((row, y) => {
+    for (const m of row.matchAll(/([^.])\1*/g)) {
+      g.append(svgEl('rect', { x: x0 + m.index, y: y0 + y, width: m[0].length, height: 1, class: PIXEL_CLASS[m[1]] }));
+    }
+  });
   return g;
 }
 
+function walker(cls) {
+  const g = svgEl('g', { class: `walker ${cls}` });
+  g.append(sprite(SPRITES.stride, -2, -10, 'frame-a'), sprite(SPRITES.stand, -2, -10, 'frame-b'));
+  return g;
+}
+
+// --- Walking to the Sky: the climber's height on the pole is the running score ---
+
+const POLE = [{ x: 20, y: 211 }, { x: 89, y: 14 }]; // base on the grass, top in the sky
+const along = (t) => ({ x: POLE[0].x + t * (POLE[1].x - POLE[0].x), y: POLE[0].y + t * (POLE[1].y - POLE[0].y) });
+
 function buildSky() {
+  let pole = '';
+  let shine = '';
+  for (let y = POLE[1].y; y <= POLE[0].y; y++) {
+    const x = Math.round(along((POLE[0].y - y) / (POLE[0].y - POLE[1].y)).x);
+    pole += `M${x - 1} ${y}h3v1h-3z`;
+    shine += `M${x} ${y}h1v1h-1z`;
+  }
+  $('pole').setAttribute('d', pole);
+  $('pole-shine').setAttribute('d', shine);
+
+  for (const [x, y] of [[6, 30], [56, 78], [14, 132]]) $('clouds').append(sprite(SPRITES.cloud, x, y));
+  for (let y = 195; y < 208; y += 6) for (let x = 3; x < 24; x += 6) $('campus').append(svgEl('rect', { class: 'window', x, y, width: 2, height: 2 }));
+  for (let y = 190; y < 208; y += 6) for (let x = 61; x < 98; x += 6) $('campus').append(svgEl('rect', { class: 'window', x, y, width: 2, height: 2 }));
+
   for (const t of [0.26, 0.44, 0.62, 0.8, 0.94]) {
     const p = along(t);
-    const f = figure('statue');
-    f.setAttribute('transform', `translate(${p.x} ${p.y})`);
-    $('walkers').append(f);
+    const w = walker('statue');
+    w.setAttribute('transform', `translate(${Math.round(p.x)} ${Math.round(p.y)})`);
+    $('walkers').append(w);
   }
+
   const marks = [...BANDS.filter((b) => b.min > 0).map((b) => [b.min, b.tier]), [MAX_SCORE, 'scotty']];
   for (const [v, tier] of marks) {
     const p = along(v / MAX_SCORE);
+    const x = Math.round(p.x);
+    const y = Math.round(p.y);
     $('marks').append(
-      svgEl('line', { class: 'tick', x1: p.x - 4, y1: p.y, x2: p.x - 11, y2: p.y }),
-      svgEl('circle', { class: tier, cx: p.x - 15, cy: p.y, r: 3 }),
-      svgEl('text', { x: p.x - 21, y: p.y + 3.5, 'text-anchor': 'end' }, v === MAX_SCORE ? 'sky' : v),
+      svgEl('rect', { class: 'tick', x: x - 6, y, width: 3, height: 1 }),
+      svgEl('rect', { class: `dot ${tier}`, x: x - 9, y: y - 1, width: 2, height: 2 }),
+      svgEl('text', { x: x - 11, y: y + 2, 'text-anchor': 'end' }, v === MAX_SCORE ? 'SKY' : v),
     );
   }
-  const me = figure('me');
+
+  const me = walker('');
   me.id = 'me';
-  me.append(svgEl('text', { y: -36, 'text-anchor': 'middle' }, 'you'));
+  me.append(svgEl('text', { y: -12, 'text-anchor': 'middle' }, 'YOU'));
   $('sky').append(me);
+}
+
+function placeMe(t, striding) {
+  const p = along(t);
+  $('me').setAttribute('transform', `translate(${Math.round(p.x)} ${Math.round(p.y)})`); // snap to the pixel grid
+  $('me').classList.toggle('striding', striding);
 }
 
 function climb(r) {
   const score = total();
-  const p = along(Math.min(score, MAX_SCORE) / MAX_SCORE);
-  const me = $('me');
-  const pos = `translate(${p.x}px, ${p.y}px)`;
+  const target = Math.min(score, MAX_SCORE) / MAX_SCORE;
+  const run = ++climbRun;
   $('score').textContent = score;
-  $('feet').textContent = Math.round((Math.min(score, MAX_SCORE) / MAX_SCORE) * 100);
+  $('feet').textContent = Math.round(target * 100);
   if (!r?.points || reduceMotion) {
-    me.style.transition = 'none';
-    me.style.transform = pos;
-    me.getBoundingClientRect(); // commit the jump before transitions come back
-    me.style.transition = '';
+    meT = target;
+    placeMe(meT, false);
     return;
   }
-  const ms = 700 + r.points * 14; // a 100-point gem walks for ~2s
-  me.style.transitionDuration = `${ms}ms`;
-  me.classList.add('walking');
-  me.style.transform = pos;
-  clearTimeout(walkTimer);
-  walkTimer = setTimeout(() => me.classList.remove('walking'), ms);
-  const pop = svgEl('text', { class: `float ${r.tier}`, x: p.x + 9, y: p.y - 16 }, `+${r.points}`);
+  const p = along(target);
+  const pop = svgEl('text', { class: `float ${r.tier}`, x: Math.round(p.x) + 5, y: Math.round(p.y) - 8 }, `+${r.points}`);
   pop.addEventListener('animationend', () => pop.remove());
   $('sky').append(pop);
+
+  const from = meT;
+  const start = performance.now();
+  const dur = 700 + r.points * 14; // a 100-point gem walks for ~2s
+  const step = (now) => {
+    if (run !== climbRun) return;
+    const k = Math.min(1, (now - start) / dur);
+    meT = from + (target - from) * k; // steady walking pace
+    placeMe(meT, k < 1 && Math.floor((now - start) / 140) % 2 === 0);
+    if (k < 1) requestAnimationFrame(step);
+  };
+  requestAnimationFrame(step);
 }
 
 // --- The Fence: a roller lays the new tier's color over the previous coat ---
 
 function paintCoat(tier, prevTier) {
   const run = ++paintRun;
-  const W = 320;
   const color = `var(--${tier ?? 'miss'})`;
   $('old-coat').style.fill = prevTier ? `var(--${prevTier})` : 'var(--fence-base)';
   $('new-coat').style.fill = color;
   $('drips').style.fill = color;
   $('roller').style.fill = tier ? color : 'var(--fence-base)'; // a miss rolls a dry brush
-  $('fence-text').textContent = tier ? TIERS[tier].name.toUpperCase() : '';
+  document.querySelectorAll('.fence-text').forEach((t) => (t.textContent = tier ? TIERS[tier].name.toUpperCase() : ''));
   $('drips').classList.remove('drip');
   const start = performance.now();
   const dur = reduceMotion ? 0 : 1500;
   const step = (now) => {
     if (run !== paintRun) return; // a newer coat took over
     const t = dur ? Math.min(1, (now - start) / dur) : 1;
-    const x = -30 + ((1 - Math.cos(Math.PI * t)) / 2) * (W + 60);
+    const x = Math.round((-12 + ((1 - Math.cos(Math.PI * t)) / 2) * 184) / 2) * 2; // 2-pixel steps
     $('brush').setAttribute('transform', `translate(${x} 0)`);
     $('wet-edge').setAttribute('width', tier ? Math.max(0, x) : 0);
     if (t < 1) requestAnimationFrame(step);
@@ -136,12 +178,18 @@ function paintCoat(tier, prevTier) {
 
 // --- Rounds ---
 
+function renderPips() {
+  $('pips').replaceChildren(...prompts.map((_, i) =>
+    el('li', i < results.length ? `pip ${results[i].tier ?? 'miss'}` : i === results.length ? 'pip current' : 'pip')));
+}
+
 function startRound() {
   const n = results.length;
   $('round').textContent = `Prompt ${n + 1} of ${ROUNDS}`;
   $('prompt').textContent = prompts[n].q;
   $('answer').value = '';
   $('paint').disabled = true;
+  renderPips();
   show('play');
   $('answer').focus();
   deadline = performance.now() + SECONDS * 1000;
@@ -152,7 +200,7 @@ function startRound() {
 function tick() {
   const left = Math.max(0, (deadline - performance.now()) / 1000);
   $('clock').textContent = Math.ceil(left);
-  $('bar').style.transform = `scaleX(${left / SECONDS})`;
+  $('bar').style.width = `${Math.ceil((left / SECONDS) * 25) * 4}%`; // drains one segment at a time
   if (left === 0) submit(); // time's up: whatever is typed counts
 }
 
@@ -172,6 +220,7 @@ function submit() {
   $('reveal-points').textContent = `+${r.points}`;
   $('reveal-blurb').textContent = r.tier ? tier.blurb : r.answer ? "Not on our list. The paint didn't stick." : 'The clock beat you to it.';
   $('next').textContent = results.length === ROUNDS ? 'See your climb' : 'Next prompt';
+  renderPips();
   show('reveal');
   $('next').focus();
   paintCoat(r.tier, prevTier);

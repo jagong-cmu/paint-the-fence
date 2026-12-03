@@ -72,7 +72,7 @@ This project borrows those mechanics. Its theme, art and copy are its own.
 
 Done: daily mode, unlimited, archive by URL, typo-tolerant matching, progress saved per day (a reload can't reroll an answer), share text, a 28-prompt bank (4 days' worth), the Walking to the Sky climb and Fence painting animations (both respect reduced-motion), and a phone layout.
 
-The art is simple stylized SVG drawn in code, with no images or likenesses. The painted lettering uses the Permanent Marker font from Google Fonts.
+The look is retro pixel art. Scenes are drawn on a coarse pixel grid with crisp edges (no image files), sprites have two walking frames, and movement snaps to whole pixels. The page has notched pixel borders, banded skies and scanlines, and uses the Press Start 2P and VT323 fonts from Google Fonts.
 
 Content caveat: the answers and tiers were written from general knowledge. They need review by actual CMU students, especially the dining spots, the residence names and the company list.
 
