@@ -1,10 +1,12 @@
 # Mellion
 
+<p align="center"><img src="brand/logo.png" alt="One in a Mellion: the daily CMU trivia climb" width="480"></p>
+
 A daily CMU & Pittsburgh trivia game. Seven prompts a day, 25 seconds each: name the **rarest** correct answer you can.
 
 - **The whole screen is the game world**: a zoomed-in pixel-art campus about three screens tall. The Cut's lawn, campus buildings and a Cathedral of Learning-style tower are at the bottom; above them the sky deepens to stars. The UI floats over it in Carnegie tartan trim: a height rail zoned in the six tier colors, with a tag that rides up as you climb and a line at the day's best; the score, with a pixel Scotty who reacts to each answer; and 7 paw prints for the rounds.
-- **Walking to the Sky** stands centre stage and shows each answer's rarity. You start at the base of the sculpture's steel pole with its top out of view. When an answer lands, you climb, slowly, with footsteps that rise in pitch, while the camera follows you up to that tier's sign: Freshman is a few steps up, Scotty's Pick is the very top, 100 ft, about four seconds away. The next prompt brings you back down.
-- **The Fence** then grows up over the bottom of the screen, in place of the prompt panel, and gets painted in the tier's color over the previous coat: buckets of paint land on it in irregular splashes, with flecks, runs and drips, until it is covered. The result is written on the coat itself (the tier, your answer and the points) and appears as the paint lands. When the last patch is covered the Fence takes the weight with one short jolt (a longer shake and a fanfare for a Scotty's Pick), and phones that support it vibrate. A miss paints nothing: a few flakes shake loose and a line under the Fence says so. A small model of the Fence on the lawn keeps your latest coat. The painter lives in `paint.js`.
+- **Walking to the Sky** stands centre stage and shows each answer's rarity. You start at the base of the sculpture's steel pole with its top out of view. When an answer lands, you climb, slowly, with footsteps that rise in pitch, while the camera follows you up to that tier's sign: Plaid is a few steps up, One in a Mellion is the very top, 100 ft, about four seconds away. The next prompt brings you back down.
+- **The Fence** then grows up over the bottom of the screen, in place of the prompt panel, and gets painted in the tier's color over the previous coat: buckets of paint land on it in irregular splashes, with flecks, runs and drips, until it is covered. The result is written on the coat itself (the tier, your answer and the points) and appears as the paint lands. When the last patch is covered the Fence takes the weight with one short jolt (a longer shake and a fanfare for a One in a Mellion), and phones that support it vibrate. A miss paints nothing: a few flakes shake loose and a line under the Fence says so. A small model of the Fence on the lawn keeps your latest coat. The painter lives in `paint.js`.
 - **The typing stays out of the way**: the prompt and answer box are a small tartan-framed panel docked at the bottom, and Scotty walks its top edge as the clock. The score updates the instant you submit, and the panel steps aside for the climb and the paint, which always play in full: the Next button unlocks only when they finish. Sound effects are synthesized in the browser (no audio files) and the SFX toggle remembers your choice. With reduced motion on there's no climb animation, and the paint is one short pass without splashes.
 
 Fan-made. Not affiliated with Carnegie Mellon University.
@@ -23,26 +25,39 @@ npm run test:all  # both
 
 URL options: `?unlimited` gives a random set with no daily limit. `?day=N` replays daily fence N (archive).
 
+## The end screen and the score distribution
+
+When the seventh prompt is done the panel grows into the end screen: the pole enlarged, with a numbered chip for each round at the tier it reached; the final score and band; and a histogram of how everyone who finished today scored (50 points per bar), with your bar marked and a line saying what share of the other players you beat.
+
+The histogram needs somewhere to keep counts, which a static site does not have:
+
+- `scores.js` holds the shared rules (bucketing, validation, standing). The game, the server and the tests all import it.
+- `api/scores.js` is a Vercel function: `GET /api/scores?day=N` reads a day, `POST /api/scores {day, score}` adds one finished game. It stores one Redis hash of bucket counts per day in Upstash, over REST, and needs `KV_REST_API_URL` and `KV_REST_API_TOKEN` (or the `UPSTASH_REDIS_REST_*` pair) in the project's environment. Without them it answers 503 and the game says other players' scores aren't available.
+- `npm start` serves the same API from memory, so locally the graph only ever contains games played against that server and empties when it stops.
+
+Only bucket counts are stored: no names, no answers, no identifiers. Each browser submits once per day (a flag in localStorage), which keeps honest players from double counting but is not cheat-proof. Unlimited mode is not counted.
+
 ## How scoring works
 
 Each prompt has a hidden list of accepted answers, sorted into tiers:
 
 | Tier | Points | Meaning |
 |---|---|---|
-| Freshman | 10 | The answer everyone blurts out |
-| Try-Hard | 15 | The "obscure" pick everyone reaches for, a trap |
-| Upperclassman | 30 | Solid |
-| Grad Student | 60 | Genuinely uncommon |
-| Tenured | 80 | Deep cut |
-| Scotty's Pick | 100 | The one hidden gem per prompt |
-| Off the Fence | 0 | The timer ran out (an answer that isn't on the list is bounced back, and you can try again until the clock hits 0) |
+| Plaid | 10 | The answer everyone blurts out |
+| Kilted | 15 | The "obscure" pick everyone reaches for, a trap |
+| Piping | 30 | Solid |
+| Fence-worthy | 60 | Genuinely uncommon |
+| Deep In The Cut | 80 | Deep cut |
+| One in a Mellion | 100 | The one hidden gem per prompt |
+| Miss | 0 | The timer ran out (an answer that isn't on the list is bounced back, and you can try again until the clock hits 0) |
 
-The maximum is 700 per day. Final bands: 0–150 Freshman, 151–250 Upperclassman, 251–350 Grad Student, 351–449 Tenured, 450+ Scotty's Pick.
+The maximum is 700 per day. Final bands: 0–150 Plaid, 151–250 Piping, 251–350 Fence-worthy, 351–449 Deep In The Cut, 450+ One in a Mellion.
 
 Matching is generous:
 - case, punctuation, accents and a leading "the" are ignored;
 - every answer has aliases (`Gates|GHC|Gates Hillman`);
 - small typos are forgiven: 1 edit for 5+ characters, 2 edits for 9+;
+- an unfinished answer counts when at least 75% of it is typed and at most 3 letters (or 20% of it) are missing: "skateboard" scores Skateboarding, "Hunt Librar" scores Hunt Library, but "Carnegie Mellon University" is not the Carnegie Mellon University Math Club. A finished answer with a typo beats one the input merely starts;
 - typos are never forgiven on anything containing digits, since 15-112 and 15-122 are different courses;
 - a typo equally close to two different answers ("romer": Romero or Bomer?) is a miss, not a coin flip.
 
@@ -84,6 +99,14 @@ The look is retro pixel art. Scenes are drawn on a coarse pixel grid with crisp 
 
 Content caveat: the answers and tiers were written from general knowledge. They need review by actual CMU students, especially the dining spots, the residence names and the company list.
 
+## Brand
+
+The logo is the Arcade wordmark: ONE IN A in gold over MELLION in Press Start 2P, Carnegie Red (`#c41230`) with a two-step extruded shadow (`#6b0a1b`, then `#050508`), underlined with a strip of Carnegie tartan, on the panel color `#15151f`.
+
+- `brand/icon.svg` is the favicon: the wordmark's pixel M over a red base bar, drawn on a 16px grid.
+- `brand/og.png` (share card), `brand/logo.png` (this README) and `brand/apple-touch-icon.png` are rendered from the wordmark by `node scripts/render-brand.js`, because an image can't load the web font. Re-run it after changing the lockup.
+- In the game the wordmark is the `.logo` heading in `style.css`. Phones drop the ONE IN A line.
+
 ## Roadmap
 
 1. **Content**: grow the bank to 100+ prompts. Get students to review the tiers.
@@ -92,4 +115,4 @@ Content caveat: the answers and tiers were written from general knowledge. They 
 4. **Stats and streaks**: localStorage first, accounts later.
 5. **Party mode**: real-time multiplayer. Needs a WebSocket server (e.g. PartyKit, Cloudflare Durable Objects or Supabase Realtime).
 6. **Themed packs**: e.g. SCS-only, Drama, Buggy history.
-7. **Deploy**: GitHub Pages works as-is, since the repo root is the site.
+7. **Deploy**: deploy on Vercel so `api/scores.js` runs, and attach an Upstash Redis store. GitHub Pages still serves the game, but without the score distribution.

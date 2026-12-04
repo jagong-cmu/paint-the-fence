@@ -101,7 +101,7 @@ Add the prompt to `prompts.js` in the existing format:
 
 Alias rules, which follow from how `judge` in `logic.js` matches:
 
-- Matching already ignores case, punctuation, accents and a leading "the", and forgives small typos on answers without digits. Do not add aliases that differ only in those ways.
+- Matching already ignores case, punctuation, accents and a leading "the", and forgives small typos and unfinished endings (a dropped "-ing") on answers without digits. Do not add aliases that differ only in those ways.
 - Do add: abbreviations (`GHC`), short forms (`Gates`), former names, and the common wrong-but-obvious forms students use.
 - Typos are never forgiven on anything containing a digit, so course numbers need every form spelled out (`15-112|112`).
 - An alias must not be so short or generic that it would match a different answer in the same prompt.

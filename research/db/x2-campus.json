@@ -1,0 +1,4949 @@
+{
+  "category": "x2-campus",
+  "researchedAt": "2026-12-04",
+  "prompts": [
+    {
+      "id": "x2-campus-building",
+      "q": "Name a building on CMU's campus",
+      "status": "shipped",
+      "existingPrompt": "Name a building on CMU's campus",
+      "inclusionRule": "A building CMU owns or operates on its Pittsburgh campus or a CMU site in the city (main campus, the Craig Street corridor, Hazelwood Green, PTC), current or under construction, as named on the official campus map, master building list or CDFD pages; residence halls count as buildings.",
+      "edgeCases": [
+        "Residence halls are buildings, so the big ones are added here at grad; a reviewer who wants dorms kept to their own prompt should cut them together.",
+        "Buildings under construction count when they physically stand on campus (RKM Hall of Sciences).",
+        "Hillman Center / Gates Center are halves of the existing Gates Hillman Center: alias suggestions, not new answers.",
+        "WQED Building appears on the campus map but is WQED's, not CMU's: rejected."
+      ],
+      "gem": null,
+      "answers": [
+        {
+          "canonical": "Highmark Center for Health, Wellness and Athletics",
+          "aliases": [
+            "Highmark Center",
+            "Highmark",
+            "HMC"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Opened fall 2024; gym, Shake Smart and study tables; on the campus tour.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/visit/campus-tours/self-guided-campus-tour",
+              "type": "official",
+              "date": "2026",
+              "note": "Self-guided campus tour key stops"
+            },
+            {
+              "url": "https://www.cmu.edu/admission/stories/archives/2025/november/the-best-study-spots-on-campus",
+              "type": "studentPress",
+              "date": "2025-11",
+              "note": "Admissions student blog: Highmark Center, residential lounges, department lounges, Tartan Collaborative Commons"
+            },
+            {
+              "url": "https://www.cmu.edu/es/docs/classrooms.pdf",
+              "type": "official",
+              "date": "2026-01",
+              "note": "S26 University Teaching Spaces list (room codes and capacities)"
+            },
+            {
+              "url": "https://apps.studentaffairs.cmu.edu/dining/conceptinfo/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "CMU Dining current location list"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "ANSYS Hall",
+          "aliases": [
+            "Ansys",
+            "ANS"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 4,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Home of TechSpark makerspace; tour stop but not top of mind.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/visit/campus-tours/self-guided-campus-tour",
+              "type": "official",
+              "date": "2026",
+              "note": "Self-guided campus tour key stops"
+            },
+            {
+              "url": "https://www.lti.cmu.edu/contact/files/campus-map_october-2021.pdf",
+              "type": "official",
+              "date": "2021-10",
+              "note": "Official campus map legend (academic, residential, points of interest)"
+            },
+            {
+              "url": "https://www.cmu.edu/hub/legend.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Schedule of Classes legend: academic building codes"
+            },
+            {
+              "url": "https://www.cmu.edu/es/docs/classrooms.pdf",
+              "type": "official",
+              "date": "2026-01",
+              "note": "S26 University Teaching Spaces list (room codes and capacities)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Hall of the Arts",
+          "aliases": [
+            "HOA",
+            "Hall of Arts"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Music/art classrooms incl. HOA 160; known to CFA students.",
+          "evidence": [
+            {
+              "url": "https://www.lti.cmu.edu/contact/files/campus-map_october-2021.pdf",
+              "type": "official",
+              "date": "2021-10",
+              "note": "Official campus map legend (academic, residential, points of interest)"
+            },
+            {
+              "url": "https://www.cmu.edu/hub/legend.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Schedule of Classes legend: academic building codes"
+            },
+            {
+              "url": "https://www.cmu.edu/es/docs/classrooms.pdf",
+              "type": "official",
+              "date": "2026-01",
+              "note": "S26 University Teaching Spaces list (room codes and capacities)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Richard King Mellon Hall of Sciences",
+          "aliases": [
+            "RKM Hall of Sciences",
+            "RK Mellon Hall",
+            "RKM Hall",
+            "RKM",
+            "Richard King Mellon Hall"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Huge construction site on Forbes since 2024; opens 2027.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cdfd/buildings/rkm/index.html",
+              "type": "official",
+              "date": "2026",
+              "note": "RKM Hall of Sciences, 4644 Forbes Ave., 278,000 sq ft, completion 2027 (est.)"
+            },
+            {
+              "url": "https://www.cmu.edu/cdfd/buildings/index.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Campus Design and Facility Development: current projects and recent public art"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Robotics Innovation Center",
+          "aliases": [
+            "RIC",
+            "CMU Robotics Innovation Center",
+            "Hazelwood Green robotics building"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 1,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Opened Feb 2026 at Hazelwood Green, off the main campus.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/ric/updates/opening.html",
+              "type": "official",
+              "date": "2026-02",
+              "note": "Robotics Innovation Center opened Feb 27, 2026 at Hazelwood Green"
+            },
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2026/february/cmus-robotics-innovation-center-fuels-pittsburghs-new-economic-renaissance",
+              "type": "official",
+              "date": "2026-02",
+              "note": "CMU News on the RIC opening"
+            },
+            {
+              "url": "https://www.post-gazette.com/business/tech-news/2026/03/01/carnegie-mellon-university-robotics-center-hazelwood/stories/202603010098",
+              "type": "news",
+              "date": "2026-03",
+              "note": "Post-Gazette on the RIC (search result)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Morewood Gardens",
+          "aliases": [
+            "Morewood"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Largest first-year hall; obvious once you think of dorms as buildings.",
+          "evidence": [
+            {
+              "url": "https://www.lti.cmu.edu/contact/files/campus-map_october-2021.pdf",
+              "type": "official",
+              "date": "2021-10",
+              "note": "Official campus map legend (academic, residential, points of interest)"
+            },
+            {
+              "url": "https://www.cmu.edu/housing/our-communities/residences/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Housing Services residence list (halls and apartments)"
+            },
+            {
+              "url": "https://www.cmu.edu/assets/pdfs/cmu-master-building-list-09-2019.pdf",
+              "type": "official",
+              "date": "2019-09",
+              "note": "Master building list with map codes"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Donner House",
+          "aliases": [
+            "Donner",
+            "Donner Hall",
+            "Big Blue"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Iconic first-year hall (\"Big Blue\").",
+          "evidence": [
+            {
+              "url": "https://www.lti.cmu.edu/contact/files/campus-map_october-2021.pdf",
+              "type": "official",
+              "date": "2021-10",
+              "note": "Official campus map legend (academic, residential, points of interest)"
+            },
+            {
+              "url": "https://www.cmu.edu/housing/our-communities/residences/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Housing Services residence list (halls and apartments)"
+            },
+            {
+              "url": "https://www.cmu.edu/housing/our-communities/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Housing communities index (Donner \"Big Blue\", FSL Quad, Commons, Specialized Communities)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Mudge House",
+          "aliases": [
+            "Mudge"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "First-year hall on Fifth Ave.",
+          "evidence": [
+            {
+              "url": "https://www.lti.cmu.edu/contact/files/campus-map_october-2021.pdf",
+              "type": "official",
+              "date": "2021-10",
+              "note": "Official campus map legend (academic, residential, points of interest)"
+            },
+            {
+              "url": "https://www.cmu.edu/housing/our-communities/residences/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Housing Services residence list (halls and apartments)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Resnik House",
+          "aliases": [
+            "Resnik"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Hall plus dining (Tartans Pavilion).",
+          "evidence": [
+            {
+              "url": "https://www.lti.cmu.edu/contact/files/campus-map_october-2021.pdf",
+              "type": "official",
+              "date": "2021-10",
+              "note": "Official campus map legend (academic, residential, points of interest)"
+            },
+            {
+              "url": "https://www.cmu.edu/housing/our-communities/residences/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Housing Services residence list (halls and apartments)"
+            },
+            {
+              "url": "https://apps.studentaffairs.cmu.edu/dining/conceptinfo/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "CMU Dining current location list"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "West Wing",
+          "aliases": [
+            "WWG",
+            "West Wing Hall"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "First-year hall next to the CUC; has a classroom code.",
+          "evidence": [
+            {
+              "url": "https://www.lti.cmu.edu/contact/files/campus-map_october-2021.pdf",
+              "type": "official",
+              "date": "2021-10",
+              "note": "Official campus map legend (academic, residential, points of interest)"
+            },
+            {
+              "url": "https://www.cmu.edu/housing/our-communities/residences/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Housing Services residence list (halls and apartments)"
+            },
+            {
+              "url": "https://www.cmu.edu/hub/legend.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Schedule of Classes legend: academic building codes"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Stever House",
+          "aliases": [
+            "Stever"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "First-year hall; first LEED residence hall.",
+          "evidence": [
+            {
+              "url": "https://www.lti.cmu.edu/contact/files/campus-map_october-2021.pdf",
+              "type": "official",
+              "date": "2021-10",
+              "note": "Official campus map legend (academic, residential, points of interest)"
+            },
+            {
+              "url": "https://www.cmu.edu/housing/our-communities/residences/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Housing Services residence list (halls and apartments)"
+            },
+            {
+              "url": "https://www.cmu.edu/environment/campus-green-design/sustainability-walking-tour-cmu_map-info2025.pdf",
+              "type": "official",
+              "date": "2025",
+              "note": "Sustainability Walking Tour map 2025"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Fifth and Clyde",
+          "aliases": [
+            "Fifth & Clyde",
+            "Fifth and Clyde House",
+            "Fifth & Clyde Residence Hall",
+            "FCL"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Newer upper-class hall on Fifth.",
+          "evidence": [
+            {
+              "url": "https://www.lti.cmu.edu/contact/files/campus-map_october-2021.pdf",
+              "type": "official",
+              "date": "2021-10",
+              "note": "Official campus map legend (academic, residential, points of interest)"
+            },
+            {
+              "url": "https://www.cmu.edu/housing/our-communities/residences/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Housing Services residence list (halls and apartments)"
+            },
+            {
+              "url": "https://www.cmu.edu/es/docs/classrooms.pdf",
+              "type": "official",
+              "date": "2026-01",
+              "note": "S26 University Teaching Spaces list (room codes and capacities)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Forbes Beeler Apartments",
+          "aliases": [
+            "Forbes Beeler",
+            "Forbes and Beeler",
+            "Forbes Beeler Hall"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Opened 2023; Scotty's Market inside.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/housing/our-communities/residences/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Housing Services residence list (halls and apartments)"
+            },
+            {
+              "url": "https://apps.studentaffairs.cmu.edu/dining/conceptinfo/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "CMU Dining current location list"
+            },
+            {
+              "url": "https://www.cmu.edu/environment/campus-green-design/green-roofs/other-green-roofs.html",
+              "type": "official",
+              "date": "2025",
+              "note": "Other green roofs: ANSYS Hall patio, Baker Hall, Forbes Beeler, Scott Hall, Warner Plaza"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Residence on Fifth",
+          "aliases": [
+            "ROF",
+            "4700 Fifth Ave"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Housing Services office building; mostly known as a dorm.",
+          "evidence": [
+            {
+              "url": "https://www.lti.cmu.edu/contact/files/campus-map_october-2021.pdf",
+              "type": "official",
+              "date": "2021-10",
+              "note": "Official campus map legend (academic, residential, points of interest)"
+            },
+            {
+              "url": "https://www.cmu.edu/assets/pdfs/cmu-master-building-list-09-2019.pdf",
+              "type": "official",
+              "date": "2019-09",
+              "note": "Master building list with map codes"
+            },
+            {
+              "url": "https://www.cmu.edu/housing/our-communities/residences/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Housing Services residence list (halls and apartments)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Morewood E-Tower",
+          "aliases": [
+            "E-Tower"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Separate building attached to Morewood.",
+          "evidence": [
+            {
+              "url": "https://www.lti.cmu.edu/contact/files/campus-map_october-2021.pdf",
+              "type": "official",
+              "date": "2021-10",
+              "note": "Official campus map legend (academic, residential, points of interest)"
+            },
+            {
+              "url": "https://www.cmu.edu/assets/pdfs/cmu-master-building-list-09-2019.pdf",
+              "type": "official",
+              "date": "2019-09",
+              "note": "Master building list with map codes"
+            },
+            {
+              "url": "https://www.cmu.edu/housing/our-communities/residences/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Housing Services residence list (halls and apartments)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Alumni House",
+          "aliases": [
+            "AH"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Small admin house on Forbes.",
+          "evidence": [
+            {
+              "url": "https://www.lti.cmu.edu/contact/files/campus-map_october-2021.pdf",
+              "type": "official",
+              "date": "2021-10",
+              "note": "Official campus map legend (academic, residential, points of interest)"
+            },
+            {
+              "url": "https://www.cmu.edu/assets/pdfs/cmu-master-building-list-09-2019.pdf",
+              "type": "official",
+              "date": "2019-09",
+              "note": "Master building list with map codes"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Bramer House",
+          "aliases": [
+            "BR"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Admin house; on the map only.",
+          "evidence": [
+            {
+              "url": "https://www.lti.cmu.edu/contact/files/campus-map_october-2021.pdf",
+              "type": "official",
+              "date": "2021-10",
+              "note": "Official campus map legend (academic, residential, points of interest)"
+            },
+            {
+              "url": "https://www.cmu.edu/assets/pdfs/cmu-master-building-list-09-2019.pdf",
+              "type": "official",
+              "date": "2019-09",
+              "note": "Master building list with map codes"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Facilities Management Services Building",
+          "aliases": [
+            "FMS Building",
+            "FMS",
+            "Facilities Management Services",
+            "FM"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Service building by Gates; known for its patio.",
+          "evidence": [
+            {
+              "url": "https://www.lti.cmu.edu/contact/files/campus-map_october-2021.pdf",
+              "type": "official",
+              "date": "2021-10",
+              "note": "Official campus map legend (academic, residential, points of interest)"
+            },
+            {
+              "url": "https://www.cmu.edu/assets/pdfs/cmu-master-building-list-09-2019.pdf",
+              "type": "official",
+              "date": "2019-09",
+              "note": "Master building list with map codes"
+            },
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2020/september/places-to-pause.html",
+              "type": "official",
+              "date": "2020-09",
+              "note": "Piper: tents on Baker lawn, Merson Courtyard, FMS building patio, Tepper Quad"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Whitfield Hall",
+          "aliases": [
+            "Whitfield",
+            "WF"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Off-Craig admin building.",
+          "evidence": [
+            {
+              "url": "https://www.lti.cmu.edu/contact/files/campus-map_october-2021.pdf",
+              "type": "official",
+              "date": "2021-10",
+              "note": "Official campus map legend (academic, residential, points of interest)"
+            },
+            {
+              "url": "https://www.cmu.edu/assets/pdfs/cmu-master-building-list-09-2019.pdf",
+              "type": "official",
+              "date": "2019-09",
+              "note": "Master building list with map codes"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Rand Building",
+          "aliases": [
+            "Rand",
+            "RA"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Fifth Ave office building.",
+          "evidence": [
+            {
+              "url": "https://www.lti.cmu.edu/contact/files/campus-map_october-2021.pdf",
+              "type": "official",
+              "date": "2021-10",
+              "note": "Official campus map legend (academic, residential, points of interest)"
+            },
+            {
+              "url": "https://www.cmu.edu/assets/pdfs/cmu-master-building-list-09-2019.pdf",
+              "type": "official",
+              "date": "2019-09",
+              "note": "Master building list with map codes"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "National Robotics Engineering Center",
+          "aliases": [
+            "NREC",
+            "NR"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "RI building in Lawrenceville.",
+          "evidence": [
+            {
+              "url": "https://www.lti.cmu.edu/contact/files/campus-map_october-2021.pdf",
+              "type": "official",
+              "date": "2021-10",
+              "note": "Official campus map legend (academic, residential, points of interest)"
+            },
+            {
+              "url": "https://www.cmu.edu/assets/pdfs/cmu-master-building-list-09-2019.pdf",
+              "type": "official",
+              "date": "2019-09",
+              "note": "Master building list with map codes"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Pittsburgh Technology Center",
+          "aliases": [
+            "PTC",
+            "Pittsburgh Tech Center"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 4,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Second Ave site; ETC and some classes.",
+          "evidence": [
+            {
+              "url": "https://www.lti.cmu.edu/contact/files/campus-map_october-2021.pdf",
+              "type": "official",
+              "date": "2021-10",
+              "note": "Official campus map legend (academic, residential, points of interest)"
+            },
+            {
+              "url": "https://www.cmu.edu/assets/pdfs/cmu-master-building-list-09-2019.pdf",
+              "type": "official",
+              "date": "2019-09",
+              "note": "Master building list with map codes"
+            },
+            {
+              "url": "https://www.cmu.edu/hub/legend.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Schedule of Classes legend: academic building codes"
+            },
+            {
+              "url": "https://www.cmu.edu/es/docs/classrooms.pdf",
+              "type": "official",
+              "date": "2026-01",
+              "note": "S26 University Teaching Spaces list (room codes and capacities)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "300 South Craig",
+          "aliases": [
+            "300 S. Craig",
+            "3SC"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Police and SCS rooms; known by address.",
+          "evidence": [
+            {
+              "url": "https://www.lti.cmu.edu/contact/files/campus-map_october-2021.pdf",
+              "type": "official",
+              "date": "2021-10",
+              "note": "Official campus map legend (academic, residential, points of interest)"
+            },
+            {
+              "url": "https://www.cmu.edu/assets/pdfs/cmu-master-building-list-09-2019.pdf",
+              "type": "official",
+              "date": "2019-09",
+              "note": "Master building list with map codes"
+            },
+            {
+              "url": "https://www.cmu.edu/hub/legend.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Schedule of Classes legend: academic building codes"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Integrated Innovation Institute building",
+          "aliases": [
+            "4612 Forbes",
+            "4612 Forbes Avenue",
+            "Integrated Innovation Institute",
+            "III"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 4,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Known by address; classroom moved for RKM Hall.",
+          "evidence": [
+            {
+              "url": "https://www.lti.cmu.edu/contact/files/campus-map_october-2021.pdf",
+              "type": "official",
+              "date": "2021-10",
+              "note": "Official campus map legend (academic, residential, points of interest)"
+            },
+            {
+              "url": "https://www.cmu.edu/assets/pdfs/cmu-master-building-list-09-2019.pdf",
+              "type": "official",
+              "date": "2019-09",
+              "note": "Master building list with map codes"
+            },
+            {
+              "url": "https://www.cmu.edu/hub/legend.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Schedule of Classes legend: academic building codes"
+            },
+            {
+              "url": "https://www.cmu.edu/es/docs/classrooms.pdf",
+              "type": "official",
+              "date": "2026-01",
+              "note": "S26 University Teaching Spaces list (room codes and capacities)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "WQED Building",
+          "reason": "On the campus map but owned by WQED, not CMU."
+        },
+        {
+          "candidate": "Coulter Welcome Center, Swartz Center, Rohr Commons",
+          "reason": "Spaces inside the Tepper Building, not separate buildings."
+        },
+        {
+          "candidate": "Hamerschlag House",
+          "reason": "Valid dorm but too close to Hamerschlag Hall (alias collision risk); kept to the residence-hall prompt."
+        },
+        {
+          "candidate": "Bakery Square, 6555 Penn, 477 Melwood",
+          "reason": "Leased/office sites off campus; little student recognition."
+        },
+        {
+          "candidate": "Hillman Center, Gates Center for Computer Science, Elliot Dunlap Smith Hall",
+          "reason": "Alias suggestions for existing Gates Hillman Center and Smith Hall, not new answers."
+        }
+      ],
+      "retierSuggestions": []
+    },
+    {
+      "id": "x2-campus-residence",
+      "q": "Name a CMU residence hall or apartment",
+      "status": "shipped",
+      "existingPrompt": "Name a CMU residence hall or apartment",
+      "inclusionRule": "University-owned undergraduate housing (hall, house, apartment building or house community) listed by Housing Services or on the official campus map, current or within the last ten years.",
+      "edgeCases": [
+        "Maggie Mo First-Year Houses are listed separately from Margaret Morrison Apartments on the residences page, so they are a separate answer.",
+        "FSL Quad (Greek Quad) is housing run with Fraternity & Sorority Life; counted.",
+        "Shirley Apartments appears on the 2021 map but not on the 2026 list: historical, within ten years."
+      ],
+      "gem": null,
+      "answers": [
+        {
+          "canonical": "West Wing",
+          "aliases": [
+            "WWG",
+            "West Wing Hall"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 4,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "First-year hall beside the CUC; surprising it was missing.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/housing/our-communities/residences/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Housing Services residence list (halls and apartments)"
+            },
+            {
+              "url": "https://www.lti.cmu.edu/contact/files/campus-map_october-2021.pdf",
+              "type": "official",
+              "date": "2021-10",
+              "note": "Official campus map legend (academic, residential, points of interest)"
+            },
+            {
+              "url": "https://www.cmu.edu/housing/our-communities/residences/room-types.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Room types: semi-suite, traditional, suite, apartment, studio, double-as-triple"
+            },
+            {
+              "url": "https://www.cmu.edu/housing/resident-services/amenities.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Amenities: SMC (Student Mail Code) box, myMicrofridge, GradGuard, facility coordinator"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Forbes Beeler Apartments",
+          "aliases": [
+            "Forbes Beeler",
+            "Forbes and Beeler",
+            "Forbes Beeler Hall"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 4,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Large 2023 upper-class building with Scotty's Market; Fence core-sample sculpture outside.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/housing/our-communities/residences/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Housing Services residence list (halls and apartments)"
+            },
+            {
+              "url": "https://apps.studentaffairs.cmu.edu/dining/conceptinfo/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "CMU Dining current location list"
+            },
+            {
+              "url": "https://www.cmu.edu/environment/campus-green-design/green-roofs/other-green-roofs.html",
+              "type": "official",
+              "date": "2025",
+              "note": "Other green roofs: ANSYS Hall patio, Baker Hall, Forbes Beeler, Scott Hall, Warner Plaza"
+            },
+            {
+              "url": "https://www.cmu.edu/cdfd/buildings/index.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Campus Design and Facility Development: current projects and recent public art"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Clyde House",
+          "aliases": [
+            "Clyde"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Upper-class apartments on Clyde St.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/housing/our-communities/residences/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Housing Services residence list (halls and apartments)"
+            },
+            {
+              "url": "https://www.lti.cmu.edu/contact/files/campus-map_october-2021.pdf",
+              "type": "official",
+              "date": "2021-10",
+              "note": "Official campus map legend (academic, residential, points of interest)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Fifth Neville Apartments",
+          "aliases": [
+            "Fifth Neville"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 4,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Fifth Ave apartments; Two Oranges sculpture now there.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/housing/our-communities/residences/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Housing Services residence list (halls and apartments)"
+            },
+            {
+              "url": "https://www.lti.cmu.edu/contact/files/campus-map_october-2021.pdf",
+              "type": "official",
+              "date": "2021-10",
+              "note": "Official campus map legend (academic, residential, points of interest)"
+            },
+            {
+              "url": "https://www.cmu.edu/housing/resident-services/amenities.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Amenities: SMC (Student Mail Code) box, myMicrofridge, GradGuard, facility coordinator"
+            },
+            {
+              "url": "https://www.cmu.edu/public-art",
+              "type": "official",
+              "date": "2026",
+              "note": "Public Art & Art Properties: Walk Through Time list"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "FSL Quad",
+          "aliases": [
+            "Greek Quad",
+            "The Quad",
+            "Fraternity Quad",
+            "Fraternity and Sorority Quad"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Housing for FSL chapters on Forbes/Morewood.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/housing/our-communities/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Housing communities index (Donner \"Big Blue\", FSL Quad, Commons, Specialized Communities)"
+            },
+            {
+              "url": "https://www.lti.cmu.edu/contact/files/campus-map_october-2021.pdf",
+              "type": "official",
+              "date": "2021-10",
+              "note": "Official campus map legend (academic, residential, points of interest)"
+            },
+            {
+              "url": "https://www.cmu.edu/housing/our-communities/residences/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Housing Services residence list (halls and apartments)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Maggie Mo First-Year Houses",
+          "aliases": [
+            "Maggie Mo",
+            "Maggie Mo FY Houses",
+            "Margaret Morrison First-Year Houses",
+            "Maggie Mo Houses"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Small first-year house community (HSP cohort).",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/housing/our-communities/residences/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Housing Services residence list (halls and apartments)"
+            },
+            {
+              "url": "https://www.cmu.edu/housing/our-communities/specialized-communities/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Specialized Communities: Queer Community (Welch), Stever 5 Any Gender, HSP cohort; roommate profile"
+            },
+            {
+              "url": "https://www.cmu.edu/housing/our-communities/residences/room-types.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Room types: semi-suite, traditional, suite, apartment, studio, double-as-triple"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "The Highlands",
+          "aliases": [
+            "Highlands Apartments"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Small apartment building north of Fifth.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/housing/our-communities/residences/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Housing Services residence list (halls and apartments)"
+            },
+            {
+              "url": "https://www.lti.cmu.edu/contact/files/campus-map_october-2021.pdf",
+              "type": "official",
+              "date": "2021-10",
+              "note": "Official campus map legend (academic, residential, points of interest)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Spirit House",
+          "aliases": [
+            "Spirit"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "House on Margaret Morrison St.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/housing/our-communities/residences/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Housing Services residence list (halls and apartments)"
+            },
+            {
+              "url": "https://www.lti.cmu.edu/contact/files/campus-map_october-2021.pdf",
+              "type": "official",
+              "date": "2021-10",
+              "note": "Official campus map legend (academic, residential, points of interest)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Shirley Apartments",
+          "aliases": [
+            "Shirley"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "On the 2021 map, not on the 2026 list; deep cut.",
+          "evidence": [
+            {
+              "url": "https://www.lti.cmu.edu/contact/files/campus-map_october-2021.pdf",
+              "type": "official",
+              "date": "2021-10",
+              "note": "Official campus map legend (academic, residential, points of interest)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "Doherty Apartments, Oakland Apartments",
+          "reason": "Recalled leads; no source found this run."
+        },
+        {
+          "candidate": "Big Blue",
+          "reason": "Official nickname for Donner (housing index page): add as an alias of the live Donner Hall answer, not a new answer."
+        },
+        {
+          "candidate": "Boss House",
+          "reason": "Current official name of live \"Boss Hall\"; add as alias."
+        }
+      ],
+      "retierSuggestions": [
+        {
+          "answer": "Webster Hall",
+          "from": "grad",
+          "to": "tenured",
+          "why": "Not on the 2021 campus map or the 2026 residences list; no longer CMU housing, so few current students would name it.",
+          "evidence": "https://www.cmu.edu/housing/our-communities/residences/index.html"
+        }
+      ]
+    },
+    {
+      "id": "x2-campus-study",
+      "q": "Name a place to study at CMU",
+      "status": "shipped",
+      "existingPrompt": "Name a place to study at CMU",
+      "inclusionRule": "A named building, room, lounge or space on or next to CMU's Pittsburgh campus that CMU pages or student writing describe as a place students study.",
+      "edgeCases": [
+        "Generic residence lounges are already covered by \"Dorm room|Dorm lounge\".",
+        "Pitt's Hillman Library fits because the live list already accepts Carnegie Library and the Cathedral of Learning."
+      ],
+      "gem": null,
+      "answers": [
+        {
+          "canonical": "Highmark Center",
+          "aliases": [
+            "Highmark",
+            "Highmark Center for Health, Wellness and Athletics",
+            "HMC"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Admissions blog #1 study spot; tables on every floor.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/admission/stories/archives/2025/november/the-best-study-spots-on-campus",
+              "type": "studentPress",
+              "date": "2025-11",
+              "note": "Admissions student blog: Highmark Center, residential lounges, department lounges, Tartan Collaborative Commons"
+            },
+            {
+              "url": "https://www.cmu.edu/visit/campus-tours/self-guided-campus-tour",
+              "type": "official",
+              "date": "2026",
+              "note": "Self-guided campus tour key stops"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Tartan Collaborative Commons",
+          "aliases": [
+            "TCC",
+            "Tartan Commons",
+            "CUC third floor commons"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Undergrad study commons on CUC 3rd floor (live \"3rd floor uc\" is close; reviewer may merge).",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/admission/stories/archives/2025/november/the-best-study-spots-on-campus",
+              "type": "studentPress",
+              "date": "2025-11",
+              "note": "Admissions student blog: Highmark Center, residential lounges, department lounges, Tartan Collaborative Commons"
+            },
+            {
+              "url": "https://www.cmu.edu/cohon-university-center/center-facilities/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Cohon Center meeting rooms, event spaces and common areas"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Department lounge",
+          "aliases": [
+            "Department lounges",
+            "Major lounge",
+            "EPP lounge",
+            "CEE lounge",
+            "Biology lounge",
+            "Biology undergraduate lounge"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 2,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Card-access department lounges; two student blogs.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/admission/stories/archives/2025/november/the-best-study-spots-on-campus",
+              "type": "studentPress",
+              "date": "2025-11",
+              "note": "Admissions student blog: Highmark Center, residential lounges, department lounges, Tartan Collaborative Commons"
+            },
+            {
+              "url": "https://www.cmu.edu/admission/stories/archives/2026/september/the-best-hangout-spots-on-campus",
+              "type": "studentPress",
+              "date": "2026-09",
+              "note": "Admissions student blog: floor lounges, La Prima in Gates (work there), Mellon Institute Library"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "La Prima",
+          "aliases": [
+            "La Prima Espresso",
+            "La Prima in Gates",
+            "Rohr Cafe study"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Students work for hours in the Gates La Prima.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/admission/stories/archives/2026/september/the-best-hangout-spots-on-campus",
+              "type": "studentPress",
+              "date": "2026-09",
+              "note": "Admissions student blog: floor lounges, La Prima in Gates (work there), Mellon Institute Library"
+            },
+            {
+              "url": "https://apps.studentaffairs.cmu.edu/dining/conceptinfo/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "CMU Dining current location list"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Neighborhood Commons",
+          "aliases": [
+            "Fifth Avenue Commons",
+            "Margaret Morrison Commons",
+            "Margaret Morrison Street Commons",
+            "Commons study rooms"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Residential commons with study rooms.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/housing/our-communities/commons/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Neighborhood Commons: Fifth Avenue Commons, Margaret Morrison Street Commons (hearth, study rooms)"
+            },
+            {
+              "url": "https://www.cmu.edu/housing/our-communities/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Housing communities index (Donner \"Big Blue\", FSL Quad, Commons, Specialized Communities)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Graduate Student Lounge",
+          "aliases": [
+            "Grad lounge",
+            "Grad student lounge"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "CUC lounge described as a study space for grad students.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cohon-university-center/center-facilities/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Cohon Center meeting rooms, event spaces and common areas"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Hillman Library",
+          "aliases": [
+            "Hillman",
+            "Pitt library"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Pitt library at Forbes & Bigelow on the CMU success-center list.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/student-success/other-resources/need-advice/identify-problem/environment.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Student Academic Success Center list of favourite study spaces"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Cyert Hall",
+          "aliases": [
+            "Cyert",
+            "Cyert lobby"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Cyert Hall lobby on the official study list.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/student-success/other-resources/need-advice/identify-problem/environment.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Student Academic Success Center list of favourite study spaces"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Hamerschlag Hall",
+          "aliases": [
+            "Hamerschlag",
+            "Hammerschlag",
+            "Hamerschlag study room"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Study room in Hamerschlag on the official list.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/student-success/other-resources/need-advice/identify-problem/environment.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Student Academic Success Center list of favourite study spaces"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Modern Language Resource Center",
+          "aliases": [
+            "MLRC",
+            "Language Resource Center"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Baker/Porter study spot on the official list.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/student-success/other-resources/need-advice/identify-problem/environment.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Student Academic Success Center list of favourite study spaces"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "Scaife Hall",
+          "reason": "Only a passing mention in a Tartan humour piece; single source."
+        },
+        {
+          "candidate": "Mechanical Engineering cluster, Gates 5th floor, Wean 5th floor lobby, CUC 2nd floor by the pool",
+          "reason": "Parts of buildings already on the list (aliases at most)."
+        },
+        {
+          "candidate": "Wean patio, glass floor above the Exchange",
+          "reason": "From a Tartan satirical list (2023-12); not confirmable."
+        }
+      ]
+    },
+    {
+      "id": "x2-campus-dining",
+      "q": "Name a CMU dining spot (past or present)",
+      "status": "shipped",
+      "existingPrompt": "Name a CMU dining spot (past or present)",
+      "inclusionRule": "A named on-campus dining location, concept or venue run by or for CMU Dining (current or closed), as listed in CMU Dining directories/maps or named press.",
+      "edgeCases": [
+        "Tartans Pavilion and Rohr Commons are venue names that hold several concepts; they count as dining spots in their own right.",
+        "Resnik-area station names from the 2019 official map (Cucina, Melt Lab, Rooted, Urban Revolution, Chickle) sit at the same granularity as live Fresh52 and Innovation Kitchen, so they are added at tenured; a reviewer may cut them as a group."
+      ],
+      "gem": null,
+      "answers": [
+        {
+          "canonical": "True Burger",
+          "aliases": [
+            "Truburger",
+            "True Burger UC"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 2,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Late-night UC 2nd-floor burger spot, closed ~2025 and replaced by Ola Ola.",
+          "evidence": [
+            {
+              "url": "https://the-tartan.org/2024/09/30/new-campus-eateries-aim-to-meet-student-needs/",
+              "type": "studentPress",
+              "date": "2024-09",
+              "note": "Tartan: new 2024 concepts (Crisp and Crust, Shake Smart, Tepper Taqueria Express, Mr. Bulgogi); True Burger on UC 2nd floor"
+            },
+            {
+              "url": "https://the-tartan.org/2026/03/30/truth-behind-true-burger-shutdown-exposed/",
+              "type": "studentPress",
+              "date": "2026-03",
+              "note": "Tartan humour piece: \"now-shuttered True Burger ... replaced by Ola Ola\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Tartans Pavilion",
+          "aliases": [
+            "Tartan Pavilion",
+            "Resnik Servery",
+            "Tartans Pavillion"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Resnik dining hall that houses Tahini and Sweet Plantain.",
+          "evidence": [
+            {
+              "url": "https://apps.studentaffairs.cmu.edu/dining/conceptinfo/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "CMU Dining current location list"
+            },
+            {
+              "url": "https://www.cmu.edu/dining/news/2020/pdf/diningmap_01_spring2020-min.pdf",
+              "type": "official",
+              "date": "2019-05",
+              "note": "CMU Dining location map (updated 5-1-2019), spring 2020 edition"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Rohr Commons",
+          "aliases": [
+            "Rohr Commons Eatery",
+            "Tepper dining"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Tepper Quad food hall (Forbes Ave Subs, Capital Grains, Mercato).",
+          "evidence": [
+            {
+              "url": "https://apps.studentaffairs.cmu.edu/dining/conceptinfo/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "CMU Dining current location list"
+            },
+            {
+              "url": "https://www.cmu.edu/dining/news/2020/pdf/diningmap_01_spring2020-min.pdf",
+              "type": "official",
+              "date": "2019-05",
+              "note": "CMU Dining location map (updated 5-1-2019), spring 2020 edition"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Mr. Bulgogi",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Korean concept added fall 2024 (Tartan Express rotation).",
+          "evidence": [
+            {
+              "url": "https://the-tartan.org/2024/09/30/new-campus-eateries-aim-to-meet-student-needs/",
+              "type": "studentPress",
+              "date": "2024-09",
+              "note": "Tartan: new 2024 concepts (Crisp and Crust, Shake Smart, Tepper Taqueria Express, Mr. Bulgogi); True Burger on UC 2nd floor"
+            },
+            {
+              "url": "https://www.cmu.edu/dining/news/2024/tartan-express-reopens.html",
+              "type": "official",
+              "date": "2024-03",
+              "note": "Tartan Food Truck Takeover spring 2024 lineup (Mr. Bulgogi image)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Cucina",
+          "aliases": [
+            "Cucina at Resnik"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "2019 Resnik concept; deep cut.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/dining/news/2020/pdf/diningmap_01_spring2020-min.pdf",
+              "type": "official",
+              "date": "2019-05",
+              "note": "CMU Dining location map (updated 5-1-2019), spring 2020 edition"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Melt Lab",
+          "aliases": [
+            "Melt Lab grilled cheese"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "2019 concept on the official dining map.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/dining/news/2020/pdf/diningmap_01_spring2020-min.pdf",
+              "type": "official",
+              "date": "2019-05",
+              "note": "CMU Dining location map (updated 5-1-2019), spring 2020 edition"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Rooted",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "2019 concept on the official dining map.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/dining/news/2020/pdf/diningmap_01_spring2020-min.pdf",
+              "type": "official",
+              "date": "2019-05",
+              "note": "CMU Dining location map (updated 5-1-2019), spring 2020 edition"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Urban Revolution",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "2019 concept on the official dining map.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/dining/news/2020/pdf/diningmap_01_spring2020-min.pdf",
+              "type": "official",
+              "date": "2019-05",
+              "note": "CMU Dining location map (updated 5-1-2019), spring 2020 edition"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Chickle",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "2019 concept on the official dining map.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/dining/news/2020/pdf/diningmap_01_spring2020-min.pdf",
+              "type": "official",
+              "date": "2019-05",
+              "note": "CMU Dining location map (updated 5-1-2019), spring 2020 edition"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "Create, Pure, Realwich, Bowl Life",
+          "reason": "Also on the 2019 map but too generic or previously ruled station-level; left for the reviewer."
+        },
+        {
+          "candidate": "Kiltie Cafe, Si Senor, Asiana, Spice It Up",
+          "reason": "Recalled leads; one search found nothing."
+        },
+        {
+          "candidate": "Tepper Taqueria Express",
+          "reason": "Alias of live \"Tepper Taqueria\"."
+        },
+        {
+          "candidate": "SEIber Cafe",
+          "reason": "On the 2019 map but CMU-ID-restricted SEI cafe; previously rejected."
+        },
+        {
+          "candidate": "Stack'd Underground",
+          "reason": "Alias of The Underground."
+        }
+      ]
+    },
+    {
+      "id": "x2-campus-hunt",
+      "q": "Name something inside Hunt Library",
+      "status": "shipped",
+      "existingPrompt": "Name something inside Hunt Library",
+      "inclusionRule": "A named space, floor, facility, service desk, collection, cafe, artwork or lendable-equipment service physically inside Hunt Library (including the IDeATe basement), current per library and IDeATe pages.",
+      "edgeCases": [
+        "IDeATe space pages now give Hunt room numbers for Fabrication Lab, Soft Technologies Studio and Studio A/B, resolving the earlier rejection.",
+        "Books/stacks were missing; the obvious answer for a library."
+      ],
+      "gem": null,
+      "answers": [
+        {
+          "canonical": "Books",
+          "aliases": [
+            "Stacks",
+            "Book stacks",
+            "Bookshelves",
+            "Shelves",
+            "Library books"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "The obvious library answer; Hunt has a Stacks Manager.",
+          "evidence": [
+            {
+              "url": "https://www.library.cmu.edu/visit/hunt",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Hunt Library visit page (services, staff incl. Stacks Manager)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Studio A and B",
+          "aliases": [
+            "Studio A",
+            "Studio B",
+            "Hunt 106B",
+            "Hunt 106C",
+            "IDeATe studios"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "IDeATe classrooms on the first floor across from the stairs.",
+          "evidence": [
+            {
+              "url": "https://ideate.cmu.edu/resources/classrooms-and-labs/studio-a-b.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Studio A (106B) and Studio B (106C), first floor of Hunt"
+            },
+            {
+              "url": "https://ideate.cmu.edu/resources/index.html",
+              "type": "official",
+              "date": "2026",
+              "note": "IDeATe Spaces list"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Fabrication Lab",
+          "aliases": [
+            "Fab Lab",
+            "IDeATe Fabrication Lab",
+            "Hunt A5"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "IDeATe rapid-prototyping lab in the basement.",
+          "evidence": [
+            {
+              "url": "https://ideate.cmu.edu/resources/classrooms-and-labs/fabrication-lab.html",
+              "type": "official",
+              "date": "2026",
+              "note": "IDeATe Fabrication Lab, Hunt A5 / A5B"
+            },
+            {
+              "url": "https://ideate.cmu.edu/resources/index.html",
+              "type": "official",
+              "date": "2026",
+              "note": "IDeATe Spaces list"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Soft Technologies Studio",
+          "aliases": [
+            "Soft Tech Studio",
+            "Sewing Lab",
+            "Dye Lab",
+            "Hunt A4",
+            "Hunt A31"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "IDeATe sewing and dye labs in the basement.",
+          "evidence": [
+            {
+              "url": "https://ideate.cmu.edu/resources/classrooms-and-labs/soft-technologies-studio.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Soft Technologies Studio: Sewing Lab Hunt A4, Dye Lab Hunt A31"
+            },
+            {
+              "url": "https://ideate.cmu.edu/resources/index.html",
+              "type": "official",
+              "date": "2026",
+              "note": "IDeATe Spaces list"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "PNC ATM, Career Collection",
+          "reason": "Still single-source from the earlier run; not re-checked."
+        },
+        {
+          "candidate": "Interlibrary Loan",
+          "reason": "A service, not a thing physically in Hunt."
+        }
+      ]
+    },
+    {
+      "id": "x2-campus-public-art",
+      "q": "Name a piece of public art or a monument on CMU's Pittsburgh campus",
+      "status": "shipped",
+      "existingPrompt": "Name a piece of public art or a monument on CMU's Pittsburgh campus",
+      "inclusionRule": "A permanent or long-term artwork, sculpture, mural or memorial on CMU's Pittsburgh campus that the Public Art & Art Properties program lists; works at the Carnegie Museum, Pitt or Schenley Park and the Traub-McCorduck/Sloane art-properties holdings do not count.",
+      "edgeCases": [
+        "Indoor collection works previously held back only to stop the tenured tier ballooning; added now at tenured since they are verified on the official list.",
+        "Collage Innovations and The Grey City are separate Joyce Bowie Scott works; listed as one answer with the other as alias to avoid padding."
+      ],
+      "gem": null,
+      "answers": [
+        {
+          "canonical": "Neighborhood Tapestries",
+          "aliases": [
+            "Rosabel Rosalind mural",
+            "Margaret Morrison Commons mural"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "2025 vinyl mural in the Margaret Morrison Street Commons.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/public-art",
+              "type": "official",
+              "date": "2026",
+              "note": "Public Art & Art Properties: Walk Through Time list"
+            },
+            {
+              "url": "https://publicart.cmu.edu/objects/list",
+              "type": "official",
+              "date": "2026",
+              "note": "Public Art eMuseum catalogue (83 objects)"
+            },
+            {
+              "url": "https://art.cmu.edu/news/alumni-news/rosabel-rosalind-neighborhood-tapestries/",
+              "type": "official",
+              "date": "2025",
+              "note": "School of Art: 16 CMU Easter eggs in The Neighborhood Tapestries (search result)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "In the Footsteps of a Stranger",
+          "aliases": [
+            "Footsteps of a Stranger",
+            "Posner Hall mural",
+            "Fominaya mural"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "2024 student mural on Posner 3rd floor.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/public-art",
+              "type": "official",
+              "date": "2026",
+              "note": "Public Art & Art Properties: Walk Through Time list"
+            },
+            {
+              "url": "https://publicart.cmu.edu/objects/list",
+              "type": "official",
+              "date": "2026",
+              "note": "Public Art eMuseum catalogue (83 objects)"
+            },
+            {
+              "url": "https://www.cmu.edu/cdfd/buildings/index.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Campus Design and Facility Development: current projects and recent public art"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Reliefs II",
+          "aliases": [
+            "Reliefs 2",
+            "Tepper Quad reliefs",
+            "Baskinger reliefs"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Five aluminium panels in the Tepper Quad.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/public-art",
+              "type": "official",
+              "date": "2026",
+              "note": "Public Art & Art Properties: Walk Through Time list"
+            },
+            {
+              "url": "https://publicart.cmu.edu/objects/list",
+              "type": "official",
+              "date": "2026",
+              "note": "Public Art eMuseum catalogue (83 objects)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Reliefs",
+          "aliases": [
+            "Lepper Reliefs",
+            "Lepper Relief",
+            "Robert Lepper reliefs"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "1951 Lepper marble relief.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/public-art",
+              "type": "official",
+              "date": "2026",
+              "note": "Public Art & Art Properties: Walk Through Time list"
+            },
+            {
+              "url": "https://publicart.cmu.edu/objects/2985/reliefs",
+              "type": "official",
+              "date": "2026",
+              "note": "Lepper Reliefs (1951), marble"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "The Collaborative Campus",
+          "aliases": [
+            "Simmons Auditorium mural",
+            "Tepper mural"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Cooper/Danes mural outside Simmons Auditorium.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/public-art",
+              "type": "official",
+              "date": "2026",
+              "note": "Public Art & Art Properties: Walk Through Time list"
+            },
+            {
+              "url": "https://publicart.cmu.edu/objects/list",
+              "type": "official",
+              "date": "2026",
+              "note": "Public Art eMuseum catalogue (83 objects)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "The Young Americans",
+          "aliases": [
+            "Sherri Wolfgang painting"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Wolfgang oil painting (2018).",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/public-art",
+              "type": "official",
+              "date": "2026",
+              "note": "Public Art & Art Properties: Walk Through Time list"
+            },
+            {
+              "url": "https://publicart.cmu.edu/objects/list",
+              "type": "official",
+              "date": "2026",
+              "note": "Public Art eMuseum catalogue (83 objects)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Sophomore Faces",
+          "aliases": [
+            "Ron Bennett faces",
+            "Foundry faces",
+            "Cast faces"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Basement wall of student self-portrait castings.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/public-art",
+              "type": "official",
+              "date": "2026",
+              "note": "Public Art & Art Properties: Walk Through Time list"
+            },
+            {
+              "url": "https://publicart.cmu.edu/objects/3823/sophomore-faces",
+              "type": "official",
+              "date": "2026",
+              "note": "Sophomore Faces: cast aluminum student faces in a basement"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Next Year You'll Wish You Started Today",
+          "aliases": [
+            "Terry Boyd embroidery",
+            "Hamburg Hall embroidery"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "67.5 miles of embroidery in Hamburg Hall.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/public-art",
+              "type": "official",
+              "date": "2026",
+              "note": "Public Art & Art Properties: Walk Through Time list"
+            },
+            {
+              "url": "https://publicart.cmu.edu/objects/list",
+              "type": "official",
+              "date": "2026",
+              "note": "Public Art eMuseum catalogue (83 objects)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Collage Innovations",
+          "aliases": [
+            "The Grey City",
+            "Joyce Bowie Scott collages",
+            "Scott Hall collages"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Six dichroic collages in Scott Hall.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/public-art",
+              "type": "official",
+              "date": "2026",
+              "note": "Public Art & Art Properties: Walk Through Time list"
+            },
+            {
+              "url": "https://publicart.cmu.edu/objects/list",
+              "type": "official",
+              "date": "2026",
+              "note": "Public Art eMuseum catalogue (83 objects)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Timelapse Sky",
+          "aliases": [
+            "Hamburg rotunda floor",
+            "Teresa Heinz Rotunda floor",
+            "Clayton Merrell terrazzo"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "2023 terrazzo night-sky floor in Hamburg Hall's rotunda.",
+          "evidence": [
+            {
+              "url": "https://publicart.cmu.edu/objects/3830/timelapse-sky",
+              "type": "official",
+              "date": "2026",
+              "note": "Timelapse Sky: terrazzo floor, Hamburg Hall Teresa Heinz Rotunda"
+            },
+            {
+              "url": "https://publicart.cmu.edu/objects/list",
+              "type": "official",
+              "date": "2026",
+              "note": "Public Art eMuseum catalogue (83 objects)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "Riders No. 2 (Watfa Midani)",
+          "reason": "In the eMuseum but no campus location given."
+        },
+        {
+          "candidate": "Phyllis Sloane, Harold Cohen, Lillian Schwartz works",
+          "reason": "Art-properties/Traub-McCorduck holdings, not public art on view."
+        },
+        {
+          "candidate": "Conoid Bench",
+          "reason": "Part of live Nakashima furniture answer (alias at most)."
+        }
+      ]
+    },
+    {
+      "id": "x2-campus-building-codes",
+      "q": "Name a CMU building code (the letters before a room number on your schedule)",
+      "status": "shipped",
+      "existingPrompt": "Name a CMU building code (the letters before a room number on your schedule)",
+      "inclusionRule": "A building abbreviation that appears before room numbers in the official Schedule of Classes legend or the Registrar teaching-space list; only the code itself scores.",
+      "edgeCases": [
+        "Restated rule: any campus in the SOC legend counts, so CMB (Qatar) and B23 (Silicon Valley) are added at tenured; a reviewer who wants Pittsburgh only should cut those two.",
+        "Map-only codes (MOR, MOE, ROF, AH, NR, WF, RA, M19...) never appear on a schedule, so they are rejected."
+      ],
+      "gem": null,
+      "answers": [
+        {
+          "canonical": "MEL",
+          "aliases": [
+            "477 Melwood"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "16 CFA rooms (soundstage etc.) at 477 Melwood.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/es/docs/classrooms.pdf",
+              "type": "official",
+              "date": "2026-01",
+              "note": "S26 University Teaching Spaces list (room codes and capacities)"
+            },
+            {
+              "url": "https://www.lti.cmu.edu/contact/files/campus-map_october-2021.pdf",
+              "type": "official",
+              "date": "2021-10",
+              "note": "Official campus map legend (academic, residential, points of interest)"
+            },
+            {
+              "url": "https://www.cmu.edu/assets/pdfs/cmu-master-building-list-09-2019.pdf",
+              "type": "official",
+              "date": "2019-09",
+              "note": "Master building list with map codes"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "FRB",
+          "aliases": [
+            "4615 Forbes"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "4615 Forbes classrooms (ROTC).",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/es/docs/classrooms.pdf",
+              "type": "official",
+              "date": "2026-01",
+              "note": "S26 University Teaching Spaces list (room codes and capacities)"
+            },
+            {
+              "url": "https://www.lti.cmu.edu/contact/files/campus-map_october-2021.pdf",
+              "type": "official",
+              "date": "2021-10",
+              "note": "Official campus map legend (academic, residential, points of interest)"
+            },
+            {
+              "url": "https://www.cmu.edu/assets/pdfs/cmu-master-building-list-09-2019.pdf",
+              "type": "official",
+              "date": "2019-09",
+              "note": "Master building list with map codes"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "CA",
+          "aliases": [
+            "311 South Craig",
+            "311 S. Craig"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "311 S. Craig classrooms CA 108/115.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/legend.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Schedule of Classes legend: academic building codes"
+            },
+            {
+              "url": "https://www.cmu.edu/es/docs/classrooms.pdf",
+              "type": "official",
+              "date": "2026-01",
+              "note": "S26 University Teaching Spaces list (room codes and capacities)"
+            },
+            {
+              "url": "https://www.cmu.edu/assets/pdfs/cmu-master-building-list-09-2019.pdf",
+              "type": "official",
+              "date": "2019-09",
+              "note": "Master building list with map codes"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "4SC",
+          "aliases": [
+            "407 South Craig",
+            "407 S. Craig"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "407 S. Craig, 90-seat classroom.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/legend.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Schedule of Classes legend: academic building codes"
+            },
+            {
+              "url": "https://www.cmu.edu/es/docs/classrooms.pdf",
+              "type": "official",
+              "date": "2026-01",
+              "note": "S26 University Teaching Spaces list (room codes and capacities)"
+            },
+            {
+              "url": "https://www.cmu.edu/assets/pdfs/cmu-master-building-list-09-2019.pdf",
+              "type": "official",
+              "date": "2019-09",
+              "note": "Master building list with map codes"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "2NB",
+          "aliases": [
+            "201 North Braddock"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "CFA studios at 201 N. Braddock.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/legend.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Schedule of Classes legend: academic building codes"
+            },
+            {
+              "url": "https://www.cmu.edu/es/docs/classrooms.pdf",
+              "type": "official",
+              "date": "2026-01",
+              "note": "S26 University Teaching Spaces list (room codes and capacities)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "III",
+          "aliases": [
+            "4612 Forbes"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Integrated Innovation Institute, 4612 Forbes.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/legend.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Schedule of Classes legend: academic building codes"
+            },
+            {
+              "url": "https://www.cmu.edu/es/docs/classrooms.pdf",
+              "type": "official",
+              "date": "2026-01",
+              "note": "S26 University Teaching Spaces list (room codes and capacities)"
+            },
+            {
+              "url": "https://www.cmu.edu/assets/pdfs/cmu-master-building-list-09-2019.pdf",
+              "type": "official",
+              "date": "2019-09",
+              "note": "Master building list with map codes"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "INI",
+          "aliases": [
+            "4616 Henry"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Information Networking Institute, 4616 Henry St.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/legend.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Schedule of Classes legend: academic building codes"
+            },
+            {
+              "url": "https://www.cmu.edu/es/docs/classrooms.pdf",
+              "type": "official",
+              "date": "2026-01",
+              "note": "S26 University Teaching Spaces list (room codes and capacities)"
+            },
+            {
+              "url": "https://www.cmu.edu/assets/pdfs/cmu-master-building-list-09-2019.pdf",
+              "type": "official",
+              "date": "2019-09",
+              "note": "Master building list with map codes"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "FCL",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Fifth & Clyde room code in the teaching-space list.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/es/docs/classrooms.pdf",
+              "type": "official",
+              "date": "2026-01",
+              "note": "S26 University Teaching Spaces list (room codes and capacities)"
+            },
+            {
+              "url": "https://www.lti.cmu.edu/contact/files/campus-map_october-2021.pdf",
+              "type": "official",
+              "date": "2021-10",
+              "note": "Official campus map legend (academic, residential, points of interest)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "SEI",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Software Engineering Institute; on the SOC legend.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/legend.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Schedule of Classes legend: academic building codes"
+            },
+            {
+              "url": "https://www.cmu.edu/assets/pdfs/cmu-master-building-list-09-2019.pdf",
+              "type": "official",
+              "date": "2019-09",
+              "note": "Master building list with map codes"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "CMB",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Qatar campus's Carnegie Mellon Building; on the SOC legend.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/legend.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Schedule of Classes legend: academic building codes"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "B23",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Silicon Valley building code on the SOC legend.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/legend.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Schedule of Classes legend: academic building codes"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "OFF, TBA, DNM, TBD",
+          "reason": "Legend placeholders, not buildings."
+        },
+        {
+          "candidate": "CMU",
+          "reason": "Generic legend entry (\"Carnegie Mellon\"), not a building."
+        },
+        {
+          "candidate": "MOR, MOE, ROF, AH, BR, FM, NR, WF, RA, WQ, M19, 2SC, CC, PC, MC, PE, UT, GL, PO",
+          "reason": "Campus-map/master-list codes that never appear on a class schedule."
+        },
+        {
+          "candidate": "AR (CUC AR 237)",
+          "reason": "Odd sub-code in one row; unclear."
+        }
+      ]
+    },
+    {
+      "id": "x2-campus-outdoor",
+      "q": "Name an outdoor space on CMU's Pittsburgh campus",
+      "status": "shipped",
+      "existingPrompt": "Name an outdoor space on CMU's Pittsburgh campus",
+      "inclusionRule": "A named open-air place on CMU's Pittsburgh campus where people walk, gather or sit (lawn, courtyard, garden, plaza, patio, outdoor bridge or stairway); buildings, streets, athletic venues and Schenley Park do not count.",
+      "edgeCases": [
+        "ANSYS Hall patio was earlier held back; it is on the official green-roofs page, so it is added at tenured."
+      ],
+      "gem": null,
+      "answers": [
+        {
+          "canonical": "FMS building patio",
+          "aliases": [
+            "FMS patio",
+            "Facilities patio"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Patio used for pandemic tents.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2020/september/places-to-pause.html",
+              "type": "official",
+              "date": "2020-09",
+              "note": "Piper: tents on Baker lawn, Merson Courtyard, FMS building patio, Tepper Quad"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "ANSYS Hall patio",
+          "aliases": [
+            "Ansys patio",
+            "Ansys green roof"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Small vegetated patio off the Belonging Center.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/environment/campus-green-design/green-roofs/other-green-roofs.html",
+              "type": "official",
+              "date": "2025",
+              "note": "Other green roofs: ANSYS Hall patio, Baker Hall, Forbes Beeler, Scott Hall, Warner Plaza"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Art Park",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Point of interest on the official campus map near TCS Hall.",
+          "evidence": [
+            {
+              "url": "https://www.lti.cmu.edu/contact/files/campus-map_october-2021.pdf",
+              "type": "official",
+              "date": "2021-10",
+              "note": "Official campus map legend (academic, residential, points of interest)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Winthrop Street Community Garden",
+          "aliases": [
+            "Community garden",
+            "Winthrop garden",
+            "Sustainable Earth garden"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Student-run garden near main campus.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/environment/campus-green-design/sustainability-walking-tour-cmu_map-info2025.pdf",
+              "type": "official",
+              "date": "2025",
+              "note": "Sustainability Walking Tour map 2025"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "Gates hillside (goats)",
+          "reason": "Described but not named; single source."
+        },
+        {
+          "candidate": "Forbes Beeler green roof, Posner Center green roof",
+          "reason": "Residents-only or view-only roofs."
+        },
+        {
+          "candidate": "The hill next to the tennis courts",
+          "reason": "One blog mention; not a name."
+        },
+        {
+          "candidate": "Baker Hall green roof garden",
+          "reason": "Same space as live Baker Hall lawn."
+        }
+      ]
+    },
+    {
+      "id": "x2-campus-cuc",
+      "q": "Name a room or space inside the Cohon University Center",
+      "status": "shipped",
+      "existingPrompt": "Name a room or space inside the Cohon University Center",
+      "inclusionRule": "A named room, hall, lounge, office suite or recreation space inside the Cohon University Center as listed by the CUC or its wellness facilities pages; dining counters and outdoor spaces do not count.",
+      "edgeCases": [
+        "Caffee, General Motors, Foster and Prayer rooms were held back earlier only for tier balance; added at tenured.",
+        "Skibo Cafe is now listed by the CUC as a multipurpose event space (stage, displays), so it counts here even though ABP sits in it."
+      ],
+      "gem": null,
+      "answers": [
+        {
+          "canonical": "Skibo Café",
+          "aliases": [
+            "Skibo"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Second-floor space everyone passes; now a multipurpose space.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cohon-university-center/center-facilities/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Cohon Center meeting rooms, event spaces and common areas"
+            },
+            {
+              "url": "https://apps.studentaffairs.cmu.edu/dining/conceptinfo/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "CMU Dining current location list"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Wean Commons",
+          "aliases": [
+            "Wean Commons lobby"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Tabling lobby inside the CUC near Connan.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cohon-university-center/center-facilities/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Cohon Center meeting rooms, event spaces and common areas"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Graduate Student Lounge",
+          "aliases": [
+            "Grad lounge",
+            "Grad student lounge"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Study/social lounge for grad students.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cohon-university-center/center-facilities/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Cohon Center meeting rooms, event spaces and common areas"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Caffee Room",
+          "aliases": [
+            "Caffee"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "12-person conference room overlooking the Cut.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cohon-university-center/center-facilities/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Cohon Center meeting rooms, event spaces and common areas"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "General Motors Room",
+          "aliases": [
+            "GM Room",
+            "General Motors"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Room overlooking the pool.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cohon-university-center/center-facilities/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Cohon Center meeting rooms, event spaces and common areas"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Foster Room",
+          "aliases": [
+            "Foster"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Listed with the GM Room.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cohon-university-center/center-facilities/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Cohon Center meeting rooms, event spaces and common areas"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Prayer Room",
+          "aliases": [
+            "Multi-faith prayer room",
+            "Interfaith prayer room"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "24-hour multi-denominational room, lower level.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cohon-university-center/center-facilities/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Cohon Center meeting rooms, event spaces and common areas"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Recycling Room",
+          "aliases": [
+            "Green Room",
+            "Recycling center"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "First-floor recycling centre (\"Green Room\").",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cohon-university-center/center-facilities/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Cohon Center meeting rooms, event spaces and common areas"
+            },
+            {
+              "url": "https://www.cmu.edu/environment/campus-green-design/sustainability-walking-tour-cmu_map-info2025.pdf",
+              "type": "official",
+              "date": "2025",
+              "note": "Sustainability Walking Tour map 2025"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Studio B",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Listed CUC space next to the Studio Theater.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cohon-university-center/center-facilities/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Cohon Center meeting rooms, event spaces and common areas"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Cycling Studio",
+          "aliases": [
+            "Spin studio",
+            "Spin room",
+            "Cycling room"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Indoor-cycling studio in the fitness area.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cohon-university-center/wellness-facilities/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "CUC wellness facilities: fitness center, studio space, cycling studio, pool, Wiegand Gym, squash"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Group exercise studio",
+          "aliases": [
+            "Dance studio",
+            "GroupX studio",
+            "Aerobics studio",
+            "Yoga studio"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Studio for GroupX, yoga, dance and rehearsals.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cohon-university-center/wellness-facilities/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "CUC wellness facilities: fitness center, studio space, cycling studio, pool, Wiegand Gym, squash"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Information Desk",
+          "aliases": [
+            "Info desk",
+            "CUC info desk",
+            "Front desk"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Main CUC desk; listed service.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cohon-university-center/center-facilities/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Cohon Center meeting rooms, event spaces and common areas"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "CPDC study rooms",
+          "aliases": [
+            "Career & Professional Development Center",
+            "CPDC",
+            "Career center",
+            "Career and Professional Development Center"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "25 reservable study rooms run by CPDC in the CUC.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cohon-university-center/center-facilities/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Cohon Center meeting rooms, event spaces and common areas"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "Center for Student Diversity & Inclusion",
+          "reason": "Map places it at the CUC grid square but no page read states it is inside; single source."
+        },
+        {
+          "candidate": "University Store",
+          "reason": "Shop (rule excludes stores)."
+        },
+        {
+          "candidate": "Danforth Conference",
+          "reason": "Alias of live Danforth Lounge answer."
+        },
+        {
+          "candidate": "Aquatics Desk, diving well",
+          "reason": "Part of the live pool answer."
+        }
+      ]
+    },
+    {
+      "id": "x2-campus-outside-pgh",
+      "q": "Name a CMU campus or location outside Pittsburgh",
+      "status": "shipped",
+      "existingPrompt": "Name a CMU campus or location outside Pittsburgh",
+      "inclusionRule": "A city, country or named site where CMU runs (or ran, or has formally announced) a campus, instructional site or formal joint institute; exchange-only partnerships do not count.",
+      "edgeCases": [
+        "The set looks complete against cmu.edu/global, the 2011 briefing book and the finance guidelines PDF; nothing verified is missing."
+      ],
+      "gem": null,
+      "answers": [
+        {
+          "canonical": "Seoul",
+          "aliases": [
+            "Korea",
+            "South Korea",
+            "CyLab Korea"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "CyLab Korea (with KISA) had offices in Seoul; research centre, not a degree site.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cmtoday/issues/august-2005-issue/feature-stories/where-in-the-world-is-carnegie-mellon/index.html",
+              "type": "official",
+              "date": "2005-08",
+              "note": "Where in the World is Carnegie Mellon (search snippet: CyLab Korea with KISA, offices in Pittsburgh and Seoul; page body did not load)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "Mexico (ITESM), Singapore (NUS), India, Taiwan, Brazil",
+          "reason": "Exchange or partnership only."
+        },
+        {
+          "candidate": "Carnegie Mellon West",
+          "reason": "Former name of CMU Silicon Valley (2011 briefing book): alias suggestion."
+        },
+        {
+          "candidate": "Robotics Innovation Center / Hazelwood Green",
+          "reason": "In Pittsburgh."
+        }
+      ]
+    },
+    {
+      "id": "x2-campus-dining-plan",
+      "q": "Name a CMU dining plan or a term from one",
+      "status": "shipped",
+      "existingPrompt": "Name a CMU dining plan or a term from one",
+      "inclusionRule": "The name of a current CMU dining plan, or a unit, currency, meal period, card, deadline or system that CMU Dining's own pages or agreements use to describe how students pay for campus food.",
+      "edgeCases": [],
+      "gem": null,
+      "answers": [
+        {
+          "canonical": "Plaid Cash",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "ID-card currency, last in the default payment order after blocks, FLEX and DineXtra.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/dining/your-dining-plan/frequently-asked-questions.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Dining FAQ: default payment order \"Meal blocks, FLEXible Dollars, DineXtra, Plaid Cash\"; change window"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Change period",
+          "aliases": [
+            "Dining plan change period",
+            "Meal plan change deadline",
+            "Plan change window"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Window to switch Traditional plans (to Sept 18, 2026); no spring change period.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/dining/your-dining-plan/26-27-uc-new.pdf",
+              "type": "official",
+              "date": "2026",
+              "note": "2026-27 dining plan agreement: change deadline Sept 18, FSL house mandatory meal plan"
+            },
+            {
+              "url": "https://www.cmu.edu/dining/your-dining-plan/frequently-asked-questions.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Dining FAQ: default payment order \"Meal blocks, FLEXible Dollars, DineXtra, Plaid Cash\"; change window"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "House meal plan",
+          "aliases": [
+            "Mandatory meal plan",
+            "Fraternity meal plan",
+            "Greek house meal plan"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "FSL house members may cancel/reduce to Yellow for their house plan.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/dining/your-dining-plan/26-27-uc-new.pdf",
+              "type": "official",
+              "date": "2026",
+              "note": "2026-27 dining plan agreement: change deadline Sept 18, FSL house mandatory meal plan"
+            },
+            {
+              "url": "https://www.cmu.edu/dining/your-dining-plan/frequently-asked-questions.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Dining FAQ: default payment order \"Meal blocks, FLEXible Dollars, DineXtra, Plaid Cash\"; change window"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "Mobile ordering",
+          "reason": "Covered by live Grubhub."
+        },
+        {
+          "candidate": "Rollover",
+          "reason": "Policy description (DineXtra rolls fall to spring), not a named term."
+        }
+      ]
+    },
+    {
+      "id": "x2-campus-food-trucks",
+      "q": "Name a food truck that has served CMU's campus (past or present)",
+      "status": "shipped",
+      "existingPrompt": "Name a food truck that has served CMU's campus (past or present)",
+      "inclusionRule": "A named food truck documented as parked or serving on CMU's campus, including the university-run Tartan Express, its vendors, and trucks booked for official CMU truck events.",
+      "edgeCases": [
+        "Tartan Community Day 2022 trucks come from the official provost page, read only through a search-engine snippet (the page is now 404)."
+      ],
+      "gem": null,
+      "answers": [
+        {
+          "canonical": "Ash and Kris",
+          "aliases": [
+            "Ash & Kris",
+            "Ash and Kris Food Truck"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "TCD 2022 truck at Fifth & Clyde.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/leadership/the-provost/provost-initiatives/tcd-2022-food-truck-fest.html",
+              "type": "official",
+              "date": "2022-10",
+              "note": "Tartan Community Day 2022 food truck fest table (read via search snippet; page now 404)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Boon Seek",
+          "aliases": [
+            "Boon Seek corn dogs"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "TCD 2022 corn-dog truck in the Morewood lot.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/leadership/the-provost/provost-initiatives/tcd-2022-food-truck-fest.html",
+              "type": "official",
+              "date": "2022-10",
+              "note": "Tartan Community Day 2022 food truck fest table (read via search snippet; page now 404)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Cilantro and Ajo",
+          "aliases": [
+            "Cilantro & Ajo",
+            "Cilantro y Ajo"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "TCD 2022 truck on the main campus walkway.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/leadership/the-provost/provost-initiatives/tcd-2022-food-truck-fest.html",
+              "type": "official",
+              "date": "2022-10",
+              "note": "Tartan Community Day 2022 food truck fest table (read via search snippet; page now 404)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "Other TCD 2022 trucks",
+          "reason": "Snippet was truncated; page 404 and Wayback blocked."
+        },
+        {
+          "candidate": "Fall 2023 / 2025 Takeover vendors",
+          "reason": "Names are in images; the readable 2024 lineup is already on the live list."
+        }
+      ]
+    },
+    {
+      "id": "x2-campus-housing-terms",
+      "q": "Name a CMU housing or res-life term",
+      "status": "shipped",
+      "existingPrompt": "Name a CMU housing or res-life term",
+      "inclusionRule": "A named step, document, list, process, room type, community, service or residential staff/student-government role in CMU Housing Services' room selection and residential life, as named on cmu.edu/housing pages (residence hall names are excluded).",
+      "edgeCases": [
+        "Room types (semi-suite, traditional, double-as-triple) are added: they are the vocabulary of Room Selection.",
+        "SMC is CMU-wide mail vocabulary but Housing's amenities page defines it for residents."
+      ],
+      "gem": null,
+      "answers": [
+        {
+          "canonical": "SMC",
+          "aliases": [
+            "Student Mail Code",
+            "SMC box",
+            "SMC mailbox"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Every resident's campus mailbox; used constantly.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/housing/resident-services/amenities.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Amenities: SMC (Student Mail Code) box, myMicrofridge, GradGuard, facility coordinator"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Move-In Day",
+          "aliases": [
+            "Move-in",
+            "First-year move-in"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Every first-year's first housing event.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/housing/first-year-move-in/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "First-year Move-In Day, Recharge Rooms, sensory-friendly move-in, neighborhood move-in maps, ROF service desk"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Double-as-Triple",
+          "aliases": [
+            "Double-as-triple room"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Reduced-rate three-person rooms in Donner and Maggie Mo.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/housing/our-communities/residences/room-types.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Room types: semi-suite, traditional, suite, apartment, studio, double-as-triple"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Semi-suite",
+          "aliases": [
+            "Semi-suite double",
+            "Semi-suite single"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Room type with shared semi-private bathroom.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/housing/our-communities/residences/room-types.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Room types: semi-suite, traditional, suite, apartment, studio, double-as-triple"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Traditional double",
+          "aliases": [
+            "Traditional room",
+            "Traditional single",
+            "Traditional triple"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Community-bathroom room type.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/housing/our-communities/residences/room-types.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Room types: semi-suite, traditional, suite, apartment, studio, double-as-triple"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Room swap",
+          "aliases": [
+            "Room swaps"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Resident-arranged assignment swap.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/housing/resident-services/assignments.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Room changes, room swaps, room change/swap freeze, Room Assignments team"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Roommate profile",
+          "aliases": [
+            "Roommate questionnaire",
+            "Roommate profile responses"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Part of the housing application used for matching.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/housing/our-communities/specialized-communities/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Specialized Communities: Queer Community (Welch), Stever 5 Any Gender, HSP cohort; roommate profile"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Office of Residential Education",
+          "aliases": [
+            "ResEd",
+            "Residential Education"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Res-life office in Morewood Gardens.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/housing/about-us/who-we-are/residential-education.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Office of Residential Education staff: Housefellows, Assistant Housefellow"
+            },
+            {
+              "url": "https://www.cmu.edu/housing/our-communities/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Housing communities index (Donner \"Big Blue\", FSL Quad, Commons, Specialized Communities)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Microfridge",
+          "aliases": [
+            "myMicrofridge"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Rentable fridge/microwave unit.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/housing/resident-services/amenities.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Amenities: SMC (Student Mail Code) box, myMicrofridge, GradGuard, facility coordinator"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Suite",
+          "aliases": [
+            "Suite double",
+            "Suite single"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Resnik and West Wing room type.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/housing/our-communities/residences/room-types.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Room types: semi-suite, traditional, suite, apartment, studio, double-as-triple"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Studio apartment",
+          "aliases": [
+            "Studio",
+            "Studio double",
+            "Studio single"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Room type; studio singles for some RAs/CAs.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/housing/our-communities/residences/room-types.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Room types: semi-suite, traditional, suite, apartment, studio, double-as-triple"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Room change freeze",
+          "aliases": [
+            "Room swap freeze"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "No changes in the first two weeks of each semester.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/housing/resident-services/assignments.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Room changes, room swaps, room change/swap freeze, Room Assignments team"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Room Assignments",
+          "aliases": [
+            "Room Assignments team"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Housing team handling assignments and swaps.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/housing/resident-services/assignments.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Room changes, room swaps, room change/swap freeze, Room Assignments team"
+            },
+            {
+              "url": "https://www.cmu.edu/housing/first-year-move-in/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "First-year Move-In Day, Recharge Rooms, sensory-friendly move-in, neighborhood move-in maps, ROF service desk"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Specialized Communities",
+          "aliases": [
+            "Specialized community",
+            "Living-learning community"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Opt-in communities on the housing application.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/housing/our-communities/specialized-communities/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Specialized Communities: Queer Community (Welch), Stever 5 Any Gender, HSP cohort; roommate profile"
+            },
+            {
+              "url": "https://www.cmu.edu/housing/our-communities/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Housing communities index (Donner \"Big Blue\", FSL Quad, Commons, Specialized Communities)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Stever 5",
+          "aliases": [
+            "Any Gender Community",
+            "Stever 5 Any Gender"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Any-gender floor in Stever House.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/housing/our-communities/specialized-communities/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Specialized Communities: Queer Community (Welch), Stever 5 Any Gender, HSP cohort; roommate profile"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Queer Community",
+          "aliases": [
+            "Queer housing community"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Opt-in community in Welch House.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/housing/our-communities/specialized-communities/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Specialized Communities: Queer Community (Welch), Stever 5 Any Gender, HSP cohort; roommate profile"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Neighborhood Commons",
+          "aliases": [
+            "Fifth Avenue Commons",
+            "Margaret Morrison Street Commons",
+            "Commons",
+            "Hearth"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Shared residential hubs with a hearth.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/housing/our-communities/commons/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Neighborhood Commons: Fifth Avenue Commons, Margaret Morrison Street Commons (hearth, study rooms)"
+            },
+            {
+              "url": "https://www.cmu.edu/housing/our-communities/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Housing communities index (Donner \"Big Blue\", FSL Quad, Commons, Specialized Communities)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Engage",
+          "aliases": [
+            "Engage Framework"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Residential learning framework.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/housing/residential-experience/engage.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Engage framework for residential learning"
+            },
+            {
+              "url": "https://www.cmu.edu/housing/our-communities/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Housing communities index (Donner \"Big Blue\", FSL Quad, Commons, Specialized Communities)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Assistant Housefellow",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Grad-student res-life staff title.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/housing/about-us/who-we-are/residential-education.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Office of Residential Education staff: Housefellows, Assistant Housefellow"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Recharge Rooms",
+          "aliases": [
+            "Recharge Room",
+            "Sensory Friendly Move-In",
+            "Low-sensory move-in"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Low-sensory rooms on Move-In Day.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/housing/first-year-move-in/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "First-year Move-In Day, Recharge Rooms, sensory-friendly move-in, neighborhood move-in maps, ROF service desk"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Housing rate sheet",
+          "aliases": [
+            "Rate sheet",
+            "Housing rates"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Annual rate document; needed before Room Selection.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/housing/resident-services/rates-and-fees/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Rates and fees: housing rate sheets, activity fee, cancellation fee"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "GradGuard",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Renters insurance offered via the Housing Portal.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/housing/resident-services/amenities.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Amenities: SMC (Student Mail Code) box, myMicrofridge, GradGuard, facility coordinator"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Facility coordinator",
+          "aliases": [
+            "Facilities coordinator"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Per-building maintenance contact.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/housing/resident-services/amenities.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Amenities: SMC (Student Mail Code) box, myMicrofridge, GradGuard, facility coordinator"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Housing neighborhoods",
+          "aliases": [
+            "Margaret Morrison Neighborhood",
+            "Morewood Avenue Neighborhood",
+            "Fifth Avenue Neighborhood"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Move-in neighborhoods used on Housing maps.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/housing/first-year-move-in/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "First-year Move-In Day, Recharge Rooms, sensory-friendly move-in, neighborhood move-in maps, ROF service desk"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Service desk",
+          "aliases": [
+            "Desk Services",
+            "Residence desk",
+            "Community desk",
+            "ROF service desk"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Residence service desks (ID pick-up at ROF).",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/housing/first-year-move-in/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "First-year Move-In Day, Recharge Rooms, sensory-friendly move-in, neighborhood move-in maps, ROF service desk"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "Big Blue",
+          "reason": "Donner nickname; belongs to the residence-hall prompt as an alias."
+        },
+        {
+          "candidate": "Lock PIN, lock lights, Mobile ID",
+          "reason": "Card-access details, not named housing terms."
+        },
+        {
+          "candidate": "Activity fee",
+          "reason": "Generic line item."
+        },
+        {
+          "candidate": "Maintenance request",
+          "reason": "Generic."
+        }
+      ]
+    }
+  ]
+}

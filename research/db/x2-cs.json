@@ -1,0 +1,5128 @@
+{
+  "category": "x2-cs",
+  "researchedAt": "2026-12-04",
+  "prompts": [
+    {
+      "id": "x2-cmu-course",
+      "q": "Name a CMU course (number or name)",
+      "status": "shipped",
+      "existingPrompt": "Name a CMU course (number or name)",
+      "inclusionRule": "Any CMU course that ran in Pittsburgh: the live list already holds every undergraduate-numbered course offered Fall 2025 to Spring 2027 (courses-all-colleges); this round adds high-profile graduate courses many students take or know, and retired core courses that students and alumni still name.",
+      "edgeCases": [
+        "Grad twins of undergraduate courses (15-651, 15-645, 15-513, 15-640, 15-559, 17-514, 11-685, 15-605) are not new answers; they are listed as alias suggestions for the live answer.",
+        "16-720 and 10-701 share titles with live answers (16-385 Computer Vision, 10-301 Introduction to Machine Learning), so they get number-only aliases.",
+        "Retired 15-211 and 15-212 count as historical courses: they were the SCS core until about 2011 and alumni still name them."
+      ],
+      "gem": null,
+      "answers": [
+        {
+          "canonical": "18-613",
+          "aliases": [
+            "Foundations of Computer Systems"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "ECE master's version of 213; 44 Pittsburgh sections 2024-27, one of the biggest grad courses.",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SOCServlet/courseDetails?COURSE=18613&SEMESTER=F26",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Schedule of Classes F26 lists 18-613 (research/data/soc-courses.json)"
+            },
+            {
+              "url": "https://cmucourses.com/course/18-613",
+              "type": "studentPress",
+              "date": "2026-12",
+              "note": "ScottyLabs CMU Courses page for 18-613"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "10-701",
+          "aliases": [
+            "701"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "PhD-level Intro to ML, famous name; title collides with 10-301 so number only.",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SOCServlet/courseDetails?COURSE=10701&SEMESTER=F26",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Schedule of Classes F26 lists 10-701 (research/data/soc-courses.json)"
+            },
+            {
+              "url": "https://cmucourses.com/course/10-701",
+              "type": "studentPress",
+              "date": "2026-12",
+              "note": "ScottyLabs CMU Courses page for 10-701"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "16-720",
+          "aliases": [
+            "720"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Graduate computer vision (RI); title collides with 16-385.",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SOCServlet/courseDetails?COURSE=16720&SEMESTER=F26",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Schedule of Classes F26 lists 16-720 (research/data/soc-courses.json)"
+            },
+            {
+              "url": "https://cmucourses.com/course/16-720",
+              "type": "studentPress",
+              "date": "2026-12",
+              "note": "ScottyLabs CMU Courses page for 16-720"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "15-721",
+          "aliases": [
+            "721",
+            "Advanced Database Systems"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Pavlo's advanced databases course, widely watched online; small enrolment.",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SOCServlet/courseDetails?COURSE=15721&SEMESTER=F25",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Schedule of Classes F25 lists 15-721 (research/data/soc-courses.json)"
+            },
+            {
+              "url": "https://cmucourses.com/course/15-721",
+              "type": "studentPress",
+              "date": "2026-12",
+              "note": "ScottyLabs CMU Courses page for 15-721"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "10-725",
+          "aliases": [
+            "725",
+            "Optimization for Machine Learning",
+            "Convex Optimization"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Known ML-PhD course; few undergrads take it.",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SOCServlet/courseDetails?COURSE=10725&SEMESTER=F26",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Schedule of Classes F26 lists 10-725 (research/data/soc-courses.json)"
+            },
+            {
+              "url": "https://cmucourses.com/course/10-725",
+              "type": "studentPress",
+              "date": "2026-12",
+              "note": "ScottyLabs CMU Courses page for 10-725"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "15-745",
+          "aliases": [
+            "745",
+            "Optimizing Compilers for Modern Architectures",
+            "Optimizing Compilers"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Graduate compilers course; deep cut.",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SOCServlet/courseDetails?COURSE=15745&SEMESTER=F25",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Schedule of Classes F25 lists 15-745 (research/data/soc-courses.json)"
+            },
+            {
+              "url": "https://cmucourses.com/course/15-745",
+              "type": "studentPress",
+              "date": "2026-12",
+              "note": "ScottyLabs CMU Courses page for 15-745"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "15-780",
+          "aliases": [
+            "780",
+            "Graduate Artificial Intelligence",
+            "Graduate AI"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Graduate AI; deep cut.",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SOCServlet/courseDetails?COURSE=15780&SEMESTER=S26",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Schedule of Classes S26 lists 15-780 (research/data/soc-courses.json)"
+            },
+            {
+              "url": "https://cmucourses.com/course/15-780",
+              "type": "studentPress",
+              "date": "2026-12",
+              "note": "ScottyLabs CMU Courses page for 15-780"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "11-667",
+          "aliases": [
+            "667",
+            "Large Language Models Methods and Application",
+            "Large Language Models"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "LTI LLM course; new and small.",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SOCServlet/courseDetails?COURSE=11667&SEMESTER=F25",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Schedule of Classes F25 lists 11-667 (research/data/soc-courses.json)"
+            },
+            {
+              "url": "https://cmucourses.com/course/11-667",
+              "type": "studentPress",
+              "date": "2026-12",
+              "note": "ScottyLabs CMU Courses page for 11-667"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "16-831",
+          "aliases": [
+            "831",
+            "Introduction to Robot Learning",
+            "Robot Learning"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "RI robot-learning course; small.",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SOCServlet/courseDetails?COURSE=16831&SEMESTER=F26",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Schedule of Classes F26 lists 16-831 (research/data/soc-courses.json)"
+            },
+            {
+              "url": "https://cmucourses.com/course/16-831",
+              "type": "studentPress",
+              "date": "2026-12",
+              "note": "ScottyLabs CMU Courses page for 16-831"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "76-102",
+          "aliases": [
+            "Advanced First Year Writing"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "The advanced alternative to 76-101 for first-years; few sections.",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SOCServlet/courseDetails?COURSE=76102&SEMESTER=F26",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Schedule of Classes F26 lists 76-102 (research/data/soc-courses.json)"
+            },
+            {
+              "url": "https://cmucourses.com/course/76-102",
+              "type": "studentPress",
+              "date": "2026-12",
+              "note": "ScottyLabs CMU Courses page for 76-102"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "15-211",
+          "aliases": [
+            "211",
+            "Fundamental Data Structures and Algorithms"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 1,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Retired pre-2011 core course; alumni answer.",
+          "evidence": [
+            {
+              "url": "https://www.cs.cmu.edu/~211/info",
+              "type": "official",
+              "date": "undated",
+              "note": "15-211 course info page (archived course site)"
+            },
+            {
+              "url": "https://csd.cmu.edu/academics/all-courses?page=0",
+              "type": "official",
+              "date": "2026",
+              "note": "search result: 2008 BS requirements list 15-211 and 15-212; 2012 list replaces them with 15-122/15-150"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "15-212",
+          "aliases": [
+            "212",
+            "Principles of Programming"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 1,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Retired ML-based predecessor of 15-150; alumni answer.",
+          "evidence": [
+            {
+              "url": "https://www.cs.cmu.edu/~me/212/",
+              "type": "official",
+              "date": "undated",
+              "note": "15-212 Principles of Programming course page (Erdmann)"
+            },
+            {
+              "url": "https://www.cs.tufts.edu/~nr/cs257/archive/bob-harper/CMU-CS-10-140.pdf",
+              "type": "reference",
+              "date": "2010",
+              "note": "Harper et al. CMU-CS-10-140 report on the new intro curriculum"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "15-651, 15-645, 15-513, 15-640, 15-559, 17-514, 11-685, 15-605, 99-102",
+          "reason": "Cross-listed or grad twin of a live answer; see aliasSuggestions."
+        },
+        {
+          "candidate": "85-211, 85-241, 70-100, 36-217, 16-311, 15-424",
+          "reason": "Not in SOC F25-S27; would need a dated archive source showing they ran (not found within budget)."
+        },
+        {
+          "candidate": "15-111, 15-100, 15-128",
+          "reason": "Historical intro courses; no CMU page found (archive URLs 404)."
+        },
+        {
+          "candidate": "StuCo 98-xxx individual courses",
+          "reason": "Live list has StuCo as a family answer; kept out, as in round 1."
+        }
+      ],
+      "aliasSuggestions": [
+        {
+          "answer": "15-451",
+          "add": [
+            "15-651",
+            "15651"
+          ],
+          "evidence": "https://enr-apps.as.cmu.edu/open/SOC/SOCServlet/courseDetails?COURSE=15651&SEMESTER=F26"
+        },
+        {
+          "answer": "15-445",
+          "add": [
+            "15-645",
+            "15645"
+          ],
+          "evidence": "https://enr-apps.as.cmu.edu/open/SOC/SOCServlet/courseDetails?COURSE=15645&SEMESTER=F26"
+        },
+        {
+          "answer": "15-213",
+          "add": [
+            "15-513",
+            "15513",
+            "14-513",
+            "14513"
+          ],
+          "evidence": "https://www.cs.cmu.edu/~213/labs.html (page title 15-213/15-513/14-513)"
+        },
+        {
+          "answer": "15-440",
+          "add": [
+            "15-640",
+            "15640"
+          ],
+          "evidence": "https://enr-apps.as.cmu.edu/open/SOC/SOCServlet/courseDetails?COURSE=15640&SEMESTER=F26"
+        },
+        {
+          "answer": "15-259 Probability and Computing",
+          "add": [
+            "15-559",
+            "15559"
+          ],
+          "evidence": "SOC cross-list"
+        },
+        {
+          "answer": "17-214 Principles of Software Construction",
+          "add": [
+            "17-514",
+            "17514",
+            "Agentic Software Development"
+          ],
+          "evidence": "SOC: 17-214/17-514 now titled Agentic Software Development"
+        },
+        {
+          "answer": "11-785",
+          "add": [
+            "11-685",
+            "11685",
+            "11-485",
+            "11485"
+          ],
+          "evidence": "SOC cross-list 11-485/11-685/11-785"
+        },
+        {
+          "answer": "15-410",
+          "add": [
+            "15-605",
+            "15605"
+          ],
+          "evidence": "SOC cross-list"
+        },
+        {
+          "answer": "99-101",
+          "add": [
+            "99-102",
+            "99102",
+            "Core@CMU",
+            "Core at CMU"
+          ],
+          "evidence": "SOC F26: 99-101 and 99-102 are now titled Core@CMU"
+        }
+      ],
+      "retierSuggestions": [
+        {
+          "answer": "73-102 Principles of Microeconomics",
+          "from": "tenured",
+          "to": "upper",
+          "why": "81 Pittsburgh sections and 8 lectures 2024-27; a gen-ed most non-CS students take.",
+          "evidence": "research/data/soc-courses.json"
+        },
+        {
+          "answer": "09-105 Introduction to Modern Chemistry I",
+          "from": "tenured",
+          "to": "upper",
+          "why": "41 sections, 6 lectures; its sequel 09-106 is already upper.",
+          "evidence": "research/data/soc-courses.json"
+        },
+        {
+          "answer": "70-122 Introduction to Accounting",
+          "from": "tenured",
+          "to": "grad",
+          "why": "59 sections, 14 lectures; Tepper core.",
+          "evidence": "research/data/soc-courses.json"
+        },
+        {
+          "answer": "33-104 Experimental Physics",
+          "from": "tenured",
+          "to": "grad",
+          "why": "35 sections, 18 lectures; required lab for many MCS/CIT majors.",
+          "evidence": "research/data/soc-courses.json"
+        },
+        {
+          "answer": "18-240",
+          "from": "tenured",
+          "to": "grad",
+          "why": "ECE core, 21 sections.",
+          "evidence": "research/data/soc-courses.json"
+        },
+        {
+          "answer": "15-411",
+          "from": "tenured",
+          "to": "grad",
+          "why": "Famous SCS systems elective (Compilers), 16 sections.",
+          "evidence": "research/data/soc-courses.json"
+        },
+        {
+          "answer": "21-241",
+          "from": "grad",
+          "to": "upper",
+          "why": "103 sections, 18 lectures: the largest math course after 21-127; every SCS/MCS student takes it.",
+          "evidence": "research/data/soc-courses.json"
+        },
+        {
+          "answer": "21-122",
+          "from": "grad",
+          "to": "upper",
+          "why": "74 sections; 21-120 is upper and 21-122 is its standard sequel.",
+          "evidence": "research/data/soc-courses.json"
+        },
+        {
+          "answer": "21-259",
+          "from": "grad",
+          "to": "upper",
+          "why": "68 sections, 12 lectures; engineering-core calculus.",
+          "evidence": "research/data/soc-courses.json"
+        },
+        {
+          "answer": "15-451",
+          "from": "grad",
+          "to": "upper",
+          "why": "SCS core (Algorithms), 60 sections with its 15-651 twin; as known as 15-251.",
+          "evidence": "research/data/soc-courses.json"
+        },
+        {
+          "answer": "33-141",
+          "from": "grad",
+          "to": "upper",
+          "why": "59 sections; first-year engineering physics; 33-142 is already upper.",
+          "evidence": "research/data/soc-courses.json"
+        },
+        {
+          "answer": "36-200",
+          "from": "grad",
+          "to": "upper",
+          "why": "53 sections; Dietrich gen-ed Reasoning with Data.",
+          "evidence": "https://www.cmu.edu/dietrich/gened/year-1/reasoning-with-data.html"
+        },
+        {
+          "answer": "18-100",
+          "from": "grad",
+          "to": "upper",
+          "why": "Intro ECE course every CIT first-year can take; 40 sections.",
+          "evidence": "research/data/soc-courses.json"
+        },
+        {
+          "answer": "95-760 Decision Making Under Uncertainty",
+          "from": "upper",
+          "to": "grad",
+          "why": "Heinz graduate course; its section count reflects many small grad sections, not undergrad fame.",
+          "evidence": "research/data/soc-courses.json"
+        },
+        {
+          "answer": "94-433 Optimization for DAS",
+          "from": "upper",
+          "to": "grad",
+          "why": "Small Heinz course; 10 sections; few undergraduates would name it.",
+          "evidence": "research/data/soc-courses.json"
+        },
+        {
+          "answer": "48-510 Advanced Options Studio",
+          "from": "upper",
+          "to": "grad",
+          "why": "Upper-level architecture studio; only architecture majors know it.",
+          "evidence": "research/data/soc-courses.json"
+        },
+        {
+          "answer": "48-410 Advanced Options Studio II",
+          "from": "upper",
+          "to": "grad",
+          "why": "Same as 48-510.",
+          "evidence": "research/data/soc-courses.json"
+        },
+        {
+          "answer": "57-411 Musical Theater on Stage and Screen",
+          "from": "upper",
+          "to": "grad",
+          "why": "Music elective; section count is per-student studio sections.",
+          "evidence": "research/data/soc-courses.json"
+        },
+        {
+          "answer": "24-204 TechSpark: Metal Jewelry",
+          "from": "upper",
+          "to": "grad",
+          "why": "Niche mini; many tiny sections inflate it.",
+          "evidence": "research/data/soc-courses.json"
+        },
+        {
+          "answer": "24-207 TechSpark: Wood Shop CNC Router",
+          "from": "upper",
+          "to": "grad",
+          "why": "Niche mini; many tiny sections inflate it.",
+          "evidence": "research/data/soc-courses.json"
+        }
+      ],
+      "notes": "The gem 99-101 is now titled Core@CMU and is required of every first-year (51 sections); it is no longer a rare answer under that name. Only the old name C@CM / Computing @ Carnegie Mellon is a deep cut. Reviewer may want a different gem."
+    },
+    {
+      "id": "x2-15122-topic",
+      "q": "Name a 15-122 topic, tool, or assignment",
+      "status": "shipped",
+      "existingPrompt": "Name a 15-122 topic, tool, or assignment",
+      "inclusionRule": "A lecture topic, programming assignment, tool or assessment format named on an official 15-122 course page (cs.cmu.edu/~15122 or its archive).",
+      "edgeCases": [
+        "Assignments with the same subject as a live topic count separately only when students know them by the assignment name (Bloom Filters, Huffman); \"Editor\" and \"Pixels\" are aliases of live answers.",
+        "Generic editors (Vim, VS Code) are excluded as not 122-specific."
+      ],
+      "gem": null,
+      "answers": [
+        {
+          "canonical": "Arrays",
+          "aliases": [
+            "Array"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Lecture 3 and the arrays homework; core early topic.",
+          "evidence": [
+            {
+              "url": "https://www.cs.cmu.edu/~15122/handouts.shtml",
+              "type": "official",
+              "date": "2026-12",
+              "note": "15-122 F26 handouts: lectures, programming assignments, guides"
+            },
+            {
+              "url": "https://www.cs.cmu.edu/~15122/schedule.shtml",
+              "type": "official",
+              "date": "2026-12",
+              "note": "15-122 F26 schedule/config: Checkins, Autolab, programming homework"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Linear search",
+          "aliases": [
+            "Searching arrays",
+            "Linear search algorithm"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Lecture 4 \"Searching Arrays\"; overshadowed by binary search.",
+          "evidence": [
+            {
+              "url": "https://www.cs.cmu.edu/~15122/handouts.shtml",
+              "type": "official",
+              "date": "2026-12",
+              "note": "15-122 F26 handouts: lectures, programming assignments, guides"
+            },
+            {
+              "url": "https://www.cs.cmu.edu/~15122-archive/f25/handouts.shtml",
+              "type": "official",
+              "date": "2025-08",
+              "note": "15-122 F25 archived handouts (same assignment list)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Huffman coding",
+          "aliases": [
+            "Huffman compression",
+            "Huffman",
+            "Huffman trees"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Programming assignment \"Huffman Compression\"; memorable but one of many.",
+          "evidence": [
+            {
+              "url": "https://www.cs.cmu.edu/~15122/handouts.shtml",
+              "type": "official",
+              "date": "2026-12",
+              "note": "15-122 F26 handouts: lectures, programming assignments, guides"
+            },
+            {
+              "url": "https://www.cs.cmu.edu/~15122-archive/f25/handouts.shtml",
+              "type": "official",
+              "date": "2025-08",
+              "note": "15-122 F25 archived handouts (same assignment list)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Bloom filters",
+          "aliases": [
+            "Bloom filter",
+            "Bloom"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Programming assignment \"Bloom Filters\" (spring offerings).",
+          "evidence": [
+            {
+              "url": "https://www.cs.cmu.edu/~15122/handouts.shtml",
+              "type": "official",
+              "date": "2026-12",
+              "note": "15-122 F26 handouts: lectures, programming assignments, guides"
+            },
+            {
+              "url": "https://www.cs.cmu.edu/~15122-archive/f25/handouts.shtml",
+              "type": "official",
+              "date": "2025-08",
+              "note": "15-122 F25 archived handouts (same assignment list)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Peg Solitaire",
+          "aliases": [
+            "Peg",
+            "Pegs"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Programming assignment \"Peg Solitaire\" (fall).",
+          "evidence": [
+            {
+              "url": "https://www.cs.cmu.edu/~15122/handouts.shtml",
+              "type": "official",
+              "date": "2026-12",
+              "note": "15-122 F26 handouts: lectures, programming assignments, guides"
+            },
+            {
+              "url": "https://www.cs.cmu.edu/~15122-archive/f25/handouts.shtml",
+              "type": "official",
+              "date": "2025-08",
+              "note": "15-122 F25 archived handouts (same assignment list)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Ropes",
+          "aliases": [
+            "Rope",
+            "Rope data structure"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Spring programming assignment \"Ropes\".",
+          "evidence": [
+            {
+              "url": "https://www.cs.cmu.edu/~15122/handouts.shtml",
+              "type": "official",
+              "date": "2026-12",
+              "note": "15-122 F26 handouts: lectures, programming assignments, guides"
+            },
+            {
+              "url": "https://www.cs.cmu.edu/~15122-archive/f25/handouts.shtml",
+              "type": "official",
+              "date": "2025-08",
+              "note": "15-122 F25 archived handouts (same assignment list)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Speller",
+          "aliases": [
+            "Spell checker",
+            "Spellcheck"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Programming assignment \"Speller\".",
+          "evidence": [
+            {
+              "url": "https://www.cs.cmu.edu/~15122/handouts.shtml",
+              "type": "official",
+              "date": "2026-12",
+              "note": "15-122 F26 handouts: lectures, programming assignments, guides"
+            },
+            {
+              "url": "https://www.cs.cmu.edu/~15122-archive/f25/handouts.shtml",
+              "type": "official",
+              "date": "2025-08",
+              "note": "15-122 F25 archived handouts (same assignment list)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "String buffers",
+          "aliases": [
+            "strbuf",
+            "String buffer"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Spring C assignment \"String Buffers\".",
+          "evidence": [
+            {
+              "url": "https://www.cs.cmu.edu/~15122/handouts.shtml",
+              "type": "official",
+              "date": "2026-12",
+              "note": "15-122 F26 handouts: lectures, programming assignments, guides"
+            },
+            {
+              "url": "https://www.cs.cmu.edu/~15122-archive/f25/handouts.shtml",
+              "type": "official",
+              "date": "2025-08",
+              "note": "15-122 F25 archived handouts (same assignment list)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Text buffers",
+          "aliases": [
+            "tbuf",
+            "Text buffer"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Spring assignment \"Text buffers\", the linked list of gap buffers.",
+          "evidence": [
+            {
+              "url": "https://www.cs.cmu.edu/~15122/handouts.shtml",
+              "type": "official",
+              "date": "2026-12",
+              "note": "15-122 F26 handouts: lectures, programming assignments, guides"
+            },
+            {
+              "url": "https://www.cs.cmu.edu/~15122-archive/f25/handouts.shtml",
+              "type": "official",
+              "date": "2025-08",
+              "note": "15-122 F25 archived handouts (same assignment list)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Scavenger Hunt",
+          "aliases": [
+            "Scavhunt",
+            "122 scavenger hunt"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "First (setup) programming assignment.",
+          "evidence": [
+            {
+              "url": "https://www.cs.cmu.edu/~15122/handouts.shtml",
+              "type": "official",
+              "date": "2026-12",
+              "note": "15-122 F26 handouts: lectures, programming assignments, guides"
+            },
+            {
+              "url": "https://www.cs.cmu.edu/~15122-archive/f25/handouts.shtml",
+              "type": "official",
+              "date": "2025-08",
+              "note": "15-122 F25 archived handouts (same assignment list)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Check-ins",
+          "aliases": [
+            "Checkin"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Weekly proctored \"Checkins\" replace midterms in F26; new format.",
+          "evidence": [
+            {
+              "url": "https://www.cs.cmu.edu/~15122/schedule.shtml",
+              "type": "official",
+              "date": "2026-12",
+              "note": "15-122 F26 schedule/config: Checkins, Autolab, programming homework"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Autolab",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Where all 122 programming homework is submitted.",
+          "evidence": [
+            {
+              "url": "https://www.cs.cmu.edu/~15122/schedule.shtml",
+              "type": "official",
+              "date": "2026-12",
+              "note": "15-122 F26 schedule/config: Checkins, Autolab, programming homework"
+            },
+            {
+              "url": "https://www.cs.cmu.edu/~15122/handouts.shtml",
+              "type": "official",
+              "date": "2026-12",
+              "note": "15-122 F26 handouts: lectures, programming assignments, guides"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Linux terminal",
+          "aliases": [
+            "Terminal",
+            "Command line",
+            "Unix terminal"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Course guide \"How to Use the Linux Terminal\"; students compile with cc0 there.",
+          "evidence": [
+            {
+              "url": "https://www.cs.cmu.edu/~15122/handouts.shtml",
+              "type": "official",
+              "date": "2026-12",
+              "note": "15-122 F26 handouts: lectures, programming assignments, guides"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "Honk (and Chonk)",
+          "reason": "The 15-122 goose mascot on the staff page (https://www.cs.cmu.edu/~15122/schedule.shtml config); delightful but not a topic, tool or assignment. Reviewer may add as a tenured answer."
+        },
+        {
+          "candidate": "Vim / VS Code",
+          "reason": "Course guides exist but the tools are generic."
+        },
+        {
+          "candidate": "Exp",
+          "reason": "Assignment name only; unclear what students call it."
+        },
+        {
+          "candidate": "Generic Queues",
+          "reason": "Covered by live \"Generic data structures\"."
+        }
+      ],
+      "aliasSuggestions": [
+        {
+          "answer": "Gap buffers",
+          "add": [
+            "Editor"
+          ],
+          "evidence": "https://www.cs.cmu.edu/~15122/handouts.shtml (assignment \"Editor\")"
+        },
+        {
+          "answer": "Two's complement",
+          "add": [
+            "Ints",
+            "Integers"
+          ],
+          "evidence": "Lecture 2 \"Ints\""
+        },
+        {
+          "answer": "Doslingos",
+          "add": [
+            "Dos Lingos"
+          ],
+          "evidence": "Assignment \"Dos Lingos\""
+        }
+      ]
+    },
+    {
+      "id": "x2-15150-concept",
+      "q": "Name a 15-150 concept",
+      "status": "shipped",
+      "existingPrompt": "Name a 15-150 concept",
+      "inclusionRule": "A concept taught as a lecture, lab or homework topic in 15-150, per the official course pages or the course-staff SML Help reference site.",
+      "edgeCases": [
+        "Library and assignment names (Polysort, Matrix) are not concepts.",
+        "Cost analysis is kept separate from Work and span because the lectures teach it as asymptotic analysis of recurrences."
+      ],
+      "gem": null,
+      "answers": [
+        {
+          "canonical": "Imperative programming",
+          "aliases": [
+            "References",
+            "Ref cells",
+            "ref",
+            "Mutable state",
+            "Mutation"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Lecture 21 and the Lazy/Imperative lab; late-term topic.",
+          "evidence": [
+            {
+              "url": "https://www.cs.cmu.edu/~15150/lect.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "15-150 F26 lecture schedule"
+            },
+            {
+              "url": "https://www.cs.cmu.edu/~15150/assign.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "15-150 F26 labs and homeworks"
+            },
+            {
+              "url": "https://smlhelp.github.io/book/docs/concepts/imperative/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "SML Help (15-150 staff reference site, linked from course resources): Imperative Programming, ref cells"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Cost analysis",
+          "aliases": [
+            "Asymptotic analysis",
+            "Big-O"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Lectures 6-8 \"Cost Analysis\"; students more often say work/span.",
+          "evidence": [
+            {
+              "url": "https://www.cs.cmu.edu/~15150/lect.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "15-150 F26 lecture schedule"
+            },
+            {
+              "url": "https://smlhelp.github.io/book/docs/concepts/asymptotic/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "SML Help (15-150 staff reference site, linked from course resources): Asymptotic Analysis"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Specifications",
+          "aliases": [
+            "Specs",
+            "REQUIRES",
+            "ENSURES",
+            "Requires and ensures"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Every 150 function is written with REQUIRES/ENSURES specs.",
+          "evidence": [
+            {
+              "url": "https://smlhelp.github.io/book/docs/concepts/recursion/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "SML Help (15-150 staff reference site, linked from course resources): REQUIRES/ENSURES spec examples"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Lists",
+          "aliases": [
+            "List",
+            "Lists and structural induction"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Lecture 4; basic but generic.",
+          "evidence": [
+            {
+              "url": "https://www.cs.cmu.edu/~15150/lect.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "15-150 F26 lecture schedule"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Trees",
+          "aliases": [
+            "Binary trees",
+            "Tree",
+            "Tree recursion"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Tree datatypes appear throughout; SML Help Trees page.",
+          "evidence": [
+            {
+              "url": "https://smlhelp.github.io/book/docs/concepts/recursion/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "SML Help (15-150 staff reference site, linked from course resources): Trees"
+            },
+            {
+              "url": "https://www.cs.cmu.edu/~15150/assign.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "15-150 F26 labs and homeworks"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Records",
+          "aliases": [
+            "Record types"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "SML Help \"Beyond\" section; minor topic.",
+          "evidence": [
+            {
+              "url": "https://smlhelp.github.io/book/docs/concepts/beyond/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "SML Help (15-150 staff reference site, linked from course resources): Records"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Partial application",
+          "aliases": [
+            "Partial evaluation"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "SML Help \"Common HOFs and Partial Evaluation\"; overlaps currying.",
+          "evidence": [
+            {
+              "url": "https://smlhelp.github.io/book/docs/concepts/hof/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "SML Help (15-150 staff reference site, linked from course resources): Partial Evaluation"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Evaluation",
+          "aliases": [
+            "Evaluation semantics",
+            "Stepping",
+            "Evaluation order"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "SML Help basics page on evaluation and valuability.",
+          "evidence": [
+            {
+              "url": "https://smlhelp.github.io/book/docs/concepts/basic/eval/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "SML Help (15-150 staff reference site, linked from course resources): Evaluation"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "Polysort",
+          "reason": "Homework name, not a concept."
+        },
+        {
+          "candidate": "PL Theory",
+          "reason": "Bonus lecture only."
+        },
+        {
+          "candidate": "Proofs / proof guidelines",
+          "reason": "Covered by live Induction."
+        }
+      ]
+    },
+    {
+      "id": "x2-15112-topic",
+      "q": "Name a 15-112 topic, tool, or assignment",
+      "status": "shipped",
+      "existingPrompt": "Name a 15-112 topic, tool, or assignment",
+      "inclusionRule": "A topic, named example, tool, assignment or course event on an official 15-112 course site (cs.cmu.edu/~112*) from 2019 onward (same rule as acad2-112-topic).",
+      "edgeCases": [
+        "Named homework problems count (wordSearch, Caesar cipher) because students remember them by name; tiny helper functions do not.",
+        "Comps are now explained on the Comp1 page, which resolves the round-2 rejection."
+      ],
+      "gem": null,
+      "answers": [
+        {
+          "canonical": "Comps",
+          "aliases": [
+            "Comp",
+            "Comp retakes",
+            "Comp Prep",
+            "Competency checks"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Weekly in-class Comp quizzes and retakes on the F26 schedule.",
+          "evidence": [
+            {
+              "url": "https://www.cs.cmu.edu/~112/schedule.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "15-112 F26 schedule"
+            },
+            {
+              "url": "https://www.cs.cmu.edu/~112/notes/Comp1.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "15-112 F26 notes: Comp1 instructions"
+            },
+            {
+              "url": "https://www.cs.cmu.edu/~112/notes/Prep1.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "15-112 F26 notes: Comp-Prep1"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Mini-Project",
+          "aliases": [
+            "Hw7 mini-project"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Hw7 (Mini-Project) in F26.",
+          "evidence": [
+            {
+              "url": "https://www.cs.cmu.edu/~112/schedule.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "15-112 F26 schedule"
+            },
+            {
+              "url": "https://www.cs.cmu.edu/~112/notes/Hw7.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "15-112 F26 notes: Homework7 (Mini-Project)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "almostEqual",
+          "aliases": [
+            "Float hazards",
+            "Hazards of float conditions"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Classic 112 helper for float comparison.",
+          "evidence": [
+            {
+              "url": "https://www.cs.cmu.edu/~112/notes/extra-topic-hazards-of-float-conditions.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "15-112 F26 notes: almostEqual"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Exceptions",
+          "aliases": [
+            "try and except",
+            "try/except"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "F22 notes on Exceptions; F26 extra topic \"Using try and except\".",
+          "evidence": [
+            {
+              "url": "https://www.cs.cmu.edu/~112-f22/notes/notes-exceptions.html",
+              "type": "official",
+              "date": "2022-09",
+              "note": "15-112 F22: Exceptions notes"
+            },
+            {
+              "url": "https://www.cs.cmu.edu/~112/notes/Week2.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "15-112 F26 notes: extra topic try/except"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Debugging",
+          "aliases": [
+            "Debugging notes"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "F22 notes-debugging.",
+          "evidence": [
+            {
+              "url": "https://www.cs.cmu.edu/~112-f22/notes/notes-debugging.html",
+              "type": "official",
+              "date": "2022-09",
+              "note": "15-112 F22: Debugging notes"
+            },
+            {
+              "url": "https://www.cs.cmu.edu/~112-f22/schedule.html",
+              "type": "official",
+              "date": "2022-09",
+              "note": "15-112 F22 schedule (notes links)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Caesar cipher",
+          "aliases": [
+            "applyCaesarCipher",
+            "Caesar"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "F22 Hw3 problem.",
+          "evidence": [
+            {
+              "url": "https://www.cs.cmu.edu/~112-f22/notes/hw3.html",
+              "type": "official",
+              "date": "2022-09",
+              "note": "15-112 F22: F22 homework problem"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "wordSearch",
+          "aliases": [
+            "makeWordSearch"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Classic 2D-list case study and Hw5 problem.",
+          "evidence": [
+            {
+              "url": "https://www.cs.cmu.edu/~112-f22/notes/hw5.html",
+              "type": "official",
+              "date": "2022-09",
+              "note": "15-112 F22: F22 homework problem"
+            },
+            {
+              "url": "https://www.cs.cmu.edu/~112-f22/notes/2d-list-case-studies.html",
+              "type": "official",
+              "date": "2022-09",
+              "note": "15-112 F22: 2D list case studies"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Freddy Fractal Viewer",
+          "aliases": [
+            "Freddy fractal"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "F22 Hw9 recursion problem.",
+          "evidence": [
+            {
+              "url": "https://www.cs.cmu.edu/~112-f22/notes/hw9.html",
+              "type": "official",
+              "date": "2022-09",
+              "note": "15-112 F22: F22 homework problem"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Knight's Tour",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "F22 Hw10 backtracking problem.",
+          "evidence": [
+            {
+              "url": "https://www.cs.cmu.edu/~112-f22/notes/hw10.html",
+              "type": "official",
+              "date": "2022-09",
+              "note": "15-112 F22: F22 homework problem"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "King's Tour",
+          "aliases": [
+            "isKingsTour"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "F22 Hw5 2D-list problem.",
+          "evidence": [
+            {
+              "url": "https://www.cs.cmu.edu/~112-f22/notes/hw5.html",
+              "type": "official",
+              "date": "2022-09",
+              "note": "15-112 F22: F22 homework problem"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Magic square",
+          "aliases": [
+            "isMagicSquare"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "F22 Hw5 problem.",
+          "evidence": [
+            {
+              "url": "https://www.cs.cmu.edu/~112-f22/notes/hw5.html",
+              "type": "official",
+              "date": "2022-09",
+              "note": "15-112 F22: F22 homework problem"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "playPig",
+          "aliases": [
+            "Pig",
+            "Pig dice game"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "F22 Hw2 problem.",
+          "evidence": [
+            {
+              "url": "https://www.cs.cmu.edu/~112-f22/notes/hw2.html",
+              "type": "official",
+              "date": "2022-09",
+              "note": "15-112 F22: F22 homework problem"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Carryless arithmetic",
+          "aliases": [
+            "carrylessAdd",
+            "carrylessMultiply"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "F22 Hw2 problems.",
+          "evidence": [
+            {
+              "url": "https://www.cs.cmu.edu/~112-f22/notes/hw2.html",
+              "type": "official",
+              "date": "2022-09",
+              "note": "15-112 F22: F22 homework problem"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Little Alchemy",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "F22 Hw8 sets/dicts problem.",
+          "evidence": [
+            {
+              "url": "https://www.cs.cmu.edu/~112-f22/notes/hw8.html",
+              "type": "official",
+              "date": "2022-09",
+              "note": "15-112 F22: F22 homework problem"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "bestScrabbleScore",
+          "aliases": [
+            "Scrabble"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "F22 Hw4 problem.",
+          "evidence": [
+            {
+              "url": "https://www.cs.cmu.edu/~112-f22/notes/hw4.html",
+              "type": "official",
+              "date": "2022-09",
+              "note": "15-112 F22: F22 homework problem"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Mastermind",
+          "aliases": [
+            "mastermindScore"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "F22 Hw3 problem.",
+          "evidence": [
+            {
+              "url": "https://www.cs.cmu.edu/~112-f22/notes/hw3.html",
+              "type": "official",
+              "date": "2022-09",
+              "note": "15-112 F22: F22 homework problem"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Yahtzee",
+          "aliases": [
+            "playThreeDiceYahtzee",
+            "Three-dice Yahtzee"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "F22 Hw1 bonus problem.",
+          "evidence": [
+            {
+              "url": "https://www.cs.cmu.edu/~112-f22/notes/hw1.html",
+              "type": "official",
+              "date": "2022-09",
+              "note": "15-112 F22: F22 homework problem"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Look-and-say",
+          "aliases": [
+            "inverseLookAndSay"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "F22 Hw4 problem.",
+          "evidence": [
+            {
+              "url": "https://www.cs.cmu.edu/~112-f22/notes/hw4.html",
+              "type": "official",
+              "date": "2022-09",
+              "note": "15-112 F22: F22 homework problem"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Game trees",
+          "aliases": [
+            "GameTree",
+            "NimGameTree",
+            "Nim"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "F22 Hw10 OOP/recursion problems.",
+          "evidence": [
+            {
+              "url": "https://www.cs.cmu.edu/~112-f22/notes/hw10.html",
+              "type": "official",
+              "date": "2022-09",
+              "note": "15-112 F22: F22 homework problem"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "String formatting",
+          "aliases": [
+            "f-string formatting",
+            "Format strings"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "F26 Week 2 extra topic.",
+          "evidence": [
+            {
+              "url": "https://www.cs.cmu.edu/~112/notes/Week2.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "15-112 F26 notes: extra topic f-strings"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Walrus operator",
+          "aliases": [
+            "Walrus"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "F26 Week 2 extra topic.",
+          "evidence": [
+            {
+              "url": "https://www.cs.cmu.edu/~112/notes/Week2.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "15-112 F26 notes: extra topic walrus operator"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Special methods",
+          "aliases": [
+            "Dunder methods",
+            "Magic methods"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "F26 OOP extra topic.",
+          "evidence": [
+            {
+              "url": "https://www.cs.cmu.edu/~112/notes/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "15-112 F26 notes: directory lists extra-topic-special-methods.html"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "File IO",
+          "aliases": [
+            "Files",
+            "Recursion and files",
+            "Basic file IO"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "F26 extra topics on file IO.",
+          "evidence": [
+            {
+              "url": "https://www.cs.cmu.edu/~112/notes/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "15-112 F26 notes: directory lists extra-topic-basic-file-io.html and extra-topic-recursion-and-files.html"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Robotics",
+          "aliases": [
+            "Robotics advanced topic"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "F26 Advanced Topic lecture (Week 7).",
+          "evidence": [
+            {
+              "url": "https://www.cs.cmu.edu/~112/notes/advanced-topic-robotics.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "15-112 F26 notes: Advanced Topic: Robotics"
+            },
+            {
+              "url": "https://www.cs.cmu.edu/~112/notes/Week7.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "15-112 F26 notes: Week7 plan"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "PracticeQuizzer",
+          "aliases": [
+            "112 PracticeQuizzer"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Comp-prep tool introduced in the first F26 lecture.",
+          "evidence": [
+            {
+              "url": "https://www.cs.cmu.edu/~112/notes/Week1.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "15-112 F26 notes: Comp Prep with the 112 PracticeQuizzer"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Student Contract",
+          "aliases": [
+            "112 Student Contract"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Signed in Prep1.",
+          "evidence": [
+            {
+              "url": "https://www.cs.cmu.edu/~112/notes/Prep1.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "15-112 F26 notes: 112 Student Contract"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "SQL advanced topic",
+          "aliases": [
+            "SQL"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "F22 notes-sql advanced topic.",
+          "evidence": [
+            {
+              "url": "https://www.cs.cmu.edu/~112-f22/notes/notes-sql.html",
+              "type": "official",
+              "date": "2022-09",
+              "note": "15-112 F22: SQL notes"
+            },
+            {
+              "url": "https://www.cs.cmu.edu/~112-f22/schedule.html",
+              "type": "official",
+              "date": "2022-09",
+              "note": "15-112 F22 schedule (notes links)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "C++ advanced topic",
+          "aliases": [
+            "C++"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "F22 notes-c-plus-plus advanced topic.",
+          "evidence": [
+            {
+              "url": "https://www.cs.cmu.edu/~112-f22/notes/notes-c-plus-plus.html",
+              "type": "official",
+              "date": "2022-09",
+              "note": "15-112 F22: C++ notes"
+            },
+            {
+              "url": "https://www.cs.cmu.edu/~112-f22/schedule.html",
+              "type": "official",
+              "date": "2022-09",
+              "note": "15-112 F22 schedule (notes links)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "Kiro (IDE)",
+          "reason": "Named only in F26 Hw7; too new."
+        },
+        {
+          "candidate": "Snake, Pygame, VS Code",
+          "reason": "Rejected in round 2; nothing new found."
+        },
+        {
+          "candidate": "Quizzes / Midterms / Labs / Preps",
+          "reason": "Generic course structure."
+        },
+        {
+          "candidate": "getKthDigit, nearestOdd and other one-line helpers",
+          "reason": "Too small to be remembered by name."
+        }
+      ]
+    },
+    {
+      "id": "x2-cmu-language",
+      "q": "Name a programming language taught in a CMU course",
+      "status": "shipped",
+      "existingPrompt": "Name a programming language taught in a CMU course",
+      "inclusionRule": "A programming, hardware-description, query or proof language that a CMU credit course (including StuCo) teaches or uses as its main language for assignments, per an official course page.",
+      "edgeCases": [
+        "Proof assistants and verification languages (Lean, Why3) count because students write programs in them.",
+        "Frameworks (Rails, PyTorch) are aliases of their language or excluded."
+      ],
+      "gem": null,
+      "answers": [
+        {
+          "canonical": "Lean",
+          "aliases": [
+            "Lean 4",
+            "Lean prover"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "15-311 Logic and Mechanized Reasoning teaches Lean.",
+          "evidence": [
+            {
+              "url": "https://www.cs.cmu.edu/~mheule/15311-s25/",
+              "type": "official",
+              "date": "2025-01",
+              "note": "15-311 S25: \"a functional programming language, Lean\""
+            },
+            {
+              "url": "https://www.cs.cmu.edu/~mheule/15311-s24/",
+              "type": "official",
+              "date": "2024-01",
+              "note": "15-311 S24 page"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Ruby",
+          "aliases": [
+            "Ruby on Rails",
+            "Rails"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "67-272 Application Design and Development (Heimann) is a Rails course.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/information-systems/images/syllabi/67272-app-des-dev-s17.pdf",
+              "type": "official",
+              "date": "2017",
+              "note": "67-272 S17 syllabus (Heimann)"
+            },
+            {
+              "url": "https://sambuz.com/doc/basic-rails-projects-ppt-presentation-1036076",
+              "type": "studentPress",
+              "date": "undated",
+              "note": "\"Basic Rails Projects, Professor Larry Heimann, Application Design & Development\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Swift",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "StuCo 98-222 Intro to iOS Development teaches Swift.",
+          "evidence": [
+            {
+              "url": "https://www.andrew.cmu.edu/course/98-222",
+              "type": "official",
+              "date": "undated",
+              "note": "98-222 page: \"the basics of Swift, Xcode, and Cocoa Touch\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "RISC-V",
+          "aliases": [
+            "RISC-V assembly"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "18-447 uses the RISC-V edition of Patterson & Hennessy.",
+          "evidence": [
+            {
+              "url": "https://www.ece.cmu.edu/~ece447/",
+              "type": "official",
+              "date": "2026",
+              "note": "18-447 (James Hoe): Computer Organization and Design RISC-V Edition"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Prolog",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "15-317 Constructive Logic teaches backward logic programming in Prolog.",
+          "evidence": [
+            {
+              "url": "https://www.cs.cmu.edu/~fp/courses/15317-s23/",
+              "type": "official",
+              "date": "2023-01",
+              "note": "15-317 S23 topics: \"Backward logic programming; Prolog\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Datalog",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "15-317 forward logic programming.",
+          "evidence": [
+            {
+              "url": "https://www.cs.cmu.edu/~fp/courses/15317-s23/",
+              "type": "official",
+              "date": "2023-01",
+              "note": "15-317 S23 topics: \"Forward logic programming; Datalog\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Why3",
+          "aliases": [
+            "WhyML"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "15-414 Bug Catching uses the Why3 platform.",
+          "evidence": [
+            {
+              "url": "https://www.cs.cmu.edu/~15414/",
+              "type": "official",
+              "date": "2026",
+              "note": "15-414: \"how to use the Why3 deductive verification platform\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Mathematica",
+          "aliases": [
+            "Wolfram Language",
+            "Wolfram"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "15-354 CDM (Sutner) uses Mathematica as its workhorse.",
+          "evidence": [
+            {
+              "url": "https://www.cs.cmu.edu/~cdm/",
+              "type": "official",
+              "date": "2026",
+              "note": "15-354 page: \"I will use the computer algebra system Mathematica as a workhorse\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Nyquist",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Dannenberg's music language used in 15-322 Intro to Computer Music.",
+          "evidence": [
+            {
+              "url": "https://www.cs.cmu.edu/~music/icm/",
+              "type": "official",
+              "date": "undated",
+              "note": "Intro to Computer Music page: \"the Nyquist programming language\""
+            },
+            {
+              "url": "https://www.cs.cmu.edu/~rbd/doc/nyquist/",
+              "type": "official",
+              "date": "undated",
+              "note": "Nyquist manual"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Lisp",
+          "aliases": [
+            "Scheme"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "15-112 advanced topic writes a Lisp interpreter.",
+          "evidence": [
+            {
+              "url": "https://www.cs.cmu.edu/~112/notes/advanced-topic-lisp.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "15-112 F26 notes: Writing an Interpreter (for Lisp)"
+            },
+            {
+              "url": "https://www.cs.cmu.edu/~112/notes/Week7.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "15-112 F26 notes: Week 7 advanced topic"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "KeYmaera X",
+          "reason": "A prover tool for 15-424, not a language; course not in SOC F25-S27."
+        },
+        {
+          "candidate": "Haskell",
+          "reason": "No CMU course page found (search found none)."
+        },
+        {
+          "candidate": "HTML/CSS",
+          "reason": "Markup; no course page fetched within budget."
+        },
+        {
+          "candidate": "C#",
+          "reason": "Unity courses not verified."
+        }
+      ]
+    },
+    {
+      "id": "x2-cmu-website",
+      "q": "Name a website or system CMU students use",
+      "status": "shipped",
+      "existingPrompt": "Name a website or system CMU students use",
+      "inclusionRule": "A website, app, network or IT system provided by CMU (or run for CMU students) that undergraduates use, per cmu.edu Computing Services or another official page.",
+      "edgeCases": [
+        "Networks count alongside CMU-SECURE (already live).",
+        "Generic consumer apps only count when CMU provisions them (CMU Gmail, ChatGPT Edu)."
+      ],
+      "gem": null,
+      "answers": [
+        {
+          "canonical": "Gmail",
+          "aliases": [
+            "CMU Gmail",
+            "Google Workspace",
+            "Google Mail",
+            "Andrew email"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Student email is Google; checklist step \"Access your CMU Gmail account\".",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/computing/start/students.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Computing Services: Tech Quick Start for Students checklist"
+            },
+            {
+              "url": "https://www.cmu.edu/computing/services/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Computing Services: Google Mail"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Google Drive",
+          "aliases": [
+            "Drive"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "CMU Google storage.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/computing/services/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Computing Services: service catalog navigation lists this service"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Microsoft 365",
+          "aliases": [
+            "Office 365",
+            "Microsoft Office",
+            "OneDrive"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Free Office for students; install before arrival.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/computing/start/students.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Computing Services: Tech Quick Start for Students checklist"
+            },
+            {
+              "url": "https://www.cmu.edu/computing/services/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Computing Services: service catalog navigation lists this service"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "VPN",
+          "aliases": [
+            "Cisco VPN",
+            "CMU VPN",
+            "Virtual Private Network"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Recommended to install before arrival.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/computing/start/students.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Computing Services: Tech Quick Start for Students checklist"
+            },
+            {
+              "url": "https://www.cmu.edu/computing/services/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Computing Services: service catalog navigation lists this service"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "eduroam",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Campus wireless network alongside CMU-SECURE.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/computing/services/endpoint/network-access/wireless/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Computing Services: lists CMU-SECURE, CMU-GUEST, eduroam, CMU-DEVICE"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "CMU-DEVICE",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Network for consoles and smart devices.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/computing/services/endpoint/network-access/wireless/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Computing Services: CMU-DEVICE"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "CMU-GUEST",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Guest network.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/computing/services/endpoint/network-access/wireless/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Computing Services: CMU-GUEST"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Campus printing",
+          "aliases": [
+            "Print quota",
+            "Printing",
+            "Andrew printing"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "\"Set up campus printing\" in the first-week checklist.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/computing/start/students.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Computing Services: Tech Quick Start for Students checklist"
+            },
+            {
+              "url": "https://www.cmu.edu/computing/services/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Computing Services: service catalog navigation lists this service"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Plaid Cash",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "ID-card money for printing, laundry and vending.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/idplus/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "ID+ page: Plaid Cash"
+            },
+            {
+              "url": "https://www.cmu.edu/computing/services/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Computing Services: service catalog navigation lists this service"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "My Plaid Student",
+          "aliases": [
+            "MyPlaid"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Student account and billing portal; checklist step.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/computing/start/students.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Computing Services: Tech Quick Start for Students checklist"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "PRT Ready2Ride",
+          "aliases": [
+            "Ready2Ride"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Activate the bus pass in the first month.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/computing/start/students.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Computing Services: Tech Quick Start for Students checklist"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "ChatGPT Edu",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "CMU-licensed ChatGPT.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/computing/services/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Computing Services: service catalog navigation lists this service"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "CMU Login",
+          "aliases": [
+            "Entra ID",
+            "Microsoft Entra"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "New university sign-in replacing the old Web Login.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/computing/services/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Computing Services: service catalog navigation lists this service"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Virtual Andrew",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Virtual desktop for lab software.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/computing/start/students.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Computing Services: Tech Quick Start for Students checklist"
+            },
+            {
+              "url": "https://www.cmu.edu/computing/services/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Computing Services: service catalog navigation lists this service"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Microsoft Teams",
+          "aliases": [
+            "Teams"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Provided but less used by undergrads than Zoom.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/computing/services/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Computing Services: service catalog navigation lists this service"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Google Meet",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Provided conferencing.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/computing/services/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Computing Services: service catalog navigation lists this service"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Webex",
+          "aliases": [
+            "Cisco Webex"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Provided conferencing; rare for students.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/computing/services/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Computing Services: service catalog navigation lists this service"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "LinkedIn Learning",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Free for students.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/computing/start/students.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Computing Services: Tech Quick Start for Students checklist"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "NameCoach",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "\"Record Your Name in NameCoach\" checklist step.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/computing/start/students.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Computing Services: Tech Quick Start for Students checklist"
+            },
+            {
+              "url": "https://www.cmu.edu/computing/services/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Computing Services: service catalog navigation lists this service"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Security 101",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Required security training on the checklist.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/computing/start/students.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Computing Services: Tech Quick Start for Students checklist"
+            },
+            {
+              "url": "https://www.cmu.edu/computing/services/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Computing Services: service catalog navigation lists this service"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "GitHub Enterprise",
+          "aliases": [
+            "CMU GitHub"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Code collaboration service.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/computing/services/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Computing Services: service catalog navigation lists this service"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "OH Queue",
+          "aliases": [
+            "OHQ",
+            "Office hours queue"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Course office-hours queues (15-150 cs150.cs.cmu.edu/ohq, 15-122 queue).",
+          "evidence": [
+            {
+              "url": "https://www.cs.cmu.edu/~15150/resources.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "15-150: \"We use cs150.cs.cmu.edu/ohq/ to hold office hours\""
+            },
+            {
+              "url": "https://www.cs.cmu.edu/~15122/schedule.shtml",
+              "type": "official",
+              "date": "2026-12",
+              "note": "15-122 F26 schedule/config: Checkins, Autolab, programming homework"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "CMU Eats",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "ScottyLabs dining-status site.",
+          "evidence": [
+            {
+              "url": "https://github.com/ScottyLabs/cmueats",
+              "type": "studentPress",
+              "date": "2026-12",
+              "note": "ScottyLabs repo: tracks statuses of CMU dining locations"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "Course Catalog",
+          "reason": "coursecatalog.web.cmu.edu failed TLS; not verified this round."
+        },
+        {
+          "candidate": "GET / Transloc",
+          "reason": "Not verified on an official page."
+        }
+      ],
+      "aliasSuggestions": [
+        {
+          "answer": "unix.andrew.cmu.edu",
+          "add": [
+            "Timeshare Linux"
+          ],
+          "evidence": "https://www.cmu.edu/computing/start/students.html (\"Virtual Andrew or Timeshare Linux\")"
+        }
+      ]
+    },
+    {
+      "id": "x2-cmu-professor",
+      "q": "Name a CMU professor students know from class",
+      "status": "shipped",
+      "existingPrompt": "Name a CMU professor students know from class",
+      "inclusionRule": "A CMU faculty member who has taught an undergraduate course at CMU since 2018 (including emeriti), by full name or surname; teaching staff only, no students.",
+      "edgeCases": [
+        "The live list is the S24-S25 SOC instructor list, so faculty who did not teach in those terms were missing.",
+        "Surname \"Pfenning\" is currently an alias of Andreas Pfenning; Frank Pfenning is far better known, so the alias should move (see aliasSuggestions)."
+      ],
+      "gem": null,
+      "answers": [
+        {
+          "canonical": "Michael Erdmann",
+          "aliases": [
+            "Erdmann",
+            "Mike Erdmann"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Spring 15-150 lecturer every year 2013-2026.",
+          "evidence": [
+            {
+              "url": "https://www.cs.cmu.edu/~15150/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "15-150 home page \"Past Instances\" list of instructors 2011-2026"
+            },
+            {
+              "url": "https://www.cs.cmu.edu/~15150/staff.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "15-150 staff page"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Stephen Brookes",
+          "aliases": [
+            "Steve Brookes",
+            "Brookes"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Fall 15-150 lecturer 2013-2023.",
+          "evidence": [
+            {
+              "url": "https://www.cs.cmu.edu/~15150/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "15-150 home page \"Past Instances\" list of instructors 2011-2026"
+            },
+            {
+              "url": "https://www.cs.cmu.edu/~15150/staff.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "15-150 staff page"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Frank Pfenning",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "15-317, 15-316 (F24), 15-150 (S20); creator of C0.",
+          "evidence": [
+            {
+              "url": "https://csd.cmu.edu/course/15316/f24",
+              "type": "official",
+              "date": "2024-08",
+              "note": "CSD course page: 15-316 F24 instructor Frank Pfenning"
+            },
+            {
+              "url": "https://www.cs.cmu.edu/~fp/courses/15317-s23/",
+              "type": "official",
+              "date": "2023-01",
+              "note": "15-317 S23"
+            },
+            {
+              "url": "https://www.cs.cmu.edu/~15150/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "15-150 home page \"Past Instances\" list of instructors 2011-2026"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Gary Miller",
+          "aliases": [
+            "Gary L. Miller"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "15-451 S2019/F2020 (Miller-Rabin fame).",
+          "evidence": [
+            {
+              "url": "https://www.cs.cmu.edu/~15451/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "15-451 home page list of past instances and instructors"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Henry Chai",
+          "aliases": [
+            "Chai"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "10-301/601 co-instructor F24 and S25.",
+          "evidence": [
+            {
+              "url": "https://www.cs.cmu.edu/~hchai2/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Current/previous courses: 10-301/601 F24, S25"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "James Hoe",
+          "aliases": [
+            "Hoe",
+            "James C. Hoe"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "18-447 Computer Architecture.",
+          "evidence": [
+            {
+              "url": "https://www.ece.cmu.edu/~ece447/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "18-447 page by James Hoe"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Rebecca Nugent",
+          "aliases": [
+            "Nugent"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "36-200 Reasoning with Data; SDS department head.",
+          "evidence": [
+            {
+              "url": "https://www.stat.cmu.edu/~rnugent/PUBLIC/education.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "teaching list includes 36-200"
+            },
+            {
+              "url": "https://www.stat.cmu.edu/~rnugent/PUBLIC/teaching/200syllabus.pdf",
+              "type": "official",
+              "date": "2017",
+              "note": "36-200 syllabus, instructor Rebecca Nugent"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Cosma Shalizi",
+          "aliases": [
+            "Shalizi"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "36-402 Advanced Methods for Data Analysis (S2025 listed).",
+          "evidence": [
+            {
+              "url": "https://www.stat.cmu.edu/~cshalizi/uADA/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "36-402 course page"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Anupam Gupta",
+          "aliases": [
+            "Gupta"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "15-451 S2019; theory faculty.",
+          "evidence": [
+            {
+              "url": "https://www.cs.cmu.edu/~15451/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "15-451 home page list of past instances and instructors"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Carl Kingsford",
+          "aliases": [
+            "Kingsford"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "15-451 F2018 co-instructor; comp bio.",
+          "evidence": [
+            {
+              "url": "https://www.cs.cmu.edu/~15451/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "15-451 home page list of past instances and instructors"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Deborah Brandon",
+          "aliases": [],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Math teaching professor emerita; calculus and TA supervisor.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/math/people/faculty/brandon.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Teaching Professor Emeritus page"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Russell Walker",
+          "aliases": [
+            "Russ Walker"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Math teaching professor emeritus; calculus.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/math/people/faculty/walker.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Teaching Professor Emeritus page; \"teaching calculus\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "Avrim Blum, Victor Adamchik, Jeannette Wing",
+          "reason": "Last listed teaching here before 2018 (15-451/15-150 past-instance lists); fails the since-2018 rule."
+        },
+        {
+          "candidate": "Andre Platzer",
+          "reason": "15-424 page fetched but no dated offering; moved to KIT; recheck."
+        },
+        {
+          "candidate": "Brandon Wu, Harrison Grodin and other summer 15-150 instructors",
+          "reason": "PhD students/TAs, not faculty."
+        }
+      ],
+      "aliasSuggestions": [
+        {
+          "answer": "Zeliha Dilsun Kaynar",
+          "add": [
+            "Dilsun Kaynar",
+            "Dilsun"
+          ],
+          "evidence": "https://www.cs.cmu.edu/~15150/ (\"taught by Dilsun Kaynar\")"
+        },
+        {
+          "answer": "James McCann",
+          "add": [
+            "Jim McCann"
+          ],
+          "evidence": "common usage on 15-466 pages"
+        },
+        {
+          "answer": "Phillip Gibbons",
+          "add": [
+            "Phil Gibbons"
+          ],
+          "evidence": "https://csd.cmu.edu/course/15213/f24"
+        },
+        {
+          "answer": "Rashmi Korlakai Vinayak",
+          "add": [
+            "Rashmi Vinayak"
+          ],
+          "evidence": "common short form"
+        },
+        {
+          "answer": "Pat Virtue",
+          "add": [
+            "Patrick Virtue"
+          ],
+          "evidence": "https://csd.cmu.edu/course/15281/f24 (instructor Patrick Virtue)"
+        },
+        {
+          "answer": "Andreas Pfenning",
+          "remove": [
+            "Pfenning"
+          ],
+          "why": "Move the surname alias to Frank Pfenning, the far better-known Pfenning."
+        }
+      ],
+      "notes": "Matching bug to check: judge(\"Manuel Blum\") currently scores as Rachel Mandelbaum (typo tolerance against an alias). Manuel Blum is not an answer (not teaching), but the fuzzy match is a false positive."
+    },
+    {
+      "id": "x2-cmu-acronym",
+      "q": "Name a CMU acronym or abbreviation",
+      "status": "shipped",
+      "existingPrompt": "Name a CMU acronym or abbreviation",
+      "inclusionRule": "An acronym or abbreviation used at CMU for a CMU unit, office, program, role, building or student body, attested on an official CMU page.",
+      "edgeCases": [
+        "Building codes count here (GHC and CUC are already live) as well as on the building-code prompt.",
+        "Course-staff roles count (OH and TA are live)."
+      ],
+      "gem": null,
+      "answers": [
+        {
+          "canonical": "CA",
+          "aliases": [
+            "Community Advisor"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Residence-hall student staff every first-year meets.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/housing/residential-experience/involvement-and-leadership/ra-and-ca-selection.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "RA and CA selection"
+            },
+            {
+              "url": "https://www.cmu.edu/housing/residential-experience/images-and-pdfs/ca-position-description-spring-2022.pdf",
+              "type": "official",
+              "date": "2022",
+              "note": "CA position description"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "WEH",
+          "aliases": [
+            "Wean Hall"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Building code on countless schedules.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/legend.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "HUB building-code legend (also research/evidence/campus-building-codes.md)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "DH",
+          "aliases": [
+            "Doherty Hall"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Building code; DH 2210.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/legend.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "HUB building-code legend (also research/evidence/campus-building-codes.md)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "NSH",
+          "aliases": [
+            "Newell-Simon Hall"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "SCS building code.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/legend.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "HUB building-code legend (also research/evidence/campus-building-codes.md)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "BH",
+          "aliases": [
+            "Baker Hall"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Building code.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/legend.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "HUB building-code legend (also research/evidence/campus-building-codes.md)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "PH",
+          "aliases": [
+            "Porter Hall"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Building code.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/legend.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "HUB building-code legend (also research/evidence/campus-building-codes.md)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "POS",
+          "aliases": [
+            "Posner Hall"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Building code.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/legend.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "HUB building-code legend (also research/evidence/campus-building-codes.md)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "HH",
+          "aliases": [
+            "Hamerschlag Hall"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Building code.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/legend.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "HUB building-code legend (also research/evidence/campus-building-codes.md)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "MM",
+          "aliases": [
+            "Margaret Morrison"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Building code.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/legend.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "HUB building-code legend (also research/evidence/campus-building-codes.md)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "TEP",
+          "aliases": [
+            "Tepper Quad",
+            "Tepper Building"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Building code.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/legend.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "HUB building-code legend (also research/evidence/campus-building-codes.md)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "TCS",
+          "aliases": [
+            "TCS Hall"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Building code.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/legend.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "HUB building-code legend (also research/evidence/campus-building-codes.md)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "CIC",
+          "aliases": [
+            "Collaborative Innovation Center"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Building code.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/legend.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "HUB building-code legend (also research/evidence/campus-building-codes.md)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "HBH",
+          "aliases": [
+            "Hamburg Hall"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Building code.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/legend.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "HUB building-code legend (also research/evidence/campus-building-codes.md)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "MI",
+          "aliases": [
+            "Mellon Institute"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Building code.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/legend.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "HUB building-code legend (also research/evidence/campus-building-codes.md)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "CYH",
+          "aliases": [
+            "Cyert Hall"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Building code.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/legend.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "HUB building-code legend (also research/evidence/campus-building-codes.md)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "MechE",
+          "aliases": [
+            "Mechanical Engineering"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Department abbreviation used in SOC.",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SOCServlet/search",
+              "type": "official",
+              "date": "2026-12",
+              "note": "SOC department label \"MechE\" (research/data/soc-instructors.json)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "ChemE",
+          "aliases": [
+            "Chemical Engineering"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Department abbreviation used in SOC.",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SOCServlet/search",
+              "type": "official",
+              "date": "2026-12",
+              "note": "SOC department label \"ChemE\" (research/data/soc-instructors.json)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "C@CM",
+          "aliases": [
+            "Computing at Carnegie Mellon",
+            "Computing @ Carnegie Mellon"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Old name of the required first-year course 99-101.",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SOCServlet/courseDetails?COURSE=99101&SEMESTER=F26",
+              "type": "official",
+              "date": "2026-12",
+              "note": "99-101 (live course answer carries C@CM alias)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "I&A",
+          "aliases": [
+            "Interpretation and Argument"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "76-101 nickname.",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SOCServlet/courseDetails?COURSE=76101&SEMESTER=F26",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Schedule of Classes F26 lists 76-101 (research/data/soc-courses.json)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "BHA",
+          "aliases": [
+            "Bachelor of Humanities and Arts"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "BXA degree.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/bxa/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "BXA page: BHA, BSA, BCSA degrees"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "BSA",
+          "aliases": [
+            "Bachelor of Science and Arts"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "BXA degree.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/bxa/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "BXA page: BHA, BSA, BCSA degrees"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "BCSA",
+          "aliases": [
+            "Bachelor of Computer Science and Arts"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "BXA degree.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/bxa/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "BXA page: BHA, BSA, BCSA degrees"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "SASC",
+          "aliases": [
+            "Student Academic Success Center"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Tutoring and peer support.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/student-success/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "SASC"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "GSA",
+          "aliases": [
+            "Graduate Student Assembly"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Graduate student government.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/stugov/gsa/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Graduate Student Assembly (GSA)"
+            },
+            {
+              "url": "https://tartanconnect.cmu.edu/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "TartanConnect listing (snapshot research/data/tartanconnect-clubs.csv)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "SURF",
+          "aliases": [
+            "Summer Undergraduate Research Fellowship"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Sister of the live gem SURG.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/uro/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "SURF"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "SDC",
+          "aliases": [
+            "Student Dormitory Council"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Booth and Buggy org.",
+          "evidence": [
+            {
+              "url": "https://tartanconnect.cmu.edu/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "TartanConnect: Student Dormitory Council (SDC) (snapshot research/data/tartanconnect-clubs.csv)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "SIT",
+          "aliases": [
+            "Student Involvement and Traditions"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Office of Student Involvement and Traditions.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/student-affairs/sit/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Student Involvement and Traditions"
+            },
+            {
+              "url": "https://tartanconnect.cmu.edu/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "TartanConnect: Office of Student Involvement and Traditions (SIT) (snapshot research/data/tartanconnect-clubs.csv)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "CSDI",
+          "aliases": [
+            "Center for Student Diversity and Inclusion"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Diversity center.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/student-diversity/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Center for Student Diversity and Inclusion"
+            },
+            {
+              "url": "https://www.cs.cmu.edu/~15150/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "csdi@andrew.cmu.edu"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "CBD",
+          "aliases": [
+            "Computational Biology Department"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "SCS department label in SOC.",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SOCServlet/search",
+              "type": "official",
+              "date": "2026-12",
+              "note": "SOC department label \"CBD\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "CMIST",
+          "aliases": [
+            "Institute for Strategy and Technology"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "SOC department label.",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SOCServlet/search",
+              "type": "official",
+              "date": "2026-12",
+              "note": "SOC: Institute for Strategy & Technology (CMIST)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "NREC",
+          "aliases": [
+            "National Robotics Engineering Center"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "RI center in Lawrenceville.",
+          "evidence": [
+            {
+              "url": "https://www.nrec.ri.cmu.edu/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "NREC"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "CERT",
+          "aliases": [
+            "CERT Division",
+            "Computer Emergency Response Team"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "SEI division.",
+          "evidence": [
+            {
+              "url": "https://www.sei.cmu.edu/about/divisions/cert/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "CERT Division"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "GSIA",
+          "aliases": [
+            "Graduate School of Industrial Administration"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Tepper's name 1949-2004.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Tepper_School_of_Business",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Formerly Graduate School of Industrial Administration (1949-2004)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "MMCC",
+          "aliases": [
+            "Margaret Morrison Carnegie College"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Historic women's college; acronym not seen on the page.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Margaret_Morrison_Carnegie_College",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "full name only"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "P/W",
+          "reason": "Seen on the 15-112 schedule (\"P/W Deadline\") but meaning not confirmed on a registrar page."
+        },
+        {
+          "candidate": "SHS, GCC, OCSI, CNBC, ODR",
+          "reason": "Fetched pages did not show the acronym; recheck."
+        },
+        {
+          "candidate": "PRT",
+          "reason": "Pittsburgh transit, not a CMU acronym."
+        }
+      ],
+      "notes": "Live answers \"asa\", \"sura\" and \"huray\" are lowercase entries with no expansion; check whether they are review-board typos."
+    }
+  ]
+}

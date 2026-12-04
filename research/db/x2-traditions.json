@@ -1,0 +1,3965 @@
+{
+  "category": "x2-traditions",
+  "researchedAt": "2026-12-04",
+  "prompts": [
+    {
+      "id": "x2-tradition",
+      "q": "Name a CMU tradition",
+      "status": "shipped",
+      "existingPrompt": "Name a CMU tradition",
+      "inclusionRule": "A recurring, named CMU custom or event that students or the university call a tradition (listed on a CMU traditions page or recurring in CMU news); generic university milestones (Commencement, Orientation) are excluded.",
+      "edgeCases": [
+        "Programs CMU files under \"traditions\" (Arts Pass, Emerging Leaders, Pittsburgh Connections) are included at tenured because the official traditions pages list them; reviewer may cut them as programs rather than traditions.",
+        "Commencement, First-Year Orientation and New Graduate Student Orientation are listed on the official page but every university has them: rejected, as in the earlier round.",
+        "Carnegie Cup / House Wars is the Orientation closing competition; it recurs every year and is a tradition in its own right."
+      ],
+      "gem": null,
+      "answers": [
+        {
+          "canonical": "Carnegie Cup",
+          "aliases": [
+            "House Wars",
+            "Carnegie Cup trophy"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Every first-year plays House Wars at the end of Orientation; recurring since at least 2007.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2019/august/house-wars-2019.html",
+              "type": "official",
+              "date": "2019-08",
+              "note": "House Wars 2019 story"
+            },
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2026/august/future-stars-align-class-of-2030-arrives-on-campus",
+              "type": "official",
+              "date": "2026-08",
+              "note": "Carnegie Cup closes Orientation"
+            },
+            {
+              "url": "https://www.cmu.edu/homepage/beyond/2007/summer/orientation-2007.shtml",
+              "type": "official",
+              "date": "2007-08",
+              "note": "House Wars in 2007 Orientation"
+            },
+            {
+              "url": "https://the-tartan.org/2024/03/25/edboard-a-mid-year-reflection-on-o-week/",
+              "type": "studentPress",
+              "date": "2024-03",
+              "note": "Student reflection on O-week"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Family Weekend",
+          "aliases": [
+            "Family and Friends Weekend",
+            "Parents Weekend"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Annual fall weekend on both official traditions pages; Scotty Saturday sits inside it.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/student-affairs/sit/traditions/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "University-wide programs: Family Weekend"
+            },
+            {
+              "url": "https://www.cmu.edu/student-affairs/sit/traditions/index-original.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Family Weekend listed"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Carnival Concert",
+          "aliases": [
+            "AB Concert",
+            "Spring Carnival Concert",
+            "AB Concerts"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Activities Board concert listed as a Carnival-weekend tradition; everyone knows it but few file it under \"traditions\".",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/student-affairs/sit/traditions/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Activities Board Speakers Night and Carnival Concert"
+            },
+            {
+              "url": "https://www.springcarnival.org/events.shtml",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Featured event: CONCERT by AB Concerts"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Build18",
+          "aliases": [
+            "Build 18"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "ECE week of building at the start of spring term; well known among engineers.",
+          "evidence": [
+            {
+              "url": "https://www.ece.cmu.edu/student-resources/traditions.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "ECE traditions: Build18"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Winter FAIR",
+          "aliases": [
+            "Winter Fair",
+            "Winter Activities Fair"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Spring-semester sibling of the FAIR; much less known.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/student-affairs/sit/traditions/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Winter Fair listed"
+            },
+            {
+              "url": "https://www.cmu.edu/about/traditions",
+              "type": "official",
+              "date": "2026-12",
+              "note": "The FAIR and Winter FAIR"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Democracy Day",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Civic-engagement day on the official traditions pages; few students would name it.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/student-affairs/sit/traditions/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Democracy Day listed"
+            },
+            {
+              "url": "https://www.cmu.edu/student-affairs/sit/traditions/student-driven.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Photo caption: Democracy Day screen-printed totes"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Senior Leadership Recognition",
+          "aliases": [
+            "Senior Leadership Awards"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Commencement-weekend honour; known mostly to nominees.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/student-affairs/sit/traditions/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Senior Leadership Recognition"
+            },
+            {
+              "url": "https://www.cmu.edu/about/traditions",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Senior Leadership Recognition"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "ECE Day",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "ECE picnic on the last day of spring classes; one department.",
+          "evidence": [
+            {
+              "url": "https://www.ece.cmu.edu/student-resources/traditions.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "ECE Day on Hamerschlag mall"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Tartans Got Talent",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Carnival-weekend talent show in CMU news 2018 and 2019.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2018/april/spring-carnival.html",
+              "type": "official",
+              "date": "2018-04",
+              "note": "Tartans Got Talent, $1,000 grand prize"
+            },
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2019/april/spring-carnival-world-of-fun.html",
+              "type": "official",
+              "date": "2019-04",
+              "note": "Tartans Got Talent talent show"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Sleeping Bag Weekend",
+          "aliases": [
+            "Celebration of Diversity Weekend"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Overnight admitted-student weekend; student hosts remember it, few others.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2018/april/spring-carnival.html",
+              "type": "official",
+              "date": "2018-04",
+              "note": "Build Week and Sleeping Bag Weekend mentioned"
+            },
+            {
+              "url": "https://talk.collegeconfidential.com/t/celebration-of-diversity-sleeping-bag-weekend/781845",
+              "type": "social",
+              "date": "n.d.",
+              "note": "Applicant forum thread on the weekend"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Arts Pass",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Free museum access listed on the official traditions page; a program more than a ritual.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/about/traditions",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Arts Pass"
+            },
+            {
+              "url": "https://www.cmu.edu/student-affairs/sit/traditions/index-original.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Arts Pass: free admission to eight venues"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Pittsburgh Connections",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Subsidised outings listed under traditions; few would call it one.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/about/traditions",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Pittsburgh Connections"
+            },
+            {
+              "url": "https://www.cmu.edu/student-affairs/sit/traditions/index-original.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Pittsburgh Connections"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Emerging Leaders",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "First-year leadership programme on the traditions pages.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/about/traditions",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Emerging Leaders"
+            },
+            {
+              "url": "https://www.cmu.edu/student-affairs/sit/traditions/index-original.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Emerging Leaders"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Community Engagement Fair",
+          "aliases": [
+            "Service Fair"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Listed on the older official traditions page; obscure.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/student-affairs/sit/traditions/index-original.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Community Engagement Fair"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Do A Flip",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "CMU Tricking yearly gathering, profiled by Student Affairs as a student-driven tradition; very niche.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/student-affairs/sit/traditions/student-driven.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Do A Flip: CMU Tricking spring gathering"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "King Arthur's Quest",
+          "aliases": [
+            "King Arthur",
+            "Patsy"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Kiltie Band skit at home games; Wikipedia only.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Carnegie_Mellon_University_traditions",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "King Arthur's Quest with steed Patsy"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "Commencement",
+          "reason": "Every university has one (listed by CMU, but not CMU-specific)."
+        },
+        {
+          "candidate": "First-Year Orientation / New Graduate Student Orientation",
+          "reason": "Generic; Orientation has its own prompt."
+        },
+        {
+          "candidate": "Senior Engagement",
+          "reason": "Umbrella programme name, not a tradition."
+        },
+        {
+          "candidate": "Polar Plunge, TartanHacks, Ceilidh Weekend",
+          "reason": "Search found no CMU source calling them traditions; leads only."
+        }
+      ]
+    },
+    {
+      "id": "x2-mascot",
+      "q": "Name a CMU mascot, symbol, or school-spirit thing",
+      "status": "shipped",
+      "existingPrompt": "Name a CMU mascot, symbol, or school-spirit thing",
+      "inclusionRule": "An official or widely recognised CMU symbol, mascot item, song, color, cheer or spirit custom documented by CMU or a reference source.",
+      "edgeCases": [
+        "These verified answers were proposed once before (expand-mascot-spirit) and that expansion was \"cut on review\"; re-offered here answer by answer so the reviewer can keep any that were not the reason for the cut.",
+        "Alma Mater cannot be added while the live fight-song answer carries \"Alma mater\" as an alias (see retier suggestion)."
+      ],
+      "gem": null,
+      "answers": [
+        {
+          "canonical": "Tartan Tuba Band",
+          "aliases": [
+            "Tuba Band"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Carnival sing-along group (\"TuBahemian Rhapsody\"); a spirit act few think of.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2019/april/spring-carnival-world-of-fun.html",
+              "type": "official",
+              "date": "2019-04",
+              "note": "Tartan Tuba Band sing-along"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "Carnegie Mellon Pipes and Drums",
+          "reason": "Alias of the live Bagpipes answer (add as alias)."
+        },
+        {
+          "candidate": "Alma Mater",
+          "reason": "Collides with the live alias on the fight-song answer."
+        },
+        {
+          "candidate": "Scotty statue",
+          "reason": "Held back: the user cut the earlier mascot expansion (expand-mascot-spirit) on the review board; not re-shipping without their call."
+        },
+        {
+          "candidate": "Scotty Saturday",
+          "reason": "Held back: the user cut the earlier mascot expansion (expand-mascot-spirit) on the review board; not re-shipping without their call."
+        },
+        {
+          "candidate": "Gray",
+          "reason": "Held back: the user cut the earlier mascot expansion (expand-mascot-spirit) on the review board; not re-shipping without their call."
+        },
+        {
+          "candidate": "Bagpipe degree",
+          "reason": "Held back: the user cut the earlier mascot expansion (expand-mascot-spirit) on the review board; not re-shipping without their call."
+        },
+        {
+          "candidate": "King Arthur's Quest",
+          "reason": "Held back: the user cut the earlier mascot expansion (expand-mascot-spirit) on the review board; not re-shipping without their call."
+        },
+        {
+          "candidate": "Hail Carnegie",
+          "reason": "Held back: the user cut the earlier mascot expansion (expand-mascot-spirit) on the review board; not re-shipping without their call."
+        }
+      ],
+      "retierSuggestions": [
+        {
+          "answer": "Fight for the Glory of Carnegie",
+          "from": "upper",
+          "to": "upper",
+          "why": "Remove the \"Alma mater\" alias: the Alma Mater (Taylor/O'Brien, 1924) is a different song from the fight song; Alma Mater can then be its own grad answer.",
+          "evidence": "https://en.wikipedia.org/wiki/Carnegie_Mellon_University_traditions"
+        }
+      ]
+    },
+    {
+      "id": "x2-carnival-sights",
+      "q": "Name something you see at Spring Carnival",
+      "status": "shipped",
+      "existingPrompt": "Name something you see at Spring Carnival",
+      "inclusionRule": "A thing, event, structure, act or activity that a visitor sees on Carnival weekend, as named by CMU news, the Spring Carnival Committee or the Activities Board; single-year items are excluded.",
+      "edgeCases": [
+        "Douse-a-Dean is on the live tradition prompt but not this one; it is very visible at Carnival, so it is added here.",
+        "Holi and CMR Rollout are official Carnival-weekend traditions (Student Affairs page)."
+      ],
+      "gem": null,
+      "answers": [
+        {
+          "canonical": "Opening ceremony",
+          "aliases": [
+            "Midway opening ceremony",
+            "Midway Opening",
+            "Ribbon cutting"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 5,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Ribbon-cutting kickoff on Midway with bagpipes, every year.",
+          "evidence": [
+            {
+              "url": "https://www.springcarnival.org/events.shtml",
+              "type": "official",
+              "date": "2026-12",
+              "note": "MIDWAY OPENING CEREMONY"
+            },
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2019/april/spring-carnival-world-of-fun.html",
+              "type": "official",
+              "date": "2019-04",
+              "note": "Opening ceremony with Pipe & Drum and Kiltie bands"
+            },
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2026/april/scottys-playlist-spins-at-carnival-2026",
+              "type": "official",
+              "date": "2026-04",
+              "note": "Ribbon-cutting with t-shirt cannon"
+            },
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2014/april/april3_springcarnival.html",
+              "type": "official",
+              "date": "2014-04",
+              "note": "Opening ceremony on the Midway"
+            },
+            {
+              "url": "https://www.cmu.edu/homepage/beyond/2008/spring/spring-carnival.shtml",
+              "type": "official",
+              "date": "2008-04",
+              "note": "Mascot unveiled at opening ceremony"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Carnival games",
+          "aliases": [
+            "Games",
+            "Booth games"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Every booth has games; the main thing visitors do.",
+          "evidence": [
+            {
+              "url": "https://www.springcarnival.org/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "carnival games and board-game booths"
+            },
+            {
+              "url": "https://engineering.cmu.edu/news-events/news/2023/06/08-carnival-runs-on-connections.html",
+              "type": "official",
+              "date": "2023-06",
+              "note": "rides, games, food stands"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Concessions",
+          "aliases": [
+            "Food stands",
+            "Food",
+            "Carnival food",
+            "Concession stands"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Food stands line Midway.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/family/news/2019/carnival-2019.html",
+              "type": "official",
+              "date": "2019-04",
+              "note": "Midway: rides, concessions"
+            },
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2017/april/spring-carnival.html",
+              "type": "official",
+              "date": "2017-04",
+              "note": "Concessions"
+            },
+            {
+              "url": "https://engineering.cmu.edu/news-events/news/2023/06/08-carnival-runs-on-connections.html",
+              "type": "official",
+              "date": "2023-06",
+              "note": "food stands"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Douse-a-Dean",
+          "aliases": [
+            "Dunk-a-Dean",
+            "Dunk tank",
+            "Douse a Dean"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Deans in the dunk tank for Special Olympics; recurring and photographed every year.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2019/april/spring-carnival-world-of-fun.html",
+              "type": "official",
+              "date": "2019-04",
+              "note": "Douse-a-Dean fundraiser"
+            },
+            {
+              "url": "https://news.pantheon.cmu.edu/stories/archives/2022/april/stellar-carnival-revives-in-person-tradition",
+              "type": "official",
+              "date": "2022-04",
+              "note": "Deans doused, $23,000 raised"
+            },
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2026/april/scottys-playlist-spins-at-carnival-2026",
+              "type": "official",
+              "date": "2026-04",
+              "note": "Douse-A-Dean with the provost"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Comedy show",
+          "aliases": [
+            "Comedian",
+            "Carnival comedy show",
+            "AB Comedy"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "AB comedian on Carnival weekend; standing room only.",
+          "evidence": [
+            {
+              "url": "https://www.springcarnival.org/events.shtml",
+              "type": "official",
+              "date": "2026-12",
+              "note": "COMEDIAN hosted by AB"
+            },
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2018/april/spring-carnival.html",
+              "type": "official",
+              "date": "2018-04",
+              "note": "Chris Gethard comedy show"
+            },
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2019/april/spring-carnival-world-of-fun.html",
+              "type": "official",
+              "date": "2019-04",
+              "note": "Carnival Comedy Show, Jimmy O. Yang"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Fireworks",
+          "aliases": [
+            "Fireworks show"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "The concert has closed with fireworks in several years.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2012/april/april12_springcarnival.html",
+              "type": "official",
+              "date": "2012-04",
+              "note": "concert ends with a fireworks show"
+            },
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2013/april/april11_springcarnival.html",
+              "type": "official",
+              "date": "2013-04",
+              "note": "conclude with a fireworks show"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Archway",
+          "aliases": [
+            "Carnival archway",
+            "Entrance arch"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Student-built entrance arch; seen by all, named by few.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2019/april/spring-carnival-world-of-fun.html",
+              "type": "official",
+              "date": "2019-04",
+              "note": "Student-built archway at the entrance"
+            },
+            {
+              "url": "https://news.pantheon.cmu.edu/stories/archives/2022/april/stellar-carnival-revives-in-person-tradition",
+              "type": "official",
+              "date": "2022-04",
+              "note": "NOMAS built this year's archway"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Holi",
+          "aliases": [
+            "Holi Festival of Colors"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "CMU OM colour festival is an official Carnival-weekend program.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/student-affairs/sit/traditions/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "CMU OM's Holi Festival of Colors under Carnival weekend"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Tartans Got Talent",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Carnival talent show in 2018 and 2019.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2018/april/spring-carnival.html",
+              "type": "official",
+              "date": "2018-04",
+              "note": "Tartans Got Talent"
+            },
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2019/april/spring-carnival-world-of-fun.html",
+              "type": "official",
+              "date": "2019-04",
+              "note": "Tartans Got Talent"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Dog costume contest",
+          "aliases": [
+            "Doggie costume contest",
+            "Carnival Dog Costume Contest"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Annual costumed-dog contest.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2026/april/scottys-playlist-spins-at-carnival-2026",
+              "type": "official",
+              "date": "2026-04",
+              "note": "Carnival Dog Costume Contest"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Kidzone",
+          "aliases": [
+            "Kid Zone",
+            "Kids zone"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Children's area; parents remember it, students rarely.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/homepage/beyond/2008/spring/spring-carnival.shtml",
+              "type": "official",
+              "date": "2008-04",
+              "note": "Kidzone at the Frew Street tent"
+            },
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2016/april/spring-carnival.html",
+              "type": "official",
+              "date": "2016-04",
+              "note": "Kidzone"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Activities tent",
+          "aliases": [
+            "Midway Activities Tent",
+            "Wellness Tent"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Tent with VR demos, caricatures and massages.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2018/april/spring-carnival.html",
+              "type": "official",
+              "date": "2018-04",
+              "note": "Midway Activities Tent"
+            },
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2019/april/spring-carnival-world-of-fun.html",
+              "type": "official",
+              "date": "2019-04",
+              "note": "Wellness Tent; activities tent"
+            },
+            {
+              "url": "https://www.cmu.edu/family/news/2019/carnival-2019.html",
+              "type": "official",
+              "date": "2019-04",
+              "note": "Wellness Tent"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Tartan Tuba Band",
+          "aliases": [
+            "Tuba Band"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Sing-along act (\"TuBahemian Rhapsody\").",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2019/april/spring-carnival-world-of-fun.html",
+              "type": "official",
+              "date": "2019-04",
+              "note": "Tartan Tuba Band sing-along"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "CMR Rollout",
+          "aliases": [
+            "Carnegie Mellon Racing Rollout",
+            "Rollout"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Carnegie Mellon Racing unveils its car on Carnival weekend.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/student-affairs/sit/traditions/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Carnegie Mellon Racing's Rollout"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "T-shirt cannon",
+          "aliases": [],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Seen at the 2026 opening ceremony only; not shown to recur.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2026/april/scottys-playlist-spins-at-carnival-2026",
+              "type": "official",
+              "date": "2026-04",
+              "note": "t-shirt cannon at the ribbon-cutting"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "Old Mill ride, Ice Cream Social, Zero Waste lunch, University Store sale",
+          "reason": "Single-year items."
+        },
+        {
+          "candidate": "Buggy Showcase",
+          "reason": "Alias of the live \"Buggy design competition\" answer; add as alias."
+        },
+        {
+          "candidate": "Pipes and Drums",
+          "reason": "Alias of the live \"Bagpipers\" answer; add as alias."
+        }
+      ]
+    },
+    {
+      "id": "x2-buggy-orgs",
+      "q": "Name a buggy organization (past or present)",
+      "status": "shipped",
+      "existingPrompt": "Name a buggy organization (past or present)",
+      "inclusionRule": "An organisation that has raced in Sweepstakes, as listed on the Buggy Alumni Association's organisation history (cmubuggy.org/history/org); support organisations that never raced are excluded.",
+      "edgeCases": [
+        "The BAA list has 11 active and 52 past racing orgs; every one not already live is added at tenured. The active list is fully covered by the live prompt.",
+        "KKG-ZBT (a joint entry) is not added: both halves are already answers.",
+        "Support orgs (EMS, Radio Club/W3VC, WRCT, APhiO, cmuTV) are rejected: they never fielded a buggy."
+      ],
+      "gem": null,
+      "answers": [
+        {
+          "canonical": "AKPsi",
+          "aliases": [
+            "Alpha Kappa Psi"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Past racing organisation; only buggy historians would name it.",
+          "evidence": [
+            {
+              "url": "https://cmubuggy.org/history/org",
+              "type": "studentPress",
+              "date": "2026-12",
+              "note": "Past racing organizations list (BAA, the race's record keeper)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Alpha Pi",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Past racing organisation; only buggy historians would name it.",
+          "evidence": [
+            {
+              "url": "https://cmubuggy.org/history/org",
+              "type": "studentPress",
+              "date": "2026-12",
+              "note": "Past racing organizations list (BAA, the race's record keeper)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "BSR",
+          "aliases": [
+            "Beta Sigma Rho"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Past racing organisation; only buggy historians would name it.",
+          "evidence": [
+            {
+              "url": "https://cmubuggy.org/history/org",
+              "type": "studentPress",
+              "date": "2026-12",
+              "note": "Past racing organizations list (BAA, the race's record keeper)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "CCCP",
+          "aliases": [
+            "CCCP Commuter"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Past racing organisation; only buggy historians would name it.",
+          "evidence": [
+            {
+              "url": "https://cmubuggy.org/history/org",
+              "type": "studentPress",
+              "date": "2026-12",
+              "note": "Past racing organizations list (BAA, the race's record keeper)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "D Phi D",
+          "aliases": [
+            "Delta Phi Delta",
+            "DPhiD"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Past racing organisation; only buggy historians would name it.",
+          "evidence": [
+            {
+              "url": "https://cmubuggy.org/history/org",
+              "type": "studentPress",
+              "date": "2026-12",
+              "note": "Past racing organizations list (BAA, the race's record keeper)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Delta Mu",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Past racing organisation; only buggy historians would name it.",
+          "evidence": [
+            {
+              "url": "https://cmubuggy.org/history/org",
+              "type": "studentPress",
+              "date": "2026-12",
+              "note": "Past racing organizations list (BAA, the race's record keeper)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Delta Xi",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Past racing organisation; only buggy historians would name it.",
+          "evidence": [
+            {
+              "url": "https://cmubuggy.org/history/org",
+              "type": "studentPress",
+              "date": "2026-12",
+              "note": "Past racing organizations list (BAA, the race's record keeper)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Delta Force",
+          "aliases": [
+            "DeltaForce"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Past racing organisation; only buggy historians would name it.",
+          "evidence": [
+            {
+              "url": "https://cmubuggy.org/history/org",
+              "type": "studentPress",
+              "date": "2026-12",
+              "note": "Past racing organizations list (BAA, the race's record keeper)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "DEO",
+          "aliases": [
+            "Delta Epsilon Omega"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Past racing organisation; only buggy historians would name it.",
+          "evidence": [
+            {
+              "url": "https://cmubuggy.org/history/org",
+              "type": "studentPress",
+              "date": "2026-12",
+              "note": "Past racing organizations list (BAA, the race's record keeper)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "DXR",
+          "aliases": [
+            "Delta Chi Rho"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Past racing organisation; only buggy historians would name it.",
+          "evidence": [
+            {
+              "url": "https://cmubuggy.org/history/org",
+              "type": "studentPress",
+              "date": "2026-12",
+              "note": "Past racing organizations list (BAA, the race's record keeper)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "GME",
+          "aliases": [
+            "Gamma Mu Epsilon"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Past racing organisation; only buggy historians would name it.",
+          "evidence": [
+            {
+              "url": "https://cmubuggy.org/history/org",
+              "type": "studentPress",
+              "date": "2026-12",
+              "note": "Past racing organizations list (BAA, the race's record keeper)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "ISD",
+          "aliases": [
+            "Iota Sigma Delta"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Past racing organisation; only buggy historians would name it.",
+          "evidence": [
+            {
+              "url": "https://cmubuggy.org/history/org",
+              "type": "studentPress",
+              "date": "2026-12",
+              "note": "Past racing organizations list (BAA, the race's record keeper)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "KDR",
+          "aliases": [
+            "Kappa Delta Rho"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 2,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Past team; the BAA pushing-styles page uses KDR as its Stiff Arm example.",
+          "evidence": [
+            {
+              "url": "https://cmubuggy.org/history/org",
+              "type": "studentPress",
+              "date": "2026-12",
+              "note": "Past racing organizations list"
+            },
+            {
+              "url": "https://cmubuggy.org/reference/pushing-styles",
+              "type": "studentPress",
+              "date": "2026-12",
+              "note": "KDR uses the Stiff Arm"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "KSR",
+          "aliases": [
+            "Kappa Sigma Rho"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Past racing organisation; only buggy historians would name it.",
+          "evidence": [
+            {
+              "url": "https://cmubuggy.org/history/org",
+              "type": "studentPress",
+              "date": "2026-12",
+              "note": "Past racing organizations list (BAA, the race's record keeper)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "LSH",
+          "aliases": [
+            "Le Societe Herpolhodique",
+            "La Societe Herpolhodique"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 2,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Raced once (1971) with a bathtub buggy; physics majors. Pure deep cut.",
+          "evidence": [
+            {
+              "url": "https://cmubuggy.org/history/org",
+              "type": "studentPress",
+              "date": "2026-12",
+              "note": "Past racing organizations list"
+            },
+            {
+              "url": "https://cmubuggy.org/history/org/lsh",
+              "type": "studentPress",
+              "date": "2026-12",
+              "note": "Founded 1971, raced once, physics majors, buggy \"Herpole Hode\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "PEP",
+          "aliases": [
+            "Phi Epsilon Pi"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Past racing organisation; only buggy historians would name it.",
+          "evidence": [
+            {
+              "url": "https://cmubuggy.org/history/org",
+              "type": "studentPress",
+              "date": "2026-12",
+              "note": "Past racing organizations list (BAA, the race's record keeper)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Phi Sig",
+          "aliases": [
+            "Phi Sigma Kappa"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Past racing organisation; only buggy historians would name it.",
+          "evidence": [
+            {
+              "url": "https://cmubuggy.org/history/org",
+              "type": "studentPress",
+              "date": "2026-12",
+              "note": "Past racing organizations list (BAA, the race's record keeper)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "SigTau",
+          "aliases": [
+            "Sigma Tau Gamma",
+            "Sig Tau"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Past racing organisation; only buggy historians would name it.",
+          "evidence": [
+            {
+              "url": "https://cmubuggy.org/history/org",
+              "type": "studentPress",
+              "date": "2026-12",
+              "note": "Past racing organizations list (BAA, the race's record keeper)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "TauDelt",
+          "aliases": [
+            "Tau Delta Phi",
+            "Tau Delt"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Past racing organisation; only buggy historians would name it.",
+          "evidence": [
+            {
+              "url": "https://cmubuggy.org/history/org",
+              "type": "studentPress",
+              "date": "2026-12",
+              "note": "Past racing organizations list (BAA, the race's record keeper)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "TGPhi",
+          "aliases": [
+            "Tau Gamma Phi"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Past racing organisation; only buggy historians would name it.",
+          "evidence": [
+            {
+              "url": "https://cmubuggy.org/history/org",
+              "type": "studentPress",
+              "date": "2026-12",
+              "note": "Past racing organizations list (BAA, the race's record keeper)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "XSU",
+          "aliases": [
+            "Xi Sigma Upsilon"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Past racing organisation; only buggy historians would name it.",
+          "evidence": [
+            {
+              "url": "https://cmubuggy.org/history/org",
+              "type": "studentPress",
+              "date": "2026-12",
+              "note": "Past racing organizations list (BAA, the race's record keeper)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "ZD",
+          "aliases": [
+            "Zeta Delta"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Past racing organisation; only buggy historians would name it.",
+          "evidence": [
+            {
+              "url": "https://cmubuggy.org/history/org",
+              "type": "studentPress",
+              "date": "2026-12",
+              "note": "Past racing organizations list (BAA, the race's record keeper)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "EMS, Radio Club (W3VC), WRCT, APhiO, cmuTV",
+          "reason": "Listed as support organisations, not racing teams."
+        },
+        {
+          "candidate": "KKG-ZBT",
+          "reason": "Joint entry; Kappa and ZBT are both already live."
+        }
+      ]
+    },
+    {
+      "id": "x2-buggy-terms",
+      "q": "Name a Buggy (Sweepstakes) term, role, or course feature",
+      "status": "shipped",
+      "existingPrompt": "Name a Buggy (Sweepstakes) term, role, or course feature",
+      "inclusionRule": "A word or phrase with a specific meaning in CMU Sweepstakes: a role, race-format term, safety test, piece of buggy equipment, award, or a named part of the course, as used in the Sweepstakes rules, by the BAA (cmubuggy.org) or in CMU coverage; organisation and buggy names are excluded.",
+      "edgeCases": [
+        "Course landmarks count only when the BAA course guide treats them as race reference points (Hall of Arts finish, Porter Hall windows).",
+        "Contact DQ, Lane DQ etc. are kinds of DQ: suggested as aliases of the live DQ answer rather than new answers.",
+        "BAA pages are authoritative for race facts; jargon seen only in one BAA guide is marked single-source."
+      ],
+      "gem": null,
+      "answers": [
+        {
+          "canonical": "Back hills",
+          "aliases": [
+            "Backhills",
+            "Back hill",
+            "Hills 3-5"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 2,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Standard split for Hills 3-5; in race reports and CMU news.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2026/april/knock-on-wood-a-different-spin-on-carnegie-mellons-buggy-race",
+              "type": "official",
+              "date": "2026-04",
+              "note": "exhibition heat on the \"back hills\""
+            },
+            {
+              "url": "https://cmubuggy.org/news/?p=3512",
+              "type": "studentPress",
+              "date": "2026-12",
+              "note": "Mini-raceday times split front hills / freeroll / back hills"
+            },
+            {
+              "url": "https://courses.ideate.cmu.edu/53-472/s2020/index.html%3Fp=79.html",
+              "type": "studentPress",
+              "date": "2020-02",
+              "note": "Back hills"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Front hills",
+          "aliases": [
+            "Front hill",
+            "Hills 1-2"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 2,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Hills 1-2 split; Lane DQ is defined on the Front Hills.",
+          "evidence": [
+            {
+              "url": "https://cmubuggy.org/news/raceday/faq/",
+              "type": "studentPress",
+              "date": "2025",
+              "note": "Lane DQ on the Front Hills"
+            },
+            {
+              "url": "https://cmubuggy.org/news/?p=3512",
+              "type": "studentPress",
+              "date": "2026-12",
+              "note": "front hills times"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Mechanic",
+          "aliases": [
+            "Mechanics",
+            "Buggy mechanic"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Team role that builds and maintains the buggy.",
+          "evidence": [
+            {
+              "url": "https://cmubuggy.org/reference/freerolls",
+              "type": "studentPress",
+              "date": "2026-12",
+              "note": "mechanics refine their methods"
+            },
+            {
+              "url": "https://tartanconnect.cmu.edu/apex/about/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Apex: mechanics responsible for design and maintenance (search snippet)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Rollout",
+          "aliases": [
+            "Roll out"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 2,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Distance a buggy travels past the Chute; course-guide jargon.",
+          "evidence": [
+            {
+              "url": "https://cmubuggy.org/reference/course",
+              "type": "studentPress",
+              "date": "2026-12",
+              "note": "Rollout: distance beyond the Chute"
+            },
+            {
+              "url": "https://cmubuggy.org/news/?p=7909",
+              "type": "studentPress",
+              "date": "2024",
+              "note": "Course guide"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Mini-Raceday",
+          "aliases": [
+            "Mini raceday",
+            "Mini-race day"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 2,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Fall timed event; participants only.",
+          "evidence": [
+            {
+              "url": "https://cmubuggy.org/news/category/rolls-reports/page/21",
+              "type": "studentPress",
+              "date": "2009",
+              "note": "Mini-raceday report"
+            },
+            {
+              "url": "https://cmubuggy.org/news/?p=3512",
+              "type": "studentPress",
+              "date": "2026-12",
+              "note": "Mini-Raceday official Sweepstakes times"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Reroll",
+          "aliases": [
+            "Re-roll",
+            "Rerolls"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Appeal letting an interfered team run again.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Carnegie_Mellon_University_traditions",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Re-roll: rerun in a later heat without penalty"
+            },
+            {
+              "url": "https://www.contrib.andrew.cmu.edu/~leg/buggy/buggy2003.html",
+              "type": "studentPress",
+              "date": "2003",
+              "note": "team had a reroll"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Hall of Arts",
+          "aliases": [
+            "Hall of Arts finish"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 2,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "The Frew St finish line is in front of the Hall of Arts, also a viewing area.",
+          "evidence": [
+            {
+              "url": "https://cmubuggy.org/reference/course",
+              "type": "studentPress",
+              "date": "2026-12",
+              "note": "finish line in front of the Hall of Arts"
+            },
+            {
+              "url": "https://cmubuggy.org/news/raceday/faq/",
+              "type": "studentPress",
+              "date": "2025",
+              "note": "Top of the Hill viewing area near the Hall of Arts"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Anne Witchner Chairman's Choice Award",
+          "aliases": [
+            "Chairman's Choice",
+            "Buggy Chairman's Choice",
+            "Anne Witchner Award"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 2,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Sweepstakes organisation award since 2003.",
+          "evidence": [
+            {
+              "url": "https://cmubuggy.org/news/raceday/faq/",
+              "type": "studentPress",
+              "date": "2025",
+              "note": "one of four major awards"
+            },
+            {
+              "url": "https://cmubuggy.org/history/awards",
+              "type": "studentPress",
+              "date": "2026-12",
+              "note": "Anne Witchner Chairman's Choice 2003-2026"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "T-Shirt Award",
+          "aliases": [
+            "Buggy T-shirt award"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 2,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Sweepstakes organisation award since 1986.",
+          "evidence": [
+            {
+              "url": "https://cmubuggy.org/news/raceday/faq/",
+              "type": "studentPress",
+              "date": "2025",
+              "note": "T-Shirt Award"
+            },
+            {
+              "url": "https://cmubuggy.org/history/awards",
+              "type": "studentPress",
+              "date": "2026-12",
+              "note": "T-Shirt Award 1986-2026"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Buggy Book",
+          "aliases": [
+            "Buggy Books",
+            "Essential Build Book"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 2,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Team and race publications archived by the BAA.",
+          "evidence": [
+            {
+              "url": "https://cmubuggy.org/history/",
+              "type": "studentPress",
+              "date": "2026-12",
+              "note": "Buggy Books"
+            },
+            {
+              "url": "https://cmubuggy.org/news/raceday/faq/",
+              "type": "studentPress",
+              "date": "2025",
+              "note": "The Essential Build Book"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Sweepstakes Committee",
+          "aliases": [
+            "Sweepstakes Chairman",
+            "Sweepstakes Chair",
+            "Sweeps Committee"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Student committee that runs the race and sets roll dates.",
+          "evidence": [
+            {
+              "url": "https://www.springcarnival.org/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Sweepstakes Committee: holds Buggy"
+            },
+            {
+              "url": "https://cmubuggy.org/history/sweepstakes",
+              "type": "studentPress",
+              "date": "2026-12",
+              "note": "Sweepstakes Committees history"
+            },
+            {
+              "url": "https://www.andrew.cmu.edu/user/buggy/Chairmen/Rules.html",
+              "type": "official",
+              "date": "2009",
+              "note": "Sweepstakes Chairmen rules page"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Bump and run",
+          "aliases": [],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Pushing style; one BAA page.",
+          "evidence": [
+            {
+              "url": "https://cmubuggy.org/reference/pushing-styles",
+              "type": "studentPress",
+              "date": "2026-12",
+              "note": "Bump and Run"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Stiff arm",
+          "aliases": [],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Pushing style; one BAA page.",
+          "evidence": [
+            {
+              "url": "https://cmubuggy.org/reference/pushing-styles",
+              "type": "studentPress",
+              "date": "2026-12",
+              "note": "Stiff Arm"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Rolling the plug",
+          "aliases": [
+            "Roll the plug"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 2,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Mark of an excellent rollout; BAA course guide only.",
+          "evidence": [
+            {
+              "url": "https://cmubuggy.org/reference/course",
+              "type": "studentPress",
+              "date": "2026-12",
+              "note": "Rolling the plug"
+            },
+            {
+              "url": "https://cmubuggy.org/news/?p=7909",
+              "type": "studentPress",
+              "date": "2024",
+              "note": "same guide"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Porter Hall windows",
+          "aliases": [
+            "Window 0"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "\"Standard unit of measure\" for rollout; BAA course guide only.",
+          "evidence": [
+            {
+              "url": "https://cmubuggy.org/reference/course",
+              "type": "studentPress",
+              "date": "2026-12",
+              "note": "Porter Hall's windows are the standard unit"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Extraction kit",
+          "aliases": [
+            "Extraction kits"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Crash tools carried in lead and follow trucks; BAA FAQ only.",
+          "evidence": [
+            {
+              "url": "https://cmubuggy.org/news/raceday/faq/",
+              "type": "studentPress",
+              "date": "2025",
+              "note": "extraction kits"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Reverse trike",
+          "aliases": [
+            "Reverse trikes"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Buggy layout; BAA FAQ only.",
+          "evidence": [
+            {
+              "url": "https://cmubuggy.org/news/raceday/faq/",
+              "type": "studentPress",
+              "date": "2025",
+              "note": "standard/forward trikes and reverse trikes"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Chairperson of the Year Award",
+          "aliases": [
+            "Chairperson of the Year"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Award named on the BAA FAQ only.",
+          "evidence": [
+            {
+              "url": "https://cmubuggy.org/news/raceday/faq/",
+              "type": "studentPress",
+              "date": "2025",
+              "note": "Chairperson of the Year Award"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "Contact DQ, Lane DQ, Pushbar DQ, Transition DQ, Roster DQ, Loss of Mass DQ",
+          "reason": "Kinds of DQ; add as aliases of the live DQ answer."
+        },
+        {
+          "candidate": "Jumbotron, starting line, crosswalk, stop sign, monument",
+          "reason": "Generic."
+        },
+        {
+          "candidate": "Rolling the stairs / rolling the gazebo",
+          "reason": "One guide page; kept as leads."
+        }
+      ]
+    },
+    {
+      "id": "x2-concert-acts",
+      "q": "Name a musician or band that played a CMU Spring Carnival concert",
+      "status": "shipped",
+      "existingPrompt": "Name a musician or band that played a CMU Spring Carnival concert",
+      "inclusionRule": "A musical act (headliner or opener) booked for the Spring Carnival concert or Carnival-weekend dance, as reported by CMU, the Activities Board, The Tartan or named news; comedians and student groups are excluded.",
+      "edgeCases": [
+        "Concert Archives (fan-compiled, page 403) lists 2016 and 2018 acts not on any official page read; they stay single-source.",
+        "Ludacris was announced for 2013 but cancelled (Lupe Fiasco replaced him): rejected."
+      ],
+      "gem": null,
+      "answers": [
+        {
+          "canonical": "GRiZ",
+          "aliases": [],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "2016 Carnival concert per a fan concert archive (search snippet); CMU 2016 pages name no act.",
+          "evidence": [
+            {
+              "url": "https://www.concertarchives.org/venues/carnegie-mellon-university-cmu",
+              "type": "social",
+              "date": "2016-04",
+              "note": "GRiZ and Dan Deacon, April 15, 2016 (snippet; page 403)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Dan Deacon",
+          "aliases": [],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "2016 act per the same fan archive.",
+          "evidence": [
+            {
+              "url": "https://www.concertarchives.org/venues/carnegie-mellon-university-cmu",
+              "type": "social",
+              "date": "2016-04",
+              "note": "GRiZ and Dan Deacon (snippet)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Com Truise",
+          "aliases": [],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "2018 per fan archive; the CMU 2018 story names only Wale and Shlohmo.",
+          "evidence": [
+            {
+              "url": "https://www.concertarchives.org/venues/carnegie-mellon-university-cmu",
+              "type": "social",
+              "date": "2018-04",
+              "note": "Wale and Com Truise, April 21, 2018 (snippet)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "Ludacris",
+          "reason": "Booked for 2013 but cancelled."
+        },
+        {
+          "candidate": "Jimmy O. Yang, Julia Shiplett, Chris Gethard",
+          "reason": "Comedians."
+        },
+        {
+          "candidate": "2009-2011 and 2023 headliners",
+          "reason": "Still not found in any source; gap."
+        }
+      ]
+    },
+    {
+      "id": "x2-sns-shows",
+      "q": "Name a show Scotch'n'Soda has staged (Carnival musical or any other)",
+      "status": "shipped",
+      "existingPrompt": "Name a show Scotch'n'Soda has staged (Carnival musical or any other)",
+      "inclusionRule": "A titled production staged by Scotch'n'Soda Theatre or its direct predecessors, any year, per the club's own site, Wikipedia, The Tartan or CMU pages; works by alumni that the club did not stage do not count.",
+      "edgeCases": [
+        "The club gallery (snstheatre.org) is the club's own record; titles seen only there stay single-source, as in earlier rounds.",
+        "Pippin is listed under its 1967 Carnival title \"Pippin, Pippin\"; \"Pippin\" is the alias players will type."
+      ],
+      "gem": null,
+      "answers": [
+        {
+          "canonical": "The 25th Annual Putnam County Spelling Bee",
+          "aliases": [
+            "Putnam County Spelling Bee",
+            "Spelling Bee",
+            "25th Annual Putnam County Spelling Bee"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "2014 Carnival show, billed as S'n'S's 100th Carnival show.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2014/april/spring-carnival.html",
+              "type": "official",
+              "date": "2014-04",
+              "note": "the 100th Carnival Show is \"The 25th Annual Putnam County Spelling Bee\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Pippin, Pippin",
+          "aliases": [
+            "Pippin",
+            "Pippin Pippin"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 2,
+            "firstMonth": false
+          },
+          "suggestedTier": "tryhard",
+          "tierRationale": "1967 Carnival musical by Stephen Schwartz, later Broadway's Pippin. Two Wikipedia pages; a CMU page was seen only as a search snippet, not opened.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Scotch%27n%27Soda",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "\"Pippin, Pippin\" Carnival 1967"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Scotch%27n%27Soda_Theatre",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "same"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Into the Woods",
+          "aliases": [],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Fall 2024 musical; Tartan review only.",
+          "evidence": [
+            {
+              "url": "https://the-tartan.org/2024/11/04/a-review-of-scotch-n-sodas-production-of-into-the-woods/",
+              "type": "studentPress",
+              "date": "2024-11",
+              "note": "review"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Rent",
+          "aliases": [],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "April 2022 Carnival show per the club gallery; the CMU 2022 Carnival story names no show.",
+          "evidence": [
+            {
+              "url": "https://www.snstheatre.org/all_galleries",
+              "type": "studentPress",
+              "date": "2026-12",
+              "note": "Rent: April 2022"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Little Shop of Horrors",
+          "aliases": [
+            "Little Shop"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "2021 per gallery only.",
+          "evidence": [
+            {
+              "url": "https://www.snstheatre.org/all_galleries",
+              "type": "studentPress",
+              "date": "2026-12",
+              "note": "2021"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "The Rocky Horror Show",
+          "aliases": [
+            "Rocky Horror"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Oct 2021 per gallery only.",
+          "evidence": [
+            {
+              "url": "https://www.snstheatre.org/all_galleries",
+              "type": "studentPress",
+              "date": "2026-12",
+              "note": "October 2021"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Catch Me If You Can",
+          "aliases": [],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Oct 2019 per gallery only.",
+          "evidence": [
+            {
+              "url": "https://www.snstheatre.org/all_galleries",
+              "type": "studentPress",
+              "date": "2026-12",
+              "note": "October 2019"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Eurydice",
+          "aliases": [],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Feb 2022 per gallery only.",
+          "evidence": [
+            {
+              "url": "https://www.snstheatre.org/all_galleries",
+              "type": "studentPress",
+              "date": "2026-12",
+              "note": "February 2022"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "The Bald Soprano",
+          "aliases": [],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Feb 2020 per gallery only.",
+          "evidence": [
+            {
+              "url": "https://www.snstheatre.org/all_galleries",
+              "type": "studentPress",
+              "date": "2026-12",
+              "note": "February 2020"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Beyond Us",
+          "aliases": [],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Feb 2024 per gallery only.",
+          "evidence": [
+            {
+              "url": "https://www.snstheatre.org/all_galleries",
+              "type": "studentPress",
+              "date": "2026-12",
+              "note": "February 2024"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "The Summerland Project",
+          "aliases": [],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Dec 2019 per gallery only.",
+          "evidence": [
+            {
+              "url": "https://www.snstheatre.org/all_galleries",
+              "type": "studentPress",
+              "date": "2026-12",
+              "note": "December 2019"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "The Zoo Story",
+          "aliases": [],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "2001, outdoors in the Highlander Compass; Wikipedia only.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Scotch%27n%27Soda",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "May 2001"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "No Strings",
+          "aliases": [],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "1938, first musical under the S'n'S name; club site only.",
+          "evidence": [
+            {
+              "url": "https://www.snstheatre.org/about.html",
+              "type": "studentPress",
+              "date": "2026-12",
+              "note": "Carnival of 1938"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Something Personal",
+          "aliases": [],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "1970 BMI-award-winning variety show; Wikipedia only.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Scotch%27n%27Soda",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "1970 BMI award"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "A New Day",
+          "aliases": [],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "1972 BMI-award-winning show; Wikipedia only.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Scotch%27n%27Soda",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "1972 BMI award"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Lord Have Mercy",
+          "aliases": [],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "1973 BMI-award-winning show; Wikipedia only.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Scotch%27n%27Soda",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "1973 BMI award"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "Scotch on the Rocks",
+          "reason": "Name of the student one-act festival, not a single show."
+        },
+        {
+          "candidate": "Disney Channel Cabaret Roulette",
+          "reason": "Cabaret night."
+        },
+        {
+          "candidate": "Godspell, Wicked",
+          "reason": "Alumni works not staged by S'n'S."
+        }
+      ]
+    },
+    {
+      "id": "x2-booth-terms",
+      "q": "Name a Booth term, role, category, or award",
+      "status": "shipped",
+      "existingPrompt": "Name a Booth term, role, category, or award",
+      "inclusionRule": "A word or phrase with a specific meaning in Spring Carnival Booth: a booth category, an official Booth award, a step of the build calendar, or a named place, body or role in the Booth process, per the Spring Carnival Committee, the Carnival Construction Standards, CMU or Wikipedia.",
+      "edgeCases": [
+        "The live list already holds every category, award and role on SCC's booth and committee pages; the set is close to complete.",
+        "Midway Opening Ceremony ends the build calendar (booths unveiled), so it counts as a Booth step."
+      ],
+      "gem": null,
+      "answers": [
+        {
+          "canonical": "Midway Opening Ceremony",
+          "aliases": [
+            "Opening ceremony",
+            "Midway opening"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "The moment the finished booths are unveiled.",
+          "evidence": [
+            {
+              "url": "https://www.springcarnival.org/events.shtml",
+              "type": "official",
+              "date": "2026-12",
+              "note": "unveils the newly finished student-built booths on Midway"
+            },
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2014/april/april3_springcarnival.html",
+              "type": "official",
+              "date": "2014-04",
+              "note": "Opening ceremony on the Midway"
+            },
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2016/april/spring-carnival.html",
+              "type": "official",
+              "date": "2016-04",
+              "note": "Opening ceremony on the Midway"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Sleeping Bag Weekend",
+          "aliases": [],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Named next to Build Week in CMU's 2018 story, but other sources use the name for an admissions overnight; Booth meaning unclear.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2018/april/spring-carnival.html",
+              "type": "official",
+              "date": "2018-04",
+              "note": "Build Week and Sleeping Bag Weekend"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "Archway",
+          "reason": "Built by one org each year, but not a Booth category; added to the Carnival prompt instead."
+        },
+        {
+          "candidate": "Hard hats, plywood, lofts",
+          "reason": "Generic; the Construction Standards PDF could not be text-extracted this round."
+        }
+      ],
+      "retierSuggestions": [
+        {
+          "answer": "Move On",
+          "from": "grad",
+          "to": "grad",
+          "why": "Add alias \"Move-in\": the SCC booth page describes moving onto Midway the Friday before Carnival.",
+          "evidence": "https://www.springcarnival.org/booth.shtml"
+        },
+        {
+          "answer": "Head of Booth",
+          "from": "grad",
+          "to": "grad",
+          "why": "Add alias \"Assistant Head of Booth\" (an SCC role).",
+          "evidence": "https://www.springcarnival.org/committee.shtml"
+        }
+      ]
+    },
+    {
+      "id": "x2-slang",
+      "q": "Name a piece of CMU slang or insider vocabulary",
+      "status": "shipped",
+      "existingPrompt": "Name a piece of CMU slang or insider vocabulary",
+      "inclusionRule": "An informal word, nickname or phrase with a meaning specific to CMU (an unofficial name for a campus space or service, tradition jargon, or campus-life jargon) that is documented in CMU or student sources; official building names, course numbers and pure acronyms are excluded because other prompts cover them.",
+      "edgeCases": [
+        "CMU-specific academic and residential words (minis, units, CA, Housefellow, OC) count as campus-life jargon: a student from elsewhere would not know them.",
+        "Buggy jargon that every Carnival-goer hears (Rolls, Freeroll) counts, as Pusher and the Chute already do.",
+        "Some answers (DineX, CA) are also live on their own prompts; the reviewer may prefer to keep them on one prompt only."
+      ],
+      "gem": null,
+      "answers": [
+        {
+          "canonical": "Units",
+          "aliases": [
+            "Unit",
+            "9 units",
+            "12 units"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "CMU counts courses in units, not credits; everyone talks in units.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/teaching/resources/tips-and-tidbits/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "units vs credit hours (search snippet)"
+            },
+            {
+              "url": "https://www.cmu.edu/hub/legend.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Schedule of Classes legend"
+            },
+            {
+              "url": "https://www.cmu.edu/c-cm/undergraduates/fall-spring/faqs/course-administration.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "three units = one credit (snippet)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Minis",
+          "aliases": [
+            "Mini",
+            "Mini course",
+            "Mini-1",
+            "Mini 1",
+            "Mini-3",
+            "Mini 3",
+            "Mini courses"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Half-semester courses (mini 1-6); CMU-specific scheduling word.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/legend.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Mini-1 = first half of fall"
+            },
+            {
+              "url": "https://africa.engineering.cmu.edu/news/2025/02/27-minis.html",
+              "type": "official",
+              "date": "2025-02",
+              "note": "Mini courses, full-size experience"
+            },
+            {
+              "url": "https://www.cmu.edu/stuco/faq",
+              "type": "official",
+              "date": "2026-12",
+              "note": "StuCo FAQ on minis (snippet)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "CA",
+          "aliases": [
+            "Community Advisor",
+            "Community Adviser",
+            "CAs"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "CMU calls RAs CAs; first-years learn it on day one.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/housing/residential-experience/involvement-and-leadership/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "CAs"
+            },
+            {
+              "url": "https://www.cmu.edu/admission/stories/archives/2026/february/what-i-wish-i-knew-before-starting-at-cmu",
+              "type": "studentPress",
+              "date": "2026-02",
+              "note": "student blog"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "OC",
+          "aliases": [
+            "Orientation Counselor",
+            "Orientation Counselors",
+            "OCs"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Every first-year has OCs during O-week.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/first-year-orientation/about-us/index.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Orientation Counselors"
+            },
+            {
+              "url": "https://the-tartan.org/2024/03/25/edboard-a-mid-year-reflection-on-o-week/",
+              "type": "studentPress",
+              "date": "2024-03",
+              "note": "student editorial"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "House Wars",
+          "aliases": [
+            "Carnegie Cup"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Insider name for the Orientation-ending Carnegie Cup.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2019/august/house-wars-2019.html",
+              "type": "official",
+              "date": "2019-08",
+              "note": "House Wars"
+            },
+            {
+              "url": "https://the-tartan.org/2024/03/25/edboard-a-mid-year-reflection-on-o-week/",
+              "type": "studentPress",
+              "date": "2024-03",
+              "note": "student editorial"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "DineX",
+          "aliases": [
+            "DineXtra",
+            "Dine Xtra",
+            "Dine Extra"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Students shorten DineXtra to DineX.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/dining/your-dining-plan/index.html",
+              "type": "official",
+              "date": "2026-27",
+              "note": "DineXtra"
+            },
+            {
+              "url": "https://www.cmu.edu/dining/your-dining-plan/frequently-asked-questions.html",
+              "type": "official",
+              "date": "2025-26",
+              "note": "DineXtra FAQ"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Housefellow",
+          "aliases": [
+            "Housefellows"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "CMU-only title for live-in staff.",
+          "evidence": [
+            {
+              "url": "https://cmu.edu/housing/residential-experience/housefellows.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Housefellows"
+            },
+            {
+              "url": "https://www.cmu.edu/admission/stories/archives/2026/february/what-i-wish-i-knew-before-starting-at-cmu",
+              "type": "studentPress",
+              "date": "2026-02",
+              "note": "student blog"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Rolls",
+          "aliases": [
+            "Buggy rolls",
+            "Morning rolls"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Weekend-morning buggy practice; anyone up at dawn has seen it.",
+          "evidence": [
+            {
+              "url": "https://cmubuggy.org/reference/freerolls",
+              "type": "studentPress",
+              "date": "2026-12",
+              "note": "Freerolls (also commonly called \"Rolls\")"
+            },
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2026/april/knock-on-wood-a-different-spin-on-carnegie-mellons-buggy-race",
+              "type": "official",
+              "date": "2026-04",
+              "note": "practice roll"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Freeroll",
+          "aliases": [
+            "Free roll"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 2,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "The downhill unpushed stretch of the course.",
+          "evidence": [
+            {
+              "url": "https://cmubuggy.org/reference/course",
+              "type": "studentPress",
+              "date": "2026-12",
+              "note": "Freeroll"
+            },
+            {
+              "url": "https://cmubuggy.org/news/raceday/faq/",
+              "type": "studentPress",
+              "date": "2025",
+              "note": "beginning the freeroll"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Drop voucher",
+          "aliases": [
+            "Drop vouchers"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Academic jargon; one student blog; Tartan search found nothing.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/admission/stories/archives/2026/february/what-i-wish-i-knew-before-starting-at-cmu",
+              "type": "studentPress",
+              "date": "2026-02",
+              "note": "drop voucher"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Move On",
+          "aliases": [],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Booth jargon; Wikipedia only.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Carnegie_Mellon_University_traditions",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Move On"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "Dramats",
+          "reason": "Tartan site search: no results."
+        },
+        {
+          "candidate": "The Helix, Hunt basement, Doherty bridge",
+          "reason": "Search found no source."
+        },
+        {
+          "candidate": "Flex dollars",
+          "reason": "Common at many universities; not CMU-specific."
+        }
+      ]
+    },
+    {
+      "id": "x2-complaints",
+      "q": "Name something CMU students complain about",
+      "status": "shipped",
+      "existingPrompt": "Name something CMU students complain about",
+      "inclusionRule": "A specific, recurring grievance of CMU students documented in CMU sources, student press or student review sites.",
+      "edgeCases": [
+        "Reddit could not be read, so most complaint candidates rest on one source and are single-source.",
+        "Gender ratio is a sensitive and dated complaint; recorded as a lead, not proposed."
+      ],
+      "gem": null,
+      "answers": [
+        {
+          "canonical": "No air conditioning",
+          "aliases": [
+            "No AC",
+            "Air conditioning",
+            "AC",
+            "Hot dorms"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Mudge, E-Tower and Donner have no AC; Orientation heat waves are a staple story.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/housing/resident-services/policies.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "buildings without air conditioning (search snippet)"
+            },
+            {
+              "url": "https://www.cmu.edu/admission/stories/archives/2024/october/finding-my-community-at-carnegie-mellon",
+              "type": "studentPress",
+              "date": "2024-10",
+              "note": "heat wave in rooms with no AC"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Administration",
+          "aliases": [
+            "Admin",
+            "The administration"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Student reviewers say the administration does not listen; review site only.",
+          "evidence": [
+            {
+              "url": "https://www.unigo.com/colleges/carnegie-mellon-university/what-do-you-consider-the-worst-thing-about-your-school-why",
+              "type": "social",
+              "date": "2026-12",
+              "note": "two reviewers: administration does not listen"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "School spirit",
+          "aliases": [
+            "No school spirit",
+            "Lack of school spirit"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 1,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Column summarised by the Pitt News: CMU students have no team to rally around.",
+          "evidence": [
+            {
+              "url": "https://pittnews.com/article/12502/archives/editorial-take-measures-to-reduce-campus-stress/amp",
+              "type": "news",
+              "date": "n.d.",
+              "note": "summary of a column on lack of a rallying cause"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "CaPS",
+          "aliases": [
+            "Counseling",
+            "CaPS wait times",
+            "Mental health services"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Demand rose and CaPS doubled staff in 2019; no student-press complaint read.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2019/october/caps-expands-services-doubles-staff.html",
+              "type": "official",
+              "date": "2019-10",
+              "note": "CaPS doubles staff"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Financial aid",
+          "aliases": [],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "One review-site complaint.",
+          "evidence": [
+            {
+              "url": "https://www.unigo.com/colleges/carnegie-mellon-university/what-do-you-consider-the-worst-thing-about-your-school-why",
+              "type": "social",
+              "date": "2026-12",
+              "note": "Financial aid doesn't award much"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "Gender ratio",
+          "reason": "One review-site comment; sensitive; not proposed."
+        },
+        {
+          "candidate": "Fall break",
+          "reason": "The Tartan piece complains that time flies, not about the break."
+        },
+        {
+          "candidate": "Accommodations (ODR)",
+          "reason": "Tartan headline only; article not read."
+        }
+      ]
+    }
+  ]
+}

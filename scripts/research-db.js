@@ -84,7 +84,8 @@ export function validate(dbs = loadDb()) {
       }
       const live = p.answers.filter((a) => finalStatus(a) !== 'reject');
       const gems = live.filter((a) => finalTier(a) === 'scotty');
-      if (gems.length !== 1) errors.push(`${at}: needs exactly one scotty answer, has ${gems.length}`);
+      // An expansion of a live prompt keeps the live gem, so it may carry none of its own.
+      if (p.existingPrompt ? gems.length > 1 : gems.length !== 1) errors.push(`${at}: needs exactly one scotty answer, has ${gems.length}`);
       if (p.gem && gems[0] && gems[0].canonical !== p.gem && !p.answers.some((a) => a.humanTier)) {
         errors.push(`${at}: gem "${p.gem}" is not the scotty answer "${gems[0].canonical}"`);
       }

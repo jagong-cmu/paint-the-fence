@@ -140,12 +140,12 @@ main{padding:14px 16px 60px}
 <script>
 {
 const TIERS = [
-  ['freshman', 'Freshman', 10], ['tryhard', 'Try-Hard', 15], ['upper', 'Upperclassman', 30],
-  ['grad', 'Grad Student', 60], ['tenured', 'Tenured', 80], ['scotty', "Scotty's Pick", 100],
+  ['freshman', 'Plaid', 10], ['tryhard', 'Kilted', 15], ['upper', 'Piping', 30],
+  ['grad', 'Fence-worthy', 60], ['tenured', 'Deep In The Cut', 80], ['scotty', 'One in a Mellion', 100],
 ];
 const TKEYS = TIERS.map((t) => t[0]);
 const TNAME = Object.fromEntries(TIERS.map((t) => [t[0], t[1]]));
-const CATS = { pittsburgh: 'Live: Pittsburgh', 'live-cmu': 'Live: CMU', history: 'History', traditions: 'Traditions', campus: 'Campus', organizations: 'Clubs & orgs', academics: 'Academics', 'academics-research': 'Academics II', 'student-life': 'Student life', people: 'People', 'campus-culture': 'Campus culture', namesakes: 'Namesakes', courses: 'Courses', inventions: 'Inventions', expansions: 'Expansions of live prompts' };
+const CATS = { pittsburgh: 'Live: Pittsburgh', 'live-cmu': 'Live: CMU', history: 'History', traditions: 'Traditions', campus: 'Campus', organizations: 'Clubs & orgs', academics: 'Academics', 'academics-research': 'Academics II', 'student-life': 'Student life', people: 'People', 'campus-culture': 'Campus culture', namesakes: 'Namesakes', courses: 'Courses', inventions: 'Inventions', expansions: 'Expansions of live prompts', 'x2-new-prompts': 'New (Dec 5 run)', 'x2-campus': 'Dec 5: campus adds', 'x2-cs': 'Dec 5: CS adds', 'x2-academics': 'Dec 5: academics adds', 'x2-traditions': 'Dec 5: traditions adds', 'x2-orgs': 'Dec 5: orgs adds', 'x2-history': 'Dec 5: history adds', 'x2-people': 'Dec 5: people adds', 'x2-pgh1': 'Dec 5: Pittsburgh adds I', 'x2-pgh2': 'Dec 5: Pittsburgh adds II', tartanconnect: 'TartanConnect' };
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
 const norm = (s) => String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/&/g, 'and').replace(/^\s*the\s+/, '').replace(/[^a-z0-9]/g, '');
@@ -366,7 +366,7 @@ function moveAnswer(aid, tier) {
     a.t = tier; a.x = false;
   }, null);
   const a = view(cur).answers.find((x) => x.id === aid);
-  toast(`${a.c} → ${TNAME[tier]}${tier === 'scotty' ? ' (old gem moved to Tenured)' : ''}`);
+  toast(`${a.c} → ${TNAME[tier]}${tier === 'scotty' ? ' (old gem moved to Deep In The Cut)' : ''}`);
   flash(aid);
 }
 function removeAnswer(aid, restore) {

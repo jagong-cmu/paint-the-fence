@@ -1,5 +1,6 @@
 import PROMPTS from './prompts.js';
 import { createPainter } from './paint.js';
+import { BUCKETS, bucketLabel, bucketOf, standing } from './scores.js';
 import { ROUNDS, SECONDS, TIERS, TIER_ORDER, MISS, band, judge, dayNumber, dailyPrompts, randomPrompts, shareText } from './logic.js';
 
 const $ = (id) => document.getElementById(id);
@@ -23,13 +24,14 @@ const TAKEOVER_EXTRA = 104; // the takeover's padding plus the row under the Fen
 let cap = 1; // during a reveal: the lowest the climber may sit, so the result and the Fence never hide them
 const cameraAt = (t) => Math.min(rest + (peak - rest) * t, cap);
 // Slow on purpose: the climb and the paint are the show, and they cannot be skipped.
-const climbMs = (dist) => 1200 + 2600 * dist; // a Scotty's Pick takes ~4s to reach the top
+const climbMs = (dist) => 1200 + 2600 * dist; // a One in a Mellion takes ~4s to reach the top
 const PAINT_ENTER = reduceMotion ? 0 : 450; // the Fence grows up from the bottom before the first bucket lands
 
 let results = (!unlimited && load()) || [];
 let timer = 0;
 let deadline = 0;
 let climbRun = 0;
+let bounced = ''; // this round's last answer that was not on the list: the report form offers it as a suggestion
 // Scotty reacts to each answer from the score panel.
 const MOOD = { freshman: 'idle', tryhard: 'idle', upper: 'wag', grad: 'wag', tenured: 'jump', scotty: 'jump' };
 const BARK = { freshman: 'Hm.', tryhard: 'Ok.', upper: 'Nice!', grad: 'Ooh!', tenured: 'Wow!', scotty: 'Woof!!' };
@@ -49,6 +51,7 @@ const best = () => Math.max(0, ...results.map((r) => HEIGHT[r.tier] ?? 0));
 function show(id) {
   document.querySelectorAll('.screen').forEach((s) => (s.hidden = s.id !== id));
   document.body.classList.toggle('revealing', id === 'reveal');
+  document.body.classList.toggle('summing', id === 'summary'); // the end screen gets a big panel and its own pole
   $('clock-dog').hidden = id !== 'play';
   fitCamera();
 }
@@ -215,7 +218,7 @@ function buildRail() {
     const next = TIER_ORDER[i + 1];
     stops.push(`var(--${tier}) ${start(tier, i) * 100}% ${(next ? start(next, i + 1) : 1) * 100}%`);
   });
-  $('rail').style.setProperty('--zones', stops.join(', '));
+  document.documentElement.style.setProperty('--zones', stops.join(', ')); // shared with the end screen's pole
   $('rail-marks').replaceChildren(...TIER_ORDER.map((tier) => {
     const mark = el('span', `rail-mark ${tier}`);
     mark.style.setProperty('--h', HEIGHT[tier]);
@@ -690,6 +693,7 @@ function startRound() {
   $('prompt').textContent = prompts[n].q;
   $('answer').value = '';
   $('nope').textContent = '';
+  bounced = '';
   $('paint').disabled = true;
   $('hud').dataset.mood = 'idle';
   $('bark').textContent = '';
@@ -718,6 +722,7 @@ function tick() {
 function tryAnswer() {
   if (!judge(prompts[results.length], $('answer').value).tier) {
     sfx.nope();
+    bounced = $('answer').value.trim();
     $('nope').textContent = "Not on the list. Try another answer.";
     $('answer').classList.remove('shake');
     void $('answer').offsetWidth; // restart the shake
@@ -735,6 +740,7 @@ function submit() {
   const p = prompts[results.length];
   const last = results.findLast((x) => x.tier);
   const r = { ...judge(p, $('answer').value), gem: p.scotty.split('|')[0] };
+  if (bounced) r.tried = bounced;
   results.push(r);
   save();
 
@@ -771,6 +777,82 @@ function submit() {
   });
 }
 
+// The end screen's pole: the corner rail enlarged, with a numbered chip for each round at the height it reached.
+function buildClimb() {
+  const track = el('div', 'climb-track');
+  const level = (h, cls, name, points, rounds) => {
+    const row = el('div', `climb-level ${cls}`);
+    row.style.setProperty('--h', h);
+    const chips = el('span', 'climb-chips');
+    chips.append(...rounds.map((n) => el('b', 'climb-chip', n + 1)));
+    row.append(chips, el('span', 'climb-tick'), el('span', 'climb-name', name), el('span', 'climb-points', points));
+    return row;
+  };
+  const at = (tier) => results.flatMap((r, n) => ((r.tier ?? null) === tier ? [n] : []));
+  track.append(el('div', 'climb-fill'));
+  $('climb').replaceChildren(track, level(0, 'miss', MISS.name, '+0', at(null)), ...TIER_ORDER.map((tier) => level(HEIGHT[tier], tier, TIERS[tier].name, `+${TIERS[tier].points}`, at(tier))));
+  $('climb').style.setProperty('--t', best());
+  $('climb').setAttribute('role', 'img');
+  $('climb').setAttribute('aria-label', `Your seven answers by tier. ${results.map((r, n) => `Round ${n + 1}: ${r.tier ? TIERS[r.tier].name : MISS.name}`).join('. ')}.`);
+}
+
+// The day's finished games as a histogram, 50 points to a bar, with this player's bar marked.
+// The first visit adds this game to the count; later visits (a reload) only read it.
+const SENT_KEY = `ptf-sent-${day}`;
+async function loadDistribution(score) {
+  let sent = false;
+  try { sent = localStorage.getItem(SENT_KEY) === '1'; } catch { /* private mode: counted once per page load */ }
+  const res = sent
+    ? await fetch(`./api/scores?day=${day}`)
+    : await fetch('./api/scores', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ day, score }) });
+  if (!res.ok) throw new Error(`scores: ${res.status}`);
+  const d = await res.json();
+  if (!Array.isArray(d.buckets) || d.buckets.length !== BUCKETS) throw new Error('scores: unexpected shape');
+  try { localStorage.setItem(SENT_KEY, '1'); } catch { /* not kept */ }
+  if (!d.buckets[bucketOf(score)]) { // this game is real even if the store has forgotten it
+    d.buckets[bucketOf(score)] = 1;
+    d.total += 1;
+  }
+  return d;
+}
+
+function drawDistribution(d, score) {
+  const { mine, others, percent } = standing(d, score);
+  const most = Math.max(...d.buckets);
+  const people = (n) => `${n} ${n === 1 ? 'player' : 'players'}`;
+  $('dist-line').textContent = others === 0
+    ? "You're the first to finish today. Check back as more people play."
+    : `You scored higher than ${percent}% of the ${others === 1 ? 'one other player' : `${others} other players`} so far.`;
+  const idle = `${people(d.total)} so far today · 50 points per bar`;
+  $('dist-read').textContent = idle;
+  $('dist-bars').replaceChildren(...d.buckets.map((n, i) => {
+    const col = el('div', i === mine ? 'dist-col mine' : 'dist-col');
+    const bar = el('i');
+    bar.style.height = n ? `${Math.max(6, Math.round((n / most) * 100))}%` : '0';
+    if (i === mine) col.append(el('b', 'dist-you', 'You'));
+    col.append(bar);
+    col.tabIndex = 0;
+    const text = `${bucketLabel(i)} points: ${people(n)}${i === mine ? ' (you are here)' : ''}`;
+    col.setAttribute('aria-label', text);
+    for (const ev of ['mouseenter', 'focus']) col.addEventListener(ev, () => ($('dist-read').textContent = text));
+    for (const ev of ['mouseleave', 'blur']) col.addEventListener(ev, () => ($('dist-read').textContent = idle));
+    return col;
+  }));
+  $('dist-bars').setAttribute('role', 'group');
+  $('dist-bars').setAttribute('aria-label', `Scores of ${people(d.total)} today, in 50-point bars from 0 to 700`);
+}
+
+function showDistribution(score) {
+  $('dist').hidden = unlimited; // unlimited rounds are random sets: there is nobody to compare with
+  if (unlimited) return;
+  $('dist-line').textContent = 'Counting today’s players…';
+  $('dist-bars').replaceChildren();
+  $('dist-read').textContent = '';
+  loadDistribution(score).then((d) => drawDistribution(d, score), () => {
+    $('dist-line').textContent = "Other players' scores aren't available right now.";
+  });
+}
+
 function summary() {
   const score = total();
   const b = band(score);
@@ -783,9 +865,15 @@ function summary() {
     const li = el('li');
     const line = el('p');
     line.append(el('span', `badge ${r.tier ?? 'miss'}`, r.tier ? TIERS[r.tier].name : MISS.name), ` ${r.answer || '—'} · +${r.points}`);
-    li.append(el('p', 'recap-q', prompts[n].q), line, el('p', 'muted', `Scotty's Pick: ${r.gem}`));
+    const report = el('button', 'link-btn recap-report', 'Suggest / report');
+    report.type = 'button';
+    report.setAttribute('aria-label', `Suggest an answer or report a problem: ${prompts[n].q}`);
+    report.addEventListener('click', () => openReport(n));
+    li.append(el('p', 'recap-q', prompts[n].q), line, el('p', 'muted', `One in a Mellion: ${r.gem}`), report);
     return li;
   }));
+  buildClimb();
+  showDistribution(score);
   show('summary');
   renderPips();
   climbTo(best()); // stand at your best height of the day
@@ -820,6 +908,65 @@ $('share').addEventListener('click', async () => {
     $('share-status').textContent = text; // clipboard blocked: show it so they can copy by hand
   }
 });
+
+// ---- Report form: suggest a missing answer, flag a wrong one, or flag the question ----
+const REPORT_FIELD = {
+  missing: { label: 'Answer to add', answer: true },
+  wrong: { label: 'Which answer?', answer: true },
+  question: { label: '', answer: false },
+};
+let reportQ = '';
+function reportKind() {
+  return $('report-form').elements.kind.value;
+}
+function syncReportKind() {
+  const f = REPORT_FIELD[reportKind()];
+  $('report-answer-label').textContent = f.label;
+  $('report-answer-label').hidden = !f.answer;
+  $('report-answer').hidden = !f.answer;
+  $('report-note').placeholder = f.answer ? 'A source, a nickname, why it’s wrong…' : 'What’s wrong with it?';
+}
+function openReport(n) {
+  const r = results[n];
+  reportQ = prompts[n].q;
+  $('report-q').textContent = reportQ;
+  $('report-form').elements.kind.value = 'missing';
+  // Offer what they actually typed: a missed answer, or the last one that bounced this round.
+  $('report-answer').value = (r && !r.tier && r.answer) || r?.tried || '';
+  $('report-note').value = '';
+  $('report-status').textContent = '';
+  $('report-send').disabled = false;
+  syncReportKind();
+  $('report').showModal();
+  ($('report-answer').value ? $('report-note') : $('report-answer')).focus();
+}
+$('report-form').addEventListener('change', syncReportKind);
+$('report-cancel').addEventListener('click', () => $('report').close());
+$('report').addEventListener('click', (e) => { if (e.target === $('report')) $('report').close(); }); // click outside closes
+$('report-form').addEventListener('submit', async (e) => {
+  e.preventDefault();
+  const kind = reportKind();
+  const answer = REPORT_FIELD[kind].answer ? $('report-answer').value.trim() : '';
+  const note = $('report-note').value.trim();
+  if (kind === 'missing' && !answer) return void ($('report-status').textContent = 'Type the answer you think should count.', $('report-answer').focus());
+  if (!answer && !note) return void ($('report-status').textContent = 'Tell us what’s wrong first.', $('report-note').focus());
+  $('report-send').disabled = true;
+  $('report-status').textContent = 'Sending…';
+  try {
+    const res = await fetch('./api/reports', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ kind, q: reportQ, answer, note, day: unlimited ? null : day }),
+    });
+    if (!res.ok) throw new Error(String(res.status));
+    $('report-status').textContent = 'Thanks! Sent to the answer keepers.';
+    setTimeout(() => $('report').close(), 1200);
+  } catch {
+    $('report-send').disabled = false;
+    $('report-status').textContent = 'Couldn’t send that. Try again in a bit.';
+  }
+});
+$('report-round').addEventListener('click', () => openReport(results.length - 1));
 
 let resizeTimer = 0;
 addEventListener('resize', () => {

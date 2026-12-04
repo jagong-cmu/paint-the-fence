@@ -1,0 +1,5015 @@
+{
+  "category": "x2-orgs",
+  "researchedAt": "2026-12-04",
+  "prompts": [
+    {
+      "id": "x2-student-org",
+      "q": "Name a CMU student organization",
+      "status": "shipped",
+      "existingPrompt": "Name a CMU student organization",
+      "inclusionRule": "A student-run organization at CMU recognized by TartanConnect, a CMU office, or its own site; well-known historic orgs (recently closed Greek chapters, defunct publications) count when students still name them.",
+      "edgeCases": [
+        "Orgs already verified on sibling live prompts (Greek, performing, tech, media, dance) but absent here are added, since a player naming them should not score 0.",
+        "Events (TartanHacks, Booth) are not orgs; Build18 counts because the ECE and Engineering org pages list it as an organization.",
+        "School of Music academic ensembles (Philharmonic) are not student orgs: rejected."
+      ],
+      "gem": null,
+      "answers": [
+        {
+          "canonical": "Theta Xi",
+          "aliases": [
+            "TX"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "First national fraternity at Carnegie Tech (1912), closed 2009; still a buggy-history name.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/fsl/about/history.html",
+              "type": "official",
+              "date": "2026-12 (accessed)",
+              "note": "CMU Fraternity & Sorority Life history timeline (foundings, closures, locals)"
+            },
+            {
+              "url": "https://cmubuggy.org/history/org/",
+              "type": "studentPress",
+              "date": "2026-12 (accessed)",
+              "note": "cmubuggy.org list of active and past racing organizations"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Beta Theta Pi",
+          "aliases": [
+            "Beta"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Fraternity closed 2013 after suspension.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/fsl/about/history.html",
+              "type": "official",
+              "date": "2026-12 (accessed)",
+              "note": "CMU Fraternity & Sorority Life history timeline (foundings, closures, locals)"
+            },
+            {
+              "url": "https://cmubuggy.org/history/org/",
+              "type": "studentPress",
+              "date": "2026-12 (accessed)",
+              "note": "cmubuggy.org list of active and past racing organizations"
+            },
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2013/march/march29_mediastatement.html",
+              "type": "official",
+              "date": "2013-03",
+              "note": "CMU media statement: Beta Theta Pi suspended"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Kappa Sigma",
+          "aliases": [
+            "Kappa Sig",
+            "KapSig"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Fraternity since 1921, closed 2023; current seniors remember it.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/fsl/about/history.html",
+              "type": "official",
+              "date": "2026-12 (accessed)",
+              "note": "CMU Fraternity & Sorority Life history timeline (foundings, closures, locals)"
+            },
+            {
+              "url": "https://cmubuggy.org/history/org/",
+              "type": "studentPress",
+              "date": "2026-12 (accessed)",
+              "note": "cmubuggy.org list of active and past racing organizations"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Alpha Tau Omega",
+          "aliases": [
+            "ATO"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Fraternity closed 2022.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/fsl/about/history.html",
+              "type": "official",
+              "date": "2026-12 (accessed)",
+              "note": "CMU Fraternity & Sorority Life history timeline (foundings, closures, locals)"
+            },
+            {
+              "url": "https://cmubuggy.org/history/org/",
+              "type": "studentPress",
+              "date": "2026-12 (accessed)",
+              "note": "cmubuggy.org list of active and past racing organizations"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Phi Kappa Theta",
+          "aliases": [
+            "Phi Kap",
+            "PhiKap"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Fraternity removed 2010; classic buggy org.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/fsl/about/history.html",
+              "type": "official",
+              "date": "2026-12 (accessed)",
+              "note": "CMU Fraternity & Sorority Life history timeline (foundings, closures, locals)"
+            },
+            {
+              "url": "https://cmubuggy.org/history/org/",
+              "type": "studentPress",
+              "date": "2026-12 (accessed)",
+              "note": "cmubuggy.org list of active and past racing organizations"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Kappa Delta Rho",
+          "aliases": [
+            "KDR"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Fraternity closed 2009.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/fsl/about/history.html",
+              "type": "official",
+              "date": "2026-12 (accessed)",
+              "note": "CMU Fraternity & Sorority Life history timeline (foundings, closures, locals)"
+            },
+            {
+              "url": "https://cmubuggy.org/history/org/",
+              "type": "studentPress",
+              "date": "2026-12 (accessed)",
+              "note": "cmubuggy.org list of active and past racing organizations"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Zeta Beta Tau",
+          "aliases": [
+            "ZBT"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Fraternity closed 2010.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/fsl/about/history.html",
+              "type": "official",
+              "date": "2026-12 (accessed)",
+              "note": "CMU Fraternity & Sorority Life history timeline (foundings, closures, locals)"
+            },
+            {
+              "url": "https://cmubuggy.org/history/org/",
+              "type": "studentPress",
+              "date": "2026-12 (accessed)",
+              "note": "cmubuggy.org list of active and past racing organizations"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "No Parking Players",
+          "aliases": [
+            "NPP"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "CMU's first improv troupe (1996), Scotch'n'Soda subsidiary that runs DETOUR.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Scotch%27n%27Soda",
+              "type": "reference",
+              "date": "2026-12 (accessed)",
+              "note": "Wikipedia Scotch'n'Soda: White Friars (1907), Bacchanalians (1932), Club Soda (1993), No Parking Players (1996), Tisbert (2011-12)"
+            },
+            {
+              "url": "https://www.snstheatre.org/about",
+              "type": "studentPress",
+              "date": "2026-12",
+              "note": "Scotch'n'Soda about page: troupes and history"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Tisbert",
+          "aliases": [
+            "Tisbert Sketch Comedy"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Scotch'n'Soda's sketch comedy troupe (2011-12).",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Scotch%27n%27Soda",
+              "type": "reference",
+              "date": "2026-12 (accessed)",
+              "note": "Wikipedia Scotch'n'Soda: White Friars (1907), Bacchanalians (1932), Club Soda (1993), No Parking Players (1996), Tisbert (2011-12)"
+            },
+            {
+              "url": "https://www.snstheatre.org/about",
+              "type": "studentPress",
+              "date": "2026-12",
+              "note": "Scotch'n'Soda about page: troupes and history"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Carnegie Mellon Pipes and Drums",
+          "aliases": [
+            "Pipes and Drums",
+            "CMU Pipe Band",
+            "Pipe Band",
+            "CMU Pipes and Drums"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "The bagpipe band seen at commencement; 2019 American Pipe Band champions.",
+          "evidence": [
+            {
+              "url": "https://cmu.edu/cfa/music/current-students/faq-how-tos/non-major-faq.html",
+              "type": "official",
+              "date": "2026-12 (accessed)",
+              "note": "School of Music non-major FAQ: ensembles incl. student-run AUO, TWE, Kiltie Band, Pipes and Drums, Scotch'n'Soda"
+            },
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2021/august/tartan-traditions.html",
+              "type": "official",
+              "date": "2021-08",
+              "note": "Tartan traditions: Pipes and Drums won 2019 American Pipe Band Championships"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Carnegie Mellon Hyperloop",
+          "aliases": [
+            "Hyperloop",
+            "CMU Hyperloop"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Student team in the 2016 SpaceX Hyperloop competition.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/piper/briefs/2016/february/hyperloop.html",
+              "type": "official",
+              "date": "2016-02",
+              "note": "Piper: CMU Hyperloop in SpaceX competition"
+            },
+            {
+              "url": "https://www.cmu.edu/project-olympus/news/2016/april/cmu-hyperloop-in-final-round-of-spacex.html",
+              "type": "official",
+              "date": "2016-04",
+              "note": "Project Olympus: CMU Hyperloop in final round"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Plaid Parliament of Pwning",
+          "aliases": [
+            "PPP",
+            "Plaid Parliament"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "CMU hacking team, record nine DEF CON CTF wins; frequent CMU News headline.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2025/august/carnegie-mellons-hacking-team-wins-fourth-straight-record-ninth-overall-def-con-capture-the-flag",
+              "type": "official",
+              "date": "2025-08",
+              "note": "CMU News: record ninth DEF CON CTF; team formed 2009"
+            },
+            {
+              "url": "https://cylab.cmu.edu/news/2025/08/11-ppp-wins-ninth-defcon-title.html",
+              "type": "official",
+              "date": "2025-08",
+              "note": "CyLab: PPP ninth DEF CON title"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Build18",
+          "aliases": [
+            "Build 18"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "ECE student org that runs the annual hardware hackathon.",
+          "evidence": [
+            {
+              "url": "https://www.ece.cmu.edu/student-resources/orgs.html",
+              "type": "official",
+              "date": "2026-12 (accessed)",
+              "note": "ECE student orgs: HKN, IEEE, WinECE, Build18, ECE Outreach, CMR, W3VC Carnegie Tech Radio Club, Roboclub, NSBE, SHPE, SWE, Tau Beta Pi"
+            },
+            {
+              "url": "https://engineering.cmu.edu/education/undergraduate-programs/student-life/organizations.html",
+              "type": "official",
+              "date": "2026-12 (accessed)",
+              "note": "College of Engineering student organizations list"
+            },
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2013/february/hand-made.html",
+              "type": "official",
+              "date": "2013-02",
+              "note": "Piper: 140+ engineering students show prototypes at Build18"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "IEEE CMU Chapter",
+          "aliases": [
+            "IEEE",
+            "IEEE CMU"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Department-sponsored student chapter; on TartanConnect but missing from the live list.",
+          "evidence": [
+            {
+              "url": "https://tartanconnect.cmu.edu/organizations",
+              "type": "official",
+              "date": "2026-12 (accessed)",
+              "note": "TartanConnect org directory (local CSV research/data/tartanconnect-clubs.csv)"
+            },
+            {
+              "url": "https://www.ece.cmu.edu/student-resources/orgs.html",
+              "type": "official",
+              "date": "2026-12 (accessed)",
+              "note": "ECE student orgs: HKN, IEEE, WinECE, Build18, ECE Outreach, CMR, W3VC Carnegie Tech Radio Club, Roboclub, NSBE, SHPE, SWE, Tau Beta Pi"
+            },
+            {
+              "url": "https://engineering.cmu.edu/education/undergraduate-programs/student-life/organizations.html",
+              "type": "official",
+              "date": "2026-12 (accessed)",
+              "note": "College of Engineering student organizations list"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "CMU Sahara",
+          "aliases": [
+            "Sahara"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Co-ed Bollywood dance team (live on the dance prompt).",
+          "evidence": [
+            {
+              "url": "https://tartanconnect.cmu.edu/sahara/home",
+              "type": "official",
+              "date": "2026-12 (accessed)",
+              "note": "TartanConnect: CMU Sahara, co-ed Bollywood dance team"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Soulstylz",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Dancers' Symposium hip-hop crew; performed at 2024 orientation.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2024/august/first-year-students-enjoy-message-of-belonging-at-community-collage",
+              "type": "official",
+              "date": "2024-08",
+              "note": "CMU News: dance orgs CMU Raasta, Street Styles, Helix Dance Crew, Soulstylz and CMU Bhangra performed at orientation"
+            },
+            {
+              "url": "https://www.contrib.andrew.cmu.edu/org/dancer/soulstylz.html",
+              "type": "studentPress",
+              "date": "2026-12 (accessed)",
+              "note": "About Soulstylz: hip-hop crew, subgroup of Dancers' Symposium"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "The Cut",
+          "aliases": [
+            "The Cut Magazine"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 2,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Defunct student music magazine ('CMU's first music magazine').",
+          "evidence": [
+            {
+              "url": "https://www.andrew.cmu.edu/user/thecut/index-2.html",
+              "type": "studentPress",
+              "date": "undated",
+              "note": "The Cut: Carnegie Mellon University's first Music Magazine"
+            },
+            {
+              "url": "https://andrew.cmu.edu/user/thecut/articles/nov09/acapittsburgh.html",
+              "type": "studentPress",
+              "date": "2009-11",
+              "note": "The Cut article"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "The Carnegie Pulse",
+          "aliases": [
+            "Carnegie Pulse"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 2,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Defunct online student news outlet (2000s).",
+          "evidence": [
+            {
+              "url": "https://www.andrew.cmu.edu/user/tcpulse/index.html",
+              "type": "archive",
+              "date": "2004",
+              "note": "The Carnegie Pulse: first exclusively online student-run news source"
+            },
+            {
+              "url": "https://www.andrew.cmu.edu/user/tcpulse/about/index.html",
+              "type": "archive",
+              "date": "2004",
+              "note": "Carnegie Pulse about page"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Radical Alliance for Gender Equity",
+          "aliases": [
+            "R.A.G.E."
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Student activist group featured in the 2025 Libraries student-org history displays.",
+          "evidence": [
+            {
+              "url": "https://www.library.cmu.edu/about/news/2025-04/student-organization-histories",
+              "type": "official",
+              "date": "2025-04",
+              "note": "CMU Libraries: student org histories event (Tartan, Scotch'n'Soda, WRCT, Carnegie Tech Radio Club, Newman Club, Heinz Journal, Senate, R.A.G.E.)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Sigma Alpha Iota",
+          "aliases": [
+            "SAI"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Music sorority, Alpha Mu chapter since 1930; still active in the School of Music.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cfa/music/about/history.html",
+              "type": "official",
+              "date": "2026-12 (accessed)",
+              "note": "School of Music history timeline"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_fraternities_and_sororities",
+              "type": "reference",
+              "date": "2026-12 (accessed)",
+              "note": "Wikipedia list of CMU fraternities and sororities (incl. non-social: Sigma Alpha Iota, Alpha Kappa Psi)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Phi Mu Alpha Sinfonia",
+          "aliases": [
+            "Sinfonia",
+            "Phi Mu Alpha"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Music fraternity chartered 1928 (Alpha Omega chapter); its song contest produced The Skibo Song.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cfa/music/about/history.html",
+              "type": "official",
+              "date": "2026-12 (accessed)",
+              "note": "School of Music history timeline"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Libraries Student Advisory Council",
+          "aliases": [
+            "LSAC"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Libraries council that ran the 2024-25 archives project; one source.",
+          "evidence": [
+            {
+              "url": "https://www.library.cmu.edu/about/news/2025-04/student-organization-histories",
+              "type": "official",
+              "date": "2025-04",
+              "note": "CMU Libraries: student org histories event (Tartan, Scotch'n'Soda, WRCT, Carnegie Tech Radio Club, Newman Club, Heinz Journal, Senate, R.A.G.E.)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Men's Dormitory Council",
+          "aliases": [
+            "MDC"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Historic dorm council that raced buggy; cmubuggy.org only.",
+          "evidence": [
+            {
+              "url": "https://cmubuggy.org/history/org/",
+              "type": "studentPress",
+              "date": "2026-12 (accessed)",
+              "note": "cmubuggy.org list of active and past racing organizations"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "TartanHacks",
+          "reason": "An event run by ScottyLabs (already live as tryhard), not a separate org."
+        },
+        {
+          "candidate": "RoboBuggy",
+          "reason": "A project inside the Robotics Club (live), not its own org; added to the tech prompt instead."
+        },
+        {
+          "candidate": "Carnegie Mellon Philharmonic",
+          "reason": "School of Music academic ensemble, not a student organization."
+        },
+        {
+          "candidate": "Mortar Board",
+          "reason": "Already live as \"Mortarboard\"; suggest adding \"Mortar Board\" as an alias."
+        },
+        {
+          "candidate": "Tepper Undergraduate Hackathon",
+          "reason": "School-run event, not an org."
+        }
+      ],
+      "retierSuggestions": [
+        {
+          "answer": "KGB",
+          "from": "tenured",
+          "to": "grad",
+          "why": "Long-running social org known for the satirical weekly readme (live on the media prompt at grad); CMU admissions profiles it as one of five orgs worth knowing. Not a deep cut.",
+          "evidence": "https://www.cmu.edu/admission/stories/archives/2026/may/hidden-gems-student-organizations-you-might-not-know-about"
+        },
+        {
+          "answer": "Pi Kappa Alpha",
+          "from": "tenured",
+          "to": "grad",
+          "why": "Freshman-tier on the Greek prompt and an active Buggy org; tenured undervalues how often it is said.",
+          "evidence": "https://cmubuggy.org/history/org/"
+        },
+        {
+          "answer": "Sigma Phi Epsilon",
+          "from": "tenured",
+          "to": "grad",
+          "why": "Freshman-tier on the Greek prompt; active buggy org.",
+          "evidence": "https://cmubuggy.org/history/org/"
+        },
+        {
+          "answer": "Kappa Alpha Theta",
+          "from": "tenured",
+          "to": "grad",
+          "why": "Freshman-tier on the Greek prompt; one of six Panhellenic sororities.",
+          "evidence": "https://www.cmu.edu/fsl/our-community/chapters.html"
+        },
+        {
+          "answer": "Thistle",
+          "from": "tenured",
+          "to": "grad",
+          "why": "Yearbook is upper-tier on the media prompt; long-time buggy org.",
+          "evidence": "https://cmubuggy.org/history/org/"
+        },
+        {
+          "answer": "The Oakland Review",
+          "from": "tenured",
+          "to": "grad",
+          "why": "Upper-tier on the media prompt; CMU's main literary journal, featured by the Libraries and English department.",
+          "evidence": "https://www.library.cmu.edu/about/news/2024-09/student-publications-forum"
+        }
+      ]
+    },
+    {
+      "id": "x2-greek",
+      "q": "Name a CMU fraternity or sorority (past or present)",
+      "status": "shipped",
+      "existingPrompt": "Name a CMU fraternity or sorority (past or present)",
+      "inclusionRule": "A Greek-letter fraternity or sorority (social, cultural, service or professional, matching the live list) that has had a chapter or recognized local at Carnegie Tech/CMU at any time, per CMU FSL, the School of Music history, Wikipedia chapter lists, or cmubuggy.org.",
+      "edgeCases": [
+        "Local Greek-letter societies that became national chapters (Sigma Tau -> Delta Upsilon, Zeta Delta -> PiKA, etc.) are separate answers: FSL lists them as organizations in their own right, as the live gem Sigma Rho already shows.",
+        "Non-Greek-letter predecessor clubs (Slide Rule Club, Pioneer Tech Club, Techmont Club, Opheleum Club, Woodlawn Club) are rejected as answers; suggested as aliases of their successor chapters.",
+        "Professional music fraternities (Sigma Alpha Iota, Phi Mu Alpha Sinfonia) are included because the live list already includes professional chapters (Alpha Kappa Psi, HOX, AED, Sigma Eta Pi).",
+        "The 1911 College of Fine Arts sorority \"Alpha Kappa Psi\" shares its name with the live professional fraternity, so it already scores."
+      ],
+      "gem": null,
+      "answers": [
+        {
+          "canonical": "Chi Omega",
+          "aliases": [
+            "Chi O",
+            "ChiO"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Sorority 1944-1992 (charter revoked); Zeta Psi Sigma/AXO grew out of it.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/fsl/about/history.html",
+              "type": "official",
+              "date": "2026-12 (accessed)",
+              "note": "CMU Fraternity & Sorority Life history timeline (foundings, closures, locals)"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Chi_Omega_chapters",
+              "type": "reference",
+              "date": "2026-12 (accessed)",
+              "note": "Omicron Delta chapter, CMU, 1944-1993, inactive"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Sigma Kappa",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Sorority installed 1945 (Beta Iota, to 1967).",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/fsl/about/history.html",
+              "type": "official",
+              "date": "2026-12 (accessed)",
+              "note": "CMU Fraternity & Sorority Life history timeline (foundings, closures, locals)"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Sigma_Kappa_chapters",
+              "type": "reference",
+              "date": "2026-12 (accessed)",
+              "note": "Beta Iota chapter, CMU, 1945-1967, inactive"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Alpha Epsilon Phi",
+          "aliases": [
+            "AEPhi"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "First national sorority installed at Carnegie Tech (1943).",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/fsl/about/history.html",
+              "type": "official",
+              "date": "2026-12 (accessed)",
+              "note": "CMU Fraternity & Sorority Life history timeline (foundings, closures, locals)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Alpha Phi Delta",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "National fraternity installed 1915.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/fsl/about/history.html",
+              "type": "official",
+              "date": "2026-12 (accessed)",
+              "note": "CMU Fraternity & Sorority Life history timeline (foundings, closures, locals)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Phi Sigma Kappa",
+          "aliases": [
+            "Phi Sig"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Fraternity installed 1926 (from local Delta Chi Rho); past buggy org.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/fsl/about/history.html",
+              "type": "official",
+              "date": "2026-12 (accessed)",
+              "note": "CMU Fraternity & Sorority Life history timeline (foundings, closures, locals)"
+            },
+            {
+              "url": "https://cmubuggy.org/history/org/",
+              "type": "studentPress",
+              "date": "2026-12 (accessed)",
+              "note": "cmubuggy.org list of active and past racing organizations"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Tau Delta Phi",
+          "aliases": [
+            "Tau Delt",
+            "TauDelt"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Fraternity installed 1929, moved onto the Quad 1961; past buggy org.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/fsl/about/history.html",
+              "type": "official",
+              "date": "2026-12 (accessed)",
+              "note": "CMU Fraternity & Sorority Life history timeline (foundings, closures, locals)"
+            },
+            {
+              "url": "https://cmubuggy.org/history/org/",
+              "type": "studentPress",
+              "date": "2026-12 (accessed)",
+              "note": "cmubuggy.org list of active and past racing organizations"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Sigma Tau Gamma",
+          "aliases": [
+            "Sig Tau",
+            "SigTau"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Formed 1983 by former ZBT brothers; past buggy org.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/fsl/about/history.html",
+              "type": "official",
+              "date": "2026-12 (accessed)",
+              "note": "CMU Fraternity & Sorority Life history timeline (foundings, closures, locals)"
+            },
+            {
+              "url": "https://cmubuggy.org/history/org/",
+              "type": "studentPress",
+              "date": "2026-12 (accessed)",
+              "note": "cmubuggy.org list of active and past racing organizations"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Beta Sigma Rho",
+          "aliases": [
+            "BSR"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Fraternity from 1922 (ex-Alpha Pi); became Pi Lambda Phi 1972.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/fsl/about/history.html",
+              "type": "official",
+              "date": "2026-12 (accessed)",
+              "note": "CMU Fraternity & Sorority Life history timeline (foundings, closures, locals)"
+            },
+            {
+              "url": "https://cmubuggy.org/history/org/",
+              "type": "studentPress",
+              "date": "2026-12 (accessed)",
+              "note": "cmubuggy.org list of active and past racing organizations"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Pi_Lambda_Phi_chapters",
+              "type": "reference",
+              "date": "2026-12 (accessed)",
+              "note": "Pi Lambda Phi Pennsylvania Beta Zeta formed from Beta Sigma Rho (1922)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Pi Lambda Phi",
+          "aliases": [
+            "Pi Lam",
+            "PiLam"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Chapter 1972-1996; past buggy org.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Pi_Lambda_Phi_chapters",
+              "type": "reference",
+              "date": "2026-12 (accessed)",
+              "note": "Pennsylvania Beta Zeta, CMU, 1972-1996"
+            },
+            {
+              "url": "https://cmubuggy.org/history/org/",
+              "type": "studentPress",
+              "date": "2026-12 (accessed)",
+              "note": "cmubuggy.org list of active and past racing organizations"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Lambda Chi Alpha",
+          "aliases": [
+            "LXA",
+            "Lambda Chi"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Epsilon-Lambda chapter 1929-1935; past buggy org.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Lambda_Chi_Alpha_chapters",
+              "type": "reference",
+              "date": "2026-12 (accessed)",
+              "note": "Epsilon-Lambda, CMU, 1929-1935, inactive"
+            },
+            {
+              "url": "https://cmubuggy.org/history/org/",
+              "type": "studentPress",
+              "date": "2026-12 (accessed)",
+              "note": "cmubuggy.org list of active and past racing organizations"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Phi Kappa Psi",
+          "aliases": [
+            "Phi Psi"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Pennsylvania Mu chapter 1927-1934 (from local Woodlawn Club); past buggy org.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Phi_Kappa_Psi_chapters",
+              "type": "reference",
+              "date": "2026-12 (accessed)",
+              "note": "Pennsylvania Mu, CMU, 1927-1934, from local Woodlawn (1906)"
+            },
+            {
+              "url": "https://cmubuggy.org/history/org/",
+              "type": "studentPress",
+              "date": "2026-12 (accessed)",
+              "note": "cmubuggy.org list of active and past racing organizations"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Acacia",
+          "aliases": [
+            "Acacia Fraternity"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Carnegie chapter 1923-1930; past buggy org.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Acacia_chapters",
+              "type": "reference",
+              "date": "2026-12 (accessed)",
+              "note": "Carnegie chapter, chartered 1923, active to 1930"
+            },
+            {
+              "url": "https://cmubuggy.org/history/org/",
+              "type": "studentPress",
+              "date": "2026-12 (accessed)",
+              "note": "cmubuggy.org list of active and past racing organizations"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Phi Epsilon Pi",
+          "aliases": [
+            "PEP"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Phi chapter 1916-1922; past buggy org.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Phi_Epsilon_Pi_chapters",
+              "type": "reference",
+              "date": "2026-12 (accessed)",
+              "note": "Phi chapter, Carnegie Institute of Technology, 1916-1922"
+            },
+            {
+              "url": "https://cmubuggy.org/history/org/",
+              "type": "studentPress",
+              "date": "2026-12 (accessed)",
+              "note": "cmubuggy.org list of active and past racing organizations"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Omega Phi Beta",
+          "aliases": [
+            "Omega Phi Beta Sorority, Inc."
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Multicultural sorority 2016-2020.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/fsl/about/history.html",
+              "type": "official",
+              "date": "2026-12 (accessed)",
+              "note": "CMU Fraternity & Sorority Life history timeline (foundings, closures, locals)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Sigma Alpha Iota",
+          "aliases": [
+            "SAI"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Music sorority, Alpha Mu chapter installed 1930, still active.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cfa/music/about/history.html",
+              "type": "official",
+              "date": "2026-12 (accessed)",
+              "note": "School of Music history timeline"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_fraternities_and_sororities",
+              "type": "reference",
+              "date": "2026-12 (accessed)",
+              "note": "Wikipedia list of CMU fraternities and sororities (incl. non-social: Sigma Alpha Iota, Alpha Kappa Psi)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Phi Mu Alpha Sinfonia",
+          "aliases": [
+            "Sinfonia",
+            "Phi Mu Alpha"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Music fraternity, Alpha Omega chapter 1928; ran the contest that produced The Skibo Song.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cfa/music/about/history.html",
+              "type": "official",
+              "date": "2026-12 (accessed)",
+              "note": "School of Music history timeline"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Tau Gamma Phi",
+          "aliases": [
+            "TGPhi"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Local 1915, became Delta Tau Delta 1923; past buggy org.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/fsl/about/history.html",
+              "type": "official",
+              "date": "2026-12 (accessed)",
+              "note": "CMU Fraternity & Sorority Life history timeline (foundings, closures, locals)"
+            },
+            {
+              "url": "https://cmubuggy.org/history/org/",
+              "type": "studentPress",
+              "date": "2026-12 (accessed)",
+              "note": "cmubuggy.org list of active and past racing organizations"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Zeta Delta",
+          "aliases": [
+            "ZD"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Local 1920, became Pi Kappa Alpha 1922.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/fsl/about/history.html",
+              "type": "official",
+              "date": "2026-12 (accessed)",
+              "note": "CMU Fraternity & Sorority Life history timeline (foundings, closures, locals)"
+            },
+            {
+              "url": "https://cmubuggy.org/history/org/",
+              "type": "studentPress",
+              "date": "2026-12 (accessed)",
+              "note": "cmubuggy.org list of active and past racing organizations"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Zeta Lambda Epsilon",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Local 1910, became Sigma Alpha Epsilon 1919.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/fsl/about/history.html",
+              "type": "official",
+              "date": "2026-12 (accessed)",
+              "note": "CMU Fraternity & Sorority Life history timeline (foundings, closures, locals)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Delta Xi",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Local formed by 1923 merger, became Alpha Tau Omega.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/fsl/about/history.html",
+              "type": "official",
+              "date": "2026-12 (accessed)",
+              "note": "CMU Fraternity & Sorority Life history timeline (foundings, closures, locals)"
+            },
+            {
+              "url": "https://cmubuggy.org/history/org/",
+              "type": "studentPress",
+              "date": "2026-12 (accessed)",
+              "note": "cmubuggy.org list of active and past racing organizations"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Delta Epsilon Omega",
+          "aliases": [
+            "DEO"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Local 1914, merged into Delta Xi 1923.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/fsl/about/history.html",
+              "type": "official",
+              "date": "2026-12 (accessed)",
+              "note": "CMU Fraternity & Sorority Life history timeline (foundings, closures, locals)"
+            },
+            {
+              "url": "https://cmubuggy.org/history/org/",
+              "type": "studentPress",
+              "date": "2026-12 (accessed)",
+              "note": "cmubuggy.org list of active and past racing organizations"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Xi Sigma Upsilon",
+          "aliases": [
+            "XSU"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Local 1908, merged into Delta Xi 1923.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/fsl/about/history.html",
+              "type": "official",
+              "date": "2026-12 (accessed)",
+              "note": "CMU Fraternity & Sorority Life history timeline (foundings, closures, locals)"
+            },
+            {
+              "url": "https://cmubuggy.org/history/org/",
+              "type": "studentPress",
+              "date": "2026-12 (accessed)",
+              "note": "cmubuggy.org list of active and past racing organizations"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Iota Sigma Delta",
+          "aliases": [
+            "ISD"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Local 1916, became Alpha Sigma Phi 1925.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/fsl/about/history.html",
+              "type": "official",
+              "date": "2026-12 (accessed)",
+              "note": "CMU Fraternity & Sorority Life history timeline (foundings, closures, locals)"
+            },
+            {
+              "url": "https://cmubuggy.org/history/org/",
+              "type": "studentPress",
+              "date": "2026-12 (accessed)",
+              "note": "cmubuggy.org list of active and past racing organizations"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Delta Mu",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Local 1921, became Kappa Delta Rho 1930.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/fsl/about/history.html",
+              "type": "official",
+              "date": "2026-12 (accessed)",
+              "note": "CMU Fraternity & Sorority Life history timeline (foundings, closures, locals)"
+            },
+            {
+              "url": "https://cmubuggy.org/history/org/",
+              "type": "studentPress",
+              "date": "2026-12 (accessed)",
+              "note": "cmubuggy.org list of active and past racing organizations"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Delta Chi Rho",
+          "aliases": [
+            "DXR"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Local 1922, became Phi Sigma Kappa.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/fsl/about/history.html",
+              "type": "official",
+              "date": "2026-12 (accessed)",
+              "note": "CMU Fraternity & Sorority Life history timeline (foundings, closures, locals)"
+            },
+            {
+              "url": "https://cmubuggy.org/history/org/",
+              "type": "studentPress",
+              "date": "2026-12 (accessed)",
+              "note": "cmubuggy.org list of active and past racing organizations"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Gamma Nu",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Local 1921, installed as Tau Delta Phi 1929.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/fsl/about/history.html",
+              "type": "official",
+              "date": "2026-12 (accessed)",
+              "note": "CMU Fraternity & Sorority Life history timeline (foundings, closures, locals)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Kappa Epsilon",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Local 1923, became a Phi Kappa chapter 1925.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/fsl/about/history.html",
+              "type": "official",
+              "date": "2026-12 (accessed)",
+              "note": "CMU Fraternity & Sorority Life history timeline (foundings, closures, locals)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Sigma Tau",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Local (ex-Pioneer Tech Club, 1906), became Delta Upsilon 1917.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/fsl/about/history.html",
+              "type": "official",
+              "date": "2026-12 (accessed)",
+              "note": "CMU Fraternity & Sorority Life history timeline (foundings, closures, locals)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Sigma Epsilon Phi",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Local 1920 organised to become Sigma Phi Epsilon (1925).",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/fsl/about/history.html",
+              "type": "official",
+              "date": "2026-12 (accessed)",
+              "note": "CMU Fraternity & Sorority Life history timeline (foundings, closures, locals)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Alpha Pi",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Local 1919, became Beta Sigma Rho 1922; past buggy org.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/fsl/about/history.html",
+              "type": "official",
+              "date": "2026-12 (accessed)",
+              "note": "CMU Fraternity & Sorority Life history timeline (foundings, closures, locals)"
+            },
+            {
+              "url": "https://cmubuggy.org/history/org/",
+              "type": "studentPress",
+              "date": "2026-12 (accessed)",
+              "note": "cmubuggy.org list of active and past racing organizations"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Alpha Theta Sigma",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Sorority organised 1932.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/fsl/about/history.html",
+              "type": "official",
+              "date": "2026-12 (accessed)",
+              "note": "CMU Fraternity & Sorority Life history timeline (foundings, closures, locals)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Gamma Phi Sigma",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Sorority organised 1933.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/fsl/about/history.html",
+              "type": "official",
+              "date": "2026-12 (accessed)",
+              "note": "CMU Fraternity & Sorority Life history timeline (foundings, closures, locals)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Kappa Phi Delta",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Sorority organised 1932.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/fsl/about/history.html",
+              "type": "official",
+              "date": "2026-12 (accessed)",
+              "note": "CMU Fraternity & Sorority Life history timeline (foundings, closures, locals)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Phi Delta Mu",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Sorority organised 1932.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/fsl/about/history.html",
+              "type": "official",
+              "date": "2026-12 (accessed)",
+              "note": "CMU Fraternity & Sorority Life history timeline (foundings, closures, locals)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Beta Pi",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "College of Fine Arts sorority organised 1921.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/fsl/about/history.html",
+              "type": "official",
+              "date": "2026-12 (accessed)",
+              "note": "CMU Fraternity & Sorority Life history timeline (foundings, closures, locals)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Beta Tau Lambda",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "College of Fine Arts sorority organised 1921.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/fsl/about/history.html",
+              "type": "official",
+              "date": "2026-12 (accessed)",
+              "note": "CMU Fraternity & Sorority Life history timeline (foundings, closures, locals)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Gamma Gamma Gamma",
+          "aliases": [
+            "Tri Gamma"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "College of Fine Arts sorority organised 1923.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/fsl/about/history.html",
+              "type": "official",
+              "date": "2026-12 (accessed)",
+              "note": "CMU Fraternity & Sorority Life history timeline (foundings, closures, locals)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Theta Sigma",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Women's society 1910-1918.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/fsl/about/history.html",
+              "type": "official",
+              "date": "2026-12 (accessed)",
+              "note": "CMU Fraternity & Sorority Life history timeline (foundings, closures, locals)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Delta Phi Delta",
+          "aliases": [
+            "D Phi D"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Past buggy org; cmubuggy.org only.",
+          "evidence": [
+            {
+              "url": "https://cmubuggy.org/history/org/",
+              "type": "studentPress",
+              "date": "2026-12 (accessed)",
+              "note": "cmubuggy.org list of active and past racing organizations"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Gamma Mu Epsilon",
+          "aliases": [
+            "GME"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Past buggy org; cmubuggy.org only.",
+          "evidence": [
+            {
+              "url": "https://cmubuggy.org/history/org/",
+              "type": "studentPress",
+              "date": "2026-12 (accessed)",
+              "note": "cmubuggy.org list of active and past racing organizations"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Kappa Sigma Rho",
+          "aliases": [
+            "KSR"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Past buggy org; cmubuggy.org only.",
+          "evidence": [
+            {
+              "url": "https://cmubuggy.org/history/org/",
+              "type": "studentPress",
+              "date": "2026-12 (accessed)",
+              "note": "cmubuggy.org list of active and past racing organizations"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "Slide Rule Club",
+          "reason": "Not Greek-letter; predecessor of Sigma Rho (the live gem). Suggest as an alias of Sigma Rho."
+        },
+        {
+          "candidate": "Woodlawn Club",
+          "reason": "Not Greek-letter; predecessor of Phi Kappa Psi. Suggest as alias."
+        },
+        {
+          "candidate": "Opheleum Club / Gamma Kappa Club / Techmont Club / Pioneer Tech Club",
+          "reason": "Non-Greek predecessor clubs of Kappa Sigma, Theta Xi and Sigma Tau; aliases at most."
+        },
+        {
+          "candidate": "Phi Kappa",
+          "reason": "Kappa Epsilon became a Phi Kappa chapter (1925); Phi Kappa merged nationally into Phi Kappa Theta (1959). Suggest \"Phi Kappa\" as an alias of Phi Kappa Theta."
+        },
+        {
+          "candidate": "Square and Compass",
+          "reason": "Masonic college fraternity, past buggy org per cmubuggy.org only; not Greek-letter."
+        },
+        {
+          "candidate": "Order of Omega / Tau Beta Pi / Eta Kappa Nu / Chi Epsilon / Pi Tau Sigma",
+          "reason": "Honor societies."
+        },
+        {
+          "candidate": "Clef Club",
+          "reason": "Local honorary music fraternity before 1928 (School of Music history), not Greek-letter."
+        }
+      ],
+      "retierSuggestions": []
+    },
+    {
+      "id": "x2-performing",
+      "q": "Name a CMU music, a cappella, theater, or comedy group (not dance)",
+      "status": "shipped",
+      "existingPrompt": "Name a CMU music, a cappella, theater, or comedy group (not dance)",
+      "inclusionRule": "A CMU singing, instrumental, theater, improv or sketch group, student-run or School of Music ensemble (the live list includes both), current or historical per an official or reference source.",
+      "edgeCases": [
+        "The live list already holds all eight current a cappella groups (the Inter A Cappella Council counts eight: Originals, Counterpoint, Soundbytes, Treblemakers, C#, Deewane, Saans, Joyful Noise) and every School of Music ensemble on the current ensembles page, so new answers are historical.",
+        "Subgroups of live answers (Tistroupe of Tisbert, New Works Coffeehouse of Scotch'n'Soda) are not separate answers."
+      ],
+      "gem": null,
+      "answers": [
+        {
+          "canonical": "Glee Club",
+          "aliases": [
+            "Men's Glee Club",
+            "Women's Glee Club",
+            "Carnegie Tech Glee Club"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Carnegie Tech's men's and women's glee clubs, 'at the heart of student activities' in 1905, still running in 1935.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cfa/music/about/history.html",
+              "type": "official",
+              "date": "2026-12 (accessed)",
+              "note": "School of Music history timeline"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Mandolin Club",
+          "aliases": [
+            "Carnegie Tech Mandolin Club"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "1905 student music club.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cfa/music/about/history.html",
+              "type": "official",
+              "date": "2026-12 (accessed)",
+              "note": "School of Music history timeline"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Cameron Choir",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Founded 1951 and 'quickly became a campus favorite'.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cfa/music/about/history.html",
+              "type": "official",
+              "date": "2026-12 (accessed)",
+              "note": "School of Music history timeline"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "The Bacchanalians",
+          "aliases": [
+            "Bacchanalians"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "1932 student theater group formed to stage a Spring Carnival musical (S'n'S precursor); Wikipedia only.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Scotch%27n%27Soda",
+              "type": "reference",
+              "date": "2026-12 (accessed)",
+              "note": "Wikipedia Scotch'n'Soda: White Friars (1907), Bacchanalians (1932), Club Soda (1993), No Parking Players (1996), Tisbert (2011-12)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Club Soda",
+          "aliases": [],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "One-year Scotch'n'Soda subsidiary (1993); Wikipedia only.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Scotch%27n%27Soda",
+              "type": "reference",
+              "date": "2026-12 (accessed)",
+              "note": "Wikipedia Scotch'n'Soda: White Friars (1907), Bacchanalians (1932), Club Soda (1993), No Parking Players (1996), Tisbert (2011-12)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "Tistroupe",
+          "reason": "Auditioned subsection of Tisbert (live)."
+        },
+        {
+          "candidate": "Carnegie Orchestra / Carnegie Symphony Orchestra",
+          "reason": "Earlier names of the orchestra that became the CMU Philharmonic; suggest as aliases of the live Philharmonic."
+        },
+        {
+          "candidate": "Contemporary Music Ensemble",
+          "reason": "Earlier name of the live Contemporary Ensemble; alias."
+        },
+        {
+          "candidate": "Carnegie Fine Arts Quartet / Cuarteto Latinoamericano",
+          "reason": "Faculty or professional ensembles, not student groups."
+        },
+        {
+          "candidate": "Clef Club",
+          "reason": "Pre-1928 honorary music fraternity that ran men's music activities; borderline, left out."
+        },
+        {
+          "candidate": "RoboOrchestra",
+          "reason": "Robotics Club project building self-playing instruments; not a performing group."
+        },
+        {
+          "candidate": "Deus Ex Machina / Saving Daylight",
+          "reason": "Still no source (unchanged from earlier research)."
+        }
+      ],
+      "retierSuggestions": []
+    },
+    {
+      "id": "x2-dance",
+      "q": "Name a CMU student dance group (past or present)",
+      "status": "shipped",
+      "existingPrompt": "Name a CMU student dance group (past or present)",
+      "inclusionRule": "A student-run dance company, crew, team or social-dance club at CMU confirmed by TartanConnect, a CMU page, or its own site.",
+      "edgeCases": [
+        "Dancers' Symposium sub-crews (Soulstylz) count as separate answers when they have their own name, auditions and page.",
+        "Cultural orgs that perform dances (Filipino Student Association, Mayur SASA) are not dance groups."
+      ],
+      "gem": null,
+      "answers": [
+        {
+          "canonical": "Soulstylz",
+          "aliases": [
+            "Soul Stylz"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 2,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Hip-hop crew within Dancers' Symposium; named in CMU News' 2024 orientation story alongside Raasta, Street Styles, Helix and Bhangra.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2024/august/first-year-students-enjoy-message-of-belonging-at-community-collage",
+              "type": "official",
+              "date": "2024-08",
+              "note": "CMU News: dance orgs CMU Raasta, Street Styles, Helix Dance Crew, Soulstylz and CMU Bhangra performed at orientation"
+            },
+            {
+              "url": "https://www.contrib.andrew.cmu.edu/org/dancer/soulstylz.html",
+              "type": "studentPress",
+              "date": "2026-12 (accessed)",
+              "note": "About Soulstylz: hip-hop crew, subgroup of Dancers' Symposium"
+            },
+            {
+              "url": "https://www.contrib.andrew.cmu.edu/org/dancer/auditions.html",
+              "type": "studentPress",
+              "date": "2026-12 (accessed)",
+              "note": "DS auditions page"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "SPIRIT Dance & Step",
+          "aliases": [
+            "SPIRIT Dance",
+            "SPIRIT Dance Team",
+            "SPIRIT: Dance"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Hip-hop and step team of SPIRIT: Black Student Union; DS partner group.",
+          "evidence": [
+            {
+              "url": "https://tartanconnect.cmu.edu/spirit/spirit-dance/",
+              "type": "official",
+              "date": "2026-12 (accessed)",
+              "note": "SPIRIT Dance Team: hip hop dance and step team of SPIRIT"
+            },
+            {
+              "url": "https://www.contrib.andrew.cmu.edu/org/dancer/partners.html",
+              "type": "studentPress",
+              "date": "2024-spring",
+              "note": "DS partner list (incl. SPIRIT: Dance; intro list names Barkada)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Barkada",
+          "aliases": [],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Named in the DS partner-page intro list (likely the Filipino Student Association's dance group); no second source.",
+          "evidence": [
+            {
+              "url": "https://www.contrib.andrew.cmu.edu/org/dancer/partners.html",
+              "type": "studentPress",
+              "date": "2024-spring",
+              "note": "DS partner list (incl. SPIRIT: Dance; intro list names Barkada)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "En Pointe",
+          "aliases": [],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Linked from the DS site only.",
+          "evidence": [
+            {
+              "url": "https://www.contrib.andrew.cmu.edu/org/dancer/about.html",
+              "type": "studentPress",
+              "date": "2026-12 (accessed)",
+              "note": "DS about page"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Lindy Hop Club",
+          "aliases": [
+            "Carnegie-Mellon Lindy Hop Club",
+            "Lindy Hop"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Old contrib page; status unknown.",
+          "evidence": [
+            {
+              "url": "https://www.contrib.andrew.cmu.edu/org/lindy/links.html",
+              "type": "studentPress",
+              "date": "undated",
+              "note": "Lindy Hop Club links page"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "Filipino Student Association",
+          "reason": "Cultural org that performs in DS, not a dance group."
+        },
+        {
+          "candidate": "Cheerleading",
+          "reason": "Sideline spirit squad; added to the sport prompt instead."
+        }
+      ],
+      "retierSuggestions": []
+    },
+    {
+      "id": "x2-media",
+      "q": "Name a CMU student-run publication or media outlet (past or present)",
+      "status": "shipped",
+      "existingPrompt": "Name a CMU student-run publication or media outlet (past or present)",
+      "inclusionRule": "A newspaper, magazine, named insert or recurring issue, literary journal, yearbook, zine, radio, TV or podcast produced by CMU students, current or historical.",
+      "edgeCases": [
+        "Named standing parts of The Tartan that students refer to by name (Pillbox insert, Natrat April Fool's issue) count; ordinary sections (SciTech, Sports) do not.",
+        "Faculty-edited journals (WOVEN) and university outlets are rejected."
+      ],
+      "gem": null,
+      "answers": [
+        {
+          "canonical": "Pillbox",
+          "aliases": [
+            "Tartan Pillbox"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "The Tartan's arts and living tabloid insert since the 2000s; every Tartan reader sees it.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/The_Tartan_(Carnegie_Mellon_University)",
+              "type": "reference",
+              "date": "2026-12 (accessed)",
+              "note": "Wikipedia The Tartan: Pillbox (arts/living tabloid insert), Natrat (April Fool's issue)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Natrat",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "The Tartan's annual April Fool's joke issue ('Tartan' backwards); the 2004 edition led its editors to resign.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/The_Tartan_(Carnegie_Mellon_University)",
+              "type": "reference",
+              "date": "2026-12 (accessed)",
+              "note": "Wikipedia The Tartan: Pillbox (arts/living tabloid insert), Natrat (April Fool's issue)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Print-Oriented Bastards",
+          "aliases": [
+            "POB"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Student-run literary journal for emerging writers, founded 2010 by Creative Writing students.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/dietrich/english/news/2011/students-launch-literary-journal-focusing-on-emerging-writers.html",
+              "type": "official",
+              "date": "2011-11",
+              "note": "English dept: students launch literary journal Print-Oriented Bastards"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Dossier",
+          "aliases": [
+            "Dossier literary magazine"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Literary magazine (vanished 2011, returned 2014); one Issuu source.",
+          "evidence": [
+            {
+              "url": "https://issuu.com/cmu_dossier/docs/dossier",
+              "type": "studentPress",
+              "date": "2014-fall",
+              "note": "Dossier on Issuu"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Dialog",
+          "aliases": [
+            "Dialog zine"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Student zine named in a 2025 Libraries post; one mention.",
+          "evidence": [
+            {
+              "url": "https://www.library.cmu.edu/about/news/2025-10/archives-research-students",
+              "type": "official",
+              "date": "2025-10",
+              "note": "Libraries: archives research students"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Re:Verb",
+          "aliases": [
+            "Re:Verb Podcast",
+            "ReVerb Podcast"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Rhetoric podcast said to be created by CMU grad students in 2018; seen in a search-result summary only, its site did not resolve.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/dietrich/english/",
+              "type": "official",
+              "date": "2026-12 (accessed)",
+              "note": "search-result summary only: Re:Verb created by CMU graduate students in 2018 (page not opened)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "WOVEN",
+          "reason": "Dietrich undergraduate journal co-edited by English faculty; not student-run."
+        },
+        {
+          "candidate": "Tartan Startup Scoop",
+          "reason": "Substack on CMU startups; author affiliation unconfirmed."
+        },
+        {
+          "candidate": "SciTech / Business / Features / Diversions",
+          "reason": "Ordinary Tartan sections."
+        }
+      ],
+      "retierSuggestions": []
+    },
+    {
+      "id": "x2-tech",
+      "q": "Name a CMU student engineering, robotics, or tech club, team, or hackathon",
+      "status": "shipped",
+      "existingPrompt": "Name a CMU student engineering, robotics, or tech club, team, or hackathon",
+      "inclusionRule": "A student-run engineering, robotics, computing or hacking club, society chapter or competition team at CMU (including named Robotics Club project teams), or a hackathon run by CMU students.",
+      "edgeCases": [
+        "Named Robotics Club project teams (RoboBuggy, Combat Robotics) count: the prompt says \"team\".",
+        "School-run hackathons (Tepper Undergraduate Hackathon, VentureWell Energy Hackathon) fail \"run by students\"; Hack112 is run by the 15-112 student TAs, so it counts.",
+        "Honor societies (Tau Beta Pi, Eta Kappa Nu, Chi Epsilon, Pi Tau Sigma) and student advisory councils remain rejected.",
+        "Research teams with student members (Tartan Racing, Team Explorer, Iris, MoonRanger) remain rejected as not student clubs."
+      ],
+      "gem": null,
+      "answers": [
+        {
+          "canonical": "RoboBuggy",
+          "aliases": [
+            "Robo Buggy",
+            "Autonomous buggy"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 2,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Roboclub team that fielded the first self-steering buggy in 2017; races in Sweepstakes.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2017/april/self-driving-buggies.html",
+              "type": "official",
+              "date": "2017-04",
+              "note": "CMU News: RoboBuggy, student team sponsored by Roboclub"
+            },
+            {
+              "url": "https://roboclub.org/projects",
+              "type": "studentPress",
+              "date": "2026-12 (accessed)",
+              "note": "CMU Robotics Club projects: Combat Robotics, Robobuggy, Accessible Prosthetics, Quadrupeds, 3D Printer, RoboOrchestra, Couchbot"
+            },
+            {
+              "url": "https://cmubuggy.org/history/org/",
+              "type": "studentPress",
+              "date": "2026-12 (accessed)",
+              "note": "cmubuggy.org list of active and past racing organizations"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Hack112",
+          "aliases": [
+            "Hack 112",
+            "112 hackathon"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "The 15-112 hackathon run by course TAs; every 112 student hears of it.",
+          "evidence": [
+            {
+              "url": "https://www.cs.cmu.edu/~112/schedule.html",
+              "type": "official",
+              "date": "2026-09",
+              "note": "15-112 schedule lists Hack112"
+            },
+            {
+              "url": "https://cmu15-112.github.io/Hack112",
+              "type": "official",
+              "date": "2026-12 (accessed)",
+              "note": "Hack112 site"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Carnegie Tech Radio Club",
+          "aliases": [
+            "W3VC",
+            "Radio Club",
+            "Amateur Radio Club",
+            "Ham Radio Club"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Amateur radio club; TartanConnect \"Technology\" category; on the ECE orgs page.",
+          "evidence": [
+            {
+              "url": "https://www.ece.cmu.edu/student-resources/orgs.html",
+              "type": "official",
+              "date": "2026-12 (accessed)",
+              "note": "ECE student orgs: HKN, IEEE, WinECE, Build18, ECE Outreach, CMR, W3VC Carnegie Tech Radio Club, Roboclub, NSBE, SHPE, SWE, Tau Beta Pi"
+            },
+            {
+              "url": "https://tartanconnect.cmu.edu/organizations",
+              "type": "official",
+              "date": "2026-12 (accessed)",
+              "note": "TartanConnect org directory (local CSV research/data/tartanconnect-clubs.csv)"
+            },
+            {
+              "url": "https://www.library.cmu.edu/about/news/2025-04/student-organization-histories",
+              "type": "official",
+              "date": "2025-04",
+              "note": "CMU Libraries: student org histories event (Tartan, Scotch'n'Soda, WRCT, Carnegie Tech Radio Club, Newman Club, Heinz Journal, Senate, R.A.G.E.)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "AB Tech",
+          "aliases": [
+            "Activities Board Tech"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Activities Board's sound/lighting technical crew; TartanConnect \"Technology\" category.",
+          "evidence": [
+            {
+              "url": "https://tartanconnect.cmu.edu/organizations",
+              "type": "official",
+              "date": "2026-12 (accessed)",
+              "note": "TartanConnect org directory (local CSV research/data/tartanconnect-clubs.csv)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Defense, Aerospace, Robotics & Tech Club",
+          "aliases": [
+            "DART",
+            "DART Club"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Tepper graduate tech club on TartanConnect.",
+          "evidence": [
+            {
+              "url": "https://tartanconnect.cmu.edu/organizations",
+              "type": "official",
+              "date": "2026-12 (accessed)",
+              "note": "TartanConnect org directory (local CSV research/data/tartanconnect-clubs.csv)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Women in ECE",
+          "aliases": [
+            "WinECE"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "ECE women's org (mentoring, outreach); peer of the live Women in MechE.",
+          "evidence": [
+            {
+              "url": "https://www.ece.cmu.edu/student-resources/orgs.html",
+              "type": "official",
+              "date": "2026-12 (accessed)",
+              "note": "ECE student orgs: HKN, IEEE, WinECE, Build18, ECE Outreach, CMR, W3VC Carnegie Tech Radio Club, Roboclub, NSBE, SHPE, SWE, Tau Beta Pi"
+            },
+            {
+              "url": "https://engineering.cmu.edu/education/undergraduate-programs/student-life/organizations.html",
+              "type": "official",
+              "date": "2026-12 (accessed)",
+              "note": "College of Engineering student organizations list"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "American Institute of Chemical Engineers",
+          "aliases": [
+            "AIChE",
+            "AIChE CMU"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "ChemE student chapter.",
+          "evidence": [
+            {
+              "url": "https://engineering.cmu.edu/education/undergraduate-programs/student-life/organizations.html",
+              "type": "official",
+              "date": "2026-12 (accessed)",
+              "note": "College of Engineering student organizations list"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Materials Advantage Group",
+          "aliases": [
+            "Materials Advantage"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "MSE student society.",
+          "evidence": [
+            {
+              "url": "https://engineering.cmu.edu/education/undergraduate-programs/student-life/organizations.html",
+              "type": "official",
+              "date": "2026-12 (accessed)",
+              "note": "College of Engineering student organizations list"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "ECE Outreach",
+          "aliases": [
+            "Electrical & Computer Engineering Outreach"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Student org giving middle and high schoolers hands-on engineering labs.",
+          "evidence": [
+            {
+              "url": "https://www.ece.cmu.edu/student-resources/orgs.html",
+              "type": "official",
+              "date": "2026-12 (accessed)",
+              "note": "ECE student orgs: HKN, IEEE, WinECE, Build18, ECE Outreach, CMR, W3VC Carnegie Tech Radio Club, Roboclub, NSBE, SHPE, SWE, Tau Beta Pi"
+            },
+            {
+              "url": "https://engineering.cmu.edu/education/undergraduate-programs/student-life/organizations.html",
+              "type": "official",
+              "date": "2026-12 (accessed)",
+              "note": "College of Engineering student organizations list"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "oSTEM",
+          "aliases": [
+            "Out in Science, Technology, Engineering, and Mathematics",
+            "Out in STEM"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "LGBTQ+ STEM society listed by the College of Engineering.",
+          "evidence": [
+            {
+              "url": "https://engineering.cmu.edu/education/undergraduate-programs/student-life/organizations.html",
+              "type": "official",
+              "date": "2026-12 (accessed)",
+              "note": "College of Engineering student organizations list"
+            },
+            {
+              "url": "https://tartanconnect.cmu.edu/organizations",
+              "type": "official",
+              "date": "2026-12 (accessed)",
+              "note": "TartanConnect org directory (local CSV research/data/tartanconnect-clubs.csv)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Society of Environmental and Water Pre Professionals",
+          "aliases": [
+            "SEWPP"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "CEE student society listed by the College of Engineering.",
+          "evidence": [
+            {
+              "url": "https://engineering.cmu.edu/education/undergraduate-programs/student-life/organizations.html",
+              "type": "official",
+              "date": "2026-12 (accessed)",
+              "note": "College of Engineering student organizations list"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "NSBE Healthcare Innovation SIG",
+          "aliases": [
+            "National Society of Black Engineers - Healthcare Innovation Special Interest Group Chapter",
+            "NSBE HISIG"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Separate NSBE chapter on TartanConnect and the Engineering org list.",
+          "evidence": [
+            {
+              "url": "https://engineering.cmu.edu/education/undergraduate-programs/student-life/organizations.html",
+              "type": "official",
+              "date": "2026-12 (accessed)",
+              "note": "College of Engineering student organizations list"
+            },
+            {
+              "url": "https://tartanconnect.cmu.edu/organizations",
+              "type": "official",
+              "date": "2026-12 (accessed)",
+              "note": "TartanConnect org directory (local CSV research/data/tartanconnect-clubs.csv)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Combat Robotics",
+          "aliases": [
+            "CMU Combat Robotics",
+            "Roboclub Combat Robotics"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 2,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Roboclub's combat robotics team (NHRL); only Roboclub's own pages.",
+          "evidence": [
+            {
+              "url": "https://roboclub.org/projects",
+              "type": "studentPress",
+              "date": "2026-12 (accessed)",
+              "note": "CMU Robotics Club projects: Combat Robotics, Robobuggy, Accessible Prosthetics, Quadrupeds, 3D Printer, RoboOrchestra, Couchbot"
+            },
+            {
+              "url": "https://roboclub.org/about/",
+              "type": "studentPress",
+              "date": "2026-12 (accessed)",
+              "note": "Roboclub about page"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Couchbot",
+          "aliases": [],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Roboclub's motorised teleoperated couch; Roboclub page only.",
+          "evidence": [
+            {
+              "url": "https://roboclub.org/projects",
+              "type": "studentPress",
+              "date": "2026-12 (accessed)",
+              "note": "CMU Robotics Club projects: Combat Robotics, Robobuggy, Accessible Prosthetics, Quadrupeds, 3D Printer, RoboOrchestra, Couchbot"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "Tepper Undergraduate Hackathon (Energy Week Hackathon)",
+          "reason": "Organised by the Tepper School, not students."
+        },
+        {
+          "candidate": "CMU VentureWell Energy Hackathon",
+          "reason": "Run by the Scott Institute, not students."
+        },
+        {
+          "candidate": "HackCMU",
+          "reason": "Still no source; ScottyLabs lists only TartanHacks."
+        },
+        {
+          "candidate": "Tartan Racing / Team Explorer",
+          "reason": "Research teams, not student clubs (consistent with the Iris/MoonRanger ruling)."
+        },
+        {
+          "candidate": "picoCTF",
+          "reason": "CyLab competition, not a student club."
+        },
+        {
+          "candidate": "Women in BME",
+          "reason": "Already live as Women in Biomedical Engineering; suggest \"WinBME\" and \"Women in BME\" as aliases."
+        },
+        {
+          "candidate": "Engineering Student Council / department Student Advisory Councils",
+          "reason": "Governance bodies, not clubs or teams."
+        },
+        {
+          "candidate": "CMU class satellite",
+          "reason": "A course project, not a team."
+        }
+      ],
+      "retierSuggestions": []
+    },
+    {
+      "id": "x2-sport",
+      "q": "Name a sport CMU has a varsity or club team in",
+      "status": "shipped",
+      "existingPrompt": "Name a sport CMU has a varsity or club team in",
+      "inclusionRule": "A sport in which CMU currently fields an NCAA varsity team, a recognized club-sports team, or an athletics-department squad.",
+      "edgeCases": [
+        "Cheerleading is an athletics-department squad with tryouts and a coach; counted.",
+        "Fitness classes (boxing class, Mellon FIT) and Poker do not count."
+      ],
+      "gem": null,
+      "answers": [
+        {
+          "canonical": "Cheerleading",
+          "aliases": [
+            "Cheer",
+            "Cheer squad",
+            "Cheerleaders"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Athletics-department sideline squad at football and basketball; Scotty was created by a Carnegie Tech cheerleader in 1959.",
+          "evidence": [
+            {
+              "url": "https://carnegiemellon.prestosports.com/athletics/cheerleading",
+              "type": "official",
+              "date": "2021",
+              "note": "Cheerleading at Carnegie Mellon: performs at home football and conference basketball games (search snippet; page returns 403)"
+            },
+            {
+              "url": "https://usacheer.org/college-directory/5063/carnegie-mellon-university",
+              "type": "reference",
+              "date": "2026-12 (accessed)",
+              "note": "USA Cheer college program directory: Carnegie Mellon University (search result)"
+            },
+            {
+              "url": "https://cmu.edu/cmtoday/issues/april-2010-issue/the-fence/fanning-the-tartans/index.html",
+              "type": "official",
+              "date": "2010-04",
+              "note": "CMU Today: Fanning the Tartans (search result)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "Boxing",
+          "reason": "A weekly fitness class, not a team."
+        },
+        {
+          "candidate": "Poker",
+          "reason": "TartanConnect tags the Poker Club as club sports/recreation, but it is not a sport team."
+        },
+        {
+          "candidate": "Wrestling / Rifle",
+          "reason": "Historical varsity sports; the prompt is present-tense."
+        },
+        {
+          "candidate": "Women's Self Defense",
+          "reason": "Instructional club, not a team."
+        }
+      ],
+      "retierSuggestions": []
+    },
+    {
+      "id": "x2-opponents",
+      "q": "Name a college CMU has faced in varsity sports (past or present)",
+      "status": "shipped",
+      "existingPrompt": "Name a college CMU has faced in varsity sports (past or present)",
+      "inclusionRule": "A college that a CMU/Carnegie Tech varsity team has played in a documented game, meet or conference schedule (Wikipedia season articles, conference standings, athletics or opponent press releases).",
+      "edgeCases": [
+        "Western Reserve and Case Institute of Technology (1920s-60s opponents) merged into Case Western Reserve (live); suggest them as aliases, not answers.",
+        "Penn State Behrend is a separate NCAA D-III college from Penn State; it must not take \"Penn State\" as an alias.",
+        "Saint Francis (women's basketball 2025) is single-source because the ESPN line does not say which Saint Francis."
+      ],
+      "gem": null,
+      "answers": [
+        {
+          "canonical": "Allegheny College",
+          "aliases": [
+            "Allegheny"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 3,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "PAC rival through the 1970s-80s; beaten 10-0 in 1973.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/1973_Carnegie_Mellon_Tartans_football_team",
+              "type": "reference",
+              "date": "2026-12 (accessed)",
+              "note": "1973 CMU football schedule: Oberlin, Bethany, Allegheny, John Carroll, CWRU, W&J, Thiel, Hiram"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Template:1983_Presidents%27_Athletic_Conference_football_standings",
+              "type": "reference",
+              "date": "2026-12 (accessed)",
+              "note": "1983 PAC football standings: CMU, CWRU, John Carroll, W&J, Bethany, Hiram, Allegheny, Thiel"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Presidents%27_Athletic_Conference",
+              "type": "reference",
+              "date": "2026-12 (accessed)",
+              "note": "PAC members and years; CMU full member 1968-1990, football associate 2014-2025"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "John Carroll University",
+          "aliases": [
+            "John Carroll",
+            "JCU"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 1,
+            "reference": 2,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "PAC football opponent (1973, 1983 standings).",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/1973_Carnegie_Mellon_Tartans_football_team",
+              "type": "reference",
+              "date": "2026-12 (accessed)",
+              "note": "1973 CMU football schedule: Oberlin, Bethany, Allegheny, John Carroll, CWRU, W&J, Thiel, Hiram"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Template:1983_Presidents%27_Athletic_Conference_football_standings",
+              "type": "reference",
+              "date": "2026-12 (accessed)",
+              "note": "1983 PAC football standings: CMU, CWRU, John Carroll, W&J, Bethany, Hiram, Allegheny, Thiel"
+            },
+            {
+              "url": "https://case.edu/its/archives/Seasons/crmoutr1979.htm",
+              "type": "archive",
+              "date": "1980",
+              "note": "CWRU track 1979-80 results: PAC meets with Carnegie Mellon, W&J, Allegheny, Hiram, Bethany, Thiel, John Carroll, Baldwin-Wallace, Cleveland State"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Hiram College",
+          "aliases": [
+            "Hiram"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 1,
+            "reference": 2,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "PAC football opponent (1973, 1983).",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/1973_Carnegie_Mellon_Tartans_football_team",
+              "type": "reference",
+              "date": "2026-12 (accessed)",
+              "note": "1973 CMU football schedule: Oberlin, Bethany, Allegheny, John Carroll, CWRU, W&J, Thiel, Hiram"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Template:1983_Presidents%27_Athletic_Conference_football_standings",
+              "type": "reference",
+              "date": "2026-12 (accessed)",
+              "note": "1983 PAC football standings: CMU, CWRU, John Carroll, W&J, Bethany, Hiram, Allegheny, Thiel"
+            },
+            {
+              "url": "https://case.edu/its/archives/Seasons/crmoutr1979.htm",
+              "type": "archive",
+              "date": "1980",
+              "note": "CWRU track 1979-80 results: PAC meets with Carnegie Mellon, W&J, Allegheny, Hiram, Bethany, Thiel, John Carroll, Baldwin-Wallace, Cleveland State"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Oberlin College",
+          "aliases": [
+            "Oberlin"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "1973 non-conference football win.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/1973_Carnegie_Mellon_Tartans_football_team",
+              "type": "reference",
+              "date": "2026-12 (accessed)",
+              "note": "1973 CMU football schedule: Oberlin, Bethany, Allegheny, John Carroll, CWRU, W&J, Thiel, Hiram"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "La Roche University",
+          "aliases": [
+            "La Roche"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Pittsburgh-area non-conference foe; 2025-26 men's basketball opener.",
+          "evidence": [
+            {
+              "url": "https://uaasports.info/news/2025/11/8/mens-basketball-tartans-open-season-with-90-83-win-at-la-roche.aspx",
+              "type": "official",
+              "date": "2025-11",
+              "note": "Tartans open season with 90-83 win at La Roche"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Penn State Behrend",
+          "aliases": [
+            "Behrend",
+            "Penn State Erie"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Regional non-conference opponent (women's soccer).",
+          "evidence": [
+            {
+              "url": "https://uaa.prestosports.com/links/x4xeal",
+              "type": "official",
+              "date": "2026-12 (accessed)",
+              "note": "No. 8 Carnegie Mellon beats Penn State Behrend 2-0 (search snippet)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Illinois Tech",
+          "aliases": [
+            "Illinois Institute of Technology",
+            "IIT"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "2019 women's soccer, CMU won 4-0.",
+          "evidence": [
+            {
+              "url": "https://today.iit.edu/second-half-dooms-womens-soccer-in-pittsburgh/",
+              "type": "official",
+              "date": "2019-09",
+              "note": "Illinois Tech lost to Carnegie Mellon 4-0 in Pittsburgh"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Ithaca College",
+          "aliases": [
+            "Ithaca"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "D-III football playoff opponent; men's basketball non-UAA game.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Carnegie_Mellon_Tartans_football",
+              "type": "reference",
+              "date": "2026-12 (accessed)",
+              "note": "CMU football article: bowl and NCAA D-III playoff opponents, conferences"
+            },
+            {
+              "url": "https://uaa.prestosports.com/links/4v7juq",
+              "type": "official",
+              "date": "2026-12 (accessed)",
+              "note": "CMU men's basketball loss to Ithaca (search snippet)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "University of Dayton",
+          "aliases": [
+            "Dayton"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "D-III football playoff opponent.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Carnegie_Mellon_Tartans_football",
+              "type": "reference",
+              "date": "2026-12 (accessed)",
+              "note": "CMU football article: bowl and NCAA D-III playoff opponents, conferences"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Baldwin Wallace University",
+          "aliases": [
+            "Baldwin Wallace",
+            "Baldwin-Wallace"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 1,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "D-III football playoff opponent; 1980 track meets.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Carnegie_Mellon_Tartans_football",
+              "type": "reference",
+              "date": "2026-12 (accessed)",
+              "note": "CMU football article: bowl and NCAA D-III playoff opponents, conferences"
+            },
+            {
+              "url": "https://case.edu/its/archives/Seasons/crmoutr1979.htm",
+              "type": "archive",
+              "date": "1980",
+              "note": "CWRU track 1979-80 results: PAC meets with Carnegie Mellon, W&J, Allegheny, Hiram, Bethany, Thiel, John Carroll, Baldwin-Wallace, Cleveland State"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "University of Minnesota Morris",
+          "aliases": [
+            "Minnesota Morris",
+            "UMN Morris"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "D-III football playoff opponent.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Carnegie_Mellon_Tartans_football",
+              "type": "reference",
+              "date": "2026-12 (accessed)",
+              "note": "CMU football article: bowl and NCAA D-III playoff opponents, conferences"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Salisbury University",
+          "aliases": [
+            "Salisbury",
+            "Salisbury State"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "D-III football playoff opponent.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Carnegie_Mellon_Tartans_football",
+              "type": "reference",
+              "date": "2026-12 (accessed)",
+              "note": "CMU football article: bowl and NCAA D-III playoff opponents, conferences"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Lycoming College",
+          "aliases": [
+            "Lycoming"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "D-III football playoff opponent.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Carnegie_Mellon_Tartans_football",
+              "type": "reference",
+              "date": "2026-12 (accessed)",
+              "note": "CMU football article: bowl and NCAA D-III playoff opponents, conferences"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Millsaps College",
+          "aliases": [
+            "Millsaps"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "D-III football playoff opponent.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Carnegie_Mellon_Tartans_football",
+              "type": "reference",
+              "date": "2026-12 (accessed)",
+              "note": "CMU football article: bowl and NCAA D-III playoff opponents, conferences"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Wesley College",
+          "aliases": [
+            "Wesley"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "D-III football playoff opponent.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Carnegie_Mellon_Tartans_football",
+              "type": "reference",
+              "date": "2026-12 (accessed)",
+              "note": "CMU football article: bowl and NCAA D-III playoff opponents, conferences"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "North Central College",
+          "aliases": [
+            "North Central"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "D-III football playoff opponent.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Carnegie_Mellon_Tartans_football",
+              "type": "reference",
+              "date": "2026-12 (accessed)",
+              "note": "CMU football article: bowl and NCAA D-III playoff opponents, conferences"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "DePauw University",
+          "aliases": [
+            "DePauw"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "D-III football playoff opponent.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Carnegie_Mellon_Tartans_football",
+              "type": "reference",
+              "date": "2026-12 (accessed)",
+              "note": "CMU football article: bowl and NCAA D-III playoff opponents, conferences"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Centre College",
+          "aliases": [
+            "Centre"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "D-III football playoff opponent.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Carnegie_Mellon_Tartans_football",
+              "type": "reference",
+              "date": "2026-12 (accessed)",
+              "note": "CMU football article: bowl and NCAA D-III playoff opponents, conferences"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "SUNY Brockport",
+          "aliases": [
+            "Brockport",
+            "College at Brockport"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "2023 bowl game opponent.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Carnegie_Mellon_Tartans_football",
+              "type": "reference",
+              "date": "2026-12 (accessed)",
+              "note": "CMU football article: bowl and NCAA D-III playoff opponents, conferences"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Temple University",
+          "aliases": [
+            "Temple"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 6,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Carnegie Tech football opponent through the 1930s.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/1930_Carnegie_Tech_Tartans_football_team",
+              "type": "reference",
+              "date": "2026-12 (accessed)",
+              "note": "1930 Carnegie Tech football schedule (Wikipedia season article)"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/1932_Carnegie_Tech_Tartans_football_team",
+              "type": "reference",
+              "date": "2026-12 (accessed)",
+              "note": "1932 Carnegie Tech football schedule (Wikipedia season article)"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/1933_Carnegie_Tech_Tartans_football_team",
+              "type": "reference",
+              "date": "2026-12 (accessed)",
+              "note": "1933 Carnegie Tech football schedule (Wikipedia season article)"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/1935_Carnegie_Tech_Tartans_football_team",
+              "type": "reference",
+              "date": "2026-12 (accessed)",
+              "note": "1935 Carnegie Tech football schedule (Wikipedia season article)"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/1936_Carnegie_Tech_Tartans_football_team",
+              "type": "reference",
+              "date": "2026-12 (accessed)",
+              "note": "1936 Carnegie Tech football schedule (Wikipedia season article)"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/1939_Carnegie_Tech_Tartans_football_team",
+              "type": "reference",
+              "date": "2026-12 (accessed)",
+              "note": "1939 Carnegie Tech football schedule (Wikipedia season article)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Purdue University",
+          "aliases": [
+            "Purdue"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 3,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Carnegie Tech beat Purdue 7-0 in 1935.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/1933_Carnegie_Tech_Tartans_football_team",
+              "type": "reference",
+              "date": "2026-12 (accessed)",
+              "note": "1933 Carnegie Tech football schedule (Wikipedia season article)"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/1935_Carnegie_Tech_Tartans_football_team",
+              "type": "reference",
+              "date": "2026-12 (accessed)",
+              "note": "1935 Carnegie Tech football schedule (Wikipedia season article)"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/1936_Carnegie_Tech_Tartans_football_team",
+              "type": "reference",
+              "date": "2026-12 (accessed)",
+              "note": "1936 Carnegie Tech football schedule (Wikipedia season article)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Georgetown University",
+          "aliases": [
+            "Georgetown"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 3,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Carnegie Tech football 1928, 1932, 1933.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/1928_Carnegie_Tech_Tartans_football_team",
+              "type": "reference",
+              "date": "2026-12 (accessed)",
+              "note": "1928 Carnegie Tech football schedule (Wikipedia season article)"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/1932_Carnegie_Tech_Tartans_football_team",
+              "type": "reference",
+              "date": "2026-12 (accessed)",
+              "note": "1932 Carnegie Tech football schedule (Wikipedia season article)"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/1933_Carnegie_Tech_Tartans_football_team",
+              "type": "reference",
+              "date": "2026-12 (accessed)",
+              "note": "1933 Carnegie Tech football schedule (Wikipedia season article)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "College of the Holy Cross",
+          "aliases": [
+            "Holy Cross"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 5,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Carnegie Tech football 1935-1940.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/1935_Carnegie_Tech_Tartans_football_team",
+              "type": "reference",
+              "date": "2026-12 (accessed)",
+              "note": "1935 Carnegie Tech football schedule (Wikipedia season article)"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/1936_Carnegie_Tech_Tartans_football_team",
+              "type": "reference",
+              "date": "2026-12 (accessed)",
+              "note": "1936 Carnegie Tech football schedule (Wikipedia season article)"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/1938_Carnegie_Tech_Tartans_football_team",
+              "type": "reference",
+              "date": "2026-12 (accessed)",
+              "note": "1938 Carnegie Tech football schedule (Wikipedia season article)"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/1939_Carnegie_Tech_Tartans_football_team",
+              "type": "reference",
+              "date": "2026-12 (accessed)",
+              "note": "1939 Carnegie Tech football schedule (Wikipedia season article)"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/1940_Carnegie_Tech_Tartans_football_team",
+              "type": "reference",
+              "date": "2026-12 (accessed)",
+              "note": "1940 Carnegie Tech football schedule (Wikipedia season article)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Michigan State University",
+          "aliases": [
+            "Michigan State",
+            "MSU"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 2,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Carnegie Tech football 1933 (tie) and 1936.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/1933_Carnegie_Tech_Tartans_football_team",
+              "type": "reference",
+              "date": "2026-12 (accessed)",
+              "note": "1933 Carnegie Tech football schedule (Wikipedia season article)"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/1936_Carnegie_Tech_Tartans_football_team",
+              "type": "reference",
+              "date": "2026-12 (accessed)",
+              "note": "1936 Carnegie Tech football schedule (Wikipedia season article)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Georgia Tech",
+          "aliases": [
+            "Georgia Institute of Technology"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Carnegie Tech beat Georgia Tech 31-0 in 1930.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/1930_Carnegie_Tech_Tartans_football_team",
+              "type": "reference",
+              "date": "2026-12 (accessed)",
+              "note": "1930 Carnegie Tech football schedule (Wikipedia season article)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "USC",
+          "aliases": [
+            "University of Southern California",
+            "Southern California",
+            "Southern Cal"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Carnegie Tech lost 45-13 to USC in 1929.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/1929_Carnegie_Tech_Tartans_football_team",
+              "type": "reference",
+              "date": "2026-12 (accessed)",
+              "note": "1929 Carnegie Tech football schedule (Wikipedia season article)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "West Virginia University",
+          "aliases": [
+            "West Virginia",
+            "WVU"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Carnegie Tech beat WVU 20-0 in 1926.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/1926_Carnegie_Tech_Tartans_football_team",
+              "type": "reference",
+              "date": "2026-12 (accessed)",
+              "note": "1926 Carnegie Tech football schedule (Wikipedia season article)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "NC State",
+          "aliases": [
+            "North Carolina State",
+            "NC State University"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Carnegie Tech won at NC State 14-0 in 1938.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/1938_Carnegie_Tech_Tartans_football_team",
+              "type": "reference",
+              "date": "2026-12 (accessed)",
+              "note": "1938 Carnegie Tech football schedule (Wikipedia season article)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Xavier University",
+          "aliases": [
+            "Xavier"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 2,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Carnegie Tech football 1932, 1933.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/1932_Carnegie_Tech_Tartans_football_team",
+              "type": "reference",
+              "date": "2026-12 (accessed)",
+              "note": "1932 Carnegie Tech football schedule (Wikipedia season article)"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/1933_Carnegie_Tech_Tartans_football_team",
+              "type": "reference",
+              "date": "2026-12 (accessed)",
+              "note": "1933 Carnegie Tech football schedule (Wikipedia season article)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "University of Cincinnati",
+          "aliases": [
+            "Cincinnati"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Carnegie Tech football 1940.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/1940_Carnegie_Tech_Tartans_football_team",
+              "type": "reference",
+              "date": "2026-12 (accessed)",
+              "note": "1940 Carnegie Tech football schedule (Wikipedia season article)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "University of Akron",
+          "aliases": [
+            "Akron"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Carnegie Tech football 1938.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/1938_Carnegie_Tech_Tartans_football_team",
+              "type": "reference",
+              "date": "2026-12 (accessed)",
+              "note": "1938 Carnegie Tech football schedule (Wikipedia season article)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "University at Buffalo",
+          "aliases": [
+            "Buffalo"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Carnegie Tech won 75-2 at Buffalo in 1930.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/1930_Carnegie_Tech_Tartans_football_team",
+              "type": "reference",
+              "date": "2026-12 (accessed)",
+              "note": "1930 Carnegie Tech football schedule (Wikipedia season article)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "University of Detroit",
+          "aliases": [
+            "Detroit",
+            "Detroit Mercy"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Carnegie Tech football 1926.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/1926_Carnegie_Tech_Tartans_football_team",
+              "type": "reference",
+              "date": "2026-12 (accessed)",
+              "note": "1926 Carnegie Tech football schedule (Wikipedia season article)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Wittenberg University",
+          "aliases": [
+            "Wittenberg"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 2,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Carnegie Tech football 1938, 1939.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/1938_Carnegie_Tech_Tartans_football_team",
+              "type": "reference",
+              "date": "2026-12 (accessed)",
+              "note": "1938 Carnegie Tech football schedule (Wikipedia season article)"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/1939_Carnegie_Tech_Tartans_football_team",
+              "type": "reference",
+              "date": "2026-12 (accessed)",
+              "note": "1939 Carnegie Tech football schedule (Wikipedia season article)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Davis & Elkins College",
+          "aliases": [
+            "Davis and Elkins"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Carnegie Tech football 1938.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/1938_Carnegie_Tech_Tartans_football_team",
+              "type": "reference",
+              "date": "2026-12 (accessed)",
+              "note": "1938 Carnegie Tech football schedule (Wikipedia season article)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Juniata College",
+          "aliases": [
+            "Juniata"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Carnegie Tech football 1926.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/1926_Carnegie_Tech_Tartans_football_team",
+              "type": "reference",
+              "date": "2026-12 (accessed)",
+              "note": "1926 Carnegie Tech football schedule (Wikipedia season article)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Lehigh University",
+          "aliases": [
+            "Lehigh"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Carnegie Tech football 1925.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/1925_Carnegie_Tech_Tartans_football_team",
+              "type": "reference",
+              "date": "2026-12 (accessed)",
+              "note": "1925 Carnegie Tech football schedule (Wikipedia season article)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Drexel University",
+          "aliases": [
+            "Drexel"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Carnegie Tech football 1925.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/1925_Carnegie_Tech_Tartans_football_team",
+              "type": "reference",
+              "date": "2026-12 (accessed)",
+              "note": "1925 Carnegie Tech football schedule (Wikipedia season article)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Saint Louis University",
+          "aliases": [
+            "Saint Louis",
+            "SLU",
+            "St. Louis University"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Carnegie Tech football 1925.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/1925_Carnegie_Tech_Tartans_football_team",
+              "type": "reference",
+              "date": "2026-12 (accessed)",
+              "note": "1925 Carnegie Tech football schedule (Wikipedia season article)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Mount St. Mary's University",
+          "aliases": [
+            "Mount St. Mary's",
+            "Mount Saint Marys"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Carnegie Tech football 1925.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/1925_Carnegie_Tech_Tartans_football_team",
+              "type": "reference",
+              "date": "2026-12 (accessed)",
+              "note": "1925 Carnegie Tech football schedule (Wikipedia season article)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Ashland University",
+          "aliases": [
+            "Ashland"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Carnegie Tech football 1928.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/1928_Carnegie_Tech_Tartans_football_team",
+              "type": "reference",
+              "date": "2026-12 (accessed)",
+              "note": "1928 Carnegie Tech football schedule (Wikipedia season article)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Adrian College",
+          "aliases": [
+            "Adrian"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Carnegie Tech football 1926.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/1926_Carnegie_Tech_Tartans_football_team",
+              "type": "reference",
+              "date": "2026-12 (accessed)",
+              "note": "1926 Carnegie Tech football schedule (Wikipedia season article)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Saint Francis University",
+          "aliases": [
+            "Saint Francis",
+            "St. Francis"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 1,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "ESPN lists a 2025 women's basketball win \"@ Saint Francis\" without saying which Saint Francis.",
+          "evidence": [
+            {
+              "url": "https://www.espn.com/womens-college-basketball/team/schedule/_/id/2102/season/2026",
+              "type": "news",
+              "date": "2025-11",
+              "note": "ESPN: CMU women W 55-53 at Saint Francis, Nov 18"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Cleveland State University",
+          "aliases": [
+            "Cleveland State"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 1,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Shared 1980 multi-team track meets only, one archive page.",
+          "evidence": [
+            {
+              "url": "https://case.edu/its/archives/Seasons/crmoutr1979.htm",
+              "type": "archive",
+              "date": "1980",
+              "note": "CWRU track 1979-80 results: PAC meets with Carnegie Mellon, W&J, Allegheny, Hiram, Bethany, Thiel, John Carroll, Baldwin-Wallace, Cleveland State"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "Western Reserve University / Case Institute of Technology",
+          "reason": "Merged into Case Western Reserve (live freshman); suggest both as aliases."
+        },
+        {
+          "candidate": "Swarthmore / Haverford / Bryn Mawr / Washington College",
+          "reason": "Centennial full members, but CMU is a football-only associate and these schools field no football; no game found."
+        },
+        {
+          "candidate": "Penn State",
+          "reason": "No game found (only Penn State Behrend)."
+        },
+        {
+          "candidate": "Columbia / Indiana / IUP",
+          "reason": "Named on the football page only as coaches' former employers."
+        }
+      ],
+      "retierSuggestions": []
+    }
+  ]
+}

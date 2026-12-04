@@ -1,0 +1,67 @@
+# Suggestions applied 2026-12-04
+
+- REMOVE Name a CMU major :: Anthropology (Program Finder lists Anthropology as Minor only; it is also a live answer to 'Name a CMU minor that isn't also a major', so the two prompts contradict each other.)
+- REMOVE Name a CMU major :: Science, Technology, and Society (Program Finder: Minor only; live answer on the minor prompt.)
+- REMOVE Name a CMU major :: Environmental and Sustainability Studies (Program Finder and the CEE minors page: Minor only; live answer on the minor prompt. (Environmental Policy, also live, is the major.))
+- REMOVE Name a CMU major :: Arabic Studies (Program Finder and LCAL minors page: Arabic Studies is a minor only; live answer on the minor prompt.)
+- REMOVE Name a CMU major :: Korean Studies (Not on the Program Finder (major or minor) nor on the LCAL undergraduate page, which mentions Korea only as a study-abroad site.)
+- REMOVE Name a CMU major :: Italian Studies (Not on the Program Finder (major or minor) nor on the LCAL undergraduate page.)
+- RETIER Name a CMU residence hall or apartment :: Webster Hall grad -> tenured
+- RETIER Name a CMU course (number or name) :: 73-102 Principles of Microeconomics tenured -> upper
+- RETIER Name a CMU course (number or name) :: 09-105 Introduction to Modern Chemistry I tenured -> upper
+- RETIER Name a CMU course (number or name) :: 70-122 Introduction to Accounting tenured -> grad
+- RETIER Name a CMU course (number or name) :: 33-104 Experimental Physics tenured -> grad
+- RETIER Name a CMU course (number or name) :: 18-240 tenured -> grad
+- RETIER Name a CMU course (number or name) :: 15-411 tenured -> grad
+- RETIER Name a CMU course (number or name) :: 21-241 grad -> upper
+- RETIER Name a CMU course (number or name) :: 21-122 grad -> upper
+- RETIER Name a CMU course (number or name) :: 21-259 grad -> upper
+- RETIER Name a CMU course (number or name) :: 15-451 grad -> upper
+- RETIER Name a CMU course (number or name) :: 33-141 grad -> upper
+- RETIER Name a CMU course (number or name) :: 36-200 grad -> upper
+- RETIER Name a CMU course (number or name) :: 18-100 grad -> upper
+- RETIER Name a CMU course (number or name) :: 95-760 Decision Making Under Uncertainty upper -> grad
+- RETIER Name a CMU course (number or name) :: 94-433 Optimization for DAS grad -> grad
+- RETIER Name a CMU course (number or name) :: 48-510 Advanced Options Studio upper -> grad
+- RETIER Name a CMU course (number or name) :: 48-410 Advanced Options Studio II upper -> grad
+- RETIER Name a CMU course (number or name) :: 57-411 Musical Theater on Stage and Screen upper -> grad
+- RETIER Name a CMU course (number or name) :: 24-204 TechSpark: Metal Jewelry upper -> grad
+- RETIER Name a CMU course (number or name) :: 24-207 TechSpark: Wood Shop CNC Router upper -> grad
+- SKIP (alias taken) Name a CMU course (number or name) :: 15651
+- ALIAS Name a CMU course (number or name) :: 15-451 +[15-651, 15651] -[]
+- SKIP (alias taken) Name a CMU course (number or name) :: 15645
+- ALIAS Name a CMU course (number or name) :: 15-445 +[15-645, 15645] -[]
+- SKIP (alias taken) Name a CMU course (number or name) :: 15513
+- SKIP (alias taken) Name a CMU course (number or name) :: 14-513
+- SKIP (alias taken) Name a CMU course (number or name) :: 14513
+- ALIAS Name a CMU course (number or name) :: 15-213 +[15-513, 15513, 14-513, 14513] -[]
+- SKIP (alias taken) Name a CMU course (number or name) :: 15640
+- ALIAS Name a CMU course (number or name) :: 15-440 +[15-640, 15640] -[]
+- SKIP (alias taken) Name a CMU course (number or name) :: 15559
+- ALIAS Name a CMU course (number or name) :: 15-259 Probability and Computing +[15-559, 15559] -[]
+- SKIP (alias taken) Name a CMU course (number or name) :: 17514
+- ALIAS Name a CMU course (number or name) :: 17-214 Principles of Software Construction +[17-514, 17514, Agentic Software Development] -[]
+- SKIP (alias taken) Name a CMU course (number or name) :: 11685
+- SKIP (alias taken) Name a CMU course (number or name) :: 11485
+- ALIAS Name a CMU course (number or name) :: 11-785 +[11-685, 11685, 11-485, 11485] -[]
+- SKIP (alias taken) Name a CMU course (number or name) :: 15605
+- ALIAS Name a CMU course (number or name) :: 15-410 +[15-605, 15605] -[]
+- SKIP (gem aliases need a human) Name a CMU course (number or name) :: 99-102, 99102, Core@CMU, Core at CMU
+- ALIAS Name a 15-122 topic, tool, or assignment :: Gap buffers +[Editor] -[]
+- ALIAS Name a 15-122 topic, tool, or assignment :: Two's complement +[Ints, Integers] -[]
+- SKIP (alias taken) Name a 15-122 topic, tool, or assignment :: Dos Lingos
+- ALIAS Name a 15-122 topic, tool, or assignment :: Doslingos +[Dos Lingos] -[]
+- ALIAS Name a website or system CMU students use :: unix.andrew.cmu.edu +[Timeshare Linux] -[]
+- ALIAS Name a CMU professor students know from class :: Zeliha Dilsun Kaynar +[Dilsun Kaynar, Dilsun] -[]
+- ALIAS Name a CMU professor students know from class :: James McCann +[Jim McCann] -[]
+- ALIAS Name a CMU professor students know from class :: Phillip Gibbons +[Phil Gibbons] -[]
+- ALIAS Name a CMU professor students know from class :: Rashmi Korlakai Vinayak +[Rashmi Vinayak] -[]
+- ALIAS Name a CMU professor students know from class :: Pat Virtue +[Patrick Virtue] -[]
+- ALIAS Name a CMU professor students know from class :: Andreas Pfenning +[] -[Pfenning]
+- RETIER Name a CMU student organization :: KGB tenured -> grad
+- RETIER Name a CMU student organization :: Pi Kappa Alpha tenured -> grad
+- RETIER Name a CMU student organization :: Sigma Phi Epsilon tenured -> grad
+- RETIER Name a CMU student organization :: Kappa Alpha Theta tenured -> grad
+- RETIER Name a CMU student organization :: Thistle tenured -> grad
+- RETIER Name a CMU student organization :: The Oakland Review tenured -> grad
+- REMOVE Name a famous CMU alum or professor :: Kathleen Marshall (Her Wikipedia bio gives Smith College (1985) as her only education; no CMU tie found. Likely confused with her brother Rob Marshall (CMU 1982). An earlier pass could not confirm her either.)

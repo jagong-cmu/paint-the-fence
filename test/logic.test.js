@@ -26,6 +26,19 @@ test('judge: typo tolerance, but not on numbers or tiny words', () => {
   assert.equal(judge(langs, 'C').answer, 'C');
 });
 
+test('judge: an unfinished answer counts once ~80% of it is typed', () => {
+  const p = { q: 't', freshman: ['Skateboarding', 'Environmental Engineering', 'Environmental Engineering Lab'], scotty: 'Smithfield Street Bridge' };
+  assert.equal(judge(p, 'skateboardin').answer, 'Skateboarding');
+  assert.equal(judge(p, 'skateboard').answer, 'Skateboarding', '10 of 13 letters, missing "-ing"');
+  assert.equal(judge(p, 'skatebord').tier, null, '9 of 13 letters plus a typo: not enough');
+  assert.equal(judge(p, 'skate').tier, null, 'under 80%');
+  assert.equal(judge(p, 'Smithfield Street Bri').answer, 'Smithfield Street Bridge');
+  assert.equal(judge(p, 'Smithfeld Street Bri').answer, 'Smithfield Street Bridge', 'a typo and a missing ending');
+  assert.equal(judge({ q: 't', freshman: ['Carnegie Mellon University Math Club'], scotty: 'x' }, 'Carnegie Mellon University').tier, null, 'a whole missing word is not a typo');
+  assert.equal(judge(p, 'Environmental Engineerin').answer, 'Environmental Engineering', 'a finished answer beats one it starts');
+  assert.equal(judge(p, 'Environmental Engineering La').answer, 'Environmental Engineering Lab');
+});
+
 test('judge: blank and unknown answers miss', () => {
   assert.deepEqual(judge(bridges, '   '), { tier: null, answer: '', points: 0 });
   assert.deepEqual(judge(bridges, 'Golden Gate'), { tier: null, answer: 'Golden Gate', points: 0 });

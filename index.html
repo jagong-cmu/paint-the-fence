@@ -5,7 +5,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Mellion</title>
   <meta name="description" content="A daily CMU & Pittsburgh trivia game: name the rarest answer you can.">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' shape-rendering='crispEdges'><rect width='16' height='16' fill='%23c41230'/><rect x='3' y='3' width='2' height='10' fill='%23fff'/><rect x='7' y='3' width='2' height='10' fill='%23fff'/><rect x='11' y='3' width='2' height='10' fill='%23fff'/></svg>">
+  <meta name="theme-color" content="#15151f">
+  <link rel="icon" href="brand/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="brand/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Mellion">
+  <meta property="og:description" content="A daily CMU & Pittsburgh trivia game: name the rarest answer you can.">
+  <meta property="og:image" content="brand/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="brand/og.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap">
@@ -26,7 +34,7 @@
       <button id="sound" class="hud-btn px-sm" type="button" aria-pressed="true" aria-label="Sound effects">SFX on</button>
     </div>
     <div class="hud-title">
-      <h1 class="plaid">Mellion</h1>
+      <h1 class="logo px">Mellion</h1>
       <p id="subtitle"></p>
       <ol id="pips" class="pips" aria-hidden="true"></ol>
     </div>
@@ -73,9 +81,27 @@
       </div>
 
       <div id="summary" class="screen" hidden>
-        <p class="eyebrow">Your climb</p>
-        <p class="final"><span id="final-score"></span><small>/700</small></p>
-        <p><span id="final-band" class="badge"></span> <span id="verdict"></span></p>
+        <div class="summary-top">
+          <!-- The pole, enlarged: where each of the seven answers landed against the tiers. Built in game.js. -->
+          <section class="climb-panel" aria-labelledby="climb-title">
+            <h2 id="climb-title">Your climb</h2>
+            <div id="climb" class="climb"></div>
+          </section>
+          <div class="summary-side">
+            <p class="eyebrow">Final score</p>
+            <p class="final"><span id="final-score"></span><small>/700</small></p>
+            <p><span id="final-band" class="badge"></span> <span id="verdict"></span></p>
+            <!-- How today's finished games are spread across the score range, with this player's bar marked. -->
+            <section id="dist" class="dist" aria-labelledby="dist-title">
+              <h2 id="dist-title">Today's players</h2>
+              <p id="dist-line" class="dist-line" role="status"></p>
+              <div id="dist-bars" class="dist-bars"></div>
+              <div class="dist-axis" aria-hidden="true"><span>0</span><span>350</span><span>700</span></div>
+              <p id="dist-read" class="dist-read muted" aria-hidden="true"></p>
+            </section>
+          </div>
+        </div>
+        <h2 class="recap-title">Round by round</h2>
         <ol id="recap" class="recap"></ol>
         <button id="share" class="btn">Copy results</button>
         <p id="share-status" class="muted share-status" role="status"></p>
@@ -124,10 +150,34 @@
       </svg>
       <div class="takeover-row">
         <p id="reveal-note" class="reveal-note" aria-hidden="true"></p>
+        <button id="report-round" class="link-btn" type="button">Suggest an answer / report</button>
         <button id="next" class="btn"></button>
       </div>
     </div>
   </div>
+
+  <!-- Quick report about one prompt: a missing answer, a wrong answer, or a problem with the question. Sent to /api/reports. -->
+  <dialog id="report" class="report card px" aria-labelledby="report-title">
+    <form id="report-form" method="dialog">
+      <h2 id="report-title">Suggest or report</h2>
+      <p id="report-q" class="recap-q"></p>
+      <fieldset class="report-kinds">
+        <legend class="sr-only">What is it?</legend>
+        <label><input type="radio" name="kind" value="missing" checked> Suggest a missing answer</label>
+        <label><input type="radio" name="kind" value="wrong"> An answer is wrong or in the wrong tier</label>
+        <label><input type="radio" name="kind" value="question"> Something's wrong with the question</label>
+      </fieldset>
+      <label id="report-answer-label" for="report-answer">Answer to add</label>
+      <input id="report-answer" class="px-sm" autocomplete="off" maxlength="80">
+      <label for="report-note">Anything else? <span class="muted">(optional)</span></label>
+      <textarea id="report-note" class="px-sm" rows="3" maxlength="500" placeholder="A source, a nickname, why it's wrong…"></textarea>
+      <p id="report-status" class="muted" role="status"></p>
+      <div class="report-actions">
+        <button id="report-cancel" class="link-btn" type="button">Cancel</button>
+        <button id="report-send" class="btn" type="submit">Send</button>
+      </div>
+    </form>
+  </dialog>
 
   <footer>Fan-made. Not affiliated with Carnegie Mellon University.</footer>
 

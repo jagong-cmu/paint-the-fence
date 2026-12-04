@@ -8,6 +8,7 @@ const TODAY = 3;
 const FEET = { freshman: 16, tryhard: 30, upper: 46, grad: 63, tenured: 80, scotty: 100 }; // HEIGHT in game.js
 const climbMs = (feet) => 1200 + 26 * feet; // climbMs in game.js
 const PAINT_ENTER = 450; // PAINT_ENTER in game.js; the buckets then take about 3.5s
+const OTHERS = [1, 2, 4, 6, 8, 7, 5, 3, 2, 1, 1, 0, 0, 0, 0]; // players per 50-point bar
 const first = (answer) => answer.split('|')[0];
 const pick = (p, tier) => (tier === 'scotty' ? first(p.scotty) : first(p[tier][0]));
 
@@ -18,6 +19,8 @@ const test = base.extend({
     page.on('pageerror', (e) => errors.push(String(e)));
     page.on('console', (m) => m.type() === 'error' && errors.push(m.text()));
     await page.route(/fonts\.(googleapis|gstatic)\.com/, (r) => r.fulfill({ contentType: 'text/css', body: '' }));
+    // Other players: a fixed day of 40 finished games, so the graph does not depend on what else has hit the server.
+    await page.route('**/api/scores**', (r) => r.fulfill({ json: { buckets: OTHERS, total: OTHERS.reduce((a, b) => a + b, 0) } }));
     await page.clock.install({ time: NOW.getTime() - 60_000 });
     await page.clock.pauseAt(NOW); // time moves only when a test says so
     await use(errors);
@@ -55,7 +58,7 @@ test('start screen: HUD, legend, pips, climber at the base with the top of the p
   await expect(page.locator('#begin')).toHaveText('Start climbing');
   await expect(page.locator('#reveal')).toBeHidden();
   await expect(page.locator('#me')).toBeInViewport();
-  await expect(page.locator('.signs text').last()).toContainText("SCOTTY'S PICK");
+  await expect(page.locator('.signs text').last()).toContainText('ONE IN A MELLION');
   await expect(page.locator('.signs text').last()).not.toBeInViewport(); // the top is cropped off at the start
   expect(await camY(page)).toBeLessThan(0); // the camera starts at the bottom of a taller world
   // Walking to the Sky is centre stage, with the panel docked below it.
@@ -88,7 +91,7 @@ test('full daily game: result is instant, the climb goes as high as the tier, th
     score += points;
 
     // No waiting: the result and score are up the moment the answer goes in.
-    await expect(page.locator('#reveal-tier')).toHaveText(tier ? TIERS[tier].name : 'Off the Fence');
+    await expect(page.locator('#reveal-tier')).toHaveText(tier ? TIERS[tier].name : 'Miss');
     await expect(page.locator('#reveal-points')).toHaveText(`+${points}`);
     await expect(page.locator('#reveal-answer')).toHaveText(tier ? `“${pick(p, tier)}”` : '(no answer)');
     await expect(page.locator('#score')).toHaveText(String(score));
@@ -106,7 +109,7 @@ test('full daily game: result is instant, the climb goes as high as the tier, th
 
     await finishReveal(page);
     await expect(page.locator('#paint-in > *'), 'no flashes left behind').toHaveCount(0);
-    if (!tier) await expect(page.locator('#reveal-note')).toContainText('Off the Fence');
+    if (!tier) await expect(page.locator('#reveal-note')).toContainText('Miss');
     if (!tier) { // a miss shows bare wood and the miss itself, never an earlier round's coat and answer
       expect(await page.locator('#old-coat').evaluate((e) => e.style.fill)).toBe('var(--fence-base)');
       await expect(page.locator('#old-label text').first()).toHaveText((await page.locator('#reveal-tier').textContent()).toUpperCase());
@@ -145,9 +148,9 @@ test('full daily game: result is instant, the climb goes as high as the tier, th
   await expect(page.locator('#summary')).toBeVisible();
   await expect(page.locator('#takeover')).not.toHaveClass(/up/);
   await expect(page.locator('#final-score')).toHaveText(String(score));
-  await expect(page.locator('#final-band')).toHaveText('Grad Student'); // 295 lands in 251–350
+  await expect(page.locator('#final-band')).toHaveText('Fence-worthy'); // 295 lands in 251–350
   await expect(page.locator('#recap li')).toHaveCount(7);
-  await expect(page.locator('#recap li').first()).toContainText("Scotty's Pick:");
+  await expect(page.locator('#recap li').first()).toContainText('One in a Mellion:');
   await page.clock.runFor(4500);
   await expect(page.locator('#feet')).toHaveText('100'); // the summary stands at your best height
 
@@ -195,7 +198,7 @@ test('timer: at 0s an empty or off-list answer misses, an on-list one counts', a
   await page.clock.runFor(10_000);
   await expect(page.locator('#clock')).toHaveText('15');
   await page.clock.runFor(15_100);
-  await expect(page.locator('#reveal-tier')).toHaveText('Off the Fence');
+  await expect(page.locator('#reveal-tier')).toHaveText('Miss');
   await expect(page.locator('#reveal-blurb')).toHaveText('The clock beat you to it.');
   await expect(page.locator('#reveal-answer')).toHaveText('(no answer)');
   await finishReveal(page);
@@ -203,13 +206,13 @@ test('timer: at 0s an empty or off-list answer misses, an on-list one counts', a
   await page.locator('#next').click();
   await page.locator('#answer').fill('not a real answer at all');
   await page.clock.runFor(25_100);
-  await expect(page.locator('#reveal-tier')).toHaveText('Off the Fence');
+  await expect(page.locator('#reveal-tier')).toHaveText('Miss');
   await finishReveal(page);
 
   await page.locator('#next').click();
   await page.locator('#answer').fill(pick(await currentPrompt(page), 'grad'));
   await page.clock.runFor(25_100);
-  await expect(page.locator('#reveal-tier')).toHaveText('Grad Student');
+  await expect(page.locator('#reveal-tier')).toHaveText('Fence-worthy');
 });
 
 test('the reveal cannot be skipped: Enter, taps and the Next button do nothing until the paint is done', async ({ page }) => {
@@ -292,6 +295,42 @@ const SEEDED = [
 ];
 const seed = (page) => page.addInitScript((r) => localStorage.setItem('ptf-day-3', JSON.stringify(r)), SEEDED);
 
+test("end screen: the pole enlarged with a chip per round, and where you stand among today's players", async ({ page }) => {
+  await seed(page);
+  const calls = [];
+  page.on('request', (q) => q.url().includes('/api/scores') && calls.push(q.method()));
+  await page.goto('/');
+  await expect(page.locator('#summary')).toBeVisible();
+  await expect(page.locator('#rail')).toBeHidden(); // the corner rail gives way to the big one
+  await expect(page.locator('#climb .climb-chip')).toHaveCount(7);
+  await expect(page.locator('#climb .climb-level.scotty .climb-chip')).toHaveText(['1']);
+  await expect(page.locator('#climb .climb-level.miss .climb-chip')).toHaveCount(6);
+  await expect(page.locator('#dist-bars .dist-col')).toHaveCount(15);
+  await expect(page.locator('#dist-bars .dist-col.mine')).toHaveCount(1);
+  await expect(page.locator('#dist-bars .dist-col').nth(2)).toHaveClass(/mine/); // 100 points sits in the 100-149 bar
+  await expect(page.locator('#dist-line')).toHaveText('You scored higher than 8% of the 39 other players so far.'); // 3 of 39 are in lower bars
+  await page.locator('#dist-bars .dist-col').nth(4).focus();
+  await expect(page.locator('#dist-read')).toHaveText('200–249 points: 8 players');
+  expect(calls).toEqual(['POST']); // this game is counted once
+  await page.reload();
+  await expect(page.locator('#dist-bars .dist-col')).toHaveCount(15);
+  expect(calls).toEqual(['POST', 'GET']); // a reload only reads
+  const vw = await page.evaluate(() => innerWidth);
+  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(vw);
+});
+
+test('end screen: if the scores cannot be reached the rest still shows', async ({ page, errors }) => {
+  await seed(page);
+  await page.route('**/api/scores**', (r) => r.fulfill({ status: 503, json: { error: 'down' } }));
+  await page.goto('/');
+  await expect(page.locator('#dist-line')).toHaveText("Other players' scores aren't available right now.");
+  await expect(page.locator('#dist-bars .dist-col')).toHaveCount(0);
+  await expect(page.locator('#final-score')).toHaveText('100');
+  await expect(page.locator('#climb .climb-chip')).toHaveCount(7);
+  expect(errors).toEqual([expect.stringContaining('503')]); // the browser logs the failed request, and nothing else
+  errors.length = 0;
+});
+
 test('share copies the emoji grid', async ({ page, context }) => {
   await context.grantPermissions(['clipboard-read', 'clipboard-write']);
   await seed(page);
@@ -364,7 +403,7 @@ test('short screens still show the result and the Next button', async ({ page })
   await page.locator('#begin').click();
   await submit(page, pick(await currentPrompt(page), 'upper'));
   await finishReveal(page);
-  await expect(page.locator('#reveal-tier')).toHaveText('Upperclassman');
+  await expect(page.locator('#reveal-tier')).toHaveText('Piping');
   await expect(page.locator('#next')).toBeInViewport();
 });
 
@@ -405,7 +444,7 @@ test('blocked storage (private mode) still plays', async ({ page }) => {
   await page.goto('/');
   await page.locator('#begin').click();
   await submit(page, pick(await currentPrompt(page), 'freshman'));
-  await expect(page.locator('#reveal-tier')).toHaveText('Freshman');
+  await expect(page.locator('#reveal-tier')).toHaveText('Plaid');
 });
 
 test('static assets and 404s', async ({ request }) => {
@@ -415,4 +454,57 @@ test('static assets and 404s', async ({ request }) => {
     expect(res.headers()['content-type'], path).toBe(type);
   }
   expect((await request.get('/nope.js')).status()).toBe(404);
+});
+
+test('report form: after a round, suggest the answer that bounced; also from the end screen', async ({ page }) => {
+  const sent = [];
+  await page.route('**/api/reports', async (r) => { sent.push(r.request().postDataJSON()); await r.fulfill({ json: { ok: true } }); });
+  await page.goto('/?unlimited');
+  await page.locator('#begin').click();
+  const p = await currentPrompt(page);
+  await submit(page, 'Definitely Not An Answer');
+  await expect(page.locator('#nope')).toContainText('Not on the list');
+  await submit(page, pick(p, 'freshman'));
+  await finishReveal(page);
+
+  await page.locator('#report-round').click();
+  await expect(page.locator('#report')).toBeVisible();
+  await expect(page.locator('#report-q')).toHaveText(p.q);
+  await expect(page.locator('#report-answer')).toHaveValue('Definitely Not An Answer'); // what they tried is offered
+  await page.locator('#report-note').fill('Students call it this');
+  await page.locator('#report-send').click();
+  await expect(page.locator('#report-status')).toContainText('Thanks');
+  expect(sent).toEqual([{ kind: 'missing', q: p.q, answer: 'Definitely Not An Answer', note: 'Students call it this', day: null }]);
+  await page.clock.runFor(1500);
+  await expect(page.locator('#report')).toBeHidden();
+  await expect(page.locator('#next')).toBeEnabled(); // the game carries on
+
+  // Flagging the question hides the answer box and needs a note.
+  await page.locator('#report-round').click();
+  await page.locator('input[name="kind"][value="question"]').check();
+  await expect(page.locator('#report-answer')).toBeHidden();
+  await page.locator('#report-send').click();
+  await expect(page.locator('#report-status')).toContainText('what’s wrong');
+  expect(sent).toHaveLength(1);
+  await page.keyboard.press('Escape');
+  await expect(page.locator('#report')).toBeHidden();
+
+  // Every prompt on the end screen has its own report button.
+  for (let n = 1; n < 7; n++) {
+    await page.locator('#next').click();
+    await submit(page, pick(await currentPrompt(page), 'freshman'));
+    await finishReveal(page);
+  }
+  await page.locator('#next').click();
+  await expect(page.locator('.recap-report')).toHaveCount(7);
+  await page.locator('.recap-report').first().click();
+  await expect(page.locator('#report-q')).toHaveText(p.q);
+});
+
+test('report endpoint: keeps real reports, refuses junk', async ({ request }) => {
+  const q = PROMPTS[0].q;
+  expect((await request.post('/api/reports', { data: { kind: 'missing', q, answer: 'Something new', note: '' } })).status()).toBe(200);
+  expect((await request.post('/api/reports', { data: { kind: 'missing', q: 'Not a prompt', answer: 'x' } })).status()).toBe(400);
+  expect((await request.post('/api/reports', { data: { kind: 'missing', q, answer: '' } })).status()).toBe(400);
+  expect((await request.post('/api/reports', { data: 'not json' })).status()).toBe(400);
 });

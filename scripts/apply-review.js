@@ -43,7 +43,7 @@ for (const p of [...bank]) {
   if (next.scotty.length !== 1) log.push(`WARNING ${p.q}: ${next.scotty.length} gems; keeping the first, others → tenured`);
   next.tenured.push(...next.scotty.slice(1));
   next.scotty = next.scotty[0] ?? p.scotty;
-  if (!next.freshman.length) log.push(`WARNING ${next.q}: no Freshman answer left; npm test will fail until one is added on the board`);
+  if (!next.freshman.length) log.push(`WARNING ${next.q}: no Plaid (freshman) answer left; npm test will fail until one is added on the board`);
   for (const t of TIER_ORDER) if (Array.isArray(next[t]) && !next[t].length) delete next[t];
   Object.keys(p).forEach((k) => delete p[k]);
   Object.assign(p, next);

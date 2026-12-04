@@ -62,3 +62,10 @@ Port Authority / Pittsburgh Regional Transit (bus routes), city neighbourhood ma
 - **Authoritative**: official university pages, primary documents in the archives, named news reporting, Wikipedia statements that carry a citation you opened.
 - **Student-confirming**: The Tartan, tradition-specific sites run by students or alumni, several independent Reddit threads. Two of these agreeing is enough for slang and nicknames.
 - **Lead only**: a single social post or comment, an uncited Wikipedia line, an AI-generated summary page, a content-farm listicle. Follow it to something stronger or mark the answer `single-source`.
+
+## Access notes from the Dec 4–5 2026 overnight run
+
+- Ten parallel agents used only about 130 web searches between them; fetching rich list pages directly (cmu.edu lists, Wikipedia lists, course sites, cmubuggy.org) did most of the work. The search budget was not the bottleneck.
+- The local Schedule of Classes dump (`research/data/soc-courses.json`) is the best commonness signal for course prompts: section counts track enrolment.
+- Wikipedia's API throttles bursts; slow down rather than giving up. athletics.cmu.edu, prestosports, d3football/d3hoops, pro-football-reference, City Paper and NEXTpittsburgh refused automated fetches (403/429).
+- the-tartan.org's own search works but started refusing mid-run; `site:the-tartan.org` web searches still returned nothing. Reddit was still unreachable, so Reddit counts in the x2 files are 0 and tiers lean on fame and enrolment.
