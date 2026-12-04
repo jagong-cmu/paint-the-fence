@@ -14,3 +14,16 @@ Fix on the board (live answers, not additions):
 - Architecture: the B.A. in Architecture and the B.Arch both count under it.
 
 Rejected: Humanities Scholars Program (an honors program); Art concentrations and Design tracks (tracks); Mathematical Sciences and Economics (same program as the live Economics and Mathematical Sciences).
+
+## 2026-12-04: instrument names count as Music Performance
+
+Players typed "piano", "saxophone", "oboe performance" and "music tech" and were told they were not on the list.
+CMU's BFA in Music Performance is offered "in every orchestral instrument, as well as bagpipes, euphonium, guitar,
+and saxophone", plus piano and voice (https://www.cmu.edu/cfa/music/programs/undergraduate-programs/bfa-music-performance.html,
+read 2026-12-04). The BS is "Music & Technology" (https://www.cmu.edu/cfa/music/programs/undergraduate-programs/index.html).
+
+- Music Performance (grad): added Instrumental Performance and every orchestral instrument plus euphonium, guitar and
+  saxophone, each alone and as "<instrument> Performance". verified, official.
+- Piano Performance (tenured): added "Piano". Vocal Performance (tenured): added "Vocal". Bagpipe stays its own tenured answer.
+- Music Technology (grad): added "Music and Technology", "Music tech".
+- Rejected: organ (not offered), "oil rig welding" (joke).
