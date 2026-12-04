@@ -14,8 +14,15 @@ const prompts = unlimited ? randomPrompts(PROMPTS) : dailyPrompts(PROMPTS, day);
 
 // How far up Walking to the Sky each tier takes you (0 = the lawn, 1 = the top of the pole).
 const HEIGHT = { freshman: 0.16, tryhard: 0.3, upper: 0.46, grad: 0.63, tenured: 0.8, scotty: 1 };
-const CAMERA_AT = 0.3; // the camera keeps the climber this far down the screen
+// Where the camera keeps the climber, as a fraction down the screen: at the base, just above the
+// dock (rest, measured), rising toward the top (peak) so the result and the Fence fit underneath.
+let rest = 0.62;
+let peak = 0.35;
+const cameraAt = (t) => rest + (peak - rest) * t;
 const BRUSH_ROWS = [0, 22, 44]; // three brushes, one per band of the Fence
+// Slow on purpose: the climb and the paint are the show. Enter or a tap skips them.
+const climbMs = (dist) => 1200 + 2600 * dist; // a Scotty's Pick takes ~4s to reach the top
+const PAINT = reduceMotion ? { enter: 0, stroke: 500, lag: 0 } : { enter: 450, stroke: 1300, lag: 300 };
 
 let results = (!unlimited && load()) || [];
 let timer = 0;
@@ -25,6 +32,7 @@ let climbRun = 0;
 let animating = false; // a reveal is still playing
 let fast = false; // the player asked to skip to the end of it
 let meT = 0; // climber's position along the pole, 0..1
+let coat = null; // the Fence's current coat (a tier), shown on the little Fence on the Cut
 let G = null; // current world geometry, rebuilt on resize
 
 function load() {
@@ -39,6 +47,20 @@ const best = () => Math.max(0, ...results.map((r) => HEIGHT[r.tier] ?? 0));
 function show(id) {
   document.querySelectorAll('.screen').forEach((s) => (s.hidden = s.id !== id));
   document.body.classList.toggle('revealing', id === 'reveal');
+  fitCamera();
+}
+// Stand the climber just above whatever panel is docked at the bottom.
+function fitCamera() {
+  if (!$('reveal').hidden) return; // the reveal keeps the framing it started with
+  const top = document.querySelector('main .card').getBoundingClientRect().top;
+  rest = Math.min(0.62, Math.max(0.45, (top - 8) / innerHeight));
+  peak = 0.35;
+  if (G) placeMe(meT, false);
+}
+// During a reveal, keep the climber above the result panel and the grown Fence (small phones are tight).
+function fitReveal() {
+  const below = $('fence').getBoundingClientRect().height + 48 + $('result').offsetHeight + 22;
+  peak = Math.min(0.35, Math.max(0.2, (innerHeight - below) / innerHeight));
 }
 
 function el(tag, className, text) {
@@ -102,29 +124,24 @@ function layout() {
   const W = Math.ceil(vw / u);
   const H = Math.ceil(vh / u);
   const TH = H + Math.round(H * 2.2); // the top of the pole starts well out of view
-  const lawn = Math.max(14, Math.round(H * 0.13));
+  const lawn = Math.round(H * 0.62); // deep enough that the camera can lift the climber above a tall dock
   const ground = TH - lawn;
-  const baseX = Math.round(W * (narrow ? 0.06 : 0.08));
-  const pole = [
-    { x: baseX, y: ground + Math.round(lawn * 0.25) },
-    { x: baseX + Math.round(W * (narrow ? 0.1 : 0.12)), y: Math.round(H * 0.32) },
+  const lean = Math.round(W * 0.04);
+  const pole = [ // centre stage, leaning gently into the sky
+    { x: Math.round(W / 2) - lean, y: ground + Math.round(lawn * 0.1) },
+    { x: Math.round(W / 2) + lean, y: Math.round(H * 0.36) },
   ];
   G = { u, W, H, TH, lawn, ground, pole, narrow, s: 2, fs: Math.ceil(12 / u) };
-
-  // Keep the panels clear of the pole. Wide screens also keep its tier signs clear, all the way up;
-  // phones only have room to clear the bit of pole beside the card at the bottom.
-  const poleX = narrow ? along((pole[0].y - (TH - H)) / (pole[0].y - pole[1].y)).x : pole[1].x;
-  const signs = narrow ? 0 : 'UPPERCLASSMAN'.length * G.fs + 12;
   const root = document.documentElement;
-  root.style.setProperty('--pole-col', `${Math.round((poleX + 3 * G.s + 4 + signs) * u)}px`);
 
   // The Fence takeover: as big as fits. Phones crop its ends so it still fills the screen.
-  let p = narrow ? Math.min((vh * 0.32) / 66, (vw * 1.4) / 160) : Math.min((vh * 0.45) / 66, (vw * 0.92) / 160);
+  let p = narrow ? Math.min((vh * 0.28) / 66, (vw * 1.4) / 160) : Math.min((vh * 0.45) / 66, (vw * 0.92) / 160);
   p = Math.max(1, Math.min(p, (vh - 340) / 66)); // short screens: leave room for the HUD and the result
-  if (p >= 3) p = Math.floor(p); // whole-pixel scale when it is big enough to notice
+  if (p >= 3) p = Math.floor(p * 2) / 2; // half-pixel steps keep the pixel art even
   root.style.setProperty('--fence-w', `${Math.round(160 * p)}px`);
 
   buildWorld();
+  fitCamera();
   placeMe(meT, false);
 }
 
@@ -175,7 +192,7 @@ function buildWorld() {
 
   // A Gothic tower on the skyline: the Cathedral of Learning, visible across Schenley Park.
   const tower = svgEl('g', { class: 'far' });
-  const tx = Math.round(W * (narrow ? 0.72 : 0.62));
+  const tx = Math.round(W * (narrow ? 0.16 : 0.2));
   let ty = ground - 18;
   for (const [w, h] of [[16, 10], [12, 22], [10, 16], [8, 10], [6, 6], [4, 4], [2, 3]]) {
     ty -= h;
@@ -199,8 +216,20 @@ function buildWorld() {
   for (const f of narrow ? [0.3, 0.9] : [0.33, 0.5, 0.78, 0.95]) trees.append(sprite(SPRITES.tree, Math.round(W * f), ground - 7 * s * 2, '', s * 2));
 
   const lawnG = svgEl('g');
-  lawnG.append(R(0, ground, W, lawn, 'grass'), R(0, ground, W, 1, 'grass-hi'), R(0, ground + Math.round(lawn * 0.42), W, 2, 'walkway'));
+  lawnG.append(R(0, ground, W, lawn, 'grass'), R(0, ground, W, 1, 'grass-hi'), R(0, ground + Math.round(lawn * 0.32), W, 3, 'walkway'), R(0, ground + Math.round(lawn * 0.7), W, 2, 'walkway'));
   for (let i = 0; i < W / 2; i++) lawnG.append(R(Math.floor(rand() * W), ground + 2 + Math.floor(rand() * (lawn - 3)), 1, 1, 'tuft'));
+
+  // The real Fence, small, out on the Cut. It wears whatever coat you painted last.
+  const fw = Math.min(64, Math.round(W * 0.3));
+  const fh = Math.round(fw * 0.42);
+  const fx = narrow ? 4 : Math.round(W * 0.12);
+  const fy = ground + Math.round(lawn * 0.14) - fh;
+  const post = Math.max(3, Math.round(fw * 0.09));
+  const cut = svgEl('g', { id: 'cut-fence' });
+  cut.append(R(fx + 2, fy + fh, fw - 2, 2, 'cut-shadow'));
+  cut.append(R(fx, fy + Math.round(fh * 0.16), fw, Math.round(fh * 0.62), 'cut-coat'));
+  for (const k of [0.08, 0.5, 0.92]) cut.append(R(Math.round(fx + fw * k - post / 2), fy, post, fh, 'cut-coat'));
+  cut.style.setProperty('--coat', coat ? `var(--${coat})` : 'var(--fence-base)');
 
   // Walking to the Sky
   let polePath = '';
@@ -218,7 +247,7 @@ function buildWorld() {
   for (const tier of TIER_ORDER) {
     const m = along(HEIGHT[tier]);
     const [x, y] = [Math.round(m.x) + s + 2, Math.round(m.y)];
-    const name = TIERS[tier].name.toUpperCase();
+    const name = TIERS[tier].name.toUpperCase() + (narrow ? '' : ` ${TIERS[tier].points}`);
     const w = name.length * fs + 4;
     signs.append(R(x, y - 1, 4, 2, 'tick'), svgEl('rect', { x: x + 4, y: y - fs / 2 - 2, width: w, height: fs + 4, class: `plate ${tier}` }));
     signs.append(svgEl('text', { x: x + 6, y: y + fs / 2, 'font-size': fs }, name));
@@ -236,7 +265,7 @@ function buildWorld() {
   me.id = 'me';
   me.append(svgEl('text', { y: -10 * s - 3, 'text-anchor': 'middle', 'font-size': fs }, 'YOU'));
 
-  world.replaceChildren(sky, stars, sun, clouds, hills, tower, town, lawnG, trees, poleG, signs, statues, me);
+  world.replaceChildren(sky, stars, sun, clouds, hills, tower, town, lawnG, cut, trees, poleG, signs, statues, me);
 }
 
 function along(t) {
@@ -250,12 +279,12 @@ function placeMe(t, striding) {
   const [x, y] = [Math.round(p.x), Math.round(p.y)]; // snap to the pixel grid
   $('me').setAttribute('transform', `translate(${x} ${y})`);
   $('me').classList.toggle('striding', striding);
-  const cam = Math.min(Math.max(y - Math.round(G.H * CAMERA_AT), 0), G.TH - G.H);
+  const cam = Math.min(Math.max(y - Math.round(G.H * cameraAt(t)), 0), G.TH - G.H);
   $('world').style.transform = `translate3d(0, ${-cam * G.u}px, 0)`;
   $('feet').textContent = Math.round(t * 100); // the sculpture is 100 ft tall
 }
 
-function climbTo(target, done, dur = 300 + 700 * Math.abs(target - meT)) {
+function climbTo(target, done, dur = climbMs(Math.abs(target - meT))) {
   const run = ++climbRun;
   const from = meT;
   if (reduceMotion || from === target) {
@@ -264,12 +293,19 @@ function climbTo(target, done, dur = 300 + 700 * Math.abs(target - meT)) {
     done?.();
     return;
   }
+  const up = target > from;
   const start = performance.now();
+  let lastStep = 0;
   const step = (now) => {
     if (run !== climbRun) return;
     const k = fast ? 1 : Math.min(1, (now - start) / dur);
-    meT = from + (target - from) * (1 - (1 - k) ** 3); // launches fast, settles at the tier
-    placeMe(meT, k < 1 && Math.floor((now - start) / 110) % 2 === 0);
+    meT = from + (target - from) * (1 - Math.cos(Math.PI * k)) / 2; // eases off the ground and into the tier
+    const n = Math.floor((now - start) / 170);
+    placeMe(meT, k < 1 && n % 2 === 0);
+    if (up && k < 1 && n !== lastStep) {
+      lastStep = n;
+      sfx.step(meT); // footsteps that rise in pitch as you climb
+    }
     if (k < 1) requestAnimationFrame(step);
     else done?.();
   };
@@ -291,6 +327,8 @@ function setLabel(id, text) {
 }
 
 function setFence(tier) {
+  coat = tier;
+  $('cut-fence')?.style.setProperty('--coat', tier ? `var(--${tier})` : 'var(--fence-base)');
   $('old-coat').style.fill = tier ? `var(--${tier})` : 'var(--fence-base)';
   setLabel('old-label', tier ? TIERS[tier].name : 'Paint me');
   BRUSH_ROWS.forEach((_, i) => $(`wet-${i}`).setAttribute('width', 0));
@@ -330,9 +368,10 @@ function paintCoat(tier, prevTier, done) {
   $('brushes').style.setProperty('--paint', tier ? color : 'var(--fence-base)'); // a miss is a dry brush
   $('brushes').setAttribute('visibility', 'visible');
   $('takeover').classList.add('up');
-  const [enter, dur, lag] = reduceMotion ? [0, 500, 0] : [150, 600, 100];
+  const { enter, stroke: dur, lag } = PAINT;
   const brushes = [...$('brushes').children];
   const lastSplat = BRUSH_ROWS.map(() => -99);
+  const started = BRUSH_ROWS.map(() => false);
   const start = performance.now();
   const step = (now) => {
     if (run !== paintRun) return; // a newer coat took over
@@ -341,6 +380,10 @@ function paintCoat(tier, prevTier, done) {
     BRUSH_ROWS.forEach((y, i) => {
       const k = Math.min(1, Math.max(0, (t - i * lag) / dur));
       if (k < 1) finished = false;
+      if (k > 0 && k < 1 && !started[i]) {
+        started[i] = true;
+        sfx.stroke(dur * (1 - k), !tier);
+      }
       const x = Math.round((-8 + ((1 - Math.cos(Math.PI * k)) / 2) * 184) / 2) * 2; // 2-pixel steps
       const bob = k > 0 && k < 1 ? Math.floor(x / 4) & 1 : 0;
       brushes[i].setAttribute('transform', `translate(${x} ${y + bob})`);
@@ -360,9 +403,96 @@ function paintCoat(tier, prevTier, done) {
       $('fence').classList.add('gem');
       for (let i = 0; i < 8; i++) splat(10 + i * 19, 20, 'var(--gold)', 2);
     }
+    if (tier) sfx.painted(tier);
+    if (tier) { // the little Fence on the Cut takes the new coat too
+      coat = tier;
+      $('cut-fence').style.setProperty('--coat', `var(--${tier})`);
+    }
     done();
   };
   requestAnimationFrame(step);
+}
+
+// --- Sound: tiny synthesized chiptune effects, no audio files ---
+
+const SOUND_KEY = 'ptf-sound';
+let soundOn = true;
+try { soundOn = localStorage.getItem(SOUND_KEY) !== 'off'; } catch { /* private mode: default on */ }
+let actx = null;
+let noiseBuf = null;
+
+function audio() {
+  if (!soundOn) return null;
+  try {
+    actx ??= new AudioContext();
+    if (actx.state === 'suspended') actx.resume();
+    return actx;
+  } catch {
+    return null; // no Web Audio: play silently
+  }
+}
+function beep(freq, dur, { type = 'square', vol = 0.05, at = 0, to } = {}) {
+  const a = audio();
+  if (!a) return;
+  const t = a.currentTime + at;
+  const o = a.createOscillator();
+  const g = a.createGain();
+  o.type = type;
+  o.frequency.setValueAtTime(freq, t);
+  if (to) o.frequency.exponentialRampToValueAtTime(to, t + dur);
+  g.gain.setValueAtTime(vol, t);
+  g.gain.exponentialRampToValueAtTime(0.0001, t + dur);
+  o.connect(g).connect(a.destination);
+  o.start(t);
+  o.stop(t + dur + 0.02);
+}
+function hiss(dur, { vol = 0.05, freq = 2000, at = 0 } = {}) {
+  const a = audio();
+  if (!a) return;
+  if (!noiseBuf) {
+    noiseBuf = a.createBuffer(1, a.sampleRate, a.sampleRate);
+    const d = noiseBuf.getChannelData(0);
+    for (let i = 0; i < d.length; i++) d[i] = Math.random() * 2 - 1;
+  }
+  const t = a.currentTime + at;
+  const src = a.createBufferSource();
+  src.buffer = noiseBuf;
+  src.loop = true;
+  const f = a.createBiquadFilter();
+  f.type = 'bandpass';
+  f.frequency.setValueAtTime(freq, t);
+  f.frequency.linearRampToValueAtTime(freq * 1.5, t + dur); // the swish brightens across the stroke
+  f.Q.value = 0.9;
+  const g = a.createGain();
+  g.gain.setValueAtTime(0.0001, t);
+  g.gain.linearRampToValueAtTime(vol, t + dur * 0.15);
+  g.gain.linearRampToValueAtTime(vol * 0.7, t + dur * 0.8);
+  g.gain.linearRampToValueAtTime(0.0001, t + dur);
+  src.connect(f).connect(g).connect(a.destination);
+  src.start(t);
+  src.stop(t + dur + 0.05);
+}
+const NOTE = (semis) => 523.25 * 2 ** (semis / 12); // C5 and up
+const sfx = {
+  tick: () => beep(880, 0.06, { vol: 0.03 }),
+  nope: () => beep(150, 0.2, { type: 'sawtooth', vol: 0.04, to: 95 }),
+  go: () => beep(392, 0.12, { vol: 0.04, to: 784 }),
+  miss: () => beep(330, 0.6, { type: 'triangle', vol: 0.07, to: 110 }),
+  step: (t) => beep(180 + 620 * t, 0.07, { type: 'triangle', vol: 0.06 }),
+  land(tier) { // the rarer the tier, the longer the arpeggio
+    const rank = TIER_ORDER.indexOf(tier);
+    [0, 4, 7, 12, 16, 19, 24].slice(0, rank + 2).forEach((n, i) => beep(NOTE(n), 0.16, { vol: 0.045, at: i * 0.09 }));
+    if (tier === 'scotty') [24, 28, 31, 36].forEach((n, i) => beep(NOTE(n), 0.3, { type: 'triangle', vol: 0.05, at: 0.7 + i * 0.12 }));
+  },
+  stroke: (ms, dry) => hiss(ms / 1000, { vol: dry ? 0.025 : 0.06, freq: 1500 + Math.random() * 700 }),
+  painted: () => { beep(NOTE(12), 0.12, { vol: 0.04 }); beep(NOTE(19), 0.25, { vol: 0.04, at: 0.1 }); },
+};
+
+function setSound(on, keep = true) {
+  soundOn = on;
+  $('sound').setAttribute('aria-pressed', String(on));
+  $('sound').textContent = on ? 'SFX on' : 'SFX off';
+  if (keep) try { localStorage.setItem(SOUND_KEY, on ? 'on' : 'off'); } catch { /* not kept */ }
 }
 
 // --- Rounds ---
@@ -386,7 +516,7 @@ function startRound() {
   show('play');
   renderPips();
   $('answer').focus();
-  climbTo(0, null, 350); // back down to the base
+  climbTo(0, null, 700); // back down to the base
   deadline = performance.now() + SECONDS * 1000;
   tick();
   timer = setInterval(tick, 100);
@@ -394,7 +524,9 @@ function startRound() {
 
 function tick() {
   const left = Math.max(0, (deadline - performance.now()) / 1000);
-  $('clock').textContent = Math.ceil(left);
+  const secs = Math.ceil(left);
+  if (secs <= 5 && secs > 0 && String(secs) !== $('clock').textContent) sfx.tick(); // the last five seconds count down
+  $('clock').textContent = secs;
   $('bar').style.width = `${Math.ceil((left / SECONDS) * 25) * 4}%`; // drains one segment at a time
   if (left === 0) submit(); // time's up: whatever is typed counts, if it is on the list
 }
@@ -402,6 +534,7 @@ function tick() {
 // Only answers on the list can be painted; anything else is bounced back while the clock keeps running.
 function tryAnswer() {
   if (!judge(prompts[results.length], $('answer').value).tier) {
+    sfx.nope();
     $('nope').textContent = "Not on the list. Try another answer.";
     $('answer').classList.remove('shake');
     void $('answer').offsetWidth; // restart the shake
@@ -434,11 +567,15 @@ function submit() {
   $('next').textContent = results.length === ROUNDS ? 'See your climb' : 'Next prompt';
   $('score').textContent = total();
   show('reveal');
+  fitReveal();
   renderPips();
 
   animating = true;
   fast = false;
+  if (r.tier) sfx.go();
+  else sfx.miss();
   climbTo(r.tier ? HEIGHT[r.tier] : 0, () => {
+    if (r.tier) sfx.land(r.tier);
     floatPoints(r);
     paintCoat(r.tier, prevTier, () => {
       animating = false;
@@ -475,11 +612,6 @@ document.querySelectorAll('.alt-mode').forEach((a) => {
   a.textContent = unlimited ? "Play today's climb" : 'Play unlimited ∞';
 });
 if (unlimited) $('summary').querySelector('.alt-mode').replaceWith(Object.assign(el('a', '', 'Another round ∞'), { href: './?unlimited' }));
-$('legend').replaceChildren(...TIER_ORDER.map((t) => {
-  const li = el('li');
-  li.append(el('span', `badge ${t}`, TIERS[t].name), ` ${TIERS[t].points}`);
-  return li;
-}));
 
 $('answer').addEventListener('input', () => {
   $('paint').disabled = !$('answer').value.trim();
@@ -490,15 +622,16 @@ $('form').addEventListener('submit', (e) => {
   if ($('answer').value.trim()) tryAnswer();
 });
 $('begin').addEventListener('click', startRound);
+$('sound').addEventListener('click', () => setSound(!soundOn));
 $('next').addEventListener('click', () => (results.length === ROUNDS ? summary() : startRound()));
-// Enter, or a tap on the Fence, skips the rest of the reveal.
+// Enter, or a tap anywhere on the reveal, skips the rest of it.
 addEventListener('keydown', (e) => {
   if (e.key === 'Enter' && !e.repeat && animating && document.activeElement !== $('next')) {
     e.preventDefault();
     fast = true;
   }
 });
-$('takeover').addEventListener('click', () => animating && (fast = true));
+$('reveal').addEventListener('click', (e) => animating && e.target !== $('next') && (fast = true));
 $('share').addEventListener('click', async () => {
   const text = shareText(label, results, location.origin + location.pathname);
   try {
@@ -516,6 +649,7 @@ addEventListener('resize', () => {
 });
 
 makeBrushes();
+setSound(soundOn, false);
 layout();
 setFence(results.findLast((x) => x.tier)?.tier);
 $('score').textContent = total();

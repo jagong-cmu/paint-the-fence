@@ -3,9 +3,9 @@
 A daily CMU & Pittsburgh trivia game. Seven prompts a day, 25 seconds each: name the **rarest** correct answer you can.
 
 - **The whole screen is the game world**: a zoomed-in pixel-art campus about three screens tall. The Cut's lawn, campus buildings and a Cathedral of Learning-style tower are at the bottom; above them the sky deepens to stars. The UI floats over it, with a top bar showing height, score and 7 progress squares.
-- **Walking to the Sky** shows each answer's rarity. You start at the base of the sculpture's steel pole with its top out of view. The moment an answer lands, the camera flies you up to that tier's sign on the pole: Freshman is a few steps up, Scotty's Pick is the very top, 100 ft. The next prompt brings you back down.
-- **The Fence** then takes over the bottom of the screen and three pixel paintbrushes paint it in the tier's color over the previous coat, with splatter and drips. A Scotty's Pick adds a gold burst and a shake. A miss is a dry brush.
-- **No waiting**: the tier, answer and points show the instant you submit; the climb and the paint play out behind them. Enter, or a tap on the Fence, skips to the end. With reduced motion on there's no flight, and the paint is one short pass without splatter.
+- **Walking to the Sky** stands centre stage and shows each answer's rarity. You start at the base of the sculpture's steel pole with its top out of view. When an answer lands, you climb, slowly, with footsteps that rise in pitch, while the camera follows you up to that tier's sign: Freshman is a few steps up, Scotty's Pick is the very top, 100 ft, about four seconds away. The next prompt brings you back down.
+- **The Fence** then grows up over the bottom of the screen and three pixel paintbrushes paint it, band by band, in the tier's color over the previous coat, with brush swishes, splatter and drips. A Scotty's Pick adds a gold burst, a shake and a fanfare. A miss is a dry brush. A small model of the Fence on the lawn keeps your latest coat.
+- **The typing stays out of the way**: the prompt and answer box are a small panel docked at the bottom. The tier, answer and points show the instant you submit; Enter, or a tap anywhere, skips the animation. Sound effects are synthesized in the browser (no audio files) and the SFX toggle remembers your choice. With reduced motion on there's no climb animation, and the paint is one short pass without splatter.
 
 Fan-made. Not affiliated with Carnegie Mellon University.
 

@@ -42,7 +42,6 @@
   --pixel: "Press Start 2P", ui-monospace, monospace;
   --body: "VT323", ui-monospace, monospace;
   /* Layout values; game.js overwrites these to match the pixel grid. */
-  --pole-col: 26vw;
   --fence-w: 720px;
   color-scheme: dark;
 }
@@ -56,6 +55,7 @@ body {
   overflow: hidden;
   display: grid;
   grid-template-rows: auto minmax(0, 1fr);
+  grid-template-columns: minmax(0, 1fr); /* the cropped phone Fence must not widen the page */
   font-family: var(--body);
   font-size: 1.35rem;
   line-height: 1.4;
@@ -127,7 +127,19 @@ body::after { /* CRT scanlines */
   padding: 14px 20px 8px;
 }
 .hud-panel { justify-self: start; padding: 8px 12px; background: var(--panel); font-family: var(--pixel); line-height: 1.6; }
-.hud-panel:last-child { justify-self: end; text-align: right; }
+.hud-right { justify-self: end; display: flex; flex-direction: column; align-items: flex-end; gap: 10px; text-align: right; }
+.hud-btn {
+  font-family: var(--pixel);
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  padding: 6px 8px;
+  border: 0;
+  background: var(--panel);
+  color: var(--muted);
+  cursor: pointer;
+}
+.hud-btn[aria-pressed="true"] { color: var(--gold); }
+.hud-btn:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
 .hud-label { display: block; font-size: 0.7rem; color: var(--muted); text-transform: uppercase; }
 .hud-value { font-size: 1.15rem; color: var(--gold); white-space: nowrap; }
 .hud-value small { font-size: 0.7rem; color: var(--muted); }
@@ -149,47 +161,52 @@ h1 { /* dark plate: red straight on the blue sky is ~1.4:1 */
 .pip { width: 16px; height: 16px; background: var(--c, var(--well)); box-shadow: 0 0 0 2px var(--edge); }
 .pip.current { background: var(--well); box-shadow: 0 0 0 2px var(--gold); }
 
-/* ---- Card ---- */
+/* ---- Dock: prompts and typing sit small at the bottom; the world is the show ---- */
 main {
   position: relative;
   z-index: 1;
   min-height: 0;
-  display: grid;
-  grid-template-columns: var(--pole-col) minmax(0, 1fr) minmax(0, 600px) minmax(0, 1fr);
-  padding: 10px 20px 12px 0;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding: 0 12px 26px;
 }
 main, .reveal { grid-row: 2; grid-column: 1; }
 body.revealing main { display: none; }
 .card {
-  grid-column: 3;
-  align-self: center;
-  max-height: 100%;
+  width: min(540px, 100%);
+  max-height: 46vh;
   overflow: auto;
   scrollbar-width: thin;
   scrollbar-color: var(--hi) transparent;
-  background: var(--panel);
-  padding: 24px;
+  background: rgba(21, 21, 31, 0.9);
+  padding: 14px 18px;
+  font-size: 1.15rem;
 }
-h2 { margin-top: 0; font-family: var(--pixel); font-weight: 400; font-size: 1rem; line-height: 1.6; }
+h2 { margin: 0 0 6px; font-family: var(--pixel); font-weight: 400; font-size: 0.7rem; line-height: 1.6; color: var(--gold); text-transform: uppercase; }
 .muted { color: var(--muted); }
-.rules { padding-left: 1.1em; margin: 0 0 8px; }
-.rules li { margin-bottom: 6px; }
+.rules { padding-left: 1.1em; margin: 0; }
+.rules li { margin-bottom: 2px; }
 .rules li::marker { content: "▸ "; color: var(--gold); }
-.legend { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 10px 16px; margin: 16px 0 22px; }
+#begin { margin-top: 12px; }
+#cut-fence .cut-coat { fill: var(--coat); }
+#cut-fence .cut-shadow { fill: #000; opacity: 0.2; }
 
-.eyebrow { font-family: var(--pixel); font-size: 0.7rem; color: var(--gold); margin: 0 0 12px; letter-spacing: 0.1em; text-transform: uppercase; }
-.prompt { font-size: clamp(0.95rem, 2.6vw, 1.3rem); line-height: 1.6; }
-.timer { height: 12px; background: var(--well); margin: 8px 0 22px; }
+.eyebrow { font-family: var(--pixel); font-size: 0.7rem; color: var(--gold); margin: 0 0 6px; letter-spacing: 0.1em; text-transform: uppercase; }
+.play-top { display: flex; justify-content: space-between; align-items: baseline; margin: 0 0 4px; }
+.play-top .eyebrow { margin: 0; }
+.prompt { font-size: 1.35rem; line-height: 1.2; margin: 0 0 8px; }
+.timer { height: 6px; background: var(--well); margin: 0 0 10px; }
 #bar { height: 100%; background: repeating-linear-gradient(90deg, var(--red-hi) 0 10px, transparent 10px 12px); }
-.clock { color: var(--muted); margin-bottom: 0; }
+.clock { color: var(--muted); font-size: 1.1rem; }
 
-form { display: flex; gap: 14px; }
+form { display: flex; gap: 10px; }
 input {
   flex: 1;
   min-width: 0;
   font-family: var(--body);
-  font-size: 1.7rem;
-  padding: 6px 12px;
+  font-size: 1.35rem;
+  padding: 4px 10px;
   border: 0;
   background: var(--well);
   color: var(--ink);
@@ -201,7 +218,7 @@ input:focus { outline: none; box-shadow: 0 -2px var(--gold), 0 2px var(--gold), 
   font-family: var(--pixel);
   font-size: 0.7rem;
   text-transform: uppercase;
-  padding: 14px 18px;
+  padding: 11px 14px;
   border: 0;
   background: var(--red);
   color: #fff;
@@ -213,7 +230,7 @@ input:focus { outline: none; box-shadow: 0 -2px var(--gold), 0 2px var(--gold), 
 .btn:disabled { opacity: 0.45; cursor: not-allowed; transform: none; }
 .btn:focus-visible, a:focus-visible { outline: 3px solid var(--gold); outline-offset: 5px; }
 a { color: var(--gold); }
-.links { margin: 18px 0 0; }
+.links { margin: 10px 0 0; }
 
 .badge {
   display: inline-block;
@@ -235,32 +252,43 @@ a { color: var(--gold); }
 .scotty { --c: var(--scotty); }
 .miss { --c: var(--miss); }
 
-.nope { min-height: 1.4em; margin: 10px 0 0; color: var(--tryhard); }
+.nope { min-height: 1.2em; margin: 6px 0 0; color: var(--tryhard); }
 #answer.shake { animation: shake 0.3s steps(3); }
 
-/* ---- Reveal: result panel over the world, then the Fence takes over the bottom of the screen ---- */
+/* ---- Reveal: a small result panel at once, then the Fence grows up and takes over the bottom ---- */
 .reveal {
   position: relative;
   z-index: 2;
   min-height: 0;
-  display: grid;
-  grid-template-columns: var(--pole-col) minmax(0, 1fr) minmax(0, 600px) minmax(0, 1fr);
-  grid-template-rows: minmax(0, 1fr) auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: flex-start;
 }
-.result { grid-column: 3; align-self: end; margin: 0 20px 14px 0; padding: 18px 22px; }
-.result p { margin: 0 0 6px; }
-.result-line { display: flex; align-items: center; gap: 14px; }
-.reveal-prompt { color: var(--muted); }
+.result { /* off to the left: the climber has the centre, its tier signs hang to the right */
+  width: min(440px, 36vw);
+  max-height: none;
+  margin: 0 0 12px 24px;
+  padding: 12px 16px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  column-gap: 14px;
+  align-items: center;
+}
+.result > * { grid-column: 1; }
+.result p { margin: 0 0 4px; }
+.result-line { display: flex; align-items: center; gap: 12px; }
+.reveal-prompt { color: var(--muted); font-size: 1rem; }
 #reveal-tier { animation: pop 0.3s steps(3); }
 @keyframes pop { from { transform: scale(0.4); } }
-.reveal-answer { font-size: 2.2rem; line-height: 1.05; overflow-wrap: anywhere; }
+.reveal-answer { font-size: 1.7rem; line-height: 1.05; overflow-wrap: anywhere; }
 .reveal-answer:empty, .reveal-points:empty, #reveal-blurb:empty { display: none; }
 .reveal-points { font-family: var(--pixel); font-size: 1.1rem; color: var(--gold); }
-#next { margin-top: 10px; }
+.result #next { grid-column: 2; grid-row: 1 / span 5; }
 
-.final { font-family: var(--pixel); font-size: 2rem; color: var(--gold); margin: 0 0 14px; }
+.final { font-family: var(--pixel); font-size: 1.6rem; color: var(--gold); margin: 0 0 8px; }
 .final small { font-size: 0.8rem; color: var(--muted); }
-.recap { list-style: none; padding: 0; margin: 20px 0; }
+.recap { list-style: none; padding: 0; margin: 12px 0; }
 .recap li { border-top: 2px dashed var(--hi); padding: 10px 0; }
 .recap p { margin: 4px 0; overflow-wrap: anywhere; }
 .recap-q { color: var(--gold); }
@@ -268,17 +296,16 @@ a { color: var(--gold); }
 
 /* ---- The Fence takeover ---- */
 .takeover {
-  grid-column: 1 / -1;
+  align-self: stretch;
   display: flex;
   justify-content: center; /* on phones the Fence is wider than the screen: both ends crop evenly */
   overflow: hidden;
-  padding: 18px 0 30px;
+  max-height: 0;
+  padding: 0;
   background: rgba(5, 5, 8, 0.62);
   box-shadow: 0 -4px var(--edge), inset 0 4px var(--hi);
-  transform: translateY(110%);
-  cursor: pointer;
 }
-.takeover.up { transform: none; transition: transform 0.15s steps(4); }
+.takeover.up { max-height: 80vh; padding: 18px 0 30px; transition: max-height 0.45s steps(9), padding 0.45s steps(9); }
 .fence-art { flex: none; width: var(--fence-w); height: auto; overflow: visible; }
 .fence-shadow { fill: #000; opacity: 0.25; }
 .fence-label text { font-family: var(--pixel); font-size: 9px; fill: #fff; }
@@ -320,23 +347,25 @@ footer {
 @media (max-width: 699px) {
   .hud { gap: 8px; padding: 10px 10px 6px; align-items: center; }
   .hud-title { grid-row: 1; grid-column: 1 / -1; }
-  .hud-panel { grid-row: 2; padding: 6px 8px; }
-  .hud-panel:last-child { grid-column: 3; }
+  .hud > .hud-panel, .hud-right { grid-row: 2; }
+  .hud-right { grid-column: 3; gap: 6px; } /* SFX tucks under Score, clear of the centred climber */
+  .hud-panel { padding: 6px 8px; }
   .hud-value { font-size: 0.8rem; }
   .hud-value small { display: none; }
   #subtitle { font-size: 1rem; }
-  main { grid-template-columns: var(--pole-col) minmax(0, 1fr); padding: 8px 10px 10px 0; }
-  .card { grid-column: 2; padding: 18px; }
-  .reveal { grid-template-columns: minmax(0, 1fr); }
-  .result { grid-column: 1; margin: 0 10px 10px; padding: 14px 16px; }
-  .reveal-answer { font-size: 1.8rem; }
+  main { padding: 0 10px 24px; }
+  .card { padding: 12px 14px; }
+  .reveal { align-items: center; }
+  .result { width: calc(100% - 20px); margin: 0 0 10px; padding: 10px 12px; grid-template-columns: minmax(0, 1fr); }
+  .result #next { grid-column: 1; grid-row: auto; justify-self: start; margin-top: 6px; }
+  .reveal-answer { font-size: 1.5rem; }
   footer { left: 0; right: 0; text-align: center; }
 }
-@media (max-height: 600px) { /* short screens: keep the verdict, drop the extras */
+@media (max-height: 700px) { /* short screens: keep the verdict, drop the extras */
   .reveal-prompt, #reveal-blurb { display: none; }
   .result { padding: 10px 16px; margin-bottom: 8px; }
   .reveal-answer { font-size: 1.6rem; }
-  .takeover { padding: 10px 0 14px; }
+  .takeover.up { padding: 10px 0 14px; }
 }
 @media (prefers-reduced-motion: reduce) {
   .cloud, .float, .splat, .fence-art.gem, #reveal-tier, #answer.shake { animation: none; }

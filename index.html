@@ -26,9 +26,12 @@
       <p id="subtitle"></p>
       <ol id="pips" class="pips" aria-hidden="true"></ol>
     </div>
-    <div class="hud-panel px-sm">
-      <span class="hud-label">Score</span>
-      <span class="hud-value"><span id="score">0</span><small>/700</small></span>
+    <div class="hud-right">
+      <div class="hud-panel px-sm">
+        <span class="hud-label">Score</span>
+        <span class="hud-value"><span id="score">0</span><small>/700</small></span>
+      </div>
+      <button id="sound" class="hud-btn px-sm" type="button" aria-pressed="true" aria-label="Sound effects">SFX on</button>
     </div>
   </header>
 
@@ -37,27 +40,24 @@
       <div id="start" class="screen">
         <h2>How to play</h2>
         <ul class="rules">
-          <li>7 CMU &amp; Pittsburgh prompts a day, 25 seconds each.</li>
-          <li>Name one answer that's on the list. The rarer it is, the higher you climb Walking to the Sky.</li>
-          <li>Each answer paints the Fence in its tier's color. The "clever" pick is a trap.</li>
-          <li>Every prompt hides one Scotty's Pick, worth 100. 700 tops the pole.</li>
+          <li>7 CMU &amp; Pittsburgh prompts, 25 seconds each.</li>
+          <li>The rarer your answer, the higher you climb Walking to the Sky.</li>
+          <li>Each answer paints the Fence its tier's color. Rarer tiers are worth more, up to 100.</li>
         </ul>
-        <ol class="legend" id="legend"></ol>
         <button id="begin" class="btn">Start climbing</button>
         <p class="links"><a class="alt-mode" href="./?unlimited"></a></p>
       </div>
 
       <div id="play" class="screen" hidden>
-        <p class="eyebrow" id="round"></p>
-        <h2 id="prompt" class="prompt"></h2>
-        <div class="timer px-sm" aria-hidden="true"><div id="bar"></div></div>
+        <p class="play-top"><span class="eyebrow" id="round"></span> <span class="clock"><span id="clock">25</span>s</span></p>
+        <p id="prompt" class="prompt"></p>
+        <div class="timer" aria-hidden="true"><div id="bar"></div></div>
         <form id="form">
           <label for="answer" class="sr-only">Your answer</label>
           <input id="answer" class="px-sm" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="80" placeholder="type one answer…">
           <button id="paint" class="btn" disabled>Paint</button>
         </form>
         <p id="nope" class="nope" role="status"></p>
-        <p class="clock"><span id="clock">25</span>s left</p>
       </div>
 
       <div id="summary" class="screen" hidden>
