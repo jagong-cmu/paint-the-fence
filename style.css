@@ -128,7 +128,10 @@ body::after { /* CRT scanlines */
 .walker .px-body { fill: currentColor; }
 .walker .px-head { fill: var(--head, currentColor); }
 .walker .frame-b { display: none; }
-#me { color: var(--red); --head: var(--ink); }
+#me .st-o { fill: #14141c; } #me .st-H { fill: #3a2a1e; } #me .st-s { fill: #e9c9a8; } #me .st-E { fill: #14141c; }
+#me .st-r { fill: var(--red); } #me .st-R { fill: #8f0d23; } #me .st-w { fill: #f3ecdf; }
+#me .st-b { fill: var(--gold); } #me .st-B { fill: #c98a0a; } #me .st-p { fill: #14141c; }
+#me .st-j { fill: #3b5b9a; } #me .st-J { fill: #2c4475; } #me .st-k { fill: #f3ecdf; }
 #me .frame-a { display: none; }
 #me .frame-b { display: inline; }
 #me.striding .frame-a { display: inline; }

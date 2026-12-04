@@ -99,8 +99,52 @@ const SPRITES = {
   puff: ['..####..', '.######.', '########'],
   tree: ['..###..', '.#####.', '#######', '#######', '.#####.', '...t...', '...t...', '...t...'],
 };
+// You: a student in profile, facing up the pole. H hair, s skin, E eye, r/R hoodie (CMU red, and its shade),
+// w drawstring, b/B backpack (gold, and its shade), p strap, j/J jeans, k sneakers. Drawn at one art pixel per
+// pixel, with a dark outline added around the shape (see student()) so it reads on sky and lawn alike.
+const STUDENT_HEAD = [
+  '...HHHH....',
+  '..HHHHHHH..',
+  '..HHHHHHHH.',
+  '..HHHsssss.',
+  '..HHssssEs.',
+  '...Hssssss.',
+  '....ssss...',
+];
+const STUDENT = {
+  stand: [...STUDENT_HEAD,
+    '...rrrrr...',
+    '.bbrrrrr...',
+    'bbbprRrrr..',
+    'bBbprRrwr..',
+    'bBbprRrrr..',
+    'bBbprRrrr..',
+    '.bbrrsrrr..',
+    '...jjjjj...',
+    '...jjjjj...',
+    '...jjJjj...',
+    '...jj.jj...',
+    '...jj.jj...',
+    '...kkk.kkk.',
+  ],
+  stride: [...STUDENT_HEAD,
+    '...rrrrr...',
+    '.bbrrrrr...',
+    'bbbprrrrr..',
+    'bBbprrrwRR.',
+    'bBbprrrrrRs',
+    'bBbprrrrr..',
+    '.bbrrrrrr..',
+    '...jjjjj...',
+    '...jj.jjj..',
+    '..jj...jj..',
+    '..jj....jj.',
+    '.jj.....jj.',
+    'kkk.....kkk',
+  ],
+};
 const STATUE_COLORS = ['#ffd24a', '#6fc3ff', '#ffffff', '#6fe08f', '#ffa45c', '#c9a3ff'];
-const PIXEL_CLASS = { '#': 'px-body', h: 'px-head', t: 'px-trunk' };
+const PIXEL_CLASS = { '#': 'px-body', h: 'px-head', t: 'px-trunk', o: 'st-o', H: 'st-H', s: 'st-s', E: 'st-E', r: 'st-r', R: 'st-R', w: 'st-w', b: 'st-b', B: 'st-B', p: 'st-p', j: 'st-j', J: 'st-J', k: 'st-k' };
 
 function sprite(rows, x0, y0, cls, s = 1) {
   const g = svgEl('g', cls ? { class: cls } : {});
@@ -116,6 +160,23 @@ function walker(cls) {
   const { s } = G;
   const g = svgEl('g', { class: `walker ${cls}` });
   g.append(sprite(SPRITES.stride, -2 * s, -10 * s, 'frame-a', s), sprite(SPRITES.stand, -2 * s, -10 * s, 'frame-b', s));
+  return g;
+}
+
+// Pads a sprite by one pixel and outlines it: every empty pixel next to (not diagonal to) a filled one.
+function outlined(rows) {
+  const w = rows[0].length + 2;
+  const grid = ['.'.repeat(w), ...rows.map((r) => `.${r}.`), '.'.repeat(w)];
+  const at = (x, y) => grid[y]?.[x] ?? '.';
+  return grid.map((row, y) => [...row].map((ch, x) => (ch !== '.' ? ch
+    : [at(x - 1, y), at(x + 1, y), at(x, y - 1), at(x, y + 1)].some((n) => n !== '.') ? 'o' : '.')).join(''));
+}
+const STUDENT_W = STUDENT.stand[0].length + 2;
+const STUDENT_H = STUDENT.stand.length + 2;
+function student() {
+  const g = svgEl('g', { class: 'student' });
+  const x0 = -Math.floor(STUDENT_W / 2);
+  g.append(sprite(outlined(STUDENT.stride), x0, -STUDENT_H, 'frame-a'), sprite(outlined(STUDENT.stand), x0, -STUDENT_H, 'frame-b'));
   return g;
 }
 
@@ -322,9 +383,9 @@ function buildWorld() {
     statues.append(w);
   }
 
-  const me = walker('');
+  const me = student();
   me.id = 'me';
-  me.append(svgEl('text', { y: -10 * s - 3, 'text-anchor': 'middle', 'font-size': fs }, 'YOU'));
+  me.append(svgEl('text', { y: -STUDENT_H - 3, 'text-anchor': 'middle', 'font-size': fs }, 'YOU'));
 
   world.replaceChildren(sky, stars, sun, clouds, hills, tower, town, lawnG, cut, trees, poleG, signs, statues, me);
 }
@@ -407,7 +468,7 @@ function jumpDown() {
     const y = p0.y + (base.y - p0.y) * k * k - 4 * hop * k * (1 - k); // up off the pole, then falling faster and faster
     meT = Math.min(1, Math.max(0, (base.y - y) / (base.y - top.y)));
     if (k < 1) {
-      placeAt(x, y, meT, true, spins ? ` rotate(${Math.round(360 * k)} 0 ${-5 * s})` : '');
+      placeAt(x, y, meT, true, spins ? ` rotate(${Math.round(360 * k)} 0 ${-Math.round(STUDENT_H / 2)})` : '');
       requestAnimationFrame(step);
       return;
     }
