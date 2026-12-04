@@ -97,6 +97,9 @@ const SPRITES = {
   stand: ['.hh..', '.hh..', '..#..', '.###.', '.###.', '..#..', '..#..', '..#..', '.##..', '.#.#.'],
   cloud: ['....####......', '..#########.#.', '.############.', '##############'],
   puff: ['..####..', '.######.', '########'],
+  // The figures on the lawn, heads tipped back to look up the pole (facing right); a child is shorter.
+  gaze: ['..hh.', '.hh..', '..#..', '.###.', '#.#.#', '..#..', '..#..', '.#.#.', '.#.#.', '.#.#.'],
+  child: ['.hh', 'hh.', '.#.', '###', '.#.', '#.#', '#.#'],
   tree: ['..###..', '.#####.', '#######', '#######', '.#####.', '...t...', '...t...', '...t...'],
 };
 // You: a student in profile, facing up the pole. H hair, s skin, E eye, r/R hoodie (CMU red, and its shade),
@@ -374,12 +377,22 @@ function buildWorld() {
     signs.append(svgEl('text', { x: x + 6, y: y + fs / 2, 'font-size': fs }, name));
   }
 
+  // As at CMU: seven figures walk up the pole and three stand on the ground below, watching them go.
   const statues = svgEl('g');
-  for (const t of [0.08, 0.23, 0.38, 0.54, 0.71, 0.88]) {
+  for (const t of [0.07, 0.2, 0.33, 0.46, 0.6, 0.74, 0.88]) {
     const p = along(t);
     const w = walker('statue');
     w.style.color = STATUE_COLORS[statues.childElementCount % STATUE_COLORS.length]; // the real figures are painted, life-size people
     w.setAttribute('transform', `translate(${Math.round(p.x)} ${Math.round(p.y)})`);
+    statues.append(w);
+  }
+  const foot = along(0);
+  for (const [dx, dy, kind, flip] of [[-9, 1, 'gaze', false], [8, 2, 'gaze', true], [13, 0, 'child', true]]) {
+    const rows = SPRITES[kind];
+    const w = svgEl('g', { class: 'walker statue watcher' });
+    w.append(sprite(rows, -Math.floor(rows[0].length / 2) * s, -rows.length * s, '', s));
+    w.style.color = STATUE_COLORS[statues.childElementCount % STATUE_COLORS.length];
+    w.setAttribute('transform', `translate(${Math.round(foot.x + dx * s)} ${Math.round(foot.y + dy)})${flip ? ' scale(-1 1)' : ''}`); // each faces the pole
     statues.append(w);
   }
 
