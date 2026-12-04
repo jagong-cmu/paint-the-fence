@@ -38501,7 +38501,7 @@
       "q": "Name an academic department, school, or institute at CMU",
       "status": "shipped",
       "existingPrompt": null,
-      "inclusionRule": "A current degree-granting academic department, school or institute inside one of CMU's seven colleges (Engineering, Fine Arts, Dietrich, Heinz, Mellon College of Science, SCS, Tepper), per official college pages or Wikipedia's CMU organization list; the colleges themselves, research centers and non-degree institutes (SEI, CyLab, IDeATe) do not count; former names score as aliases.",
+      "inclusionRule": "A current degree-granting academic department, school or institute at CMU, including the seven colleges themselves (Engineering, Fine Arts, Dietrich, Heinz, Mellon College of Science, SCS, Tepper), per official college pages or Wikipedia's CMU organization list; research centers and non-degree institutes (SEI, CyLab, IDeATe) do not count; former names score as aliases.",
       "edgeCases": [
         "Software Engineering Institute (SEI): rejected; it is a federally funded R&D center, not an academic department.",
         "Entertainment Technology Center: rejected; joint CFA/SCS center, not a unit of either college.",
@@ -39945,6 +39945,242 @@
           "humanTier": null,
           "humanStatus": null,
           "humanNotes": ""
+        },
+        {
+          "canonical": "School of Computer Science",
+          "aliases": [
+            "SCS",
+            "Computer Science School",
+            "CS School",
+            "School of CS",
+            "CMU SCS"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "The college students name first; \"SCS\" is everyday campus vocabulary.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/academics/",
+              "type": "official",
+              "date": "2026-12-04",
+              "note": "CMU's seven colleges listed by their official names (read)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": null
+        },
+        {
+          "canonical": "Tepper School of Business",
+          "aliases": [
+            "Tepper",
+            "Tepper School",
+            "Business School",
+            "Tepper Business School",
+            "Tepper School of Business at CMU"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "The business school; the name is on the Tepper Quad, the newest big building on campus.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/academics/",
+              "type": "official",
+              "date": "2026-12-04",
+              "note": "CMU's seven colleges listed by their official names (read)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": null
+        },
+        {
+          "canonical": "Dietrich College of Humanities and Social Sciences",
+          "aliases": [
+            "Dietrich",
+            "Dietrich College",
+            "Dietrich School",
+            "Humanities and Social Sciences",
+            "Humanities & Social Sciences",
+            "H&SS",
+            "HSS"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Every first-year knows the college names; Dietrich is the largest by majors.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/academics/",
+              "type": "official",
+              "date": "2026-12-04",
+              "note": "CMU's seven colleges listed by their official names (read)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": null
+        },
+        {
+          "canonical": "College of Engineering",
+          "aliases": [
+            "CIT",
+            "Carnegie Institute of Technology",
+            "Engineering",
+            "CMU Engineering",
+            "Engineering School",
+            "School of Engineering"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "The engineering college, still widely called CIT.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/academics/",
+              "type": "official",
+              "date": "2026-12-04",
+              "note": "CMU's seven colleges listed by their official names (read)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": null
+        },
+        {
+          "canonical": "Mellon College of Science",
+          "aliases": [
+            "MCS",
+            "Mellon College",
+            "College of Science"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "tryhard",
+          "tierRationale": "A college name: obvious once you think \"colleges\", which is the clever-feeling move.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/academics/",
+              "type": "official",
+              "date": "2026-12-04",
+              "note": "CMU's seven colleges listed by their official names (read)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": null
+        },
+        {
+          "canonical": "College of Fine Arts",
+          "aliases": [
+            "CFA",
+            "Fine Arts",
+            "CMU Fine Arts"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "tryhard",
+          "tierRationale": "A college name; CFA is common shorthand.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/academics/",
+              "type": "official",
+              "date": "2026-12-04",
+              "note": "CMU's seven colleges listed by their official names (read)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": null
+        },
+        {
+          "canonical": "Heinz College of Information Systems and Public Policy",
+          "aliases": [
+            "Heinz",
+            "Heinz College",
+            "Heinz School",
+            "H. John Heinz III College"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "tryhard",
+          "tierRationale": "A college name; mostly graduate, so less said by undergraduates.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/academics/",
+              "type": "official",
+              "date": "2026-12-04",
+              "note": "CMU's seven colleges listed by their official names (read)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": null
         }
       ],
       "rejected": [
@@ -39976,7 +40212,8 @@
           "candidate": "Tepper School of Business, Heinz College (and other colleges)",
           "reason": "Colleges, not departments; Tepper has no internal departments."
         }
-      ]
+      ],
+      "reviewNote": "Colleges added 2026-12-04: the question says \"school\", and players type SCS, Dietrich and Tepper first; leaving them out made the most natural answers miss."
     },
     {
       "id": "academics-course-expansion",
