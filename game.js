@@ -337,8 +337,13 @@ function along(t) {
 // Moves the climber, and the camera with it: the whole world scrolls so the climber stays in view.
 function placeMe(t, striding) {
   const p = along(t);
-  const [x, y] = [Math.round(p.x), Math.round(p.y)]; // snap to the pixel grid
-  $('me').setAttribute('transform', `translate(${x} ${y})`);
+  placeAt(p.x, p.y, t, striding);
+}
+// The climber at any point (on the pole, or in the air), with the camera, the altimeter and the feet counter
+// following height t. pose adds a rotation or a squash about the feet.
+function placeAt(px, py, t, striding, pose = '') {
+  const [x, y] = [Math.round(px), Math.round(py)]; // snap to the pixel grid
+  $('me').setAttribute('transform', `translate(${x} ${y})${pose}`);
   $('me').classList.toggle('striding', striding);
   const cam = Math.min(Math.max(y - Math.round(G.H * cameraAt(t)), 0), G.TH - G.H);
   $('world').style.transform = `translate3d(0, ${-cam * G.u}px, 0)`;
@@ -372,6 +377,51 @@ function climbTo(target, done, dur = climbMs(Math.abs(target - meT))) {
     }
     if (k < 1) requestAnimationFrame(step);
     else done?.();
+  };
+  requestAnimationFrame(step);
+}
+
+// Between prompts the climber leaps off Walking to the Sky in an arc, tumbling on a big drop, and lands at the base.
+function jumpDown() {
+  const run = ++climbRun;
+  const from = meT;
+  if (reduceMotion || from === 0) {
+    meT = 0;
+    placeMe(0, false);
+    return;
+  }
+  const { s, W } = G;
+  const p0 = along(from);
+  const base = along(0);
+  const top = along(1);
+  const dur = 650 + 650 * from;
+  const hop = 8 * s + 10 * s * from; // the spring off the pole
+  const swing = W * (0.08 + 0.1 * from); // out over the lawn, away from the pole
+  const spins = from > 0.55 ? 1 : 0; // a flip on the big drops
+  const start = performance.now();
+  sfx.jump();
+  const step = (now) => {
+    if (run !== climbRun) return;
+    const k = Math.min(1, (now - start) / dur);
+    const x = p0.x + (base.x - p0.x) * k + swing * Math.sin(Math.PI * k);
+    const y = p0.y + (base.y - p0.y) * k * k - 4 * hop * k * (1 - k); // up off the pole, then falling faster and faster
+    meT = Math.min(1, Math.max(0, (base.y - y) / (base.y - top.y)));
+    if (k < 1) {
+      placeAt(x, y, meT, true, spins ? ` rotate(${Math.round(360 * k)} 0 ${-5 * s})` : '');
+      requestAnimationFrame(step);
+      return;
+    }
+    meT = 0;
+    sfx.thud();
+    const landed = performance.now();
+    const squash = (now2) => { // a quick squash on landing, then standing
+      if (run !== climbRun) return;
+      const q = Math.min(1, (now2 - landed) / 220);
+      const d = Math.sin(Math.PI * q) * 0.25;
+      placeAt(base.x, base.y, 0, false, q < 1 ? ` scale(${(1 + d).toFixed(3)} ${(1 - d).toFixed(3)})` : '');
+      if (q < 1) requestAnimationFrame(squash);
+    };
+    requestAnimationFrame(squash);
   };
   requestAnimationFrame(step);
 }
@@ -521,6 +571,8 @@ const sfx = {
   go: () => beep(392, 0.12, { vol: 0.04, to: 784 }),
   miss: () => beep(330, 0.6, { type: 'triangle', vol: 0.07, to: 110 }),
   step: (t) => beep(180 + 620 * t, 0.07, { type: 'triangle', vol: 0.06 }),
+  jump: () => { beep(260, 0.18, { type: 'triangle', vol: 0.05, to: 620 }); hiss(0.5, { vol: 0.025, freq: 900, at: 0.1 }); }, // a spring, then the wind
+  thud: () => beep(110, 0.16, { type: 'triangle', vol: 0.08, to: 50 }),
   land(tier) { // the rarer the tier, the longer the arpeggio
     const rank = TIER_ORDER.indexOf(tier);
     [0, 4, 7, 12, 16, 19, 24].slice(0, rank + 2).forEach((n, i) => beep(NOTE(n), 0.16, { vol: 0.045, at: i * 0.09 }));
@@ -562,7 +614,7 @@ function startRound() {
   show('play');
   renderPips();
   $('answer').focus();
-  climbTo(0, null, 700); // back down to the base
+  jumpDown(); // leap off the sculpture and land back at the base
   deadline = performance.now() + SECONDS * 1000;
   tick();
   timer = setInterval(tick, 100);

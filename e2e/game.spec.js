@@ -132,8 +132,8 @@ test('full daily game: result is instant, the climb goes as high as the tier, th
     await expect(page.locator('#next')).toHaveText(i === 6 ? 'See your climb' : 'Next prompt');
     await page.keyboard.press('Enter');
     if (i < 6) {
-      await page.clock.runFor(800);
-      expect(await meY(page), 'back down to the base for the next prompt').toBe(baseY);
+      await page.clock.runFor(1600);
+      expect(await meY(page), 'jumped off and landed at the base for the next prompt').toBe(baseY);
       expect(Math.abs((await camY(page)) - baseCam), 'camera back at the base').toBeLessThan(40); // a two-line prompt makes the dock a little taller
     }
   }
