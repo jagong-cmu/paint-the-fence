@@ -99,3 +99,17 @@ Answers now: 19 (freshman 1, tryhard 1, upper 3, grad 1, tenured 12, scotty 1). 
 
 Reddit and social counts are 0 for every new answer: Reddit fetches are refused and no posts surfaced in snippets. That is not evidence of absence.
 - Extra query: WebSearch "reddit cmu food truck campus best lunch truck Carnegie Mellon" (no Reddit URLs; only the round-1 RI food guide lead for the Thai truck, already cited; an unnamed "Greek food truck" in that guide was not added).
+
+## Round 4 (2026-12-04)
+
+Verified 12 -> 21 (now reaches 16).
+
+New source: CMU Piper, "Tartan Community Day" (https://www.cmu.edu/piper/news/archives/2021/november/tartan-community-day.html, official, 2021-11-02): "Food truck options include Main Squeeze Food Truck, Vagabond Tacos, Billu's Indian Grill, Revival Chili, Halal PGH, Cousins Maine Lobster, La Palapa, Jim and Benny's Chicken Shack, PGH Crepes, Mr. Bulgogi, and more!" Read directly.
+
+- **Revival Chili**: single-source -> verified (2021 Piper page plus the 2022 TCD page snippet). Tier tenured.
+- **Mr. Bulgogi**: extra evidence (it also served at TCD 2021).
+- New, all verified from the official 2021 page: Main Squeeze Food Truck (tenured), Vagabond Tacos (tenured), Billu's Indian Grill (tenured), Halal PGH (tenured), Cousins Maine Lobster (grad; well-known national chain), La Palapa (tenured), Jim and Benny's Chicken Shack (tenured), PGH Crepes (grad; well-known local truck).
+- The 2022 TCD list (search snippet) also names Ash and Kris, Tartan Pop Up and Truckin' Triangles; not added, because the page is 404 and that would be one snippet only (same ruling as the existing 2022-only trucks). Boon Seek, Cilantro and Ajo, Steve and Benny's and Hott Dawgz stay single-source.
+- Checked and found no truck names: Piper TCD 2022 recap (2022-11-01) and the provost campus-comms note (2022-10-07).
+
+Queries (WebSearch): `Carnegie Mellon "food truck" campus event lineup trucks "Tartan Community Day"`. Fetched: Piper 2021 and 2022 TCD pages, provost campus-comms 2022-10-07.

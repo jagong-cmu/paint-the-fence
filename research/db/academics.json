@@ -5,7 +5,7 @@
     {
       "id": "academics-ece-course",
       "q": "Name a CMU ECE course (18-xxx)",
-      "status": "proposed",
+      "status": "shipped",
       "existingPrompt": null,
       "inclusionRule": "An undergraduate 18-xxx course (number below 18-600) that is on the current official ECE course list or has run since 2020 under that number; the number or its official title (or a common short title) scores.",
       "edgeCases": [
@@ -1321,7 +1321,7 @@
     {
       "id": "academics-math-course",
       "q": "Name a CMU math course (21-xxx)",
-      "status": "proposed",
+      "status": "shipped",
       "existingPrompt": null,
       "inclusionRule": "An undergraduate 21-xxx Mathematical Sciences course that appears on an official CMU math page or in the ECE/SCS official requirements, current or run since 2020; number or title scores.",
       "edgeCases": [
@@ -2124,9 +2124,9 @@
             "269",
             "Vector Analysis"
           ],
-          "verification": "single-source",
+          "verification": "verified",
           "prevalence": {
-            "official": 0,
+            "official": 1,
             "studentPress": 2,
             "reddit": 0,
             "social": 0,
@@ -2136,7 +2136,7 @@
             "firstMonth": false
           },
           "suggestedTier": "grad",
-          "tierRationale": "Honors freshman track (with 21-242) per student blogs; title not confirmed on an official page in this pass.",
+          "tierRationale": "Honors freshman track (with 21-242) per student blogs; title not confirmed on an official page in this pass. Round 4: second/authoritative source added.",
           "evidence": [
             {
               "url": "https://jeffreytsaw.github.io/college",
@@ -2149,6 +2149,12 @@
               "type": "studentPress",
               "date": "undated",
               "note": "Student course opinions page (read)"
+            },
+            {
+              "url": "https://course.apis.scottylabs.org/courses?courseID=21-269&schedules=true",
+              "type": "official",
+              "date": "2026",
+              "note": "ScottyLabs course API (official SOC data): 21-269 \"Vector Analysis\", 12 units, honors version of 21-268 (read)"
             }
           ],
           "humanTier": null,
@@ -2213,9 +2219,9 @@
             "254",
             "Linear Algebra and Vector Calculus for Engineers"
           ],
-          "verification": "single-source",
+          "verification": "verified",
           "prevalence": {
-            "official": 0,
+            "official": 1,
             "studentPress": 2,
             "reddit": 0,
             "social": 0,
@@ -2225,7 +2231,7 @@
             "firstMonth": false
           },
           "suggestedTier": "grad",
-          "tierRationale": "Engineers' alternative to 241+259; student sources only in this pass.",
+          "tierRationale": "Engineers' alternative to 241+259; student sources only in this pass. Round 4: second/authoritative source added.",
           "evidence": [
             {
               "url": "https://cmu-hkn.github.io/CMU-ECE-CS-Guide/math_science_reqs",
@@ -2238,6 +2244,12 @@
               "type": "studentPress",
               "date": "undated",
               "note": "Student undergrad course list (read)"
+            },
+            {
+              "url": "https://course.apis.scottylabs.org/courses?courseID=21-254&schedules=true",
+              "type": "official",
+              "date": "2026",
+              "note": "ScottyLabs course API (official SOC data): 21-254 \"Linear Algebra and Vector Calculus for Engineers\", 11 units (read)"
             }
           ],
           "humanTier": null,
@@ -2571,6 +2583,161 @@
           "humanTier": null,
           "humanStatus": null,
           "humanNotes": ""
+        },
+        {
+          "canonical": "21-301 Combinatorics",
+          "aliases": [
+            "21-301",
+            "301",
+            "Combinatorics"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Standard upper-level math/CS elective; known to math and theory students, rarely the first course anyone names.",
+          "evidence": [
+            {
+              "url": "https://course.apis.scottylabs.org/courses?courseID=21-301&schedules=true",
+              "type": "official",
+              "date": "2026",
+              "note": "ScottyLabs course API: 21-301 \"Combinatorics\", offered every semester 2024-2027 (read)"
+            },
+            {
+              "url": "https://www.math.cmu.edu/users/mtait/301/syllabus.pdf",
+              "type": "official",
+              "date": "n.d.",
+              "note": "math.cmu.edu syllabus \"21-301: Combinatorics\" (search snippet)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "21-235 Mathematical Studies Analysis I",
+          "aliases": [
+            "21-235",
+            "235",
+            "Mathematical Studies Analysis I",
+            "Math Studies Analysis",
+            "Math Studies"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "The selective honors freshman sequence (\"Math Studies\"); famous among math majors, unknown to most others.",
+          "evidence": [
+            {
+              "url": "https://course.apis.scottylabs.org/courses?courseID=21-235&schedules=true",
+              "type": "official",
+              "date": "2026",
+              "note": "ScottyLabs course API: 21-235 \"Mathematical Studies Analysis I\", every fall 2021-2026 (read)"
+            },
+            {
+              "url": "https://www.cmu.edu/math/undergrad/faq.html",
+              "type": "official",
+              "date": "n.d.",
+              "note": "Math FAQ: 21-235 is the honors version of 21-355; admission via the honors director (search snippet)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "21-237 Mathematical Studies Algebra I",
+          "aliases": [
+            "21-237",
+            "237",
+            "Mathematical Studies Algebra I",
+            "Math Studies Algebra"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Companion honors algebra course to 21-235; only Math Studies students would name it.",
+          "evidence": [
+            {
+              "url": "https://course.apis.scottylabs.org/courses?courseID=21-237&schedules=true",
+              "type": "official",
+              "date": "2026",
+              "note": "ScottyLabs course API: 21-237 \"Mathematical Studies Algebra I\", every fall 2021-2026 (read)"
+            },
+            {
+              "url": "https://www.cmu.edu/math/undergrad/faq.html",
+              "type": "official",
+              "date": "n.d.",
+              "note": "Math FAQ: 21-237 is the honors version of 21-373 (search snippet)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "21-484 Graph Theory",
+          "aliases": [
+            "21-484",
+            "484",
+            "Graph Theory"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Upper-level elective with 21-127 prerequisite; deep cut for non-math students.",
+          "evidence": [
+            {
+              "url": "https://course.apis.scottylabs.org/courses?courseID=21-484&schedules=true",
+              "type": "official",
+              "date": "2026",
+              "note": "ScottyLabs course API: 21-484 \"Graph Theory\", offered 2023-2027 (read)"
+            },
+            {
+              "url": "https://www.math.cmu.edu/~jmackey/math484/syll_484.html",
+              "type": "official",
+              "date": "n.d.",
+              "note": "math.cmu.edu course page for Math 484 (search snippet)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
         }
       ],
       "rejected": [
@@ -2595,7 +2762,7 @@
     {
       "id": "academics-251-topic",
       "q": "Name a 15-251 topic",
-      "status": "proposed",
+      "status": "rejected",
       "existingPrompt": null,
       "inclusionRule": "A topic that appears as a lecture or listed topic on an official 15-251 (Great Ideas in Theoretical Computer Science) schedule or description from 2014 onward; individual theorems count only when they were a named lecture.",
       "edgeCases": [
@@ -4017,7 +4184,7 @@
     {
       "id": "academics-professor",
       "q": "Name a CMU professor students know from class",
-      "status": "proposed",
+      "status": "shipped",
       "existingPrompt": null,
       "inclusionRule": "A current CMU faculty or teaching-staff member (on a department faculty/staff page) who taught an undergraduate course (number below 600) in Spring 2024 to Spring 2027, per cmucourses.com lecture data or official course pages; round-1 answers kept even if no longer teaching. Identified by full name, common short form, or a distinctive surname.",
       "edgeCases": [
@@ -38332,7 +38499,7 @@
     {
       "id": "academics-scs-cit-department",
       "q": "Name an academic department, school, or institute at CMU",
-      "status": "proposed",
+      "status": "shipped",
       "existingPrompt": null,
       "inclusionRule": "A current degree-granting academic department, school or institute inside one of CMU's seven colleges (Engineering, Fine Arts, Dietrich, Heinz, Mellon College of Science, SCS, Tepper), per official college pages or Wikipedia's CMU organization list; the colleges themselves, research centers and non-degree institutes (SEI, CyLab, IDeATe) do not count; former names score as aliases.",
       "edgeCases": [
@@ -39814,7 +39981,7 @@
     {
       "id": "academics-course-expansion",
       "q": "Name a CMU course (number or name)",
-      "status": "proposed",
+      "status": "shipped",
       "existingPrompt": "Name a CMU course (number or name)",
       "inclusionRule": "Same as the existing prompt: any CMU course, by number or official title or common nickname; this entry lists only answers missing from prompts.js.",
       "edgeCases": [
@@ -40472,9 +40639,9 @@
             "388",
             "Practical Data Science"
           ],
-          "verification": "single-source",
+          "verification": "verified",
           "prevalence": {
-            "official": 0,
+            "official": 1,
             "studentPress": 1,
             "reddit": 0,
             "social": 0,
@@ -40484,13 +40651,19 @@
             "firstMonth": false
           },
           "suggestedTier": "tenured",
-          "tierRationale": "One blog (taught by Kolter).",
+          "tierRationale": "One blog (taught by Kolter). Round 4: second/authoritative source added.",
           "evidence": [
             {
               "url": "https://hachiyuki8.com/cmu/course-reviews",
               "type": "studentPress",
               "date": "undated",
               "note": "Student course-review blog (read)"
+            },
+            {
+              "url": "https://course.apis.scottylabs.org/courses?courseID=15-388&schedules=true",
+              "type": "official",
+              "date": "2026",
+              "note": "ScottyLabs course API (official SOC data): 15-388 \"Practical Data Science\", crosslisted 15-688 (read)"
             }
           ],
           "humanTier": null,
@@ -40668,9 +40841,9 @@
             "Roots of Rock and Roll",
             "Roots of Rock & Roll"
           ],
-          "verification": "single-source",
+          "verification": "verified",
           "prevalence": {
-            "official": 0,
+            "official": 1,
             "studentPress": 1,
             "reddit": 0,
             "social": 0,
@@ -40680,13 +40853,19 @@
             "firstMonth": false
           },
           "suggestedTier": "tenured",
-          "tierRationale": "One blog (\"Roots\").",
+          "tierRationale": "One blog (\"Roots\"). Round 4: second/authoritative source added.",
           "evidence": [
             {
               "url": "https://jmmclaug201.github.io/cmu-course-reviews",
               "type": "studentPress",
               "date": "undated",
               "note": "Student course-review blog (read)"
+            },
+            {
+              "url": "https://course.apis.scottylabs.org/courses?courseID=79-345&schedules=true",
+              "type": "official",
+              "date": "2026",
+              "note": "ScottyLabs course API (official SOC data): 79-345 \"Roots of Rock & Roll\", History dept (read)"
             }
           ],
           "humanTier": null,

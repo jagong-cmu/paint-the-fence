@@ -90,3 +90,16 @@ Format: tier | status | canonical (aliases) | sources (type, date). Rationale.
 - Fetched: Wikipedia CMU and Andrew Project, CMU EHPP 2008 history report (pdftotext), Archives finding aid box 1097
 
 Reddit and social counts are 0 for every new answer: Reddit fetches are refused and no posts surfaced in snippets. That is not evidence of absence.
+
+## Round 4 (2026-12-04)
+
+Verified answers: 14 -> 15. One short of 16.
+
+- tenured | verified | Nuclear Research Center (Saxonburg Nuclear Research Center, Carnegie Tech Nuclear Research Center, Saxonburg synchrocyclotron, Synchrocyclotron, Saxonburg) | https://www.cmu.edu/125/stories/synchrocyclotron.html (official): established 1948 near Saxonburg, superseded after two decades; https://www.library.cmu.edu/about/news/2023-10/archives-synchrocyclotron (official, 2023-10): "eventually decommissioned". Removed from the rejected list.
+
+Notes:
+- The 2008 "University and the Community" PDF is a 79-410 student course report (instructor Joel Tarr), not an official history, so answers resting on it alone (Curriculum Centers, School of Applied Industries, Coal Research Laboratory) stay single-source. The report names the original schools as Science and Technology, Fine and Applied Arts, Apprentices and Journeymen, and Margaret Morrison; a reviewer should check whether "School of Applied Industries" is just the later name of the School of Apprentices and Journeymen (then it is an alias, not a separate answer).
+- Coal Research Laboratory: existence confirmed by the 1953 Minerals Yearbook (search snippet), but no source gives a closing, so not upgraded.
+- Research Bureau for Retail Training: exact-phrase search found nothing. ITC: Wikipedia gives no end date. Mining engineering: existed (AIME "Cooperative Department of Mining Engineering", 1919) but no closure source.
+
+Queries run (round 4): WebSearch Saxonburg synchrocyclotron closed; "Coal Research Laboratory" closed; "mining engineering" discontinued; "Research Bureau for Retail Training". WebFetch: cmu.edu/about/history, 125 synchrocyclotron, library archives synchrocyclotron, Wikipedia Bingham / I-O psychology / Andrew Project / MMCC, EHPP 2008 PDF (pdftotext).

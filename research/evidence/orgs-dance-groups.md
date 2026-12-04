@@ -64,3 +64,13 @@ Format: tier · status · prevalence (off/stu/red/soc/news/arc/ref, firstMonth) 
 - Instagram/TikTok/X: no org posts surfaced in search snippets; social counts come from YouTube channels, a GitHub org and GreekRank only.
 - The shared web-search budget ran out mid-research; the last steps used direct page fetches only.
 - Prevalence = number of distinct evidence URLs per source type listed below (computed from the evidence list, not estimated).
+
+## Round 4 (2026-12-04)
+
+Verified 14 -> 16 (now reaches the 16 threshold).
+
+- **Helix Dance Crew**: single-source -> verified. Added its own TartanConnect page (https://tartanconnect.cmu.edu/helixdancecrew/home/, official, accessed 2026-12): "cultivate an increased interest in dance at CMU", open classes, 6 officers and 21 members. Second source alongside the DS partner list. Tier unchanged (grad).
+- **KPDC**: single-source -> verified. TartanConnect event "KPDC Spring 2025 Showcase", 19 Apr 2025, UC Rangos, hosted by the K-Pop Dance Club (https://tartanconnect.cmu.edu/web/rsvp_boot?id=1932567, official; seen in the search snippet only, since the page renders via JavaScript). Tier unchanged (grad).
+- Still single-source: SPIRIT Dance, Soulstylz (only DS's own pages), Lindy Hop Club, En Pointe. The TartanConnect "all clubs" directory, read in full, lists no further dance groups beyond those already in the db.
+
+Queries (WebSearch): `CMU "Helix Dance Crew" OR "KPDC" OR "SPIRIT Dance" OR "Soulstylz" Carnegie Mellon`; `Carnegie Mellon K-pop dance club KPDC CMU instagram`. Fetched: Helix TartanConnect page, TartanConnect club_signup directory (all three chunks), KPDC event page (empty: JS only).

@@ -5,7 +5,7 @@
     {
       "id": "orgs-greek-chapters",
       "q": "Name a CMU fraternity or sorority (past or present)",
-      "status": "proposed",
+      "status": "shipped",
       "existingPrompt": null,
       "inclusionRule": "A Greek-letter social, service or cultural fraternity or sorority that has had a chapter (or a recognized local) at Carnegie Tech/CMU at any time, as recorded by CMU Fraternity & Sorority Life or Wikipedia; honor societies and pre-professional business/academic societies excluded.",
       "edgeCases": [
@@ -1507,7 +1507,7 @@
     {
       "id": "orgs-performing-groups",
       "q": "Name a CMU music, a cappella, theater, or comedy group (not dance)",
-      "status": "proposed",
+      "status": "shipped",
       "existingPrompt": null,
       "inclusionRule": "A named singing, instrumental, theater, improv/sketch or band group at CMU (student-run organizations and School of Music performing ensembles alike), current or within living memory; dance groups, umbrella councils and internal programs of a group (Mainstage, the Dungeon) do not count.",
       "edgeCases": [
@@ -2638,7 +2638,7 @@
     {
       "id": "orgs-sports-teams",
       "q": "Name a sport CMU has a varsity or club team in",
-      "status": "proposed",
+      "status": "shipped",
       "existingPrompt": null,
       "inclusionRule": "A sport in which CMU currently fields an NCAA varsity team or a recognized club-sports team (Club Sports program or club-sports-tagged TartanConnect org).",
       "edgeCases": [
@@ -3888,7 +3888,7 @@
     {
       "id": "orgs-student-media",
       "q": "Name a CMU student-run publication or media outlet (past or present)",
-      "status": "proposed",
+      "status": "shipped",
       "existingPrompt": null,
       "inclusionRule": "A newspaper, magazine, literary journal, yearbook, zine, radio or TV station produced by CMU students, current or historical, confirmed by a CMU page, the outlet itself, or the Libraries archive.",
       "edgeCases": [
@@ -4732,7 +4732,7 @@
     {
       "id": "orgs-dance-groups",
       "q": "Name a CMU student dance group (past or present)",
-      "status": "proposed",
+      "status": "shipped",
       "existingPrompt": null,
       "inclusionRule": "A student-run dance company, team or social-dance club at CMU confirmed by TartanConnect, a CMU page, or its own site.",
       "edgeCases": [
@@ -5212,9 +5212,9 @@
           "aliases": [
             "Helix"
           ],
-          "verification": "single-source",
+          "verification": "verified",
           "prevalence": {
-            "official": 0,
+            "official": 1,
             "studentPress": 1,
             "reddit": 0,
             "social": 0,
@@ -5224,13 +5224,19 @@
             "firstMonth": false
           },
           "suggestedTier": "grad",
-          "tierRationale": "Only in DS partner list.",
+          "tierRationale": "DS partner list plus its own TartanConnect page (6 officers, 21 members); small, little-known crew.",
           "evidence": [
             {
               "url": "https://www.contrib.andrew.cmu.edu/org/dancer/partners.html",
               "type": "studentPress",
               "date": "2024-spring",
               "note": "DS: Reverie partner orgs: Tricking Club, Street Styles, Infra, CMU Bhangra, Helix, KPDC, SPIRIT: Dance, CMU Dance Team, Abhinaya, Jiya"
+            },
+            {
+              "url": "https://tartanconnect.cmu.edu/helixdancecrew/home/",
+              "type": "official",
+              "date": "2026-12 (accessed)",
+              "note": "Round 4: TartanConnect org page, \"cultivate an increased interest in dance at CMU\", open classes; 6 officers, 21 members"
             }
           ],
           "humanTier": null,
@@ -5243,9 +5249,9 @@
             "K-Pop Dance Club",
             "Kpop Dance Club"
           ],
-          "verification": "single-source",
+          "verification": "verified",
           "prevalence": {
-            "official": 0,
+            "official": 1,
             "studentPress": 1,
             "reddit": 0,
             "social": 0,
@@ -5255,13 +5261,19 @@
             "firstMonth": false
           },
           "suggestedTier": "grad",
-          "tierRationale": "Only in DS partner list.",
+          "tierRationale": "DS partner list plus a TartanConnect event (KPDC Spring 2025 Showcase); niche.",
           "evidence": [
             {
               "url": "https://www.contrib.andrew.cmu.edu/org/dancer/partners.html",
               "type": "studentPress",
               "date": "2024-spring",
               "note": "DS: Reverie partner orgs: Tricking Club, Street Styles, Infra, CMU Bhangra, Helix, KPDC, SPIRIT: Dance, CMU Dance Team, Abhinaya, Jiya"
+            },
+            {
+              "url": "https://tartanconnect.cmu.edu/web/rsvp_boot?id=1932567",
+              "type": "official",
+              "date": "2025-04",
+              "note": "Round 4: TartanConnect event \"KPDC Spring 2025 Showcase\", Apr 19 2025, UC Rangos, hosted by K-Pop Dance Club (search snippet; page renders only via JS)"
             }
           ],
           "humanTier": null,
@@ -5520,7 +5532,7 @@
     {
       "id": "orgs-tech-teams",
       "q": "Name a CMU student engineering, robotics, or tech club, team, or hackathon",
-      "status": "proposed",
+      "status": "shipped",
       "existingPrompt": null,
       "inclusionRule": "A student-run engineering, robotics, computing or hacking club/competition team at CMU (current, or a team that competed within the last ten years), or a hackathon run by CMU students.",
       "edgeCases": [

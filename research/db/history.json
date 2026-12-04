@@ -5,7 +5,7 @@
     {
       "id": "history-former-names",
       "q": "Name a former name of CMU or one of its colleges, schools or buildings",
-      "status": "proposed",
+      "status": "shipped",
       "existingPrompt": null,
       "inclusionRule": "A name that the university, one of its colleges/schools/departments/centres, or a current campus building officially carried before being renamed (including pre-CMU names of buildings CMU took over); units that closed rather than being renamed belong in history-defunct-units.",
       "edgeCases": [
@@ -1738,6 +1738,52 @@
           "humanTier": null,
           "humanStatus": null,
           "humanNotes": ""
+        },
+        {
+          "canonical": "Nuclear Research Center",
+          "aliases": [
+            "Saxonburg Nuclear Research Center",
+            "Carnegie Tech Nuclear Research Center",
+            "Saxonburg synchrocyclotron",
+            "Synchrocyclotron",
+            "Saxonburg"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Carnegie Tech's 1948 Saxonburg research center housing the synchrocyclotron, later decommissioned; physics-history deep cut.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/125/stories/synchrocyclotron.html",
+              "type": "official",
+              "date": "2025",
+              "note": "Carnegie Tech \"established its Nuclear Research Center in 1948\" near Saxonburg; superseded by newer facilities after two decades"
+            },
+            {
+              "url": "https://www.library.cmu.edu/about/news/2023-10/archives-synchrocyclotron",
+              "type": "official",
+              "date": "2023-10",
+              "note": "Doherty broke ground for the Nuclear Research Center in 1948; the facility was \"eventually decommissioned\""
+            },
+            {
+              "url": "https://cmu.edu/mcs/news-events/2023/1012_cyclotron-archives.html",
+              "type": "official",
+              "date": "2023-10",
+              "note": "MCS news on the synchrocyclotron archives (seen in search results)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
         }
       ],
       "rejected": [
@@ -1760,10 +1806,6 @@
         {
           "candidate": "Department of Mining Engineering",
           "reason": "Could not verify (shared search budget exhausted)."
-        },
-        {
-          "candidate": "Saxonburg Nuclear Research Center / synchrocyclotron",
-          "reason": "Lead only; could not verify (search budget exhausted). Worth checking in a future pass."
         },
         {
           "candidate": "Division of General Studies / evening school",
@@ -2466,6 +2508,49 @@
           "humanTier": null,
           "humanStatus": null,
           "humanNotes": ""
+        },
+        {
+          "canonical": "Senior Fence",
+          "aliases": [
+            "Seniors-only Fence",
+            "Senior Fence sitting"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "The Fence began as a seniors-only meeting place where underclassmen were barred from sitting; faded into painting by the 1960s. Part of Fence lore told on tours.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/125/stories/fence-history.html",
+              "type": "official",
+              "date": "2025",
+              "note": "Fence \"originally built as a meeting place for seniors\"; by the 1960s it had evolved to its current painting form"
+            },
+            {
+              "url": "https://www.cmu.edu/stugov/fence/index.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Search snippet: class of 1923 built the \"Senior Fence\"; non-seniors reprimanded for sitting there; tradition faded, giving way to painting"
+            },
+            {
+              "url": "https://the-tartan.org/2025/12/08/the-cmu-buildings-of-yesteryear-part-3/",
+              "type": "studentPress",
+              "date": "2025-12",
+              "note": "Called \"the Senior Fence\" because \"only seniors were allowed to hang out around it\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
         }
       ],
       "rejected": [
@@ -3106,6 +3191,42 @@
           "humanTier": null,
           "humanStatus": null,
           "humanNotes": ""
+        },
+        {
+          "canonical": "Sylvan Theater",
+          "aliases": [
+            "Sylvan Theatre"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 1,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Outdoor theater that stood until about the 1980s on the site of Posner Hall; only history buffs know it.",
+          "evidence": [
+            {
+              "url": "https://the-tartan.org/2025/12/08/the-cmu-buildings-of-yesteryear-part-3/",
+              "type": "studentPress",
+              "date": "2025-12",
+              "note": "Stood \"from Carnegie Mellon's original construction until sometime around the 1980s\", where Posner Hall is now"
+            },
+            {
+              "url": "https://findingaids.library.cmu.edu/repositories/2/top_containers/1097?page=4",
+              "type": "archive",
+              "date": "2026-12",
+              "note": "Archives folder \"Former Buildings -- Sylvan Theater\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
         }
       ],
       "rejected": [
@@ -3130,8 +3251,8 @@
           "reason": "Tartan says Greeks lived there until the 1950s-60s but does not document demolition of named houses."
         },
         {
-          "candidate": "Mellon Hall, Coal Research Building, Studio Theater, Sylvan Theater, Carnegie Inn",
-          "reason": "Listed under \"Former Buildings\" in the Archives box but no source says they were demolished (some may have been renamed or sold)."
+          "candidate": "Mellon Hall, Coal Research Building, Studio Theater, Carnegie Inn",
+          "reason": "Listed under \"Former Buildings\" in the Archives box but no source says they were demolished (some may have been renamed or sold). Sylvan Theater accepted in round 4."
         }
       ]
     },
@@ -3765,6 +3886,44 @@
               "type": "official",
               "date": "2026-01",
               "note": "search result only (duplicate story)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Doctor of Arts",
+          "aliases": [
+            "D.A.",
+            "Doctor of Arts degree",
+            "DA degree"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "CMU began the D.A. in 1967 and conferred the first U.S. Doctor of Arts degrees in 1968; the History D.A. ended in 1985. Almost nobody knows it. Downgraded to single-source in the round-4 check: the \"first in the U.S.\" claim traces only to an uncited Wikipedia line; CMU pages confirm the degree, not the first.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Doctor_of_Arts",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "CMU \"began to offer the D.A.\" in 1967, \"conferring the first such Doctor of Arts degrees in the United States\" in 1968 (cites Journal of Higher Education 39(5), 1968; citation not opened)"
+            },
+            {
+              "url": "https://www.cmu.edu/dietrich/history/department/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "History Department offered the Doctor of Arts and discontinued the D.A. in 1985"
             }
           ],
           "humanTier": null,

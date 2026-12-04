@@ -130,3 +130,12 @@ Silence of the Lambs and Blair Witch (above); Mindhunter (filmed at Chatham's Me
 ### Queries run (21 WebSearch calls)
 
 Silence of the Lambs and CMU/Mellon Institute; Blair Witch and CMU; cmu.edu "filmed on campus"; movies filmed at CMU (extended); TV character "went to Carnegie Mellon" (extended); The Pitt and CMU; reddit CMU shoutouts; CMU lines in sitcoms and dramas (extended); site:imdb.com CMU filming locations; fandom CMU characters (extended); novels set at CMU; video games set at CMU; musicals first produced at CMU; CMU TV filming 2023–25; How to Rob a Bank and CMU; Summer Wars Wabisuke; CMU in Silicon Valley, Numb3rs and other shows; Herzog Lo and Behold; Mindhunter, Next Three Days and others at CMU; Post-Gazette "filmed at Carnegie Mellon"; CMU video-game easter eggs. Wikipedia API full-text searches (not counted as WebSearch): CMU in film, TV, episode, video-game, book, musical, play and character infoboxes; "Films shot in Pittsburgh" category articles mentioning CMU; Wikidata (P915/P840 for CMU, fictional characters educated at CMU, which found Will Bailey of The West Wing, though his Wikipedia page does not mention CMU).
+
+## Round 4 (2026-12-04)
+
+Upgraded to verified:
+- **All Together Now**: CinemaBlend review (read): "When Amber is given a chance to audition across the country at Carnegie Mellon, her dream school". Variety review is paywalled (not bypassed).
+- **Final Theory**: Kirkus review (read): "soon they're off to Carnegie Tech, the hills of Western Pennsylvania"; Publishers Weekly page did not mention CMU.
+- **Almost Human: Making Robots Think**: cs.cmu.edu 2007 news (read): "Gutkind spent four years in the bowels of the Robotics Institute" (Kirkus and NPR say six years); NPR 2007 segment (snippet).
+
+Tried, still single-source: NCIS (TV Insider and Sportskeeda recaps blocked fetches; no CMU mention in snippets); The Mysteries of Pittsburgh (sources tie the Cloud Factory and Chabon to CMU, but none confirms the book uses CMU as a setting).

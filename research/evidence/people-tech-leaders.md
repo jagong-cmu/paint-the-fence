@@ -73,3 +73,13 @@ Format: tier | status | canonical (aliases) | prevalence (off/stu/red/soc/news/a
 - thetartan.org fetches fail (expired TLS certificate); Tartan counts come from search-result snippets only.
 - web.archive.org is not fetchable, so archive counts are 0 and 2010-2013 commencement years are missing.
 - Prevalence counts are distinct URLs I actually saw (read, or a search snippet that named the person as CMU). They mostly reflect official and Wikipedia pages, so the "computed tier" will over-weight official coverage.
+
+## Round 4 (Dec 2026)
+
+Verified 20 -> 23.
+
+- **Michael Mauldin** [Mauldin | Fuzzy Mauldin | Michael Loren Mauldin]: grad, verified. https://en.wikipedia.org/wiki/Michael_Loren_Mauldin (reference, 2026-12): CMU MS 1983, PhD 1989; created Lycos at CMU in 1994.
+- **Avie Tevanian** [Tevanian | Avadis Tevanian]: grad, verified. https://en.wikipedia.org/wiki/Avie_Tevanian (reference, 2026-12): CMU MS and PhD in CS; NeXT VP of Software Engineering; Apple SVP of software engineering 1997-2003, then chief software technology officer.
+- **Chris Urmson** [Urmson]: grad, verified. https://en.wikipedia.org/wiki/Chris_Urmson (reference, 2026-12): CMU robotics PhD 2005; co-founder (2017) and CEO of Aurora Innovation.
+
+Rejected: Bryan Salesky (Argo AI co-founder/CEO; https://en.wikipedia.org/wiki/Argo_AI shows NREC employment at CMU 2004-2011 but no CMU degree).

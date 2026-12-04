@@ -73,3 +73,15 @@ Verification counts: verified 16, single-source 8.
 - reddit cmu "black chairs"
 - Carnegie Mellon "dramats" drama students
 - fetched: pre-college CMU glossary PDF, admissions "learn CMU lingo", Kirr Commons page, Wikipedia CMU traditions, admissions traditions-spirit, CMU 125 uniquely-cmu, 2026 "what I wish I knew" blog, Housing involvement page
+
+## Round 4 (2026-12-04)
+
+Verified 16 -> 20.
+
+- **StuCo**: single-source -> verified. Official StuCo site (https://www.cmu.edu/stuco/, accessed 2026-12): Student College, founded 2001, offers student-designed, student-taught courses outside the regular offerings. Tier unchanged (grad).
+- **Midway**: single-source -> verified. Spring Carnival Committee booth page (https://www.springcarnival.org/booth.shtml, accessed 2026-12): "The booths are located on Midway, at the College of Fine Arts parking lot." Tier unchanged (grad).
+- **Blitz booth**: single-source -> verified. The same booth page lists "Independent & Blitz" and "2026 Blitz Winners". Tier unchanged (tenured).
+- **The Chute**: single-source -> verified. Two search snippets: the cmubuggy.org course page (https://cmubuggy.org/news/?p=7909) describes the Chute as the sharp right at the bottom of the freeroll, and a CMU MCS driver profile (https://www.cmu.edu/mcs/news-events/2025/0402-go-inside-buggy-with-apex-driver-maggie-blair, 2025-04) mentions the "90 degree turn in The Chute". Tier unchanged (tenured).
+- Still single-source: Move On (the booth page says "move onto Midway", not the jargon itself), Drop voucher, The Hill, So CMU.
+
+Queries (WebSearch): `cmubuggy "the chute" buggy course Schenley Drive`. Fetched: cmu.edu/stuco, springcarnival.org home and booth pages, cmubuggy.org/reference (no glossary), two Wikipedia buggy URLs (404).

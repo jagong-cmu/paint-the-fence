@@ -5,7 +5,7 @@
     {
       "id": "campus-public-art",
       "q": "Name a piece of public art or a monument on CMU's Pittsburgh campus",
-      "status": "proposed",
+      "status": "shipped",
       "existingPrompt": null,
       "inclusionRule": "A permanent or long-term artwork, sculpture, mural or memorial on CMU's Pittsburgh campus that the university's Public Art & Art Properties program or its own campus-art tours list; works at the Carnegie Museum, Pitt or Schenley Park do not count.",
       "edgeCases": [
@@ -1092,6 +1092,91 @@
           "humanTier": null,
           "humanStatus": null,
           "humanNotes": ""
+        },
+        {
+          "canonical": "peace garden",
+          "aliases": [],
+          "verification": "single-source",
+          "prevalence": {},
+          "suggestedTier": "grad",
+          "tierRationale": "Added by a reviewer on the review board.",
+          "evidence": [
+            {
+              "url": "https://claude.ai/artifact/3QsY2AHttFUqMAirj8j5o4",
+              "type": "reviewer",
+              "date": "2026-12-04",
+              "note": "added by reviewer"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": "verified",
+          "humanNotes": "added by reviewer"
+        },
+        {
+          "canonical": "Hunt Library lights",
+          "aliases": [
+            "Hunt Library lighting",
+            "Hunt lights",
+            "Hunt Library light show",
+            "Hunt Library facade lighting"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "The colour-changing lighting on the Hunt facade is seen by every student at night; CMU lists it as a public artwork (C & C Lighting), though few would think to call it art.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2021/august/campus-art.html",
+              "type": "official",
+              "date": "2021-08",
+              "note": "Read: 2021 campus-art tour lists \"Hunt Library\" lighting system by C & C Lighting LLC (Cindy Limauro, Christopher Popovich), Hunt Library exterior"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "University Center Mural",
+          "aliases": [
+            "Douglas Cooper mural",
+            "Cooper mural",
+            "CUC mural",
+            "Rangos mural"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Douglas Cooper's large Pittsburgh mural on the wall outside Rangos Ballroom; passed constantly, rarely named.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2021/august/campus-art.html",
+              "type": "official",
+              "date": "2021-08",
+              "note": "Read: 2021 campus-art tour lists \"University Center Mural\" by Douglas Cooper, outside Rangos Ballroom"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
         }
       ],
       "rejected": [
@@ -1124,7 +1209,7 @@
     {
       "id": "campus-lecture-halls",
       "q": "Name a CMU lecture hall, auditorium or theater (by name or room number)",
-      "status": "proposed",
+      "status": "shipped",
       "existingPrompt": null,
       "inclusionRule": "A named auditorium, theater, concert or recital hall, or lecture hall on CMU's Pittsburgh campus, or a numbered room that CMU or students treat as a lecture hall: tiered/fixed seating or at least about 75 fixed seats by an official capacity (Registrar teaching-space lists, venue pages). Ordinary seminar rooms, flexible-seat classrooms, labs and studios do not count. Each answer records its capacity source.",
       "edgeCases": [
@@ -3551,7 +3636,7 @@
     {
       "id": "campus-building-codes",
       "q": "Name a CMU building code (the letters before a room number on your schedule)",
-      "status": "proposed",
+      "status": "shipped",
       "existingPrompt": null,
       "inclusionRule": "A building abbreviation used in CMU room numbers on the Pittsburgh campus, as printed in the official Schedule of Classes legend or the university's room and building lists; only the code itself scores, not the building's name.",
       "edgeCases": [
@@ -4888,7 +4973,7 @@
     {
       "id": "campus-outdoor-spaces",
       "q": "Name an outdoor space on CMU's Pittsburgh campus",
-      "status": "proposed",
+      "status": "shipped",
       "existingPrompt": null,
       "inclusionRule": "A named open-air place on CMU's Pittsburgh campus where people walk, gather or sit (lawn, courtyard, garden, plaza, outdoor bridge or stairway); buildings, streets, athletic venues and Schenley Park do not count.",
       "edgeCases": [
@@ -5515,9 +5600,9 @@
             "Cohon Center loggia",
             "CUC loggia"
           ],
-          "verification": "single-source",
+          "verification": "verified",
           "prevalence": {
-            "official": 1,
+            "official": 2,
             "studentPress": 1,
             "reddit": 0,
             "social": 0,
@@ -5527,7 +5612,7 @@
             "firstMonth": false
           },
           "suggestedTier": "tenured",
-          "tierRationale": "One Tartan mention; real architectural feature but name not confirmed officially.",
+          "tierRationale": "One Tartan mention; real architectural feature but name not confirmed officially. Round 4: second/authoritative source added.",
           "evidence": [
             {
               "url": "https://the-tartan.org/2024/02/19/rating-cmu-academic-buildings-again-because-i-didnt-offend-enough-people-the-first-time-around/",
@@ -5540,6 +5625,12 @@
               "type": "official",
               "date": "2020-09",
               "note": "\"Cohon Center loggias\" as covered outdoor seating"
+            },
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2020/september/places-to-pause.html",
+              "type": "official",
+              "date": "2020-09",
+              "note": "Read in full: \"Cohon Center loggia\" named as an outdoor seating place, chairs between its pillars"
             }
           ],
           "humanTier": null,
@@ -5767,9 +5858,9 @@
             "Wellness Garden",
             "Highmark Center garden"
           ],
-          "verification": "single-source",
+          "verification": "verified",
           "prevalence": {
-            "official": 1,
+            "official": 3,
             "studentPress": 0,
             "reddit": 0,
             "social": 0,
@@ -5779,13 +5870,25 @@
             "firstMonth": false
           },
           "suggestedTier": "tenured",
-          "tierRationale": "Garden with seating and a walking path at the Highmark Center (2024); new and little known.",
+          "tierRationale": "Garden with seating and a walking path at the Highmark Center (2024); new and little known. Round 4: second/authoritative source added.",
           "evidence": [
             {
               "url": "https://www.cmu.edu/environment/campus-green-design/green-roofs/highmark-center.html",
               "type": "official",
               "date": "2026-12",
               "note": "search snippet only: raised beds, seating and a walking path"
+            },
+            {
+              "url": "https://www.cmu.edu/environment/campus-green-design/green-roofs/highmark-center.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Read in full: Posner Family Wellness Garden, fourth-floor rooftop garden in the Highmark Center, \"a serene outdoor retreat\""
+            },
+            {
+              "url": "https://www.cmu.edu/environment/campus-green-design/green-roofs/index.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Green-roofs index lists the Highmark Center terrace garden (read)"
             }
           ],
           "humanTier": null,
@@ -5798,9 +5901,9 @@
             "Scaife green roof",
             "Scaife terraces"
           ],
-          "verification": "single-source",
+          "verification": "verified",
           "prevalence": {
-            "official": 1,
+            "official": 3,
             "studentPress": 0,
             "reddit": 0,
             "social": 0,
@@ -5810,13 +5913,25 @@
             "firstMonth": false
           },
           "suggestedTier": "tenured",
-          "tierRationale": "Ground-level green-roof terraces at the new Scaife Hall; very few students would name them.",
+          "tierRationale": "Ground-level green-roof terraces at the new Scaife Hall; very few students would name them. Round 4: second/authoritative source added.",
           "evidence": [
             {
               "url": "https://www.cmu.edu/environment/campus-green-design/green-roofs/scaife.html",
               "type": "official",
               "date": "2026-12",
               "note": "search snippet only: ground-level terraces open for walking"
+            },
+            {
+              "url": "https://www.cmu.edu/environment/campus-green-design/green-roofs/scaife.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Read in full: \"The ground-level terraces are open for walking through\"; landscaped courtyard between two wings"
+            },
+            {
+              "url": "https://www.cmu.edu/environment/campus-green-design/green-roofs/index.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Green-roofs index lists Scaife Hall (read)"
             }
           ],
           "humanTier": null,
@@ -5897,7 +6012,7 @@
     {
       "id": "campus-cuc-spaces",
       "q": "Name a room or space inside the Cohon University Center",
-      "status": "proposed",
+      "status": "shipped",
       "existingPrompt": null,
       "inclusionRule": "A named room, hall, lounge or recreation space inside the Cohon University Center (CUC) as listed by the CUC or its wellness facilities pages, or known by a student nickname confirmed by two sources; dining venues, shops and outdoor spaces do not count.",
       "edgeCases": [

@@ -63,3 +63,9 @@ Prevalence columns: official/studentPress/reddit/social/news/archive/reference, 
 - WebSearch: Scotty statue Merson Courtyard rub nose; reddit r/cmu "walking to the sky" statue
 - Tartan site search (the-tartan.org/?s=): "Walking to the Sky" (6), "Kraus Campo" (1), Scotty statue (0), Scotty sculpture (0), "Mao Yisheng" (0), "Pausch Bridge" (0), "Inverted Dancer" (0), "Two Oranges" (0), Chihuly (0)
 - WebFetch: cmu.edu/public-art, 2021 campus-art tour, 2024 art installations, Piper Two Oranges
+
+## Round 4 (2026-12-04)
+
+Added to thin the tenured skew (both read on the official 2021 campus-art tour, cmu.edu/news/stories/archives/2021/august/campus-art.html):
+- **Hunt Library lights** (Hunt Library lighting, Hunt lights) | upper | verified | Lighting system on the Hunt exterior by C & C Lighting LLC (Limauro, Popovich), listed as a campus artwork; every student sees it at night. Tartan search for it returned nothing relevant.
+- **University Center Mural** (Douglas Cooper mural, CUC mural) | grad | verified | Douglas Cooper mural outside Rangos Ballroom. Tartan search: 0 hits.

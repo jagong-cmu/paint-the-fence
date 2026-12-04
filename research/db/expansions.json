@@ -5,7 +5,7 @@
     {
       "id": "expand-15213-labs",
       "q": "Name a 15-213 lab",
-      "status": "proposed",
+      "status": "shipped",
       "existingPrompt": "Name a 15-213 lab",
       "inclusionRule": "A graded lab assignment that has been handed out in 15-213 (or its 18-213/15-513 cross-lists) in any semester, per an official course page; homeworks, exams and checkpoints of an existing lab do not count.",
       "edgeCases": [
@@ -184,6 +184,89 @@
           "humanTier": null,
           "humanStatus": null,
           "humanNotes": ""
+        },
+        {
+          "canonical": "Cord Lab",
+          "aliases": [
+            "Cordlab",
+            "Cord",
+            "Cord Lab 0"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "15-513 (grad cross-list) version of L0 in summer terms; 15-213 students rarely meet it.",
+          "evidence": [
+            {
+              "url": "https://www.cs.cmu.edu/afs/cs/academic/class/15213-m22/www/labs.html",
+              "type": "official",
+              "date": "2022-06",
+              "note": "Summer 2022 labs table: L0 C Programming Lab (213) / Cord Lab (513)"
+            },
+            {
+              "url": "https://www.cs.cmu.edu/afs/cs.cmu.edu/academic/class/15213-m25/www/labs.html",
+              "type": "official",
+              "date": "2025-06",
+              "note": "Summer 2025 labs table: L0 C Programming / Cord Lab"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Garbage Collector Lab",
+          "aliases": [
+            "Garbage Collection Lab",
+            "Garbage Collector",
+            "Conservative Garbage Collector",
+            "GC"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Spring 2000-2001 L3 only: a conservative mark-and-sweep garbage collector for C; known only to alumni of that era.",
+          "evidence": [
+            {
+              "url": "https://www.cs.cmu.edu/afs/cs/academic/class/15213-s00/L3/L3.ps",
+              "type": "official",
+              "date": "2000-03",
+              "note": "Handout: \"CS 213, Spring 2000 Lab Assignment L3: Implementing a Conservative Garbage Collector\" (mark-and-sweep for C)"
+            },
+            {
+              "url": "https://www.cs.cmu.edu/afs/cs/academic/class/15213-s00/www/L3.html",
+              "type": "official",
+              "date": "2000-03",
+              "note": "S00 L3 page: Garbage Collection Statistics"
+            },
+            {
+              "url": "https://www.cs.cmu.edu/afs/cs/academic/class/15213-s01/www/L3.html",
+              "type": "official",
+              "date": "2001-03",
+              "note": "S01 L3 page: \"the current garbage collection stats\"; \"The lab that gives 213 its zip\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
         }
       ],
       "rejected": [
@@ -206,13 +289,21 @@
         {
           "candidate": "Tiny web server",
           "reason": "Part of Proxy Lab material, not its own lab."
+        },
+        {
+          "candidate": "Chat server (S00 L5)",
+          "reason": "Same lab as the existing Chat Client Lab (F99 L5)."
+        },
+        {
+          "candidate": "S01 L4 heat-diffusion optimisation",
+          "reason": "A Performance Lab variant (code optimisation), not a separate lab."
         }
       ]
     },
     {
       "id": "expand-cmu-presidents",
       "q": "Name a CMU president (past or present)",
-      "status": "proposed",
+      "status": "rejected",
       "existingPrompt": "Name a CMU president (past or present)",
       "inclusionRule": "Someone who held the office of president of Carnegie Tech/CMU, including acting or interim presidents; heads of Mellon Institute before the 1967 merger, provosts and founders do not count.",
       "edgeCases": [
@@ -284,7 +375,7 @@
     {
       "id": "expand-cmu-president-or-provost",
       "q": "Name a CMU president or provost (past or present)",
-      "status": "proposed",
+      "status": "shipped",
       "existingPrompt": null,
       "inclusionRule": "Anyone listed by CMU as president (including acting/interim) or provost (including interim, and the 1983-91 senior VP for academic affairs that the provost page lists) of Carnegie Tech/CMU.",
       "edgeCases": [
@@ -1089,14 +1180,16 @@
     {
       "id": "expand-campuses-outside-pgh",
       "q": "Name a CMU campus or location outside Pittsburgh",
-      "status": "proposed",
+      "status": "shipped",
       "existingPrompt": "Name a CMU campus or location outside Pittsburgh",
       "inclusionRule": "A city, country or named site where CMU runs (or ran, or has formally announced) a campus, instructional site or formal joint institute; exchange-only partnerships do not count.",
       "edgeCases": [
         "CMU Miami counts although it opens to students in 2028: it is announced, funded and has a founding dean.",
         "Portugal partner cities (Aveiro, Coimbra, Madeira) are recommended as aliases of the existing CMU Portugal answer, not new answers.",
         "Brooklyn (Steiner Studios, Integrative Media Program) is in New York City, so it is recommended as an alias of the existing NYC answer.",
-        "Athens and Singapore are dual-degree/partner sites listed on Wikipedia; kept as tenured, single-source."
+        "Athens and Singapore are dual-degree/partner sites listed on Wikipedia; kept as tenured, single-source.",
+        "SEI offices count, following the live answer SEI Arlington: Frankfurt, Huntsville and Denver are added as historical SEI sites (\"or ran\").",
+        "Singapore stays single-source: CMU's own Singapore pages describe SMU/NUS fast-track programmes taught in Pittsburgh, and the ETC Singapore site is only on Wikipedia and an AWN blog."
       ],
       "gem": "China",
       "answers": [
@@ -1208,27 +1301,47 @@
         {
           "canonical": "Athens",
           "aliases": [
-            "Greece"
+            "Greece",
+            "Athens Information Technology",
+            "AIT"
           ],
-          "verification": "single-source",
+          "verification": "verified",
           "prevalence": {
-            "official": 0,
+            "official": 2,
             "studentPress": 0,
             "reddit": 0,
             "social": 0,
             "news": 0,
             "archive": 0,
-            "reference": 1,
+            "reference": 2,
             "firstMonth": false
           },
           "suggestedTier": "tenured",
-          "tierRationale": "Listed among CMU global locations on Wikipedia only.",
+          "tierRationale": "INI MSIN program with Athens Information Technology, 2002-2011 (CMU's first degree offered entirely abroad); only INI people know it.",
           "evidence": [
             {
               "url": "https://en.wikipedia.org/wiki/Carnegie_Mellon_University",
               "type": "reference",
               "date": "2026-12",
               "note": "CMU article: locations, presidents, colors"
+            },
+            {
+              "url": "https://www.cmu.edu/ini/news/2026/athens-reunion-2026.html",
+              "type": "official",
+              "date": "2026-07",
+              "note": "INI: partnership with AIT from 2002, nine years, 160+ Athens MSIN alumni, \"first degree offered entirely internationally\""
+            },
+            {
+              "url": "https://www.cmu.edu/homepage/global/2007/winter/carnegie-mellon-in-athens.shtml",
+              "type": "official",
+              "date": "2007",
+              "note": "CMU homepage story \"Carnegie Mellon in Athens\" (search result)"
+            },
+            {
+              "url": "https://static.hlt.bme.hu/semantics/external/pages/ACT-R/en.wikipedia.org/wiki/Carnegie_Mellon_University.html",
+              "type": "reference",
+              "date": "older revision",
+              "note": "Older Wikipedia CMU revision: \"offers graduate programs in Athens, Greece and Kobe, Japan\""
             }
           ],
           "humanTier": null,
@@ -1309,6 +1422,160 @@
           "humanTier": null,
           "humanStatus": null,
           "humanNotes": ""
+        },
+        {
+          "canonical": "Thailand",
+          "aliases": [
+            "Bangkok",
+            "CMKL",
+            "CMKL University",
+            "Carnegie Mellon Thailand",
+            "Ladkrabang",
+            "KMITL"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "CMKL University in Bangkok (est. 2017), a CMU-KMITL joint university with dual ECE degrees; little known in Pittsburgh.",
+          "evidence": [
+            {
+              "url": "https://engineering.cmu.edu/education/graduate-studies/international-programs.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "CIT international programs: Carnegie Mellon - CMKL | Thailand, MS and PhD ECE with KMITL"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/CMKL_University",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Joint collaboration of CMU and KMITL in Bangkok, established 25 Oct 2017; dual degree"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Frankfurt",
+          "aliases": [
+            "Germany",
+            "SEI Frankfurt",
+            "SEI Europe"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 2,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "SEI European office opened 2002; an obscure SEI site like the live SEI Arlington.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cmnews/021121/021121_seieurope.html",
+              "type": "official",
+              "date": "2002-11",
+              "note": "\"Carnegie Mellon's SEI Opens Office in Frankfurt, Germany\": An der Welle 4, central Frankfurt"
+            },
+            {
+              "url": "https://static.hlt.bme.hu/semantics/external/pages/ACT-R/en.wikipedia.org/wiki/Carnegie_Mellon_University.html",
+              "type": "reference",
+              "date": "older revision",
+              "note": "Older Wikipedia CMU revision: SEI offices in Pittsburgh, Arlington and Frankfurt, Germany"
+            },
+            {
+              "url": "https://www.sourcewatch.org/index.php/Software_Engineering_Institute",
+              "type": "reference",
+              "date": "undated",
+              "note": "Search snippet: SEI offices at Redstone Arsenal, Arlington and Frankfurt"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Huntsville",
+          "aliases": [
+            "Alabama",
+            "Redstone Arsenal",
+            "SEI Huntsville"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "SEI office serving the Army at Redstone Arsenal; near-unknown to students.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cmnews/021121/021121_seieurope.html",
+              "type": "official",
+              "date": "2002-11",
+              "note": "\"the SEI has offices in Arlington, Va.; Denver, Colo.; and Huntsville, Ala.\""
+            },
+            {
+              "url": "https://www.sourcewatch.org/index.php/Software_Engineering_Institute",
+              "type": "reference",
+              "date": "undated",
+              "note": "Search snippet: SEI offices at Redstone Arsenal, Alabama; Arlington; Frankfurt"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Denver",
+          "aliases": [
+            "Colorado",
+            "SEI Denver"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "SEI office listed in 2002; historical and obscure.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cmnews/021121/021121_seieurope.html",
+              "type": "official",
+              "date": "2002-11",
+              "note": "\"the SEI has offices in Arlington, Va.; Denver, Colo.; and Huntsville, Ala.\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
         }
       ],
       "rejected": [
@@ -1329,7 +1596,7 @@
     {
       "id": "expand-pgh-tunnels",
       "q": "Name a Pittsburgh tunnel",
-      "status": "proposed",
+      "status": "rejected",
       "existingPrompt": "Name a Pittsburgh tunnel",
       "inclusionRule": "A named road, rail, transit or pedestrian tunnel in the City of Pittsburgh or elsewhere in Allegheny County, current or abandoned.",
       "edgeCases": [
@@ -1554,7 +1821,7 @@
     {
       "id": "expand-pgh-colleges",
       "q": "Name a Pittsburgh college or university (not CMU)",
-      "status": "proposed",
+      "status": "shipped",
       "existingPrompt": "Name a Pittsburgh college or university (not CMU)",
       "inclusionRule": "A degree- or diploma-granting college, seminary, nursing school or accredited career school whose main campus is or was in Allegheny County and that Wikipedia lists as a Pittsburgh institution; schools elsewhere in the metro (Greensburg, Washington, Latrobe, Beaver Falls, Ambridge) do not count.",
       "edgeCases": [
@@ -2169,7 +2436,7 @@
     {
       "id": "expand-mascot-spirit",
       "q": "Name a CMU mascot, symbol, or school-spirit thing",
-      "status": "proposed",
+      "status": "rejected",
       "existingPrompt": "Name a CMU mascot, symbol, or school-spirit thing",
       "inclusionRule": "An official or widely recognised CMU symbol, mascot item, song, color, cheer or spirit custom documented by CMU or a reference source.",
       "edgeCases": [
@@ -2471,7 +2738,7 @@
     {
       "id": "expand-companies",
       "q": "Name a company founded by CMU alumni or faculty",
-      "status": "proposed",
+      "status": "shipped",
       "existingPrompt": "Name a company founded by CMU alumni or faculty",
       "inclusionRule": "A company with at least one founder or founding CEO who was a CMU student, alum or faculty member at or before founding, per CMU or a reference source.",
       "edgeCases": [
@@ -3076,7 +3343,7 @@
     {
       "id": "expand-schenley",
       "q": "Name something in or next to Schenley Park",
-      "status": "proposed",
+      "status": "shipped",
       "existingPrompt": "Name something in or next to Schenley Park",
       "inclusionRule": "A named feature, structure, monument, road, event venue or institution inside Schenley Park (including Schenley Plaza) or directly bordering it, current or within living memory.",
       "edgeCases": [
@@ -3667,7 +3934,7 @@
     {
       "id": "expand-nobel",
       "q": "Name a Nobel laureate tied to CMU (faculty or alum)",
-      "status": "proposed",
+      "status": "shipped",
       "existingPrompt": "Name a Nobel laureate tied to CMU (faculty or alum)",
       "inclusionRule": "A laureate on CMU's official list of 21 Nobel laureates (faculty, researchers, postdocs and alumni).",
       "edgeCases": [
@@ -3729,7 +3996,7 @@
     {
       "id": "expand-varsity-opponents",
       "q": "Name a college CMU has faced in varsity sports (past or present)",
-      "status": "proposed",
+      "status": "shipped",
       "existingPrompt": null,
       "inclusionRule": "A college that is or was a conference-mate of a CMU varsity team (UAA; Centennial football 2025-; PAC football 2014-24 and full PAC 1968-90), or that a documented reference source names as a CMU/Carnegie Tech varsity opponent.",
       "edgeCases": [
@@ -4653,7 +4920,7 @@
     {
       "id": "expand-majors",
       "q": "Name a CMU major",
-      "status": "proposed",
+      "status": "shipped",
       "existingPrompt": "Name a CMU major",
       "inclusionRule": "An undergraduate major, additional major, BXA degree or named BFA/B.S. concentration listed on CMU Undergraduate Admission's Majors & Programs pages (Dec 2026). Tracks within a major and minors don't count.",
       "edgeCases": [

@@ -17,7 +17,7 @@ test('judge: typo tolerance, but not on numbers or tiny words', () => {
   assert.equal(judge(bridges, 'Panther Holow Bridge').tier, 'scotty');
   assert.equal(judge(courses, '15-112').tier, 'freshman');
   assert.equal(judge(courses, '15 112').tier, 'freshman');
-  assert.equal(judge(courses, '15-113').tier, null);
+  assert.equal(judge(courses, '15-119').tier, null, 'one digit off a real course is still a miss');
   assert.equal(judge(bridges, 'zzz').tier, null);
   const alums = PROMPTS.find((p) => p.q === 'Name a famous CMU alum or professor');
   assert.equal(judge(alums, 'romer').tier, null, 'one edit from Romero and Bomer: ambiguous, so a miss');
@@ -94,4 +94,9 @@ test('score bands and share text', () => {
   assert.equal(band(700).tier, 'scotty');
   const text = shareText('#3', [{ tier: 'scotty', points: 100 }, { tier: null, points: 0 }], 'https://x');
   assert.equal(text, 'Mellion #3 · 100/700 coats\n🟥⬛\nhttps://x');
+});
+
+test('quality gate: every prompt in the game has more than 15 answers', () => {
+  const thin = PROMPTS.map((p) => [p.q, TIER_ORDER.reduce((n, t) => n + [].concat(p[t] ?? []).length, 0)]).filter(([, n]) => n < 16);
+  assert.deepEqual(thin, []);
 });

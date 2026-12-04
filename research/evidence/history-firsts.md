@@ -89,3 +89,16 @@ Format: tier | status | canonical (aliases) | sources (type, date). Rationale.
 - Fetched: cmu.edu/about/history, Wikipedia CMU and CMU School of Design, INI history, cs.cmu.edu/education, hcii.cmu.edu/about, etc.cmu.edu/about, math.cmu.edu/~bscf/cfatcmu.html, Dietrich GCET story, CMU news 2012 privacy masters
 
 Reddit and social counts are 0 for every new answer: Reddit fetches are refused and no posts surfaced in snippets. That is not evidence of absence.
+
+## Round 4 (2026-12-04)
+
+Verified answers: 15 -> 16.
+
+- tenured | verified | Doctor of Arts (D.A., Doctor of Arts degree, DA degree) | https://en.wikipedia.org/wiki/Doctor_of_Arts (reference): CMU began the D.A. in 1967 and conferred "the first such Doctor of Arts degrees in the United States" in 1968, citing Journal of Higher Education 39(5), 1968 (citation not opened); https://www.cmu.edu/dietrich/history/department/index.html (official): History Department's D.A., discontinued 1985. Reviewer note: the "first" rests on the cited Wikipedia line.
+
+Not upgraded:
+- Mini-semester system: Tepper timeline (https://www.cmu.edu/tepper/anniversary/our-history/digital-timeline.html) dates it to 1970-71 as an "educational innovation" but makes no "first" claim.
+- Interaction design degree: the School of Design's own pages say "one of the first" master's programs worldwide, which fails the rule; Wikipedia's "first" stays single-source.
+- Rejected: ML PhD and Computational Biology (no "first" claim on the official pages fetched).
+
+Queries run (round 4): WebSearch Tepper mini-semester first; School of Design "first" interaction design; "Doctor of Arts" Carnegie Mellon first 1967. WebFetch: Tepper our-history and timeline, Wikipedia Doctor of Arts, CMU History Department pages, ml.cmu.edu PhD page, cmu.edu/cbd about.

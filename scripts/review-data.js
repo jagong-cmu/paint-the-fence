@@ -27,6 +27,7 @@ for (const p of PROMPTS) {
 }
 for (const { data } of loadDb()) {
   for (const p of data.prompts) {
+    if (p.status === 'shipped') continue; // already in prompts.js, shown as a live prompt
     const ct = computedTiers(p);
     rows.push({
       id: p.id, src: 'research', q: p.q, scope: 'cmu', cat: data.category, status: p.status,

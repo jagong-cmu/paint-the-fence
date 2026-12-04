@@ -5,7 +5,7 @@
     {
       "id": "life-campus-slang",
       "q": "Name a piece of CMU slang or insider vocabulary",
-      "status": "proposed",
+      "status": "shipped",
       "existingPrompt": null,
       "inclusionRule": "An informal word, nickname or phrase with a meaning specific to CMU (an unofficial name for a campus space or service, tradition jargon, or campus-life jargon) that is documented in CMU or student sources; official building names, course numbers and pure acronyms are excluded because other prompts cover them.",
       "edgeCases": [
@@ -438,9 +438,9 @@
           "aliases": [
             "StuCos"
           ],
-          "verification": "single-source",
+          "verification": "verified",
           "prevalence": {
-            "official": 0,
+            "official": 1,
             "studentPress": 1,
             "reddit": 0,
             "social": 0,
@@ -457,6 +457,12 @@
               "type": "studentPress",
               "date": "2026-02",
               "note": "Admissions student blog (third-year author)"
+            },
+            {
+              "url": "https://www.cmu.edu/stuco/",
+              "type": "official",
+              "date": "2026-12 (accessed)",
+              "note": "Round 4: official StuCo site; Student College set up in 2001 for student-designed, student-taught courses outside regular offerings"
             }
           ],
           "humanTier": null,
@@ -555,10 +561,10 @@
         {
           "canonical": "Midway",
           "aliases": [],
-          "verification": "single-source",
+          "verification": "verified",
           "prevalence": {
             "official": 0,
-            "studentPress": 0,
+            "studentPress": 1,
             "reddit": 0,
             "social": 0,
             "news": 0,
@@ -574,6 +580,12 @@
               "type": "reference",
               "date": "read 2026-12",
               "note": "Wikipedia: CMU traditions"
+            },
+            {
+              "url": "https://www.springcarnival.org/booth.shtml",
+              "type": "studentPress",
+              "date": "2026 (accessed 2026-12)",
+              "note": "Round 4: Spring Carnival Committee booth page: \"The booths are located on Midway, at the College of Fine Arts parking lot\"; \"All organizations move onto Midway the Friday night before Carnival weekend\"; categories include \"Independent & Blitz\", \"2026 Blitz Winners\""
             }
           ],
           "humanTier": null,
@@ -614,10 +626,10 @@
         {
           "canonical": "The Chute",
           "aliases": [],
-          "verification": "single-source",
+          "verification": "verified",
           "prevalence": {
-            "official": 0,
-            "studentPress": 0,
+            "official": 1,
+            "studentPress": 1,
             "reddit": 0,
             "social": 0,
             "news": 0,
@@ -633,6 +645,18 @@
               "type": "reference",
               "date": "read 2026-12",
               "note": "Wikipedia: CMU traditions"
+            },
+            {
+              "url": "https://cmubuggy.org/news/?p=7909",
+              "type": "studentPress",
+              "date": "undated",
+              "note": "Round 4 (search snippet): CMU Buggy Alumni course page; the Chute is the sharp right turn at the bottom of the freeroll where Schenley Drive meets Frew Street"
+            },
+            {
+              "url": "https://www.cmu.edu/mcs/news-events/2025/0402-go-inside-buggy-with-apex-driver-maggie-blair",
+              "type": "official",
+              "date": "2025-04",
+              "note": "Round 4 (search snippet): MCS profile of a buggy driver mentions the course's \"90 degree turn in The Chute\""
             }
           ],
           "humanTier": null,
@@ -672,10 +696,10 @@
           "aliases": [
             "Blitz"
           ],
-          "verification": "single-source",
+          "verification": "verified",
           "prevalence": {
             "official": 0,
-            "studentPress": 0,
+            "studentPress": 1,
             "reddit": 0,
             "social": 0,
             "news": 0,
@@ -691,6 +715,12 @@
               "type": "reference",
               "date": "read 2026-12",
               "note": "Wikipedia: CMU traditions"
+            },
+            {
+              "url": "https://www.springcarnival.org/booth.shtml",
+              "type": "studentPress",
+              "date": "2026 (accessed 2026-12)",
+              "note": "Round 4: Spring Carnival Committee booth page: \"The booths are located on Midway, at the College of Fine Arts parking lot\"; \"All organizations move onto Midway the Friday night before Carnival weekend\"; categories include \"Independent & Blitz\", \"2026 Blitz Winners\""
             }
           ],
           "humanTier": null,
@@ -852,7 +882,7 @@
     {
       "id": "life-dining-plan-terms",
       "q": "Name a CMU dining plan or a term from one",
-      "status": "proposed",
+      "status": "shipped",
       "existingPrompt": null,
       "inclusionRule": "The name of a current CMU dining plan, or a unit, currency, meal period, card or system that CMU Dining's own pages or agreements use to describe how students pay for campus food.",
       "edgeCases": [
@@ -1948,7 +1978,7 @@
     {
       "id": "life-food-trucks",
       "q": "Name a food truck that has served CMU's campus (past or present)",
-      "status": "proposed",
+      "status": "shipped",
       "existingPrompt": null,
       "inclusionRule": "A named food truck or truck concept documented as parked or serving on CMU's campus (including the university-run Tartan Express, the vendors that ran it, and trucks booked for official CMU truck events); a restaurant counts only for the period it served from a truck on campus.",
       "edgeCases": [
@@ -2193,7 +2223,7 @@
           ],
           "verification": "verified",
           "prevalence": {
-            "official": 1,
+            "official": 2,
             "studentPress": 1,
             "reddit": 0,
             "social": 0,
@@ -2216,6 +2246,12 @@
               "type": "studentPress",
               "date": "2024-09",
               "note": "\"food truck dining option located at Legacy Plaza\"; moved into the Tartan Food Truck for the semester"
+            },
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2021/november/tartan-community-day.html",
+              "type": "official",
+              "date": "2021-11",
+              "note": "Round 4: Piper, Tartan Community Day 2021 food truck fest: \"Food truck options include Main Squeeze Food Truck, Vagabond Tacos, Billu's Indian Grill, Revival Chili, Halal PGH, Cousins Maine Lobster, La Palapa, Jim and Benny's Chicken Shack, PGH Crepes, Mr. Bulgogi, and more!\""
             }
           ],
           "humanTier": null,
@@ -2453,9 +2489,9 @@
         {
           "canonical": "Revival Chili",
           "aliases": [],
-          "verification": "single-source",
+          "verification": "verified",
           "prevalence": {
-            "official": 1,
+            "official": 2,
             "studentPress": 0,
             "reddit": 0,
             "social": 0,
@@ -2465,13 +2501,19 @@
             "firstMonth": false
           },
           "suggestedTier": "tenured",
-          "tierRationale": "Tartan Community Day 2022 only; snippet of a page now 404.",
+          "tierRationale": "Served at Tartan Community Day food truck fests in 2021 and 2022 (two CMU pages).",
           "evidence": [
             {
               "url": "https://www.cmu.edu/leadership/the-provost/provost-initiatives/tcd-2022-food-truck-fest.html",
               "type": "official",
               "date": "2022-10",
               "note": "Tartan Community Day food truck fest; search snippet only, page now 404"
+            },
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2021/november/tartan-community-day.html",
+              "type": "official",
+              "date": "2021-11",
+              "note": "Round 4: Piper, Tartan Community Day 2021 food truck fest: \"Food truck options include Main Squeeze Food Truck, Vagabond Tacos, Billu's Indian Grill, Revival Chili, Halal PGH, Cousins Maine Lobster, La Palapa, Jim and Benny's Chicken Shack, PGH Crepes, Mr. Bulgogi, and more!\""
             }
           ],
           "humanTier": null,
@@ -2568,6 +2610,244 @@
           "humanNotes": ""
         },
         {
+          "canonical": "Main Squeeze Food Truck",
+          "aliases": [
+            "Main Squeeze"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Visiting truck at Tartan Community Day 2021 only (official CMU page); one-day visitor, deep cut.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2021/november/tartan-community-day.html",
+              "type": "official",
+              "date": "2021-11",
+              "note": "Round 4: Piper, Tartan Community Day 2021 food truck fest: \"Food truck options include Main Squeeze Food Truck, Vagabond Tacos, Billu's Indian Grill, Revival Chili, Halal PGH, Cousins Maine Lobster, La Palapa, Jim and Benny's Chicken Shack, PGH Crepes, Mr. Bulgogi, and more!\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Vagabond Tacos",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Visiting truck at Tartan Community Day 2021 only (official CMU page); one-day visitor, deep cut.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2021/november/tartan-community-day.html",
+              "type": "official",
+              "date": "2021-11",
+              "note": "Round 4: Piper, Tartan Community Day 2021 food truck fest: \"Food truck options include Main Squeeze Food Truck, Vagabond Tacos, Billu's Indian Grill, Revival Chili, Halal PGH, Cousins Maine Lobster, La Palapa, Jim and Benny's Chicken Shack, PGH Crepes, Mr. Bulgogi, and more!\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Billu's Indian Grill",
+          "aliases": [
+            "Billu's",
+            "Billus"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Visiting truck at Tartan Community Day 2021 only (official CMU page); one-day visitor, deep cut.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2021/november/tartan-community-day.html",
+              "type": "official",
+              "date": "2021-11",
+              "note": "Round 4: Piper, Tartan Community Day 2021 food truck fest: \"Food truck options include Main Squeeze Food Truck, Vagabond Tacos, Billu's Indian Grill, Revival Chili, Halal PGH, Cousins Maine Lobster, La Palapa, Jim and Benny's Chicken Shack, PGH Crepes, Mr. Bulgogi, and more!\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Halal PGH",
+          "aliases": [
+            "Halal Pittsburgh"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Visiting truck at Tartan Community Day 2021 only (official CMU page); one-day visitor, deep cut.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2021/november/tartan-community-day.html",
+              "type": "official",
+              "date": "2021-11",
+              "note": "Round 4: Piper, Tartan Community Day 2021 food truck fest: \"Food truck options include Main Squeeze Food Truck, Vagabond Tacos, Billu's Indian Grill, Revival Chili, Halal PGH, Cousins Maine Lobster, La Palapa, Jim and Benny's Chicken Shack, PGH Crepes, Mr. Bulgogi, and more!\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Cousins Maine Lobster",
+          "aliases": [
+            "Cousins"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Visiting truck at Tartan Community Day 2021 (official CMU page); a well-known regional truck, so a little more guessable than the other one-day visitors.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2021/november/tartan-community-day.html",
+              "type": "official",
+              "date": "2021-11",
+              "note": "Round 4: Piper, Tartan Community Day 2021 food truck fest: \"Food truck options include Main Squeeze Food Truck, Vagabond Tacos, Billu's Indian Grill, Revival Chili, Halal PGH, Cousins Maine Lobster, La Palapa, Jim and Benny's Chicken Shack, PGH Crepes, Mr. Bulgogi, and more!\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "La Palapa",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Visiting truck at Tartan Community Day 2021 only (official CMU page); one-day visitor, deep cut.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2021/november/tartan-community-day.html",
+              "type": "official",
+              "date": "2021-11",
+              "note": "Round 4: Piper, Tartan Community Day 2021 food truck fest: \"Food truck options include Main Squeeze Food Truck, Vagabond Tacos, Billu's Indian Grill, Revival Chili, Halal PGH, Cousins Maine Lobster, La Palapa, Jim and Benny's Chicken Shack, PGH Crepes, Mr. Bulgogi, and more!\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Jim and Benny's Chicken Shack",
+          "aliases": [
+            "Jim and Benny's",
+            "Jim & Benny's"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Visiting truck at Tartan Community Day 2021 only (official CMU page); one-day visitor, deep cut.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2021/november/tartan-community-day.html",
+              "type": "official",
+              "date": "2021-11",
+              "note": "Round 4: Piper, Tartan Community Day 2021 food truck fest: \"Food truck options include Main Squeeze Food Truck, Vagabond Tacos, Billu's Indian Grill, Revival Chili, Halal PGH, Cousins Maine Lobster, La Palapa, Jim and Benny's Chicken Shack, PGH Crepes, Mr. Bulgogi, and more!\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "PGH Crepes",
+          "aliases": [
+            "Pittsburgh Crepes"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Visiting truck at Tartan Community Day 2021 (official CMU page); a well-known regional truck, so a little more guessable than the other one-day visitors.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2021/november/tartan-community-day.html",
+              "type": "official",
+              "date": "2021-11",
+              "note": "Round 4: Piper, Tartan Community Day 2021 food truck fest: \"Food truck options include Main Squeeze Food Truck, Vagabond Tacos, Billu's Indian Grill, Revival Chili, Halal PGH, Cousins Maine Lobster, La Palapa, Jim and Benny's Chicken Shack, PGH Crepes, Mr. Bulgogi, and more!\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
           "canonical": "Sree's Foods",
           "aliases": [
             "Sree's",
@@ -2640,7 +2920,7 @@
     {
       "id": "life-housing-terms",
       "q": "Name a CMU housing or res-life term",
-      "status": "proposed",
+      "status": "shipped",
       "existingPrompt": null,
       "inclusionRule": "A named step, document, list, process or residential staff/student-government role in CMU Housing Services' room selection and residential life, as named on cmu.edu/housing pages (residence hall names are excluded; they have their own prompt).",
       "edgeCases": [
@@ -3520,7 +3800,7 @@
     {
       "id": "life-dining-spots-expansion",
       "q": "Name a CMU dining spot (past or present)",
-      "status": "proposed",
+      "status": "shipped",
       "existingPrompt": "Name a CMU dining spot (past or present)",
       "inclusionRule": "A named on-campus dining location or concept run by or for CMU Dining (current or closed), as listed in CMU Dining or Piper directories or in named press; only answers missing from the existing prompt are listed here.",
       "edgeCases": [

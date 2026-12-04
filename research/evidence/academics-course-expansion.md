@@ -59,3 +59,9 @@ Only answers missing from the existing prompt are listed. Merge note: the existi
 - Fetched 13 student course-review blogs (hachiyuki8, jeffreytsaw, louissloot, jmmclaug201, raunak-sood2003, thenumb.at, lawrencefeng17, yinggggfeng, edwardf8, alisonding357, mdkar, personal-site-clz, cmu-hkn guide) and tallied every course number and professor named; this tally is the student-voice prevalence count for every prompt below.
 - Same student-blog corpus as above; checked each candidate against the existing prompt in prompts.js
 - Fetched www.cs.cmu.edu/~113/ (15-113 Effective Coding with AI)
+
+## Round 4 (2026-12-04)
+
+Upgraded to verified via the official ScottyLabs course API (read):
+- 15-388 Practical Data Science (crosslisted 15-688).
+- 79-345 Roots of Rock & Roll (History).

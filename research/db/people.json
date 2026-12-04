@@ -5,7 +5,7 @@
     {
       "id": "people-drama-alumni",
       "q": "Name a CMU School of Drama alum",
-      "status": "proposed",
+      "status": "shipped",
       "existingPrompt": null,
       "inclusionRule": "A person who studied in the Carnegie Tech / CMU drama department or School of Drama as a degree student (graduated or attended at least a term), in any discipline (acting, music theatre, directing, design, dramatic writing); pre-college summer students and faculty who did not study there do not count.",
       "edgeCases": [
@@ -1562,7 +1562,7 @@
     {
       "id": "people-award-winners",
       "q": "Name a CMU alum who won an Oscar, Emmy, Grammy or Tony",
-      "status": "proposed",
+      "status": "shipped",
       "existingPrompt": null,
       "inclusionRule": "A person who studied at Carnegie Tech/CMU (degree or enrolled at least a term) and personally won at least one Academy Award, Emmy (Primetime or Daytime), Grammy or Tony, including special Tonys and producer credits on a winning show; nominations, honorary CMU degrees and faculty-only ties do not count.",
       "edgeCases": [
@@ -2827,7 +2827,7 @@
     {
       "id": "people-commencement-honorees",
       "q": "Name a CMU commencement speaker or honorary degree recipient",
-      "status": "proposed",
+      "status": "shipped",
       "existingPrompt": null,
       "inclusionRule": "A person who gave a keynote or main-ceremony address at a CMU university commencement, or who received an honorary CMU degree, as recorded on an official cmu.edu page (2007 to 2026 in this pass); student speakers and college diploma-ceremony speakers count only if they also received an honorary degree.",
       "edgeCases": [
@@ -3999,7 +3999,7 @@
     {
       "id": "people-tech-leaders",
       "q": "Name a CMU alum who founded or led a tech company",
-      "status": "proposed",
+      "status": "shipped",
       "existingPrompt": null,
       "inclusionRule": "A person who earned a CMU/Carnegie Tech degree (or enrolled in a degree program) and was a founder, co-founder, CEO, president or C-suite executive of a technology or internet company; pure researchers, engineers, investors, finance and non-tech CEOs do not count.",
       "edgeCases": [
@@ -4673,6 +4673,99 @@
           "humanTier": null,
           "humanStatus": null,
           "humanNotes": ""
+        },
+        {
+          "canonical": "Michael Mauldin",
+          "aliases": [
+            "Mauldin",
+            "Fuzzy Mauldin",
+            "Michael Loren Mauldin"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Created Lycos at CMU in 1994; the Lycos story is CMU lore but his name is not.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Michael_Loren_Mauldin",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "CMU MS 1983 and PhD 1989; \"created Lycos from 3 pages of code\" while at CMU in 1994"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Avie Tevanian",
+          "aliases": [
+            "Tevanian",
+            "Avadis Tevanian"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "CMU MS/PhD (Mach); NeXT VP of software, Apple SVP and chief software technology officer; known to OS buffs.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Avie_Tevanian",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "\"M.S. and Ph.D. degrees in computer science from Carnegie Mellon University\"; Apple SVP software engineering 1997-2003, then chief software technology officer"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Chris Urmson",
+          "aliases": [
+            "Urmson"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "CMU robotics PhD (2005), co-founder and CEO of Aurora Innovation; known in Pittsburgh self-driving circles.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Chris_Urmson",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "PhD in robotics from CMU (2005); co-founded Aurora Innovation in 2017 and serves as its CEO"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
         }
       ],
       "rejected": [
@@ -4707,13 +4800,17 @@
         {
           "candidate": "Gela Nash-Taylor",
           "reason": "Juicy Couture co-founder (cmu.edu/brag); fashion, not tech."
+        },
+        {
+          "candidate": "Bryan Salesky",
+          "reason": "Argo AI co-founder and CEO, but the Argo AI article shows only NREC employment at CMU, not a CMU degree; not verified as an alum."
         }
       ]
     },
     {
       "id": "people-visual-artists",
       "q": "Name a visual artist who studied at CMU",
-      "status": "proposed",
+      "status": "shipped",
       "existingPrompt": null,
       "inclusionRule": "A painter, sculptor, printmaker, cartoonist, illustrator or graphic designer known for that work, who studied at Carnegie Tech/CMU (degree or enrolled at least a term); filmmakers, architects known for buildings, and fashion entrepreneurs do not count.",
       "edgeCases": [

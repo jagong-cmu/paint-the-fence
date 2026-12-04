@@ -92,3 +92,13 @@ Format: tier | status | canonical (aliases) | sources (type, date). Rationale.
 - Fetched: cmu.edu/125 bygone-carnival, carnival-100, campus-life; CMU news 2021 tartan-traditions; Tartan buildings of yesteryear 1-2; the-tartan.org search "forgotten tradition"
 
 Reddit and social counts are 0 for every new answer: Reddit fetches are refused and no posts surfaced in snippets. That is not evidence of absence.
+
+## Round 4 (2026-12-04)
+
+Verified answers: 13 -> 14. Cannot honestly reach 16 this round.
+
+- grad | verified | Senior Fence (Seniors-only Fence, Senior Fence sitting) | https://www.cmu.edu/125/stories/fence-history.html (official): Fence "originally built as a meeting place for seniors", evolved to painting by the 1960s; https://www.cmu.edu/stugov/fence/index.html (official, search snippet): class of 1923 built the "Senior Fence", non-seniors reprimanded for sitting there, tradition faded; https://the-tartan.org/2025/12/08/the-cmu-buildings-of-yesteryear-part-3/ (studentPress): "only seniors were allowed to hang out around it".
+
+Still single-source after targeted searches: Migratory Dance (no second source; search for the phrase returned nothing), Call Day, Color Day (a Historic Pittsburgh "Color Day" item is Pennsylvania College for Women, not CMU), Mustache-growing contest, Union afternoon tea. New lead, single-source: egg-and-spoon roller-skating relay (https://news.pantheon.cmu.edu/stories/archives/2022/april/popular-spring-carnival-events-evolve-over-time); not added.
+
+Queries run (round 4): WebSearch Fence "only seniors"/"senior fence"; MMCC "Call Day"/"Color Day"/"Migratory"; "migratory dance" Carnegie Tech. WebFetch: cmu.edu/125 bygone-carnival, carnival-100, campus-life, fence-history; CMU news 2021 tartan-traditions; Wikipedia CMU traditions; FSL history; CMU news 2022 Carnival evolution; Tartan searches (mustache, senior fence, carnival history).

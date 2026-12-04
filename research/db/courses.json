@@ -5,7 +5,7 @@
     {
       "id": "courses-all-colleges",
       "q": "Name a CMU course (number or name)",
-      "status": "proposed",
+      "status": "shipped",
       "existingPrompt": "Name a CMU course (number or name)",
       "inclusionRule": "Any undergraduate-numbered course (xx-000 to xx-599, plus a few famous grad courses not already live) from any CMU college that actually ran in Pittsburgh in at least one of Fall 2025, Spring 2026, Fall 2026 or Spring 2027 per the official Schedule of Classes, excluding generic titles that cannot identify one course; this entry lists only answers missing from the live prompt and the round-1 expansion.",
       "edgeCases": [
@@ -97118,7 +97118,7 @@
     {
       "id": "courses-statistics",
       "q": "Name a CMU statistics course (36-xxx)",
-      "status": "proposed",
+      "status": "shipped",
       "existingPrompt": null,
       "inclusionRule": "Any course with a 36- (Statistics & Data Science) number that ran in Pittsburgh in at least one of Fall 2025, Spring 2026, Fall 2026 or Spring 2027 (graduate numbers included); generic titles (Independent Study, Undergraduate Research, Special Topics shells, Study Abroad) are excluded. Answer by number or title.",
       "edgeCases": [
@@ -98640,7 +98640,7 @@
     {
       "id": "courses-dietrich",
       "q": "Name a CMU Dietrich College course",
-      "status": "proposed",
+      "status": "shipped",
       "existingPrompt": null,
       "inclusionRule": "Any course numbered in a Dietrich College department (36 Statistics & Data Science, 66/65 Dietrich interdisciplinary, 67 Information Systems, 73 Economics, 76 English, 79 History, 80 Philosophy, 82 Languages, 84 Institute for Strategy & Technology, 85 Psychology, 88 Social & Decision Sciences) that ran in Pittsburgh in Fall 2025-Spring 2027; generic titles excluded.",
       "edgeCases": [
@@ -100324,7 +100324,7 @@
     {
       "id": "courses-business",
       "q": "Name a Tepper or Heinz course",
-      "status": "proposed",
+      "status": "shipped",
       "existingPrompt": null,
       "inclusionRule": "Any course numbered 70- (Tepper undergraduate business) or 90-/91-/93-/94-/95- (Heinz College) that ran in Pittsburgh in Fall 2025-Spring 2027, undergraduate or graduate; generic titles excluded.",
       "edgeCases": [
@@ -101954,7 +101954,7 @@
     {
       "id": "courses-cfa",
       "q": "Name a CMU College of Fine Arts course",
-      "status": "proposed",
+      "status": "shipped",
       "existingPrompt": null,
       "inclusionRule": "Any course numbered 48 (Architecture), 51 (Design), 54 (Drama), 57 (Music), 60 (Art) or 62 (CFA interdisciplinary, incl. IDeATe and the glass studio) that ran in Pittsburgh in Fall 2025-Spring 2027; per-student lesson slots, recitals and production-crew credits excluded.",
       "edgeCases": [

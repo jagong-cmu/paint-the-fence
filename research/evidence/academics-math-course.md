@@ -64,3 +64,15 @@ coursecatalog.web.cmu.edu refused the TLS certificate and Wayback was not fetcha
 - John Mackey Carnegie Mellon math teaching professor 21-127 15-151 award
 - Po-Shen Loh Carnegie Mellon math professor Putnam team coach
 - Fetched three official math sample schedules, HKN math requirements, math.cmu.edu/~ploh/cmu.shtml
+
+## Round 4 (2026-12-04)
+
+Upgraded to verified (official ScottyLabs course API, official SOC data, read):
+- 21-269 Vector Analysis: course.apis.scottylabs.org/courses?courseID=21-269 ("Vector Analysis", 12 units, honors version of 21-268).
+- 21-254 Linear Algebra and Vector Calculus for Engineers: course.apis.scottylabs.org/courses?courseID=21-254 (11 units).
+
+Added (verified):
+- **21-301 Combinatorics** | grad | API (offered every semester 2024-2027) + math.cmu.edu/users/mtait/301/syllabus.pdf (snippet)
+- **21-235 Mathematical Studies Analysis I** (Math Studies) | grad | API (every fall 2021-2026) + cmu.edu/math/undergrad/faq.html (honors version of 21-355; snippet)
+- **21-237 Mathematical Studies Algebra I** | tenured | API + cmu.edu/math/undergrad/faq.html (honors version of 21-373; snippet)
+- **21-484 Graph Theory** | tenured | API (2023-2027) + math.cmu.edu/~jmackey/math484/syll_484.html (snippet)

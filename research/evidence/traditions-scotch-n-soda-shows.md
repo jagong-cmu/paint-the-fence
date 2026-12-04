@@ -67,3 +67,33 @@
 - Search budget (shared, 200/turn) was exhausted before Reddit/social sweeps; Reddit, Instagram, TikTok counts are 0 because none were seen, not because none exist.
 
 Prevalence counts in the db are the number of distinct URLs listed as evidence for each answer, by source type.
+
+## Round 4 (2026-12-04): rescue to 16+
+
+Verified answers: 10 -> 20. Freshman answer now verified: Come From Away (April 2026 Carnival musical). Gem unchanged: All in a Dormitory.
+
+### Upgraded single-source -> verified (club gallery + independent Tartan coverage)
+
+- Come From Away: https://the-tartan.org/2026/04/20/come-from-away-tells-a-touching-story-of-beauty-arising-from-tragedy/ (2026-04), "Scotch'n'Soda's carnival show, 'Come From Away'".
+- Oklahoma!: https://the-tartan.org/2025/04/14/oklahoma-brings-cmu-a-beautiful-weekend/ (2025-04), S'n'S Carnival show.
+- Alice By Heart: https://the-tartan.org/2025/10/27/scotch-n-sodas-alice-by-heart-is-full-of-heart/ (2025-10).
+- The Little Mermaid: https://the-tartan.org/2024/04/15/the-little-mermaid-review/ and https://the-tartan.org/2024/04/15/students-enjoy-carnival-despite-rainy-weather/ (2024-04), Carnival 2024.
+- Carrie: https://the-tartan.org/2023/11/06/wills-review-of-carrie/ (read) and https://the-tartan.org/2023/11/06/annas-review-of-carrie/ (title seen), 2023-11.
+- These Shining Lives: https://the-tartan.org/2025/12/08/these-shining-lives-showcases-love-as-an-antidote-to-time/ (2025-12), staged Dec. 5-6.
+
+### New answers
+
+- tenured | verified | Chicago (Chicago the Musical) | https://www.cmu.edu/news/stories/archives/2018/april/spring-carnival-media-traffic-advisory.html (official, 2018-04), heading "Scotch 'n' Soda Theatre presents 'Chicago'". 2018 Carnival show.
+- tenured | verified | The Death of Don Juan | gallery (Dec 2023) + https://the-tartan.org/2023/12/10/the-death-of-don-juan-review/ (2023-12). Student-written original; moved out of the rejected list.
+- tenured | verified | Horse Girls | gallery (Dec 2024) + https://the-tartan.org/2024/12/09/scotchnsodas-horse-girls-is-surreal-and-entertaining/ (2024-12). Moved out of the rejected list.
+- tenured | verified | The Unicorn in Captivity | gallery (Feb 2026) + https://the-tartan.org/2026/02/09/the-unicorn-in-captivity-captivates-audiences/ (2026-02), "presented by Scotch'n'Soda". Moved out of the rejected list.
+- grad | single-source | Into the Woods | https://the-tartan.org/2024/11/04/a-review-of-scotch-n-sodas-production-of-into-the-woods/ (2024-11), fall 2024 musical. Not on the club's gallery page; needs a second source.
+
+### Still single-source
+
+Pippin (tryhard; Wikipedia only), Rent, Cul-de-sac, Little Women, Little Shop of Horrors, The Rocky Horror Show, Catch Me If You Can, Eurydice, The Bald Soprano, The Zoo Story, No Strings, Into the Woods. Tartan site search for Rocky Horror, Cul-de-sac and Little Women found no matching coverage.
+
+### Queries run (round 4)
+
+- WebSearch: Scotch'n'Soda "Little Mermaid" OR "Rent" Carnival Carnegie Mellon 2024 2022 (surfaced the 2018 Chicago advisory)
+- WebFetch: snstheatre.org/all_galleries; the-tartan.org search for scotch n soda, come from away, little mermaid, carrie musical, these shining lives, cul-de-sac, unicorn in captivity, horse girls, rocky horror; the Tartan articles above; CMU news 2018 advisory, 2026 Carnival story, piper 2016, parents 2021 (no titles in the last three).

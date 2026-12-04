@@ -43,3 +43,15 @@
 - WebSearch: reddit cmu 15-213 sfslab OR "c programming lab" (no Reddit threads returned)
 - WebFetch: csapp.cs.cmu.edu/3e/labs.html; ~213/labs.html; ~213/schedule.html; 15213-f02, f98, f99, f00, f11 course pages; 15213-m25 file systems lecture PDF (F17 page needed CMU login)
 - Reddit: plain "reddit cmu ..." queries returned no Reddit URLs, so reddit counts are 0 (needs a human pass).
+
+## Round 4 (Dec 2026)
+
+Live 10 + round-2 4 = 14; two verified additions bring the merged prompt to 16.
+
+- **Cord Lab** [Cordlab | Cord | Cord Lab 0]: tenured, verified. The 15-513 version of L0 in summer terms (the inclusion rule covers the 15-513 cross-list). Sources: https://www.cs.cmu.edu/afs/cs/academic/class/15213-m22/www/labs.html (official, Summer 2022: "C Programming Lab (213) / Cord Lab (513)"); https://www.cs.cmu.edu/afs/cs.cmu.edu/academic/class/15213-m25/www/labs.html (official, Summer 2025: "C Programming / Cord Lab").
+- **Garbage Collector Lab** [Garbage Collection Lab | Garbage Collector | Conservative Garbage Collector | GC]: tenured, verified. Spring 2000 and Spring 2001 L3. Sources: https://www.cs.cmu.edu/afs/cs/academic/class/15213-s00/L3/L3.ps (official handout, 2000-03: "Lab Assignment L3: Implementing a Conservative Garbage Collector", a mark-and-sweep collector for C); https://www.cs.cmu.edu/afs/cs/academic/class/15213-s00/www/L3.html (official, 2000: "Garbage Collection Statistics"); https://www.cs.cmu.edu/afs/cs/academic/class/15213-s01/www/L3.html (official, 2001: "garbage collection stats", "The lab that gives 213 its zip").
+- "GC Lab" was left out as an alias because it is one typo from the existing "C Lab" alias of C Programming Lab.
+
+Rejected this round: S00 L5 chat server (same lab as Chat Client Lab); S01 L4 heat-diffusion optimisation (a Performance Lab variant).
+
+Pages checked: 15213-s00, f00, s01 assigns pages and their L1-L5 pages; f01, f02, s03 labs pages (all labs already listed); m22 and m25 labs pages. F16-F24 and S18-M24 pages redirect to CMU login, so they were not read.

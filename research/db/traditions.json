@@ -5,7 +5,7 @@
     {
       "id": "traditions-buggy-terms",
       "q": "Name a Buggy (Sweepstakes) term, role, or course feature",
-      "status": "proposed",
+      "status": "shipped",
       "existingPrompt": null,
       "inclusionRule": "A word or phrase with a specific meaning in CMU Sweepstakes: a role, race-format term, safety test, piece of buggy equipment, award, or a named part of the course, as used in the Sweepstakes rules, by the BAA (cmubuggy.org) or in CMU coverage; organisation names and individual buggy names are excluded (organisations are their own prompt).",
       "edgeCases": [
@@ -1525,7 +1525,7 @@
     {
       "id": "traditions-carnival-themes",
       "q": "Name a Spring Carnival theme (any year)",
-      "status": "proposed",
+      "status": "shipped",
       "existingPrompt": null,
       "inclusionRule": "The official university-wide Spring Carnival (Booth) theme for a given year, as named by the Spring Carnival Committee or CMU news; individual booth themes do not count.",
       "edgeCases": [
@@ -2249,7 +2249,7 @@
     {
       "id": "traditions-carnival-concert-acts",
       "q": "Name a musician or band that played a CMU Spring Carnival concert",
-      "status": "proposed",
+      "status": "shipped",
       "existingPrompt": null,
       "inclusionRule": "A musical act (headliner or opener) booked for the Spring Carnival concert or Carnival-weekend dance, as reported by CMU, the Activities Board, The Tartan or named news; comedians and student groups (Kiltie Band, a cappella) are excluded.",
       "edgeCases": [
@@ -3249,7 +3249,7 @@
     {
       "id": "traditions-scotch-n-soda-shows",
       "q": "Name a show Scotch'n'Soda has staged (Carnival musical or any other)",
-      "status": "proposed",
+      "status": "shipped",
       "existingPrompt": null,
       "inclusionRule": "A titled production staged by Scotch'n'Soda Theatre or its direct predecessors (White Friars Club, Bacchanalians), any year, per the club's own site, Wikipedia or CMU pages; works written by S'n'S alumni but not staged by the club (Godspell, Wicked) do not count.",
       "edgeCases": [
@@ -3264,10 +3264,10 @@
         {
           "canonical": "Come From Away",
           "aliases": [],
-          "verification": "single-source",
+          "verification": "verified",
           "prevalence": {
             "official": 0,
-            "studentPress": 1,
+            "studentPress": 2,
             "reddit": 0,
             "social": 0,
             "news": 0,
@@ -3283,6 +3283,12 @@
               "type": "studentPress",
               "date": "2026",
               "note": "Scotch'n'Soda photo galleries, productions Oct 2019-Apr 2026"
+            },
+            {
+              "url": "https://the-tartan.org/2026/04/20/come-from-away-tells-a-touching-story-of-beauty-arising-from-tragedy/",
+              "type": "studentPress",
+              "date": "2026-04",
+              "note": "Tartan review: \"Scotch'n'Soda's carnival show, 'Come From Away'\", five performances over Carnival"
             }
           ],
           "humanTier": null,
@@ -3331,10 +3337,10 @@
           "aliases": [
             "Oklahoma"
           ],
-          "verification": "single-source",
+          "verification": "verified",
           "prevalence": {
             "official": 0,
-            "studentPress": 1,
+            "studentPress": 2,
             "reddit": 0,
             "social": 0,
             "news": 0,
@@ -3350,6 +3356,12 @@
               "type": "studentPress",
               "date": "2026",
               "note": "Scotch'n'Soda photo galleries, productions Oct 2019-Apr 2026"
+            },
+            {
+              "url": "https://the-tartan.org/2025/04/14/oklahoma-brings-cmu-a-beautiful-weekend/",
+              "type": "studentPress",
+              "date": "2025-04",
+              "note": "Tartan review: Scotch'n'Soda's Carnival show \"Oklahoma!\""
             }
           ],
           "humanTier": null,
@@ -3361,10 +3373,10 @@
           "aliases": [
             "Little Mermaid"
           ],
-          "verification": "single-source",
+          "verification": "verified",
           "prevalence": {
             "official": 0,
-            "studentPress": 1,
+            "studentPress": 3,
             "reddit": 0,
             "social": 0,
             "news": 0,
@@ -3380,6 +3392,18 @@
               "type": "studentPress",
               "date": "2026",
               "note": "Scotch'n'Soda photo galleries, productions Oct 2019-Apr 2026"
+            },
+            {
+              "url": "https://the-tartan.org/2024/04/15/the-little-mermaid-review/",
+              "type": "studentPress",
+              "date": "2024-04",
+              "note": "Tartan review: \"This Carnival weekend, Scotch'n'Soda's production of Disney's 'The Little Mermaid'\""
+            },
+            {
+              "url": "https://the-tartan.org/2024/04/15/students-enjoy-carnival-despite-rainy-weather/",
+              "type": "studentPress",
+              "date": "2024-04",
+              "note": "Tartan Carnival recap: long line \"to see Scotch'n'Soda's 'The Little Mermaid'\""
             }
           ],
           "humanTier": null,
@@ -3847,10 +3871,10 @@
           "aliases": [
             "Carrie the Musical"
           ],
-          "verification": "single-source",
+          "verification": "verified",
           "prevalence": {
             "official": 0,
-            "studentPress": 1,
+            "studentPress": 3,
             "reddit": 0,
             "social": 0,
             "news": 0,
@@ -3866,6 +3890,18 @@
               "type": "studentPress",
               "date": "2026",
               "note": "Scotch'n'Soda photo galleries, productions Oct 2019-Apr 2026"
+            },
+            {
+              "url": "https://the-tartan.org/2023/11/06/wills-review-of-carrie/",
+              "type": "studentPress",
+              "date": "2023-11",
+              "note": "Tartan review of \"Scotch'n'Soda's production of 'Carrie,' the Musical\""
+            },
+            {
+              "url": "https://the-tartan.org/2023/11/06/annas-review-of-carrie/",
+              "type": "studentPress",
+              "date": "2023-11",
+              "note": "Second Tartan review of Carrie (title seen in Tartan search)"
             }
           ],
           "humanTier": null,
@@ -3903,10 +3939,10 @@
         {
           "canonical": "Alice By Heart",
           "aliases": [],
-          "verification": "single-source",
+          "verification": "verified",
           "prevalence": {
             "official": 0,
-            "studentPress": 1,
+            "studentPress": 2,
             "reddit": 0,
             "social": 0,
             "news": 0,
@@ -3922,6 +3958,12 @@
               "type": "studentPress",
               "date": "2026",
               "note": "Scotch'n'Soda photo galleries, productions Oct 2019-Apr 2026"
+            },
+            {
+              "url": "https://the-tartan.org/2025/10/27/scotch-n-sodas-alice-by-heart-is-full-of-heart/",
+              "type": "studentPress",
+              "date": "2025-10",
+              "note": "Tartan headline: \"Scotch 'n' Soda's 'Alice by Heart' is full of heart\""
             }
           ],
           "humanTier": null,
@@ -3931,10 +3973,10 @@
         {
           "canonical": "These Shining Lives",
           "aliases": [],
-          "verification": "single-source",
+          "verification": "verified",
           "prevalence": {
             "official": 0,
-            "studentPress": 1,
+            "studentPress": 2,
             "reddit": 0,
             "social": 0,
             "news": 0,
@@ -3950,6 +3992,12 @@
               "type": "studentPress",
               "date": "2026",
               "note": "Scotch'n'Soda photo galleries, productions Oct 2019-Apr 2026"
+            },
+            {
+              "url": "https://the-tartan.org/2025/12/08/these-shining-lives-showcases-love-as-an-antidote-to-time/",
+              "type": "studentPress",
+              "date": "2025-12",
+              "note": "Tartan review: Scotch'n'Soda staged \"These Shining Lives\" on Dec. 5 and 6"
             }
           ],
           "humanTier": null,
@@ -4077,6 +4125,170 @@
           "humanTier": null,
           "humanStatus": null,
           "humanNotes": ""
+        },
+        {
+          "canonical": "Chicago",
+          "aliases": [
+            "Chicago the Musical"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "2018 Carnival show; a famous title some might guess, but few students remember which year S'n'S did it.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2018/april/spring-carnival-media-traffic-advisory.html",
+              "type": "official",
+              "date": "2018-04",
+              "note": "CMU News 2018 Carnival advisory: heading \"Scotch 'n' Soda Theatre presents 'Chicago'\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "The Death of Don Juan",
+          "aliases": [
+            "Death of Don Juan"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 2,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Dec 2023 student-written play; known only to theatre-goers.",
+          "evidence": [
+            {
+              "url": "https://www.snstheatre.org/all_galleries",
+              "type": "studentPress",
+              "date": "2026",
+              "note": "Gallery: The Death of Don Juan, December 2023"
+            },
+            {
+              "url": "https://the-tartan.org/2023/12/10/the-death-of-don-juan-review/",
+              "type": "studentPress",
+              "date": "2023-12",
+              "note": "Tartan review: Scotch'n'Soda production, original script by a CMU student"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Horse Girls",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 2,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Dec 2024 small production; deep cut.",
+          "evidence": [
+            {
+              "url": "https://www.snstheatre.org/all_galleries",
+              "type": "studentPress",
+              "date": "2026",
+              "note": "Gallery: Horse Girls, December 2024"
+            },
+            {
+              "url": "https://the-tartan.org/2024/12/09/scotchnsodas-horse-girls-is-surreal-and-entertaining/",
+              "type": "studentPress",
+              "date": "2024-12",
+              "note": "Tartan headline: \"Scotch'n'Soda's 'Horse Girls' is surreal and entertaining\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "The Unicorn in Captivity",
+          "aliases": [
+            "Unicorn in Captivity"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 2,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Feb 2026 play; deep cut.",
+          "evidence": [
+            {
+              "url": "https://www.snstheatre.org/all_galleries",
+              "type": "studentPress",
+              "date": "2026",
+              "note": "Gallery: The Unicorn in Captivity, February 2026"
+            },
+            {
+              "url": "https://the-tartan.org/2026/02/09/the-unicorn-in-captivity-captivates-audiences/",
+              "type": "studentPress",
+              "date": "2026-02",
+              "note": "Tartan review: \"A 1970s lesbian sex farce presented by Scotch'n'Soda\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Into the Woods",
+          "aliases": [],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Fall 2024 mainstage musical; famous title. Only the Tartan review seen (not on the club gallery page).",
+          "evidence": [
+            {
+              "url": "https://the-tartan.org/2024/11/04/a-review-of-scotch-n-sodas-production-of-into-the-woods/",
+              "type": "studentPress",
+              "date": "2024-11",
+              "note": "Tartan review of Scotch'n'Soda's fall musical \"Into The Woods\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
         }
       ],
       "rejected": [
@@ -4093,8 +4305,8 @@
           "reason": "Wikipedia lists them as BMI award-winning shows (1970-73) without making clear they were S'n'S stagings; held back pending a second source."
         },
         {
-          "candidate": "The Death of Don Juan, Beyond Us, Horse Girls, The Unicorn in Captivity, The Summerland Project",
-          "reason": "Gallery-only, very obscure (possibly student-written); held back to keep the list to 15-35."
+          "candidate": "Beyond Us, The Summerland Project",
+          "reason": "Gallery-only, very obscure (possibly student-written); no second source found in round 4."
         },
         {
           "candidate": "Disney Channel Cabaret Roulette",
@@ -4105,7 +4317,7 @@
     {
       "id": "traditions-booth-terms",
       "q": "Name a Booth term, role, category, or award",
-      "status": "proposed",
+      "status": "shipped",
       "existingPrompt": null,
       "inclusionRule": "A word or phrase with a specific meaning in Spring Carnival Booth: a booth category, an official Booth award, a step of the build calendar, or a named place, body or role in the Booth process, per the Spring Carnival Committee, the Carnival Construction Standards, CMU or Wikipedia.",
       "edgeCases": [
@@ -5248,7 +5460,7 @@
     {
       "id": "traditions-cmu-tradition-expansion",
       "q": "Name a CMU tradition",
-      "status": "proposed",
+      "status": "shipped",
       "existingPrompt": "Name a CMU tradition",
       "inclusionRule": "A recurring, named CMU custom or event that students or the university call a tradition (listed on a CMU traditions page or recurring in CMU news), missing from the current prompts.js list.",
       "edgeCases": [

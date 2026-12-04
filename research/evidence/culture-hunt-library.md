@@ -67,3 +67,8 @@ Prevalence columns: official/studentPress/reddit/social/news/archive/reference, 
 - reddit cmu Hunt Library basement quiet floor fourth floor Maggie Murph study
 - reddit cmu IDeATe lending Hunt library borrow camera ...
 - Fetches: library.cmu.edu visit/hunt, One Day at Hunt (2024-11), history, techlending, special collections; ideate.cmu.edu; student-success study-spaces page; the-tartan.org search
+
+## Round 4 (2026-12-04)
+
+Upgraded to verified: **Bloomberg Terminals**: guides.library.cmu.edu/Bloomberg (read: "1 Terminal at Hunt Library (first floor)"; the other is at Sorrells in Wean) + library.cmu.edu/services/bloomberg (snippet).
+Still single-source: PNC ATM, Career Collection (not re-searched).

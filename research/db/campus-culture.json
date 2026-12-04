@@ -5,7 +5,7 @@
     {
       "id": "culture-cmu-on-screen",
       "q": "Name a movie, TV show, book, musical or game that features CMU, was filmed there, or was born there",
-      "status": "proposed",
+      "status": "shipped",
       "existingPrompt": null,
       "inclusionRule": "A published film, TV series, book, stage musical, comic or video game that (a) was filmed on CMU property, (b) names CMU or gives a character a CMU history, or (c) was created at CMU as student or faculty work and became widely known; merely employing CMU alumni does not count.",
       "edgeCases": [
@@ -1355,25 +1355,31 @@
         {
           "canonical": "All Together Now",
           "aliases": [],
-          "verification": "single-source",
+          "verification": "verified",
           "prevalence": {
             "official": 0,
             "studentPress": 0,
             "reddit": 0,
             "social": 0,
-            "news": 0,
+            "news": 1,
             "archive": 0,
             "reference": 1,
             "firstMonth": false
           },
           "suggestedTier": "tenured",
-          "tierRationale": "Netflix film whose heroine is invited to audition for CMU drama, her late father's alma mater.",
+          "tierRationale": "Netflix film whose heroine is invited to audition for CMU drama, her late father's alma mater. Round 4: second/authoritative source added.",
           "evidence": [
             {
               "url": "https://en.wikipedia.org/wiki/All_Together_Now_(2020_film)",
               "type": "reference",
               "date": "2026",
               "note": "Plot: Amber is invited to audition for the drama program at Carnegie Mellon; gets another audition at the end"
+            },
+            {
+              "url": "https://cinemablend.com/reviews/2553139/netflixs-all-together-now-review-a-simple-premise-brightened-by-aulii-cravalhos-charming-performance",
+              "type": "news",
+              "date": "2020-08",
+              "note": "Read: \"When Amber is given a chance to audition across the country at Carnegie Mellon, her dream school\""
             }
           ],
           "humanTier": null,
@@ -1411,25 +1417,31 @@
         {
           "canonical": "Final Theory",
           "aliases": [],
-          "verification": "single-source",
+          "verification": "verified",
           "prevalence": {
             "official": 0,
             "studentPress": 0,
             "reddit": 0,
             "social": 0,
-            "news": 0,
+            "news": 1,
             "archive": 0,
             "reference": 1,
             "firstMonth": false
           },
           "suggestedTier": "tenured",
-          "tierRationale": "Mark Alpert thriller whose clue trail leads to the Robotics Institute; few students have read it.",
+          "tierRationale": "Mark Alpert thriller whose clue trail leads to the Robotics Institute; few students have read it. Round 4: second/authoritative source added.",
           "evidence": [
             {
               "url": "https://en.wikipedia.org/wiki/Final_Theory_(novel)",
               "type": "reference",
               "date": "2026",
               "note": "Numbers point to the Robotics Institute at CMU, where Einstein's student Amil Gupta worked (uncited)"
+            },
+            {
+              "url": "https://kirkusreviews.com/book-reviews/mark-alpert/final-theory",
+              "type": "news",
+              "date": "2008-06",
+              "note": "Kirkus review (read): \"soon they're off to Carnegie Tech, the hills of Western Pennsylvania...\""
             }
           ],
           "humanTier": null,
@@ -1471,25 +1483,37 @@
           "aliases": [
             "Almost Human"
           ],
-          "verification": "single-source",
+          "verification": "verified",
           "prevalence": {
-            "official": 0,
+            "official": 1,
             "studentPress": 0,
             "reddit": 0,
             "social": 0,
-            "news": 0,
+            "news": 1,
             "archive": 0,
             "reference": 1,
             "firstMonth": false
           },
           "suggestedTier": "tenured",
-          "tierRationale": "Lee Gutkind's nonfiction from six years embedded in the Robotics Institute; robotics insiders only.",
+          "tierRationale": "Lee Gutkind's nonfiction from six years embedded in the Robotics Institute; robotics insiders only. Round 4: second/authoritative source added.",
           "evidence": [
             {
               "url": "https://en.wikipedia.org/wiki/Almost_Human:_Making_Robots_Think",
               "type": "reference",
               "date": "2026",
               "note": "Gutkind spent six years as a fly on the wall at the Robotics Institute at CMU"
+            },
+            {
+              "url": "https://cs.cmu.edu/news/2007/scs-host-author-almost-human-making-robots-thinka-book-about-people-and-projects-robotics",
+              "type": "official",
+              "date": "2007",
+              "note": "SCS news (read): \"Gutkind spent four years in the bowels of the Robotics Institute\""
+            },
+            {
+              "url": "https://www.npr.org/2007/03/21/9040923/examining-the-sensitive-side-of-robots",
+              "type": "news",
+              "date": "2007-03",
+              "note": "NPR segment on the book and the CMU Robotics Institute (search snippet)"
             }
           ],
           "humanTier": null,
@@ -1934,7 +1958,7 @@
     {
       "id": "culture-orientation",
       "q": "Name an event, role or tradition from CMU's first-year Orientation (O-week)",
-      "status": "proposed",
+      "status": "rejected",
       "existingPrompt": null,
       "inclusionRule": "A named event, student-staff role, ritual or recurring item of CMU's undergraduate First-Year Orientation week, current or within about the last 20 years, as named by CMU Orientation pages, CMU News coverage or student accounts.",
       "edgeCases": [
@@ -3271,6 +3295,25 @@
           "humanTier": null,
           "humanStatus": null,
           "humanNotes": ""
+        },
+        {
+          "canonical": "talent show",
+          "aliases": [],
+          "verification": "single-source",
+          "prevalence": {},
+          "suggestedTier": "upper",
+          "tierRationale": "Added by a reviewer on the review board.",
+          "evidence": [
+            {
+              "url": "https://claude.ai/artifact/3QsY2AHttFUqMAirj8j5o4",
+              "type": "reviewer",
+              "date": "2026-12-04",
+              "note": "added by reviewer"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": "verified",
+          "humanNotes": "added by reviewer"
         }
       ],
       "rejected": [
@@ -3299,7 +3342,7 @@
     {
       "id": "culture-hunt-library",
       "q": "Name something inside Hunt Library",
-      "status": "proposed",
+      "status": "shipped",
       "existingPrompt": null,
       "inclusionRule": "A named space, floor, facility, service desk, collection, cafe, artwork or lendable-equipment service physically inside Hunt Library (including the IDeATe basement), current as of 2024-2026 library and IDeATe pages.",
       "edgeCases": [
@@ -4360,9 +4403,9 @@
             "Bloomberg Terminal",
             "Bloomberg"
           ],
-          "verification": "single-source",
+          "verification": "verified",
           "prevalence": {
-            "official": 1,
+            "official": 3,
             "studentPress": 0,
             "reddit": 0,
             "social": 0,
@@ -4372,13 +4415,25 @@
             "firstMonth": false
           },
           "suggestedTier": "tenured",
-          "tierRationale": "First-floor finance terminals per an older guide; could not open the page.",
+          "tierRationale": "First-floor finance terminals per an older guide; could not open the page. Round 4: second/authoritative source added.",
           "evidence": [
             {
               "url": "https://guides.library.cmu.edu/ReferenceShelf",
               "type": "official",
               "date": "n.d.",
               "note": "Search snippet only (page 404 on fetch): PNC ATM and Bloomberg terminals on first floor; Career Collection on second floor"
+            },
+            {
+              "url": "https://guides.library.cmu.edu/Bloomberg",
+              "type": "official",
+              "date": "2026",
+              "note": "Read: \"1 Terminal at Hunt Library (first floor)\""
+            },
+            {
+              "url": "https://library.cmu.edu/services/bloomberg",
+              "type": "official",
+              "date": "2026",
+              "note": "Libraries Bloomberg Terminals service page (search snippet)"
             }
           ],
           "humanTier": null,
@@ -4501,7 +4556,7 @@
     {
       "id": "culture-athletics",
       "q": "Name something from Tartan athletics: a venue, rivalry, conference or big moment",
-      "status": "proposed",
+      "status": "rejected",
       "existingPrompt": null,
       "inclusionRule": "A CMU varsity-athletics venue or facility, conference, rivalry or trophy, team identity item, or notable historic game, title or coach of Carnegie Tech / CMU athletics, documented by CMU, The Tartan or Wikipedia; individual UAA schools and individual sports are excluded because other prompts cover them.",
       "edgeCases": [

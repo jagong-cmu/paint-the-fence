@@ -42,3 +42,21 @@
 - WebSearch: "r/cmu" Miami campus Griffin (no Reddit threads; news only)
 - WebFetch: cmu.edu/global/ (old /global/presence 404); miami.cmu.edu; Wikipedia CMU article at 3 offsets; the-tartan.org/?s=Miami
 - Reddit: plain "reddit cmu ..." queries returned no Reddit URLs, so reddit counts are 0 (needs a human pass).
+
+## Round 4 (Dec 2026)
+
+Live 10 + 2 verified = 12 before; now 12 + 5 = 17 (Athens upgraded, four new answers).
+
+- **Athens** upgraded single-source -> verified; aliases added: Athens Information Technology, AIT. Sources: https://www.cmu.edu/ini/news/2026/athens-reunion-2026.html (official, 2026-07: INI partnership with AIT from 2002 for nine years, 160+ Athens MSIN alumni, "Carnegie Mellon's first degree offered entirely internationally"); https://www.cmu.edu/homepage/global/2007/winter/carnegie-mellon-in-athens.shtml (official, 2007, search result); older Wikipedia revision at https://static.hlt.bme.hu/semantics/external/pages/ACT-R/en.wikipedia.org/wiki/Carnegie_Mellon_University.html ("graduate programs in Athens, Greece and Kobe, Japan").
+- **Thailand** [Bangkok | CMKL | CMKL University | Carnegie Mellon Thailand | Ladkrabang | KMITL]: tenured, verified. Sources: https://engineering.cmu.edu/education/graduate-studies/international-programs.html (official, 2026-12: "Carnegie Mellon - CMKL | Thailand", MS/PhD ECE with KMITL); https://en.wikipedia.org/wiki/CMKL_University (reference: CMU-KMITL joint university in Bangkok, established 25 Oct 2017, dual degree).
+- **Frankfurt** [Germany | SEI Frankfurt | SEI Europe]: tenured, verified. Sources: https://www.cmu.edu/cmnews/021121/021121_seieurope.html (official, 2002-11: "Carnegie Mellon's SEI Opens Office in Frankfurt, Germany", An der Welle 4); older Wikipedia revision (above): SEI "offices in Pittsburgh, Pennsylvania, USA; Arlington, Virginia, and Frankfurt, Germany"; https://www.sourcewatch.org/index.php/Software_Engineering_Institute (search snippet).
+- **Huntsville** [Alabama | Redstone Arsenal | SEI Huntsville]: tenured, verified. Sources: the 2002 cmu.edu SEI item ("offices in Arlington, Va.; Denver, Colo.; and Huntsville, Ala."); SourceWatch snippet (Redstone Arsenal, Alabama).
+- **Denver** [Colorado | SEI Denver]: tenured, verified on the one official cmu.edu item (2002). Historical site; fits "runs (or ran)".
+
+Ruling: SEI offices count because the live list already has SEI Arlington. A reviewer who disagrees should cut Frankfurt, Huntsville and Denver together (the prompt would fall to 14).
+
+Still single-source: **Singapore**. CMU's own Singapore page (https://www.cmu.edu/cmnews/extra/060330_singapore.html, 2006) describes the SMU fast-track, whose CMU master's is taught in Pittsburgh, so it is not a CMU site; the "ETC offers graduate programs in ... Singapore" claim appears only on Wikipedia and an AWN blog, and the ETC Wikipedia page does not mention it.
+
+Rejected: Songdo/Korea (no evidence of any CMU site; search found only Utah and George Mason in Songdo). Mexico, India, Chile: no source found.
+
+Queries (round 4): WebSearch x6 (INI Athens/Kobe; ETC Songdo; ETC Singapore; CMU Singapore; "six continents" locations; SEI Frankfurt; "SEI Europe"). WebFetch: cmu.edu/global, Wikipedia CMU (two offsets), older Wikipedia revision, engineering.cmu.edu international programs, Wikipedia CMKL, Wikipedia SEI, sei.cmu.edu/about, INI Athens reunion, 2006 Singapore item, 2002 SEI Frankfurt item, CMU guidelines PDF for programs outside the US.

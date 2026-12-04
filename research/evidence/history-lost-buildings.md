@@ -93,3 +93,17 @@ Format: tier | status | canonical (aliases) | sources (type, date). Rationale.
 - Fetched: the-tartan.org "CMU buildings of yesteryear" parts 1 and 2; CMU Archives finding-aid box 1097 pages 1-4 ("Former Buildings" folders)
 
 Reddit and social counts are 0 for every new answer: Reddit fetches are refused and no posts surfaced in snippets. That is not evidence of absence.
+
+## Round 4 (2026-12-04)
+
+Verified answers: 13 -> 14. Cannot honestly reach 16 this round.
+
+- tenured | verified | Sylvan Theater (Sylvan Theatre) | https://the-tartan.org/2025/12/08/the-cmu-buildings-of-yesteryear-part-3/ (studentPress, 2025-12): stood "until sometime around the 1980s" where Posner Hall is now; https://findingaids.library.cmu.edu/repositories/2/top_containers/1097?page=4 (archive): folder "Former Buildings -- Sylvan Theater". Removed from the round-2 rejected group.
+
+Notes:
+- Whitfield Hall (single-source) is ambiguous: a current Whitfield Hall (Human Resources) appears on CMU campus maps (e.g. https://www.lti.cmu.edu/contact/files/campus-map_october-2021.pdf, seen in search results). Reviewer should rename the demolished one (e.g. "Old Whitfield Hall") or drop it.
+- Jones Hall: no source beyond the Archives folder "Destruction, 1961" (search found nothing).
+- Tech Field / Tech Bowl (Tartan part 3) and Studio Theater: only one source each, demolition not stated; not added.
+- The CMU EHS building list PDF confirms only Old Scaife (and one 1924-32 building) as demolished 2021; no new names.
+
+Queries run (round 4): WebSearch "Whitfield Hall"/"Sylvan Theater"/"Tech Field" demolished; "Jones Hall" Carnegie Tech 1961; "Whitfield Hall" dormitory; CMU building razed "to make way for". WebFetch: Tartan "buildings of yesteryear" parts 1-3, Archives box 1097 pages 1-4, Wikipedia Gesling Stadium, cdfd building list and fifth-clyde, Hall of Sciences groundbreaking, cdfd campus updates.

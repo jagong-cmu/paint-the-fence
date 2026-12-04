@@ -96,3 +96,12 @@ Format: tier | status | canonical (aliases) | sources (type, date). Rationale.
 - Fetched: Piper 2020 places-to-pause, CUC facilities page, green-roofs page, CMU news "Cut, Beach and Beyond"
 
 Reddit and social counts are 0 for every new answer: Reddit fetches are refused and no posts surfaced in snippets. That is not evidence of absence.
+
+## Round 4 (2026-12-04)
+
+Upgraded to verified (official pages read in full):
+- **Posner Family Wellness Garden**: cmu.edu/environment/campus-green-design/green-roofs/highmark-center.html (fourth-floor rooftop garden in the Highmark Center) + green-roofs index.
+- **Scaife Hall terraces**: cmu.edu/environment/campus-green-design/green-roofs/scaife.html ("The ground-level terraces are open for walking through") + green-roofs index.
+- **CUC colonnade**: cmu.edu/piper/news/archives/2020/september/places-to-pause.html names the "Cohon Center loggia" as outdoor seating; with the Tartan mention already on file.
+
+Still single-source: Mudge courtyard (the designated-smoking-areas PDF is too large to fetch; snippet only).
