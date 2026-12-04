@@ -368,6 +368,7 @@ input:focus { outline: none; box-shadow: 0 -2px var(--gold), 0 2px var(--gold), 
 .btn:focus-visible, a:focus-visible { outline: 3px solid var(--gold); outline-offset: 5px; }
 a { color: var(--gold); }
 .links { margin: 10px 0 0; }
+.privacy { margin: 8px 0 0; font-size: 0.9rem; }
 
 .badge {
   display: inline-block;

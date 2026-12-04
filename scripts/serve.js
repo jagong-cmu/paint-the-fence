@@ -10,6 +10,7 @@ import { dayNumber } from '../logic.js';
 import { cleanReport } from '../reports.js';
 import PROMPTS from '../prompts.js';
 import { cleanPicks, publicDay, MAX_RANGE } from '../schedule.js';
+import { cleanEvent, eventCommands, summaryCommands, summarize } from '../stats.js';
 
 const root = fileURLToPath(new URL('..', import.meta.url));
 const port = Number(process.argv[2]) || 8080;
@@ -89,11 +90,51 @@ async function schedule(req, res, url) {
   return send(405, { error: 'method not allowed' });
 }
 
+// A tiny in-memory Redis for the stats stand-ins: just the commands stats.js uses, answering like Upstash.
+const mem = new Map();
+const get = (key, make) => (mem.has(key) ? mem.get(key) : (mem.set(key, make()), mem.get(key)));
+function memRedis([cmd, key, ...a]) {
+  switch (cmd) {
+    case 'PFADD': get(key, () => new Set()).add(a[0]); return 1;
+    case 'PFCOUNT': return new Set([key, ...a].flatMap((x) => [...(mem.get(x) ?? [])])).size;
+    case 'HINCRBY': { const h = get(key, () => ({})); h[a[0]] = (h[a[0]] ?? 0) + Number(a[1]); return h[a[0]]; }
+    case 'HGETALL': return Object.entries(mem.get(key) ?? {}).flat().map(String);
+    case 'ZINCRBY': { const z = get(key, () => ({})); z[a[1]] = (z[a[1]] ?? 0) + Number(a[0]); return z[a[1]]; }
+    case 'ZREVRANGE': return Object.entries(mem.get(key) ?? {}).sort((x, y) => y[1] - x[1]).slice(Number(a[0]), Number(a[1]) + 1).flat().map(String);
+    case 'LPUSH': { const l = get(key, () => []); l.unshift(a[0]); return l.length; }
+    case 'LTRIM': { const l = get(key, () => []); l.splice(Number(a[1]) + 1); return 'OK'; }
+    case 'LRANGE': return (mem.get(key) ?? []).slice(Number(a[0]), Number(a[1]) + 1);
+    case 'EXPIRE': return 1;
+    default: throw new Error(`memRedis: ${cmd}`);
+  }
+}
+async function event(req, res) {
+  let body = '';
+  for await (const chunk of req) body += chunk;
+  let e;
+  try { e = JSON.parse(body); } catch { e = null; }
+  const ev = cleanEvent(e, QUESTIONS);
+  if (!ev) return res.writeHead(400).end();
+  eventCommands(ev, dayNumber(new Date()), Date.now()).forEach(memRedis);
+  return res.writeHead(204).end();
+}
+function stats(req, res, url) {
+  const send = (status, b) => res.writeHead(status, { 'Content-Type': 'application/json', 'Cache-Control': 'no-store' }).end(JSON.stringify(b));
+  if (req.headers['x-admin-key'] !== ADMIN) return send(401, { error: 'wrong password' });
+  const span = Number(url.searchParams.get('days')); // the last N UTC days, ending today
+  if (!Number.isInteger(span) || span < 1 || span > 90) return send(400, { error: 'bad range' });
+  const today = dayNumber(new Date());
+  const days = Array.from({ length: span }, (_, i) => today - span + 1 + i).filter((d) => d >= 1);
+  return send(200, summarize(days, summaryCommands(days).map(memRedis)));
+}
+
 createServer(async (req, res) => {
   const url = new URL(req.url, 'http://x');
   if (url.pathname === '/api/scores') return scores(req, res, url);
   if (url.pathname === '/api/reports') return reports(req, res);
   if (url.pathname === '/api/schedule') return schedule(req, res, url);
+  if (url.pathname === '/api/event') return event(req, res);
+  if (url.pathname === '/api/stats') return stats(req, res, url);
   const path = normalize(decodeURIComponent(url.pathname)).replace(/^[/\\]+/, '');
   if (path.startsWith('..')) return res.writeHead(403).end();
   const file = path || 'index.html';

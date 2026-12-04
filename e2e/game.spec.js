@@ -23,6 +23,7 @@ const test = base.extend({
     await page.route('**/api/scores**', (r) => r.fulfill({ json: { buckets: OTHERS, total: OTHERS.reduce((a, b) => a + b, 0) } }));
     // No hand-picked days unless a test opts in (the admin test talks to the local server's store).
     await page.route('**/api/schedule**', (r) => r.fulfill({ json: { picks: null } }));
+    await page.route('**/api/event', (r) => r.fulfill({ status: 204 })); // play stats: only the stats test sends them
     await page.clock.install({ time: NOW.getTime() - 60_000 });
     await page.clock.pauseAt(NOW); // time moves only when a test says so
     await use(errors);
@@ -559,4 +560,29 @@ test('admin: wrong password is refused; picks saved for today are what the game 
   } finally {
     await page.request.delete(`/api/schedule?day=${TODAY}`, { headers: { 'x-admin-key': 'local' } });
   }
+});
+
+test('admin stats: a game played shows up as a player, its answers, and what bounced', async ({ page }) => {
+  await page.unroute('**/api/event');
+  const marker = `zz-${Date.now().toString(36)}`; // a bounced answer only this run could have typed
+  await page.goto('/?unlimited');
+  await page.locator('#begin').click();
+  const p = await currentPrompt(page);
+  await submit(page, marker);
+  await expect(page.locator('#nope')).toContainText('Not on the list');
+  await submit(page, pick(p, 'freshman'));
+  await finishReveal(page);
+  await page.locator('#takeover .stop-run').click();
+  await expect(page.locator('#summary')).toBeVisible();
+
+  await page.goto('/admin.html');
+  await page.locator('#pw').fill('local');
+  await page.locator('#unlock button').click();
+  await page.getByRole('button', { name: 'Stats' }).click();
+  await expect(page.locator('#stats-status')).toContainText('Updated');
+  await expect(page.locator('#kpis .kpi').first()).toContainText('Players');
+  expect(Number((await page.locator('#kpis .kpi strong').first().textContent()).replace(/,/g, ''))).toBeGreaterThan(0);
+  await expect(page.locator('#table-bounced')).toContainText(marker);
+  await expect(page.locator('#table-recent tbody tr').filter({ hasText: marker }).first()).toContainText('Not on list');
+  await expect(page.locator('#table-recent')).toContainText(pick(p, 'freshman'));
 });

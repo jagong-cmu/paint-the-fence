@@ -85,12 +85,57 @@
     .item details b { color: var(--ink); font-weight: 400; }
     .empty-list { padding: 16px 0; color: var(--muted); }
     @media (max-width: 520px) { .tools { grid-template-columns: 1fr; } .seg { height: 38px; } }
+    /* Tabs */
+    .tabs { display: flex; gap: 4px; margin-right: auto; margin-left: 18px; }
+    .tabs button { border: 0; background: transparent; color: var(--muted); padding: 8px 12px; cursor: pointer; font-family: var(--pixel); font-size: 0.55rem; text-transform: uppercase; }
+    .tabs button[aria-pressed=true] { color: var(--ink); box-shadow: inset 0 -3px var(--gold); }
+    .tabs button:focus-visible { outline: 3px solid var(--gold); }
+    @media (max-width: 640px) { header { flex-wrap: wrap; } .tabs { order: 3; width: 100%; margin: 0; } }
+    /* Stats */
+        .stats-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-bottom: 8px; }
+    .stats-bar .seg { height: 40px; }
+    .fine { font-size: 1rem; margin: 0 0 12px; }
+    .kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 14px; margin-bottom: 20px; }
+    .kpi { background: var(--panel); padding: 12px 14px; box-shadow: 0 0 0 3px var(--edge), 0 0 0 5px var(--hi); }
+    .kpi b { display: block; font-family: var(--pixel); font-size: 0.5rem; color: var(--muted); text-transform: uppercase; line-height: 1.6; }
+    .kpi strong { display: block; margin-top: 6px; font-size: 2.4rem; line-height: 1; font-weight: 400; color: var(--ink); }
+    .kpi span { display: block; margin-top: 4px; font-size: 1rem; color: var(--muted); }
+    .stats-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+    .stats-grid .wide { grid-column: 1 / -1; }
+    @media (max-width: 800px) { .stats-grid { grid-template-columns: 1fr; } }
+    .bars { display: flex; align-items: flex-end; gap: 2px; height: 160px; padding-top: 18px; border-bottom: 1px solid var(--hi); }
+    .bars.short { height: 120px; }
+    .bar { flex: 1 1 0; min-width: 0; height: 100%; display: flex; align-items: flex-end; cursor: default; position: relative; }
+    .bar i { display: block; width: 100%; max-width: 40px; margin: 0 auto; min-height: 0; background: var(--gold); border-radius: 4px 4px 0 0; }
+    .bar:hover i, .bar:focus-visible i { background: #ffd35c; }
+    .bar:focus-visible { outline: 2px solid var(--gold); outline-offset: 1px; }
+    .bar b { position: absolute; left: 0; right: 0; top: -18px; text-align: center; font-size: 0.95rem; font-weight: 400; color: var(--ink); }
+    .axis { display: flex; justify-content: space-between; margin-top: 4px; font-size: 0.95rem; color: var(--muted); }
+    .readout { min-height: 1.3em; margin: 6px 0 0; font-size: 1.05rem; }
+    .stack { display: flex; gap: 2px; height: 28px; margin: 6px 0 12px; }
+    .stack i { display: block; min-width: 2px; }
+    .stack i:first-child { border-radius: 4px 0 0 4px; } .stack i:last-child { border-radius: 0 4px 4px 0; }
+    .legend { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 4px 14px; font-size: 1.05rem; }
+    .legend li { display: flex; align-items: center; gap: 8px; }
+    .legend i { flex: none; width: 12px; height: 12px; border-radius: 3px; }
+    .legend span { margin-left: auto; color: var(--muted); }
+    table { width: 100%; border-collapse: collapse; font-size: 1.05rem; }
+    th { text-align: left; font-weight: 400; color: var(--muted); padding: 4px 8px 6px 0; border-bottom: 2px solid var(--hi); }
+    td { padding: 6px 8px 6px 0; border-bottom: 1px solid #22222f; vertical-align: top; overflow-wrap: anywhere; }
+    td.n, th.n { text-align: right; white-space: nowrap; }
+    .table-wrap { max-height: 420px; overflow: auto; }
+    .res { display: inline-block; padding: 0 6px; color: var(--edge); white-space: nowrap; }
+    .empty-note { color: var(--muted); margin: 0; }
   </style>
   <script type="module" src="admin.js"></script>
 </head>
 <body>
   <header>
     <h1>Mellion <span>admin</span></h1>
+    <nav id="tabs" class="tabs" aria-label="Admin sections" hidden>
+      <button type="button" data-view="picks" aria-pressed="true">Daily picks</button>
+      <button type="button" data-view="stats" aria-pressed="false">Stats</button>
+    </nav>
     <div class="row">
       <a class="btn ghost" href="./" target="_blank" rel="noopener">Open game</a>
       <button id="signout" class="btn ghost" type="button" hidden>Lock</button>
@@ -111,6 +156,7 @@
   </section>
 
   <main id="app" class="wrap" hidden>
+   <div id="view-picks">
     <nav id="days" class="days" aria-label="Days"></nav>
     <div class="grid">
       <section class="panel editor" aria-labelledby="day-title">
@@ -144,6 +190,31 @@
         <ul id="bank" class="bank"></ul>
       </section>
     </div>
+   </div>
+
+   <div id="view-stats" hidden>
+    <div class="stats-bar">
+      <div class="seg" role="group" aria-label="Range">
+        <button type="button" data-span="1" aria-pressed="false">Today</button>
+        <button type="button" data-span="7" aria-pressed="true">7 days</button>
+        <button type="button" data-span="30" aria-pressed="false">30 days</button>
+        <button type="button" data-span="90" aria-pressed="false">90 days</button>
+      </div>
+      <button id="refresh" class="btn ghost" type="button">Refresh</button>
+      <span id="stats-status" class="muted" role="status"></span>
+    </div>
+    <p class="muted fine">Days are UTC. Players are counted by an anonymous id kept in their browser, so one person on two devices counts twice.</p>
+    <div id="kpis" class="kpis"></div>
+    <div class="stats-grid">
+      <section class="panel wide" aria-labelledby="t-days"><h2 id="t-days">Players per day</h2><div id="chart-days" class="bars"></div><p id="read-days" class="readout muted" aria-hidden="true"></p></section>
+      <section class="panel" aria-labelledby="t-tiers"><h2 id="t-tiers">Where answers land</h2><div id="chart-tiers"></div></section>
+      <section class="panel" aria-labelledby="t-secs"><h2 id="t-secs">Seconds to answer</h2><div id="chart-secs" class="bars short"></div><p id="read-secs" class="readout muted" aria-hidden="true"></p></section>
+      <section class="panel wide" aria-labelledby="t-bounced"><h2 id="t-bounced">Typed but not on the list</h2><p class="muted fine">The most common answers that bounced. Good candidates to add to the bank.</p><div id="table-bounced"></div></section>
+      <section class="panel wide" aria-labelledby="t-typed"><h2 id="t-typed">Most typed answers</h2><div id="table-typed"></div></section>
+      <section class="panel wide" aria-labelledby="t-prompts"><h2 id="t-prompts">Prompts</h2><p class="muted fine">How often each prompt was played and how often it was missed (the clock ran out).</p><div id="table-prompts"></div></section>
+      <section class="panel wide" aria-labelledby="t-recent"><h2 id="t-recent">Latest answers</h2><p class="muted fine">The last 100 answers across all days, newest first.</p><div id="table-recent"></div></section>
+    </div>
+   </div>
   </main>
 </body>
 </html>

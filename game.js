@@ -705,7 +705,29 @@ function renderPips() {
 }
 const roundLabel = (n) => (unlimited ? `Prompt ${n} · ∞` : `Prompt ${n} of ${ROUNDS}`);
 
+// Anonymous play stats (stats.js, shown on the admin page): a random id to count unique players, what was
+// typed, timings and results. Nothing else about the player is sent; failures are silent.
+const PID_KEY = 'mellion-pid';
+let pid = '';
+try { pid = localStorage.getItem(PID_KEY) || ''; } catch { /* private mode: a new id per visit */ }
+if (!/^[a-z0-9]{8,40}$/.test(pid)) {
+  pid = (crypto.randomUUID?.() ?? `${Date.now()}${Math.random()}`).toLowerCase().replace(/[^a-z0-9]/g, '').slice(0, 32);
+  try { localStorage.setItem(PID_KEY, pid); } catch { /* not kept */ }
+}
+function track(ev) {
+  try {
+    fetch('./api/event', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ pid, mode: unlimited ? 'unlimited' : 'daily', ...ev }), keepalive: true }).catch(() => {});
+  } catch { /* stats are optional */ }
+}
+let runStart = 0; // when this page's first round began, for the game's length
+const elapsed = () => Math.round((performance.now() - (deadline - SECONDS * 1000)) / 1000); // seconds into this prompt
+function trackFinish() {
+  if (results.length) track({ type: 'finish', score: total(), rounds: results.length, ms: runStart ? Date.now() - runStart : 0 });
+}
+
 function startRound() {
+  if (!runStart) runStart = Date.now();
+  if (!results.length) track({ type: 'start' });
   painter.reset(); // stop a coat that is still going on
   $('takeover').classList.remove('up');
   const n = results.length;
@@ -743,6 +765,7 @@ function tryAnswer() {
   if (!judge(prompts[results.length], $('answer').value).tier) {
     sfx.nope();
     bounced = $('answer').value.trim();
+    track({ type: 'answer', q: prompts[results.length].q, text: bounced, result: 'bounce', secs: elapsed() });
     $('nope').textContent = "Not on the list. Try another answer.";
     $('answer').classList.remove('shake');
     void $('answer').offsetWidth; // restart the shake
@@ -762,6 +785,7 @@ function submit() {
   const r = { ...judge(p, $('answer').value), gem: p.scotty.split('|')[0] };
   if (bounced) r.tried = bounced;
   results.push(r);
+  track({ type: 'answer', q: p.q, text: $('answer').value.trim(), result: r.tier ?? 'miss', secs: elapsed() });
   save();
 
   // The score and the round's paw update at once; the tier, answer and points are painted onto the Fence.
@@ -910,6 +934,7 @@ function stopRun() {
   clearInterval(timer);
   if (!results.length) { jumpDown(); show('start'); renderPips(); return; }
   painter.reset();
+  trackFinish();
   summary();
 }
 
@@ -937,7 +962,7 @@ $('form').addEventListener('submit', (e) => {
 });
 $('begin').addEventListener('click', startRound);
 $('sound').addEventListener('click', () => setSound(!soundOn));
-$('next').addEventListener('click', () => (finished() ? summary() : startRound()));
+$('next').addEventListener('click', () => (finished() ? (trackFinish(), summary()) : startRound()));
 $('share').addEventListener('click', async () => {
   const text = shareText(label, results, location.origin + location.pathname + (unlimited ? '?unlimited' : ''), maxScore());
   try {

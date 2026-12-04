@@ -54,6 +54,7 @@ async function unlock(candidate) {
     $('lock').hidden = true;
     $('app').hidden = false;
     $('signout').hidden = false;
+    $('tabs').hidden = false;
     if (store) await loadRange();
     selectDay(today);
     if (!store) setStatus('status', "Saving is off: the site's Redis store isn't connected yet (Vercel → Storage → Upstash for Redis).", true);
@@ -255,6 +256,132 @@ function renderAll() {
   renderDays();
   renderEditor();
   renderBank();
+}
+
+// ---- stats ----
+const TIER_COLOR = { freshman: '#a8adb5', tryhard: '#ff9a3c', upper: '#47a3ff', grad: '#3fcf7a', tenured: '#a77bff', scotty: '#ff3355', miss: '#6a6a80', bounce: '#3a3a4c' };
+const RESULT_NAME = { ...Object.fromEntries(TIER_ORDER.map((t) => [t, TIERS[t].name])), miss: 'Miss', bounce: 'Not on list' };
+let span = 7;
+let statsLoaded = false;
+const num = (n) => Number(n || 0).toLocaleString();
+const pct = (a, b) => (b ? `${Math.round((a / b) * 100)}%` : '–');
+const dur = (ms) => { if (!ms) return '–'; const s = Math.round(ms / 1000); return s < 60 ? `${s}s` : `${Math.floor(s / 60)}m ${String(s % 60).padStart(2, '0')}s`; };
+const ago = (t) => { const s = Math.max(0, Math.round((Date.now() - t) / 1000)); return s < 60 ? `${s}s ago` : s < 3600 ? `${Math.floor(s / 60)}m ago` : s < 86400 ? `${Math.floor(s / 3600)}h ago` : `${Math.floor(s / 86400)}d ago`; };
+const resChip = (r) => { const c = el('span', 'res', RESULT_NAME[r] ?? r); c.style.background = TIER_COLOR[r] ?? '#555'; if (r === 'bounce' || r === 'miss') c.style.color = 'var(--ink)'; return c; };
+
+document.querySelectorAll('#tabs button').forEach((b) => b.addEventListener('click', () => {
+  document.querySelectorAll('#tabs button').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+  $('view-picks').hidden = b.dataset.view !== 'picks';
+  $('view-stats').hidden = b.dataset.view !== 'stats';
+  if (b.dataset.view === 'stats' && !statsLoaded) loadStats();
+}));
+document.querySelectorAll('.stats-bar .seg button').forEach((b) => b.addEventListener('click', () => {
+  span = Number(b.dataset.span);
+  document.querySelectorAll('.stats-bar .seg button').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+  loadStats();
+}));
+$('refresh').addEventListener('click', () => loadStats());
+
+async function loadStats() {
+  $('stats-status').textContent = 'Loading…';
+  try {
+    const res = await fetch(`./api/stats?days=${span}`, { headers: { 'x-admin-key': key } });
+    const data = await res.json().catch(() => ({}));
+    if (!res.ok) throw new Error(data.error || `error ${res.status}`);
+    statsLoaded = true;
+    renderStats(data);
+    $('stats-status').textContent = `Updated ${new Date().toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' })}`;
+  } catch (e) {
+    $('stats-status').textContent = `Couldn't load stats: ${e.message}`;
+  }
+}
+
+function table(head, rows, numeric = []) {
+  if (!rows.length) return el('p', 'empty-note', 'Nothing yet.');
+  const wrap = el('div', 'table-wrap');
+  const t = el('table');
+  const tr = el('tr');
+  head.forEach((h, i) => tr.append(el('th', numeric.includes(i) ? 'n' : '', h)));
+  t.append(el('thead'), el('tbody'));
+  t.tHead.append(tr);
+  for (const r of rows) {
+    const row = el('tr');
+    r.forEach((v, i) => { const td = el('td', numeric.includes(i) ? 'n' : ''); td.append(v instanceof Node ? v : document.createTextNode(String(v ?? ''))); row.append(td); });
+    t.tBodies[0].append(row);
+  }
+  wrap.append(t);
+  return wrap;
+}
+
+// One-series bar chart: values over labels, a hover/focus readout, the count on the tallest bars.
+function bars(target, readout, items, describe, every = 1) {
+  const most = Math.max(1, ...items.map((x) => x.v));
+  const idle = items.length ? '' : 'Nothing yet.';
+  $(readout).textContent = idle;
+  $(target).replaceChildren(...items.map((x, i) => {
+    const b = el('div', 'bar');
+    b.tabIndex = 0;
+    const text = describe(x);
+    b.setAttribute('aria-label', text);
+    const fill = el('i');
+    fill.style.height = x.v ? `${Math.max(2, Math.round((x.v / most) * 100))}%` : '0';
+    b.append(fill);
+    if (x.v === most && x.v) b.append(el('b', '', num(x.v)));
+    for (const ev of ['mouseenter', 'focus']) b.addEventListener(ev, () => ($(readout).textContent = text));
+    for (const ev of ['mouseleave', 'blur']) b.addEventListener(ev, () => ($(readout).textContent = idle));
+    return b;
+  }));
+  const axis = el('div', 'axis');
+  const marks = items.filter((_, i) => i % every === 0 || i === items.length - 1);
+  axis.append(...(marks.length > 1 ? [marks[0], marks[marks.length - 1]] : marks).map((x) => el('span', '', x.label)));
+  $(target).after(axis);
+  $(target).parentElement.querySelectorAll('.axis').forEach((a, i, all) => { if (i < all.length - 1) a.remove(); });
+}
+
+function renderStats(d) {
+  const t = d.totals || {};
+  const started = (t['start:daily'] || 0) + (t['start:unlimited'] || 0);
+  const finished = (t['finish:daily'] || 0) + (t['finish:unlimited'] || 0);
+  const answers = t.answer || 0;
+  const tiers = d.tiers || {};
+  const hits = TIER_ORDER.reduce((n, k2) => n + (Number(tiers[k2]) || 0), 0);
+  const secsTotal = Object.entries(d.secs || {}).reduce((a, [s2, n]) => a + Number(s2) * n, 0);
+  const secsCount = Object.values(d.secs || {}).reduce((a, n) => a + Number(n), 0);
+  const kpis = [
+    ['Players', num(d.players), `${num(d.playersDaily)} daily · ${num(d.playersUnlimited)} unlimited`],
+    ['Games started', num(started), `${num(t['start:daily'])} daily · ${num(t['start:unlimited'])} unlimited`],
+    ['Games finished', num(finished), `${pct(finished, started)} of games started`],
+    ['Answers', num(answers), `${pct(hits, answers)} on the list · ${num(t.bounce)} bounced tries`],
+    ['Time to answer', secsCount ? `${(secsTotal / secsCount).toFixed(1)}s` : '–', 'average per prompt'],
+    ['Daily game length', dur(t['finish:daily'] ? t['ms:daily'] / t['finish:daily'] : 0), `avg score ${t['finish:daily'] ? Math.round(t['score:daily'] / t['finish:daily']) : '–'} / 700`],
+    ['Unlimited run', t['finish:unlimited'] ? `${(t['rounds:unlimited'] / t['finish:unlimited']).toFixed(1)}` : '–', `prompts per run · ${dur(t['finish:unlimited'] ? t['ms:unlimited'] / t['finish:unlimited'] : 0)}`],
+  ];
+  $('kpis').replaceChildren(...kpis.map(([label, value, sub]) => { const k2 = el('div', 'kpi'); k2.append(el('b', '', label), el('strong', '', value), el('span', '', sub)); return k2; }));
+
+  bars('chart-days', 'read-days', d.perDay.map((x) => ({ v: x.players, label: fmt(x.day, { month: 'short', day: 'numeric' }), x })),
+    ({ x }) => `${fmt(x.day, { weekday: 'short', month: 'short', day: 'numeric' })} (#${x.day}): ${num(x.players)} players · ${num(x.started)} games started · ${num(x.finished)} finished`);
+
+  const parts = [...TIER_ORDER, 'miss'].map((r) => ({ r, n: Number(tiers[r]) || 0 })).filter((p) => p.n);
+  const all = parts.reduce((a, p) => a + p.n, 0);
+  const box = $('chart-tiers');
+  if (!all) box.replaceChildren(el('p', 'empty-note', 'Nothing yet.'));
+  else {
+    const stack = el('div', 'stack');
+    stack.setAttribute('role', 'img');
+    stack.setAttribute('aria-label', parts.map((p) => `${RESULT_NAME[p.r]} ${pct(p.n, all)}`).join(', '));
+    for (const p of parts) { const seg = el('i'); seg.style.flex = String(p.n); seg.style.background = TIER_COLOR[p.r]; seg.title = `${RESULT_NAME[p.r]}: ${num(p.n)} (${pct(p.n, all)})`; stack.append(seg); }
+    const legend = el('ul', 'legend');
+    for (const p of parts) { const li = el('li'); const sw = el('i'); sw.style.background = TIER_COLOR[p.r]; li.append(sw, RESULT_NAME[p.r], el('span', '', `${num(p.n)} · ${pct(p.n, all)}`)); legend.append(li); }
+    box.replaceChildren(stack, legend);
+  }
+
+  const secs = Array.from({ length: 26 }, (_, s2) => ({ v: Number(d.secs?.[s2]) || 0, label: `${s2}s`, s: s2 }));
+  bars('chart-secs', 'read-secs', secsCount ? secs : [], ({ s, v }) => `${s === 25 ? 'Out of time (25s)' : `${s}s`}: ${num(v)} answers`);
+
+  $('table-bounced').replaceChildren(table(['Answer typed', 'Prompt', 'Times'], d.bounced.map((x) => [x.a, x.q, num(x.n)]), [2]));
+  $('table-typed').replaceChildren(table(['Answer', 'Prompt', 'Result', 'Times'], d.typed.map((x) => [x.a, x.q, resChip(x.r), num(x.n)]), [3]));
+  $('table-prompts').replaceChildren(table(['Prompt', 'Played', 'Missed'], d.prompts.map((x) => [x.q, num(x.plays), pct(x.miss || 0, x.plays)]), [1, 2]));
+  $('table-recent').replaceChildren(table(['When', 'Answer', 'Prompt', 'Result', 'Secs'], d.recent.map((x) => [ago(x.t), x.a || '(blank)', x.q, resChip(x.r), x.s ?? '']), [4]));
 }
 
 if (key) unlock(key);
