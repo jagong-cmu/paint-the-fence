@@ -107,6 +107,10 @@ test('full daily game: result is instant, the climb goes as high as the tier, th
     await finishReveal(page);
     await expect(page.locator('#paint-in > *'), 'no flashes left behind').toHaveCount(0);
     if (!tier) await expect(page.locator('#reveal-note')).toContainText('Off the Fence');
+    if (!tier) { // a miss shows bare wood and the miss itself, never an earlier round's coat and answer
+      expect(await page.locator('#old-coat').evaluate((e) => e.style.fill)).toBe('var(--fence-base)');
+      await expect(page.locator('#old-label text').first()).toHaveText((await page.locator('#reveal-tier').textContent()).toUpperCase());
+    }
     await expect(page.locator('#feet')).toHaveText(String(tier ? FEET[tier] : 0));
     await expect(page.locator('#rail .rail-mark')).toHaveCount(6);
     if (tier) {

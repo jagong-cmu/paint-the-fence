@@ -390,6 +390,8 @@ a { color: var(--gold); }
 .fence-label text { font-family: var(--pixel); fill: #fff; }
 .fence-label .shadow { fill: rgba(0, 0, 0, 0.45); }
 #old-label text:not(.shadow) { fill: rgba(255, 255, 255, 0.85); }
+#old-label.bare text:not(.shadow) { fill: var(--panel); } /* bare wood (a miss, or before the first coat): dark lettering */
+#old-label.bare .shadow { fill: rgba(255, 255, 255, 0.5); }
 .lumps rect { fill: #fff; opacity: 0.3; }
 .groove { fill: #000; opacity: 0.15; }
 .fence-art.gem { animation: shake 0.45s steps(4) 2; }

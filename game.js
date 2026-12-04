@@ -441,17 +441,19 @@ const coatColor = (tier) => (tier ? `var(--${tier})` : 'var(--fence-base)');
 
 // What gets written on the Fence: the tier, the answer and the points, sized to fit the rail.
 // Press Start 2P is monospace and one em wide, so a line of n characters at size s is n * s wide.
+// A miss gets its own lines (Miss, what was typed, +0), so it never wears an earlier round's result.
 function fenceLines(r) {
-  if (!r?.tier) return [{ text: 'Paint me', y: 34, size: 9 }];
+  if (!r) return [{ text: 'Paint me', y: 34, size: 9 }];
   const room = Math.min(146, (innerWidth / G.fenceH) * 66 - 10); // phones crop the Fence's ends
   const fit = (text, most) => Math.min(most, Math.floor((room / text.length) * 10) / 10);
-  const name = TIERS[r.tier].name;
+  const name = r.tier ? TIERS[r.tier].name : MISS.name;
   const points = `+${r.points}`;
-  let rows = [r.answer];
-  if (fit(r.answer, 10) < 6 && r.answer.includes(' ')) { // a long answer wraps at the space nearest its middle
-    const mid = r.answer.length / 2;
-    const at = [...r.answer.matchAll(/ /g)].map((m) => m.index).sort((a, b) => Math.abs(a - mid) - Math.abs(b - mid))[0];
-    rows = [r.answer.slice(0, at), r.answer.slice(at + 1)];
+  const answer = r.answer || 'No answer';
+  let rows = [answer];
+  if (fit(answer, 10) < 6 && answer.includes(' ')) { // a long answer wraps at the space nearest its middle
+    const mid = answer.length / 2;
+    const at = [...answer.matchAll(/ /g)].map((m) => m.index).sort((a, b) => Math.abs(a - mid) - Math.abs(b - mid))[0];
+    rows = [answer.slice(0, at), answer.slice(at + 1)];
   }
   if (rows.length === 1) return [{ text: name, y: 20, size: fit(name, 6) }, { text: rows[0], y: 34, size: fit(rows[0], 10) }, { text: points, y: 46, size: 7 }];
   const size = Math.min(...rows.map((t) => fit(t, 8)));
@@ -472,6 +474,7 @@ function setFence(last) {
   $('cut-fence')?.style.setProperty('--coat', coatColor(coat));
   $('old-coat').style.fill = coatColor(coat);
   setLabel('old-label', fenceLines(last));
+  $('old-label').classList.toggle('bare', !coat); // dark lettering on bare wood
   painter.reset();
 }
 
@@ -480,6 +483,11 @@ function setFence(last) {
 function paintCoat(r, last, done) {
   const tier = r.tier;
   setFence(last);
+  if (!tier) { // a miss: bare wood with the miss written on it, not the coat (and answer) of an earlier round
+    $('old-coat').style.fill = coatColor(null);
+    setLabel('old-label', fenceLines(r));
+    $('old-label').classList.add('bare');
+  }
   $('fence').classList.remove('gem', 'thud');
   $('new-coat').style.fill = coatColor(tier);
   setLabel('new-label', tier ? fenceLines(r) : []);
@@ -487,7 +495,7 @@ function paintCoat(r, last, done) {
   $('takeover').classList.add('up');
   painter.paint({
     color: tier ? coatColor(tier) : null,
-    flake: coatColor(last?.tier),
+    flake: coatColor(null), // a miss only ever shows bare wood
     reduce: reduceMotion,
     delay: PAINT_ENTER,
     on: { throw: (small) => sfx.splash(small) },
