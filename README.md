@@ -2,9 +2,10 @@
 
 A daily CMU & Pittsburgh trivia game. Seven prompts a day, 25 seconds each: name the **rarest** correct answer you can.
 
-- **The whole screen is the game world.** It's a pixel-art scene: a banded sky with a sun and drifting clouds, hills, a Cathedral of Learning-style tower, a row of campus buildings, and the Cut's lawn. The UI floats over it, with a top bar showing height, score and 7 progress squares.
-- **Walking to the Sky** is the score meter. You're a figure on the sculpture's steel pole on the Cut, and every point carries you higher. 700 points puts you at the top of the roughly 100-foot pole. The pole is marked at the score bands.
-- **The Fence** stands on the lawn and shows the tier of each answer. A roller paints a fresh coat in that tier's color over the previous coat, throwing pixel splatter, and the paint drips. The result card appears only once the paint lands. A Scotty's Pick adds a gold burst and a shake. A miss rolls a dry brush. The paint always plays, because it's how the result is shown; with reduced motion on, it's a short wipe without splatter.
+- **The whole screen is the game world**: a zoomed-in pixel-art campus about three screens tall. The Cut's lawn, campus buildings and a Cathedral of Learning-style tower are at the bottom; above them the sky deepens to stars. The UI floats over it, with a top bar showing height, score and 7 progress squares.
+- **Walking to the Sky** shows each answer's rarity. You start at the base of the sculpture's steel pole with its top out of view. The moment an answer lands, the camera flies you up to that tier's sign on the pole: Freshman is a few steps up, Scotty's Pick is the very top, 100 ft. The next prompt brings you back down.
+- **The Fence** then takes over the bottom of the screen and three pixel paintbrushes paint it in the tier's color over the previous coat, with splatter and drips. A Scotty's Pick adds a gold burst and a shake. A miss is a dry brush.
+- **No waiting**: the tier, answer and points show the instant you submit; the climb and the paint play out behind them. Enter, or a tap on the Fence, skips to the end. With reduced motion on there's no flight, and the paint is one short pass without splatter.
 
 Fan-made. Not affiliated with Carnegie Mellon University.
 
@@ -34,7 +35,7 @@ Each prompt has a hidden list of accepted answers, sorted into tiers:
 | Grad Student | 60 | Genuinely uncommon |
 | Tenured | 80 | Deep cut |
 | Scotty's Pick | 100 | The one hidden gem per prompt |
-| Off the Fence | 0 | Not on the list, or the timer ran out |
+| Off the Fence | 0 | The timer ran out (an answer that isn't on the list is bounced back, and you can try again until the clock hits 0) |
 
 The maximum is 700 per day. Final bands: 0–150 Freshman, 151–250 Upperclassman, 251–350 Grad Student, 351–449 Tenured, 450+ Scotty's Pick.
 
@@ -77,7 +78,7 @@ This project borrows those mechanics. Its theme, art and copy are its own.
 
 ## Status
 
-Done: daily mode, unlimited, archive by URL, typo-tolerant matching, progress saved per day (a reload can't reroll an answer), share text, a 28-prompt bank (4 days' worth), the Walking to the Sky climb and Fence painting animations (both respect reduced-motion), and a phone layout.
+Done: daily mode, unlimited, archive by URL, typo-tolerant matching, progress saved per day (a reload can't reroll an answer), share text, a 70-prompt bank (10 days' worth), the Walking to the Sky climb and Fence takeover (both respect reduced-motion), a phone layout, and a Playwright suite covering every flow.
 
 The look is retro pixel art. Scenes are drawn on a coarse pixel grid with crisp edges (no image files), sprites have two walking frames, and movement snaps to whole pixels. The page has notched pixel borders, banded skies and scanlines, and uses the Press Start 2P and VT323 fonts from Google Fonts.
 

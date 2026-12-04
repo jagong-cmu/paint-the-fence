@@ -38,7 +38,7 @@
         <h2>How to play</h2>
         <ul class="rules">
           <li>7 CMU &amp; Pittsburgh prompts a day, 25 seconds each.</li>
-          <li>Name one answer. The rarer it is, the higher you climb Walking to the Sky.</li>
+          <li>Name one answer that's on the list. The rarer it is, the higher you climb Walking to the Sky.</li>
           <li>Each answer paints the Fence in its tier's color. The "clever" pick is a trap.</li>
           <li>Every prompt hides one Scotty's Pick, worth 100. 700 tops the pole.</li>
         </ul>
@@ -56,20 +56,8 @@
           <input id="answer" class="px-sm" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="80" placeholder="type one answer…">
           <button id="paint" class="btn" disabled>Paint</button>
         </form>
+        <p id="nope" class="nope" role="status"></p>
         <p class="clock"><span id="clock">25</span>s left</p>
-      </div>
-
-      <div id="reveal" class="screen" hidden>
-        <p class="eyebrow" id="reveal-round"></p>
-        <p class="reveal-prompt" id="reveal-prompt"></p>
-        <p id="painting" class="painting">Painting the Fence<span class="dots">...</span></p>
-        <div id="result" aria-live="polite">
-          <span id="reveal-tier" class="badge" hidden></span>
-          <p id="reveal-answer" class="reveal-answer"></p>
-          <p id="reveal-points" class="reveal-points"></p>
-          <p id="reveal-blurb" class="muted"></p>
-        </div>
-        <button id="next" class="btn" hidden></button>
       </div>
 
       <div id="summary" class="screen" hidden>
@@ -84,40 +72,47 @@
     </section>
   </main>
 
-  <div id="stage" class="stage">
-    <!-- The Fence on the Cut: each answer rolls a fresh coat in its tier's color over the last one. -->
-    <svg id="fence" class="fence-art" viewBox="0 0 160 66" shape-rendering="crispEdges" aria-hidden="true">
-      <defs>
-        <clipPath id="fence-shape">
-          <rect x="5" y="11" width="150" height="38"/><rect x="6" y="10" width="148" height="40"/>
-          <rect x="11" y="1" width="13" height="61"/><rect x="12" y="0" width="11" height="62"/>
-          <rect x="73" y="1" width="13" height="61"/><rect x="74" y="0" width="11" height="62"/>
-          <rect x="136" y="1" width="13" height="61"/><rect x="137" y="0" width="11" height="62"/>
-        </clipPath>
-        <clipPath id="wet"><rect id="wet-edge" width="0" height="66"/></clipPath>
-      </defs>
-      <rect class="fence-shadow" x="8" y="61" width="146" height="3"/>
-      <g clip-path="url(#fence-shape)">
-        <rect id="old-coat" width="160" height="66"/>
-        <g id="old-label" class="fence-label"><text class="shadow" x="81" y="35" text-anchor="middle"/><text x="80" y="34" text-anchor="middle"/></g>
-        <g clip-path="url(#wet)">
-          <rect id="new-coat" width="160" height="66"/>
-          <g id="new-label" class="fence-label"><text class="shadow" x="81" y="35" text-anchor="middle"/><text x="80" y="34" text-anchor="middle"/></g>
+  <!-- The reveal takes over the screen: the result at once, then the climb, then the Fence gets painted. -->
+  <div id="reveal" class="screen reveal" hidden>
+    <div id="result" class="result card px" aria-live="polite">
+      <p class="eyebrow" id="reveal-round"></p>
+      <p class="reveal-prompt" id="reveal-prompt"></p>
+      <p class="result-line"><span id="reveal-tier" class="badge"></span> <span id="reveal-points" class="reveal-points"></span></p>
+      <p id="reveal-answer" class="reveal-answer"></p>
+      <p id="reveal-blurb" class="muted"></p>
+      <button id="next" class="btn"></button>
+    </div>
+    <div id="takeover" class="takeover">
+      <svg id="fence" class="fence-art" viewBox="0 0 160 66" shape-rendering="crispEdges" aria-hidden="true">
+        <defs>
+          <clipPath id="fence-shape">
+            <rect x="5" y="11" width="150" height="38"/><rect x="6" y="10" width="148" height="40"/>
+            <rect x="11" y="1" width="13" height="61"/><rect x="12" y="0" width="11" height="62"/>
+            <rect x="73" y="1" width="13" height="61"/><rect x="74" y="0" width="11" height="62"/>
+            <rect x="136" y="1" width="13" height="61"/><rect x="137" y="0" width="11" height="62"/>
+          </clipPath>
+          <clipPath id="wet"><rect id="wet-0" y="0" width="0" height="22"/><rect id="wet-1" y="22" width="0" height="22"/><rect id="wet-2" y="44" width="0" height="22"/></clipPath>
+        </defs>
+        <rect class="fence-shadow" x="8" y="61" width="146" height="3"/>
+        <g clip-path="url(#fence-shape)">
+          <rect id="old-coat" width="160" height="66"/>
+          <g id="old-label" class="fence-label"><text class="shadow" x="81" y="35" text-anchor="middle"/><text x="80" y="34" text-anchor="middle"/></g>
+          <g clip-path="url(#wet)">
+            <rect id="new-coat" width="160" height="66"/>
+            <g id="new-label" class="fence-label"><text class="shadow" x="81" y="35" text-anchor="middle"/><text x="80" y="34" text-anchor="middle"/></g>
+          </g>
+          <g class="lumps"><rect x="28" y="13" width="14" height="1"/><rect x="92" y="12" width="22" height="1"/><rect x="40" y="46" width="18" height="1"/><rect x="112" y="45" width="10" height="1"/></g>
+          <rect class="groove" x="5" y="29" width="150" height="1"/>
         </g>
-        <g class="lumps"><rect x="28" y="13" width="14" height="1"/><rect x="92" y="12" width="22" height="1"/><rect x="40" y="46" width="18" height="1"/><rect x="112" y="45" width="10" height="1"/></g>
-        <rect class="groove" x="5" y="29" width="150" height="1"/>
-      </g>
-      <g id="drips"><rect x="44" y="48" width="3" height="11"/><rect x="104" y="48" width="2" height="8"/><rect x="118" y="48" width="3" height="12"/></g>
-      <g id="splats"></g>
-      <g id="brush" transform="translate(-12 0)" visibility="hidden">
-        <rect class="handle" x="4" y="26" width="6" height="2"/>
-        <rect class="handle" x="8" y="26" width="2" height="30"/>
-        <rect class="grip" x="7" y="54" width="4" height="9"/>
-        <rect id="roller" x="-4" y="4" width="8" height="46"/>
-        <rect class="roller-edge" x="2" y="4" width="2" height="46"/>
-      </g>
-    </svg>
-    <footer>Fan-made. Not affiliated with Carnegie Mellon University.</footer>
+        <g id="drips"><rect x="44" y="48" width="3" height="11"/><rect x="104" y="48" width="2" height="8"/><rect x="118" y="48" width="3" height="12"/></g>
+        <g id="splats"></g>
+        <g id="brushes" visibility="hidden"></g>
+      </svg>
+    </div>
   </div>
+
+  <footer>Fan-made. Not affiliated with Carnegie Mellon University.</footer>
+
+
 </body>
 </html>

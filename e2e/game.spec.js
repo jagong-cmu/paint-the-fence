@@ -1,10 +1,11 @@
-// End-to-end flows. A fake clock drives the timer and the paint/climb animations so runs are fast and deterministic.
+// End-to-end flows. A fake clock drives the timer and the climb/paint animations so runs are fast and deterministic.
 import { test as base, expect } from '@playwright/test';
 import PROMPTS from '../prompts.js';
 import { dailyPrompts, judge, norm, shareText, TIERS } from '../logic.js';
 
 const NOW = new Date(2026, 11, 3, 12, 0, 0); // daily fence #3
 const TODAY = 3;
+const FEET = { freshman: 16, tryhard: 30, upper: 46, grad: 63, tenured: 80, scotty: 100 }; // HEIGHT in game.js
 const first = (answer) => answer.split('|')[0];
 const pick = (p, tier) => (tier === 'scotty' ? first(p.scotty) : first(p[tier][0]));
 
@@ -15,7 +16,8 @@ const test = base.extend({
     page.on('pageerror', (e) => errors.push(String(e)));
     page.on('console', (m) => m.type() === 'error' && errors.push(m.text()));
     await page.route(/fonts\.(googleapis|gstatic)\.com/, (r) => r.fulfill({ contentType: 'text/css', body: '' }));
-    await page.clock.install({ time: NOW });
+    await page.clock.install({ time: NOW.getTime() - 60_000 });
+    await page.clock.pauseAt(NOW); // time moves only when a test says so
     await use(errors);
     expect(errors, 'console errors').toEqual([]);
   }, { auto: true }],
@@ -28,17 +30,19 @@ const currentPrompt = async (page) => {
   return p;
 };
 const meY = async (page) => Number((await page.locator('#me').getAttribute('transform')).match(/translate\(\S+ (\S+)\)/)[1]);
+const camY = (page) => page.locator('#world').evaluate((w) => new DOMMatrix(getComputedStyle(w).transform).m42);
+const wet = async (page) => Promise.all([0, 1, 2].map(async (i) => Number(await page.locator(`#wet-${i}`).getAttribute('width'))));
 
 async function submit(page, text) {
   await page.locator('#answer').fill(text);
   await page.locator('#answer').press('Enter');
 }
-async function finishPaint(page) {
-  await page.clock.runFor(2000);
-  await expect(page.locator('#next')).toBeVisible();
+async function finishReveal(page) {
+  await page.clock.runFor(2500);
+  await expect(page.locator('#next')).toBeFocused();
 }
 
-test('start screen: HUD, legend, pips, world, untouched fence', async ({ page }) => {
+test('start screen: HUD, legend, pips, climber at the base with the top of the pole out of view', async ({ page }) => {
   await page.goto('/');
   await expect(page.locator('h1')).toHaveText('Paint the Fence');
   await expect(page.locator('#subtitle')).toContainText(`#${TODAY}`);
@@ -47,17 +51,21 @@ test('start screen: HUD, legend, pips, world, untouched fence', async ({ page })
   await expect(page.locator('#score')).toHaveText('0');
   await expect(page.locator('#feet')).toHaveText('0');
   await expect(page.locator('#begin')).toHaveText('Start climbing');
-  await expect(page.locator('#old-label text').last()).toHaveText('PAINT ME');
-  await expect(page.locator('#brush')).toHaveAttribute('visibility', 'hidden');
-  expect(await page.locator('#world > *').count()).toBeGreaterThan(8);
-  await expect(page.locator('#me')).toHaveCount(1);
+  await expect(page.locator('#reveal')).toBeHidden();
+  await expect(page.locator('#me')).toBeInViewport();
+  await expect(page.locator('.signs text').last()).toHaveText("SCOTTY'S PICK");
+  await expect(page.locator('.signs text').last()).not.toBeInViewport(); // the top is cropped off at the start
+  expect(await camY(page)).toBeLessThan(0); // the camera starts at the bottom of a taller world
 });
 
-test('full daily game: every tier, paint before result, HUD, pips, summary, no replay', async ({ page }) => {
+test('full daily game: result is instant, the climb goes as high as the tier, the Fence takes over', async ({ page }) => {
   await page.goto('/');
   const expected = dailyPrompts(PROMPTS, TODAY);
   const plan = ['freshman', 'tryhard', 'upper', 'grad', 'tenured', 'scotty', null];
+  const baseY = await meY(page);
+  const baseCam = await camY(page);
   let score = 0;
+  let lastY = baseY;
   await page.locator('#begin').click();
 
   for (const [i, tier] of plan.entries()) {
@@ -65,48 +73,66 @@ test('full daily game: every tier, paint before result, HUD, pips, summary, no r
     await expect(page.locator('#prompt')).toHaveText(expected[i].q);
     await expect(page.locator('#answer')).toBeFocused();
     const p = await currentPrompt(page);
-    const y0 = await meY(page);
-    await submit(page, tier ? pick(p, tier) : 'zzzz not an answer');
-
-    // The Fence paints first; the result waits for it.
-    await expect(page.locator('#painting')).toBeVisible();
-    await expect(page.locator('#next')).toBeHidden();
-    await expect(page.locator('#reveal-answer')).toHaveText('');
-    await expect(page.locator('#brush')).toHaveAttribute('visibility', 'visible');
-    await page.clock.runFor(900);
-    const wet = Number(await page.locator('#wet-edge').getAttribute('width'));
-    if (tier) expect(wet).toBeGreaterThan(0), expect(wet).toBeLessThan(160);
-    else expect(wet).toBe(0); // dry brush on a miss
-
-    await finishPaint(page);
+    if (tier) await submit(page, pick(p, tier));
+    else { // the only way to miss: the clock runs out. Step to the exact moment it does.
+      while (await page.locator('#reveal').isHidden()) await page.clock.runFor(100);
+    }
     const points = tier ? TIERS[tier].points : 0;
     score += points;
-    await expect(page.locator('#painting')).toBeHidden();
-    await expect(page.locator('#brush')).toHaveAttribute('visibility', 'hidden');
+
+    // No waiting: the result and score are up the moment the answer goes in.
     await expect(page.locator('#reveal-tier')).toHaveText(tier ? TIERS[tier].name : 'Off the Fence');
     await expect(page.locator('#reveal-points')).toHaveText(`+${points}`);
+    await expect(page.locator('#reveal-answer')).toHaveText(tier ? `“${pick(p, tier)}”` : '(no answer)');
     await expect(page.locator('#score')).toHaveText(String(score));
     await expect(page.locator('#pips li').nth(i)).toHaveClass(new RegExp(tier ?? 'miss'));
+    await expect(page.locator('#next')).toBeVisible();
+    await expect(page.locator('#next')).not.toBeFocused();
+
+    // Then the Fence slides up and three brushes paint it.
+    await page.clock.runFor(1100 + (tier ? 700 * (FEET[tier] / 100) : 0) - 400);
+    await expect(page.locator('#takeover')).toHaveClass(/up/);
+    await expect(page.locator('#brushes'), `brushes mid-paint, tier ${tier}`).toHaveAttribute('visibility', 'visible', { timeout: 500 });
+    await expect(page.locator('#brushes .brush')).toHaveCount(3);
+    const mid = await wet(page);
+    if (tier) expect(mid[0]).toBeGreaterThan(0), expect(mid[2]).toBeLessThan(160), expect(mid[0]).toBeGreaterThanOrEqual(mid[2]);
+    else expect(mid).toEqual([0, 0, 0]); // dry brushes on a miss
+
+    await finishReveal(page);
+    await expect(page.locator('#brushes')).toHaveAttribute('visibility', 'hidden');
+    await expect(page.locator('#feet')).toHaveText(String(tier ? FEET[tier] : 0));
     if (tier) {
+      expect((await wet(page)).every((w) => w >= 160), 'all three bands painted').toBe(true);
       expect(await page.locator('#new-coat').evaluate((e) => e.style.fill)).toBe(`var(--${tier})`);
       await expect(page.locator('#new-label text').last()).toHaveText(TIERS[tier].name.toUpperCase());
+      const y = await meY(page);
+      expect(y, 'rarer answers climb higher').toBeLessThan(lastY);
+      lastY = y;
+    } else {
+      expect(await meY(page)).toBe(baseY);
     }
-    if (tier === 'scotty') await expect(page.locator('#fence')).toHaveClass(/gem/);
-
-    await page.clock.runFor(2500); // the climb
-    if (points) expect(await meY(page)).toBeLessThan(y0);
-    else expect(await meY(page)).toBe(y0);
-    await expect(page.locator('#next')).toBeFocused();
+    if (tier === 'scotty') {
+      await expect(page.locator('#fence')).toHaveClass(/gem/);
+      expect(await camY(page)).toBeGreaterThan(baseCam * 0.05); // the camera flew (almost) all the way to the top
+      await expect(page.locator('.signs text').last()).toBeInViewport();
+    }
     await expect(page.locator('#next')).toHaveText(i === 6 ? 'See your climb' : 'Next prompt');
     await page.keyboard.press('Enter');
+    if (i < 6) {
+      await page.clock.runFor(500);
+      expect(await meY(page), 'back down to the base for the next prompt').toBe(baseY);
+      expect(await camY(page)).toBe(baseCam);
+    }
   }
 
   await expect(page.locator('#summary')).toBeVisible();
+  await expect(page.locator('#takeover')).not.toHaveClass(/up/);
   await expect(page.locator('#final-score')).toHaveText(String(score));
   await expect(page.locator('#final-band')).toHaveText('Grad Student'); // 295 lands in 251–350
   await expect(page.locator('#recap li')).toHaveCount(7);
   await expect(page.locator('#recap li').first()).toContainText("Scotty's Pick:");
-  await expect(page.locator('#feet')).toHaveText(String(Math.round((score / 700) * 100)));
+  await page.clock.runFor(1500);
+  await expect(page.locator('#feet')).toHaveText('100'); // the summary stands at your best height
 
   // One climb a day: a reload goes straight to the summary.
   await page.reload();
@@ -116,45 +142,7 @@ test('full daily game: every tier, paint before result, HUD, pips, summary, no r
   await expect(page.locator('#start')).toBeHidden();
 });
 
-test('reload mid-game resumes at the next prompt with progress kept', async ({ page }) => {
-  await page.goto('/');
-  const expected = dailyPrompts(PROMPTS, TODAY);
-  await page.locator('#begin').click();
-  for (let i = 0; i < 2; i++) {
-    await submit(page, pick(await currentPrompt(page), 'upper'));
-    await finishPaint(page);
-    await page.locator('#next').click();
-  }
-  await page.reload();
-  await expect(page.locator('#begin')).toHaveText('Keep climbing');
-  await expect(page.locator('#score')).toHaveText('60');
-  await expect(page.locator('#pips li.upper')).toHaveCount(2);
-  await expect(page.locator('#old-label text').last()).toHaveText('UPPERCLASSMAN');
-  await page.locator('#begin').click();
-  await expect(page.locator('#prompt')).toHaveText(expected[2].q);
-  await expect(page.locator('#round')).toHaveText('Prompt 3 of 7');
-});
-
-test('timer: empty answer misses at 0s, typed-but-unsent answer still counts', async ({ page }) => {
-  await page.goto('/');
-  await page.locator('#begin').click();
-  await page.clock.runFor(10_000);
-  await expect(page.locator('#clock')).toHaveText('15');
-  await page.clock.runFor(15_100);
-  await finishPaint(page);
-  await expect(page.locator('#reveal-tier')).toHaveText('Off the Fence');
-  await expect(page.locator('#reveal-blurb')).toHaveText('The clock beat you to it.');
-  await expect(page.locator('#reveal-answer')).toHaveText('(no answer)');
-
-  await page.locator('#next').click();
-  const p = await currentPrompt(page);
-  await page.locator('#answer').fill(pick(p, 'grad'));
-  await page.clock.runFor(25_100);
-  await finishPaint(page);
-  await expect(page.locator('#reveal-tier')).toHaveText('Grad Student');
-});
-
-test('input rules: blank is blocked, typos forgiven, wrong answers miss', async ({ page }) => {
+test('answers not on the list are bounced back, and the clock keeps running', async ({ page }) => {
   await page.goto('/');
   await page.locator('#begin').click();
   await expect(page.locator('#paint')).toBeDisabled();
@@ -163,36 +151,89 @@ test('input rules: blank is blocked, typos forgiven, wrong answers miss', async 
   await page.locator('#answer').press('Enter');
   await expect(page.locator('#play')).toBeVisible();
 
-  // A one-letter typo of a long answer still lands on that answer.
+  await submit(page, 'Definitely Not A Real Answer');
+  await expect(page.locator('#play')).toBeVisible();
+  await expect(page.locator('#nope')).toHaveText('Not on the list. Try another answer.');
+  await expect(page.locator('#answer')).toBeFocused();
+  await page.locator('#paint').click();
+  await expect(page.locator('#play')).toBeVisible();
+  expect(await page.evaluate(() => localStorage.getItem('ptf-day-3'))).toBeNull();
+  await page.clock.runFor(5000);
+  await expect(page.locator('#clock')).toHaveText('20');
+  await page.locator('#answer').pressSequentially('x');
+  await expect(page.locator('#nope')).toHaveText(''); // typing clears the warning
+
+  // A one-letter typo of a long answer is still on the list.
   const p = await currentPrompt(page);
   const candidates = ['upper', 'grad', 'tenured'].flatMap((t) => p[t] ?? []).map(first).filter((a) => norm(a).length >= 9 && !/\d/.test(a));
   const target = candidates.find((a) => judge(p, a.slice(0, 3) + a.slice(4)).answer === a);
   test.skip(!target, 'no long answer on this prompt');
   await submit(page, target.slice(0, 3) + target.slice(4));
-  await finishPaint(page);
   await expect(page.locator('#reveal-answer')).toHaveText(`“${target}”`);
-
-  await page.locator('#next').click();
-  await submit(page, 'Definitely Not A Real Answer');
-  await finishPaint(page);
-  await expect(page.locator('#reveal-tier')).toHaveText('Off the Fence');
-  await expect(page.locator('#reveal-blurb')).toHaveText("Not on our list. The paint didn't stick.");
 });
 
-test('mashing Enter and double-clicking Next never skips a prompt', async ({ page }) => {
+test('timer: at 0s an empty or off-list answer misses, an on-list one counts', async ({ page }) => {
+  await page.goto('/');
+  await page.locator('#begin').click();
+  await page.clock.runFor(10_000);
+  await expect(page.locator('#clock')).toHaveText('15');
+  await page.clock.runFor(15_100);
+  await expect(page.locator('#reveal-tier')).toHaveText('Off the Fence');
+  await expect(page.locator('#reveal-blurb')).toHaveText('The clock beat you to it.');
+  await expect(page.locator('#reveal-answer')).toHaveText('(no answer)');
+  await finishReveal(page);
+
+  await page.locator('#next').click();
+  await page.locator('#answer').fill('not a real answer at all');
+  await page.clock.runFor(25_100);
+  await expect(page.locator('#reveal-tier')).toHaveText('Off the Fence');
+  await finishReveal(page);
+
+  await page.locator('#next').click();
+  await page.locator('#answer').fill(pick(await currentPrompt(page), 'grad'));
+  await page.clock.runFor(25_100);
+  await expect(page.locator('#reveal-tier')).toHaveText('Grad Student');
+});
+
+test('Enter or a tap skips the reveal; mashing never skips a prompt', async ({ page }) => {
   await page.goto('/?day=2');
   const expected = dailyPrompts(PROMPTS, 2);
   await page.locator('#begin').dblclick();
-  await page.locator('#answer').fill(pick(await currentPrompt(page), 'freshman'));
+  await page.locator('#answer').fill(pick(await currentPrompt(page), 'tenured'));
   for (let i = 0; i < 4; i++) await page.keyboard.press('Enter');
-  await finishPaint(page);
+  await page.clock.runFor(100);
+  await expect(page.locator('#next')).toBeFocused(); // skipped straight to the end
+  expect((await wet(page)).every((w) => w >= 160), 'all three bands painted').toBe(true);
+  await expect(page.locator('#feet')).toHaveText('80');
   await page.locator('#next').dblclick();
   await expect(page.locator('#prompt')).toHaveText(expected[1].q);
-  await page.clock.runFor(30_000); // let the timer run out on prompt 2 as well
-  await finishPaint(page);
+
+  await submit(page, pick(await currentPrompt(page), 'freshman'));
+  await page.clock.runFor(400);
+  await page.locator('#takeover').click();
+  await page.clock.runFor(100);
+  await expect(page.locator('#next')).toBeFocused();
   const saved = await page.evaluate(() => JSON.parse(localStorage.getItem('ptf-day-2')));
-  expect(saved.map((r) => r.tier)).toEqual(['freshman', null]);
+  expect(saved.map((r) => r.tier)).toEqual(['tenured', 'freshman']);
   expect(await page.evaluate(() => localStorage.getItem('ptf-day-3'))).toBeNull(); // archive days keep their own save
+});
+
+test('reload mid-game resumes at the next prompt with progress kept', async ({ page }) => {
+  await page.goto('/');
+  const expected = dailyPrompts(PROMPTS, TODAY);
+  await page.locator('#begin').click();
+  for (let i = 0; i < 2; i++) {
+    await submit(page, pick(await currentPrompt(page), 'upper'));
+    await finishReveal(page);
+    await page.locator('#next').click();
+  }
+  await page.reload();
+  await expect(page.locator('#begin')).toHaveText('Keep climbing');
+  await expect(page.locator('#score')).toHaveText('60');
+  await expect(page.locator('#pips li.upper')).toHaveCount(2);
+  await page.locator('#begin').click();
+  await expect(page.locator('#prompt')).toHaveText(expected[2].q);
+  await expect(page.locator('#round')).toHaveText('Prompt 3 of 7');
 });
 
 test('unlimited mode: nothing saved, full round, another-round link', async ({ page }) => {
@@ -202,7 +243,7 @@ test('unlimited mode: nothing saved, full round, another-round link', async ({ p
   await page.locator('#begin').click();
   for (let i = 0; i < 7; i++) {
     await submit(page, pick(await currentPrompt(page), 'freshman'));
-    await finishPaint(page);
+    await finishReveal(page);
     await page.locator('#next').click();
   }
   await expect(page.locator('#final-score')).toHaveText('70');
@@ -248,70 +289,71 @@ test('share falls back to showing the text when the clipboard is blocked', async
   await expect(page.locator('#share-status')).toContainText('Paint the Fence #3 · 100/700 coats');
 });
 
-test('reduced motion: the Fence still paints, just faster', async ({ page }) => {
+test('reduced motion: no flight, but the Fence still paints', async ({ page }) => {
   await page.emulateMedia({ reducedMotion: 'reduce' });
   await page.goto('/');
   await page.locator('#begin').click();
   await submit(page, pick(await currentPrompt(page), 'tenured'));
-  await expect(page.locator('#painting')).toBeVisible();
-  await page.clock.runFor(350);
-  expect(Number(await page.locator('#wet-edge').getAttribute('width'))).toBeGreaterThan(0);
-  await page.clock.runFor(600);
-  await expect(page.locator('#reveal-tier')).toHaveText('Tenured');
+  await page.clock.runFor(50);
+  await expect(page.locator('#feet')).toHaveText('80'); // jumped straight there
+  await page.clock.runFor(250);
+  expect((await wet(page))[0]).toBeGreaterThan(0);
+  await page.clock.runFor(400);
+  await expect(page.locator('#next')).toBeFocused();
   await expect(page.locator('#splats rect')).toHaveCount(0);
 });
 
-test('layout: no sideways scroll, HUD clear, card and Fence on screen without overlap', async ({ page }) => {
+test('layout: no sideways scroll, nothing overlaps, the Fence fills the bottom of the screen', async ({ page }) => {
   await page.goto('/');
   const vw = await page.evaluate(() => innerWidth);
+  const vh = await page.evaluate(() => innerHeight);
+  const overlaps = (a, b) => a.x < b.x + b.width && b.x < a.x + a.width && a.y < b.y + b.height && b.y < a.y + a.height;
   expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(vw);
   const title = await page.locator('h1').boundingBox();
-  for (const panel of await page.locator('.hud-panel').all()) {
-    const b = await panel.boundingBox();
-    const overlap = b.x < title.x + title.width && title.x < b.x + b.width && b.y < title.y + title.height && title.y < b.y + b.height;
-    expect(overlap, 'HUD panel overlaps title').toBe(false);
-  }
+  for (const panel of await page.locator('.hud-panel').all()) expect(overlaps(await panel.boundingBox(), title), 'HUD panel overlaps title').toBe(false);
+
   await page.locator('#begin').click();
-  await submit(page, pick(await currentPrompt(page), 'grad'));
-  await finishPaint(page);
-  const card = await page.locator('.card').boundingBox();
+  await submit(page, pick(await currentPrompt(page), 'scotty'));
+  await finishReveal(page);
+  const result = await page.locator('#result').boundingBox();
+  let band = await page.locator('#takeover').boundingBox();
   const fence = await page.locator('#fence').boundingBox();
-  const vh = await page.evaluate(() => innerHeight);
-  expect(fence.y + fence.height).toBeLessThanOrEqual(vh);
-  expect(fence.x).toBeGreaterThanOrEqual(-1);
-  expect(fence.x + fence.width).toBeLessThanOrEqual(vw + 1);
-  expect(card.y + card.height).toBeLessThanOrEqual(fence.y + 1);
+  const me = await page.locator('#me').boundingBox();
+  await expect.poll(async () => (await page.locator('#takeover').boundingBox()).y).toBeLessThanOrEqual(vh - band.height + 1); // the slide-up is a CSS transition, on real time
+  band = await page.locator('#takeover').boundingBox();
+  expect(band.height).toBeGreaterThan(vh * 0.25); // a takeover, not a footnote
+  expect(result.y + result.height).toBeLessThanOrEqual(band.y + 1);
+  expect(Math.abs(fence.x + fence.width / 2 - vw / 2)).toBeLessThan(6); // centered (phones crop both ends evenly); the gem shake moves it ±4px
+  expect(overlaps(me, result), 'climber hidden behind the result').toBe(false);
+  await expect(page.locator('#me')).toBeInViewport();
   await expect(page.locator('#next')).toBeInViewport();
+  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(vw);
 });
 
-test('short screens hide the Fence but the game still plays', async ({ page }) => {
+test('short screens still show the result and the Next button', async ({ page }) => {
   await page.setViewportSize({ width: 800, height: 480 });
   await page.goto('/');
-  await expect(page.locator('html')).toHaveClass(/no-stage/);
-  await expect(page.locator('#fence')).toBeHidden();
   await page.locator('#begin').click();
   await submit(page, pick(await currentPrompt(page), 'upper'));
-  await finishPaint(page);
+  await finishReveal(page);
   await expect(page.locator('#reveal-tier')).toHaveText('Upperclassman');
   await expect(page.locator('#next')).toBeInViewport();
 });
 
-test('resize mid-game rebuilds the world and keeps the climber where it was', async ({ page }) => {
+test('resize mid-game rebuilds the world and keeps the climber in view', async ({ page }) => {
   await page.goto('/');
   await page.locator('#begin').click();
   await submit(page, pick(await currentPrompt(page), 'scotty'));
-  await finishPaint(page);
-  await page.clock.runFor(2500);
+  await finishReveal(page);
   const before = await page.locator('#world').getAttribute('viewBox');
   await page.setViewportSize({ width: 1000, height: 700 });
-  await page.clock.runFor(300);
-  expect(await page.locator('#world').getAttribute('viewBox')).not.toBe(before);
+  await expect.poll(async () => { // the resize event can land after a runFor, so keep stepping until the rebuild
+    await page.clock.runFor(200);
+    return page.locator('#world').getAttribute('viewBox');
+  }).not.toBe(before);
+  await expect(page.locator('#me')).toBeInViewport();
+  await expect(page.locator('#feet')).toHaveText('100');
   await expect(page.locator('#score')).toHaveText('100');
-  // 100/700 of the way up: above the pole's base, below the top.
-  const me = await page.locator('#me').boundingBox();
-  const pole = await page.locator('.pole').first().boundingBox();
-  expect(me.y + me.height).toBeLessThan(pole.y + pole.height - 4);
-  expect(me.y).toBeGreaterThan(pole.y);
 });
 
 test('blocked storage (private mode) still plays', async ({ page }) => {
@@ -321,7 +363,6 @@ test('blocked storage (private mode) still plays', async ({ page }) => {
   await page.goto('/');
   await page.locator('#begin').click();
   await submit(page, pick(await currentPrompt(page), 'freshman'));
-  await finishPaint(page);
   await expect(page.locator('#reveal-tier')).toHaveText('Freshman');
 });
 

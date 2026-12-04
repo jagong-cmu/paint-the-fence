@@ -43,9 +43,7 @@
   --body: "VT323", ui-monospace, monospace;
   /* Layout values; game.js overwrites these to match the pixel grid. */
   --pole-col: 26vw;
-  --stage-h: 30vh;
-  --fence-w: 480px;
-  --fence-bottom: 30px;
+  --fence-w: 720px;
   color-scheme: dark;
 }
 
@@ -57,7 +55,7 @@ body {
   height: 100dvh;
   overflow: hidden;
   display: grid;
-  grid-template-rows: auto minmax(0, 1fr) var(--stage-h);
+  grid-template-rows: auto minmax(0, 1fr);
   font-family: var(--body);
   font-size: 1.35rem;
   line-height: 1.4;
@@ -78,7 +76,8 @@ body::after { /* CRT scanlines */
 .px-sm { box-shadow: 0 -2px var(--edge), 0 2px var(--edge), -2px 0 var(--edge), 2px 0 var(--edge); }
 
 /* ---- World ---- */
-.world { position: fixed; top: 0; left: 0; z-index: 0; display: block; pointer-events: none; }
+.world { position: fixed; top: 0; left: 0; z-index: 0; display: block; pointer-events: none; will-change: transform; }
+.stars rect { fill: #fff; opacity: 0.7; }
 .sky-1 { fill: var(--sky-1); } .sky-2 { fill: var(--sky-2); } .sky-3 { fill: var(--sky-3); }
 .sky-4 { fill: var(--sky-4); } .sky-5 { fill: var(--sky-5); } .sky-6 { fill: var(--sky-6); }
 .sun rect { fill: var(--sun); }
@@ -99,10 +98,10 @@ body::after { /* CRT scanlines */
 .tree .px-trunk { fill: var(--trunk); }
 .pole { fill: var(--steel); }
 .pole-shine { fill: var(--steel-shine); }
-.marks .tick { fill: var(--edge); opacity: 0.6; }
-.marks .dot { fill: var(--c); }
+.signs .tick { fill: var(--edge); }
+.signs .plate { fill: var(--c); stroke: var(--edge); stroke-width: 1px; }
 .world text { font-family: var(--pixel); }
-.marks text { fill: var(--edge); }
+.signs text { fill: var(--edge); }
 
 .walker { color: var(--statue); }
 .walker .px-body { fill: currentColor; }
@@ -159,7 +158,8 @@ main {
   grid-template-columns: var(--pole-col) minmax(0, 1fr) minmax(0, 600px) minmax(0, 1fr);
   padding: 10px 20px 12px 0;
 }
-body.tall main { grid-row: 2 / 4; z-index: 2; }
+main, .reveal { grid-row: 2; grid-column: 1; }
+body.revealing main { display: none; }
 .card {
   grid-column: 3;
   align-self: center;
@@ -235,16 +235,28 @@ a { color: var(--gold); }
 .scotty { --c: var(--scotty); }
 .miss { --c: var(--miss); }
 
-.reveal-prompt { margin: 0 0 14px; color: var(--muted); }
-.painting { font-family: var(--pixel); font-size: 0.75rem; color: var(--gold); margin: 18px 0; text-transform: uppercase; }
-.painting .dots { animation: blink 0.9s steps(1) infinite; }
-@keyframes blink { 50% { opacity: 0; } }
-#reveal-tier:not([hidden]) { animation: pop 0.35s steps(3); }
+.nope { min-height: 1.4em; margin: 10px 0 0; color: var(--tryhard); }
+#answer.shake { animation: shake 0.3s steps(3); }
+
+/* ---- Reveal: result panel over the world, then the Fence takes over the bottom of the screen ---- */
+.reveal {
+  position: relative;
+  z-index: 2;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: var(--pole-col) minmax(0, 1fr) minmax(0, 600px) minmax(0, 1fr);
+  grid-template-rows: minmax(0, 1fr) auto;
+}
+.result { grid-column: 3; align-self: end; margin: 0 20px 14px 0; padding: 18px 22px; }
+.result p { margin: 0 0 6px; }
+.result-line { display: flex; align-items: center; gap: 14px; }
+.reveal-prompt { color: var(--muted); }
+#reveal-tier { animation: pop 0.3s steps(3); }
 @keyframes pop { from { transform: scale(0.4); } }
-.reveal-answer { font-size: 2.4rem; line-height: 1.05; margin: 14px 0 6px; overflow-wrap: anywhere; }
+.reveal-answer { font-size: 2.2rem; line-height: 1.05; overflow-wrap: anywhere; }
 .reveal-answer:empty, .reveal-points:empty, #reveal-blurb:empty { display: none; }
-.reveal-points { font-family: var(--pixel); font-size: 0.9rem; color: var(--gold); margin: 0; }
-#next { margin-top: 18px; }
+.reveal-points { font-family: var(--pixel); font-size: 1.1rem; color: var(--gold); }
+#next { margin-top: 10px; }
 
 .final { font-family: var(--pixel); font-size: 2rem; color: var(--gold); margin: 0 0 14px; }
 .final small { font-size: 0.8rem; color: var(--muted); }
@@ -254,17 +266,20 @@ a { color: var(--gold); }
 .recap-q { color: var(--gold); }
 .share-status { white-space: pre-wrap; }
 
-/* ---- The Fence on the lawn ---- */
-.stage { position: relative; z-index: 1; }
-.fence-art {
-  position: absolute;
-  bottom: var(--fence-bottom);
-  left: calc(var(--pole-col) + (100vw - var(--pole-col) - var(--fence-w)) / 2);
-  width: var(--fence-w);
-  height: auto;
-  overflow: visible;
+/* ---- The Fence takeover ---- */
+.takeover {
+  grid-column: 1 / -1;
+  display: flex;
+  justify-content: center; /* on phones the Fence is wider than the screen: both ends crop evenly */
+  overflow: hidden;
+  padding: 18px 0 30px;
+  background: rgba(5, 5, 8, 0.62);
+  box-shadow: 0 -4px var(--edge), inset 0 4px var(--hi);
+  transform: translateY(110%);
+  cursor: pointer;
 }
-.no-stage .fence-art { display: none; }
+.takeover.up { transform: none; transition: transform 0.15s steps(4); }
+.fence-art { flex: none; width: var(--fence-w); height: auto; overflow: visible; }
 .fence-shadow { fill: #000; opacity: 0.25; }
 .fence-label text { font-family: var(--pixel); font-size: 9px; fill: #fff; }
 .fence-label .shadow { fill: rgba(0, 0, 0, 0.45); }
@@ -283,12 +298,16 @@ a { color: var(--gold); }
 }
 .fence-art.gem { animation: shake 0.45s steps(4) 2; }
 @keyframes shake { 25% { transform: translate(-4px, 0); } 50% { transform: translate(4px, -3px); } 75% { transform: translate(-2px, 2px); } }
-#brush .handle { fill: #c9c4b8; }
-#brush .grip { fill: #2a2a35; }
-#brush .roller-edge { fill: #000; opacity: 0.3; }
+.brush .bristle { fill: var(--paint); }
+.brush .bristle-tip { fill: #000; opacity: 0.25; }
+.brush .ferrule { fill: #c9ced6; }
+.brush .ferrule-hi { fill: #fff; }
+.brush .handle { fill: #b5763e; }
+.brush .handle-end { fill: #7a4a24; }
 
 footer {
-  position: absolute;
+  position: fixed;
+  z-index: 1;
   right: 10px;
   bottom: 4px;
   font-size: 1rem;
@@ -308,10 +327,19 @@ footer {
   #subtitle { font-size: 1rem; }
   main { grid-template-columns: var(--pole-col) minmax(0, 1fr); padding: 8px 10px 10px 0; }
   .card { grid-column: 2; padding: 18px; }
-  .fence-art { left: calc((100vw - var(--fence-w)) / 2); }
+  .reveal { grid-template-columns: minmax(0, 1fr); }
+  .result { grid-column: 1; margin: 0 10px 10px; padding: 14px 16px; }
+  .reveal-answer { font-size: 1.8rem; }
   footer { left: 0; right: 0; text-align: center; }
 }
+@media (max-height: 600px) { /* short screens: keep the verdict, drop the extras */
+  .reveal-prompt, #reveal-blurb { display: none; }
+  .result { padding: 10px 16px; margin-bottom: 8px; }
+  .reveal-answer { font-size: 1.6rem; }
+  .takeover { padding: 10px 0 14px; }
+}
 @media (prefers-reduced-motion: reduce) {
-  .cloud, .float, .splat, .fence-art.gem, #reveal-tier:not([hidden]), .painting .dots { animation: none; }
+  .cloud, .float, .splat, .fence-art.gem, #reveal-tier, #answer.shake { animation: none; }
+  .takeover.up { transition: none; }
   #drips.drip rect { animation: none; transform: none; }
 }
