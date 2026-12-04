@@ -187,8 +187,8 @@ export function randomPrompts(all) {
   return mixSet((i) => cmu[i], pgh[0], Math.floor(Math.random() * ROUNDS));
 }
 
-export function shareText(label, results, url) {
+export function shareText(label, results, url, max = MAX_SCORE) { // max: an unlimited run is out of 100 per prompt played
   const score = results.reduce((s, r) => s + r.points, 0);
   const grid = results.map((r) => (r.tier ? TIERS[r.tier].emoji : MISS.emoji)).join('');
-  return `Mellion ${label} · ${score}/${MAX_SCORE} coats\n${grid}\n${url}`;
+  return `Mellion ${label} · ${score}/${max} coats\n${grid}\n${url}`;
 }

@@ -152,7 +152,7 @@ test('full daily game: result is instant, the climb goes as high as the tier, th
   await expect(page.locator('#recap li')).toHaveCount(7);
   await expect(page.locator('#recap li').first()).toContainText('One in a Mellion:');
   await page.clock.runFor(4500);
-  await expect(page.locator('#feet')).toHaveText('100'); // the summary stands at your best height
+  await expect(page.locator('#feet')).toHaveText(String(Math.round((score / 700) * 100))); // the summary stands you as high as your score: 295 of 700 is 42% up
 
   // One climb a day: a reload goes straight to the summary.
   await page.reload();
@@ -265,17 +265,33 @@ test('reload mid-game resumes at the next prompt with progress kept', async ({ p
   await expect(page.locator('#round')).toHaveText('Prompt 3 of 7');
 });
 
-test('unlimited mode: nothing saved, full round, another-round link', async ({ page }) => {
+test('unlimited mode: keeps going past 7 with no repeats, stop shows the score, nothing saved', async ({ page }) => {
   await page.goto('/?unlimited');
   await expect(page.locator('#subtitle')).toContainText('Unlimited');
   await expect(page.locator('#start .alt-mode')).toHaveText("Play today's climb");
+  await expect(page.locator('#play .stop-run')).toBeHidden();
   await page.locator('#begin').click();
-  for (let i = 0; i < 7; i++) {
-    await submit(page, pick(await currentPrompt(page), 'freshman'));
+  const asked = [];
+  for (let i = 0; i < 9; i++) {
+    await expect(page.locator('#round')).toHaveText(`Prompt ${i + 1} · ∞`);
+    const p = await currentPrompt(page);
+    asked.push(p.q);
+    await submit(page, pick(p, 'freshman'));
     await finishReveal(page);
+    await expect(page.locator('#next')).toHaveText('Next prompt'); // never "See your climb": it doesn't end on its own
+    await expect(page.locator('#takeover .stop-run')).toBeVisible();
     await page.locator('#next').click();
   }
-  await expect(page.locator('#final-score')).toHaveText('70');
+  expect(new Set(asked).size).toBe(9);
+  await expect(page.locator('#pips li')).toHaveCount(7); // the last six rounds and this one
+  await expect(page.locator('#pips li.current')).toHaveCount(1);
+  await page.locator('#play .stop-run').click(); // stop mid-prompt: that one doesn't count
+  await expect(page.locator('#summary')).toBeVisible();
+  await expect(page.locator('#final-score')).toHaveText('90');
+  await expect(page.locator('#final-max')).toHaveText('/900');
+  await expect(page.locator('#recap li')).toHaveCount(9);
+  await page.clock.runFor(4500);
+  await expect(page.locator('#feet')).toHaveText('10'); // 90 of 900 stands you 10% up
   await expect(page.locator('#summary a')).toHaveText('Another round ∞');
   expect(await page.evaluate(() => Object.keys(localStorage).filter((k) => k.startsWith('ptf-')))).toEqual([]);
 });
@@ -495,7 +511,7 @@ test('report form: after a round, suggest the answer that bounced; also from the
     await submit(page, pick(await currentPrompt(page), 'freshman'));
     await finishReveal(page);
   }
-  await page.locator('#next').click();
+  await page.locator('#takeover .stop-run').click(); // unlimited: stop to see the end screen
   await expect(page.locator('.recap-report')).toHaveCount(7);
   await page.locator('.recap-report').first().click();
   await expect(page.locator('#report-q')).toHaveText(p.q);

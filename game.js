@@ -12,7 +12,24 @@ const today = dayNumber(new Date());
 const day = Math.min(Math.max(1, Number(params.get('day')) || today), today); // ?day=N replays an archive day
 const label = unlimited ? '∞' : `#${day}`;
 const saveKey = `ptf-day-${day}`;
-const prompts = unlimited ? randomPrompts(PROMPTS) : dailyPrompts(PROMPTS, day);
+// The daily climb is the same seven prompts for everyone, changing at local midnight. Unlimited never ends:
+// prompts keep coming, in sets that are mostly CMU, without repeats until the bank runs out, until the player stops.
+const prompts = unlimited ? [] : dailyPrompts(PROMPTS, day);
+const seen = new Set();
+function promptFor(n) {
+  while (unlimited && n >= prompts.length) {
+    let pool = PROMPTS.filter((p) => !seen.has(p));
+    if (pool.length < ROUNDS * 2) { // the whole bank has been played: start over, but not with the last few
+      seen.clear();
+      prompts.slice(-ROUNDS).forEach((p) => seen.add(p));
+      pool = PROMPTS.filter((p) => !seen.has(p));
+    }
+    for (const p of randomPrompts(pool)) { prompts.push(p); seen.add(p); }
+  }
+  return prompts[n];
+}
+const finished = () => !unlimited && results.length === ROUNDS;
+const maxScore = () => (unlimited ? results.length : ROUNDS) * TIERS.scotty.points;
 
 // How far up Walking to the Sky each tier takes you (0 = the lawn, 1 = the top of the pole).
 const HEIGHT = { freshman: 0.16, tryhard: 0.3, upper: 0.46, grad: 0.63, tenured: 0.8, scotty: 1 };
@@ -681,16 +698,18 @@ function setSound(on, keep = true) {
 
 function renderPips() {
   $('rail').style.setProperty('--peak', best()); // a line on the rail at the day's best height
-  $('pips').replaceChildren(...prompts.map((_, i) =>
+  const from = unlimited ? Math.max(0, results.length - (ROUNDS - 1)) : 0; // unlimited: the last six rounds and this one
+  $('pips').replaceChildren(...Array.from({ length: ROUNDS }, (_, k) => from + k).map((i) =>
     el('li', i < results.length ? `pip ${results[i].tier ?? 'miss'}` : i === results.length && !$('play').hidden ? 'pip current' : 'pip')));
 }
+const roundLabel = (n) => (unlimited ? `Prompt ${n} · ∞` : `Prompt ${n} of ${ROUNDS}`);
 
 function startRound() {
   painter.reset(); // stop a coat that is still going on
   $('takeover').classList.remove('up');
   const n = results.length;
-  $('round').textContent = `Prompt ${n + 1} of ${ROUNDS}`;
-  $('prompt').textContent = prompts[n].q;
+  $('round').textContent = roundLabel(n + 1);
+  $('prompt').textContent = promptFor(n).q;
   $('answer').value = '';
   $('nope').textContent = '';
   bounced = '';
@@ -746,13 +765,13 @@ function submit() {
 
   // The score and the round's paw update at once; the tier, answer and points are painted onto the Fence.
   const tier = r.tier ? TIERS[r.tier] : MISS;
-  $('reveal-round').textContent = `Prompt ${results.length} of ${ROUNDS}`;
+  $('reveal-round').textContent = roundLabel(results.length);
   $('reveal-prompt').textContent = p.q;
   $('reveal-tier').textContent = tier.name;
   $('reveal-answer').textContent = r.answer ? `“${r.answer}”` : '(no answer)';
   $('reveal-points').textContent = `+${r.points}`;
   $('reveal-blurb').textContent = r.tier ? tier.blurb : 'The clock beat you to it.';
-  $('next').textContent = results.length === ROUNDS ? 'See your climb' : 'Next prompt';
+  $('next').textContent = finished() ? 'See your climb' : 'Next prompt';
   $('score').textContent = total();
   show('reveal');
   fitReveal();
@@ -784,16 +803,17 @@ function buildClimb() {
     const row = el('div', `climb-level ${cls}`);
     row.style.setProperty('--h', h);
     const chips = el('span', 'climb-chips');
-    chips.append(...rounds.map((n) => el('b', 'climb-chip', n + 1)));
+    chips.append(...rounds.map((n) => el('b', 'climb-chip', n)));
     row.append(chips, el('span', 'climb-tick'), el('span', 'climb-name', name), el('span', 'climb-points', points));
     return row;
   };
   const at = (tier) => results.flatMap((r, n) => ((r.tier ?? null) === tier ? [n] : []));
-  track.append(el('div', 'climb-fill'));
-  $('climb').replaceChildren(track, level(0, 'miss', MISS.name, '+0', at(null)), ...TIER_ORDER.map((tier) => level(HEIGHT[tier], tier, TIERS[tier].name, `+${TIERS[tier].points}`, at(tier))));
-  $('climb').style.setProperty('--t', best());
+  const chipsAt = (tier) => (results.length > ROUNDS ? (at(tier).length ? [`×${at(tier).length}`] : []) : at(tier).map((n) => n + 1)); // a long unlimited run counts instead
+  track.append(el('div', 'climb-fill'), el('div', 'climb-you'));
+  $('climb').replaceChildren(track, level(0, 'miss', MISS.name, '+0', chipsAt(null)), ...TIER_ORDER.map((tier) => level(HEIGHT[tier], tier, TIERS[tier].name, `+${TIERS[tier].points}`, chipsAt(tier))));
+  $('climb').style.setProperty('--t', finalHeight()); // filled to the final score, where you stand on the sculpture
   $('climb').setAttribute('role', 'img');
-  $('climb').setAttribute('aria-label', `Your seven answers by tier. ${results.map((r, n) => `Round ${n + 1}: ${r.tier ? TIERS[r.tier].name : MISS.name}`).join('. ')}.`);
+  $('climb').setAttribute('aria-label', `Your ${results.length} answers by tier, and your final score at ${Math.round(finalHeight() * 100)}% of the way up. ${results.map((r, n) => `Round ${n + 1}: ${r.tier ? TIERS[r.tier].name : MISS.name}`).join('. ')}.`);
 }
 
 // The day's finished games as a histogram, 50 points to a bar, with this player's bar marked.
@@ -853,11 +873,16 @@ function showDistribution(score) {
   });
 }
 
+// Where the final score puts you on the sculpture: 200 of 700 stands you 200/700 of the way up.
+const finalHeight = () => (maxScore() ? Math.min(1, total() / maxScore()) : 0);
+
 function summary() {
+  clearInterval(timer);
   const score = total();
-  const b = band(score);
+  const b = band(Math.round((score / (maxScore() || 1)) * ROUNDS * TIERS.scotty.points)); // unlimited is judged per prompt, like a daily
   $('takeover').classList.remove('up');
   $('final-score').textContent = score;
+  $('final-max').textContent = `/${maxScore()}`;
   $('final-band').textContent = TIERS[b.tier].name;
   $('final-band').className = `badge ${b.tier}`;
   $('verdict').textContent = b.verdict;
@@ -876,12 +901,25 @@ function summary() {
   showDistribution(score);
   show('summary');
   renderPips();
-  climbTo(best()); // stand at your best height of the day
+  climbTo(finalHeight()); // stand at your final score's height
+}
+
+// Unlimited: stop at any time, between prompts or in the middle of one (that prompt doesn't count).
+function stopRun() {
+  clearInterval(timer);
+  if (!results.length) { jumpDown(); show('start'); renderPips(); return; }
+  painter.reset();
+  summary();
 }
 
 $('subtitle').textContent = unlimited
-  ? 'Unlimited · random CMU prompts'
+  ? 'Unlimited · random CMU prompts · stop any time'
   : `Daily climb ${label} · ${ROUNDS} prompts · ${SECONDS}s each`;
+$('cta-title').textContent = unlimited ? 'How long can you keep climbing?' : 'Can you reach the top of Walking to the Sky?';
+$('rule-count').textContent = unlimited
+  ? `Endless prompts, ${SECONDS} seconds each. Stop whenever you like to see your score.`
+  : `${ROUNDS} prompts, ${SECONDS} seconds each. Same climb for everyone today.`;
+document.querySelectorAll('.stop-run').forEach((b) => { b.hidden = !unlimited; b.addEventListener('click', stopRun); });
 document.querySelectorAll('.alt-mode').forEach((a) => {
   a.href = unlimited ? './' : './?unlimited';
   a.textContent = unlimited ? "Play today's climb" : 'Play unlimited ∞';
@@ -898,9 +936,9 @@ $('form').addEventListener('submit', (e) => {
 });
 $('begin').addEventListener('click', startRound);
 $('sound').addEventListener('click', () => setSound(!soundOn));
-$('next').addEventListener('click', () => (results.length === ROUNDS ? summary() : startRound()));
+$('next').addEventListener('click', () => (finished() ? summary() : startRound()));
 $('share').addEventListener('click', async () => {
-  const text = shareText(label, results, location.origin + location.pathname);
+  const text = shareText(label, results, location.origin + location.pathname + (unlimited ? '?unlimited' : ''), maxScore());
   try {
     await navigator.clipboard.writeText(text);
     $('share-status').textContent = 'Copied! Paste it anywhere.';
@@ -980,7 +1018,8 @@ setSound(soundOn, false);
 layout();
 setFence(results.findLast((x) => x.tier));
 $('score').textContent = total();
-if (results.length === ROUNDS) summary();
+$('score-max').textContent = unlimited ? '' : `/${maxScore()}`;
+if (finished()) summary();
 else {
   $('begin').textContent = results.length ? 'Keep climbing' : 'Start climbing';
   show('start');

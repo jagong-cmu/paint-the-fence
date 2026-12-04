@@ -29,7 +29,7 @@
       <div class="dog" aria-hidden="true"><span id="bark" class="bark"></span><span class="scotty" data-scotty></span></div>
       <div class="hud-panel plaid">
         <span class="hud-label">Score</span>
-        <span class="hud-value"><span id="score">0</span><small>/700</small></span>
+        <span class="hud-value"><span id="score">0</span><small id="score-max">/700</small></span>
       </div>
       <button id="sound" class="hud-btn px-sm" type="button" aria-pressed="true" aria-label="Sound effects">SFX on</button>
     </div>
@@ -58,13 +58,14 @@
     <div id="clock-dog" class="clock-dog scotty" data-scotty aria-hidden="true" hidden></div>
     <section class="card px">
       <div id="start" class="screen">
+        <p id="cta-title" class="cta-title">Can you reach the top of Walking to the Sky?</p>
+        <button id="begin" class="btn btn-big">Start climbing</button>
         <h2>How to play</h2>
         <ul class="rules">
-          <li>7 CMU &amp; Pittsburgh prompts, 25 seconds each.</li>
-          <li>The rarer your answer, the higher you climb Walking to the Sky.</li>
-          <li>Each answer paints the Fence its tier's color. Rarer tiers are worth more, up to 100.</li>
+          <li id="rule-count">7 prompts, 25 seconds each. Same climb for everyone today.</li>
+          <li>Name an answer on the list. The rarer it is, the higher you climb and the more it scores (up to 100).</li>
+          <li>Every answer paints the Fence in its tier's color.</li>
         </ul>
-        <button id="begin" class="btn">Start climbing</button>
         <p class="links"><a class="alt-mode" href="./?unlimited"></a></p>
       </div>
 
@@ -78,6 +79,7 @@
           <button id="paint" class="btn" disabled>Paint</button>
         </form>
         <p id="nope" class="nope" role="status"></p>
+        <button class="link-btn stop-run" type="button" hidden>Stop here and see your score</button>
       </div>
 
       <div id="summary" class="screen" hidden>
@@ -89,7 +91,7 @@
           </section>
           <div class="summary-side">
             <p class="eyebrow">Final score</p>
-            <p class="final"><span id="final-score"></span><small>/700</small></p>
+            <p class="final"><span id="final-score"></span><small id="final-max">/700</small></p>
             <p><span id="final-band" class="badge"></span> <span id="verdict"></span></p>
             <!-- How today's finished games are spread across the score range, with this player's bar marked. -->
             <section id="dist" class="dist" aria-labelledby="dist-title">
@@ -151,6 +153,7 @@
       <div class="takeover-row">
         <p id="reveal-note" class="reveal-note" aria-hidden="true"></p>
         <button id="report-round" class="link-btn" type="button">Suggest an answer / report</button>
+        <button class="link-btn stop-run" type="button" hidden>Stop &amp; see score</button>
         <button id="next" class="btn"></button>
       </div>
     </div>
