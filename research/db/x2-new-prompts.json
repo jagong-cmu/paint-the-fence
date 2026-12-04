@@ -5,7 +5,7 @@
     {
       "id": "x2-new-scs-course",
       "q": "Name a CMU computer science course (15-xxx)",
-      "status": "shipped",
+      "status": "rejected",
       "existingPrompt": null,
       "inclusionRule": "Any course with a 15- (Computer Science Department) number that ran in Pittsburgh in at least one fall or spring term 2024-2027 per the Schedule of Classes; undergrad/grad twins and renumbered versions are one answer; generic shells (independent study, research, special-topics shells, PhD electives, career planning) are excluded. Answer by number, bare number or title.",
       "edgeCases": [
@@ -2041,12 +2041,13 @@
           "candidate": "15-801/802/996 PhD electives, 15-690 MSCS Career Planning, 15-604 Immigration Course",
           "reason": "Administrative or PhD-only shells."
         }
-      ]
+      ],
+      "reviewNote": "Paused 2026-12-04: subject-specific course prompts are too narrow for the daily."
     },
     {
       "id": "x2-new-ai-ml-course",
       "q": "Name a CMU AI or machine learning course",
-      "status": "shipped",
+      "status": "rejected",
       "existingPrompt": null,
       "inclusionRule": "A CMU Pittsburgh course whose main subject is AI, machine learning, deep learning, NLP, computer vision or robot learning, offered in a fall or spring term 2024-2027: any non-shell 10- (Machine Learning) or 11- (LTI) course, the AI/vision/robot-learning courses of 16- (Robotics), and courses in other departments whose title is about AI or ML (15-281, 07-180, 07-280, 17-445, 18-461, 05-318 ...). Undergrad/grad twins are one answer. Answer by number or title.",
       "edgeCases": [
@@ -3810,12 +3811,13 @@
           "candidate": "Heinz/Tepper master's AI courses (95-891, 46-886, 94-879)",
           "reason": "Master's-only; out of scope for an undergrad-answerable prompt (could be added later)."
         }
-      ]
+      ],
+      "reviewNote": "Paused 2026-12-04: subject-specific course prompts are too narrow for the daily."
     },
     {
       "id": "x2-new-science-course",
       "q": "Name a CMU physics, chemistry or biology course (33-, 09- or 03-xxx)",
-      "status": "shipped",
+      "status": "rejected",
       "existingPrompt": null,
       "inclusionRule": "Any undergraduate-numbered (000-599) course with a 33- (Physics), 09- (Chemistry) or 03- (Biological Sciences) number that ran in Pittsburgh in a fall or spring term 2024-2027; generic shells (research, independent study, colloquia, seminars) excluded; twins are one answer. Answer by number or title.",
       "edgeCases": [
@@ -5805,7 +5807,8 @@
           "candidate": "33-104 vs 33-100 merge",
           "reason": "Not merged; they are separate lab courses."
         }
-      ]
+      ],
+      "reviewNote": "Paused 2026-12-04: subject-specific course prompts are too narrow for the daily."
     },
     {
       "id": "x2-new-gates-hillman",

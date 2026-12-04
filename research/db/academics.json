@@ -5,7 +5,7 @@
     {
       "id": "academics-ece-course",
       "q": "Name a CMU ECE course (18-xxx)",
-      "status": "shipped",
+      "status": "rejected",
       "existingPrompt": null,
       "inclusionRule": "An undergraduate 18-xxx course (number below 18-600) that is on the current official ECE course list or has run since 2020 under that number; the number or its official title (or a common short title) scores.",
       "edgeCases": [
@@ -1316,12 +1316,13 @@
           "candidate": "18-358A4 as a separate answer",
           "reason": "Same course as 18-059 Introduction to Amateur Radio; kept as an alias."
         }
-      ]
+      ],
+      "reviewNote": "Paused 2026-12-04: subject-specific course prompts are too narrow for the daily."
     },
     {
       "id": "academics-math-course",
       "q": "Name a CMU math course (21-xxx)",
-      "status": "shipped",
+      "status": "rejected",
       "existingPrompt": null,
       "inclusionRule": "An undergraduate 21-xxx Mathematical Sciences course that appears on an official CMU math page or in the ECE/SCS official requirements, current or run since 2020; number or title scores.",
       "edgeCases": [
@@ -2757,7 +2758,8 @@
           "candidate": "21-256 Multivariate Analysis",
           "reason": "Not seen on any page in this pass; recheck."
         }
-      ]
+      ],
+      "reviewNote": "Paused 2026-12-04: subject-specific course prompts are too narrow for the daily."
     },
     {
       "id": "academics-251-topic",

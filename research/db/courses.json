@@ -97118,7 +97118,7 @@
     {
       "id": "courses-statistics",
       "q": "Name a CMU statistics course (36-xxx)",
-      "status": "shipped",
+      "status": "rejected",
       "existingPrompt": null,
       "inclusionRule": "Any course with a 36- (Statistics & Data Science) number that ran in Pittsburgh in at least one of Fall 2025, Spring 2026, Fall 2026 or Spring 2027 (graduate numbers included); generic titles (Independent Study, Undergraduate Research, Special Topics shells, Study Abroad) are excluded. Answer by number or title.",
       "edgeCases": [
@@ -98635,12 +98635,13 @@
           "humanNotes": ""
         }
       ],
-      "rejected": []
+      "rejected": [],
+      "reviewNote": "Paused 2026-12-04: subject-specific course prompts are too narrow for the daily."
     },
     {
       "id": "courses-dietrich",
       "q": "Name a CMU Dietrich College course",
-      "status": "shipped",
+      "status": "rejected",
       "existingPrompt": null,
       "inclusionRule": "Any course numbered in a Dietrich College department (36 Statistics & Data Science, 66/65 Dietrich interdisciplinary, 67 Information Systems, 73 Economics, 76 English, 79 History, 80 Philosophy, 82 Languages, 84 Institute for Strategy & Technology, 85 Psychology, 88 Social & Decision Sciences) that ran in Pittsburgh in Fall 2025-Spring 2027; generic titles excluded.",
       "edgeCases": [
@@ -100319,7 +100320,8 @@
           "humanNotes": ""
         }
       ],
-      "rejected": []
+      "rejected": [],
+      "reviewNote": "Paused 2026-12-04: subject-specific course prompts are too narrow for the daily."
     },
     {
       "id": "courses-business",
