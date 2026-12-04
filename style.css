@@ -178,19 +178,20 @@ h1 {
   text-shadow: 3px 3px 0 var(--red);
 }
 #subtitle { margin: 8px 0 8px; font-size: 1.15rem; color: #fff; text-shadow: 2px 2px 0 #000; text-transform: uppercase; letter-spacing: 0.06em; }
-/* Rounds are paw prints: three toes and a pad, drawn with four hard-edged background tiles. */
-.pips { list-style: none; display: flex; justify-content: center; gap: 9px; padding: 0; margin: 0; }
+/* Rounds are little Scotties, one per prompt, filled in the tier color each answer reached. */
+.pips { list-style: none; display: flex; justify-content: center; gap: 8px; padding: 0; margin: 0; }
 .pips li { filter: drop-shadow(0 2px 0 var(--edge)) drop-shadow(0 -2px 0 var(--edge)) drop-shadow(2px 0 0 var(--edge)) drop-shadow(-2px 0 0 var(--edge)); }
-.pip {
-  --paw: var(--c, #23233a);
-  width: 16px;
-  height: 16px;
-  background:
-    linear-gradient(var(--paw), var(--paw)) 0 2px / 4px 4px no-repeat,
-    linear-gradient(var(--paw), var(--paw)) 6px 0 / 4px 4px no-repeat,
-    linear-gradient(var(--paw), var(--paw)) 12px 2px / 4px 4px no-repeat,
-    linear-gradient(var(--paw), var(--paw)) 2px 8px / 12px 8px no-repeat;
+.pip { --paw: var(--c, #23233a); width: 36px; height: 22px; }
+.pip::before {
+  content: '';
+  display: block;
+  width: 100%;
+  height: 100%;
+  background: var(--paw);
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 11' shape-rendering='crispEdges'%3E%3Cpath d='M4 0h1v1h-1zM6 0h1v1h-1zM4 1h3v1h-3zM16 1h1v1h-1zM2 2h6v1h-6zM16 2h2v1h-2zM1 3h1v1h-1zM3 3h5v1h-5zM16 3h2v1h-2zM0 4h18v1h-18zM0 5h18v1h-18zM0 6h7v1h-7zM8 6h10v1h-10zM1 7h4v1h-4zM8 7h10v1h-10zM2 8h2v1h-2zM8 8h9v1h-9zM8 9h2v1h-2zM11 9h2v1h-2zM14 9h2v1h-2zM17 9h1v1h-1zM8 10h2v1h-2zM11 10h2v1h-2zM14 10h2v1h-2zM17 10h1v1h-1z'/%3E%3C/svg%3E") center / contain no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 11' shape-rendering='crispEdges'%3E%3Cpath d='M4 0h1v1h-1zM6 0h1v1h-1zM4 1h3v1h-3zM16 1h1v1h-1zM2 2h6v1h-6zM16 2h2v1h-2zM1 3h1v1h-1zM3 3h5v1h-5zM16 3h2v1h-2zM0 4h18v1h-18zM0 5h18v1h-18zM0 6h7v1h-7zM8 6h10v1h-10zM1 7h4v1h-4zM8 7h10v1h-10zM2 8h2v1h-2zM8 8h9v1h-9zM8 9h2v1h-2zM11 9h2v1h-2zM14 9h2v1h-2zM17 9h1v1h-1zM8 10h2v1h-2zM11 10h2v1h-2zM14 10h2v1h-2zM17 10h1v1h-1z'/%3E%3C/svg%3E") center / contain no-repeat;
 }
+@media (max-width: 420px) { .pips { gap: 3px; } .pip { width: 24px; height: 15px; } }
 .pip.current { --paw: var(--gold); animation: hop 0.6s steps(2) infinite; }
 @keyframes hop { 50% { transform: translateY(-3px); } }
 
