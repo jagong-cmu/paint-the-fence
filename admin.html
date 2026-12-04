@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Mellion Admin</title>
+  <link rel="icon" href="brand/icon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap">
+  <style>
+    :root {
+      --bg: #0d0d13; --panel: #15151f; --well: #0a0a10; --edge: #050508; --hi: #34344a;
+      --ink: #f3ecdf; --muted: #a39fb3; --red: #c41230; --red-hi: #e0193e; --gold: #fdb515; --pgh: #47a3ff; --ok: #3fcf7a;
+      --pixel: 'Press Start 2P', monospace; --body: 'VT323', ui-monospace, monospace;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--body); font-size: 1.2rem; line-height: 1.25; }
+    button, input { font: inherit; color: inherit; }
+    header { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 14px 16px; background: var(--panel); box-shadow: 0 4px var(--edge); position: sticky; top: 0; z-index: 2; }
+    h1 { margin: 0; font-family: var(--pixel); font-size: 0.8rem; color: var(--gold); letter-spacing: 0.05em; }
+    h1 span { color: var(--ink); }
+    h2 { margin: 0 0 10px; font-family: var(--pixel); font-size: 0.62rem; line-height: 1.6; color: var(--gold); text-transform: uppercase; }
+    .wrap { max-width: 1240px; margin: 0 auto; padding: 16px; }
+    .panel { background: var(--panel); padding: 16px; box-shadow: 0 0 0 3px var(--edge), 0 0 0 5px var(--hi); }
+    .muted { color: var(--muted); }
+    .btn { font-family: var(--pixel); font-size: 0.6rem; text-transform: uppercase; padding: 10px 12px; border: 0; background: var(--red); color: #fff; cursor: pointer; box-shadow: 0 0 0 3px var(--edge), inset 0 -3px rgba(0,0,0,.35); }
+    .btn:hover { background: var(--red-hi); }
+    .btn.ghost { background: transparent; color: var(--ink); box-shadow: 0 0 0 2px var(--hi); }
+    .btn.ghost:hover { background: var(--hi); }
+    .btn:disabled { opacity: 0.4; cursor: not-allowed; }
+    .btn:focus-visible, .icon:focus-visible, .day:focus-visible, input:focus-visible, .seg button:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+    input[type=password], input[type=search] { width: 100%; padding: 8px 10px; border: 0; background: var(--ink); color: #14140f; font-size: 1.3rem; }
+    .lock { max-width: 420px; margin: 12vh auto 0; }
+    .lock form { display: flex; gap: 10px; margin-top: 12px; }
+    .status { min-height: 1.3em; margin: 10px 0 0; color: var(--gold); }
+    .status.err { color: #ff6b7d; }
+    /* Day strip */
+    .days { display: flex; gap: 8px; overflow-x: auto; padding: 6px 4px 12px; margin: 0 -4px 14px; scrollbar-width: thin; }
+    .day { flex: none; width: 92px; padding: 8px 6px; border: 0; background: var(--panel); text-align: center; cursor: pointer; box-shadow: 0 0 0 2px var(--hi); }
+    .day b { display: block; font-family: var(--pixel); font-size: 0.5rem; color: var(--muted); margin-bottom: 4px; }
+    .day .tag { display: inline-block; margin-top: 4px; font-size: 0.95rem; padding: 0 6px; background: var(--well); color: var(--muted); }
+    .day.picked .tag { background: var(--gold); color: var(--edge); }
+    .day.today b { color: var(--gold); }
+    .day.past { opacity: 0.6; }
+    .day[aria-pressed=true] { background: var(--hi); box-shadow: 0 0 0 3px var(--gold); opacity: 1; }
+    /* Two columns */
+    .grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 20px; align-items: start; }
+    @media (max-width: 900px) { .grid { grid-template-columns: 1fr; } }
+    .editor { position: sticky; top: 78px; }
+    @media (max-width: 900px) { .editor { position: static; } }
+    .note { margin: 0 0 10px; padding: 6px 10px; background: rgba(253,181,21,.12); color: var(--gold); }
+    ol.slots { list-style: none; margin: 0 0 12px; padding: 0; counter-reset: slot; }
+    .slot { counter-increment: slot; display: grid; grid-template-columns: 28px 1fr auto; gap: 8px; align-items: center; padding: 8px; margin-bottom: 6px; background: var(--well); box-shadow: inset 0 0 0 2px var(--hi); min-height: 52px; }
+    .slot::before { content: counter(slot); font-family: var(--pixel); font-size: 0.6rem; color: var(--gold); text-align: center; }
+    .slot.empty { color: var(--muted); box-shadow: inset 0 0 0 2px var(--hi); border: 0; background: transparent; outline: 2px dashed var(--hi); outline-offset: -2px; }
+    .slot .q { overflow-wrap: anywhere; }
+    .slot .acts { display: flex; gap: 4px; }
+    .icon { width: 34px; height: 34px; border: 0; background: var(--hi); cursor: pointer; font-size: 1.1rem; line-height: 1; }
+    .icon:hover { background: #4a4a66; }
+    .icon:disabled { opacity: 0.3; cursor: not-allowed; }
+    .meta { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 3px; font-size: 1rem; color: var(--muted); }
+    .chip { padding: 0 6px; background: var(--hi); color: var(--ink); }
+    .chip.pgh { background: var(--pgh); color: var(--edge); }
+    .chip.cmu { background: var(--red); color: #fff; }
+    .chip.when { background: transparent; box-shadow: inset 0 0 0 1px var(--gold); color: var(--gold); }
+    .checks { list-style: none; padding: 0; margin: 0 0 12px; font-size: 1.05rem; }
+    .checks li::before { content: "✓ "; color: var(--ok); }
+    .checks li.warn::before { content: "! "; color: var(--gold); }
+    .row { display: flex; flex-wrap: wrap; gap: 10px; }
+    /* Bank */
+    .tools { display: grid; grid-template-columns: 1fr auto; gap: 10px; margin-bottom: 10px; }
+    .seg { display: flex; box-shadow: 0 0 0 2px var(--hi); }
+    .seg button { border: 0; background: transparent; padding: 0 10px; cursor: pointer; color: var(--muted); }
+    .seg button[aria-pressed=true] { background: var(--hi); color: var(--ink); }
+    .opts { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; margin-bottom: 10px; color: var(--muted); font-size: 1.05rem; }
+    .opts label { display: inline-flex; gap: 6px; align-items: center; cursor: pointer; }
+    ul.bank { list-style: none; margin: 0; padding: 0; }
+    .item { display: grid; grid-template-columns: 1fr auto; gap: 10px; align-items: start; padding: 10px 0; border-top: 2px solid var(--hi); }
+    .item.in { opacity: 0.55; }
+    .item details { margin-top: 4px; font-size: 1.02rem; color: var(--muted); }
+    .item summary { cursor: pointer; color: var(--gold); width: fit-content; }
+    .item details p { margin: 4px 0 0; overflow-wrap: anywhere; }
+    .item details b { color: var(--ink); font-weight: 400; }
+    .empty-list { padding: 16px 0; color: var(--muted); }
+    @media (max-width: 520px) { .tools { grid-template-columns: 1fr; } .seg { height: 38px; } }
+  </style>
+  <script type="module" src="admin.js"></script>
+</head>
+<body>
+  <header>
+    <h1>Mellion <span>admin</span></h1>
+    <div class="row">
+      <a class="btn ghost" href="./" target="_blank" rel="noopener">Open game</a>
+      <button id="signout" class="btn ghost" type="button" hidden>Lock</button>
+    </div>
+  </header>
+
+  <section id="lock" class="wrap" hidden>
+    <div class="panel lock">
+      <h2>Daily picks</h2>
+      <p class="muted">Choose the 7 prompts for each day's climb. Enter the admin password to continue.</p>
+      <form id="unlock">
+        <label for="pw" class="muted" hidden>Password</label>
+        <input id="pw" type="password" autocomplete="current-password" placeholder="admin password" required>
+        <button class="btn" type="submit">Unlock</button>
+      </form>
+      <p id="lock-status" class="status" role="status"></p>
+    </div>
+  </section>
+
+  <main id="app" class="wrap" hidden>
+    <nav id="days" class="days" aria-label="Days"></nav>
+    <div class="grid">
+      <section class="panel editor" aria-labelledby="day-title">
+        <h2 id="day-title"></h2>
+        <p id="day-note" class="note" hidden></p>
+        <ol id="slots" class="slots"></ol>
+        <ul id="checks" class="checks"></ul>
+        <div class="row">
+          <button id="save" class="btn" type="button">Save picks</button>
+          <button id="auto" class="btn ghost" type="button">Start from automatic set</button>
+          <button id="empty" class="btn ghost" type="button">Empty slots</button>
+          <button id="revert" class="btn ghost" type="button">Use automatic</button>
+        </div>
+        <p id="status" class="status" role="status"></p>
+      </section>
+
+      <section class="panel" aria-labelledby="bank-title">
+        <h2 id="bank-title">Question bank</h2>
+        <div class="tools">
+          <input id="search" type="search" placeholder="Search questions or answers…" aria-label="Search questions or answers">
+          <div class="seg" role="group" aria-label="Filter">
+            <button type="button" data-scope="all" aria-pressed="true">All</button>
+            <button type="button" data-scope="cmu" aria-pressed="false">CMU</button>
+            <button type="button" data-scope="pgh" aria-pressed="false">Pittsburgh</button>
+          </div>
+        </div>
+        <div class="opts">
+          <span id="count"></span>
+          <label><input id="hide-used" type="checkbox"> Hide ones picked within 2 weeks</label>
+        </div>
+        <ul id="bank" class="bank"></ul>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

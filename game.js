@@ -1,6 +1,7 @@
 import PROMPTS from './prompts.js';
 import { createPainter } from './paint.js';
 import { BUCKETS, bucketLabel, bucketOf, standing } from './scores.js';
+import { resolveDay } from './schedule.js';
 import { ROUNDS, SECONDS, TIERS, TIER_ORDER, MISS, band, judge, dayNumber, dailyPrompts, randomPrompts, shareText } from './logic.js';
 
 const $ = (id) => document.getElementById(id);
@@ -1012,6 +1013,24 @@ addEventListener('resize', () => {
   resizeTimer = setTimeout(layout, 150);
 });
 
+// A hand-picked day (chosen on /admin.html) replaces the automatic set. No answer in 1.5s, or no picks: automatic.
+async function fetchPicks(n) {
+  const stop = new AbortController();
+  const t = setTimeout(() => stop.abort(), 1500);
+  try {
+    const res = await fetch(`./api/schedule?day=${n}`, { signal: stop.signal });
+    return res.ok ? (await res.json()).picks : null;
+  } catch {
+    return null;
+  } finally {
+    clearTimeout(t);
+  }
+}
+if (!unlimited) {
+  const picks = await fetchPicks(day);
+  if (picks) prompts.splice(0, prompts.length, ...resolveDay(PROMPTS, day, picks));
+}
+
 document.querySelectorAll('[data-scotty]').forEach((e) => e.append(scotty()));
 buildRail();
 setSound(soundOn, false);
@@ -1022,6 +1041,7 @@ $('score-max').textContent = unlimited ? '' : `/${maxScore()}`;
 if (finished()) summary();
 else {
   $('begin').textContent = results.length ? 'Keep climbing' : 'Start climbing';
+  $('begin').disabled = false; // ready: the day's prompts are settled
   show('start');
   renderPips();
 }

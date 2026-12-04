@@ -9,6 +9,7 @@ import { bucketOf, distribution, validSubmission } from '../scores.js';
 import { dayNumber } from '../logic.js';
 import { cleanReport } from '../reports.js';
 import PROMPTS from '../prompts.js';
+import { cleanPicks, publicDay, MAX_RANGE } from '../schedule.js';
 
 const root = fileURLToPath(new URL('..', import.meta.url));
 const port = Number(process.argv[2]) || 8080;
@@ -51,10 +52,48 @@ async function reports(req, res) {
   return send(200, { ok: true });
 }
 
+// Stand-in for api/schedule.js: picks kept in memory; the admin password is ADMIN_PASSWORD, or "local".
+const picked = new Map(); // day -> [q...]
+const ADMIN = process.env.ADMIN_PASSWORD || 'local';
+async function schedule(req, res, url) {
+  const send = (status, body) => res.writeHead(status, { 'Content-Type': 'application/json', 'Cache-Control': 'no-store' }).end(JSON.stringify(body));
+  const p = Object.fromEntries(url.searchParams);
+  if (req.method !== 'GET' || p.check || p.from) {
+    if (req.headers['x-admin-key'] !== ADMIN) return send(401, { error: 'wrong password' });
+    if (p.check) return send(200, { ok: true, store: true });
+  }
+  if (req.method === 'GET' && p.from) {
+    const from = Number(p.from);
+    const to = Number(p.to);
+    if (!Number.isInteger(from) || !Number.isInteger(to) || from < 1 || to < from || to - from >= MAX_RANGE) return send(400, { error: 'bad range' });
+    return send(200, { days: Object.fromEntries([...picked].filter(([d]) => d >= from && d <= to)) });
+  }
+  if (req.method === 'GET') {
+    const day = Number(p.day);
+    return publicDay(day, dayNumber(new Date())) ? send(200, { day, picks: picked.get(day) ?? null }) : send(400, { error: 'bad day' });
+  }
+  if (req.method === 'POST') {
+    let body = '';
+    for await (const chunk of req) body += chunk;
+    let b;
+    try { b = JSON.parse(body); } catch { b = {}; }
+    const picks = cleanPicks(b.picks, QUESTIONS);
+    if (!Number.isInteger(b.day) || b.day < 1 || !picks) return send(400, { error: 'bad picks' });
+    picked.set(b.day, picks);
+    return send(200, { day: b.day, picks });
+  }
+  if (req.method === 'DELETE') {
+    picked.delete(Number(p.day));
+    return send(200, { day: Number(p.day), picks: null });
+  }
+  return send(405, { error: 'method not allowed' });
+}
+
 createServer(async (req, res) => {
   const url = new URL(req.url, 'http://x');
   if (url.pathname === '/api/scores') return scores(req, res, url);
   if (url.pathname === '/api/reports') return reports(req, res);
+  if (url.pathname === '/api/schedule') return schedule(req, res, url);
   const path = normalize(decodeURIComponent(url.pathname)).replace(/^[/\\]+/, '');
   if (path.startsWith('..')) return res.writeHead(403).end();
   const file = path || 'index.html';

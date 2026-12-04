@@ -21,6 +21,8 @@ const test = base.extend({
     await page.route(/fonts\.(googleapis|gstatic)\.com/, (r) => r.fulfill({ contentType: 'text/css', body: '' }));
     // Other players: a fixed day of 40 finished games, so the graph does not depend on what else has hit the server.
     await page.route('**/api/scores**', (r) => r.fulfill({ json: { buckets: OTHERS, total: OTHERS.reduce((a, b) => a + b, 0) } }));
+    // No hand-picked days unless a test opts in (the admin test talks to the local server's store).
+    await page.route('**/api/schedule**', (r) => r.fulfill({ json: { picks: null } }));
     await page.clock.install({ time: NOW.getTime() - 60_000 });
     await page.clock.pauseAt(NOW); // time moves only when a test says so
     await use(errors);
@@ -523,4 +525,38 @@ test('report endpoint: keeps real reports, refuses junk', async ({ request }) =>
   expect((await request.post('/api/reports', { data: { kind: 'missing', q: 'Not a prompt', answer: 'x' } })).status()).toBe(400);
   expect((await request.post('/api/reports', { data: { kind: 'missing', q, answer: '' } })).status()).toBe(400);
   expect((await request.post('/api/reports', { data: 'not json' })).status()).toBe(400);
+});
+
+test('admin: wrong password is refused; picks saved for today are what the game plays', async ({ page, errors }) => {
+  await page.unroute('**/api/schedule**');
+  await page.goto('/admin.html');
+  await page.locator('#pw').fill('nope');
+  await page.locator('#unlock button').click();
+  await expect(page.locator('#lock-status')).toHaveText('Wrong password.');
+  expect(errors).toEqual([expect.stringContaining('401')]); // the browser logs the refused request, and nothing else
+  errors.length = 0;
+  await page.locator('#pw').fill('local'); // scripts/serve.js's password when ADMIN_PASSWORD is unset
+  await page.locator('#unlock button').click();
+  await expect(page.locator('#days .day[aria-pressed=true]')).toContainText('TODAY');
+  await expect(page.locator('#slots .slot.empty')).toHaveCount(7);
+
+  const auto = dailyPrompts(PROMPTS, TODAY);
+  await page.locator('#auto').click();
+  await expect(page.locator('#slots .slot:not(.empty)')).toHaveCount(7);
+  await page.locator('#slots .slot').first().getByRole('button', { name: /^Remove/ }).click();
+  const swapIn = PROMPTS.find((p) => !auto.includes(p) && !p.pgh);
+  await page.locator('#search').fill(swapIn.q);
+  await page.locator('#bank .item').filter({ hasText: swapIn.q }).first().getByRole('button', { name: /^Add/ }).click();
+  await page.locator('#slots .slot').last().getByRole('button', { name: /^Move up/ }).click();
+  await page.locator('#save').click();
+  await expect(page.locator('#status')).toContainText('Saved');
+  await expect(page.locator('#days .day[aria-pressed=true]')).toContainText('picked');
+
+  try {
+    await page.goto('/');
+    await page.locator('#begin').click();
+    await expect(page.locator('#prompt')).toHaveText(auto[1].q); // the first automatic prompt was removed
+  } finally {
+    await page.request.delete(`/api/schedule?day=${TODAY}`, { headers: { 'x-admin-key': 'local' } });
+  }
 });
