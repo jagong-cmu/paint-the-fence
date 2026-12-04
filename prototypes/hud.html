@@ -1,0 +1,637 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mellion HUD prototypes</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap">
+<style>
+:root {
+  --panel: #15151f; --well: #0d0d13; --edge: #050508; --hi: #34344a; --ink: #f3ecdf; --muted: #a39fb3;
+  --red: #c41230; --red-hi: #ff3355; --gold: #fdb515;
+  --freshman: #a8adb5; --tryhard: #ff9a3c; --upper: #47a3ff; --grad: #3fcf7a; --tenured: #a77bff; --scotty: #ff3355; --miss: #4a4a5a;
+  --fence-base: #e6dccb;
+  --sky-1: #2f6fc4; --sky-2: #3a7fd0; --sky-3: #4d93dc; --sky-4: #66a8e6; --sky-5: #86bfee; --sky-6: #a9d4f4;
+  --grass: #4e8f3a; --grass-hi: #7cc35a; --steel: #8a93a0; --steel-shine: #eef2f7; --statue: #2f3442;
+  --wood: #b5763e; --wood-dk: #7a4a24; --wood-hi: #cf9257;
+  --pixel: "Press Start 2P", ui-monospace, monospace;
+  --body: "VT323", ui-monospace, monospace;
+  --ol: -2px 0 0 #000, 2px 0 0 #000, 0 -2px 0 #000, 0 2px 0 #000, -2px -2px 0 #000, 2px -2px 0 #000, -2px 2px 0 #000, 2px 2px 0 #000, 4px 4px 0 #000;
+  --ol-s: -1px 0 0 #000, 1px 0 0 #000, 0 -1px 0 #000, 0 1px 0 #000, 2px 2px 0 #000;
+  --zones: var(--miss) 0 16%, var(--freshman) 16% 30%, var(--tryhard) 30% 46%, var(--upper) 46% 63%, var(--grad) 63% 80%, var(--tenured) 80% 96%, var(--scotty) 96% 100%;
+  --tartan:
+    repeating-linear-gradient(0deg, transparent 0 8px, rgba(0,0,0,.5) 8px 14px, transparent 14px 18px, rgba(253,181,21,.9) 18px 20px, transparent 20px 24px),
+    repeating-linear-gradient(90deg, #c41230 0 8px, #1d3b2a 8px 14px, #c41230 14px 18px, #f3ecdf 18px 20px, #c41230 20px 24px);
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html, body { height: 100%; }
+body { margin: 0; background: #08080c; color: var(--ink); font-family: var(--body); overflow: hidden; }
+#app { height: 100dvh; display: flex; flex-direction: column; }
+#viewport { flex: 1; min-height: 0; display: flex; overflow: auto; }
+.stage { position: relative; flex: 1; overflow: hidden; container: stage / size; background: var(--sky-1); }
+#viewport.phone { background: repeating-linear-gradient(45deg, #0c0c12 0 8px, #101018 8px 16px); }
+#viewport.phone .stage { flex: none; width: 375px; height: 700px; margin: auto; box-shadow: 0 0 0 3px #444; }
+.freshman { --c: var(--freshman); } .tryhard { --c: var(--tryhard); } .upper { --c: var(--upper); }
+.grad { --c: var(--grad); } .tenured { --c: var(--tenured); } .scotty { --c: var(--scotty); } .miss { --c: var(--miss); }
+
+/* ---------- stand-in world ---------- */
+#world { position: absolute; left: 0; top: 0; width: 100%; background: linear-gradient(to bottom, var(--sky-1) 0 25%, var(--sky-2) 25% 37%, var(--sky-3) 37% 48%, var(--sky-4) 48% 58%, var(--sky-5) 58% 68%, var(--sky-6) 68%); }
+#world > * { position: absolute; }
+.lawn { left: 0; right: 0; bottom: 0; background: var(--grass); border-top: 8px solid var(--grass-hi); }
+.bldg { background: #b8875a; border-top: 12px solid #5e4636; background-image: repeating-linear-gradient(90deg, transparent 0 12px, #ffd970 12px 20px, transparent 20px 32px), repeating-linear-gradient(0deg, #b8875a 0 16px, transparent 16px 28px); }
+.cloud { width: 72px; height: 12px; background: #fff; box-shadow: 12px -12px 0 #fff, 24px -12px 0 -0px #fff, -12px 0 0 #fff; }
+.star { width: 4px; height: 4px; background: #fff; opacity: .7; }
+.wsign { font: 8px var(--pixel); color: var(--edge); background: var(--c); padding: 4px 5px 3px; box-shadow: 0 0 0 1px var(--edge); white-space: nowrap; }
+.wsign::before { content: ""; position: absolute; left: -6px; top: 6px; width: 6px; height: 2px; background: var(--edge); }
+.man { width: 12px; height: 22px; }
+.man::before { content: ""; position: absolute; left: 2px; top: 0; width: 8px; height: 8px; background: var(--head, var(--statue)); }
+.man::after { content: ""; position: absolute; left: 0; top: 8px; width: 12px; height: 8px; background: var(--body-c, var(--statue)); box-shadow: -0px 8px 0 -0px transparent, 0 6px 0 0 var(--body-c, var(--statue)); clip-path: polygon(0 0, 100% 0, 100% 100%, 8px 100%, 8px 8px, 4px 8px, 4px 100%, 0 100%); height: 14px; }
+#me { --head: var(--ink); --body-c: var(--red); }
+.dock { position: absolute; z-index: 3; left: 50%; transform: translateX(-50%); bottom: 26px; width: min(540px, calc(100% - 24px)); height: var(--dock-h); background: rgba(21,21,31,.9); box-shadow: 0 -4px var(--edge), 0 4px var(--edge), -4px 0 var(--edge), 4px 0 var(--edge), inset 0 4px var(--hi); padding: 14px 18px; font: 8px/1.8 var(--pixel); color: #5d5d75; }
+.dock i { display: block; height: 10px; margin-top: 10px; background: #26263a; }
+.scan { position: absolute; inset: 0; z-index: 9; pointer-events: none; background: repeating-linear-gradient(to bottom, rgba(0,0,0,.12) 0 1px, transparent 1px 3px); }
+.stage { --dock-h: 190px; }
+
+/* ---------- HUD shared ---------- */
+#hud { position: absolute; inset: 0; z-index: 2; pointer-events: none; font-family: var(--pixel); }
+#hud > * { position: absolute; }
+#hud button { pointer-events: auto; cursor: pointer; }
+:where(#hud) :where(h1, p, ol) { margin: 0; padding: 0; list-style: none; font-weight: 400; }
+.ol { text-shadow: var(--ol); }
+.edge2 { box-shadow: 0 -2px var(--edge), 0 2px var(--edge), -2px 0 var(--edge), 2px 0 var(--edge); }
+.edge3 { box-shadow: 0 -3px var(--edge), 0 3px var(--edge), -3px 0 var(--edge), 3px 0 var(--edge), inset 0 3px var(--hi); }
+.lbl { display: block; font-size: 10px; line-height: 1.6; color: var(--muted); }
+.val { font-size: 18px; line-height: 1.5; color: var(--gold); white-space: nowrap; }
+.val small { font-size: 10px; color: var(--muted); }
+.ttl { display: inline-block; padding: 10px 14px 8px; font: 400 28px/1.2 var(--pixel); color: var(--red-hi); background: var(--panel); text-shadow: 3px 3px 0 #6b0a1c; }
+.sub { font: 19px/1 var(--body); color: #fff; text-shadow: var(--ol-s); letter-spacing: .06em; white-space: nowrap; }
+.top { left: 0; right: 0; top: 14px; display: flex; flex-direction: column; align-items: center; gap: 8px; }
+.sfx { font: 10px var(--pixel); border: 0; padding: 6px 8px; background: var(--panel); color: var(--muted); }
+.sfx[aria-pressed="true"] { color: var(--gold); }
+.pips { display: flex; gap: 6px; }
+.pips .pip { width: 16px; height: 16px; background: var(--c, var(--well)); box-shadow: 0 0 0 2px var(--edge); }
+.pips .pip.current { box-shadow: 0 0 0 2px var(--gold); animation: blink 1s steps(2) infinite; }
+@keyframes blink { 50% { filter: brightness(2.4); } }
+.disc { right: 10px; bottom: 4px; font: 16px/1.2 var(--body); color: #fff; text-shadow: var(--ol-s); }
+@container stage (max-width: 699px) {
+  .stage { --dock-h: 200px; }
+  .ttl { font-size: 18px; padding: 8px 10px 6px; }
+  .sub { font-size: 16px; }
+  .top { top: 10px; gap: 6px; }
+  .val { font-size: 13px; }
+  .lbl { font-size: 8px; }
+  .disc { left: 0; right: 0; text-align: center; font-size: 15px; }
+}
+
+/* ---------- 1 ALTIMETER ---------- */
+.v1 .a-title { display: flex; }
+.v1 .a-day { display: flex; align-items: center; padding: 0 9px; background: var(--gold); color: var(--edge); font-size: 12px; box-shadow: 0 -3px var(--edge), 0 3px var(--edge), 3px 0 var(--edge); }
+.v1 .a-rail { left: 14px; top: 14px; bottom: 43%; display: flex; flex-direction: column; }
+.v1 .a-cap { width: 116px; padding: 5px 0 3px; text-align: center; font-size: 10px; background: var(--panel); color: var(--muted); }
+.v1 .a-track { position: relative; flex: 1; width: 20px; margin: 24px 0 0 96px; background: var(--well); box-shadow: 0 0 0 2px var(--edge), 0 0 0 4px var(--hi), 0 0 0 6px var(--edge); }
+.v1 .a-fill { position: absolute; inset: 0; background: linear-gradient(to top, var(--zones)); clip-path: inset(calc((1 - var(--tq)) * 100%) 0 0 0); }
+.v1 .a-ticks { position: absolute; inset: 0; background: repeating-linear-gradient(to top, rgba(255,255,255,.45) 0 2px, transparent 2px 10%); width: 8px; }
+.v1 .a-mark { position: absolute; left: 100%; bottom: calc(var(--h) * 100%); height: 2px; width: 14px; margin-bottom: -1px; background: var(--edge); }
+.v1 .a-mark b { position: absolute; left: 14px; top: -7px; font: 400 8px var(--pixel); padding: 4px 5px 3px; background: var(--c); color: var(--edge); box-shadow: 0 0 0 2px var(--edge); white-space: nowrap; }
+.v1 .a-peak { position: absolute; left: -6px; right: -6px; height: 2px; bottom: calc(var(--peak) * 100%); margin-bottom: -1px; background: #fff; box-shadow: 0 0 0 1px var(--edge); }
+.v1 .a-cur { position: absolute; right: calc(100% + 12px); bottom: calc(var(--tq) * 100%); transform: translateY(50%); min-width: 58px; padding: 6px 6px 4px; text-align: right; font-size: 14px; color: var(--edge); background: var(--band); box-shadow: 0 0 0 2px var(--edge), 0 0 0 4px var(--gold), 0 0 0 6px var(--edge); white-space: nowrap; }
+.v1 .a-cur small { font-size: 8px; }
+.v1 .a-cur::after { content: ""; position: absolute; left: calc(100% + 4px); top: 50%; margin-top: -3px; width: 8px; height: 6px; background: var(--gold); box-shadow: 0 0 0 2px var(--edge); }
+.v1 .a-score { right: 20px; top: 14px; padding: 8px 12px 10px; background: var(--panel); text-align: right; }
+.v1 .a-score .pips { margin-top: 8px; gap: 5px; justify-content: flex-end; }
+.v1 .a-score .pip { width: 14px; height: 14px; }
+.v1 .sfx { right: 20px; top: 104px; }
+@container stage (max-width: 699px) {
+  .v1 .a-rail { left: 8px; top: 86px; bottom: 43%; }
+  .v1 .a-cap { width: 66px; font-size: 8px; }
+  .v1 .a-track { width: 12px; margin: 22px 0 0 54px; }
+  .v1 .a-ticks { width: 5px; }
+  .v1 .a-cur { min-width: 40px; font-size: 10px; right: calc(100% + 10px); padding: 5px 4px 3px; }
+  .v1 .a-cur small { display: none; }
+  .v1 .a-cur::after { width: 4px; }
+  .v1 .a-mark { width: 10px; }
+  .v1 .a-mark b { left: 10px; top: -4px; width: 10px; height: 10px; padding: 0; font-size: 0; }
+  .v1 .a-score { right: 10px; top: 86px; padding: 6px 8px 8px; }
+  .v1 .a-score .pip { width: 9px; height: 9px; }
+  .v1 .a-score .pips { gap: 4px; }
+  .v1 .sfx { right: 10px; top: 160px; font-size: 8px; }
+}
+
+/* ---------- 2 MINIMAL: the title's seven letters are the seven rounds ---------- */
+.v2 .m-letters { display: flex; gap: 4px; }
+.v2 .m-letters .pip { position: relative; font: 400 32px/1.2 var(--pixel); color: var(--panel); text-shadow: -2px 0 0 #fff, 2px 0 0 #fff, 0 -2px 0 #fff, 0 2px 0 #fff, -2px -2px 0 #fff, 2px -2px 0 #fff, -2px 2px 0 #fff, 2px 2px 0 #fff, 5px 5px 0 #000; }
+.v2 .m-letters .pip.done { color: var(--c); text-shadow: var(--ol), 5px 5px 0 #000; }
+.v2 .m-letters .pip.miss { color: #77778a; }
+.v2 .m-letters .pip.miss::after { content: ""; position: absolute; left: -2px; right: 2px; top: 44%; height: 4px; background: #000; }
+.v2 .m-letters .pip.current { color: var(--gold); text-shadow: var(--ol), 5px 5px 0 #000; animation: hop .6s steps(2) infinite; }
+@keyframes hop { 50% { transform: translateY(-4px); } }
+.v2 .m-left { left: 22px; top: 18px; }
+.v2 .m-right { right: 22px; top: 18px; text-align: right; }
+.v2 .lbl { color: #fff; }
+.v2 .val { font-size: 24px; }
+.v2 .val small { font-size: 12px; color: #fff; }
+.v2 .sfx { display: block; margin: 8px 0 0 auto; padding: 0; background: none; text-shadow: var(--ol); color: #c9c6d6; }
+@container stage (max-width: 699px) {
+  .v2 .m-letters .pip { font-size: 26px; }
+  .v2 .m-left { left: 12px; top: 84px; }
+  .v2 .m-right { right: 12px; top: 84px; }
+  .v2 .val { font-size: 16px; }
+  .v2 .val small { font-size: 9px; }
+  .v2 .sfx { font-size: 8px; }
+}
+
+/* ---------- 3 CAMPUS SIGNAGE ---------- */
+.v3 .top { top: 0; gap: 0; }
+.v3 .s-ropes { width: 200px; height: 14px; border-left: 3px solid #3a2a1c; border-right: 3px solid #3a2a1c; }
+.v3 .s-banner { padding: 12px 40px 12px; background: linear-gradient(var(--gold) 0 4px, var(--red) 4px calc(100% - 6px), #8e0c22 calc(100% - 6px)); color: #fff; font: 400 26px/1.2 var(--pixel); text-shadow: 3px 3px 0 #6b0a1c; clip-path: polygon(0 0, 100% 0, 100% 25%, calc(100% - 8px) 25%, calc(100% - 8px) 75%, 100% 75%, 100% 100%, 0 100%, 0 75%, 8px 75%, 8px 25%, 0 25%); }
+.v3 .s-banner-wrap { filter: drop-shadow(0 3px 0 var(--edge)) drop-shadow(0 -3px 0 var(--edge)) drop-shadow(3px 0 0 var(--edge)) drop-shadow(-3px 0 0 var(--edge)); }
+.v3 .s-pennant { margin-top: 3px; padding: 5px 10px 4px; font-size: 10px; background: var(--gold); color: var(--edge); box-shadow: 0 0 0 3px var(--edge); }
+.v3 .s-bulbs { display: flex; gap: 6px; padding: 2px 8px 8px; justify-content: center; }
+.v3 .s-post { left: 22px; top: 0; padding-top: 18px; display: flex; flex-direction: column; align-items: center; gap: 9px; }
+.v3 .s-post::before { content: ""; position: absolute; top: 0; bottom: 12px; left: 18px; right: 18px; border-left: 3px solid #2a2a33; border-right: 3px solid #2a2a33; }
+.v3 .s-plank { position: relative; min-width: 132px; padding: 8px 12px 6px; text-align: center; border: 0; color: var(--ink); background: repeating-linear-gradient(0deg, var(--wood) 0 6px, var(--wood-dk) 6px 7px, var(--wood) 7px 15px, var(--wood-hi) 15px 16px); box-shadow: 0 -3px var(--edge), 0 3px var(--edge), -3px 0 var(--edge), 3px 0 var(--edge), inset 0 -4px var(--wood-dk); text-shadow: 2px 2px 0 #3a2110; }
+.v3 .s-plank .lbl { color: #ffe3b8; }
+.v3 .s-plank .val { color: #fff; font-size: 20px; }
+.v3 .s-plank .val small { color: #ffe3b8; }
+.v3 .s-plank.small { min-width: 0; font: 10px var(--pixel); padding: 7px 9px 6px; color: #ffe3b8; }
+.v3 .sfx.s-plank[aria-pressed="true"] { color: var(--gold); }
+.v3 .s-board { right: 22px; top: 0; padding-top: 18px; }
+.v3 .s-board::before { content: ""; position: absolute; top: 0; height: 18px; left: 22px; right: 22px; border-left: 6px solid #4a505c; border-right: 6px solid #4a505c; }
+.v3 .s-box { background: #0c1a12; box-shadow: 0 0 0 3px #d9d2c2, 0 0 0 6px var(--edge); }
+.v3 .s-head { padding: 5px 8px 4px; font-size: 8px; text-align: center; background: var(--red); color: #fff; }
+.v3 .s-cell { margin: 6px; padding: 6px 10px 4px; background: #000; text-align: center; white-space: nowrap; }
+.v3 .s-cell > span { display: block; font-size: 8px; line-height: 1.5; color: #d9d2c2; }
+.v3 .led { display: block; font: 400 20px/1.3 var(--pixel); color: #ffb000; }
+.v3 .led small { font-size: 10px; color: #a86c00; }
+.v3 .s-bulbs .pip { width: 14px; height: 14px; background: var(--c, #2a3a30); clip-path: polygon(4px 0, calc(100% - 4px) 0, calc(100% - 4px) 2px, calc(100% - 2px) 2px, calc(100% - 2px) 4px, 100% 4px, 100% calc(100% - 4px), calc(100% - 2px) calc(100% - 4px), calc(100% - 2px) calc(100% - 2px), calc(100% - 4px) calc(100% - 2px), calc(100% - 4px) 100%, 4px 100%, 4px calc(100% - 2px), 2px calc(100% - 2px), 2px calc(100% - 4px), 0 calc(100% - 4px), 0 4px, 2px 4px, 2px 2px, 4px 2px); }
+.v3 .s-bulbs .pip.current { background: var(--gold); animation: lamp 1s steps(2) infinite; }
+.v3 .s-bulbs .pip.done { background-image: linear-gradient(rgba(255,255,255,.75), rgba(255,255,255,.75)); background-size: 4px 4px; background-position: 3px 3px; background-repeat: no-repeat; }
+@keyframes lamp { 50% { background: #5a4208; } }
+.v3 .s-wire { height: 3px; background: var(--edge); position: absolute; left: -8px; right: -8px; top: 5px; }
+.v3 .s-string { position: relative; padding: 0 0 2px; }
+.v3 .disc { padding: 3px 8px 2px; right: 8px; bottom: 6px; color: #2a1c08; text-shadow: none; background: #d8b45a; box-shadow: 0 0 0 2px #7a5a1c, 0 0 0 4px var(--edge); font-size: 15px; }
+@container stage (max-width: 699px) {
+  .v3 .s-ropes { width: 110px; height: 10px; }
+  .v3 .s-banner { font-size: 16px; padding: 9px 16px; }
+  .v3 .s-pennant { font-size: 8px; }
+  .v3 .s-post { left: 6px; padding-top: 12px; gap: 8px; }
+  .v3 .s-post::before { left: 12px; right: 12px; }
+  .v3 .s-plank { min-width: 84px; padding: 6px 4px 4px; }
+  .v3 .s-plank .val { font-size: 13px; }
+  .v3 .s-plank .val small { font-size: 8px; }
+  .v3 .s-plank.togo { display: none; }
+  .v3 .s-plank.small { font-size: 8px; }
+  .v3 .s-board { right: 7px; padding-top: 12px; }
+  .v3 .s-board::before { height: 12px; left: 12px; right: 12px; border-width: 4px; }
+  .v3 .s-cell { margin: 4px; padding: 4px 4px 3px; }
+  .v3 .s-bulbs .pip { width: 9px; height: 9px; clip-path: none; }
+  .v3 .s-bulbs .pip.done { background-image: none; }
+  .v3 .led { font-size: 14px; }
+  .v3 .led small { font-size: 8px; }
+  .v3 .s-bulbs { gap: 3px; padding: 1px 4px 5px; }
+  .v3 .disc { left: auto; right: 50%; transform: translateX(50%); white-space: nowrap; font-size: 14px; bottom: 4px; padding: 1px 6px; }
+}
+
+/* ---------- 4 TARTAN + SCOTTY ---------- */
+.v4 .t-band { left: 0; right: 0; top: 0; height: 14px; background: var(--tartan); box-shadow: 0 3px var(--edge); }
+.v4 .top { top: 6px; }
+.v4 .t-frame { padding: 5px; background: var(--tartan); box-shadow: 0 -3px var(--edge), 0 3px var(--edge), -3px 0 var(--edge), 3px 0 var(--edge); }
+.v4 .t-in { background: var(--panel); padding: 8px 12px 6px; box-shadow: 0 0 0 2px var(--edge); }
+.v4 .ttl { padding: 8px 14px 6px; box-shadow: 0 0 0 2px var(--edge); color: #fff; text-shadow: 3px 3px 0 var(--red); }
+.v4 .t-paws { display: flex; gap: 9px; }
+.v4 .t-paws li { filter: drop-shadow(0 2px 0 var(--edge)) drop-shadow(0 -2px 0 var(--edge)) drop-shadow(2px 0 0 var(--edge)) drop-shadow(-2px 0 0 var(--edge)); }
+.v4 .t-paws .pip { width: 16px; height: 16px; --p: var(--c, #e9e4d6); background: linear-gradient(var(--p), var(--p)) 0 2px / 4px 4px no-repeat, linear-gradient(var(--p), var(--p)) 6px 0 / 4px 4px no-repeat, linear-gradient(var(--p), var(--p)) 12px 2px / 4px 4px no-repeat, linear-gradient(var(--p), var(--p)) 2px 8px / 12px 8px no-repeat; opacity: 1; }
+.v4 .t-paws .pip:not(.done):not(.current) { --p: #23233a; }
+.v4 .t-paws .pip.current { --p: var(--gold); animation: hop .6s steps(2) infinite; }
+.v4 .t-crest { left: 20px; top: 28px; }
+.v4 .t-crest::after { content: ""; position: absolute; left: 14px; top: 100%; width: 22px; height: 18px; background: var(--tartan); box-shadow: -3px 0 var(--edge), 3px 0 var(--edge); clip-path: polygon(-3px 0, calc(100% + 3px) 0, calc(100% + 3px) 100%, 50% 60%, -3px 100%); }
+.v4 .t-score { right: 20px; top: 20px; display: flex; flex-direction: column; align-items: flex-end; }
+.v4 .t-dog { position: relative; height: 44px; margin: 0 10px 3px 0; display: flex; align-items: flex-end; gap: 8px; }
+.v4 .t-dog svg { width: 72px; height: 44px; display: block; overflow: visible; filter: drop-shadow(2px 0 0 #f3ecdf) drop-shadow(-2px 0 0 #f3ecdf) drop-shadow(0 -2px 0 #f3ecdf); }
+.v4 .t-dog .k { fill: #14141c; } .v4 .t-dog .o { fill: #fff; } .v4 .t-dog .r { fill: var(--red); } .v4 .t-dog .y { fill: var(--gold); }
+.v4 .t-bubble { font-size: 8px; padding: 5px 6px 4px; background: #fff; color: #000; box-shadow: 0 0 0 2px #000; align-self: flex-start; white-space: nowrap; }
+.v4 .t-bubble:empty { visibility: hidden; }
+.v4 .t-score .sfx { margin-top: 10px; }
+[data-mood="wag"] .tail, [data-mood="jump"] .tail { animation: wag .3s steps(2) infinite; }
+[data-mood="jump"] .t-dog svg { animation: jump .4s steps(2) infinite; }
+[data-mood="sad"] .t-dog svg { transform: translateY(0); }
+[data-mood="sad"] .t-dog .tail { transform: translate(1px, 3px); }
+[data-mood="sad"] .t-dog .o { fill: #14141c; }
+[data-mood="watch"] .t-dog .head { transform: translateY(-1px); }
+@keyframes wag { 50% { transform: translateX(-1px); } }
+@keyframes jump { 50% { transform: translateY(-8px); } }
+@container stage (max-width: 699px) {
+  .v4 .t-band { height: 10px; }
+  .v4 .t-frame { padding: 4px; }
+  .v4 .t-in { padding: 6px 8px 4px; }
+  .v4 .ttl { padding: 7px 10px 5px; }
+  .v4 .t-crest { left: 10px; top: 140px; }
+  .v4 .t-score { right: 10px; top: 102px; }
+  .v4 .t-dog { height: 33px; margin-right: 4px; gap: 5px; }
+  .v4 .t-dog svg { width: 54px; height: 33px; }
+  .v4 .t-score .sfx { font-size: 8px; margin-top: 8px; }
+}
+
+/* ---------- 5 FENCE: a picket per round, a can of every coat ---------- */
+.v5 .f-fence { position: relative; padding: 0 10px; }
+.v5 .f-fence::before, .v5 .f-fence::after { content: ""; position: absolute; left: 0; right: 0; height: 8px; background: #c9bda6; box-shadow: 0 0 0 2px var(--edge), inset 0 -3px #a2967f; }
+.v5 .f-fence::before { top: 16px; } .v5 .f-fence::after { bottom: 8px; }
+.v5 .f-pickets { position: relative; z-index: 1; display: flex; gap: 6px; }
+.v5 .f-pickets .pip { position: relative; width: 24px; height: 50px; filter: drop-shadow(0 2px 0 var(--edge)) drop-shadow(0 -2px 0 var(--edge)) drop-shadow(2px 0 0 var(--edge)) drop-shadow(-2px 0 0 var(--edge)); }
+.v5 .f-pickets .pip i { position: absolute; inset: 0; background: linear-gradient(90deg, var(--fence-base) 0 calc(100% - 4px), #bfb39c calc(100% - 4px)); clip-path: polygon(0 8px, 4px 8px, 4px 4px, 8px 4px, 8px 0, calc(100% - 8px) 0, calc(100% - 8px) 4px, calc(100% - 4px) 4px, calc(100% - 4px) 8px, 100% 8px, 100% 100%, 0 100%); }
+.v5 .f-pickets .pip i::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 0; background: linear-gradient(90deg, var(--c) 0 calc(100% - 4px), rgba(0,0,0,.25) calc(100% - 4px)), var(--c); }
+.v5 .f-pickets .pip.done i::before { height: 100%; transition: height .7s steps(7); }
+.v5 .f-pickets .pip.miss i::before { background: repeating-linear-gradient(0deg, var(--miss) 0 4px, transparent 4px 10px); }
+.v5 .f-pickets .pip.current::after { content: ""; position: absolute; left: 4px; right: 4px; top: -12px; height: 6px; background: var(--gold); animation: hop .6s steps(2) infinite; }
+.v5 .f-plank { left: 20px; top: 16px; padding: 22px 14px 6px; background: var(--fence-base); box-shadow: 0 -3px var(--edge), 0 3px var(--edge), -3px 0 var(--edge), 3px 0 var(--edge), inset 0 -4px #bfb39c; }
+.v5 .f-plank::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 8px; background: var(--band); box-shadow: 10px 8px 0 -0px transparent; }
+.v5 .f-plank::after { content: ""; position: absolute; top: 8px; left: 12px; width: 6px; height: 8px; background: var(--band); box-shadow: 44px -3px 0 var(--band), 70px 2px 0 var(--band); }
+.v5 .f-plank .lbl { color: #6b6250; }
+.v5 .f-plank .val { color: var(--edge); font-size: 20px; }
+.v5 .f-plank .val small { color: #6b6250; }
+.v5 .f-can { right: 22px; top: 12px; display: flex; flex-direction: column; align-items: center; }
+.v5 .f-handle { width: 76px; height: 14px; border: 4px solid #5d6470; border-bottom: 0; box-shadow: 0 -2px var(--edge), -2px 0 var(--edge), 2px 0 var(--edge); }
+.v5 .f-body { position: relative; width: 124px; height: 100px; background: linear-gradient(var(--steel-shine) 0 5px, var(--steel) 5px calc(100% - 5px), #5d6470 calc(100% - 5px)); box-shadow: 0 -3px var(--edge), 0 3px var(--edge), -3px 0 var(--edge), 3px 0 var(--edge); }
+.v5 .f-paint { position: absolute; left: 8px; right: 8px; top: 11px; bottom: 36px; background: var(--well); box-shadow: 0 0 0 2px var(--edge); display: flex; flex-direction: column-reverse; }
+.v5 .f-paint i { display: block; background: var(--c); box-shadow: inset 0 2px rgba(255,255,255,.35); flex: none; }
+.v5 .f-paint::after { content: ""; position: absolute; right: 0; top: 0; bottom: 0; width: 6px; background: repeating-linear-gradient(to top, rgba(255,255,255,.6) 0 1px, transparent 1px 14.2857%); }
+.v5 .f-label { position: absolute; left: 8px; right: 8px; bottom: 7px; padding: 5px 0 3px; background: var(--fence-base); color: var(--edge); font-size: 14px; text-align: center; white-space: nowrap; }
+.v5 .f-label small { font-size: 8px; color: #6b6250; }
+.v5 .sfx { right: 22px; top: 144px; background: var(--fence-base); color: #8a8170; }
+.v5 .sfx[aria-pressed="true"] { color: var(--red); }
+@container stage (max-width: 699px) {
+  .v5 .f-pickets .pip { width: 18px; height: 36px; }
+  .v5 .f-fence::before { top: 13px; } .v5 .f-fence::after { bottom: 6px; }
+  .v5 .f-plank { left: 10px; top: 140px; padding: 20px 8px 4px; }
+  .v5 .f-plank .val { font-size: 13px; }
+  .v5 .f-plank::after { box-shadow: 30px -3px 0 var(--band), 52px 2px 0 var(--band); }
+  .v5 .f-can { right: 10px; top: 134px; }
+  .v5 .f-handle { width: 44px; height: 10px; }
+  .v5 .f-body { width: 88px; height: 70px; }
+  .v5 .f-paint { left: 6px; right: 6px; top: 9px; bottom: 27px; }
+  .v5 .f-label { left: 6px; right: 6px; bottom: 5px; font-size: 10px; padding: 4px 0 2px; }
+  .v5 .sfx { right: 10px; top: 230px; font-size: 8px; }
+}
+
+/* ---------- 6 ONE BAR ---------- */
+.v6 .b-bar { left: 0; right: 0; top: 0; height: 44px; padding: 0 16px 6px; display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 16px; background: var(--panel); box-shadow: 0 3px var(--edge), inset 0 3px var(--hi); }
+.v6 .b-l, .v6 .b-r { display: flex; align-items: center; gap: 14px; white-space: nowrap; }
+.v6 .b-r { justify-content: flex-end; }
+.v6 h1 { font-size: 18px; color: var(--red-hi); text-shadow: 2px 2px 0 #6b0a1c; }
+.v6 .b-day { font-size: 10px; padding: 4px 6px 3px; background: var(--gold); color: var(--edge); }
+.v6 .b-sub { font: 18px var(--body); color: var(--muted); letter-spacing: .05em; }
+.v6 .b-n { font-size: 14px; color: var(--gold); }
+.v6 .b-n small { font-size: 8px; color: var(--muted); }
+.v6 .b-n .tag { margin-right: 6px; }
+.v6 .pips .pip { width: 14px; height: 14px; }
+.v6 .sfx { padding: 5px 6px 4px; background: var(--well); font-size: 8px; }
+.v6 .b-gauge { position: absolute; left: 0; right: 0; bottom: 0; height: 6px; background: var(--well); box-shadow: 0 -2px var(--edge); }
+.v6 .b-gauge i { position: absolute; inset: 0; background: linear-gradient(to right, var(--zones)); clip-path: inset(0 calc((1 - var(--tq)) * 100%) 0 0); }
+.v6 .b-gauge b { position: absolute; top: -2px; bottom: 0; width: 2px; left: calc(var(--h) * 100%); background: var(--ink); }
+.v6 .b-gauge u { position: absolute; top: -4px; left: calc(var(--tq) * (100% - 8px)); width: 8px; height: 10px; background: var(--gold); box-shadow: 0 0 0 2px var(--edge); }
+@container stage (max-width: 699px) {
+  .v6 .b-bar { height: 34px; padding: 0 7px 6px; gap: 7px; grid-template-columns: auto auto 1fr; }
+  .v6 .b-l, .v6 .b-r { gap: 6px; }
+  .v6 h1 { font-size: 8px; text-shadow: none; }
+  .v6 .b-day { font-size: 8px; padding: 3px 3px 2px; }
+  .v6 .b-sub, .v6 .b-n .tag, .v6 .sfx b { display: none; }
+  .v6 .b-n { font-size: 8px; }
+  .v6 .b-n small { font-size: 8px; }
+  .v6 .pips { gap: 3px; }
+  .v6 .pips .pip { width: 7px; height: 7px; box-shadow: 0 0 0 1px var(--edge); }
+  .v6 .pips .pip.current { box-shadow: 0 0 0 1px var(--gold); }
+  .v6 .sfx { padding: 4px 3px 3px; }
+}
+
+/* ---------- 7 DOCK STRIP: the HUD rides on the prompt panel ---------- */
+.v7 .d-title { left: 18px; top: 14px; display: flex; align-items: baseline; gap: 10px; }
+.v7 h1 { font-size: 18px; color: #fff; text-shadow: var(--ol), 4px 4px 0 var(--red); }
+.v7 .d-title span { font-size: 10px; color: var(--gold); text-shadow: var(--ol); }
+.v7 .sfx { right: 18px; top: 14px; background: none; padding: 0; text-shadow: var(--ol); color: #c9c6d6; }
+.v7 .d-strip { left: 50%; transform: translateX(-50%); width: min(540px, calc(100% - 24px)); bottom: calc(26px + var(--dock-h) + 4px); height: 46px; padding: 0 16px 6px; display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; background: var(--panel); box-shadow: 0 -4px var(--edge), -4px 0 var(--edge), 4px 0 var(--edge), inset 0 4px var(--hi); z-index: 4; }
+.v7 .d-n { font-size: 16px; color: var(--gold); white-space: nowrap; }
+.v7 .d-n small { font-size: 8px; color: var(--muted); }
+.v7 .d-n.r { text-align: right; }
+.v7 .d-gauge { position: absolute; left: 0; right: 0; bottom: 0; height: 6px; background: var(--well); }
+.v7 .d-gauge i { position: absolute; inset: 0; background: linear-gradient(to right, var(--zones)); clip-path: inset(0 calc((1 - var(--tq)) * 100%) 0 0); }
+@container stage (max-width: 699px) {
+  .v7 .d-title { left: 10px; top: 10px; }
+  .v7 h1 { font-size: 14px; }
+  .v7 .sfx { right: 10px; top: 12px; font-size: 8px; }
+  .v7 .d-strip { height: 40px; padding: 0 10px 6px; }
+  .v7 .d-n { font-size: 11px; }
+  .v7 .d-n small.tag { display: none; }
+  .v7 .pips { gap: 4px; }
+  .v7 .pips .pip { width: 11px; height: 11px; }
+}
+
+/* ---------- prototype controls (not part of any design) ---------- */
+#ctl { flex: none; display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 6px 18px; align-items: center; padding: 8px 12px; background: #111118; border-top: 2px solid #2c2c3c; font: 18px/1.15 var(--body); color: #cfcbe0; }
+#ctl[hidden] { display: none; }
+#ctl button { font: 18px/1 var(--body); padding: 4px 9px; border: 1px solid #44445c; background: #1c1c2a; color: #cfcbe0; cursor: pointer; }
+#ctl button[aria-pressed="true"] { background: var(--gold); color: #000; border-color: var(--gold); }
+#vbtns { display: flex; flex-wrap: wrap; gap: 4px; max-width: 420px; }
+#vname { color: var(--gold); font-weight: 400; }
+#vadopt { color: #8f8ba6; font: 12px/1.35 ui-monospace, Consolas, monospace; margin-top: 3px; }
+.tools { display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: center; justify-content: flex-end; max-width: 380px; }
+.tools label { display: flex; align-items: center; gap: 6px; }
+.tools input { width: 130px; accent-color: var(--gold); }
+#show { position: fixed; left: 4px; bottom: 4px; z-index: 20; font: 14px var(--body); padding: 2px 6px; border: 1px solid #44445c; background: #1c1c2a; color: #cfcbe0; cursor: pointer; }
+@media (max-width: 820px) { #ctl { grid-template-columns: 1fr; } #vbtns, .tools { max-width: none; justify-content: flex-start; } }
+@media (prefers-reduced-motion: reduce) { #hud * { animation: none !important; } }
+</style>
+</head>
+<body>
+<div id="app">
+  <div id="viewport">
+    <div class="stage" id="stage">
+      <div id="world"></div>
+      <div id="hud"></div>
+      <div class="dock">PROMPT PANEL (PLACEHOLDER)<i style="width:90%"></i><i style="width:60%"></i><i style="width:100%;height:26px;margin-top:22px"></i></div>
+      <div class="scan"></div>
+    </div>
+  </div>
+  <div id="ctl">
+    <div id="vbtns"></div>
+    <div><span id="vname"></span> <span id="vwhy"></span><div id="vadopt"></div></div>
+    <div class="tools">
+      <label>height <input id="scrub" type="range" min="0" max="100" step="1" value="0"> <output id="scrubv">0</output> ft</label>
+      <button id="play" aria-pressed="true" title="Space">demo loop</button>
+      <button id="phone" aria-pressed="false" title="P">phone 375x700</button>
+      <button id="hide" title="H">hide bar</button>
+    </div>
+  </div>
+</div>
+<button id="show" hidden title="H">controls</button>
+
+<script>
+const TIERS = {
+  freshman: { name: 'FRESHMAN', short: 'FRESH', pts: 10, h: 0.16 },
+  tryhard: { name: 'TRY-HARD', short: 'TRY', pts: 15, h: 0.30 },
+  upper: { name: 'UPPERCLASSMAN', short: 'UPPER', pts: 30, h: 0.46 },
+  grad: { name: 'GRAD STUDENT', short: 'GRAD', pts: 60, h: 0.63 },
+  tenured: { name: 'TENURED', short: 'TENURE', pts: 80, h: 0.80 },
+  scotty: { name: "SCOTTY'S PICK", short: 'SCOTTY', pts: 100, h: 1 },
+};
+const ORDER = Object.keys(TIERS);
+const DAY = 3;
+const SEQ = ['upper', 'freshman', 'grad', null, 'tenured', 'tryhard', 'scotty']; // the fake game the demo plays
+const BARK = { freshman: 'MEH.', tryhard: 'OK.', upper: 'NICE!', grad: 'OOH!', tenured: 'WOW!', scotty: 'WOOF!!', miss: 'GRR..' };
+const MOOD = { freshman: 'idle', tryhard: 'idle', upper: 'wag', grad: 'wag', tenured: 'jump', scotty: 'jump', miss: 'sad' };
+
+const marks = (tag) => ORDER.map((k) => `<${tag} class="a-mark ${k}" style="--h:${TIERS[k].h}"><b>${TIERS[k].short}</b></${tag}>`).join('');
+const DISC = '<p class="disc">Fan-made. Not affiliated with Carnegie Mellon University.</p>';
+const DOG = [ // k body, o eye, r/y scarf, T tail; upper-case H = head group
+  '....k.k...........',
+  '....kkk.........T.',
+  '..kkkkkk........TT',
+  '.kokkkkk........TT',
+  'kkkkkkkkrrkkkkkkkT',
+  'kkkkkkkkyrkkkkkkkk',
+  'kkkkkkk.rrkkkkkkkk',
+  '.kkkk...kkkkkkkkkk',
+  '..kk....kkkkkkkkk.',
+  '........kk.kk.kk.k',
+  '........kk.kk.kk.k',
+];
+function dogSvg() {
+  let head = '', body = '', tail = '';
+  DOG.forEach((row, y) => [...row].forEach((ch, x) => {
+    if (ch === '.') return;
+    const r = `<rect x="${x}" y="${y}" width="1.02" height="1.02" class="${ch === 'T' ? 'k' : ch}"/>`;
+    if (ch === 'T') tail += r; else if (x < 8 && y < 9) head += r; else body += r;
+  }));
+  return `<svg viewBox="0 0 18 11" shape-rendering="crispEdges" aria-hidden="true"><g class="tail">${tail}</g>${body}<g class="head">${head}</g></svg>`;
+}
+
+const VARIANTS = [
+  { id: 'v1', name: 'Altimeter rail',
+    why: 'Height stops being a number in a box: a gauge on the left edge, zoned in the six tier colours, with a tag that rides up as you climb and a white line at today\'s best.',
+    adopt: 'Markup: swap the HEIGHT .hud-panel for a .rail (track, six tier marks, a cursor that holds #feet). JS: where #feet is written, also set --t (0..1) on the rail, and --peak from best(). Keep the rail in the top ~57% so the dock, result card and Fence takeover stay clear.',
+    html: `
+      <div class="top a-top"><div class="a-title"><h1 class="ttl edge3">MELLION</h1><span class="a-day">#<span data-day></span></span></div>
+        <p class="sub">DAILY CLIMB · 7 PROMPTS · 25S EACH</p></div>
+      <div class="a-rail"><div class="a-cap edge2">HEIGHT</div>
+        <div class="a-track"><div class="a-fill"></div><div class="a-ticks"></div>${marks('span')}<div class="a-peak"></div>
+          <div class="a-cur"><span data-feet></span><small> FT</small></div></div></div>
+      <div class="a-score edge2"><span class="lbl">SCORE</span><span class="val"><span data-score></span><small>/700</small></span><ol class="pips" data-pips></ol></div>
+      <button class="sfx edge2"></button>${DISC}` },
+  { id: 'v2', name: 'Bare outline',
+    why: 'No boxes anywhere. MELLION has seven letters and the day has seven rounds, so the title is the progress row: each letter takes its round\'s tier colour.',
+    adopt: 'JS: the #pips rebuild writes one letter of "MELLION" into each li (the ol replaces the h1; keep an sr-only h1). CSS only otherwise: drop the .hud-panel backgrounds and give the text an 8-way hard text-shadow outline. #feet and #score untouched.',
+    html: `
+      <div class="top"><ol class="m-letters" data-pips data-letters="MELLION" aria-label="Mellion"></ol>
+        <p class="sub">DAILY CLIMB #<span data-day></span> · 7 PROMPTS · 25S EACH</p></div>
+      <div class="m-left ol"><span class="lbl">HEIGHT</span><span class="val"><span data-feet></span><small> FT</small></span></div>
+      <div class="m-right ol"><span class="lbl">SCORE</span><span class="val"><span data-score></span><small>/700</small></span><button class="sfx"></button></div>${DISC}` },
+  { id: 'v3', name: 'Campus signage',
+    why: 'The displays become things hung in the world: a cloth banner on ropes, wooden trail planks on chains (height, and feet left to the sky), and a stadium scoreboard with LED digits and a lamp per round.',
+    adopt: 'Mostly CSS around the existing #feet, #score and #pips. New: a #to-go span (100 - feet) written beside #feet, and a #round-no written in the pips rebuild. The SFX button becomes the third plank.',
+    html: `
+      <div class="top"><div class="s-ropes"></div><div class="s-banner-wrap"><h1 class="s-banner">MELLION</h1></div>
+        <p class="s-pennant">DAILY CLIMB #<span data-day></span></p></div>
+      <div class="s-post"><div class="s-plank"><span class="lbl">HEIGHT</span><span class="val"><span data-feet></span><small> FT</small></span></div>
+        <div class="s-plank small togo">SKY <span data-left></span> FT &uarr;</div>
+        <button class="sfx s-plank small"></button></div>
+      <div class="s-board"><div class="s-box"><div class="s-head">ROUND <span data-round></span></div>
+        <div class="s-cell"><span>SCORE</span><b class="led"><span data-score></span><small>/700</small></b></div>
+        <ol class="s-bulbs" data-pips></ol></div></div>
+      <p class="disc">Fan-made. Not affiliated with Carnegie Mellon University.</p>` },
+  { id: 'v4', name: 'Tartan and Scotty',
+    why: 'CMU identity first: plaid trim on every panel, paw prints for rounds, and a pixel Scotty on the score who wags, jumps, barks or sulks at each answer.',
+    adopt: 'Markup: add the inline Scotty SVG and a bubble above the SCORE panel; wrap panels in a tartan frame. JS: set data-mood on .hud (idle/wag/jump/sad) and the bubble text at the point where #score is written. Paws are pure CSS on .pip.',
+    html: `
+      <div class="t-band"></div>
+      <div class="top"><div class="t-frame"><h1 class="ttl">MELLION</h1></div>
+        <p class="sub">DAILY CLIMB #<span data-day></span> · 7 PROMPTS · 25S EACH</p><ol class="t-paws" data-pips></ol></div>
+      <div class="t-crest t-frame"><div class="t-in"><span class="lbl">HEIGHT</span><span class="val"><span data-feet></span><small> FT</small></span></div></div>
+      <div class="t-score"><div class="t-dog"><span class="t-bubble" data-bark></span>${dogSvg()}</div>
+        <div class="t-frame"><div class="t-in" style="text-align:right"><span class="lbl">SCORE</span><span class="val"><span data-score></span><small>/700</small></span></div></div>
+        <button class="sfx edge2"></button></div>${DISC}` },
+  { id: 'v5', name: 'Coats of paint',
+    why: 'The Fence is the HUD: seven pickets get painted top-down in each round\'s tier colour, the score is a paint can holding one layer per answer (thicker for rarer), and the height plank wears the colour of the tier you have reached.',
+    adopt: 'The pips rebuild adds an inner <i> to each li (pickets are CSS). New #can: where #score is set, append one layer per result with height = points/700 and the tier class. Set --band (tier colour reached) wherever #feet is written.',
+    html: `
+      <div class="top"><h1 class="ttl edge3">MELLION</h1>
+        <div class="f-fence" style="margin-top:14px"><ol class="f-pickets" data-pips></ol></div>
+        <p class="sub">DAILY CLIMB #<span data-day></span> · A COAT PER PROMPT</p></div>
+      <div class="f-plank"><span class="lbl">HEIGHT</span><span class="val"><span data-feet></span><small> FT</small></span></div>
+      <div class="f-can"><div class="f-handle"></div><div class="f-body"><div class="f-paint" data-layers></div>
+        <div class="f-label"><span data-score></span><small>/700</small></div></div></div>
+      <button class="sfx edge2"></button>${DISC}` },
+  { id: 'v6', name: 'One strip',
+    why: 'Everything in a single slim bar across the top, so both corners and the whole sky belong to the climb. The bar\'s bottom edge is the height gauge.',
+    adopt: 'Markup: flatten .hud into one grid row (same ids, no .hud-panel boxes). JS: set --t beside #feet for the edge gauge. The HUD shrinks to about 44px, so the camera\'s `peak` can move up and the phone layout no longer needs a second row.',
+    html: `
+      <div class="b-bar"><div class="b-l"><h1>MELLION</h1><span class="b-day">#<span data-day></span></span><span class="b-sub">DAILY CLIMB · 7 PROMPTS · 25S EACH</span></div>
+        <ol class="pips" data-pips></ol>
+        <div class="b-r"><span class="b-n"><small class="tag">HEIGHT</small><span data-feet></span><small>FT</small></span>
+          <span class="b-n"><small class="tag">SCORE</small><span data-score></span><small>/700</small></span><button class="sfx"></button></div>
+        <div class="b-gauge"><i></i>${ORDER.map((k) => `<b style="--h:${TIERS[k].h}"></b>`).join('')}<u></u></div></div>${DISC}` },
+  { id: 'v7', name: 'Dock strip',
+    why: 'The numbers move down to where the eyes already are: a header strip riding on the prompt panel. The sky keeps only a small outlined title.',
+    adopt: 'Markup: move #feet, #pips and #score out of the header into a strip pinned above main\'s .card. It must be its own bottom-anchored element, not inside the card, because the card is hidden during the reveal and the result card and Fence takeover use that space.',
+    html: `
+      <div class="d-title"><h1>MELLION</h1><span>DAILY CLIMB #<span data-day></span></span></div>
+      <button class="sfx"></button>
+      <div class="d-strip"><span class="d-n"><small class="tag">HEIGHT </small><span data-feet></span><small> FT</small></span>
+        <ol class="pips" data-pips></ol>
+        <span class="d-n r"><small class="tag">SCORE </small><span data-score></span><small>/700</small></span>
+        <div class="d-gauge"><i></i></div></div>${DISC}` },
+];
+
+const $ = (id) => document.getElementById(id);
+const stage = $('stage'), world = $('world'), hud = $('hud');
+const S = { t: 0, score: 0, results: [], cur: 0, phase: 'play', mood: 'idle', bark: '', sfx: true };
+let vi = 0, geo = null, run = 0, playing = true;
+
+// ----- world -----
+function buildWorld() {
+  const W = stage.clientWidth, H = stage.clientHeight;
+  if (!W || !H) return;
+  const WH = 3 * H, lean = Math.round(Math.min(0.2 * H, 0.36 * W) / 4) * 4;
+  const by = Math.round(WH - 0.38 * H), ty = Math.round(0.5 * H), bx = Math.round(W / 2 - lean / 2);
+  geo = { W, H, WH, by, ty, bx, lean };
+  world.style.height = WH + 'px';
+  const n = lean / 4, seg = (by - ty) / n;
+  let h = `<div class="lawn" style="height:${Math.round(0.45 * H)}px"></div>`;
+  const lawnTop = WH - Math.round(0.45 * H);
+  h += `<div class="bldg" style="left:3%;width:19%;height:${Math.round(0.2 * H)}px;top:${lawnTop - Math.round(0.2 * H)}px"></div>`;
+  h += `<div class="bldg" style="left:72%;width:24%;height:${Math.round(0.26 * H)}px;top:${lawnTop - Math.round(0.26 * H)}px"></div>`;
+  [[0.12, 0.68], [0.7, 0.6], [0.3, 0.5], [0.82, 0.41], [0.08, 0.33], [0.6, 0.27]].forEach(([x, y]) => (h += `<div class="cloud" style="left:${Math.round(x * W)}px;top:${Math.round(y * WH)}px"></div>`));
+  for (let i = 0; i < 26; i++) h += `<div class="star" style="left:${(i * 137) % W}px;top:${Math.round(((i * 71) % 100) / 100 * 0.24 * WH)}px"></div>`;
+  for (let i = 0; i < n; i++) {
+    const y = Math.round(by - (i + 1) * seg);
+    h += `<div style="left:${bx + i * 4}px;top:${y}px;width:10px;height:${Math.ceil(seg) + 1}px;background:var(--steel);box-shadow:inset 3px 0 var(--steel-shine)"></div>`;
+  }
+  for (const k of ORDER) {
+    const p = along(TIERS[k].h);
+    h += `<div class="wsign ${k}" style="left:${p.x + 16}px;top:${p.y - 8}px">${TIERS[k].name}${W < 700 ? '' : ' ' + TIERS[k].pts}</div>`;
+  }
+  for (const t of [0.72, 0.88, 0.95]) { const p = along(t); h += `<div class="man" style="left:${p.x - 8}px;top:${p.y - 22}px"></div>`; }
+  h += '<div class="man" id="me"></div>';
+  world.innerHTML = h;
+  render();
+}
+function along(t) {
+  const g = geo;
+  return { x: Math.round((g.bx + g.lean * t) / 4) * 4, y: Math.round((g.by - (g.by - g.ty) * t) / 4) * 4 };
+}
+
+// ----- HUD binding: every variant is driven by the same few values -----
+function mount(i) {
+  vi = (i + VARIANTS.length) % VARIANTS.length;
+  const v = VARIANTS[vi];
+  hud.className = v.id;
+  hud.innerHTML = v.html;
+  hud.querySelectorAll('[data-pips]').forEach((ol) => {
+    const letters = ol.dataset.letters || '';
+    ol.innerHTML = SEQ.map((_, n) => `<li class="pip">${letters[n] || '<i></i>'}</li>`).join('');
+  });
+  hud.querySelectorAll('.sfx').forEach((b) => b.addEventListener('click', () => { S.sfx = !S.sfx; render(); }));
+  $('vname').textContent = `${vi + 1}. ${v.name}.`;
+  $('vwhy').textContent = v.why;
+  $('vadopt').textContent = 'To adopt: ' + v.adopt;
+  [...$('vbtns').children].forEach((b, n) => b.setAttribute('aria-pressed', n === vi));
+  try { history.replaceState(null, '', '#' + (vi + 1)); } catch { /* file:// in some browsers */ }
+  render();
+}
+function render() {
+  const ft = Math.round(S.t * 100), tq = ft / 100;
+  const band = [...ORDER].reverse().find((k) => TIERS[k].h * 100 <= ft) || 'miss';
+  const peak = Math.max(0, ...S.results.map((r) => (TIERS[r] ? TIERS[r].h : 0)));
+  hud.style.setProperty('--tq', tq);
+  hud.style.setProperty('--peak', peak);
+  hud.style.setProperty('--band', `var(--${band})`);
+  hud.dataset.mood = S.mood;
+  const set = (sel, val) => hud.querySelectorAll(sel).forEach((e) => { if (e.textContent !== String(val)) e.textContent = val; });
+  set('[data-feet]', ft); set('[data-score]', S.score); set('[data-day]', DAY);
+  set('[data-left]', 100 - ft); set('[data-round]', Math.min(S.cur + 1, 7) + '/7'); set('[data-bark]', S.bark);
+  hud.querySelectorAll('[data-pips]').forEach((ol) => [...ol.children].forEach((li, n) => {
+    const c = n < S.results.length ? `pip done ${S.results[n]}` : n === S.cur && S.phase === 'play' ? 'pip current' : 'pip';
+    if (li.className !== c) li.className = c;
+  }));
+  hud.querySelectorAll('[data-layers]').forEach((box) => {
+    const sig = S.results.join();
+    if (box.dataset.sig === sig) return;
+    box.dataset.sig = sig;
+    box.innerHTML = S.results.filter((r) => TIERS[r]).map((r) => `<i class="${r}" style="height:${(TIERS[r].pts / 7).toFixed(2)}%"></i>`).join('');
+  });
+  hud.querySelectorAll('.sfx').forEach((b) => { b.setAttribute('aria-pressed', S.sfx); b.setAttribute('aria-label', 'Sound effects'); b.innerHTML = `SFX<b style="font-weight:400"> ${S.sfx ? 'ON' : 'OFF'}</b>`; });
+  $('scrub').value = ft; $('scrubv').textContent = ft;
+  if (!geo) return;
+  const p = along(S.t), me = $('me');
+  if (me) { me.style.left = p.x - 8 + 'px'; me.style.top = p.y - 22 + 'px'; }
+  const cam = (0.62 + (0.35 - 0.62) * S.t) * geo.H - p.y;
+  world.style.transform = `translateY(${Math.round(Math.min(0, Math.max(geo.H - geo.WH, cam)) / 4) * 4}px)`;
+}
+
+// ----- the fake game -----
+const wait = (ms) => new Promise((r) => setTimeout(r, ms));
+function setRounds(n, t) { // jump straight to "n rounds answered"
+  S.results = SEQ.slice(0, n).map((k) => k || 'miss');
+  S.score = S.results.reduce((s, k) => s + (TIERS[k] ? TIERS[k].pts : 0), 0);
+  S.cur = n; S.phase = 'play'; S.mood = 'idle'; S.bark = '';
+  S.t = t ?? (n ? (TIERS[S.results[n - 1]] ? TIERS[S.results[n - 1]].h : 0) : 0);
+  render();
+}
+async function demo(from = 0) {
+  const my = ++run;
+  const alive = () => my === run;
+  for (let first = true; ; first = false) {
+    setRounds(first ? from % 7 : 0, first ? undefined : 0);
+    for (let i = S.cur; i < 7; i++) {
+      S.cur = i; S.phase = 'play'; S.mood = 'idle'; S.bark = ''; render();
+      await wait(1300); if (!alive()) return;
+      const k = SEQ[i], target = k ? TIERS[k].h : 0, start = S.t, dist = Math.abs(target - start);
+      S.phase = 'climb'; S.mood = 'watch';
+      const steps = Math.max(1, Math.round(dist * 100 / 2));
+      for (let s = 1; s <= steps; s++) { S.t = start + (target - start) * s / steps; render(); await wait(40); if (!alive()) return; }
+      S.results.push(k || 'miss'); S.cur = i + 1; S.mood = MOOD[k || 'miss']; S.bark = BARK[k || 'miss']; render();
+      for (let left = k ? TIERS[k].pts : 0; left > 0; left -= 5) { S.score += 5; render(); await wait(45); if (!alive()) return; }
+      await wait(1500); if (!alive()) return;
+    }
+    await wait(2600); if (!alive()) return;
+  }
+}
+function setPlaying(on) {
+  playing = on;
+  $('play').setAttribute('aria-pressed', on);
+  if (on) demo(S.cur); else run++;
+}
+
+// ----- controls -----
+$('vbtns').innerHTML = VARIANTS.map((v, i) => `<button aria-pressed="false">${i + 1} ${v.name}</button>`).join('');
+[...$('vbtns').children].forEach((b, i) => b.addEventListener('click', () => mount(i)));
+$('scrub').addEventListener('input', (e) => { if (playing) setPlaying(false); S.phase = 'climb'; S.t = e.target.value / 100; render(); });
+$('play').addEventListener('click', () => setPlaying(!playing));
+function setPhone(on) { $('viewport').classList.toggle('phone', on); $('phone').setAttribute('aria-pressed', on); }
+function setBar(on) { $('ctl').hidden = !on; $('show').hidden = on; }
+$('phone').addEventListener('click', () => setPhone(!$('viewport').classList.contains('phone')));
+$('hide').addEventListener('click', () => setBar(false));
+$('show').addEventListener('click', () => setBar(true));
+addEventListener('keydown', (e) => {
+  if (e.target.matches('input') && e.key.startsWith('Arrow')) return;
+  if (e.key >= '1' && e.key <= String(VARIANTS.length)) mount(+e.key - 1);
+  else if (e.key === 'ArrowRight') mount(vi + 1);
+  else if (e.key === 'ArrowLeft') mount(vi - 1);
+  else if (e.key === 'p' || e.key === 'P') setPhone(!$('viewport').classList.contains('phone'));
+  else if (e.key === 'h' || e.key === 'H') setBar($('ctl').hidden);
+  else if (e.key === ' ') { e.preventDefault(); setPlaying(!playing); }
+});
+new ResizeObserver(buildWorld).observe(stage);
+
+// Scripting hook for screenshots: __hud.show(variant, roundsDone, feet, phone)
+window.__hud = { show(v, rounds, feet, phone) { setPlaying(false); setPhone(!!phone); mount(v); setRounds(rounds, feet == null ? undefined : feet / 100); } };
+
+const q = new URLSearchParams(location.search);
+if (q.has('phone')) setPhone(true);
+mount((parseInt(location.hash.slice(1), 10) || 1) - 1);
+buildWorld();
+demo();
+</script>
+</body>
+</html>

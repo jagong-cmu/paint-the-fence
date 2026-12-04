@@ -3,11 +3,11 @@ import { test as base, expect } from '@playwright/test';
 import PROMPTS from '../prompts.js';
 import { dailyPrompts, judge, norm, shareText, TIERS } from '../logic.js';
 
-const NOW = new Date(2026, 11, 3, 12, 0, 0); // daily fence #3
+const NOW = new Date(2026, 11, 3, 12, 0, 0); // daily climb #3
 const TODAY = 3;
 const FEET = { freshman: 16, tryhard: 30, upper: 46, grad: 63, tenured: 80, scotty: 100 }; // HEIGHT in game.js
 const climbMs = (feet) => 1200 + 26 * feet; // climbMs in game.js
-const PAINT_ENTER = 450; // PAINT.enter in game.js; each brush then takes 1300ms, 300ms apart
+const PAINT_ENTER = 450; // PAINT_ENTER in game.js; the buckets then take about 3.5s
 const first = (answer) => answer.split('|')[0];
 const pick = (p, tier) => (tier === 'scotty' ? first(p.scotty) : first(p[tier][0]));
 
@@ -33,20 +33,20 @@ const currentPrompt = async (page) => {
 };
 const meY = async (page) => Number((await page.locator('#me').getAttribute('transform')).match(/translate\(\S+ (\S+)\)/)[1]);
 const camY = (page) => page.locator('#world').evaluate((w) => new DOMMatrix(getComputedStyle(w).transform).m42);
-const wet = async (page) => Promise.all([0, 1, 2].map(async (i) => Number(await page.locator(`#wet-${i}`).getAttribute('width'))));
+const painted = async (page) => Number(await page.locator('#fence').getAttribute('data-painted')); // % of the Fence under the new coat
 
 async function submit(page, text) {
   await page.locator('#answer').fill(text);
   await page.locator('#answer').press('Enter');
 }
 async function finishReveal(page) {
-  await page.clock.runFor(7000);
+  await page.clock.runFor(11_000);
   await expect(page.locator('#next')).toBeFocused();
 }
 
 test('start screen: HUD, legend, pips, climber at the base with the top of the pole out of view', async ({ page }) => {
   await page.goto('/');
-  await expect(page.locator('h1')).toHaveText('Paint the Fence');
+  await expect(page.locator('h1')).toHaveText('Mellion');
   await expect(page.locator('#subtitle')).toContainText(`#${TODAY}`);
   await expect(page.locator('.signs .plate')).toHaveCount(6);
   await expect(page.locator('#pips li')).toHaveCount(7);
@@ -96,22 +96,28 @@ test('full daily game: result is instant, the climb goes as high as the tier, th
     await expect(page.locator('#next')).toBeVisible();
     await expect(page.locator('#next')).not.toBeFocused();
 
-    // Then the Fence slides up and three brushes paint it.
-    await page.clock.runFor((tier ? climbMs(FEET[tier]) : 0) + PAINT_ENTER + 600); // top brush halfway, bottom not started
+    // Then the Fence slides up and buckets of paint land on it, in patches.
+    await page.clock.runFor((tier ? climbMs(FEET[tier]) : 0) + PAINT_ENTER + 700); // a few throws in
     await expect(page.locator('#takeover')).toHaveClass(/up/);
-    await expect(page.locator('#brushes'), `brushes mid-paint, tier ${tier}`).toHaveAttribute('visibility', 'visible', { timeout: 500 });
-    await expect(page.locator('#brushes .brush')).toHaveCount(3);
-    const mid = await wet(page);
-    if (tier) expect(mid[0]).toBeGreaterThan(0), expect(mid[0]).toBeLessThan(160), expect(mid[2]).toBe(0);
-    else expect(mid).toEqual([0, 0, 0]); // dry brushes on a miss
+    const mid = await painted(page);
+    if (tier) expect(mid, 'partly painted').toBeGreaterThan(0), expect(mid).toBeLessThan(100);
+    else expect(mid).toBe(0); // a miss leaves the old coat
+    await expect(page.locator('#hud')).toHaveAttribute('data-mood', tier ? /idle|wag|jump/ : 'sad'); // Scotty has an opinion
 
     await finishReveal(page);
-    await expect(page.locator('#brushes')).toHaveAttribute('visibility', 'hidden');
+    await expect(page.locator('#paint-in > *'), 'no flashes left behind').toHaveCount(0);
+    if (!tier) await expect(page.locator('#reveal-note')).toContainText('Off the Fence');
     await expect(page.locator('#feet')).toHaveText(String(tier ? FEET[tier] : 0));
+    await expect(page.locator('#rail .rail-mark')).toHaveCount(6);
     if (tier) {
-      expect((await wet(page)).every((w) => w >= 160), 'all three bands painted').toBe(true);
+      expect(await painted(page), 'fully painted').toBe(100);
       expect(await page.locator('#new-coat').evaluate((e) => e.style.fill)).toBe(`var(--${tier})`);
-      await expect(page.locator('#new-label text').last()).toHaveText(TIERS[tier].name.toUpperCase());
+      // The result is written on the Fence: the tier, the answer and the points.
+      const written = (await page.locator('#new-label text:not(.shadow)').allTextContents()).join(' ');
+      expect(written).toContain(TIERS[tier].name.toUpperCase());
+      expect(written.replace(/ /g, '')).toContain(pick(p, tier).toUpperCase().replace(/ /g, ''));
+      expect(written).toContain(`+${points}`);
+      await expect(page.locator('#fence')).toHaveClass(tier === 'scotty' ? /gem/ : /thud/); // the jolt as the coat lands
       const y = await meY(page);
       expect(y, 'rarer answers climb higher').toBeLessThan(lastY);
       lastY = y;
@@ -128,7 +134,7 @@ test('full daily game: result is instant, the climb goes as high as the tier, th
     if (i < 6) {
       await page.clock.runFor(800);
       expect(await meY(page), 'back down to the base for the next prompt').toBe(baseY);
-      expect(await camY(page)).toBe(baseCam);
+      expect(Math.abs((await camY(page)) - baseCam), 'camera back at the base').toBeLessThan(40); // a two-line prompt makes the dock a little taller
     }
   }
 
@@ -202,25 +208,33 @@ test('timer: at 0s an empty or off-list answer misses, an on-list one counts', a
   await expect(page.locator('#reveal-tier')).toHaveText('Grad Student');
 });
 
-test('Enter or a tap skips the reveal; mashing never skips a prompt', async ({ page }) => {
+test('the reveal cannot be skipped: Enter, taps and the Next button do nothing until the paint is done', async ({ page }) => {
   await page.goto('/?day=2');
   const expected = dailyPrompts(PROMPTS, 2);
   await page.locator('#begin').dblclick();
   await page.locator('#answer').fill(pick(await currentPrompt(page), 'tenured'));
   for (let i = 0; i < 4; i++) await page.keyboard.press('Enter');
-  await page.clock.runFor(100);
-  await expect(page.locator('#next')).toBeFocused(); // skipped straight to the end
-  expect((await wet(page)).every((w) => w >= 160), 'all three bands painted').toBe(true);
+  await page.clock.runFor(400);
+  const vp = page.viewportSize();
+  await page.mouse.click(vp.width / 2, vp.height * 0.3); // a tap on the climb itself
+  await page.keyboard.press('Enter');
+  await page.clock.runFor(400);
+  await expect(page.locator('#reveal')).toBeVisible();
+  await expect(page.locator('#next')).toBeDisabled();
+  expect(Number(await page.locator('#feet').textContent()), 'still climbing').toBeLessThan(80);
+  expect(await painted(page), 'no paint yet').toBe(0);
+  await page.locator('#next').click({ force: true }); // a locked button goes nowhere
+  await expect(page.locator('#reveal')).toBeVisible();
+
+  await finishReveal(page);
+  await expect(page.locator('#next')).toBeEnabled();
+  expect(await painted(page), 'fully painted').toBe(100);
   await expect(page.locator('#feet')).toHaveText('80');
   await page.locator('#next').dblclick();
   await expect(page.locator('#prompt')).toHaveText(expected[1].q);
 
   await submit(page, pick(await currentPrompt(page), 'freshman'));
-  await page.clock.runFor(400);
-  const vp = page.viewportSize();
-  await page.mouse.click(vp.width / 2, vp.height * 0.3); // a tap on the climb itself
-  await page.clock.runFor(100);
-  await expect(page.locator('#next')).toBeFocused();
+  await finishReveal(page);
   const saved = await page.evaluate(() => JSON.parse(localStorage.getItem('ptf-day-2')));
   expect(saved.map((r) => r.tier)).toEqual(['tenured', 'freshman']);
   expect(await page.evaluate(() => localStorage.getItem('ptf-day-3'))).toBeNull(); // archive days keep their own save
@@ -294,7 +308,7 @@ test('share falls back to showing the text when the clipboard is blocked', async
   });
   await page.goto('/');
   await page.locator('#share').click();
-  await expect(page.locator('#share-status')).toContainText('Paint the Fence #3 · 100/700 coats');
+  await expect(page.locator('#share-status')).toContainText('Mellion #3 · 100/700 coats');
 });
 
 test('reduced motion: no flight, but the Fence still paints', async ({ page }) => {
@@ -305,7 +319,7 @@ test('reduced motion: no flight, but the Fence still paints', async ({ page }) =
   await page.clock.runFor(50);
   await expect(page.locator('#feet')).toHaveText('80'); // jumped straight there
   await page.clock.runFor(250);
-  expect((await wet(page))[0]).toBeGreaterThan(0);
+  expect(await painted(page)).toBeGreaterThan(0);
   await page.clock.runFor(400);
   await expect(page.locator('#next')).toBeFocused();
   await expect(page.locator('#splats rect')).toHaveCount(0);
@@ -327,15 +341,14 @@ test('layout: no sideways scroll, nothing overlaps, the Fence fills the bottom o
   await submit(page, pick(await currentPrompt(page), 'scotty'));
   await finishReveal(page);
   await expect.poll(() => page.locator('#takeover').evaluate((e) => e.getAnimations().length)).toBe(0); // the grow is a CSS transition, on real time
-  const result = await page.locator('#result').boundingBox();
   const band = await page.locator('#takeover').boundingBox();
   const fence = await page.locator('#fence').boundingBox();
   const me = await page.locator('#me').boundingBox();
   expect(band.y + band.height).toBeLessThanOrEqual(vh + 1);
   expect(band.height).toBeGreaterThan(vh * 0.25); // a takeover, not a footnote
-  expect(result.y + result.height).toBeLessThanOrEqual(band.y + 1);
   expect(Math.abs(fence.x + fence.width / 2 - vw / 2)).toBeLessThan(6); // centered (phones crop both ends evenly); the gem shake moves it ±4px
-  expect(overlaps(me, result), 'climber hidden behind the result').toBe(false);
+  expect(me.y + me.height, 'climber hidden behind the Fence').toBeLessThanOrEqual(band.y + 1);
+  await expect(page.locator('main')).toBeHidden(); // the dock gives way to the Fence
   await expect(page.locator('#me')).toBeInViewport();
   await expect(page.locator('#next')).toBeInViewport();
   expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(vw);

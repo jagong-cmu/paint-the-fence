@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import PROMPTS from '../prompts.js';
-import { judge, entries, dailyPrompts, dayNumber, band, shareText, ROUNDS, TIER_ORDER } from '../logic.js';
+import { judge, entries, dailyPrompts, randomPrompts, dayNumber, band, shareText, ROUNDS, TIER_ORDER } from '../logic.js';
 
 const bridges = PROMPTS.find((p) => p.q === 'Name a Pittsburgh bridge');
 const courses = PROMPTS.find((p) => p.q.startsWith('Name a CMU course'));
@@ -35,7 +35,7 @@ test('prompt bank is well-formed', () => {
   assert.ok(PROMPTS.length >= ROUNDS);
   for (const p of PROMPTS) {
     assert.ok(p.q && typeof p.scotty === 'string' && p.freshman?.length, `incomplete: ${p.q}`);
-    for (const k of Object.keys(p)) assert.ok(k === 'q' || TIER_ORDER.includes(k), `bad key ${k} in ${p.q}`);
+    for (const k of Object.keys(p)) assert.ok(k === 'q' || k === 'pgh' || TIER_ORDER.includes(k), `bad key ${k} in ${p.q}`);
     const seen = new Map();
     for (const e of entries(p)) {
       assert.ok(e.key, `empty answer in ${p.q}`);
@@ -66,6 +66,15 @@ test('daily schedule: every day for a year has 7 distinct prompts', () => {
   for (let d = 1; d <= 365; d++) assert.equal(new Set(dailyPrompts(PROMPTS, d)).size, ROUNDS, `day ${d}`);
 });
 
+test('sets are mostly CMU: exactly one Pittsburgh prompt per daily and random set', () => {
+  for (let d = 1; d <= 365; d++) assert.equal(dailyPrompts(PROMPTS, d).filter((p) => p.pgh).length, 1, `day ${d}`);
+  for (let i = 0; i < 50; i++) {
+    const set = randomPrompts(PROMPTS);
+    assert.equal(new Set(set).size, ROUNDS);
+    assert.equal(set.filter((p) => p.pgh).length, 1);
+  }
+});
+
 test('daily prompts: 7 distinct, deterministic, change by day', () => {
   const d5 = dailyPrompts(PROMPTS, 5);
   assert.equal(new Set(d5).size, ROUNDS);
@@ -84,5 +93,5 @@ test('score bands and share text', () => {
   assert.equal(band(151).tier, 'upper');
   assert.equal(band(700).tier, 'scotty');
   const text = shareText('#3', [{ tier: 'scotty', points: 100 }, { tier: null, points: 0 }], 'https://x');
-  assert.equal(text, 'Paint the Fence #3 · 100/700 coats\n🟥⬛\nhttps://x');
+  assert.equal(text, 'Mellion #3 · 100/700 coats\n🟥⬛\nhttps://x');
 });

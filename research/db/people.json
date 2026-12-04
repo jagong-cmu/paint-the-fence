@@ -1,0 +1,5425 @@
+{
+  "category": "people",
+  "researchedAt": "2026-12-03",
+  "prompts": [
+    {
+      "id": "people-drama-alumni",
+      "q": "Name a CMU School of Drama alum",
+      "status": "proposed",
+      "existingPrompt": null,
+      "inclusionRule": "A person who studied in the Carnegie Tech / CMU drama department or School of Drama as a degree student (graduated or attended at least a term), in any discipline (acting, music theatre, directing, design, dramatic writing); pre-college summer students and faculty who did not study there do not count.",
+      "edgeCases": [
+        "Left without graduating (Sutton Foster, Josh Groban, Ethan Hawke): counts, because they were enrolled drama students; tiered as recognisable but flagged in tierRationale.",
+        "Pre-college summer program only (Jeff Goldblum, per aggregator lists): does not count.",
+        "Honorary degree only (Michael Keaton, Phylicia Rashad): does not count; they belong to the commencement prompt.",
+        "Composer Stephen Schwartz studied in the drama department (Godspell/Pippin began as student work): counts.",
+        "Overlap with \"Name a famous CMU alum or professor\": allowed, this prompt is the narrower drama-only set; tiers here are relative to other drama alumni."
+      ],
+      "gem": "Sonia Manzano",
+      "answers": [
+        {
+          "canonical": "Zachary Quinto",
+          "aliases": [
+            "Zach Quinto",
+            "Quinto"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 2,
+            "archive": 0,
+            "reference": 2,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Spock; in every CMU-alumni roundup seen (2 official, 2 Pittsburgh Magazine); BFA 1999.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/brag",
+              "type": "official",
+              "date": "undated",
+              "note": "brag page: CFA graduate, Heroes, Star Trek"
+            },
+            {
+              "url": "https://www.cmu.edu/cmtoday/artsculture_education/theater-program-graduates-careers/index.html",
+              "type": "official",
+              "date": "undated",
+              "note": "search snippet: Quinto (A99) among drama grads who visit"
+            },
+            {
+              "url": "https://www.pittsburghmagazine.com/?p=280754",
+              "type": "news",
+              "date": "2024-08",
+              "note": "drama program grad 1999"
+            },
+            {
+              "url": "https://www.pittsburghmagazine.com/?p=4117",
+              "type": "news",
+              "date": "2014-03",
+              "note": "named as drama alum"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "actor, Heroes, Star Trek, 1999"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Carnegie_Mellon_University",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "named as alumnus actor"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Josh Gad",
+          "aliases": [
+            "Gad"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 1,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Olaf; CMU publicises his returns to the School of Drama; class of 2003.",
+          "evidence": [
+            {
+              "url": "https://drama.cmu.edu/news/josh-gads-return-to-the-school-of-drama/",
+              "type": "official",
+              "date": "2025-02",
+              "note": "Josh Gad returns to the School of Drama; freshman-year anecdotes"
+            },
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2025/february/josh-gad-returns-to-the-school-of-drama",
+              "type": "official",
+              "date": "2025-02",
+              "note": "CMU News 2025, memoir about his CMU drama years"
+            },
+            {
+              "url": "https://newsinteractive.post-gazette.com/carnegie-mellon-university-school-of-drama-star-factory-patrick-wilson-susan-tsu-john-wells-myhala-herrold-purnell-center/",
+              "type": "news",
+              "date": "2022-08",
+              "note": "Josh Gad (2003) among drama alumni"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "voice of Olaf, 2003"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Billy Porter",
+          "aliases": [
+            "Porter"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 5,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 3,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Most-covered drama alum in official and news sources (5 official, 3 news); BFA 1991.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/tony-awards/past-cmu-winners/index.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Tony 2013 Kinky Boots, 1991"
+            },
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2019/september/billy-porter-makes-emmy-history.html",
+              "type": "official",
+              "date": "2019-09",
+              "note": "Emmy for Pose, 1991"
+            },
+            {
+              "url": "https://drama.cmu.edu/alumni-story/billy-porter",
+              "type": "official",
+              "date": "undated",
+              "note": "drama alumni story"
+            },
+            {
+              "url": "https://www.cmu.edu/engage/news-stories/alumni-hall-of-honor/bio-porter",
+              "type": "official",
+              "date": "2017",
+              "note": "Alumni Hall of Honor bio: BFA School of Drama 1991"
+            },
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2016/august/alumni-tv-guide.html",
+              "type": "official",
+              "date": "2016-08",
+              "note": "2016 alumni TV guide"
+            },
+            {
+              "url": "http://thetartan.org/2015/8/24/pillbox/jose",
+              "type": "studentPress",
+              "date": "2015-08",
+              "note": "Tartan review of Porter reprising Kinky Boots"
+            },
+            {
+              "url": "https://www.pittsburghmagazine.com/?p=280754",
+              "type": "news",
+              "date": "2024-08",
+              "note": "drama grad 1991"
+            },
+            {
+              "url": "https://www.pittsburghmagazine.com/?p=4117",
+              "type": "news",
+              "date": "2014-03",
+              "note": "named as drama alum"
+            },
+            {
+              "url": "https://newsinteractive.post-gazette.com/carnegie-mellon-university-school-of-drama-star-factory-patrick-wilson-susan-tsu-john-wells-myhala-herrold-purnell-center/",
+              "type": "news",
+              "date": "2022-08",
+              "note": "Billy Porter (1991)"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Tony- and Emmy-winning actor, 1991"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Leslie Odom Jr.",
+          "aliases": [
+            "Leslie Odom",
+            "Leslie Odom Junior",
+            "Odom"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 2,
+            "archive": 0,
+            "reference": 2,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Aaron Burr in Hamilton; 2019 commencement speaker; Tartan coverage; class of 2003.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/tony-awards/past-cmu-winners/index.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Tony 2016 Hamilton, 2003"
+            },
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2021/september/primetime-emmys.html",
+              "type": "official",
+              "date": "2021-09",
+              "note": "Hamilton Emmy coverage names him as alumnus"
+            },
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2019/may/commencement.html",
+              "type": "official",
+              "date": "2019-05",
+              "note": "2019 commencement keynote"
+            },
+            {
+              "url": "https://thetartan.org/2018/4/9/news/leslie",
+              "type": "studentPress",
+              "date": "2018-04",
+              "note": "Tartan: graduated from the School of Drama in 2003"
+            },
+            {
+              "url": "https://www.pittsburghmagazine.com/?p=280754",
+              "type": "news",
+              "date": "2024-08",
+              "note": "drama grad 2003"
+            },
+            {
+              "url": "https://newsinteractive.post-gazette.com/carnegie-mellon-university-school-of-drama-star-factory-patrick-wilson-susan-tsu-john-wells-myhala-herrold-purnell-center/",
+              "type": "news",
+              "date": "2022-08",
+              "note": "Leslie Odom Jr. (2003)"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "actor, Hamilton, 2003"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Carnegie_Mellon_University",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "named as alumnus"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Ted Danson",
+          "aliases": [
+            "Danson"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 5,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 2,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": true
+          },
+          "suggestedTier": "tryhard",
+          "tierRationale": "The \"I know one from the old days\" answer; very high official count (5) so it is a trap, not a rarity; CFA 1972.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/honorary-degrees/past-recipients/index.html",
+              "type": "official",
+              "date": "2025",
+              "note": "2018 honorary degree"
+            },
+            {
+              "url": "https://www.cmu.edu/brag",
+              "type": "official",
+              "date": "undated",
+              "note": "CFA graduate, Cheers, CSI"
+            },
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2019/september/billy-porter-makes-emmy-history.html",
+              "type": "official",
+              "date": "2019-09",
+              "note": "2019 Emmy nominee, CFA 1972"
+            },
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2015/september/alumni-on-the-small-screen.html",
+              "type": "official",
+              "date": "2015-09",
+              "note": "Alumni on the small screen 2015 (A 1972)"
+            },
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2016/august/alumni-tv-guide.html",
+              "type": "official",
+              "date": "2016-08",
+              "note": "2016 alumni TV guide"
+            },
+            {
+              "url": "https://www.pittsburghmagazine.com/?p=280754",
+              "type": "news",
+              "date": "2024-08",
+              "note": "drama grad 1972"
+            },
+            {
+              "url": "https://www.pittsburghmagazine.com/?p=4117",
+              "type": "news",
+              "date": "2014-03",
+              "note": "named"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Cheers, 1972"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Holly Hunter",
+          "aliases": [
+            "Hunter"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 1,
+            "archive": 0,
+            "reference": 2,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Oscar winner known to be CMU by film-aware students; fewer student-facing mentions than the big four; class of 1980.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/honorary-degrees/past-recipients/index.html",
+              "type": "official",
+              "date": "2025",
+              "note": "2016 honorary DFA"
+            },
+            {
+              "url": "https://www.pittsburghmagazine.com/?p=280754",
+              "type": "news",
+              "date": "2024-08",
+              "note": "attended CMU, graduated 1980; returned 2015"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Academy Award winner, 1980"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Carnegie_Mellon_University",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "named as alumna actor"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Matt Bomer",
+          "aliases": [
+            "Matthew Bomer",
+            "Bomer"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 2,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "White Collar; in CMU TV round-ups; 2000.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2015/september/alumni-on-the-small-screen.html",
+              "type": "official",
+              "date": "2015-09",
+              "note": "listed class of 2000, American Horror Story: Hotel"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "White Collar, 2000"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Carnegie_Mellon_University",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "named as alumnus actor"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Patrick Wilson",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 1,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Frequent campus visitor named in official and PG pieces; 1995.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cmtoday/artsculture_education/theater-program-graduates-careers/index.html",
+              "type": "official",
+              "date": "undated",
+              "note": "search snippet: Patrick Wilson (A95) visits campus"
+            },
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2015/september/alumni-on-the-small-screen.html",
+              "type": "official",
+              "date": "2015-09",
+              "note": "Patrick Wilson (A 1995)"
+            },
+            {
+              "url": "https://newsinteractive.post-gazette.com/carnegie-mellon-university-school-of-drama-star-factory-patrick-wilson-susan-tsu-john-wells-myhala-herrold-purnell-center/",
+              "type": "news",
+              "date": "2022-08",
+              "note": "Patrick Wilson (1995) is the headline name"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Tony/Emmy/Golden Globe nominee, 1995"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Judith Light",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 2,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Two Tonys, 2023 honorary degree, Pittsburgh Magazine twice; 1970.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/tony-awards/past-cmu-winners/index.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Tonys 2012, 2013; 1970"
+            },
+            {
+              "url": "https://www.cmu.edu/honorary-degrees/past-recipients/index.html",
+              "type": "official",
+              "date": "2025",
+              "note": "2023 honorary DFA"
+            },
+            {
+              "url": "https://www.pittsburghmagazine.com/?p=280754",
+              "type": "news",
+              "date": "2024-08",
+              "note": "drama grad 1970"
+            },
+            {
+              "url": "https://www.pittsburghmagazine.com/?p=4117",
+              "type": "news",
+              "date": "2014-03",
+              "note": "named as drama alum"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Cherry Jones",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 4,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 1,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Tony and Emmy winner, many official mentions; 1978.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/tony-awards/past-cmu-winners/index.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Tonys 1995, 2005; 1978"
+            },
+            {
+              "url": "https://www.cmu.edu/brag",
+              "type": "official",
+              "date": "undated",
+              "note": "CFA graduate, Doubt"
+            },
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2019/september/billy-porter-makes-emmy-history.html",
+              "type": "official",
+              "date": "2019-09",
+              "note": "Emmy for The Handmaid's Tale, 1978"
+            },
+            {
+              "url": "https://www.cmu.edu/cmtoday/artsculture_education/theater-program-graduates-careers/index.html",
+              "type": "official",
+              "date": "undated",
+              "note": "search snippet: alumna opposite Quinto in Glass Menagerie"
+            },
+            {
+              "url": "https://www.pittsburghmagazine.com/?p=4117",
+              "type": "news",
+              "date": "2014-03",
+              "note": "named"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Emmy and Tony winner, 1978"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Renée Elise Goldsberry",
+          "aliases": [
+            "Renee Elise Goldsberry",
+            "Goldsberry"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 1,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Angelica in Hamilton; 2024 honorary degree; 1993.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/tony-awards/past-cmu-winners/index.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Hamilton Tony, 1993"
+            },
+            {
+              "url": "https://www.cmu.edu/honorary-degrees/past-recipients/index.html",
+              "type": "official",
+              "date": "2025",
+              "note": "2024 honorary DFA"
+            },
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2021/september/primetime-emmys.html",
+              "type": "official",
+              "date": "2021-09",
+              "note": "accepted Hamilton Emmy, CMU alumna"
+            },
+            {
+              "url": "https://newsinteractive.post-gazette.com/carnegie-mellon-university-school-of-drama-star-factory-patrick-wilson-susan-tsu-john-wells-myhala-herrold-purnell-center/",
+              "type": "news",
+              "date": "2022-08",
+              "note": "named"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Tony winner for Hamilton, 1993"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Stephen Schwartz",
+          "aliases": [
+            "Schwartz"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 2,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Wicked composer; Godspell began at CMU; known to musical-theatre fans; 1968.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/tony-awards/past-cmu-winners/index.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Isabelle Stevenson Tony 2015, 1968"
+            },
+            {
+              "url": "https://www.cmu.edu/honorary-degrees/past-recipients/index.html",
+              "type": "official",
+              "date": "2025",
+              "note": "2015 honorary DFA"
+            },
+            {
+              "url": "https://www.cmu.edu/brag",
+              "type": "official",
+              "date": "undated",
+              "note": "alumnus composer: Pippin, Godspell, Wicked"
+            },
+            {
+              "url": "https://www.pittsburghmagazine.com/?p=4117",
+              "type": "news",
+              "date": "2014-03",
+              "note": "co-alumnus, Godspell"
+            },
+            {
+              "url": "https://newsinteractive.post-gazette.com/carnegie-mellon-university-school-of-drama-star-factory-patrick-wilson-susan-tsu-john-wells-myhala-herrold-purnell-center/",
+              "type": "news",
+              "date": "2022-08",
+              "note": "Stephen Schwartz (1968)"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "composer of Wicked, 1968"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Ming-Na Wen",
+          "aliases": [
+            "Ming Na Wen",
+            "Ming-Na"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 1,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Voice of Mulan; PG and Wikipedia only; 1986.",
+          "evidence": [
+            {
+              "url": "https://newsinteractive.post-gazette.com/carnegie-mellon-university-school-of-drama-star-factory-patrick-wilson-susan-tsu-john-wells-myhala-herrold-purnell-center/",
+              "type": "news",
+              "date": "2022-08",
+              "note": "named as drama alum"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "ER, voice of Mulan, 1986"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Joe Manganiello",
+          "aliases": [
+            "Manganiello"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 1,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "True Blood / Magic Mike; on aggregator lists, PG names him; 2000.",
+          "evidence": [
+            {
+              "url": "https://newsinteractive.post-gazette.com/carnegie-mellon-university-school-of-drama-star-factory-patrick-wilson-susan-tsu-john-wells-myhala-herrold-purnell-center/",
+              "type": "news",
+              "date": "2022-08",
+              "note": "named as drama alum"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "actor, 2000"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Rob Marshall",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 1,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Chicago director; Pittsburgh native; 1982.",
+          "evidence": [
+            {
+              "url": "https://www.pittsburghmagazine.com/?p=280754",
+              "type": "news",
+              "date": "2024-08",
+              "note": "graduated CMU 1982; Oscar nomination for Chicago"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "director, 1982"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Blair Underwood",
+          "aliases": [
+            "Underwood"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "L.A. Law; Tartan interview notes he left for financial reasons, Wikipedia lists 1988.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2019/september/billy-porter-makes-emmy-history.html",
+              "type": "official",
+              "date": "2019-09",
+              "note": "When They See Us cast, 1988"
+            },
+            {
+              "url": "https://thetartan.org/2020/2/3/pillbox/blairunderwood",
+              "type": "studentPress",
+              "date": "2020-02",
+              "note": "Tartan interview: left Carnegie Mellon for financial reasons"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "L.A. Law, Gattaca, 1988"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Cote de Pablo",
+          "aliases": [
+            "Cote De Pablo"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 2,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Ziva on NCIS; reference sources only; 2000.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "NCIS, 2000"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Carnegie_Mellon_University",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "named as alumna actor"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Gabriel Macht",
+          "aliases": [
+            "Macht"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Harvey Specter in Suits; Wikipedia only; 1994.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Suits, 1994"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Patina Miller",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Tony for Pippin; theatre fans only; 2006.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/tony-awards/past-cmu-winners/index.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Tony 2013 Pippin, 2006"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Tony-winning actress, 2006"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Christian Borle",
+          "aliases": [
+            "Borle"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Two Tonys; theatre fans only; 1995.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/tony-awards/past-cmu-winners/index.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Tonys 2012 and Something Rotten, 1995"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Tony winner"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Michael McKean",
+          "aliases": [
+            "McKean"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 2,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Lenny on Laverne & Shirley, Better Call Saul; 1969.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2019/september/billy-porter-makes-emmy-history.html",
+              "type": "official",
+              "date": "2019-09",
+              "note": "2019 Emmy nominee, 1969"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Better Call Saul, 1969"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Carnegie_Mellon_University",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "created Lenny and Squiggy at CMU"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Steven Bochco",
+          "aliases": [
+            "Bochco"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 2,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Hill Street Blues / NYPD Blue creator; 1966.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/brag",
+              "type": "official",
+              "date": "undated",
+              "note": "CFA graduate, Hill Street Blues"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "writer/producer, 1966"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Carnegie_Mellon_University",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "named TV creator"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "John Wells",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 1,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "ER / West Wing producer; 2014 honorary degree; 1979.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/brag",
+              "type": "official",
+              "date": "undated",
+              "note": "CFA graduate, ER"
+            },
+            {
+              "url": "https://www.cmu.edu/homepage/society/2014/spring/117th-commencement-05182014.shtml",
+              "type": "official",
+              "date": "2014-05",
+              "note": "2014 honorary DFA, 1979 School of Drama graduate"
+            },
+            {
+              "url": "https://newsinteractive.post-gazette.com/carnegie-mellon-university-school-of-drama-star-factory-patrick-wilson-susan-tsu-john-wells-myhala-herrold-purnell-center/",
+              "type": "news",
+              "date": "2022-08",
+              "note": "John Wells (1979)"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "writer, producer, ER, The West Wing"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Anthony Carrigan",
+          "aliases": [
+            "Carrigan"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 1,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "NoHo Hank in Barry; 2006.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2019/september/billy-porter-makes-emmy-history.html",
+              "type": "official",
+              "date": "2019-09",
+              "note": "2019 Emmy nominee for Barry, 2006"
+            },
+            {
+              "url": "https://newsinteractive.post-gazette.com/carnegie-mellon-university-school-of-drama-star-factory-patrick-wilson-susan-tsu-john-wells-myhala-herrold-purnell-center/",
+              "type": "news",
+              "date": "2022-08",
+              "note": "Anthony Carrigan (2006)"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Barry, 2006"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Victoria Pedretti",
+          "aliases": [
+            "Pedretti"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 1,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "You / Haunting of Hill House; recent grad Gen-Z students may know; 2017.",
+          "evidence": [
+            {
+              "url": "https://newsinteractive.post-gazette.com/carnegie-mellon-university-school-of-drama-star-factory-patrick-wilson-susan-tsu-john-wells-myhala-herrold-purnell-center/",
+              "type": "news",
+              "date": "2022-08",
+              "note": "Victoria Pedretti (2017)"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "actress, 2017"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Josh Groban",
+          "aliases": [
+            "Groban"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Left after freshman year; often on aggregator famous-alumni lists.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "singer; left after freshman year"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Sutton Foster",
+          "aliases": [
+            "Foster"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Two-time Tony winner but left after one year; few would place her at CMU.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/tony-awards/past-cmu-winners/index.html",
+              "type": "official",
+              "date": "2026",
+              "note": "two Tonys; attended 1992-93"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "left after freshman year"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Megan Hilty",
+          "aliases": [
+            "Hilty"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Wicked / Smash; Wikipedia only; 2004.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Wicked, Smash, 2004"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Jack Klugman",
+          "aliases": [
+            "Klugman"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "The Odd Couple; historic; 1948.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Emmy-winning actor, 1948"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "George Peppard",
+          "aliases": [
+            "Peppard"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Breakfast at Tiffany's, The A-Team; historic; 1951.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "actor, 1951"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "James Cromwell",
+          "aliases": [
+            "Cromwell"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Babe, L.A. Confidential; Wikipedia only; 1964.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Emmy winner, 1964"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "René Auberjonois",
+          "aliases": [
+            "Rene Auberjonois",
+            "Auberjonois"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 2,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Odo on DS9; Tony for Coco; 1962.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/tony-awards/past-cmu-winners/index.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Tony for Coco, 1962"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Star Trek: DS9, 1962"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Carnegie_Mellon_University",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "named alumnus actor"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Laura San Giacomo",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Pretty Woman, Just Shoot Me; 1984.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Pretty Woman, 1984"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Ethan Hawke",
+          "aliases": [
+            "Hawke"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Only \"briefly attended\" per uncited list entry and aggregators; not confirmed by CMU.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "briefly attended"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Sonia Manzano",
+          "aliases": [
+            "Manzano",
+            "Maria from Sesame Street"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 2,
+            "firstMonth": false
+          },
+          "suggestedTier": "scotty",
+          "tierRationale": "Maria on Sesame Street for 44 years; delightful and almost never guessed; CMU BFA (cited bio) plus 2016 honorary degree.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Maria on Sesame Street, 1972"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Sonia_Manzano",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "attended CMU on scholarship, BFA; cites Washington Post, Telegram & Gazette"
+            },
+            {
+              "url": "https://www.cmu.edu/honorary-degrees/past-recipients/index.html",
+              "type": "official",
+              "date": "2025",
+              "note": "2016 honorary Doctor of Fine Arts"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "Jeff Goldblum",
+          "reason": "Named on aggregator lists, but his Wikipedia bio gives no CMU enrolment; the usual claim is a pre-college summer program, which fails the inclusion rule."
+        },
+        {
+          "candidate": "Carol Channing",
+          "reason": "Wikipedia list entry says 1943, but her bio says she attended Bennington College; likely list error. Not included."
+        },
+        {
+          "candidate": "Michael Keaton",
+          "reason": "Honorary degree only (2017), never a drama student."
+        },
+        {
+          "candidate": "Kathleen Marshall",
+          "reason": "In the existing famous-alum prompt but no source seen in this pass confirming drama enrolment; left out pending verification."
+        },
+        {
+          "candidate": "Albert Brooks, Barbara Feldon, Siân Heder, Myha'la Herrold, Kennedy McMann, Denée Benton, Katy Mixon, Pablo Schreiber, Tamara Tunie, Rory O'Malley, Jules Fisher, Ann Roth",
+          "reason": "Valid by the rule (Wikipedia list / PG 2022 / CMU Tony page) but left out to keep the list at 35; add as tenured if a player types one."
+        }
+      ]
+    },
+    {
+      "id": "people-award-winners",
+      "q": "Name a CMU alum who won an Oscar, Emmy, Grammy or Tony",
+      "status": "proposed",
+      "existingPrompt": null,
+      "inclusionRule": "A person who studied at Carnegie Tech/CMU (degree or enrolled at least a term) and personally won at least one Academy Award, Emmy (Primetime or Daytime), Grammy or Tony, including special Tonys and producer credits on a winning show; nominations, honorary CMU degrees and faculty-only ties do not count.",
+      "edgeCases": [
+        "Nominated but never won (Zachary Quinto, Josh Gad, Patrick Wilson, Rob Marshall): rejected.",
+        "Special Tony (Stephen Schwartz, Isabelle Stevenson Award): counts as a Tony.",
+        "Producer Tonys (Jamie deRoy, Billy Porter for A Strange Loop): count, since CMU counts them on its Tony page.",
+        "Brief attendance (Henry Mancini, Sutton Foster): counts under the enrolment rule.",
+        "Ensemble/cast Emmys (Hamilton) do not by themselves qualify a performer; Goldsberry and Odom qualify via their Tonys."
+      ],
+      "gem": "Eugene Lee",
+      "answers": [
+        {
+          "canonical": "Billy Porter",
+          "aliases": [
+            "Porter"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 1,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Tony, Emmy and Grammy; most-covered drama alum.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/tony-awards/past-cmu-winners/index.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Tony 2013 Kinky Boots; 2022 producer A Strange Loop"
+            },
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2019/september/billy-porter-makes-emmy-history.html",
+              "type": "official",
+              "date": "2019-09",
+              "note": "Emmy for Pose"
+            },
+            {
+              "url": "https://www.cmu.edu/engage/news-stories/alumni-hall-of-honor/bio-porter",
+              "type": "official",
+              "date": "2017",
+              "note": "Tony 2013; Grammy for the cast album"
+            },
+            {
+              "url": "https://www.pittsburghmagazine.com/?p=280754",
+              "type": "news",
+              "date": "2024-08",
+              "note": "Grammy, Tony and Emmy"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Tony- and Emmy-winning actor"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Leslie Odom Jr.",
+          "aliases": [
+            "Leslie Odom",
+            "Leslie Odom Junior",
+            "Odom"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 1,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Hamilton Tony; first name most students reach for.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/tony-awards/past-cmu-winners/index.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Tony 2016 Hamilton"
+            },
+            {
+              "url": "https://thetartan.org/2018/4/9/news/leslie",
+              "type": "studentPress",
+              "date": "2018-04",
+              "note": "Tartan: Tony-winning role as Aaron Burr"
+            },
+            {
+              "url": "https://www.pittsburghmagazine.com/?p=280754",
+              "type": "news",
+              "date": "2024-08",
+              "note": "Tony Award 2016"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Ted Danson",
+          "aliases": [
+            "Danson"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 1,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Cheers Emmys; household name with frequent CMU coverage.",
+          "evidence": [
+            {
+              "url": "https://www.pittsburghmagazine.com/?p=280754",
+              "type": "news",
+              "date": "2024-08",
+              "note": "two Emmy wins for Cheers"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Emmy and Golden Globe winner, 1972"
+            },
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2019/september/billy-porter-makes-emmy-history.html",
+              "type": "official",
+              "date": "2019-09",
+              "note": "CFA 1972 alum, 2019 nominee"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Holly Hunter",
+          "aliases": [
+            "Hunter"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 1,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tryhard",
+          "tierRationale": "The \"only Oscar winner I know\" answer students feel clever for; widely cited.",
+          "evidence": [
+            {
+              "url": "https://www.pittsburghmagazine.com/?p=280754",
+              "type": "news",
+              "date": "2024-08",
+              "note": "Best Actress Oscar for The Piano"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Academy Award winner, 1980"
+            },
+            {
+              "url": "https://www.cmu.edu/honorary-degrees/past-recipients/index.html",
+              "type": "official",
+              "date": "2025",
+              "note": "2016 honorary degree"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Judith Light",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 1,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Two consecutive Tonys; Pittsburgh Magazine highlights.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/tony-awards/past-cmu-winners/index.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Tonys 2012 and 2013"
+            },
+            {
+              "url": "https://www.pittsburghmagazine.com/?p=280754",
+              "type": "news",
+              "date": "2024-08",
+              "note": "two consecutive Tonys and an Emmy"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Cherry Jones",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Tonys and Emmys; frequent in CMU news.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/tony-awards/past-cmu-winners/index.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Tonys 1995 and 2005"
+            },
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2019/september/billy-porter-makes-emmy-history.html",
+              "type": "official",
+              "date": "2019-09",
+              "note": "Emmy for The Handmaid's Tale; earlier for 24"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Emmy and Tony winner"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Renée Elise Goldsberry",
+          "aliases": [
+            "Renee Elise Goldsberry",
+            "Goldsberry"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Hamilton Tony; 2024 honorary degree.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/tony-awards/past-cmu-winners/index.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Hamilton Tony"
+            },
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2021/september/primetime-emmys.html",
+              "type": "official",
+              "date": "2021-09",
+              "note": "accepted Hamilton Emmy"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Tony winner for Hamilton"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Stephen Schwartz",
+          "aliases": [
+            "Schwartz"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Wicked composer; special Tony 2015 (and Oscars, not re-verified here).",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/tony-awards/past-cmu-winners/index.html",
+              "type": "official",
+              "date": "2026",
+              "note": "2015 Isabelle Stevenson Tony"
+            },
+            {
+              "url": "https://www.cmu.edu/brag",
+              "type": "official",
+              "date": "undated",
+              "note": "Pippin, Godspell, Pocahontas, Wicked"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Patina Miller",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Pippin Tony 2013; theatre kids know her.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/tony-awards/past-cmu-winners/index.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Tony 2013 Pippin"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Tony-winning actress"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Christian Borle",
+          "aliases": [
+            "Borle"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Two Tonys.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/tony-awards/past-cmu-winners/index.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Tonys for Peter and the Starcatcher and Something Rotten"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Tony winner"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Sutton Foster",
+          "aliases": [
+            "Foster"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Two Tonys; CMU link (one year) less known.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/tony-awards/past-cmu-winners/index.html",
+              "type": "official",
+              "date": "2026",
+              "note": "two Tonys; attended 1992-93"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "two-time Tony winner; left after freshman year"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Ann Roth",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 1,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Costume designer, Oscars and a Tony; 1953.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/tony-awards/past-cmu-winners/index.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Tony 2013 The Nance"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "costume designer, Oscar winner, 1953"
+            },
+            {
+              "url": "https://newsinteractive.post-gazette.com/carnegie-mellon-university-school-of-drama-star-factory-patrick-wilson-susan-tsu-john-wells-myhala-herrold-purnell-center/",
+              "type": "news",
+              "date": "2022-08",
+              "note": "Ann Roth (1953)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Siân Heder",
+          "aliases": [
+            "Sian Heder",
+            "Heder"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 2,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Oscar for CODA screenplay; recent but few connect her to CMU.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Si%C3%A2n_Heder",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "BFA Carnegie Mellon School of Drama; Oscar Best Adapted Screenplay for CODA"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "writer, 1999"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "John Wells",
+          "aliases": [],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 1,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "ER/West Wing producer; Emmy wins asserted by a CMU page seen only as a search summary, not opened.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/homepage/society/2014/spring/117th-commencement-05182014.shtml",
+              "type": "official",
+              "date": "2014-05",
+              "note": "1979 drama graduate, producer of ER and The West Wing"
+            },
+            {
+              "url": "https://newsinteractive.post-gazette.com/carnegie-mellon-university-school-of-drama-star-factory-patrick-wilson-susan-tsu-john-wells-myhala-herrold-purnell-center/",
+              "type": "news",
+              "date": "2022-08",
+              "note": "John Wells (1979)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Jules Fisher",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Lighting designer with the most Tonys of any CMU alum.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/tony-awards/past-cmu-winners/index.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Tonys incl. Pippin 1973; 2026 lifetime award"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "lighting designer, Tony winner, 1960"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Jack Klugman",
+          "aliases": [
+            "Klugman"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Emmy for The Odd Couple; historic.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Emmy-winning actor, 1948"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Nancy Marchand",
+          "aliases": [
+            "Marchand"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Livia Soprano; four Emmys.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "four-time Emmy winner, 1949"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "James Cromwell",
+          "aliases": [
+            "Cromwell"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Emmy winner; Babe.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Emmy winner, 1964"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Katie Finneran",
+          "aliases": [
+            "Finneran"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Two featured-actress Tonys.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/tony-awards/past-cmu-winners/index.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Tonys 2002 Noises Off, 2010 Promises, Promises"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Sada Thompson",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Tony 1972 for Twigs; historic.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/tony-awards/past-cmu-winners/index.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Tony 1972 Twigs, 1949"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Arthur Kennedy",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Tony 1949 Death of a Salesman; historic.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/tony-awards/past-cmu-winners/index.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Tony 1949, 1936 grad"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "five-time Oscar nominee, 1936"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Sonia Manzano",
+          "aliases": [
+            "Manzano"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 2,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "15 Daytime Emmys for writing Sesame Street; few know the Emmys.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Sonia_Manzano",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "15 Emmy Awards for writing on Sesame Street; CMU BFA"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Maria on Sesame Street, 1972"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Henry Mancini",
+          "aliases": [
+            "Mancini"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 2,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Four Oscars and 20 Grammys, but only briefly at Carnegie Tech (1942) before Juilliard.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Henry_Mancini",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "first attended Carnegie Institute of Technology, then Juilliard; cites LA Times obituary and Britannica; 4 Oscars, 20 Grammys"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "composer, 20 Grammy wins, 1947"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "René Auberjonois",
+          "aliases": [
+            "Rene Auberjonois",
+            "Auberjonois"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Tony for Coco; known as a Star Trek actor, not a Tony winner.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/tony-awards/past-cmu-winners/index.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Tony for Coco, 1962"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "actor, 1962"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Herb Gardner",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Playwright, Tony for I'm Not Rappaport.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/tony-awards/past-cmu-winners/index.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Tony 1986"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Tony-winning playwright, 1956"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Mariette Hartley",
+          "aliases": [
+            "Hartley"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Emmy winner; historic.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Emmy-winning actress, 1965"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Bud Yorkin",
+          "aliases": [
+            "Yorkin"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "All in the Family producer; engineering alum.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/brag",
+              "type": "official",
+              "date": "undated",
+              "note": "engineering alumnus and Emmy winner"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "producer, 1948"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Leonard Hubbard",
+          "aliases": [
+            "Hub Hubbard",
+            "Leonard \"Hub\" Hubbard"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Grammy-winning bassist of The Roots; almost unknown as CMU.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Grammy-winning bassist with The Roots"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Mark Worthington",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "WandaVision production-design Emmy 2021.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2021/september/primetime-emmys.html",
+              "type": "official",
+              "date": "2021-09",
+              "note": "Emmy for WandaVision, CFA 1991"
+            },
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2019/september/billy-porter-makes-emmy-history.html",
+              "type": "official",
+              "date": "2019-09",
+              "note": "2019 nominee, 1991"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Will Brill",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Tony 2024 for Stereophonic; very recent.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/tony-awards/past-cmu-winners/index.html",
+              "type": "official",
+              "date": "2026",
+              "note": "2024 Tony, Stereophonic, 2009"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Natalie Venetia Belcon",
+          "aliases": [
+            "Natalie Belcon"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Tony 2025, Buena Vista Social Club.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/tony-awards/past-cmu-winners/index.html",
+              "type": "official",
+              "date": "2026",
+              "note": "2025 Tony, 1991"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Avenue Q original cast"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Jamie deRoy",
+          "aliases": [
+            "Jamie de Roy"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Broadway producer with many producer Tonys; 2026 honorary degree.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/tony-awards/past-cmu-winners/index.html",
+              "type": "official",
+              "date": "2026",
+              "note": "producer Tonys 2009-2023, 1967"
+            },
+            {
+              "url": "https://www.cmu.edu/leadership/president/campus-comms/03-24-26",
+              "type": "official",
+              "date": "2026-03",
+              "note": "2026 honorary DFA, CFA 1967"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Peggy Eisenhauer",
+          "aliases": [
+            "Eisenhauer"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Lighting designer, multiple Tonys.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/tony-awards/past-cmu-winners/index.html",
+              "type": "official",
+              "date": "2026",
+              "note": "lighting-design Tonys, 1983"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Tony-winning lighting designer, 1983"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Eugene Lee",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "scotty",
+          "tierRationale": "Designed the Saturday Night Live set (Emmys) and Wicked and Sweeney Todd (Tonys): true, delightful, never guessed. Three official CMU pages.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/tony-awards/past-cmu-winners/index.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Tonys for Candide (1974), Sweeney Todd (1979), Wicked (2004); 1962"
+            },
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2019/september/billy-porter-makes-emmy-history.html",
+              "type": "official",
+              "date": "2019-09",
+              "note": "fourth Emmy for SNL production design, 1962"
+            },
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2021/september/primetime-emmys.html",
+              "type": "official",
+              "date": "2021-09",
+              "note": "Emmy for Saturday Night Live, CFA 1962"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "Zachary Quinto",
+          "reason": "Emmy nominee only (American Horror Story); no win."
+        },
+        {
+          "candidate": "Josh Gad",
+          "reason": "Tony and Emmy nominations only."
+        },
+        {
+          "candidate": "Patrick Wilson",
+          "reason": "Tony/Emmy/Golden Globe nominee only."
+        },
+        {
+          "candidate": "Rob Marshall",
+          "reason": "Oscar nominee for Chicago (the film won Best Picture, but he was not a producer); Emmy not verified in this pass."
+        },
+        {
+          "candidate": "Tamara Tunie",
+          "reason": "Part of the Spring Awakening producing team per CMU page, but the page does not say she personally won; left out."
+        },
+        {
+          "candidate": "Michael Keaton, Phylicia Rashad, Alan Alda",
+          "reason": "Award winners with honorary CMU degrees only; not alumni."
+        },
+        {
+          "candidate": "Ryan Tanks, Alana Billingsley, Nanrose Buchman",
+          "reason": "Verified Emmy winners (CMU news) but too obscure for a 35-answer cap; add as tenured if typed."
+        }
+      ]
+    },
+    {
+      "id": "people-commencement-honorees",
+      "q": "Name a CMU commencement speaker or honorary degree recipient",
+      "status": "proposed",
+      "existingPrompt": null,
+      "inclusionRule": "A person who gave a keynote or main-ceremony address at a CMU university commencement, or who received an honorary CMU degree, as recorded on an official cmu.edu page (2007 to 2026 in this pass); student speakers and college diploma-ceremony speakers count only if they also received an honorary degree.",
+      "edgeCases": [
+        "Randy Pausch spoke at the 2008 main ceremony as a surprise guest, not as keynote: counts (he addressed the graduates).",
+        "Jeff Bezos was the 2008 SCS diploma-ceremony keynote and received an honorary degree at the main ceremony: counts via the honorary degree.",
+        "Bill Cosby (2007 keynote and honorary degree): excluded on editorial grounds; many universities rescinded his degrees, and his status at CMU was not verified in this pass.",
+        "Years 2010-2013 and the 2020-2022 keynote names could not be retrieved (Wayback and search budget blocked), so the list is incomplete for those years; a missing answer from those years is a known gap, not a wrong answer."
+      ],
+      "gem": "Jeff Bezos",
+      "answers": [
+        {
+          "canonical": "Jensen Huang",
+          "aliases": [
+            "Huang"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "2026 keynote; NVIDIA CEO; every current student saw or heard about it.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/leadership/president/campus-comms/03-24-26",
+              "type": "official",
+              "date": "2026-03",
+              "note": "2026 keynote speaker and honorary Doctor of Science and Technology"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Leslie Odom Jr.",
+          "aliases": [
+            "Leslie Odom",
+            "Leslie Odom Junior",
+            "Odom"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "2019 keynote and alum; the speaker students most associate with CMU commencement.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/honorary-degrees/past-recipients/index.html",
+              "type": "official",
+              "date": "2025",
+              "note": "2019 keynote; honorary DFA"
+            },
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2019/may/commencement.html",
+              "type": "official",
+              "date": "2019-05",
+              "note": "CMU News: keynote speaker Leslie Odom Jr."
+            },
+            {
+              "url": "https://thetartan.org/2018/4/9/news/leslie",
+              "type": "studentPress",
+              "date": "2018-04",
+              "note": "Tartan: his book is written as a commencement address"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Randy Pausch",
+          "aliases": [
+            "Pausch"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "tryhard",
+          "tierRationale": "The clever \"Last Lecture\" answer: he did speak in 2008, but everyone trying to be clever lands here.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/homepage/beyond/2008/spring/after-commencement-weekend.shtml",
+              "type": "official",
+              "date": "2008-05",
+              "note": "surprise address at 2008 commencement: pursue your childhood dreams"
+            },
+            {
+              "url": "https://www.cs.cmu.edu/~commencement/index08.html",
+              "type": "official",
+              "date": "2008-05",
+              "note": "special guest, 2008 SCS diploma ceremony"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Sal Khan",
+          "aliases": [
+            "Salman Khan",
+            "Khan"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "2025 keynote; Khan Academy is known to every student.",
+          "evidence": [
+            {
+              "url": "https://cmu.edu/leadership/president/campus-comms/2025/2025-4-02.html",
+              "type": "official",
+              "date": "2025-04",
+              "note": "2025 keynote; honorary Doctor of Humane Letters"
+            },
+            {
+              "url": "https://www.cmu.edu/honorary-degrees/past-recipients/index.html",
+              "type": "official",
+              "date": "2025",
+              "note": "2025 honorary degree"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Billy Porter",
+          "aliases": [
+            "Porter"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "2022 honorary degree; well publicised.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/honorary-degrees/past-recipients/index.html",
+              "type": "official",
+              "date": "2025",
+              "note": "2022 honorary DFA"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Ted Danson",
+          "aliases": [
+            "Danson"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "2018 honorary degree.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/honorary-degrees/past-recipients/index.html",
+              "type": "official",
+              "date": "2025",
+              "note": "2018 honorary DFA"
+            },
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2019/september/billy-porter-makes-emmy-history.html",
+              "type": "official",
+              "date": "2019-09",
+              "note": "marked as honorary degree recipient"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "David Tepper",
+          "aliases": [
+            "Tepper"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "2018 keynote; namesake of the Tepper School, so guessable.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/honorary-degrees/past-recipients/index.html",
+              "type": "official",
+              "date": "2025",
+              "note": "2018 keynote; honorary Doctor of Business Practice"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Carnegie_Mellon_University",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "alumnus donor, Tepper School named after him"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Holly Hunter",
+          "aliases": [
+            "Hunter"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "2016 honorary degree.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/honorary-degrees/past-recipients/index.html",
+              "type": "official",
+              "date": "2025",
+              "note": "2016 honorary DFA"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Al Gore",
+          "aliases": [
+            "Gore"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "2008 keynote; famous, but now 18 years old.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/homepage/beyond/2008/spring/after-commencement-weekend.shtml",
+              "type": "official",
+              "date": "2008-05",
+              "note": "keynote at 2008 commencement"
+            },
+            {
+              "url": "https://www.cmu.edu/homepage/beyond/2008/spring/al-gore-commencement.shtml",
+              "type": "official",
+              "date": "2008-05",
+              "note": "Al Gore commencement story (title seen)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Eric Schmidt",
+          "aliases": [
+            "Schmidt"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "2009 keynote as Google CEO.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/homepage/computing/2009/spring/commencement-2009.shtml",
+              "type": "official",
+              "date": "2009-05",
+              "note": "2009 keynote"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Meg Whitman",
+          "aliases": [
+            "Whitman"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 2,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "2017 keynote; Tartan op-ed controversy.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/honorary-degrees/past-recipients/index.html",
+              "type": "official",
+              "date": "2025",
+              "note": "2017 keynote; honorary degree"
+            },
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2017/april/whitman-commencement-speaker.html",
+              "type": "official",
+              "date": "2017-04",
+              "note": "CMU News announcement"
+            },
+            {
+              "url": "https://thetartan.org/2017/4/24/news/commencement/classic",
+              "type": "studentPress",
+              "date": "2017-04",
+              "note": "Tartan: announced as speaker"
+            },
+            {
+              "url": "https://thetartan.org/2017/4/24/forum/meg-whitman",
+              "type": "studentPress",
+              "date": "2017-04",
+              "note": "Tartan op-ed criticising the choice"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Judith Light",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "2023 honorary degree.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/honorary-degrees/past-recipients/index.html",
+              "type": "official",
+              "date": "2025",
+              "note": "2023 honorary DFA"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Renée Elise Goldsberry",
+          "aliases": [
+            "Renee Elise Goldsberry",
+            "Goldsberry"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "2024 honorary degree.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/honorary-degrees/past-recipients/index.html",
+              "type": "official",
+              "date": "2025",
+              "note": "2024 honorary DFA"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Pat Gelsinger",
+          "aliases": [
+            "Patrick Gelsinger",
+            "Gelsinger"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "2023 keynote (Intel CEO).",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/honorary-degrees/past-recipients/index.html",
+              "type": "official",
+              "date": "2025",
+              "note": "2023 keynote; honorary DST"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Michael Keaton",
+          "aliases": [
+            "Keaton"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "2017 honorary degree; Pittsburgh-area native.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/honorary-degrees/past-recipients/index.html",
+              "type": "official",
+              "date": "2025",
+              "note": "2017 honorary DFA"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Alan Alda",
+          "aliases": [
+            "Alda"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "2015 keynote.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/honorary-degrees/past-recipients/index.html",
+              "type": "official",
+              "date": "2025",
+              "note": "2015 keynote; honorary DFA"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Stephen Schwartz",
+          "aliases": [
+            "Schwartz"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "2015 honorary degree.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/honorary-degrees/past-recipients/index.html",
+              "type": "official",
+              "date": "2025",
+              "note": "2015 honorary DFA"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Kai-Fu Lee",
+          "aliases": [
+            "Kai Fu Lee"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "2015 honorary degree; CMU PhD.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/honorary-degrees/past-recipients/index.html",
+              "type": "official",
+              "date": "2025",
+              "note": "2015 honorary Doctor of Business Practice"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Kai-Fu_Lee",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "CMU PhD 1988"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Raj Reddy",
+          "aliases": [
+            "Reddy"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "2022 honorary degree; CMU Turing laureate.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/honorary-degrees/past-recipients/index.html",
+              "type": "official",
+              "date": "2025",
+              "note": "2022 honorary DST"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Edward Feigenbaum",
+          "aliases": [
+            "Ed Feigenbaum",
+            "Feigenbaum"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "2025 honorary degree; CMU alum Turing laureate.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/honorary-degrees/past-recipients/index.html",
+              "type": "official",
+              "date": "2025",
+              "note": "2025 honorary DST"
+            },
+            {
+              "url": "https://cmu.edu/leadership/president/campus-comms/2025/2025-4-02.html",
+              "type": "official",
+              "date": "2025-04",
+              "note": "ENG 1956, TPR 1960; father of expert systems"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Lip-Bu Tan",
+          "aliases": [
+            "Lip Bu Tan"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "2025 honorary degree; Intel CEO.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/honorary-degrees/past-recipients/index.html",
+              "type": "official",
+              "date": "2025",
+              "note": "2025 honorary DST"
+            },
+            {
+              "url": "https://cmu.edu/leadership/president/campus-comms/2025/2025-4-02.html",
+              "type": "official",
+              "date": "2025-04",
+              "note": "named Intel CEO March 2025"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Reeta Roy",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "2024 keynote (Mastercard Foundation).",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/honorary-degrees/past-recipients/index.html",
+              "type": "official",
+              "date": "2025",
+              "note": "2024 keynote; honorary DHL"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "John Wells",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "2014 honorary degree.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/homepage/society/2014/spring/117th-commencement-05182014.shtml",
+              "type": "official",
+              "date": "2014-05",
+              "note": "2014 honorary DFA"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Earl Lewis",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "2016 keynote (Mellon Foundation).",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/honorary-degrees/past-recipients/index.html",
+              "type": "official",
+              "date": "2025",
+              "note": "2016 keynote; honorary DHL"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Phylicia Rashad",
+          "aliases": [
+            "Rashad"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "2009 honorary degree; Clair Huxtable; nearly forgotten.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/homepage/computing/2009/spring/commencement-2009.shtml",
+              "type": "official",
+              "date": "2009-05",
+              "note": "2009 honorary DFA"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Sonia Manzano",
+          "aliases": [
+            "Manzano"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "2016 honorary degree.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/honorary-degrees/past-recipients/index.html",
+              "type": "official",
+              "date": "2025",
+              "note": "2016 honorary DFA"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Ada Yonath",
+          "aliases": [
+            "Yonath"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "2018 honorary degree; Nobel chemist.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/honorary-degrees/past-recipients/index.html",
+              "type": "official",
+              "date": "2025",
+              "note": "2018 honorary DST"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Shafi Goldwasser",
+          "aliases": [
+            "Goldwasser"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "2018 honorary degree; Turing laureate.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/honorary-degrees/past-recipients/index.html",
+              "type": "official",
+              "date": "2025",
+              "note": "2018 honorary DST"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Frances Arnold",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "2022 honorary degree; Nobel chemist.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/honorary-degrees/past-recipients/index.html",
+              "type": "official",
+              "date": "2025",
+              "note": "2022 honorary DST"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Thomas Sargent",
+          "aliases": [
+            "Tom Sargent",
+            "Sargent"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "2026 honorary degree; Nobel economist.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/leadership/president/campus-comms/03-24-26",
+              "type": "official",
+              "date": "2026-03",
+              "note": "2026 honorary DST"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Jamie deRoy",
+          "aliases": [
+            "Jamie de Roy"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "2026 honorary degree; Broadway producer.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/leadership/president/campus-comms/03-24-26",
+              "type": "official",
+              "date": "2026-03",
+              "note": "2026 honorary DFA, CFA 1967"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Deborah Kass",
+          "aliases": [
+            "Kass"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "2025 honorary degree; artist alum.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/honorary-degrees/past-recipients/index.html",
+              "type": "official",
+              "date": "2025",
+              "note": "2025 honorary DFA"
+            },
+            {
+              "url": "https://cmu.edu/leadership/president/campus-comms/2025/2025-4-02.html",
+              "type": "official",
+              "date": "2025-04",
+              "note": "CFA 1974"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Keith Lockhart",
+          "aliases": [
+            "Lockhart"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "2009 honorary degree; Boston Pops conductor.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/homepage/computing/2009/spring/commencement-2009.shtml",
+              "type": "official",
+              "date": "2009-05",
+              "note": "2009 honorary DFA"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Jeffrey Housenbold",
+          "aliases": [
+            "Housenbold"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "2014 principal speaker (Shutterfly CEO, alum).",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/homepage/society/2014/spring/117th-commencement-05182014.shtml",
+              "type": "official",
+              "date": "2014-05",
+              "note": "principal speaker at 117th commencement"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Jeff Bezos",
+          "aliases": [
+            "Jeffrey Bezos",
+            "Bezos"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "scotty",
+          "tierRationale": "Amazon founder got a CMU honorary degree in 2008 and keynoted the SCS ceremony; true, surprising, never guessed. Two official pages.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/homepage/beyond/2008/spring/after-commencement-weekend.shtml",
+              "type": "official",
+              "date": "2008-05",
+              "note": "received honorary Doctor of Science and Technology, 2008; addressed Tepper and SCS ceremonies"
+            },
+            {
+              "url": "https://www.cs.cmu.edu/~commencement/index08.html",
+              "type": "official",
+              "date": "2008-05",
+              "note": "keynote speaker, 2008 SCS Diploma Ceremony"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "Bill Cosby",
+          "reason": "Verified 2007 keynote and honorary degree (cmu.edu 2007 story), excluded on editorial grounds; rescission status at CMU not verified."
+        },
+        {
+          "candidate": "Fred Rogers",
+          "reason": "Plausible Pittsburgh answer but no CMU honorary degree or commencement address found in this pass; unverified."
+        },
+        {
+          "candidate": "Barack Obama",
+          "reason": "Spoke at the 2016 Frontiers Conference at CMU (Tartan), not commencement."
+        },
+        {
+          "candidate": "Judea Pearl, Martha Nussbaum, Robert Langer, Joyce Kozloff, Carl Wieman, France Córdova, Fred Eversley, Gina Grosso, Jody Daniels, Charles Evans, Telle Whitney, Manfred Honeck, Darlene Clark Hine, David Kelley",
+          "reason": "Valid by the rule (cmu.edu honorary-degree pages) but left out to keep the list at 35; add as tenured if typed."
+        }
+      ]
+    },
+    {
+      "id": "people-tech-leaders",
+      "q": "Name a CMU alum who founded or led a tech company",
+      "status": "proposed",
+      "existingPrompt": null,
+      "inclusionRule": "A person who earned a CMU/Carnegie Tech degree (or enrolled in a degree program) and was a founder, co-founder, CEO, president or C-suite executive of a technology or internet company; pure researchers, engineers, investors, finance and non-tech CEOs do not count.",
+      "edgeCases": [
+        "Engineer/inventor without an executive role (James Gosling, Scott Fahlman, Chris Messina): rejected; they fit \"invented at CMU\" prompts.",
+        "Faculty who founded companies but are not alumni (Raj Reddy, Red Whittaker as founder counted elsewhere): out of scope unless they also hold a CMU degree.",
+        "Honorary-degree tech CEOs (Jensen Huang, Pat Gelsinger, Lip-Bu Tan, Eric Schmidt): not alumni, rejected.",
+        "Hedge-fund founders (David Tepper, Peter F. Brown): finance, rejected.",
+        "IDEO (David Kelley): design consultancy, rejected to keep the rule tight."
+      ],
+      "gem": "Jim Levy",
+      "answers": [
+        {
+          "canonical": "Luis von Ahn",
+          "aliases": [
+            "Von Ahn",
+            "Luis Von Ahn"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Duolingo founder and CMU PhD/professor; the first name every student says.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/brag",
+              "type": "official",
+              "date": "undated",
+              "note": "alumnus and professor; CAPTCHA, reCAPTCHA"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Andrew Ng",
+          "aliases": [
+            "Ng"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 2,
+            "firstMonth": false
+          },
+          "suggestedTier": "tryhard",
+          "tierRationale": "Coursera co-founder; CS students who know he did his BS here feel clever.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Andrew_Ng",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "BS CMU 1997; co-founded Coursera, LandingAI, DeepLearning.AI"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "co-founder of Coursera, B.S. 1997"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Vinod Khosla",
+          "aliases": [
+            "Khosla"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Sun co-founder; well known in tech circles.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Sun Microsystems co-founder, M.S. 1978"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Andy Bechtolsheim",
+          "aliases": [
+            "Andreas Bechtolsheim",
+            "Bechtolsheim"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 3,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Sun and Arista co-founder; early Google investor.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Andy_Bechtolsheim",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "MS computer engineering CMU 1976; Sun, Arista"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Sun co-founder, M.S. 1976"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Carnegie_Mellon_University",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "named alumnus"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Charles Geschke",
+          "aliases": [
+            "Chuck Geschke",
+            "Geschke"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 3,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Adobe co-founder; CMU brags \"alumni founded Adobe\".",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Charles_Geschke",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "CMU PhD CS 1972; co-founded Adobe"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Adobe co-founder, Ph.D. 1973"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Carnegie_Mellon_University",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "named alumnus"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Kai-Fu Lee",
+          "aliases": [
+            "Kai Fu Lee"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 2,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Google China president, 01.AI founder; CMU PhD.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Kai-Fu_Lee",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "PhD 1988; Google China, Sinovation, 01.AI"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Carnegie_Mellon_University",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "named alumnus tech executive"
+            },
+            {
+              "url": "https://www.cmu.edu/honorary-degrees/past-recipients/index.html",
+              "type": "official",
+              "date": "2025",
+              "note": "2015 honorary degree"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Yishan Wong",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 2,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Former Reddit CEO; Reddit-literate students may know.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "CEO of Reddit, B.S. 2001"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Yishan_Wong",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "graduate of CMU; Reddit CEO 2012-2014"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Severin Hacker",
+          "aliases": [
+            "Hacker"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Duolingo co-founder, CMU PhD; second Duolingo name.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Duolingo co-founder, Ph.D. 2014"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Marc Ewing",
+          "aliases": [
+            "Ewing"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 2,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Red Hat co-founder.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Red Hat co-founder, B.S. 1992"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Carnegie_Mellon_University",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "named alumnus"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Pradeep Sindhu",
+          "aliases": [
+            "Sindhu"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Juniper Networks co-founder.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Juniper co-founder and CTO, Ph.D. 1982"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Joshua Schachter",
+          "aliases": [
+            "Schachter"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "del.icio.us founder.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "founder of del.icio.us, B.S. 1996"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Lane Bess",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Former Palo Alto Networks CEO.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "former CEO of Palo Alto Networks, B.S. 1983"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Jeffrey Housenbold",
+          "aliases": [
+            "Housenbold"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Shutterfly CEO; 2014 commencement speaker.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/homepage/society/2014/spring/117th-commencement-05182014.shtml",
+              "type": "official",
+              "date": "2014-05",
+              "note": "CMU alumnus and Shutterfly CEO"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Brian Olsavsky",
+          "aliases": [
+            "Olsavsky"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Amazon CFO; Tepper MBA.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "CFO of Amazon, M.B.A."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Paul Allaire",
+          "aliases": [
+            "Allaire"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Xerox CEO and chairman.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Xerox CEO and chairman, M.B.A. 1966"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Francisco D'Souza",
+          "aliases": [
+            "Frank D'Souza"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Cognizant CEO.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "CEO of Cognizant, MSIA 1992"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Javier Soltero",
+          "aliases": [
+            "Soltero"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Founded Acompli (became Outlook mobile).",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "founder/CEO Hyperic and Acompli, B.S. 1997"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Monica Lam",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Omlet founder; Stanford professor.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "founder of Omlet, Ph.D. 1987"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Nik Bonaddio",
+          "aliases": [
+            "Bonaddio"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "numberFire founder (Pittsburgh startup).",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "founder of numberFire, B.S. 2004, M.S. 2005"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Jim Levy",
+          "aliases": [
+            "James Levy"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 3,
+            "firstMonth": false
+          },
+          "suggestedTier": "scotty",
+          "tierRationale": "Founding CEO of Activision (Pitfall era) was a Tepper grad; true and nearly never guessed. Three reference pages, no official page seen.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Jim_Levy",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "founding chief executive officer for Activision; Tepper School alumni category"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "founding CEO of Activision, B.S. 1965, MSIA 1966"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Carnegie_Mellon_University",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "named alumnus, Activision founding CEO"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "James Gosling",
+          "reason": "CMU PhD and father of Java, but an engineer, not a founder or executive."
+        },
+        {
+          "candidate": "Chris Messina",
+          "reason": "Hashtag inventor (cmu.edu/brag), not a company leader."
+        },
+        {
+          "candidate": "Scott Fahlman",
+          "reason": "Faculty, emoticon inventor; not an alum-founder in this sense."
+        },
+        {
+          "candidate": "David Tepper",
+          "reason": "Hedge fund (Appaloosa), not tech."
+        },
+        {
+          "candidate": "Jensen Huang, Pat Gelsinger, Lip-Bu Tan, Eric Schmidt, Jeff Bezos",
+          "reason": "Honorary degree or speaker only; not alumni."
+        },
+        {
+          "candidate": "David Kelley",
+          "reason": "IDEO is a design consultancy; ruled out of \"tech company\"."
+        },
+        {
+          "candidate": "Oren Etzioni",
+          "reason": "Led the Allen Institute for AI, a nonprofit research institute."
+        },
+        {
+          "candidate": "Gela Nash-Taylor",
+          "reason": "Juicy Couture co-founder (cmu.edu/brag); fashion, not tech."
+        }
+      ]
+    },
+    {
+      "id": "people-visual-artists",
+      "q": "Name a visual artist who studied at CMU",
+      "status": "proposed",
+      "existingPrompt": null,
+      "inclusionRule": "A painter, sculptor, printmaker, cartoonist, illustrator or graphic designer known for that work, who studied at Carnegie Tech/CMU (degree or enrolled at least a term); filmmakers, architects known for buildings, and fashion entrepreneurs do not count.",
+      "edgeCases": [
+        "Fred Eversley studied electrical engineering, not art, but is known as a sculptor: counts (rule is about the person being a visual artist who studied at CMU).",
+        "Raymond Kaskey earned an architecture degree but is known as a sculptor: counts.",
+        "Greg Mottola (BFA art, film director): rejected, known for film.",
+        "Keith Haring studied in Pittsburgh at the Ivy School of Professional Art, not CMU: rejected (common confusion)."
+      ],
+      "gem": "Raymond Kaskey",
+      "answers": [
+        {
+          "canonical": "Andy Warhol",
+          "aliases": [
+            "Warhol"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 1,
+            "archive": 0,
+            "reference": 2,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "The CMU art alum; the Warhol museum is a first-month field trip.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/brag",
+              "type": "official",
+              "date": "undated",
+              "note": "alumnus and pop artist"
+            },
+            {
+              "url": "https://www.pittsburghmagazine.com/?p=280754",
+              "type": "news",
+              "date": "2024-08",
+              "note": "studied in CMU's art program, graduated 1949"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "pop art, 1949"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Carnegie_Mellon_University",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "named alumnus artist"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Philip Pearlstein",
+          "aliases": [
+            "Pearlstein"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 3,
+            "firstMonth": false
+          },
+          "suggestedTier": "tryhard",
+          "tierRationale": "The clever \"Warhol's classmate/roommate\" answer.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Philip_Pearlstein",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "BFA Carnegie Tech 1949; moved to NYC with Warhol"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "figure painter, 1949"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Carnegie_Mellon_University",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "named alumnus artist"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Jonathan Borofsky",
+          "aliases": [
+            "Borofsky"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 2,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Made Walking to the Sky on the CMU campus; students know the sculpture, fewer know the name.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "conceptual artist and sculptor, 1964"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Carnegie_Mellon_University",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "named alumnus artist"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "John Currin",
+          "aliases": [
+            "Currin"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 2,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Major figurative painter; known to art students.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "figurative painter, 1984"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Carnegie_Mellon_University",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "named alumnus artist"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Deborah Kass",
+          "aliases": [
+            "Kass"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Pop-inflected painter (\"OY/YO\"); 2025 honorary degree.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/honorary-degrees/past-recipients/index.html",
+              "type": "official",
+              "date": "2025",
+              "note": "2025 honorary DFA"
+            },
+            {
+              "url": "https://cmu.edu/leadership/president/campus-comms/2025/2025-4-02.html",
+              "type": "official",
+              "date": "2025-04",
+              "note": "CFA 1974, Brooklyn-based artist"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "painter"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Mel Bochner",
+          "aliases": [
+            "Bochner"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Conceptual artist; art-history students only.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "conceptual artist, 1962"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Burton Morris",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 2,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Pittsburgh pop artist (Friends coffee-cup art).",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "pop artist, 1986"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Carnegie_Mellon_University",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "named alumnus artist"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Joyce Kozloff",
+          "aliases": [
+            "Kozloff"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Pattern and Decoration movement; 2015 honorary degree.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/honorary-degrees/past-recipients/index.html",
+              "type": "official",
+              "date": "2025",
+              "note": "2015 honorary DFA"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Pattern and Decoration, 1942 listing"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Fred Eversley",
+          "aliases": [
+            "Eversley"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Engineering student turned Light and Space sculptor; 2023 honorary degree.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Fred_Eversley",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "attended Carnegie Tech, electrical engineering; sculptor"
+            },
+            {
+              "url": "https://www.cmu.edu/honorary-degrees/past-recipients/index.html",
+              "type": "official",
+              "date": "2025",
+              "note": "2023 honorary DFA"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Rob Rogers",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Post-Gazette editorial cartoonist; Pittsburgh students may know.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "editorial cartoonist, 1984"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Shalom Neuman",
+          "aliases": [
+            "Neuman"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 2,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Painter-sculptor; reference only.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "painter and sculptor, 1970"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Carnegie_Mellon_University",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "named alumnus artist"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "David Edward Byrd",
+          "aliases": [
+            "David Byrd"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Woodstock-era rock poster artist.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Carnegie_Mellon_University",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "poster artist / graphic designer"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Terry Heckler",
+          "aliases": [
+            "Heckler"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Designer of the Starbucks and Panera identities; only the CMU brag page seen.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/brag",
+              "type": "official",
+              "date": "undated",
+              "note": "alumnus; logos and names for Starbucks, Panera, JanSport, New Balance"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Virgil Cantini",
+          "aliases": [
+            "Cantini"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Pittsburgh sculptor and Pitt professor.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "artist, 1946"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Ken Ferguson",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Ceramist.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "ceramist, 1952"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Katharine Kuharic",
+          "aliases": [
+            "Kuharic"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Figurative painter.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "figurative painter, 1984"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Matt Keegan",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Visual artist.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "visual artist, 1998"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Mia Brownell",
+          "aliases": [
+            "Brownell"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Painter.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "painter, 1993"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Katie Grinnan",
+          "aliases": [
+            "Grinnan"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Multidisciplinary artist.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "multidisciplinary artist, 1992"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Raymond Kaskey",
+          "aliases": [
+            "Ray Kaskey",
+            "Kaskey"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 2,
+            "firstMonth": false
+          },
+          "suggestedTier": "scotty",
+          "tierRationale": "Sculpted Portlandia, the WWII Memorial bronzes and the Art Rooney statue outside the Steelers stadium; CMU architecture 1967; nobody guesses him.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Raymond_Kaskey",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "BArch CMU 1967; Portlandia, WWII Memorial bronzes, Art Rooney statue"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "sculptor, 1967"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "Keith Haring",
+          "reason": "Studied at the Ivy School of Professional Art in Pittsburgh, not CMU (from general knowledge; not re-verified in this pass, so treat as unverified reason)."
+        },
+        {
+          "candidate": "Greg Mottola",
+          "reason": "BFA in art but known as a film director."
+        },
+        {
+          "candidate": "Gela Nash-Taylor",
+          "reason": "Fashion entrepreneur (Juicy Couture), not a visual artist."
+        },
+        {
+          "candidate": "Raymond Saunders",
+          "reason": "Recalled as a Carnegie Tech painter but no source seen in this pass."
+        }
+      ]
+    }
+  ]
+}

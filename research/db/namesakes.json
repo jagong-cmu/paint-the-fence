@@ -1,0 +1,2537 @@
+{
+  "category": "namesakes",
+  "researchedAt": "2026-12-03",
+  "prompts": [
+    {
+      "id": "names-cmu-namesakes",
+      "q": "Name a person something at CMU is named after",
+      "status": "proposed",
+      "existingPrompt": null,
+      "inclusionRule": "A real person for whom a CMU (Pittsburgh) building, hall, house, college, school, department, center, library, auditorium, bridge or garden is named, per an official CMU page or a cited reference; spouses and family named together share one answer; companies, foundations without a person, streets and places do not count.",
+      "edgeCases": [
+        "Named for a foundation that carries a person's name (Gates, Hillman, Wean, Kresge): counts when a source ties the naming to that person or family; Kresge left out as unverified.",
+        "Couples and families (Hunt, Posner, Scott, Kraus, McConomy, Lane, Mudge): one answer per family, partner names as aliases.",
+        "Dietrich: the college honours Marianna Brown Dietrich, mother of the donor William Dietrich II; \"Dietrich\" is an alias of her, William Dietrich is not accepted.",
+        "Griffin: SCS renaming announced Sept 2026 and in progress; accepted because it is official and widely reported.",
+        "Two Mellons: Andrew Mellon (Mellon Institute, so CMU itself) and Richard King Mellon (new Hall of Sciences); Richard B. and Thomas Mellon left out because \"Richard B. Mellon\" is one letter from \"Richard K. Mellon\".",
+        "Company names (Ansys, TCS, Highmark, Giant Eagle), places (Morewood, Fifth & Clyde, Mill 19) and Skibo (a castle) are rejected.",
+        "Scott: two Scotts (Scott Hall, Scott Institute); the bare surname goes to Sherman Scott (the building); Wilton E. Scott left out to cap the list."
+      ],
+      "gem": "Roger Sorrells",
+      "answers": [
+        {
+          "canonical": "Andrew Carnegie",
+          "aliases": [
+            "Carnegie",
+            "Andy Carnegie"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Founder; his name is half the university and on Carnegie Tech, the first thing anyone says.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/125/cmu-history/partnerships-philanthropy.html",
+              "type": "official",
+              "date": "undated",
+              "note": "founded Carnegie Technical Schools 1900 with $1M"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Carnegie_Mellon_University",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Carnegie Technical Schools / Carnegie Institute of Technology named for him"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Andrew Mellon",
+          "aliases": [
+            "Mellon",
+            "Andrew W. Mellon",
+            "Andrew William Mellon"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "The other half of the name: co-founded Mellon Institute, whose 1967 merger made Carnegie Mellon.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Carnegie_Mellon_University",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Mellon Institute founded by Andrew Mellon (later Treasury Secretary) and Richard B. Mellon"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "David Tepper",
+          "aliases": [
+            "Tepper",
+            "David A. Tepper",
+            "Dave Tepper"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Tepper School and Tepper Quad; alumnus billionaire, Panthers owner; every student knows the name.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/125/cmu-history/partnerships-philanthropy.html",
+              "type": "official",
+              "date": "undated",
+              "note": "GSIA renamed Tepper School 2004 after $55M gift; Tepper Quad 2018"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Carnegie_Mellon_University",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "school named after alumnus Tepper"
+            },
+            {
+              "url": "https://the-tartan.org/2024/01/28/david-tepper-the-myth/",
+              "type": "studentPress",
+              "date": "2024-01",
+              "note": "Tartan feature \"David Tepper, the myth\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Bill Gates",
+          "aliases": [
+            "Gates",
+            "William Gates",
+            "Melinda Gates",
+            "Bill and Melinda Gates"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 1,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Gates Center (GHC); Bill & Melinda Gates Foundation lead gift; Gates himself dedicated it in 2009.",
+          "evidence": [
+            {
+              "url": "https://www.cs.cmu.edu/news/2004/carnegie-mellon-receives-20-million-bill-melinda-gates-foundation-build-new-home-study-computer",
+              "type": "official",
+              "date": "2004-09",
+              "note": "search result: $20M from Bill & Melinda Gates Foundation for new CS building"
+            },
+            {
+              "url": "https://www.cs.cmu.edu/news/2009/bill-gates-speak-sept-22-dedication-carnegie-mellons-gates-and-hillman-centers",
+              "type": "official",
+              "date": "2009-09",
+              "note": "search result: Gates keynotes dedication of Gates and Hillman Centers"
+            },
+            {
+              "url": "https://www.cmu.edu/homepage/computing/2009/summer/dedication-ceremony.shtml",
+              "type": "official",
+              "date": "2009",
+              "note": "search result: dedication ceremony"
+            },
+            {
+              "url": "https://www.computerworld.com/article/1555768/gates-to-dedicate-carnegie-mellon-computer-science-center.html",
+              "type": "news",
+              "date": "2009",
+              "note": "search result: Gates to dedicate CMU CS center"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Randy Pausch",
+          "aliases": [
+            "Pausch"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 2,
+            "firstMonth": true
+          },
+          "suggestedTier": "tryhard",
+          "tierRationale": "Pausch Bridge; the Last Lecture professor is the answer people reach for when trying to be clever.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Randy_Pausch",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Randy Pausch Memorial Footbridge dedicated 2009-10-30"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Carnegie_Mellon_University",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Randy Pausch Memorial Footbridge"
+            },
+            {
+              "url": "https://csd.cmu.edu/about",
+              "type": "official",
+              "date": "undated",
+              "note": "search result title: Gates/Pausch Bridge"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Margaret Morrison Carnegie",
+          "aliases": [
+            "Margaret Morrison",
+            "Margaret Carnegie",
+            "Maggie Murph",
+            "Maggie Mo"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": true
+          },
+          "suggestedTier": "tryhard",
+          "tierRationale": "Carnegie's mother; MM building, Maggie Murph Cafe and the street; the knowing answer for people who know the trivia.",
+          "evidence": [
+            {
+              "url": "https://design.cmu.edu/news/woman-her-legacy-brief-history-margaret-morrison",
+              "type": "official",
+              "date": "undated",
+              "note": "Andrew Carnegie's mother; Margaret Morrison Carnegie School/College/Hall, Maggie Murph Cafe"
+            },
+            {
+              "url": "https://www.cmu.edu/enrollment/admission/map/maggie.html",
+              "type": "official",
+              "date": "undated",
+              "note": "search snippet: named for Carnegie's mother in 1907"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Carnegie_Mellon_University",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Margaret Morrison Carnegie School for Women"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Jared Cohon",
+          "aliases": [
+            "Cohon",
+            "Jared L. Cohon"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": true
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Cohon University Center, renamed 2014 for the 8th president; the CUC is where everyone eats.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2014/may/cohon-center.html",
+              "type": "official",
+              "date": "2014-05",
+              "note": "University Center named in Cohon's honor"
+            },
+            {
+              "url": "https://www.cmu.edu/homepage/health/2014/spring/university-center-named.shtml",
+              "type": "official",
+              "date": "2014",
+              "note": "University Center named"
+            },
+            {
+              "url": "https://www.cmu.edu/piper/briefs/2014/may/cohon-center.html",
+              "type": "official",
+              "date": "2014-05",
+              "note": "brief"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Carnegie_Mellon_University",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "renamed 2014 for the eighth president"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Arthur Hamerschlag",
+          "aliases": [
+            "Hamerschlag",
+            "Arthur A. Hamerschlag"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Hamerschlag Hall and Hamerschlag House; first director/president.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2012/april/cic-mehrabian.html",
+              "type": "official",
+              "date": "2012-04",
+              "note": "Presidents in Perpetuity: Hamerschlag Hall, president 1903-22"
+            },
+            {
+              "url": "https://www.cmu.edu/125/stories/cmu-presidents.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Hamerschlag Hall built during his presidency"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Henry Hillman",
+          "aliases": [
+            "Hillman",
+            "Henry L. Hillman",
+            "Henry Lea Hillman"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 2,
+            "firstMonth": true
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "The Hillman half of GHC; Pittsburgh billionaire whose foundation gave $10M.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Henry_Hillman",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Hillman Center for Future-Generation Technologies among family gifts"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Carnegie_Mellon_University",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "$10M grant from the Henry L. Hillman Foundation for the complex"
+            },
+            {
+              "url": "https://www.cmu.edu/homepage/beyond/2008/winter/hillman-foundation-gift.shtml",
+              "type": "official",
+              "date": "2008",
+              "note": "search result: Hillman Foundation gift"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "H. John Heinz III",
+          "aliases": [
+            "John Heinz",
+            "Heinz",
+            "H. John Heinz",
+            "Senator Heinz",
+            "John Heinz III"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": true
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Heinz College, renamed 1992 for the US senator who taught at CMU and died in a 1991 air crash.",
+          "evidence": [
+            {
+              "url": "https://www.heinz.cmu.edu/about/history",
+              "type": "official",
+              "date": "undated",
+              "note": "named for Senator H. John Heinz III; renamed in his honor 1992"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Carnegie_Mellon_University",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "H. John Heinz III College"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Marianna Brown Dietrich",
+          "aliases": [
+            "Dietrich",
+            "Marianna Dietrich"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": true
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Dietrich College named for trustee William Dietrich II's mother; students say 'Dietrich' daily.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2011/september/handssnamed.html",
+              "type": "official",
+              "date": "2011-09",
+              "note": "search snippet: H&SS named after Dietrich's inspirational mother"
+            },
+            {
+              "url": "https://www.cmu.edu/125/cmu-history/partnerships-philanthropy.html",
+              "type": "official",
+              "date": "undated",
+              "note": "H&SS renamed in honor of William Dietrich II's mother"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Carnegie_Mellon_University",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Marianna Brown Dietrich College, named after William Dietrich's mother"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Herbert Simon",
+          "aliases": [
+            "Herb Simon",
+            "Herbert A. Simon",
+            "Simon"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 2,
+            "firstMonth": true
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Newell-Simon Hall (1999 trustee naming); Nobel and Turing laureate; NSH is on every SCS schedule.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Newell_Simon_Hall",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "search snippet: honors Herbert A. Simon and Allen Newell"
+            },
+            {
+              "url": "https://www.cs.cmu.edu/afs/cs/user/copetas/www/public/alumni/weeklynews.html",
+              "type": "official",
+              "date": "1999",
+              "note": "search snippet: trustees renamed Bureau of Mines Buildings C and D Newell-Simon Hall"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Allen_Newell",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "search result"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Allen Newell",
+          "aliases": [
+            "Newell"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 2,
+            "firstMonth": true
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "The other half of Newell-Simon Hall; AI pioneer who helped found SCS.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Newell_Simon_Hall",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "search snippet: honors Herbert A. Simon and Allen Newell"
+            },
+            {
+              "url": "https://www.cs.cmu.edu/afs/cs/user/copetas/www/public/alumni/weeklynews.html",
+              "type": "official",
+              "date": "1999",
+              "note": "search snippet: renamed Newell-Simon Hall"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Allen_Newell",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "search result"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Roy A. Hunt",
+          "aliases": [
+            "Roy Hunt",
+            "Hunt",
+            "Roy Arthur Hunt",
+            "Rachel Hunt",
+            "Rachel McMasters Miller Hunt"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Hunt Library; Alcoa heir Roy Hunt and his wife (whose botanical books fill floor 5) paid for it in 1958.",
+          "evidence": [
+            {
+              "url": "https://www.library.cmu.edu/history",
+              "type": "official",
+              "date": "undated",
+              "note": "1958: Mr. and Mrs. Roy A. Hunt donate funds to build Hunt Library; Mrs. Hunt's botanical books"
+            },
+            {
+              "url": "https://www.cmu.edu/cdfd/greenaway/index.html",
+              "type": "official",
+              "date": "undated",
+              "note": "search snippet: namesakes Mr. and Mrs. Roy Arthur Hunt"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Kenneth Griffin",
+          "aliases": [
+            "Ken Griffin",
+            "Griffin",
+            "Kenneth C. Griffin"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 2,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Sept 2026 $3B pledge renames SCS the Kenneth C. Griffin School of Computer Science; huge recent news.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Kenneth_C._Griffin",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Sept 2026 $3B pledge; SCS will be renamed for him"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Carnegie_Mellon_University",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "School of Computer Science to be renamed Kenneth C. Griffin School of Computer Science"
+            },
+            {
+              "url": "https://the-tartan.org/2026/10/05/kenneth-and-carnegie/",
+              "type": "studentPress",
+              "date": "2026-10",
+              "note": "\"School of Computer Science now being renamed to the Kenneth C. Griffin School of Computer Science\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Raymond J. Wean",
+          "aliases": [
+            "Wean",
+            "Raymond Wean",
+            "Jack Wean",
+            "Raymond John Wean"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Wean Hall, named for the Wean family (Youngstown steel-equipment maker) and its foundation.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cmnews/extra/060922_wean.html",
+              "type": "official",
+              "date": "2006-09",
+              "note": "obituary of trustee Raymond John \"Jack\" Wean Jr.: Wean Hall named to honor the Wean family and the foundation"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Judith Resnik",
+          "aliases": [
+            "Judy Resnik",
+            "Resnik"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 2,
+            "firstMonth": true
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Resnik House; ECE alum and Challenger astronaut; first-years living there learn the story.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Judith_Resnik",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "a dormitory at her alma mater CMU (Resnik House) is named for her; BS EE 1970"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "NASA astronaut, B.S. 1970"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Robert Doherty",
+          "aliases": [
+            "Doherty",
+            "Robert E. Doherty"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Doherty Hall; third president 1936-50.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2012/april/cic-mehrabian.html",
+              "type": "official",
+              "date": "2012-04",
+              "note": "Doherty Hall: Robert E. Doherty, president 1936-50"
+            },
+            {
+              "url": "https://www.cmu.edu/125/stories/cmu-presidents.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Engineering Hall (now Doherty Hall)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Thomas Baker",
+          "aliases": [
+            "Baker",
+            "Thomas S. Baker"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Baker Hall; second president 1922-35. Students know the building, rarely the man.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2012/april/cic-mehrabian.html",
+              "type": "official",
+              "date": "2012-04",
+              "note": "Baker Hall: Thomas S. Baker, president 1922-35"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Richard Cyert",
+          "aliases": [
+            "Cyert",
+            "Richard M. Cyert",
+            "Dick Cyert"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Cyert Hall and the Cyert Center for Early Education; president 1972-90.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2012/april/cic-mehrabian.html",
+              "type": "official",
+              "date": "2012-04",
+              "note": "Cyert Hall: Richard Cyert, president 1972-90"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Carnegie_Mellon_University",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Cyert Hall, Cyert Center for Early Education"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Robert Mehrabian",
+          "aliases": [
+            "Mehrabian"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Mehrabian Collaborative Innovation Center (CIC), named 2012; seventh president.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2012/april/cic-mehrabian.html",
+              "type": "official",
+              "date": "2012-04",
+              "note": "CIC to be named Robert Mehrabian Collaborative Innovation Center"
+            },
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2012/april/april18_mehrabiancenter.html",
+              "type": "official",
+              "date": "2012-04",
+              "note": "search result: Mehrabian center"
+            },
+            {
+              "url": "https://www.cmu.edu/homepage/society/2012/spring/mehrabians_legacy_honored.shtml",
+              "type": "official",
+              "date": "2012",
+              "note": "search result: Mehrabian's legacy honored"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Carnegie_Mellon_University",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Robert Mehrabian Collaborative Innovation Center"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "John Warner",
+          "aliases": [
+            "John C. Warner",
+            "John Christian Warner",
+            "Warner"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Warner Hall (admissions); president 1950-65.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2012/april/cic-mehrabian.html",
+              "type": "official",
+              "date": "2012-04",
+              "note": "Warner Hall: John Christian Warner, president 1950-65"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Guyford Stever",
+          "aliases": [
+            "Stever",
+            "H. Guyford Stever"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Stever House (first-year dorm); president 1965-72, later NSF director and science adviser.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2012/april/cic-mehrabian.html",
+              "type": "official",
+              "date": "2012-04",
+              "note": "Stever House: H. Guyford Stever, president 1965-72"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Alan Magee Scaife",
+          "aliases": [
+            "Scaife",
+            "Alan Scaife"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Scaife Hall's formal name is Alan Magee Scaife Hall of Engineering; few know the person.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cdfd/buildings/scaife/index.html",
+              "type": "official",
+              "date": "undated",
+              "note": "formal name \"Alan Magee Scaife Hall of Engineering\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Richard King Mellon",
+          "aliases": [
+            "R.K. Mellon",
+            "Richard K. Mellon"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Richard King Mellon Hall of Sciences, under construction; his foundation also seeded the school that became Heinz.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Carnegie_Mellon_University",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Richard King Mellon Hall of Sciences (under construction)"
+            },
+            {
+              "url": "https://www.heinz.cmu.edu/about/history",
+              "type": "official",
+              "date": "undated",
+              "note": "Richard King Mellon Foundation $10M founded the school that became SUPA/Heinz"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Henry Posner",
+          "aliases": [
+            "Posner",
+            "Henry Posner Jr.",
+            "Henry Posner Sr.",
+            "Helen Posner"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Posner Hall and Posner Center; Posner family gifts (Henry Jr. and Helen, in memory of Henry Sr. and Ida).",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cmnews/extra/040514_posnerctr.html",
+              "type": "official",
+              "date": "2004-05",
+              "note": "search snippet: Posner Center gift of Henry and Helen Posner Jr. in memory of Henry and Ida Posner Sr."
+            },
+            {
+              "url": "https://www.cmu.edu/cmnews/051001/051001_posnerarts.html",
+              "type": "official",
+              "date": "2001-05",
+              "note": "search snippet: building between Posner Hall and CFA"
+            },
+            {
+              "url": "https://library.cmu.edu/about/news/2022-04/keith-webster-deanship",
+              "type": "official",
+              "date": "2022-04",
+              "note": "search result: Helen and Henry Posner, Jr. Dean's Chair"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Edmund W. Mudge",
+          "aliases": [
+            "Mudge",
+            "Edmund Mudge",
+            "Pauline Mudge"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Mudge House, the industrialist's Fifth Avenue mansion donated in 1958.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/housing/our-communities/residences/mudge.html",
+              "type": "official",
+              "date": "undated",
+              "note": "donated by the Mudge family, the original mansion (A-tower)"
+            },
+            {
+              "url": "https://www.cmu.edu/housing/about-us/news/2016/mudge-house.html",
+              "type": "official",
+              "date": "2016",
+              "note": "search snippet: 1958 Edmund W. Mudge and wife Pauline donated the mansion"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Sherman Scott",
+          "aliases": [
+            "Scott",
+            "Sherman and Joyce Bowie Scott",
+            "Joyce Bowie Scott",
+            "Joyce Scott"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Scott Hall (2016) is formally Sherman and Joyce Bowie Scott Hall.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Carnegie_Mellon_University",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Sherman and Joyce Bowie Scott Hall"
+            },
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2016/may/great-scott.html",
+              "type": "official",
+              "date": "2016-05",
+              "note": "search result: Scott Hall opening"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Thomas McConomy",
+          "aliases": [
+            "McConomy",
+            "Eileen McConomy",
+            "Thomas and Eileen McConomy",
+            "Eileen Cerutti McConomy"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "McConomy Auditorium in the CUC (movies, Last Lecture), donated by alumni Thomas and Eileen McConomy.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cmtoday/issues/august-2005-issue/news-flash/mcconomys-receive-2005-acs-recognition-award/index.html",
+              "type": "official",
+              "date": "2005-08",
+              "note": "search snippet: alumni Thomas A. and Eileen Cerutti McConomy donated McConomy Auditorium (page now redirects)"
+            },
+            {
+              "url": "https://www.cmu.edu/engage/alumni-awards-recipients/bio-mcconomy.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Eileen Cerutti McConomy MM 1956"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Richard Rashid",
+          "aliases": [
+            "Rick Rashid",
+            "Rashid"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Rashid Auditorium (GHC 4401); ex-CMU professor (Mach kernel) who founded Microsoft Research.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Richard_Rashid",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "donations include the Rashid Auditorium at CMU; CMU professor, Mach"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Richard P. Simmons",
+          "aliases": [
+            "Richard Simmons",
+            "Dick Simmons"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Simmons Auditorium in Tepper Quad; Allegheny Technologies CEO. Yes, not that Richard Simmons.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2014/june/june19_simmonsgift.html",
+              "type": "official",
+              "date": "2014-06",
+              "note": "$7.5M from Richard P. Simmons funds Simmons Auditorium"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Jill Gansman Kraus",
+          "aliases": [
+            "Jill Kraus",
+            "Kraus",
+            "Peter Kraus"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Kraus Campo, named for trustee Jill Gansman Kraus and husband Peter Kraus.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Kraus_Campo",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "named after trustee Jill Gansman Kraus and her husband Peter Kraus"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Jim Swartz",
+          "aliases": [
+            "James Swartz",
+            "James R. Swartz",
+            "Swartz"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Swartz Center for Entrepreneurship; Accel co-founder, MSIA 1966.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/swartz-center-for-entrepreneurship/about/index.html",
+              "type": "official",
+              "date": "undated",
+              "note": "named after James R. Swartz, MSIA '66, Accel co-founder; $31M gift 2015"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Ray Lane",
+          "aliases": [
+            "Raymond Lane",
+            "Stephanie Lane",
+            "Ray and Stephanie Lane"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Ray and Stephanie Lane Computational Biology Department; trustee and ex-Oracle president.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Carnegie_Mellon_University",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Ray and Stephanie Lane Computational Biology Department, $25M"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Roger Sorrells",
+          "aliases": [
+            "Sorrells"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 5,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "scotty",
+          "tierRationale": "Sorrells Library in Wean is named for a Texas A&M help-desk physicist who never studied or worked at CMU: the partner of the libraries dean. Students say \"Sorrells\" all the time; nobody knows who he was.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2012/april/library-sorrells.html",
+              "type": "official",
+              "date": "2012-04",
+              "note": "Engineering & Science Library renamed for Roger Sorrells, physicist, Texas A&M help desk, partner of Dean Gloriana St. Clair"
+            },
+            {
+              "url": "https://www.library.cmu.edu/history",
+              "type": "official",
+              "date": "undated",
+              "note": "2012: renamed Roger Sorrells Engineering and Science Library"
+            },
+            {
+              "url": "https://the-tartan.org/2024/03/31/edboard-wheres-the-love-for-libraries/",
+              "type": "studentPress",
+              "date": "2024-03",
+              "note": "Tartan site search hit for Sorrells (place)"
+            },
+            {
+              "url": "https://the-tartan.org/2026/02/23/scotty-schedule/",
+              "type": "studentPress",
+              "date": "2026-02",
+              "note": "Tartan site search hit for Sorrells (place)"
+            },
+            {
+              "url": "https://the-tartan.org/2025/03/16/edboard-missed-connections-and-huzz-hunting-on-campus/",
+              "type": "studentPress",
+              "date": "2025-03",
+              "note": "Tartan site search hit for Sorrells (place)"
+            },
+            {
+              "url": "https://the-tartan.org/2024/04/01/competition-to-pee-the-most-on-wean-4-bathroom-floor-has-declared-champion/",
+              "type": "studentPress",
+              "date": "2024-04",
+              "note": "Tartan site search hit for Sorrells (place)"
+            },
+            {
+              "url": "https://the-tartan.org/2025/12/08/2026-grammy-awards-predicting-winners-from-20-second-listens/",
+              "type": "studentPress",
+              "date": "2025-12",
+              "note": "Tartan site search hit for Sorrells (place)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "Purnell (Purnell Center for the Arts)",
+          "reason": "No source found naming who Purnell was; unverified."
+        },
+        {
+          "candidate": "Henry Kirke Porter (Porter Hall)",
+          "reason": "Plausible namesake (Pittsburgh industrialist), but no source ties Porter Hall to him; Porter Hall was first Industries Hall. Unverified."
+        },
+        {
+          "candidate": "William H. Donner (Donner House)",
+          "reason": "Architect Magazine and Donner's Wikipedia bio do not connect him to the dorm; unverified."
+        },
+        {
+          "candidate": "Boss, McGill, Scobell, Henderson, Welch (Hill dorms)",
+          "reason": "Housing pages and 1926 Thistle confirm the halls, but no source says who they honour; unverified."
+        },
+        {
+          "candidate": "Rangos (Rangos Ballroom)",
+          "reason": "No source found for the namesake; unverified."
+        },
+        {
+          "candidate": "Kresge (Kresge Theatre)",
+          "reason": "Not verified this pass; likely the Kresge Foundation."
+        },
+        {
+          "candidate": "Wilton E. Scott (Scott Institute for Energy Innovation)",
+          "reason": "Verified on Wikipedia CMU page but left out to keep the list at 35; add as tenured if typed."
+        },
+        {
+          "candidate": "Richard B. Mellon / Thomas Mellon",
+          "reason": "Co-founder / honoree of Mellon Institute, but one letter off Richard K. Mellon; left out to avoid a judge collision."
+        },
+        {
+          "candidate": "Andrew Carnegie's Skibo",
+          "reason": "Skibo Gym is named for Carnegie's Scottish castle, not a person."
+        },
+        {
+          "candidate": "Giant Eagle, Ansys, TCS, Highmark",
+          "reason": "Companies, not people."
+        },
+        {
+          "candidate": "Morewood Gardens",
+          "reason": "Named for the street, not a person."
+        }
+      ]
+    },
+    {
+      "id": "names-public-service-alumni",
+      "q": "Name a CMU alum who went into politics, government, the military or NASA",
+      "status": "proposed",
+      "existingPrompt": null,
+      "inclusionRule": "A person who studied at CMU or Carnegie Tech (degree or at least one enrolled year) and later held elected office, a senior appointed government post, general/flag rank, or flew as a NASA astronaut or served as a NASA official.",
+      "edgeCases": [
+        "Attended without graduating (Peduto, Avrakotos): counts; both were enrolled students.",
+        "Faculty or honorary-degree holders who are not alumni (H. John Heinz III, Subra Suresh, Farnam Jahanian): rejected.",
+        "Non-US politicians (Ramesh, Lokesh, Tinagli, Saifullah Khan): count.",
+        "Career civil servants below senior posts: excluded unless CMU or Wikipedia names their office."
+      ],
+      "gem": "Gust Avrakotos",
+      "answers": [
+        {
+          "canonical": "Judith Resnik",
+          "aliases": [
+            "Judy Resnik",
+            "Resnik"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 2,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Challenger astronaut (ECE 1970); Resnik House puts her name in front of every first-year.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Judith_Resnik",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "BS EE CMU 1970; NASA astronaut; Resnik House named for her"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "NASA astronaut, B.S. 1970"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Edgar Mitchell",
+          "aliases": [
+            "Ed Mitchell",
+            "Edgar D. Mitchell",
+            "Edgar Dean Mitchell"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 1,
+            "archive": 0,
+            "reference": 2,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Apollo 14, sixth person on the Moon; Carnegie Tech BS 1952; the \"CMU alum walked on the Moon\" fact.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Edgar_Mitchell",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "BS industrial management, Carnegie Institute of Technology 1952; Apollo 14"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "astronaut, 6th man to walk on the Moon"
+            },
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2016/february/february-11/personal-mention.html",
+              "type": "official",
+              "date": "2016-02",
+              "note": "search result: CMU obituary note (industrial administration)"
+            },
+            {
+              "url": "https://www.space.com/31853-edgar-mitchell-apollo-14-astronaut-obituary.html",
+              "type": "news",
+              "date": "2016-02",
+              "note": "search result: obituary"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Bill Peduto",
+          "aliases": [
+            "William Peduto",
+            "Peduto",
+            "Mayor Peduto"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 2,
+            "firstMonth": true
+          },
+          "suggestedTier": "tryhard",
+          "tierRationale": "Pittsburgh mayor 2014-22; did a year at CMU before transferring to Penn State, now teaches at Heinz: the clever local pick.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Bill_Peduto",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "after a year at Carnegie Mellon he transferred to Penn State"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Mayor of Pittsburgh, attended"
+            },
+            {
+              "url": "https://www.heinz.cmu.edu/media/2022/April/william-peduto-former-pittsburgh-mayor-to-join-heinz-college-faculty",
+              "type": "official",
+              "date": "2022-04",
+              "note": "joins Heinz faculty"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Rich Fitzgerald",
+          "aliases": [
+            "Richard Fitzgerald",
+            "Fitzgerald"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 2,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Allegheny County Executive 2012-24; CMU mechanical engineering grad; local news staple.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Rich_Fitzgerald",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "degree in mechanical engineering from CMU; County Executive 2012-2024"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "BSME 1981"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Charles Erwin Wilson",
+          "aliases": [
+            "Charles E. Wilson",
+            "Charles Wilson",
+            "Engine Charlie Wilson",
+            "Engine Charlie"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 2,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Eisenhower's Secretary of Defense and GM chief ('what's good for GM'); Carnegie Tech EE 1909.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Charles_Erwin_Wilson",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "EE degree Carnegie Institute of Technology 1909; Secretary of Defense 1953-57"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Secretary of Defense, 1909"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Susie Lee",
+          "aliases": [
+            "Susie Lee (Nevada)",
+            "Rep. Susie Lee"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 2,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "US Representative for Nevada since 2019; CMU BA and Heinz MS 1990; CMU news covers her.",
+          "evidence": [
+            {
+              "url": "https://www.heinz.cmu.edu/media/2018/November/susie-lee-elected-to-congress",
+              "type": "official",
+              "date": "2018-11",
+              "note": "MSPPM '90 elected to Congress"
+            },
+            {
+              "url": "https://www.heinz.cmu.edu/about/heinz-college-policy-impact",
+              "type": "official",
+              "date": "undated",
+              "note": "listed: U.S. Representative, Nevada 3rd"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Susie_Lee",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "BA and MS 1990 CMU"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "B.S. 1989; M.S. 1990"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Carmen Yulín Cruz",
+          "aliases": [
+            "Carmen Yulin Cruz",
+            "Carmen Cruz",
+            "Yulín Cruz"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 2,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "San Juan mayor through Hurricane Maria; Heinz MSPPM 1986.",
+          "evidence": [
+            {
+              "url": "https://www.heinz.cmu.edu/about/heinz-college-policy-impact",
+              "type": "official",
+              "date": "undated",
+              "note": "Mayor of San Juan 2013-2020"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Carmen_Yul%C3%ADn_Cruz",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "MS Public Management and Policy, Heinz College, 1986"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "mayor of San Juan"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Jody Daniels",
+          "aliases": [
+            "Jody J. Daniels",
+            "Lt. Gen. Jody Daniels"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 2,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "First woman to be Chief of the Army Reserve; CMU math/CS 1983, 2022 honorary degree.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Jody_J._Daniels",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "BS applied math (CS) CMU 1983; 34th Chief of Army Reserve; 2022 honorary DST"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "first woman Chief of the Army Reserve"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Sydney Kamlager-Dove",
+          "aliases": [
+            "Sydney Kamlager",
+            "Kamlager-Dove",
+            "Kamlager Dove"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 2,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "US Representative for California 37th; Heinz arts management MA.",
+          "evidence": [
+            {
+              "url": "https://www.heinz.cmu.edu/about/heinz-college-policy-impact",
+              "type": "official",
+              "date": "undated",
+              "note": "U.S. Representative, California 37th"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Sydney_Kamlager-Dove",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "MA arts management, Heinz College"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "M.A. 1994"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Malia Cohen",
+          "aliases": [
+            "Cohen"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 2,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "California State Controller; ex-SF supervisor; CMU master's.",
+          "evidence": [
+            {
+              "url": "https://www.heinz.cmu.edu/about/heinz-college-policy-impact",
+              "type": "official",
+              "date": "undated",
+              "note": "California State Controller"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Malia_Cohen",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "graduate degree from CMU; Controller since 2023"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "34th California state controller"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Jairam Ramesh",
+          "aliases": [
+            "Ramesh"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 2,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Indian Congress politician and former minister; Heinz MS 1975-77.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Jairam_Ramesh",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "MS public policy, Heinz College 1975-77"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "former minister of rural development, India"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Nara Lokesh",
+          "aliases": [
+            "Lokesh"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 2,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Andhra Pradesh cabinet minister (IT, education); CMU BS 2004; known to Indian students.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Nara_Lokesh",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "BS (MIS) CMU 2004; AP minister since 2024"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "former MLC, Andhra Pradesh"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Charles Evans",
+          "aliases": [
+            "Charles L. Evans",
+            "Charlie Evans"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 2,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Chicago Fed president 2007-23; CMU economics PhD; Tepper honorary 2024.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Charles_L._Evans",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "PhD economics CMU; Chicago Fed president 2007-2023"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "President and CEO, Federal Reserve Bank of Chicago"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Anita K. Jones",
+          "aliases": [
+            "Anita Jones"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 2,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Pentagon Director of Defense Research and Engineering (oversaw DARPA); CMU CS PhD 1973.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Anita_K._Jones",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "CMU PhD CS 1973; DDR&E 1993-97"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Director of Defense Research and Engineering"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Irene Tinagli",
+          "aliases": [
+            "Tinagli"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 2,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Italian MEP, former chair of the European Parliament ECON committee; CMU public policy.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Irene_Tinagli",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Master's in public policy CMU 2002"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Member of the European Parliament"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Keith McCutcheon",
+          "aliases": [
+            "Keith B. McCutcheon"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 2,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Marine Corps four-star nominee and helicopter-era aviation commander; Carnegie Tech 1937.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Keith_B._McCutcheon",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "BS Carnegie Institute of Technology 1937; III MAF commander, assistant commandant nominee"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "assistant commandant of the Marine Corps"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "La'Tasha Mayes",
+          "aliases": [
+            "LaTasha Mayes",
+            "La'Tasha D. Mayes"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Pennsylvania state representative for Pittsburgh's District 24; Heinz alum.",
+          "evidence": [
+            {
+              "url": "https://www.heinz.cmu.edu/about/heinz-college-policy-impact",
+              "type": "official",
+              "date": "undated",
+              "note": "Pennsylvania State Representative, District 24"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Lindsay Powell",
+          "aliases": [
+            "Rep. Lindsay Powell"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Pennsylvania state representative for District 21 (Pittsburgh); Heinz alum.",
+          "evidence": [
+            {
+              "url": "https://www.heinz.cmu.edu/about/heinz-college-policy-impact",
+              "type": "official",
+              "date": "undated",
+              "note": "Pennsylvania State Representative, District 21"
+            },
+            {
+              "url": "https://www.cmu.edu/engage/news-stories/alumni-hall-of-honor/bio-l-powell",
+              "type": "official",
+              "date": "undated",
+              "note": "search result: alumni bio"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Mike Yin",
+          "aliases": [
+            "Michael Yin"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 2,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Wyoming House minority leader; CMU computer science 2007.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Mike_Yin",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "CS degree CMU; Wyoming House minority leader since 2023"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "BS 2007"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Joseph DeCarolis",
+          "aliases": [
+            "DeCarolis",
+            "Joe DeCarolis"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 2,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Former US Energy Information Administration head; CMU EPP PhD, now EPP department head.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Joseph_DeCarolis",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "PhD EPP CMU; EIA head; EPP head from 2025"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Administrator of the EIA, Ph.D. 2004"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Maynard Holliday",
+          "aliases": [
+            "Holliday"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 2,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Assistant Secretary of Defense for Critical Technologies; CMU mechanical engineering, built Three Mile Island robots with Red Whittaker.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Maynard_Holliday",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "BS mechanical engineering CMU; worked with Red Whittaker"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Assistant Secretary of Defense for Critical Technologies"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Jeffrey Talley",
+          "aliases": [
+            "Jeffrey W. Talley",
+            "Jeff Talley"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 2,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "32nd Chief of the Army Reserve; CMU civil and environmental engineering PhD 2000.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Jeffrey_W._Talley",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "PhD CEE CMU 2000"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "32nd Chief of Army Reserve"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Gina Grosso",
+          "aliases": [
+            "Gina M. Grosso"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 2,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Air Force lieutenant general, later VA Assistant Secretary; CMU ROTC 1986.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Gina_M._Grosso",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "BS applied math and industrial management CMU 1986; Air Force A1; VA assistant secretary 2021-24"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "lieutenant general"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Salim Saifullah Khan",
+          "aliases": [
+            "Salim Saifullah"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 2,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Pakistani senator and federal minister; CMU engineering, tennis captain 1964-68.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Salim_Saifullah_Khan",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "graduated CMU; captain of tennis team 1964-68"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Pakistani senator, BS ME 1968"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "David Radzanowski",
+          "aliases": [
+            "Radzanowski",
+            "David Radzinowski"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "NASA Chief Financial Officer 2014-17; Heinz alum. The other CMU NASA name.",
+          "evidence": [
+            {
+              "url": "https://www.heinz.cmu.edu/about/heinz-college-policy-impact",
+              "type": "official",
+              "date": "undated",
+              "note": "Chief Financial Officer, NASA (2014-2017)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "C. Daniel Hassell",
+          "aliases": [
+            "Dan Hassell",
+            "David Hassell"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Pennsylvania Secretary of Revenue 2017-22; Heinz alum.",
+          "evidence": [
+            {
+              "url": "https://www.heinz.cmu.edu/about/heinz-college-policy-impact",
+              "type": "official",
+              "date": "undated",
+              "note": "Secretary of Revenue for Pennsylvania (2017-2022)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Sean Bowie",
+          "aliases": [
+            "Sen. Sean Bowie"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Arizona state senator 2016-22; Heinz alum.",
+          "evidence": [
+            {
+              "url": "https://www.heinz.cmu.edu/about/heinz-college-policy-impact",
+              "type": "official",
+              "date": "undated",
+              "note": "Arizona State Senator, District 18 (2016-2022)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Gust Avrakotos",
+          "aliases": [
+            "Avrakotos",
+            "Gust Lascaris Avrakotos"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 2,
+            "firstMonth": false
+          },
+          "suggestedTier": "scotty",
+          "tierRationale": "The CIA officer who ran the covert Afghan arms program in Charlie Wilson's War (played by Philip Seymour Hoffman, Oscar-nominated) did two years at Carnegie Tech while working in a steel mill.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Gust_Avrakotos",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "attended Carnegie Institute of Technology two years; CIA 1962-89; portrayed by Philip Seymour Hoffman"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Directorate of Operations, CIA; attended two years"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "H. John Heinz III",
+          "reason": "Taught at CMU and Heinz College is named for him, but he studied at Yale and Harvard; not an alum. Answer fits names-cmu-namesakes instead."
+        },
+        {
+          "candidate": "Subra Suresh, Farnam Jahanian",
+          "reason": "CMU presidents who led NSF; faculty, not alumni."
+        },
+        {
+          "candidate": "Guyford Stever",
+          "reason": "President and NSF director, not an alum."
+        },
+        {
+          "candidate": "Kei Satō, Nilofar Bakhtiar, Peter Corroon, Peter De Muth, Karl Hausauer, Joseph Patch, Dennis Sullivan, Clara Pratte, Joel Rubin, Henry Schultz, Yarone Zober, Edmund Cheng, Viscount Camrose, Vasili Kuznetsov, Oopali Operajita",
+          "reason": "Listed on the Wikipedia CMU people list but not opened individually this pass; candidates to add as tenured after a check (Kuznetsov entry gives no degree)."
+        },
+        {
+          "candidate": "Greg Bednarski, Joseph Hezir, Karl Maschino, Meredith Reynolds",
+          "reason": "On the Heinz policy-impact page but below the senior-post bar or too obscure; kept off to keep the list tight."
+        }
+      ]
+    }
+  ]
+}

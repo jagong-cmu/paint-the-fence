@@ -1,0 +1,5190 @@
+{
+  "category": "student-life",
+  "researchedAt": "2026-12-03",
+  "prompts": [
+    {
+      "id": "life-campus-slang",
+      "q": "Name a piece of CMU slang or insider vocabulary",
+      "status": "proposed",
+      "existingPrompt": null,
+      "inclusionRule": "An informal word, nickname or phrase with a meaning specific to CMU (an unofficial name for a campus space or service, tradition jargon, or campus-life jargon) that is documented in CMU or student sources; official building names, course numbers and pure acronyms are excluded because other prompts cover them.",
+      "edgeCases": [
+        "Informal place names that CMU now uses officially (the Cut, the Mall, Black Chairs) count: they started as student usage and are still the everyday words.",
+        "Tradition jargon (Booth, Buggy, Chute, Midway, Move On) counts as vocabulary even though the tradition prompt also lists some traditions; this prompt asks for the word, not the event.",
+        "Andrew ID counts (students say 'what's your Andrew?'), although the website prompt also lists it.",
+        "Acronyms such as QPA, SCS, CUC are left to the acronym prompt and are not answers here.",
+        "Residence-hall tradition names (Pohlees, Whale Week) count as campus vocabulary; hall names themselves do not.",
+        "Generic college slang (dorm, finals week) is rejected; it must mean something specific at CMU.",
+        "'Blocks' (meal blocks) is accepted here as everyday speech and also appears in the dining-plan prompt."
+      ],
+      "gem": "Pohlees",
+      "answers": [
+        {
+          "canonical": "The Cut",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Defined in the official glossary and the student lingo post; every tour and first week mentions it.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/pre-college/admitted-students/cmu-glossary.pdf",
+              "type": "official",
+              "date": "n.d. (read 2026-12)",
+              "note": "Pre-College \"Guide to Common CMU Terminology\""
+            },
+            {
+              "url": "https://www.cmu.edu/admission/stories/archives/2025/october/learn-cmu-lingo",
+              "type": "studentPress",
+              "date": "2025-10",
+              "note": "Admissions student blog \"Learn CMU lingo\" (sophomore author)"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Carnegie_Mellon_University_traditions",
+              "type": "reference",
+              "date": "read 2026-12",
+              "note": "Wikipedia: CMU traditions"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "The Fence",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Most-cited CMU term across every source type seen.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/pre-college/admitted-students/cmu-glossary.pdf",
+              "type": "official",
+              "date": "n.d. (read 2026-12)",
+              "note": "Pre-College \"Guide to Common CMU Terminology\""
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Carnegie_Mellon_University_traditions",
+              "type": "reference",
+              "date": "read 2026-12",
+              "note": "Wikipedia: CMU traditions"
+            },
+            {
+              "url": "https://www.cmu.edu/admission/admitted/traditions-spirit",
+              "type": "official",
+              "date": "read 2026-12",
+              "note": "Admissions traditions & spirit page"
+            },
+            {
+              "url": "https://www.cmu.edu/125/cmu-history/uniquely-cmu.html",
+              "type": "official",
+              "date": "2025",
+              "note": "CMU 125th \"Uniquely CMU\" page"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Andrew ID",
+          "aliases": [
+            "Andrew",
+            "Andrew UserID",
+            "Andrew email"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Everyone gets one before arriving; used daily.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/pre-college/admitted-students/cmu-glossary.pdf",
+              "type": "official",
+              "date": "n.d. (read 2026-12)",
+              "note": "Pre-College \"Guide to Common CMU Terminology\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Black Chairs",
+          "aliases": [
+            "Kirr Commons"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "tryhard",
+          "tierRationale": "Feels like an insider nickname, but the university's own page uses it, so most students know it.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cohon-university-center/center-facilities/Kirr-Commons/index.html",
+              "type": "official",
+              "date": "read 2026-12",
+              "note": "\"Kirr Commons, commonly referred to as the Black Chairs\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Booth",
+          "aliases": [
+            "Booths",
+            "Carnival booth"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "In the student lingo post and admissions page; known after the first Carnival.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/admission/stories/archives/2025/october/learn-cmu-lingo",
+              "type": "studentPress",
+              "date": "2025-10",
+              "note": "Admissions student blog \"Learn CMU lingo\" (sophomore author)"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Carnegie_Mellon_University_traditions",
+              "type": "reference",
+              "date": "read 2026-12",
+              "note": "Wikipedia: CMU traditions"
+            },
+            {
+              "url": "https://www.cmu.edu/admission/admitted/traditions-spirit",
+              "type": "official",
+              "date": "read 2026-12",
+              "note": "Admissions traditions & spirit page"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Buggy",
+          "aliases": [
+            "Sweepstakes",
+            "Buggy races"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": true
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "In the student lingo post; famous, but students may not think of it as slang.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/admission/stories/archives/2025/october/learn-cmu-lingo",
+              "type": "studentPress",
+              "date": "2025-10",
+              "note": "Admissions student blog \"Learn CMU lingo\" (sophomore author)"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Carnegie_Mellon_University_traditions",
+              "type": "reference",
+              "date": "read 2026-12",
+              "note": "Wikipedia: CMU traditions"
+            },
+            {
+              "url": "https://www.cmu.edu/admission/admitted/traditions-spirit",
+              "type": "official",
+              "date": "read 2026-12",
+              "note": "Admissions traditions & spirit page"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Tartan",
+          "aliases": [
+            "Tartans"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "What CMU students call themselves; obvious, but often filed as a mascot rather than slang.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/admission/admitted/traditions-spirit",
+              "type": "official",
+              "date": "read 2026-12",
+              "note": "Admissions traditions & spirit page"
+            },
+            {
+              "url": "https://www.cmu.edu/125/cmu-history/uniquely-cmu.html",
+              "type": "official",
+              "date": "2025",
+              "note": "CMU 125th \"Uniquely CMU\" page"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "The Mall",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Official glossary term; fewer sources than the Cut, and it is easy to forget.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/pre-college/admitted-students/cmu-glossary.pdf",
+              "type": "official",
+              "date": "n.d. (read 2026-12)",
+              "note": "Pre-College \"Guide to Common CMU Terminology\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Kiltie",
+          "aliases": [
+            "Kilties",
+            "Kiltie Band"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": true
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "The band's nickname, used in a student blog and on official pages.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Carnegie_Mellon_University_traditions",
+              "type": "reference",
+              "date": "read 2026-12",
+              "note": "Wikipedia: CMU traditions"
+            },
+            {
+              "url": "https://www.cmu.edu/admission/stories/archives/2026/february/what-i-wish-i-knew-before-starting-at-cmu",
+              "type": "studentPress",
+              "date": "2026-02",
+              "note": "Admissions student blog (third-year author)"
+            },
+            {
+              "url": "https://www.cmu.edu/admission/admitted/traditions-spirit",
+              "type": "official",
+              "date": "read 2026-12",
+              "note": "Admissions traditions & spirit page"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Blocks",
+          "aliases": [
+            "Meal blocks",
+            "Block"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Daily dining speech for every first-year on a meal plan.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/dining/your-dining-plan/manage-your-dining-plan.html",
+              "type": "official",
+              "date": "read 2026-12",
+              "note": "Manage your dining plan: blocks, FLEX, DineXtra, Plaid Cash, GET Funds, Grubhub, Dining Portal"
+            },
+            {
+              "url": "https://www.cmu.edu/dining/your-dining-plan/index.html",
+              "type": "official",
+              "date": "2026-27",
+              "note": "Dining plans page: plan names, blocks, FLEX, DineXtra, guest meals"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Scotty's",
+          "aliases": [
+            "Scotty's Market"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Short name for the Forbes Beeler market; newer, so not yet universal.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/admission/stories/archives/2025/september/my-favorite-places-to-eat-on-campus",
+              "type": "studentPress",
+              "date": "2025-09",
+              "note": "Admissions student blog, favourite places to eat"
+            },
+            {
+              "url": "https://apps.studentaffairs.cmu.edu/dining/conceptinfo/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Current dining locations list (37 concepts)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "StuCo",
+          "aliases": [
+            "StuCos"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Student-taught courses; known to people who took one. Seen in one student post only (search budget ran out before a second).",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/admission/stories/archives/2026/february/what-i-wish-i-knew-before-starting-at-cmu",
+              "type": "studentPress",
+              "date": "2026-02",
+              "note": "Admissions student blog (third-year author)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Drop voucher",
+          "aliases": [
+            "Drop vouchers"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Academic jargon learned when someone needs one; one student source.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/admission/stories/archives/2026/february/what-i-wish-i-knew-before-starting-at-cmu",
+              "type": "studentPress",
+              "date": "2026-02",
+              "note": "Admissions student blog (third-year author)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "The HUB",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Student services desk; known, but students rarely call it slang.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/pre-college/admitted-students/cmu-glossary.pdf",
+              "type": "official",
+              "date": "n.d. (read 2026-12)",
+              "note": "Pre-College \"Guide to Common CMU Terminology\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Rez on Fifth",
+          "aliases": [
+            "Rez",
+            "Residence on Fifth"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "First-years housed there know it; others less so.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/pre-college/admitted-students/cmu-glossary.pdf",
+              "type": "official",
+              "date": "n.d. (read 2026-12)",
+              "note": "Pre-College \"Guide to Common CMU Terminology\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Midway",
+          "aliases": [],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Carnival-only vocabulary; Wikipedia only (citation not opened).",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Carnegie_Mellon_University_traditions",
+              "type": "reference",
+              "date": "read 2026-12",
+              "note": "Wikipedia: CMU traditions"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Buggy pusher",
+          "aliases": [
+            "Pusher",
+            "Pushers"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Buggy role word used on the admissions traditions page; needs some Buggy exposure.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/admission/admitted/traditions-spirit",
+              "type": "official",
+              "date": "read 2026-12",
+              "note": "Admissions traditions & spirit page"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "The Chute",
+          "aliases": [],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Buggy-course jargon that only Buggy people use.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Carnegie_Mellon_University_traditions",
+              "type": "reference",
+              "date": "read 2026-12",
+              "note": "Wikipedia: CMU traditions"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Move On",
+          "aliases": [],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Booth-builder jargon for moving materials onto Midway; deep cut.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Carnegie_Mellon_University_traditions",
+              "type": "reference",
+              "date": "read 2026-12",
+              "note": "Wikipedia: CMU traditions"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Blitz booth",
+          "aliases": [
+            "Blitz"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Smaller booth category; known mainly to booth builders.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Carnegie_Mellon_University_traditions",
+              "type": "reference",
+              "date": "read 2026-12",
+              "note": "Wikipedia: CMU traditions"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "The Hill",
+          "aliases": [],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Housing neighbourhood name, seen only in a search snippet of a 2018 Housing notice (page now 404).",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/housing/about-us/news/2018/desk-services.html",
+              "type": "official",
+              "date": "2018",
+              "note": "Search snippet only (page now 404): neighborhoods Morewood Corridor, The Hill, Oakland"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "So CMU",
+          "aliases": [],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Phrase used on the 125th-anniversary site; unclear how much students say it.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/125/cmu-history/uniquely-cmu.html",
+              "type": "official",
+              "date": "2025",
+              "note": "CMU 125th \"Uniquely CMU\" page"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Whale Week",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Donner's blue-themed week before Pohlees; Donner residents only.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/housing/residential-experience/involvement-and-leadership/index.html",
+              "type": "official",
+              "date": "read 2026-12",
+              "note": "Housing: involvement & leadership (Donner traditions, House Council, SDC)"
+            },
+            {
+              "url": "https://www.cmu.edu/housing/about-us/news/2017/pohlees.html",
+              "type": "official",
+              "date": "2017",
+              "note": "Housing news item on Pohlees; seen as a search result/snippet, page now returns 404"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Pohlees",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "scotty",
+          "tierRationale": "Donner House's variety fair, held in memory of a former resident: a CMU-only coined word that almost nobody outside Donner knows. Gem.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/housing/residential-experience/involvement-and-leadership/index.html",
+              "type": "official",
+              "date": "read 2026-12",
+              "note": "Housing: involvement & leadership (Donner traditions, House Council, SDC)"
+            },
+            {
+              "url": "https://www.cmu.edu/housing/about-us/news/2017/pohlees.html",
+              "type": "official",
+              "date": "2017",
+              "note": "Housing news item on Pohlees; seen as a search result/snippet, page now returns 404"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "Donner Ditch",
+          "reason": "Searched; no source found."
+        },
+        {
+          "candidate": "Dramats (drama students)",
+          "reason": "Searched; no source found."
+        },
+        {
+          "candidate": "CMU: where fun goes to die",
+          "reason": "Exact-phrase search found no CMU source; may be real r/cmu lore, but Reddit could not be read. Unverified, so left out."
+        },
+        {
+          "candidate": "QPA, SCS, CUC, SIO",
+          "reason": "Acronyms; already covered by 'Name a CMU acronym or abbreviation'."
+        },
+        {
+          "candidate": "Walking to the Sky",
+          "reason": "Official artwork name, not slang."
+        },
+        {
+          "candidate": "The O / Dirty O",
+          "reason": "Already an alias in the Oakland restaurant prompt; search budget ran out before CMU-specific sourcing."
+        }
+      ]
+    },
+    {
+      "id": "life-dining-plan-terms",
+      "q": "Name a CMU dining plan or a term from one",
+      "status": "proposed",
+      "existingPrompt": null,
+      "inclusionRule": "The name of a current CMU dining plan, or a unit, currency, meal period, card or system that CMU Dining's own pages or agreements use to describe how students pay for campus food.",
+      "edgeCases": [
+        "'Swipes' is accepted as an alias of Meal blocks: students and Pittsburgh Magazine say it, even though CMU's official unit is the block.",
+        "'Dining dollars' is NOT accepted: it is the generic college term, and CMU calls it FLEX. A reviewer may prefer to make it an alias of FLEX.",
+        "'DineX' is listed as an alias of DineXtra on the strength of the research brief and common usage, but I did not see 'DineX' written on any page I read.",
+        "Past plan names (pre-2016) could not be checked: the Wayback Machine refused automated fetches and the search budget ran out. The prompt is therefore 'current plans', and its review date is each August.",
+        "Andrew ID is not accepted even though Grubhub sign-in uses it; it is not a dining term."
+      ],
+      "gem": "Whitfield's Favor",
+      "answers": [
+        {
+          "canonical": "Meal blocks",
+          "aliases": [
+            "Blocks",
+            "Block",
+            "Meal block",
+            "Swipes",
+            "Meal swipes"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 7,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 1,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "The basic unit of every plan; first thing anyone says.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/dining/your-dining-plan/index.html",
+              "type": "official",
+              "date": "2026-27",
+              "note": "Dining plans page: plan names, blocks, FLEX, DineXtra, guest meals"
+            },
+            {
+              "url": "https://www.cmu.edu/dining/your-dining-plan/frequently-asked-questions.html",
+              "type": "official",
+              "date": "2025-26",
+              "note": "Dining plan FAQ"
+            },
+            {
+              "url": "https://www.cmu.edu/dining/your-dining-plan/manage-your-dining-plan.html",
+              "type": "official",
+              "date": "read 2026-12",
+              "note": "Manage your dining plan: blocks, FLEX, DineXtra, Plaid Cash, GET Funds, Grubhub, Dining Portal"
+            },
+            {
+              "url": "https://www.cmu.edu/dining/your-dining-plan/26-27-uc-new.pdf",
+              "type": "official",
+              "date": "2026-27",
+              "note": "2026-27 Upperclassmen Dining Plan Agreement: all plan names, blocks, FLEX, DineXtra, GET Funds, Grubhub, Late Night meal period, Dining Portal"
+            },
+            {
+              "url": "https://www.cmu.edu/dining/your-dining-plan/undergraduate-graduate-dining-agreement_25-26.pdf",
+              "type": "official",
+              "date": "2025",
+              "note": "Search snippet: Red Plan 205 blocks/$880 FLEX, Tartan Flex 170 blocks"
+            },
+            {
+              "url": "https://www.cmu.edu/dining/your-dining-plan/first-year-dining-agreement_25-26.pdf",
+              "type": "official",
+              "date": "2025",
+              "note": "Search snippet: 252 blocks, $540 FLEX, two guest meals"
+            },
+            {
+              "url": "https://www.cmu.edu/dining/news/2024/tartan-express-reopens.html",
+              "type": "official",
+              "date": "2024-03",
+              "note": "Tartan Food Truck Takeover lineup; accepts meal blocks, FLEX, DineXtra"
+            },
+            {
+              "url": "https://www.pittsburghmagazine.com/?p=193978",
+              "type": "news",
+              "date": "2023-02",
+              "note": "Pittsburgh Magazine on CMU dining; Tahini founded as a truck in 2019"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "FLEX",
+          "aliases": [
+            "Flex dollars",
+            "FLEXible dollars",
+            "FLEXible Spending Dollars"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 7,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Comes with every plan and is used daily.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/dining/your-dining-plan/index.html",
+              "type": "official",
+              "date": "2026-27",
+              "note": "Dining plans page: plan names, blocks, FLEX, DineXtra, guest meals"
+            },
+            {
+              "url": "https://www.cmu.edu/dining/your-dining-plan/frequently-asked-questions.html",
+              "type": "official",
+              "date": "2025-26",
+              "note": "Dining plan FAQ"
+            },
+            {
+              "url": "https://www.cmu.edu/dining/your-dining-plan/manage-your-dining-plan.html",
+              "type": "official",
+              "date": "read 2026-12",
+              "note": "Manage your dining plan: blocks, FLEX, DineXtra, Plaid Cash, GET Funds, Grubhub, Dining Portal"
+            },
+            {
+              "url": "https://www.cmu.edu/dining/your-dining-plan/26-27-uc-new.pdf",
+              "type": "official",
+              "date": "2026-27",
+              "note": "2026-27 Upperclassmen Dining Plan Agreement: all plan names, blocks, FLEX, DineXtra, GET Funds, Grubhub, Late Night meal period, Dining Portal"
+            },
+            {
+              "url": "https://www.cmu.edu/dining/your-dining-plan/undergraduate-graduate-dining-agreement_25-26.pdf",
+              "type": "official",
+              "date": "2025",
+              "note": "Search snippet: Red Plan 205 blocks/$880 FLEX, Tartan Flex 170 blocks"
+            },
+            {
+              "url": "https://www.cmu.edu/dining/your-dining-plan/first-year-dining-agreement_25-26.pdf",
+              "type": "official",
+              "date": "2025",
+              "note": "Search snippet: 252 blocks, $540 FLEX, two guest meals"
+            },
+            {
+              "url": "https://www.cmu.edu/dining/news/2024/tartan-express-reopens.html",
+              "type": "official",
+              "date": "2024-03",
+              "note": "Tartan Food Truck Takeover lineup; accepts meal blocks, FLEX, DineXtra"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "DineXtra",
+          "aliases": [
+            "DineX",
+            "Dine Xtra",
+            "Dine Extra"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 6,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "tryhard",
+          "tierRationale": "Feels like the clever 'other money' answer, but every student with a balance knows it.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/dining/your-dining-plan/index.html",
+              "type": "official",
+              "date": "2026-27",
+              "note": "Dining plans page: plan names, blocks, FLEX, DineXtra, guest meals"
+            },
+            {
+              "url": "https://www.cmu.edu/dining/your-dining-plan/frequently-asked-questions.html",
+              "type": "official",
+              "date": "2025-26",
+              "note": "Dining plan FAQ"
+            },
+            {
+              "url": "https://www.cmu.edu/dining/your-dining-plan/manage-your-dining-plan.html",
+              "type": "official",
+              "date": "read 2026-12",
+              "note": "Manage your dining plan: blocks, FLEX, DineXtra, Plaid Cash, GET Funds, Grubhub, Dining Portal"
+            },
+            {
+              "url": "https://www.cmu.edu/dining/your-dining-plan/26-27-uc-new.pdf",
+              "type": "official",
+              "date": "2026-27",
+              "note": "2026-27 Upperclassmen Dining Plan Agreement: all plan names, blocks, FLEX, DineXtra, GET Funds, Grubhub, Late Night meal period, Dining Portal"
+            },
+            {
+              "url": "https://www.cmu.edu/dining/news/2024/tartan-express-reopens.html",
+              "type": "official",
+              "date": "2024-03",
+              "note": "Tartan Food Truck Takeover lineup; accepts meal blocks, FLEX, DineXtra"
+            },
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2016/october/dining-delivers.html",
+              "type": "official",
+              "date": "2016-10",
+              "note": "Piper \"Dining Delivers\": Tartan Express, iNoodle, DineXtra via GET"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Guest meals",
+          "aliases": [
+            "Guest meal"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 4,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Two per semester on Traditional plans; known, but less salient.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/dining/your-dining-plan/index.html",
+              "type": "official",
+              "date": "2026-27",
+              "note": "Dining plans page: plan names, blocks, FLEX, DineXtra, guest meals"
+            },
+            {
+              "url": "https://www.cmu.edu/dining/your-dining-plan/frequently-asked-questions.html",
+              "type": "official",
+              "date": "2025-26",
+              "note": "Dining plan FAQ"
+            },
+            {
+              "url": "https://www.cmu.edu/dining/your-dining-plan/26-27-uc-new.pdf",
+              "type": "official",
+              "date": "2026-27",
+              "note": "2026-27 Upperclassmen Dining Plan Agreement: all plan names, blocks, FLEX, DineXtra, GET Funds, Grubhub, Late Night meal period, Dining Portal"
+            },
+            {
+              "url": "https://www.cmu.edu/dining/your-dining-plan/first-year-dining-agreement_25-26.pdf",
+              "type": "official",
+              "date": "2025",
+              "note": "Search snippet: 252 blocks, $540 FLEX, two guest meals"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Grubhub",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Required for ordering at several locations.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/dining/your-dining-plan/manage-your-dining-plan.html",
+              "type": "official",
+              "date": "read 2026-12",
+              "note": "Manage your dining plan: blocks, FLEX, DineXtra, Plaid Cash, GET Funds, Grubhub, Dining Portal"
+            },
+            {
+              "url": "https://www.cmu.edu/osher/publications/weekly-essentials/2023/winter/campus-dining.html",
+              "type": "official",
+              "date": "2023-03",
+              "note": "Osher campus dining list; Tahini began as a food truck; Grubhub"
+            },
+            {
+              "url": "https://www.cmu.edu/dining/your-dining-plan/26-27-uc-new.pdf",
+              "type": "official",
+              "date": "2026-27",
+              "note": "2026-27 Upperclassmen Dining Plan Agreement: all plan names, blocks, FLEX, DineXtra, GET Funds, Grubhub, Late Night meal period, Dining Portal"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Carnegie Mellon ID card",
+          "aliases": [
+            "CMU ID",
+            "ID card",
+            "Student ID",
+            "CMU ID card"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "You pay by showing it, but few would call it a dining term.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/dining/your-dining-plan/index.html",
+              "type": "official",
+              "date": "2026-27",
+              "note": "Dining plans page: plan names, blocks, FLEX, DineXtra, guest meals"
+            },
+            {
+              "url": "https://www.cmu.edu/dining/your-dining-plan/manage-your-dining-plan.html",
+              "type": "official",
+              "date": "read 2026-12",
+              "note": "Manage your dining plan: blocks, FLEX, DineXtra, Plaid Cash, GET Funds, Grubhub, Dining Portal"
+            },
+            {
+              "url": "https://www.cmu.edu/dining/your-dining-plan/26-27-uc-new.pdf",
+              "type": "official",
+              "date": "2026-27",
+              "note": "2026-27 Upperclassmen Dining Plan Agreement: all plan names, blocks, FLEX, DineXtra, GET Funds, Grubhub, Late Night meal period, Dining Portal"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Green Plan",
+          "aliases": [
+            "Green"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Largest Traditional plan; first-years choose among these.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/dining/your-dining-plan/index.html",
+              "type": "official",
+              "date": "2026-27",
+              "note": "Dining plans page: plan names, blocks, FLEX, DineXtra, guest meals"
+            },
+            {
+              "url": "https://www.cmu.edu/dining/your-dining-plan/frequently-asked-questions.html",
+              "type": "official",
+              "date": "2025-26",
+              "note": "Dining plan FAQ"
+            },
+            {
+              "url": "https://www.cmu.edu/dining/your-dining-plan/26-27-uc-new.pdf",
+              "type": "official",
+              "date": "2026-27",
+              "note": "2026-27 Upperclassmen Dining Plan Agreement: all plan names, blocks, FLEX, DineXtra, GET Funds, Grubhub, Late Night meal period, Dining Portal"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Blue Plan",
+          "aliases": [
+            "Blue"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 4,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Traditional plan; first-years choose among these.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/dining/your-dining-plan/index.html",
+              "type": "official",
+              "date": "2026-27",
+              "note": "Dining plans page: plan names, blocks, FLEX, DineXtra, guest meals"
+            },
+            {
+              "url": "https://www.cmu.edu/dining/your-dining-plan/frequently-asked-questions.html",
+              "type": "official",
+              "date": "2025-26",
+              "note": "Dining plan FAQ"
+            },
+            {
+              "url": "https://www.cmu.edu/dining/your-dining-plan/26-27-uc-new.pdf",
+              "type": "official",
+              "date": "2026-27",
+              "note": "2026-27 Upperclassmen Dining Plan Agreement: all plan names, blocks, FLEX, DineXtra, GET Funds, Grubhub, Late Night meal period, Dining Portal"
+            },
+            {
+              "url": "https://www.cmu.edu/dining/your-dining-plan/first-year-dining-agreement_25-26.pdf",
+              "type": "official",
+              "date": "2025",
+              "note": "Search snippet: 252 blocks, $540 FLEX, two guest meals"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Red Plan",
+          "aliases": [
+            "Red"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 4,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Traditional plan; first-years choose among these.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/dining/your-dining-plan/index.html",
+              "type": "official",
+              "date": "2026-27",
+              "note": "Dining plans page: plan names, blocks, FLEX, DineXtra, guest meals"
+            },
+            {
+              "url": "https://www.cmu.edu/dining/your-dining-plan/frequently-asked-questions.html",
+              "type": "official",
+              "date": "2025-26",
+              "note": "Dining plan FAQ"
+            },
+            {
+              "url": "https://www.cmu.edu/dining/your-dining-plan/26-27-uc-new.pdf",
+              "type": "official",
+              "date": "2026-27",
+              "note": "2026-27 Upperclassmen Dining Plan Agreement: all plan names, blocks, FLEX, DineXtra, GET Funds, Grubhub, Late Night meal period, Dining Portal"
+            },
+            {
+              "url": "https://www.cmu.edu/dining/your-dining-plan/undergraduate-graduate-dining-agreement_25-26.pdf",
+              "type": "official",
+              "date": "2025",
+              "note": "Search snippet: Red Plan 205 blocks/$880 FLEX, Tartan Flex 170 blocks"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Late Night",
+          "aliases": [
+            "Late-night",
+            "Late night block"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "The 9 p.m.–3:30 a.m. meal period; part of student life, but not obviously a 'plan term'.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/dining/your-dining-plan/26-27-uc-new.pdf",
+              "type": "official",
+              "date": "2026-27",
+              "note": "2026-27 Upperclassmen Dining Plan Agreement: all plan names, blocks, FLEX, DineXtra, GET Funds, Grubhub, Late Night meal period, Dining Portal"
+            },
+            {
+              "url": "https://www.cmu.edu/dining/your-dining-plan/manage-your-dining-plan.html",
+              "type": "official",
+              "date": "read 2026-12",
+              "note": "Manage your dining plan: blocks, FLEX, DineXtra, Plaid Cash, GET Funds, Grubhub, Dining Portal"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Yellow Plan",
+          "aliases": [
+            "Yellow"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Only for Rez on Fifth and Clyde House residents, and for some fraternity members.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/dining/your-dining-plan/index.html",
+              "type": "official",
+              "date": "2026-27",
+              "note": "Dining plans page: plan names, blocks, FLEX, DineXtra, guest meals"
+            },
+            {
+              "url": "https://www.cmu.edu/dining/your-dining-plan/frequently-asked-questions.html",
+              "type": "official",
+              "date": "2025-26",
+              "note": "Dining plan FAQ"
+            },
+            {
+              "url": "https://www.cmu.edu/dining/your-dining-plan/26-27-uc-new.pdf",
+              "type": "official",
+              "date": "2026-27",
+              "note": "2026-27 Upperclassmen Dining Plan Agreement: all plan names, blocks, FLEX, DineXtra, GET Funds, Grubhub, Late Night meal period, Dining Portal"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Tartan Flex",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Largest Community plan, for upperclass students.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/dining/your-dining-plan/index.html",
+              "type": "official",
+              "date": "2026-27",
+              "note": "Dining plans page: plan names, blocks, FLEX, DineXtra, guest meals"
+            },
+            {
+              "url": "https://www.cmu.edu/dining/your-dining-plan/26-27-uc-new.pdf",
+              "type": "official",
+              "date": "2026-27",
+              "note": "2026-27 Upperclassmen Dining Plan Agreement: all plan names, blocks, FLEX, DineXtra, GET Funds, Grubhub, Late Night meal period, Dining Portal"
+            },
+            {
+              "url": "https://www.cmu.edu/dining/your-dining-plan/undergraduate-graduate-dining-agreement_25-26.pdf",
+              "type": "official",
+              "date": "2025",
+              "note": "Search snippet: Red Plan 205 blocks/$880 FLEX, Tartan Flex 170 blocks"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Dining Portal",
+          "aliases": [
+            "StarRez Dining Portal"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Used once a year to pick a plan.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/dining/your-dining-plan/manage-your-dining-plan.html",
+              "type": "official",
+              "date": "read 2026-12",
+              "note": "Manage your dining plan: blocks, FLEX, DineXtra, Plaid Cash, GET Funds, Grubhub, Dining Portal"
+            },
+            {
+              "url": "https://www.cmu.edu/dining/your-dining-plan/frequently-asked-questions.html",
+              "type": "official",
+              "date": "2025-26",
+              "note": "Dining plan FAQ"
+            },
+            {
+              "url": "https://www.cmu.edu/dining/your-dining-plan/26-27-uc-new.pdf",
+              "type": "official",
+              "date": "2026-27",
+              "note": "2026-27 Upperclassmen Dining Plan Agreement: all plan names, blocks, FLEX, DineXtra, GET Funds, Grubhub, Late Night meal period, Dining Portal"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "GET",
+          "aliases": [
+            "GET Funds",
+            "GET Food",
+            "GET app"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 1,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "App and site for adding DineXtra; parents use it more than students.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/dining/your-dining-plan/manage-your-dining-plan.html",
+              "type": "official",
+              "date": "read 2026-12",
+              "note": "Manage your dining plan: blocks, FLEX, DineXtra, Plaid Cash, GET Funds, Grubhub, Dining Portal"
+            },
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2016/october/dining-delivers.html",
+              "type": "official",
+              "date": "2016-10",
+              "note": "Piper \"Dining Delivers\": Tartan Express, iNoodle, DineXtra via GET"
+            },
+            {
+              "url": "https://www.cmu.edu/dining/pdfs/nourish-food-management-article.pdf",
+              "type": "news",
+              "date": "2017-10",
+              "note": "Food Management article (reprint): Tartan Express switched to Taste of India roti wraps; GET-Food app; Garden Bistro"
+            },
+            {
+              "url": "https://www.cmu.edu/dining/your-dining-plan/26-27-uc-new.pdf",
+              "type": "official",
+              "date": "2026-27",
+              "note": "2026-27 Upperclassmen Dining Plan Agreement: all plan names, blocks, FLEX, DineXtra, GET Funds, Grubhub, Late Night meal period, Dining Portal"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Scotty's Choice",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Mid-size Community plan; only those who bought it remember the name.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/dining/your-dining-plan/index.html",
+              "type": "official",
+              "date": "2026-27",
+              "note": "Dining plans page: plan names, blocks, FLEX, DineXtra, guest meals"
+            },
+            {
+              "url": "https://www.cmu.edu/dining/your-dining-plan/26-27-uc-new.pdf",
+              "type": "official",
+              "date": "2026-27",
+              "note": "2026-27 Upperclassmen Dining Plan Agreement: all plan names, blocks, FLEX, DineXtra, GET Funds, Grubhub, Late Night meal period, Dining Portal"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Piper Select",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Smallest Community plan.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/dining/your-dining-plan/index.html",
+              "type": "official",
+              "date": "2026-27",
+              "note": "Dining plans page: plan names, blocks, FLEX, DineXtra, guest meals"
+            },
+            {
+              "url": "https://www.cmu.edu/dining/your-dining-plan/26-27-uc-new.pdf",
+              "type": "official",
+              "date": "2026-27",
+              "note": "2026-27 Upperclassmen Dining Plan Agreement: all plan names, blocks, FLEX, DineXtra, GET Funds, Grubhub, Late Night meal period, Dining Portal"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Plaid Cash",
+          "aliases": [],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Last item in the payment order on one Dining page, undefined there; almost nobody would name it.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/dining/your-dining-plan/manage-your-dining-plan.html",
+              "type": "official",
+              "date": "read 2026-12",
+              "note": "Manage your dining plan: blocks, FLEX, DineXtra, Plaid Cash, GET Funds, Grubhub, Dining Portal"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Whitfield's Favor",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "scotty",
+          "tierRationale": "A real Community plan with a whimsical name that almost nobody has heard of. Two official documents (the plans page and the 2026-27 agreement). Gem.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/dining/your-dining-plan/index.html",
+              "type": "official",
+              "date": "2026-27",
+              "note": "Dining plans page: plan names, blocks, FLEX, DineXtra, guest meals"
+            },
+            {
+              "url": "https://www.cmu.edu/dining/your-dining-plan/26-27-uc-new.pdf",
+              "type": "official",
+              "date": "2026-27",
+              "note": "2026-27 Upperclassmen Dining Plan Agreement: all plan names, blocks, FLEX, DineXtra, GET Funds, Grubhub, Late Night meal period, Dining Portal"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Traditional plan",
+          "aliases": [
+            "Traditional dining plan",
+            "Traditional plans",
+            "Traditional Dining Plans"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "First-years must choose a Traditional plan, so every first-year meets the word in their first month.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/dining/your-dining-plan/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "\"Traditional Dining Plans\"; first-year students must select a Traditional plan"
+            },
+            {
+              "url": "https://www.cmu.edu/dining/your-dining-plan/frequently-asked-questions.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Green, Red and Blue traditional plans"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Community plan",
+          "aliases": [
+            "Community dining plan",
+            "Community plans",
+            "Community Dining Plans"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Category name for Tartan Flex, Scotty's Choice and the other upperclass/staff plans.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/dining/your-dining-plan/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "\"Community Dining Plans\" (Tartan Flex, Scotty's Choice, Whitfield's Favor, Piper Select)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "DineXtra bonus",
+          "aliases": [
+            "Bonus funds",
+            "DineXtra bonus funds",
+            "Deposit bonus"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "1% per $100 deposited, up to 10%, kept in a separate balance; known to those who load DineXtra.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/dining/your-dining-plan/frequently-asked-questions.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "DineXtra bonus funds usable only after regular funds are depleted"
+            },
+            {
+              "url": "https://www.cmu.edu/dining/your-dining-plan/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "\"a bonus of 1% per $100 deposit, up to 10%\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Meal period",
+          "aliases": [
+            "Meal periods"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "The plan pages' unit for how often blocks can be used; students rarely say it.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/dining/your-dining-plan/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "\"meal period\" used in plan descriptions"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Special Dining Needs Form",
+          "aliases": [
+            "Special Dining Needs",
+            "Special dietary needs form"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "UHS form for medical dining accommodations; known only to students who needed it.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/dining/your-dining-plan/frequently-asked-questions.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Special Needs Dining Form submitted to University Health Services"
+            },
+            {
+              "url": "https://www.cmu.edu/dining/your-dining-plan/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Special Dining Needs Form (PDF)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Dining Plan Agreement",
+          "aliases": [
+            "Dining agreement",
+            "First-Year Dining Plan Agreement",
+            "Undergraduate/Graduate Dining Plan Agreement"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "The contract students sign in the Dining Portal; nobody reads it.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/dining/your-dining-plan/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "First-Year and Undergraduate/Graduate Dining Plan Agreements (PDF)"
+            },
+            {
+              "url": "https://www.cmu.edu/dining/your-dining-plan/frequently-asked-questions.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "dining plan agreement governs post-deadline changes"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Check My Account",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "The balance-check page for blocks and DineXtra; most students check the GET app instead.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/dining/your-dining-plan/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Check My Account (students) link"
+            },
+            {
+              "url": "https://www.cmu.edu/dining/your-dining-plan/frequently-asked-questions.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Check My Account pages"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "Dining dollars",
+          "reason": "Generic term; CMU's name is FLEX. Possible alias, for the reviewer to decide."
+        },
+        {
+          "candidate": "Swipe Out Hunger / CMU Pantry",
+          "reason": "Food-security programmes, not dining plan terms; not on the plan pages."
+        },
+        {
+          "candidate": "Older plan names (pre-2016)",
+          "reason": "Could not be verified: Wayback fetch was blocked and the search budget ran out."
+        }
+      ]
+    },
+    {
+      "id": "life-food-trucks",
+      "q": "Name a food truck that has served CMU's campus (past or present)",
+      "status": "proposed",
+      "existingPrompt": null,
+      "inclusionRule": "A named food truck or truck concept documented as parked or serving on CMU's campus (including the university-run Tartan Express, the vendors that ran it, and trucks booked for official CMU truck events); a restaurant counts only for the period it served from a truck on campus.",
+      "edgeCases": [
+        "Vendors that ran the Tartan Express truck (Taste of India in 2017, Nakama in 2018, K-Station in 2026) count as separate answers, because students name the food, not the truck.",
+        "Tahini counts: it began as a food truck on campus before moving into Tartans Pavilion.",
+        "Pitt-side carts (Namsai, Thai Grill, Kashmiri) are rejected; only Moonlight is tied to CMU's campus in the Pitt News article.",
+        "Trucks seen only at Tartan Community Day 2022 are kept but marked single-source, because that page now returns 404 and I saw only the search snippet.",
+        "Redhawk Coffee and Millie's had trucks, but nothing places those trucks on campus, so they are rejected here (both are in the dining-spot expansion as indoor cafés)."
+      ],
+      "gem": "Sree's Foods",
+      "answers": [
+        {
+          "canonical": "Tartan Express",
+          "aliases": [
+            "Tartan Food Truck",
+            "Tartan Express food truck",
+            "Tartan Food Truck Takeover"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 7,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 1,
+            "news": 1,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "The university's own truck at Legacy Plaza since about 2016; the obvious answer.",
+          "evidence": [
+            {
+              "url": "https://apps.studentaffairs.cmu.edu/dining/conceptinfo/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Current dining locations list (37 concepts)"
+            },
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2016/october/dining-directory.html",
+              "type": "official",
+              "date": "2016-10",
+              "note": "Piper dining directory 2016"
+            },
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2018/august/dining-news.html",
+              "type": "official",
+              "date": "2018-08",
+              "note": "Piper \"What's Cookin' on Campus\" 2018: openings and closings"
+            },
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2016/october/dining-delivers.html",
+              "type": "official",
+              "date": "2016-10",
+              "note": "Piper \"Dining Delivers\": Tartan Express, iNoodle, DineXtra via GET"
+            },
+            {
+              "url": "https://www.cmu.edu/dining/news/2024/tartan-express-reopens.html",
+              "type": "official",
+              "date": "2024-03",
+              "note": "Tartan Food Truck Takeover lineup; accepts meal blocks, FLEX, DineXtra"
+            },
+            {
+              "url": "https://www.cmu.edu/dining/pdfs/nourish-food-management-article.pdf",
+              "type": "news",
+              "date": "2017-10",
+              "note": "Food Management article (reprint): Tartan Express switched to Taste of India roti wraps; GET-Food app; Garden Bistro"
+            },
+            {
+              "url": "https://www.cmu.edu/dining/news/2026/newindining2026.html",
+              "type": "official",
+              "date": "2026-10",
+              "note": "New in dining 2026: Yella's, K-Station, Parrilla Del Sol, Mercato A Mano; El Gallo and Ciao Bella closed"
+            },
+            {
+              "url": "https://apps.studentaffairs.cmu.edu/dining/dashboard_images/Production/map/CampusMap%20(1).pdf",
+              "type": "official",
+              "date": "undated",
+              "note": "Dining map (search snippet): Tartan Express at Legacy Plaza"
+            },
+            {
+              "url": "https://www.campusreel.org/colleges/carnegie-mellon-university/places/tartan-express-food-truck",
+              "type": "social",
+              "date": "undated",
+              "note": "CampusReel student-video page for Tartan Express (title seen in search results only)"
+            },
+            {
+              "url": "https://the-tartan.org/2026/10/26/tartan-express-needs-to-pick-a-lane/",
+              "type": "studentPress",
+              "date": "2026-10",
+              "note": "Tartan forum piece on Tartan Express (TE), ordered via Grubhub"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Tahini",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 2,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "tryhard",
+          "tierRationale": "The 'actually it started as a truck' answer; clever-feeling, but widely told.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/osher/publications/weekly-essentials/2023/winter/campus-dining.html",
+              "type": "official",
+              "date": "2023-03",
+              "note": "Osher campus dining list; Tahini began as a food truck; Grubhub"
+            },
+            {
+              "url": "https://www.pittsburghmagazine.com/?p=193978",
+              "type": "news",
+              "date": "2023-02",
+              "note": "Pittsburgh Magazine on CMU dining; Tahini founded as a truck in 2019"
+            },
+            {
+              "url": "https://apps.studentaffairs.cmu.edu/dining/conceptinfo/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Current dining locations list (37 concepts)"
+            },
+            {
+              "url": "https://jewishchronidev.timesofisrael.com/kosher-mediterranean-food-truck-opens-at-cmu/",
+              "type": "news",
+              "date": "undated",
+              "note": "search result title only: \"Kosher Mediterranean food truck opens at CMU\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "K-Station",
+          "aliases": [
+            "K Station"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "The current Tartan Express concept (fall 2026).",
+          "evidence": [
+            {
+              "url": "https://apps.studentaffairs.cmu.edu/dining/conceptinfo/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Current dining locations list (37 concepts)"
+            },
+            {
+              "url": "https://www.cmu.edu/dining/news/2026/newindining2026.html",
+              "type": "official",
+              "date": "2026-10",
+              "note": "New in dining 2026: Yella's, K-Station, Parrilla Del Sol, Mercato A Mano; El Gallo and Ciao Bella closed"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Taste of India",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 1,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Ran the Tartan Express menu (roti wraps) from 2017; most people know it from Resnik instead.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/dining/pdfs/nourish-food-management-article.pdf",
+              "type": "news",
+              "date": "2017-10",
+              "note": "Food Management article (reprint): Tartan Express switched to Taste of India roti wraps; GET-Food app; Garden Bistro"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Nakama",
+          "aliases": [
+            "Nakama Sushi"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Ran the Tartan Express truck for a full year (2018) per the Piper dining news, the longest named tenancy after Taste of India; rebalancing an upper tier that had one answer.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2018/august/dining-news.html",
+              "type": "official",
+              "date": "2018-08",
+              "note": "Piper \"What's Cookin' on Campus\" 2018: openings and closings"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Mr. Bulgogi",
+          "aliases": [
+            "Mr Bulgogi"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Ran the Tartan Food Truck for a full semester in fall 2024 and was covered by The Tartan; current juniors and seniors ate there.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/dining/news/2024/tartan-express-reopens.html",
+              "type": "official",
+              "date": "2024-03",
+              "note": "Tartan Food Truck Takeover lineup; accepts meal blocks, FLEX, DineXtra"
+            },
+            {
+              "url": "https://the-tartan.org/2024/09/30/new-campus-eateries-aim-to-meet-student-needs/",
+              "type": "studentPress",
+              "date": "2024-09",
+              "note": "\"food truck dining option located at Legacy Plaza\"; moved into the Tartan Food Truck for the semester"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Flavor of Puerto Rico",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "One week of the spring 2024 Takeover.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/dining/news/2024/tartan-express-reopens.html",
+              "type": "official",
+              "date": "2024-03",
+              "note": "Tartan Food Truck Takeover lineup; accepts meal blocks, FLEX, DineXtra"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Hoshi",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "One week of the spring 2024 Takeover.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/dining/news/2024/tartan-express-reopens.html",
+              "type": "official",
+              "date": "2024-03",
+              "note": "Tartan Food Truck Takeover lineup; accepts meal blocks, FLEX, DineXtra"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Mommalicious",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "One week of the spring 2024 Takeover.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/dining/news/2024/tartan-express-reopens.html",
+              "type": "official",
+              "date": "2024-03",
+              "note": "Tartan Food Truck Takeover lineup; accepts meal blocks, FLEX, DineXtra"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Rem's Seafood",
+          "aliases": [
+            "Rems Seafood"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "One week of the spring 2024 Takeover.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/dining/news/2024/tartan-express-reopens.html",
+              "type": "official",
+              "date": "2024-03",
+              "note": "Tartan Food Truck Takeover lineup; accepts meal blocks, FLEX, DineXtra"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Joe's Dog House",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 1,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Hot-dog cart on CMU's campus around 2008 (Pittsburgh Magazine).",
+          "evidence": [
+            {
+              "url": "https://www.pittsburghmagazine.com/sidewalk-bites/",
+              "type": "news",
+              "date": "2008-04",
+              "note": "Pittsburgh Magazine \"Sidewalk Bites\": Sree's truck in front of CMU dorms; Joe's Dog House on CMU campus"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Moonlight",
+          "aliases": [],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Pitt News, 2003: had sold Pan-Asian food on CMU's campus for nearly 20 years. Old-timer knowledge.",
+          "evidence": [
+            {
+              "url": "https://pittnews.com/article/36900/archives/a-la-food-carte",
+              "type": "studentPress",
+              "date": "2003-09",
+              "note": "Pitt News: Moonlight truck selling Pan-Asian food on CMU campus for nearly 20 years"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Thai food truck",
+          "aliases": [
+            "Thai truck"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "One RI student-org guide (search snippet only) mentions a campus Thai truck that may be closed; no name.",
+          "evidence": [
+            {
+              "url": "https://roboorg.ri.cmu.edu/?p=521",
+              "type": "studentPress",
+              "date": "undated",
+              "note": "RI student org food guide, search snippet only (fetch failed, TLS error): \"Thai food truck on campus is good if it's ever opened again\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Hott Dawgz",
+          "aliases": [],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Tartan Community Day 2022 only; snippet of a page now 404.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/leadership/the-provost/provost-initiatives/tcd-2022-food-truck-fest.html",
+              "type": "official",
+              "date": "2022-10",
+              "note": "Tartan Community Day food truck fest; search snippet only, page now 404"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Revival Chili",
+          "aliases": [],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Tartan Community Day 2022 only; snippet of a page now 404.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/leadership/the-provost/provost-initiatives/tcd-2022-food-truck-fest.html",
+              "type": "official",
+              "date": "2022-10",
+              "note": "Tartan Community Day food truck fest; search snippet only, page now 404"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Boon Seek",
+          "aliases": [],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Tartan Community Day 2022 only; snippet of a page now 404.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/leadership/the-provost/provost-initiatives/tcd-2022-food-truck-fest.html",
+              "type": "official",
+              "date": "2022-10",
+              "note": "Tartan Community Day food truck fest; search snippet only, page now 404"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Cilantro and Ajo",
+          "aliases": [
+            "Cilantro & Ajo"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Tartan Community Day 2022 only; snippet of a page now 404.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/leadership/the-provost/provost-initiatives/tcd-2022-food-truck-fest.html",
+              "type": "official",
+              "date": "2022-10",
+              "note": "Tartan Community Day food truck fest; search snippet only, page now 404"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Steve and Benny's Mac n' Cheese",
+          "aliases": [
+            "Steve and Benny's",
+            "Steve & Benny's"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Tartan Community Day 2022 only; snippet of a page now 404.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/leadership/the-provost/provost-initiatives/tcd-2022-food-truck-fest.html",
+              "type": "official",
+              "date": "2022-10",
+              "note": "Tartan Community Day food truck fest; search snippet only, page now 404"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Sree's Foods",
+          "aliases": [
+            "Sree's",
+            "Sree's Indian Cuisine",
+            "Srees"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 2,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "scotty",
+          "tierRationale": "A beloved Indian truck parked on Margaret Morrison Street in front of the dorms (Pittsburgh Magazine 2008, plus a local blog). Long gone and unknown to current students. Gem.",
+          "evidence": [
+            {
+              "url": "https://www.pittsburghmagazine.com/sidewalk-bites/",
+              "type": "news",
+              "date": "2008-04",
+              "note": "Pittsburgh Magazine \"Sidewalk Bites\": Sree's truck in front of CMU dorms; Joe's Dog House on CMU campus"
+            },
+            {
+              "url": "https://iheartpgh.com/?p=267",
+              "type": "news",
+              "date": "undated",
+              "note": "Local blog, search snippet only: Sree's vending truck on Margaret Morrison Street"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "Redhawk Coffee truck",
+          "reason": "Began as a coffee truck, but nothing places the truck on CMU's campus; it is listed as an indoor café in the dining expansion."
+        },
+        {
+          "candidate": "Millie's food truck",
+          "reason": "Vendor bio says Millie's launched a truck; nothing places it on campus."
+        },
+        {
+          "candidate": "Namsai Express, Thai Grill, Kashmiri, Leena's, O'Cha, Scotty's Hot Dog Stand",
+          "reason": "Pitt-side carts in the 2003 Pitt News piece, not on CMU's campus."
+        },
+        {
+          "candidate": "Szechuan Express, Kim Do, Tasty Thai",
+          "reason": "Recalled leads; searched, no CMU source found."
+        },
+        {
+          "candidate": "Halal truck",
+          "reason": "The 2022 halal menu was a Tartan Express menu (search snippet), so it counts as Tartan Express, not a separate truck."
+        },
+        {
+          "candidate": "Revival Chili (4902 Forbes Ave event, 2025)",
+          "reason": "Already an answer (single-source); the BestFoodTrucks page now shows no CMU stop, so no new evidence."
+        },
+        {
+          "candidate": "Taste of Pittsburgh Food Truck Fest (Carnival 2025)",
+          "reason": "An event on the Carnival schedule; no truck names published."
+        }
+      ]
+    },
+    {
+      "id": "life-housing-terms",
+      "q": "Name a CMU housing or res-life term",
+      "status": "proposed",
+      "existingPrompt": null,
+      "inclusionRule": "A named step, document, list, process or residential staff/student-government role in CMU Housing Services' room selection and residential life, as named on cmu.edu/housing pages (residence hall names are excluded; they have their own prompt).",
+      "edgeCases": [
+        "'Housing lottery' and 'Lottery' are accepted as aliases of Room Selection: the RS FAQ calls it a 'random lottery/timeslot process'.",
+        "RA and CA are separate answers: CMU distinguishes Community Advisor (building) from Resident Assistant (floor). 'CA' is the tryhard trap.",
+        "Room retention / 'squatting' is rejected: the RS FAQ says retention 'is not an option for any resident'.",
+        "Student Dormitory Council (SDC) is accepted as a res-life body even though players may think first of the SDC buggy team; it is the same organisation.",
+        "Housing neighbourhood names (the Hill, Morewood Corridor) are left to the slang and buildings prompts."
+      ],
+      "gem": "Consolidation",
+      "answers": [
+        {
+          "canonical": "Room Selection",
+          "aliases": [
+            "RS",
+            "Housing lottery",
+            "Lottery",
+            "Room Selection application",
+            "RS application"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 6,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Every first-year goes through it in February.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/housing/apply-for-housing/index.html",
+              "type": "official",
+              "date": "read 2026-12",
+              "note": "Apply for housing: Room Selection, Upper-class Housing Waitlist, F&S housing, summer/winter break housing"
+            },
+            {
+              "url": "https://www.cmu.edu/housing/roomselection/index.html",
+              "type": "official",
+              "date": "2027 cycle",
+              "note": "Room Selection home: RS, timeslot, roommate group, Housing Portal, waitlists, Extended Selection, contract"
+            },
+            {
+              "url": "https://www.cmu.edu/housing/roomselection/details.html",
+              "type": "official",
+              "date": "2027 cycle",
+              "note": "General Room Selection details: timeslot, Extended Selection, Consolidation, room change waitlist"
+            },
+            {
+              "url": "https://www.cmu.edu/housing/roomselection/rs-faqs.html",
+              "type": "official",
+              "date": "2027 cycle",
+              "note": "RS FAQ: lottery/timeslot, retention not allowed, $400 cancellation fee, pulled into chapter house"
+            },
+            {
+              "url": "https://www.cmu.edu/housing/roomselection/high-occupancy-unit-process.html",
+              "type": "official",
+              "date": "2027 cycle",
+              "note": "High Occupancy Unit process (drawing for 6-8 person units)"
+            },
+            {
+              "url": "https://www.cmu.edu/housing/roomselection/forbes-beeler-process.html",
+              "type": "official",
+              "date": "2027 cycle",
+              "note": "Forbes Beeler Special Selection Process; Consolidation"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Timeslot",
+          "aliases": [
+            "Time slot",
+            "Selection timeslot",
+            "Room Selection timeslot"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 5,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "The thing everyone compares during RS week.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/housing/roomselection/index.html",
+              "type": "official",
+              "date": "2027 cycle",
+              "note": "Room Selection home: RS, timeslot, roommate group, Housing Portal, waitlists, Extended Selection, contract"
+            },
+            {
+              "url": "https://www.cmu.edu/housing/roomselection/details.html",
+              "type": "official",
+              "date": "2027 cycle",
+              "note": "General Room Selection details: timeslot, Extended Selection, Consolidation, room change waitlist"
+            },
+            {
+              "url": "https://www.cmu.edu/housing/roomselection/rs-faqs.html",
+              "type": "official",
+              "date": "2027 cycle",
+              "note": "RS FAQ: lottery/timeslot, retention not allowed, $400 cancellation fee, pulled into chapter house"
+            },
+            {
+              "url": "https://www.cmu.edu/housing/roomselection/forbes-beeler-process.html",
+              "type": "official",
+              "date": "2027 cycle",
+              "note": "Forbes Beeler Special Selection Process; Consolidation"
+            },
+            {
+              "url": "https://www.cmu.edu/housing/roomselection/high-occupancy-unit-process.html",
+              "type": "official",
+              "date": "2027 cycle",
+              "note": "High Occupancy Unit process (drawing for 6-8 person units)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "RA",
+          "aliases": [
+            "Resident Assistant",
+            "Resident Advisor",
+            "RAs"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Met on move-in day.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/pre-college/admitted-students/cmu-glossary.pdf",
+              "type": "official",
+              "date": "n.d. (read 2026-12)",
+              "note": "Pre-College \"Guide to Common CMU Terminology\""
+            },
+            {
+              "url": "https://www.cmu.edu/housing/residential-experience/involvement-and-leadership/index.html",
+              "type": "official",
+              "date": "read 2026-12",
+              "note": "Housing: involvement & leadership (Donner traditions, House Council, SDC)"
+            },
+            {
+              "url": "https://cmu.edu/housing/residential-experience/housefellows.html",
+              "type": "official",
+              "date": "read 2026-12",
+              "note": "Housefellows page; lists RAs, CAs, House Council"
+            },
+            {
+              "url": "https://www.cmu.edu/admission/stories/archives/2026/february/what-i-wish-i-knew-before-starting-at-cmu",
+              "type": "studentPress",
+              "date": "2026-02",
+              "note": "Admissions student blog (third-year author)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "CA",
+          "aliases": [
+            "Community Advisor",
+            "Community Adviser",
+            "CAs"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "tryhard",
+          "tierRationale": "The 'CMU calls them CAs' answer; it feels insider, but every first-year has one.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/pre-college/admitted-students/cmu-glossary.pdf",
+              "type": "official",
+              "date": "n.d. (read 2026-12)",
+              "note": "Pre-College \"Guide to Common CMU Terminology\""
+            },
+            {
+              "url": "https://www.cmu.edu/housing/residential-experience/involvement-and-leadership/index.html",
+              "type": "official",
+              "date": "read 2026-12",
+              "note": "Housing: involvement & leadership (Donner traditions, House Council, SDC)"
+            },
+            {
+              "url": "https://cmu.edu/housing/residential-experience/housefellows.html",
+              "type": "official",
+              "date": "read 2026-12",
+              "note": "Housefellows page; lists RAs, CAs, House Council"
+            },
+            {
+              "url": "https://www.cmu.edu/admission/stories/archives/2026/february/what-i-wish-i-knew-before-starting-at-cmu",
+              "type": "studentPress",
+              "date": "2026-02",
+              "note": "Admissions student blog (third-year author)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Housefellow",
+          "aliases": [
+            "Housefellows"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "CMU-specific staff title; known to anyone who reads hall emails.",
+          "evidence": [
+            {
+              "url": "https://cmu.edu/housing/residential-experience/housefellows.html",
+              "type": "official",
+              "date": "read 2026-12",
+              "note": "Housefellows page; lists RAs, CAs, House Council"
+            },
+            {
+              "url": "https://www.cmu.edu/admission/stories/archives/2026/february/what-i-wish-i-knew-before-starting-at-cmu",
+              "type": "studentPress",
+              "date": "2026-02",
+              "note": "Admissions student blog (third-year author)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Roommate group",
+          "aliases": [
+            "Roommate groups"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 4,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Formed for RS; known after first year.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/housing/roomselection/index.html",
+              "type": "official",
+              "date": "2027 cycle",
+              "note": "Room Selection home: RS, timeslot, roommate group, Housing Portal, waitlists, Extended Selection, contract"
+            },
+            {
+              "url": "https://www.cmu.edu/housing/roomselection/details.html",
+              "type": "official",
+              "date": "2027 cycle",
+              "note": "General Room Selection details: timeslot, Extended Selection, Consolidation, room change waitlist"
+            },
+            {
+              "url": "https://www.cmu.edu/housing/roomselection/high-occupancy-unit-process.html",
+              "type": "official",
+              "date": "2027 cycle",
+              "note": "High Occupancy Unit process (drawing for 6-8 person units)"
+            },
+            {
+              "url": "https://www.cmu.edu/housing/roomselection/forbes-beeler-process.html",
+              "type": "official",
+              "date": "2027 cycle",
+              "note": "Forbes Beeler Special Selection Process; Consolidation"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Housing Portal",
+          "aliases": [
+            "StarRez"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Where you pick the room.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/housing/roomselection/index.html",
+              "type": "official",
+              "date": "2027 cycle",
+              "note": "Room Selection home: RS, timeslot, roommate group, Housing Portal, waitlists, Extended Selection, contract"
+            },
+            {
+              "url": "https://www.cmu.edu/housing/roomselection/details.html",
+              "type": "official",
+              "date": "2027 cycle",
+              "note": "General Room Selection details: timeslot, Extended Selection, Consolidation, room change waitlist"
+            },
+            {
+              "url": "https://www.cmu.edu/housing/roomselection/rs-faqs.html",
+              "type": "official",
+              "date": "2027 cycle",
+              "note": "RS FAQ: lottery/timeslot, retention not allowed, $400 cancellation fee, pulled into chapter house"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Housing Waitlist",
+          "aliases": [
+            "Waitlist",
+            "Upper-class Housing Waitlist",
+            "Wait list"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 4,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Common anxiety topic.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/housing/apply-for-housing/index.html",
+              "type": "official",
+              "date": "read 2026-12",
+              "note": "Apply for housing: Room Selection, Upper-class Housing Waitlist, F&S housing, summer/winter break housing"
+            },
+            {
+              "url": "https://www.cmu.edu/housing/roomselection/index.html",
+              "type": "official",
+              "date": "2027 cycle",
+              "note": "Room Selection home: RS, timeslot, roommate group, Housing Portal, waitlists, Extended Selection, contract"
+            },
+            {
+              "url": "https://www.cmu.edu/housing/roomselection/details.html",
+              "type": "official",
+              "date": "2027 cycle",
+              "note": "General Room Selection details: timeslot, Extended Selection, Consolidation, room change waitlist"
+            },
+            {
+              "url": "https://www.cmu.edu/housing/roomselection/rs-faqs.html",
+              "type": "official",
+              "date": "2027 cycle",
+              "note": "RS FAQ: lottery/timeslot, retention not allowed, $400 cancellation fee, pulled into chapter house"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Housing Contract",
+          "aliases": [
+            "Contract"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Signed as part of RS, but rarely thought about.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/housing/roomselection/index.html",
+              "type": "official",
+              "date": "2027 cycle",
+              "note": "Room Selection home: RS, timeslot, roommate group, Housing Portal, waitlists, Extended Selection, contract"
+            },
+            {
+              "url": "https://www.cmu.edu/housing/roomselection/forbes-beeler-process.html",
+              "type": "official",
+              "date": "2027 cycle",
+              "note": "Forbes Beeler Special Selection Process; Consolidation"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Extended Selection",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Only matters to people who did not pick a room in the main window.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/housing/roomselection/index.html",
+              "type": "official",
+              "date": "2027 cycle",
+              "note": "Room Selection home: RS, timeslot, roommate group, Housing Portal, waitlists, Extended Selection, contract"
+            },
+            {
+              "url": "https://www.cmu.edu/housing/roomselection/details.html",
+              "type": "official",
+              "date": "2027 cycle",
+              "note": "General Room Selection details: timeslot, Extended Selection, Consolidation, room change waitlist"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Forbes Beeler Special Selection",
+          "aliases": [
+            "Forbes Beeler lottery",
+            "Forbes Beeler process"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Separate lottery for the newest apartments.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/housing/roomselection/index.html",
+              "type": "official",
+              "date": "2027 cycle",
+              "note": "Room Selection home: RS, timeslot, roommate group, Housing Portal, waitlists, Extended Selection, contract"
+            },
+            {
+              "url": "https://www.cmu.edu/housing/roomselection/details.html",
+              "type": "official",
+              "date": "2027 cycle",
+              "note": "General Room Selection details: timeslot, Extended Selection, Consolidation, room change waitlist"
+            },
+            {
+              "url": "https://www.cmu.edu/housing/roomselection/forbes-beeler-process.html",
+              "type": "official",
+              "date": "2027 cycle",
+              "note": "Forbes Beeler Special Selection Process; Consolidation"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "House Council",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Hall student government; known to the involved.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/housing/residential-experience/involvement-and-leadership/index.html",
+              "type": "official",
+              "date": "read 2026-12",
+              "note": "Housing: involvement & leadership (Donner traditions, House Council, SDC)"
+            },
+            {
+              "url": "https://cmu.edu/housing/residential-experience/housefellows.html",
+              "type": "official",
+              "date": "read 2026-12",
+              "note": "Housefellows page; lists RAs, CAs, House Council"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Fraternity & Sorority Housing",
+          "aliases": [
+            "F&S Housing",
+            "F&S Housing Process",
+            "Fraternity and Sorority Life Housing"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Separate process; Greek students only.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/housing/apply-for-housing/index.html",
+              "type": "official",
+              "date": "read 2026-12",
+              "note": "Apply for housing: Room Selection, Upper-class Housing Waitlist, F&S housing, summer/winter break housing"
+            },
+            {
+              "url": "https://www.cmu.edu/housing/roomselection/index.html",
+              "type": "official",
+              "date": "2027 cycle",
+              "note": "Room Selection home: RS, timeslot, roommate group, Housing Portal, waitlists, Extended Selection, contract"
+            },
+            {
+              "url": "https://www.cmu.edu/housing/roomselection/rs-faqs.html",
+              "type": "official",
+              "date": "2027 cycle",
+              "note": "RS FAQ: lottery/timeslot, retention not allowed, $400 cancellation fee, pulled into chapter house"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Summer Housing",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Listed housing option; few students need it.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/housing/apply-for-housing/index.html",
+              "type": "official",
+              "date": "read 2026-12",
+              "note": "Apply for housing: Room Selection, Upper-class Housing Waitlist, F&S housing, summer/winter break housing"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Student Dormitory Council",
+          "aliases": [
+            "SDC"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Players know SDC from Buggy rather than res life.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/housing/residential-experience/involvement-and-leadership/index.html",
+              "type": "official",
+              "date": "read 2026-12",
+              "note": "Housing: involvement & leadership (Donner traditions, House Council, SDC)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "High Occupancy Unit",
+          "aliases": [
+            "High Occupancy Unit Process"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Special drawing for 6- to 8-person units; niche.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/housing/apply-for-housing/index.html",
+              "type": "official",
+              "date": "read 2026-12",
+              "note": "Apply for housing: Room Selection, Upper-class Housing Waitlist, F&S housing, summer/winter break housing"
+            },
+            {
+              "url": "https://www.cmu.edu/housing/roomselection/high-occupancy-unit-process.html",
+              "type": "official",
+              "date": "2027 cycle",
+              "note": "High Occupancy Unit process (drawing for 6-8 person units)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Assignment Change Wait List",
+          "aliases": [
+            "Room change waitlist",
+            "Room change"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Used only by people moving rooms.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/housing/roomselection/index.html",
+              "type": "official",
+              "date": "2027 cycle",
+              "note": "Room Selection home: RS, timeslot, roommate group, Housing Portal, waitlists, Extended Selection, contract"
+            },
+            {
+              "url": "https://www.cmu.edu/housing/roomselection/details.html",
+              "type": "official",
+              "date": "2027 cycle",
+              "note": "General Room Selection details: timeslot, Extended Selection, Consolidation, room change waitlist"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Fall Only Waitlist",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "For December graduates only.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/housing/roomselection/index.html",
+              "type": "official",
+              "date": "2027 cycle",
+              "note": "Room Selection home: RS, timeslot, roommate group, Housing Portal, waitlists, Extended Selection, contract"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Winter Break Housing",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Listed option; few think of it.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/housing/apply-for-housing/index.html",
+              "type": "official",
+              "date": "read 2026-12",
+              "note": "Apply for housing: Room Selection, Upper-class Housing Waitlist, F&S housing, summer/winter break housing"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Cancellation fee",
+          "aliases": [
+            "$400 cancellation fee",
+            "No Cancellation Period"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Fine print of the contract.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/housing/roomselection/index.html",
+              "type": "official",
+              "date": "2027 cycle",
+              "note": "Room Selection home: RS, timeslot, roommate group, Housing Portal, waitlists, Extended Selection, contract"
+            },
+            {
+              "url": "https://www.cmu.edu/housing/roomselection/rs-faqs.html",
+              "type": "official",
+              "date": "2027 cycle",
+              "note": "RS FAQ: lottery/timeslot, retention not allowed, $400 cancellation fee, pulled into chapter house"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Consolidation",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "scotty",
+          "tierRationale": "After RS, Housing can merge half-filled rooms so that strangers become roommates; true, a bit alarming, and almost never named. Two official pages. Gem.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/housing/roomselection/details.html",
+              "type": "official",
+              "date": "2027 cycle",
+              "note": "General Room Selection details: timeslot, Extended Selection, Consolidation, room change waitlist"
+            },
+            {
+              "url": "https://www.cmu.edu/housing/roomselection/forbes-beeler-process.html",
+              "type": "official",
+              "date": "2027 cycle",
+              "note": "Forbes Beeler Special Selection Process; Consolidation"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "Room retention / same-room sign-up / squatting",
+          "reason": "The RS FAQ states retention is not an option at CMU."
+        },
+        {
+          "candidate": "Pull-in",
+          "reason": "The FAQ only uses 'pulled into' a chapter house, not as a named process; folded into Fraternity & Sorority Housing."
+        },
+        {
+          "candidate": "Priority points / class priority",
+          "reason": "The RS details page says there is no priority by class standing."
+        },
+        {
+          "candidate": "HOU (abbreviation)",
+          "reason": "Not seen written on any page, so it is not added as an alias."
+        }
+      ]
+    },
+    {
+      "id": "life-dining-spots-expansion",
+      "q": "Name a CMU dining spot (past or present)",
+      "status": "proposed",
+      "existingPrompt": "Name a CMU dining spot (past or present)",
+      "inclusionRule": "A named on-campus dining location or concept run by or for CMU Dining (current or closed), as listed in CMU Dining or Piper directories or in named press; only answers missing from the existing prompt are listed here.",
+      "edgeCases": [
+        "Stack'd Underground (Morewood lower level, 2023) should be added as an ALIAS of the existing 'The Underground', not as a new answer. 'Stack'd' alone would collide with the Oakland restaurant prompt, but that is a different prompt, so it is fine.",
+        "'Skibo Café' should be added as an alias of the existing Au Bon Pain answer ('Au Bon Pain at Skibo Café').",
+        "El Gallo de Oro closed in 2026 after 29 years (New in Dining 2026); it stays on the list because the prompt says 'past or present'.",
+        "'Market C' appears at both Stephanie's (Mellon Institute) and Heinz Café; it is listed only as an alias of Stephanie's, and Heinz Café uses the full 'Market C at Heinz Cafe'.",
+        "Tartan Express overlaps the existing generic 'Food trucks' answer; listed separately because it is a named concept. A reviewer may prefer to make it an alias.",
+        "The validator needs one scotty per prompt, so this expansion names Gingers Express as its gem; when merging, keep the existing gem (Zebra Lounge) and drop Gingers Express to tenured.",
+        "Station-level concepts that existed for a single year (Bibimbap, Create, Realwich, Bowl Life, Burger412, Build Pizza, Pom and Honey, Evgefstos, City Grill, Creperie) are rejected as too granular."
+      ],
+      "gem": "Gingers Express",
+      "answers": [
+        {
+          "canonical": "Tartan Express",
+          "aliases": [
+            "Tartan Express food truck",
+            "Tartan Food Truck"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 5,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 1,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true,
+            "cmueatsRatings": 2
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "The campus truck; in many official sources.",
+          "evidence": [
+            {
+              "url": "https://apps.studentaffairs.cmu.edu/dining/conceptinfo/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Current dining locations list (37 concepts)"
+            },
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2016/october/dining-directory.html",
+              "type": "official",
+              "date": "2016-10",
+              "note": "Piper dining directory 2016"
+            },
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2018/august/dining-news.html",
+              "type": "official",
+              "date": "2018-08",
+              "note": "Piper \"What's Cookin' on Campus\" 2018: openings and closings"
+            },
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2016/october/dining-delivers.html",
+              "type": "official",
+              "date": "2016-10",
+              "note": "Piper \"Dining Delivers\": Tartan Express, iNoodle, DineXtra via GET"
+            },
+            {
+              "url": "https://www.cmu.edu/dining/news/2024/tartan-express-reopens.html",
+              "type": "official",
+              "date": "2024-03",
+              "note": "Tartan Food Truck Takeover lineup; accepts meal blocks, FLEX, DineXtra"
+            },
+            {
+              "url": "https://www.cmu.edu/dining/pdfs/nourish-food-management-article.pdf",
+              "type": "news",
+              "date": "2017-10",
+              "note": "Food Management article (reprint): Tartan Express switched to Taste of India roti wraps; GET-Food app; Garden Bistro"
+            },
+            {
+              "url": "https://cmueats.com/",
+              "type": "studentPress",
+              "date": "2026-12",
+              "note": "ScottyLabs CMUEats lists \"TARTAN EXPRESS FOOD TRUCK\" (Legacy Plaza, Legacy Plaza); 2 student ratings"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Taste of India",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 4,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 2,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Long-running Resnik station; most-cited missing answer.",
+          "evidence": [
+            {
+              "url": "https://apps.studentaffairs.cmu.edu/dining/conceptinfo/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Current dining locations list (37 concepts)"
+            },
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2016/october/dining-directory.html",
+              "type": "official",
+              "date": "2016-10",
+              "note": "Piper dining directory 2016"
+            },
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2018/august/dining-news.html",
+              "type": "official",
+              "date": "2018-08",
+              "note": "Piper \"What's Cookin' on Campus\" 2018: openings and closings"
+            },
+            {
+              "url": "https://www.cmu.edu/osher/publications/weekly-essentials/2023/winter/campus-dining.html",
+              "type": "official",
+              "date": "2023-03",
+              "note": "Osher campus dining list; Tahini began as a food truck; Grubhub"
+            },
+            {
+              "url": "https://www.pittsburghmagazine.com/?p=193978",
+              "type": "news",
+              "date": "2023-02",
+              "note": "Pittsburgh Magazine on CMU dining; Tahini founded as a truck in 2019"
+            },
+            {
+              "url": "https://www.cmu.edu/dining/pdfs/nourish-food-management-article.pdf",
+              "type": "news",
+              "date": "2017-10",
+              "note": "Food Management article (reprint): Tartan Express switched to Taste of India roti wraps; GET-Food app; Garden Bistro"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Tahini",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 1,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Popular kosher Mediterranean spot in Tartans Pavilion.",
+          "evidence": [
+            {
+              "url": "https://apps.studentaffairs.cmu.edu/dining/conceptinfo/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Current dining locations list (37 concepts)"
+            },
+            {
+              "url": "https://www.cmu.edu/osher/publications/weekly-essentials/2023/winter/campus-dining.html",
+              "type": "official",
+              "date": "2023-03",
+              "note": "Osher campus dining list; Tahini began as a food truck; Grubhub"
+            },
+            {
+              "url": "https://www.pittsburghmagazine.com/?p=193978",
+              "type": "news",
+              "date": "2023-02",
+              "note": "Pittsburgh Magazine on CMU dining; Tahini founded as a truck in 2019"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Hunan Express",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 1,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Called the busiest eatery on campus (Pittsburgh Magazine 2023).",
+          "evidence": [
+            {
+              "url": "https://apps.studentaffairs.cmu.edu/dining/conceptinfo/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Current dining locations list (37 concepts)"
+            },
+            {
+              "url": "https://www.cmu.edu/osher/publications/weekly-essentials/2023/winter/campus-dining.html",
+              "type": "official",
+              "date": "2023-03",
+              "note": "Osher campus dining list; Tahini began as a food truck; Grubhub"
+            },
+            {
+              "url": "https://www.pittsburghmagazine.com/?p=193978",
+              "type": "news",
+              "date": "2023-02",
+              "note": "Pittsburgh Magazine on CMU dining; Tahini founded as a truck in 2019"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Scotty's Market",
+          "aliases": [
+            "Scotty's",
+            "Scotty's Market by Salem's"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Campus grocery in Forbes Beeler; featured in a student blog.",
+          "evidence": [
+            {
+              "url": "https://apps.studentaffairs.cmu.edu/dining/conceptinfo/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Current dining locations list (37 concepts)"
+            },
+            {
+              "url": "https://www.cmu.edu/admission/stories/archives/2025/september/my-favorite-places-to-eat-on-campus",
+              "type": "studentPress",
+              "date": "2025-09",
+              "note": "Admissions student blog, favourite places to eat"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Millie's Coffee 'n' Creamery",
+          "aliases": [
+            "Millie's",
+            "Millie's ice cream",
+            "Millies"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 1,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Ice cream in Tepper; in a student blog and press.",
+          "evidence": [
+            {
+              "url": "https://apps.studentaffairs.cmu.edu/dining/conceptinfo/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Current dining locations list (37 concepts)"
+            },
+            {
+              "url": "https://www.cmu.edu/osher/publications/weekly-essentials/2023/winter/campus-dining.html",
+              "type": "official",
+              "date": "2023-03",
+              "note": "Osher campus dining list; Tahini began as a food truck; Grubhub"
+            },
+            {
+              "url": "https://www.pittsburghmagazine.com/?p=193978",
+              "type": "news",
+              "date": "2023-02",
+              "note": "Pittsburgh Magazine on CMU dining; Tahini founded as a truck in 2019"
+            },
+            {
+              "url": "https://www.cmu.edu/admission/stories/archives/2026/september/the-search-for-the-perfect-on-campus-lunch-spot",
+              "type": "studentPress",
+              "date": "2026-09",
+              "note": "Admissions student blog, lunch spots"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Forbes Avenue Subs",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Tepper sub shop; featured in a 2026 student blog.",
+          "evidence": [
+            {
+              "url": "https://apps.studentaffairs.cmu.edu/dining/conceptinfo/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Current dining locations list (37 concepts)"
+            },
+            {
+              "url": "https://www.cmu.edu/osher/publications/weekly-essentials/2023/winter/campus-dining.html",
+              "type": "official",
+              "date": "2023-03",
+              "note": "Osher campus dining list; Tahini began as a food truck; Grubhub"
+            },
+            {
+              "url": "https://www.cmu.edu/admission/stories/archives/2026/september/the-search-for-the-perfect-on-campus-lunch-spot",
+              "type": "studentPress",
+              "date": "2026-09",
+              "note": "Admissions student blog, lunch spots"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Capital Grains",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 1,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Student-designed Tepper venue.",
+          "evidence": [
+            {
+              "url": "https://apps.studentaffairs.cmu.edu/dining/conceptinfo/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Current dining locations list (37 concepts)"
+            },
+            {
+              "url": "https://www.cmu.edu/osher/publications/weekly-essentials/2023/winter/campus-dining.html",
+              "type": "official",
+              "date": "2023-03",
+              "note": "Osher campus dining list; Tahini began as a food truck; Grubhub"
+            },
+            {
+              "url": "https://www.pittsburghmagazine.com/?p=193978",
+              "type": "news",
+              "date": "2023-02",
+              "note": "Pittsburgh Magazine on CMU dining; Tahini founded as a truck in 2019"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "The Edge Cafe & Market",
+          "aliases": [
+            "The Edge",
+            "Edge Cafe"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 1,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Kosher venue in Tartans Pavilion since 2023.",
+          "evidence": [
+            {
+              "url": "https://apps.studentaffairs.cmu.edu/dining/conceptinfo/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Current dining locations list (37 concepts)"
+            },
+            {
+              "url": "https://www.cmu.edu/osher/publications/weekly-essentials/2023/winter/campus-dining.html",
+              "type": "official",
+              "date": "2023-03",
+              "note": "Osher campus dining list; Tahini began as a food truck; Grubhub"
+            },
+            {
+              "url": "https://www.pittsburghmagazine.com/?p=193978",
+              "type": "news",
+              "date": "2023-02",
+              "note": "Pittsburgh Magazine on CMU dining; Tahini founded as a truck in 2019"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "De Fer Coffee & Tea",
+          "aliases": [
+            "De Fer",
+            "Defer"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 1,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Runs the Maggie Murph and Resnik coffee.",
+          "evidence": [
+            {
+              "url": "https://apps.studentaffairs.cmu.edu/dining/conceptinfo/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Current dining locations list (37 concepts)"
+            },
+            {
+              "url": "https://www.cmu.edu/osher/publications/weekly-essentials/2023/winter/campus-dining.html",
+              "type": "official",
+              "date": "2023-03",
+              "note": "Osher campus dining list; Tahini began as a food truck; Grubhub"
+            },
+            {
+              "url": "https://www.pittsburghmagazine.com/?p=193978",
+              "type": "news",
+              "date": "2023-02",
+              "note": "Pittsburgh Magazine on CMU dining; Tahini founded as a truck in 2019"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Wild Blue Sushi",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Scott Hall lower level; off the main path.",
+          "evidence": [
+            {
+              "url": "https://apps.studentaffairs.cmu.edu/dining/conceptinfo/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Current dining locations list (37 concepts)"
+            },
+            {
+              "url": "https://www.cmu.edu/osher/publications/weekly-essentials/2023/winter/campus-dining.html",
+              "type": "official",
+              "date": "2023-03",
+              "note": "Osher campus dining list; Tahini began as a food truck; Grubhub"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Carnegie Mellon Café",
+          "aliases": [
+            "CMU Cafe",
+            "The Egg Shoppe"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 1,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Resnik late-night staple until the 2020s.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2016/october/dining-directory.html",
+              "type": "official",
+              "date": "2016-10",
+              "note": "Piper dining directory 2016"
+            },
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2018/august/dining-news.html",
+              "type": "official",
+              "date": "2018-08",
+              "note": "Piper \"What's Cookin' on Campus\" 2018: openings and closings"
+            },
+            {
+              "url": "https://www.cmu.edu/dining/pdfs/nourish-food-management-article.pdf",
+              "type": "news",
+              "date": "2017-10",
+              "note": "Food Management article (reprint): Tartan Express switched to Taste of India roti wraps; GET-Food app; Garden Bistro"
+            },
+            {
+              "url": "https://www.cmu.edu/osher/publications/weekly-essentials/2023/winter/campus-dining.html",
+              "type": "official",
+              "date": "2023-03",
+              "note": "Osher campus dining list; Tahini began as a food truck; Grubhub"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Yella's",
+          "aliases": [
+            "Yellas"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true,
+            "cmueatsRatings": 27
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Opened fall 2026 in El Gallo's old space; first-years know it, older students may not.",
+          "evidence": [
+            {
+              "url": "https://apps.studentaffairs.cmu.edu/dining/conceptinfo/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Current dining locations list (37 concepts)"
+            },
+            {
+              "url": "https://www.cmu.edu/dining/news/2026/newindining2026.html",
+              "type": "official",
+              "date": "2026-10",
+              "note": "New in dining 2026: Yella's, K-Station, Parrilla Del Sol, Mercato A Mano; El Gallo and Ciao Bella closed"
+            },
+            {
+              "url": "https://cmueats.com/",
+              "type": "studentPress",
+              "date": "2026-12",
+              "note": "ScottyLabs CMUEats lists \"YELLA'S\" (Cohon Center, Cohon University Center); 27 student ratings"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "K-Station",
+          "aliases": [
+            "K Station"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Korean concept on the Tartan Express truck, fall 2026.",
+          "evidence": [
+            {
+              "url": "https://apps.studentaffairs.cmu.edu/dining/conceptinfo/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Current dining locations list (37 concepts)"
+            },
+            {
+              "url": "https://www.cmu.edu/dining/news/2026/newindining2026.html",
+              "type": "official",
+              "date": "2026-10",
+              "note": "New in dining 2026: Yella's, K-Station, Parrilla Del Sol, Mercato A Mano; El Gallo and Ciao Bella closed"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Stephanie's",
+          "aliases": [
+            "Market C",
+            "Market C at Stephanie's"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Mellon Institute market; known to science students.",
+          "evidence": [
+            {
+              "url": "https://apps.studentaffairs.cmu.edu/dining/conceptinfo/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Current dining locations list (37 concepts)"
+            },
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2016/october/dining-directory.html",
+              "type": "official",
+              "date": "2016-10",
+              "note": "Piper dining directory 2016"
+            },
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2018/august/dining-news.html",
+              "type": "official",
+              "date": "2018-08",
+              "note": "Piper \"What's Cookin' on Campus\" 2018: openings and closings"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Tazza D'Oro",
+          "aliases": [
+            "Tazza"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Former Gates and Rohr café; strong with CS alumni.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2016/october/dining-directory.html",
+              "type": "official",
+              "date": "2016-10",
+              "note": "Piper dining directory 2016"
+            },
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2018/august/dining-news.html",
+              "type": "official",
+              "date": "2018-08",
+              "note": "Piper \"What's Cookin' on Campus\" 2018: openings and closings"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Redhawk Coffee",
+          "aliases": [
+            "Redhawk"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Scaife Hall coffee; engineering-side.",
+          "evidence": [
+            {
+              "url": "https://apps.studentaffairs.cmu.edu/dining/conceptinfo/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Current dining locations list (37 concepts)"
+            },
+            {
+              "url": "https://www.cmu.edu/dining/about-us/who-we-are/short-bio.html",
+              "type": "official",
+              "date": "read 2026-12",
+              "note": "Vendor bios (Redhawk Coffee began as a coffee truck)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Shake Smart",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false,
+            "cmueatsRatings": 37
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Smoothies in the Highmark Center; gym-goers only. Re-tiered grad→upper: 37 CMUEats ratings (Dec 2026).",
+          "evidence": [
+            {
+              "url": "https://apps.studentaffairs.cmu.edu/dining/conceptinfo/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Current dining locations list (37 concepts)"
+            },
+            {
+              "url": "https://cmueats.com/",
+              "type": "studentPress",
+              "date": "2026-12",
+              "note": "ScottyLabs CMUEats lists \"SHAKE SMART\" (Highmark Center for Health, Wellness and Athletics); 37 student ratings"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Heinz Café",
+          "aliases": [
+            "Market C at Heinz Cafe"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Hamburg Hall; Heinz College students mostly.",
+          "evidence": [
+            {
+              "url": "https://apps.studentaffairs.cmu.edu/dining/conceptinfo/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Current dining locations list (37 concepts)"
+            },
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2016/october/dining-directory.html",
+              "type": "official",
+              "date": "2016-10",
+              "note": "Piper dining directory 2016"
+            },
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2018/august/dining-news.html",
+              "type": "official",
+              "date": "2018-08",
+              "note": "Piper \"What's Cookin' on Campus\" 2018: openings and closings"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Back Bar Grill",
+          "aliases": [
+            "Back Bar"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "UC Marketplace grill, 2018–2023.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2018/august/dining-news.html",
+              "type": "official",
+              "date": "2018-08",
+              "note": "Piper \"What's Cookin' on Campus\" 2018: openings and closings"
+            },
+            {
+              "url": "https://www.cmu.edu/osher/publications/weekly-essentials/2023/winter/campus-dining.html",
+              "type": "official",
+              "date": "2023-03",
+              "note": "Osher campus dining list; Tahini began as a food truck; Grubhub"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Fresh52",
+          "aliases": [
+            "Fresh 52"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Resnik concept, 2018–2023.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2018/august/dining-news.html",
+              "type": "official",
+              "date": "2018-08",
+              "note": "Piper \"What's Cookin' on Campus\" 2018: openings and closings"
+            },
+            {
+              "url": "https://www.cmu.edu/osher/publications/weekly-essentials/2023/winter/campus-dining.html",
+              "type": "official",
+              "date": "2023-03",
+              "note": "Osher campus dining list; Tahini began as a food truck; Grubhub"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Innovation Kitchen",
+          "aliases": [
+            "Innovative Kitchen"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Rotating-concept station; few remember its name.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2018/august/dining-news.html",
+              "type": "official",
+              "date": "2018-08",
+              "note": "Piper \"What's Cookin' on Campus\" 2018: openings and closings"
+            },
+            {
+              "url": "https://www.cmu.edu/osher/publications/weekly-essentials/2023/winter/campus-dining.html",
+              "type": "official",
+              "date": "2023-03",
+              "note": "Osher campus dining list; Tahini began as a food truck; Grubhub"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Nakama",
+          "aliases": [
+            "Nakama Sushi"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Former Resnik sushi vendor; also ran the truck in 2018.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2016/october/dining-directory.html",
+              "type": "official",
+              "date": "2016-10",
+              "note": "Piper dining directory 2016"
+            },
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2018/august/dining-news.html",
+              "type": "official",
+              "date": "2018-08",
+              "note": "Piper \"What's Cookin' on Campus\" 2018: openings and closings"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "The Pomegranate",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Former Resnik vendor.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2016/october/dining-directory.html",
+              "type": "official",
+              "date": "2016-10",
+              "note": "Piper dining directory 2016"
+            },
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2018/august/dining-news.html",
+              "type": "official",
+              "date": "2018-08",
+              "note": "Piper \"What's Cookin' on Campus\" 2018: openings and closings"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "iNoodle",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Newell-Simon noodle spot from 2016 (before Hunan Express).",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2016/october/dining-directory.html",
+              "type": "official",
+              "date": "2016-10",
+              "note": "Piper dining directory 2016"
+            },
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2016/october/dining-delivers.html",
+              "type": "official",
+              "date": "2016-10",
+              "note": "Piper \"Dining Delivers\": Tartan Express, iNoodle, DineXtra via GET"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Tartans Pizza",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Former Resnik pizza.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2016/october/dining-directory.html",
+              "type": "official",
+              "date": "2016-10",
+              "note": "Piper dining directory 2016"
+            },
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2016/october/dining-delivers.html",
+              "type": "official",
+              "date": "2016-10",
+              "note": "Piper \"Dining Delivers\": Tartan Express, iNoodle, DineXtra via GET"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Garden Bistro",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 1,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "All-vegan Resnik concept from 2017; one named-press source.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/dining/pdfs/nourish-food-management-article.pdf",
+              "type": "news",
+              "date": "2017-10",
+              "note": "Food Management article (reprint): Tartan Express switched to Taste of India roti wraps; GET-Food app; Garden Bistro"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Ramen Bowl",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 1,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "2017 UC ramen station; one named-press source.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/dining/pdfs/nourish-food-management-article.pdf",
+              "type": "news",
+              "date": "2017-10",
+              "note": "Food Management article (reprint): Tartan Express switched to Taste of India roti wraps; GET-Food app; Garden Bistro"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Ciao Bella",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false,
+            "cmueatsRatings": 28
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "UC Italian, closed by fall 2026. Re-tiered tenured→grad: 28 CMUEats ratings (Dec 2026).",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/dining/news/2026/newindining2026.html",
+              "type": "official",
+              "date": "2026-10",
+              "note": "New in dining 2026: Yella's, K-Station, Parrilla Del Sol, Mercato A Mano; El Gallo and Ciao Bella closed"
+            },
+            {
+              "url": "https://cmueats.com/",
+              "type": "studentPress",
+              "date": "2026-12",
+              "note": "ScottyLabs CMUEats lists \"CIAO BELLA\" (Cohon Center, 2nd Floor Marketplace); 28 student ratings"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Parrilla del Sol",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false,
+            "cmueatsRatings": 14
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "New fall 2026, second floor of the UC. Re-tiered tenured→grad: 14 CMUEats ratings (Dec 2026).",
+          "evidence": [
+            {
+              "url": "https://apps.studentaffairs.cmu.edu/dining/conceptinfo/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Current dining locations list (37 concepts)"
+            },
+            {
+              "url": "https://www.cmu.edu/dining/news/2026/newindining2026.html",
+              "type": "official",
+              "date": "2026-10",
+              "note": "New in dining 2026: Yella's, K-Station, Parrilla Del Sol, Mercato A Mano; El Gallo and Ciao Bella closed"
+            },
+            {
+              "url": "https://cmueats.com/",
+              "type": "studentPress",
+              "date": "2026-12",
+              "note": "ScottyLabs CMUEats lists \"PARRILLA DEL SOL\" (Cohon Center, Cohon University Center); 14 student ratings"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Mercato a Mano",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "New fall 2026 in Rohr Commons.",
+          "evidence": [
+            {
+              "url": "https://apps.studentaffairs.cmu.edu/dining/conceptinfo/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Current dining locations list (37 concepts)"
+            },
+            {
+              "url": "https://www.cmu.edu/dining/news/2026/newindining2026.html",
+              "type": "official",
+              "date": "2026-10",
+              "note": "New in dining 2026: Yella's, K-Station, Parrilla Del Sol, Mercato A Mano; El Gallo and Ciao Bella closed"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Sweet Plantain",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false,
+            "cmueatsRatings": 20
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Shares the Tahini space in Tartans Pavilion. Re-tiered tenured→grad: 20 CMUEats ratings (Dec 2026).",
+          "evidence": [
+            {
+              "url": "https://apps.studentaffairs.cmu.edu/dining/conceptinfo/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Current dining locations list (37 concepts)"
+            },
+            {
+              "url": "https://cmueats.com/",
+              "type": "studentPress",
+              "date": "2026-12",
+              "note": "ScottyLabs CMUEats lists \"SWEET PLANTAIN\" (Resnik House, Tartans Pavilion, Tahini space); 20 student ratings"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Gingers Express",
+          "aliases": [
+            "Gingers"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "scotty",
+          "tierRationale": "Grab-and-go in Baker Hall and Purnell; closed in 2018 to make room for academic space. Two official Piper sources. Expansion gem (see edge cases).",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2016/october/dining-directory.html",
+              "type": "official",
+              "date": "2016-10",
+              "note": "Piper dining directory 2016"
+            },
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2018/august/dining-news.html",
+              "type": "official",
+              "date": "2018-08",
+              "note": "Piper \"What's Cookin' on Campus\" 2018: openings and closings"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Ola Ola",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true,
+            "cmueatsRatings": 34
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "34 CMUEats ratings, in the CUC: on par with the big CUC spots.",
+          "evidence": [
+            {
+              "url": "https://cmueats.com/",
+              "type": "studentPress",
+              "date": "2026-12",
+              "note": "ScottyLabs CMUEats lists \"OLA OLA\" (Cohon Center, Second Floor); 34 student ratings"
+            },
+            {
+              "url": "https://apps.studentaffairs.cmu.edu/dining/conceptinfo/Concept/138",
+              "type": "official",
+              "date": "2026-12",
+              "note": "CMU Dining concept page"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "The Grill at Scotty's",
+          "aliases": [
+            "Scotty's Grill"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false,
+            "cmueatsRatings": 27
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "27 CMUEats ratings; inside Scotty's Market.",
+          "evidence": [
+            {
+              "url": "https://cmueats.com/",
+              "type": "studentPress",
+              "date": "2026-12",
+              "note": "ScottyLabs CMUEats lists \"THE GRILL at SCOTTY'S\" (Forbes Beeler Apartments, Servery); 27 student ratings"
+            },
+            {
+              "url": "https://apps.studentaffairs.cmu.edu/dining/conceptinfo/Concept/109",
+              "type": "official",
+              "date": "2026-12",
+              "note": "CMU Dining concept page"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Salem's Hot Bar",
+          "aliases": [
+            "Salem's"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false,
+            "cmueatsRatings": 23
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "23 CMUEats ratings; Salem's-run hot bar at Forbes Beeler.",
+          "evidence": [
+            {
+              "url": "https://cmueats.com/",
+              "type": "studentPress",
+              "date": "2026-12",
+              "note": "ScottyLabs CMUEats lists \"SALEM'S HOT BAR\" (Forbes Beeler Apartments, Scotty's Market); 23 student ratings"
+            },
+            {
+              "url": "https://apps.studentaffairs.cmu.edu/dining/conceptinfo/Concept/201",
+              "type": "official",
+              "date": "2026-12",
+              "note": "CMU Dining concept page"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Fire and Stone",
+          "aliases": [
+            "Fire & Stone"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false,
+            "cmueatsRatings": 17
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "17 CMUEats ratings; Resnik pizza concept.",
+          "evidence": [
+            {
+              "url": "https://cmueats.com/",
+              "type": "studentPress",
+              "date": "2026-12",
+              "note": "ScottyLabs CMUEats lists \"FIRE AND STONE\" (Resnik House, Resnik House); 17 student ratings"
+            },
+            {
+              "url": "https://apps.studentaffairs.cmu.edu/dining/conceptinfo/Concept/202",
+              "type": "official",
+              "date": "2026-12",
+              "note": "CMU Dining concept page"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Stack'd Dessert Bar",
+          "aliases": [
+            "Stackd Dessert Bar"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false,
+            "cmueatsRatings": 14
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "14 CMUEats ratings; dessert counter beside Stack'd Underground.",
+          "evidence": [
+            {
+              "url": "https://cmueats.com/",
+              "type": "studentPress",
+              "date": "2026-12",
+              "note": "ScottyLabs CMUEats lists \"STACK'D DESSERT BAR\" (Morewood Gardens, Lower Level); 14 student ratings"
+            },
+            {
+              "url": "https://apps.studentaffairs.cmu.edu/dining/conceptinfo/Concept/190",
+              "type": "official",
+              "date": "2026-12",
+              "note": "CMU Dining concept page"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Baroque Toast",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false,
+            "cmueatsRatings": 8
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "8 CMUEats ratings; small Rohr Commons counter.",
+          "evidence": [
+            {
+              "url": "https://cmueats.com/",
+              "type": "studentPress",
+              "date": "2026-12",
+              "note": "ScottyLabs CMUEats lists \"BAROQUE TOAST - ROHR COMMONS\" (Tepper Building, 2nd Floor); 8 student ratings"
+            },
+            {
+              "url": "https://apps.studentaffairs.cmu.edu/dining/conceptinfo/Concept/210",
+              "type": "official",
+              "date": "2026-12",
+              "note": "CMU Dining concept page"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Crisp and Crust",
+          "aliases": [
+            "Crisp & Crust"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false,
+            "cmueatsRatings": 7
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "7 CMUEats ratings; newer CUC Marketplace counter.",
+          "evidence": [
+            {
+              "url": "https://cmueats.com/",
+              "type": "studentPress",
+              "date": "2026-12",
+              "note": "ScottyLabs CMUEats lists \"CRISP AND CRUST\" (Cohon Center, Marketplace, 2nd floor); 7 student ratings"
+            },
+            {
+              "url": "https://apps.studentaffairs.cmu.edu/dining/conceptinfo/Concept/193",
+              "type": "official",
+              "date": "2026-12",
+              "note": "CMU Dining concept page"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Tepper Eatery",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false,
+            "cmueatsRatings": 4
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "4 CMUEats ratings; the Rohr Commons eatery, rarely named on its own.",
+          "evidence": [
+            {
+              "url": "https://cmueats.com/",
+              "type": "studentPress",
+              "date": "2026-12",
+              "note": "ScottyLabs CMUEats lists \"TEPPER EATERY at ROHR COMMONS\" (Tepper Building, 2nd Floor Eatery); 4 student ratings"
+            },
+            {
+              "url": "https://apps.studentaffairs.cmu.edu/dining/conceptinfo/Concept/154",
+              "type": "official",
+              "date": "2026-12",
+              "note": "CMU Dining concept page"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "E.A.T. (Evenings at Tepper)",
+          "aliases": [
+            "Evenings at Tepper",
+            "EAT at Tepper"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false,
+            "cmueatsRatings": 1
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "1 CMUEats rating; Grubhub-only Tepper dinner service.",
+          "evidence": [
+            {
+              "url": "https://cmueats.com/",
+              "type": "studentPress",
+              "date": "2026-12",
+              "note": "ScottyLabs CMUEats lists \"E.A.T. (EVENINGS AT TEPPER) - ROHR COMMONS\" (Tepper Building, 2nd Floor); 1 student ratings"
+            },
+            {
+              "url": "https://apps.studentaffairs.cmu.edu/dining/conceptinfo/Concept/134",
+              "type": "official",
+              "date": "2026-12",
+              "note": "CMU Dining concept page"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "Stack'd Underground",
+          "reason": "Alias of the existing 'The Underground' (same space); see edge cases."
+        },
+        {
+          "candidate": "Skibo Café",
+          "reason": "Alias of the existing Au Bon Pain answer."
+        },
+        {
+          "candidate": "Evgefstos, City Grill, Creperie, Downtown Deli, Pasta Villaggio, Rice Bowl, Spinning Salads (2016 UC stations)",
+          "reason": "Station names from one 2016 directory; too granular, and nobody remembers them by name."
+        },
+        {
+          "candidate": "SEIber Café",
+          "reason": "Software Engineering Institute café, not used by students; one source."
+        },
+        {
+          "candidate": "E.A.T. (Evenings at Tepper), Grano, Burger412, Build Pizza, Pom and Honey",
+          "reason": "One 2023 listing each, short-lived; could be added later as tenured if a reviewer wants."
+        },
+        {
+          "candidate": "Fire and Stone, Ola Ola, Salem's Hot Bar, The Grill at Scotty's, Baroque Toast, Tepper Eatery",
+          "reason": "On the current list but not checked against a second source; candidates for the next audit."
+        }
+      ]
+    }
+  ]
+}

@@ -36,13 +36,24 @@
   --walkway: #8f9a86;
   --leaf: #2f7a36;
   --trunk: #5b3a22;
-  --steel: #8a93a0;
+  --steel: #5f6875;
   --steel-shine: #eef2f7;
   --statue: #2f3442;
   --pixel: "Press Start 2P", ui-monospace, monospace;
   --body: "VT323", ui-monospace, monospace;
   /* Layout values; game.js overwrites these to match the pixel grid. */
   --fence-w: 720px;
+  --rail-top: 16px;
+  --rail-bottom: 46vh;
+  /* Carnegie tartan, as hard pixel bands: a fine weave for small frames, a broad one for the dock. */
+  --tartan:
+    repeating-linear-gradient(0deg, transparent 0 8px, rgba(0, 0, 0, 0.5) 8px 14px, transparent 14px 18px, rgba(253, 181, 21, 0.9) 18px 20px, transparent 20px 24px),
+    repeating-linear-gradient(90deg, #c41230 0 8px, #1d3b2a 8px 14px, #c41230 14px 18px, #f3ecdf 18px 20px, #c41230 20px 24px);
+  --tartan-lg:
+    repeating-linear-gradient(90deg, transparent 0 12px, rgba(8, 45, 30, 0.8) 12px 24px, transparent 24px 28px, #fdb515 28px 30px, transparent 30px 38px, rgba(12, 20, 60, 0.75) 38px 42px, transparent 42px 46px, #f3ecdf 46px 47px, transparent 47px 52px),
+    repeating-linear-gradient(0deg, transparent 0 12px, rgba(8, 45, 30, 0.8) 12px 24px, transparent 24px 28px, #fdb515 28px 30px, transparent 30px 38px, rgba(12, 20, 60, 0.75) 38px 42px, transparent 42px 46px, #f3ecdf 46px 47px, transparent 47px 52px),
+    linear-gradient(#b3122c, #b3122c);
+  --slate: #0f1c17;
   color-scheme: dark;
 }
 
@@ -74,6 +85,12 @@ body::after { /* CRT scanlines */
 /* Notched pixel borders: hard shadows instead of a rounded border. */
 .px { box-shadow: 0 -4px var(--edge), 0 4px var(--edge), -4px 0 var(--edge), 4px 0 var(--edge), inset 0 4px var(--hi); }
 .px-sm { box-shadow: 0 -2px var(--edge), 0 2px var(--edge), -2px 0 var(--edge), 2px 0 var(--edge); }
+/* A tartan frame around a dark panel: the plaid is the border, the panel is the padding box. */
+.plaid {
+  border: 5px solid transparent;
+  background: linear-gradient(var(--panel), var(--panel)) padding-box, var(--tartan);
+  box-shadow: 0 -3px var(--edge), 0 3px var(--edge), -3px 0 var(--edge), 3px 0 var(--edge), inset 0 0 0 2px var(--edge);
+}
 
 /* ---- World ---- */
 .world { position: fixed; top: 0; left: 0; z-index: 0; display: block; pointer-events: none; will-change: transform; }
@@ -97,6 +114,9 @@ body::after { /* CRT scanlines */
 .tree .px-body { fill: var(--leaf); }
 .tree .px-trunk { fill: var(--trunk); }
 .pole { fill: var(--steel); }
+.pole-edge { fill: var(--edge); }
+.plinth { fill: #b9bdc6; }
+.plinth-hi { fill: #e3e6ec; }
 .pole-shine { fill: var(--steel-shine); }
 .signs .tick { fill: var(--edge); }
 .signs .plate { fill: var(--c); stroke: var(--edge); stroke-width: 1px; }
@@ -104,6 +124,7 @@ body::after { /* CRT scanlines */
 .signs text { fill: var(--edge); }
 
 .walker { color: var(--statue); }
+.statue { --head: #e9c9a8; }
 .walker .px-body { fill: currentColor; }
 .walker .px-head { fill: var(--head, currentColor); }
 .walker .frame-b { display: none; }
@@ -116,7 +137,7 @@ body::after { /* CRT scanlines */
 .float { fill: var(--c); stroke: var(--edge); stroke-width: 1px; paint-order: stroke; animation: float-up 1.6s steps(8) forwards; }
 @keyframes float-up { from { transform: translateY(4px); } 15% { opacity: 1; } to { opacity: 0; transform: translateY(-14px); } }
 
-/* ---- HUD ---- */
+/* ---- HUD: tartan trim, Scotty on the score, and the height rail ---- */
 .hud {
   position: relative;
   z-index: 1;
@@ -124,10 +145,12 @@ body::after { /* CRT scanlines */
   grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
   align-items: start;
   gap: 12px;
-  padding: 14px 20px 8px;
+  padding: 26px 20px 8px;
 }
-.hud-panel { justify-self: start; padding: 8px 12px; background: var(--panel); font-family: var(--pixel); line-height: 1.6; }
-.hud-right { justify-self: end; display: flex; flex-direction: column; align-items: flex-end; gap: 10px; text-align: right; }
+.hud::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 14px; background: var(--tartan); box-shadow: 0 3px var(--edge); }
+.hud-panel { padding: 8px 12px 6px; font-family: var(--pixel); line-height: 1.6; }
+.hud-score { grid-column: 1; justify-self: start; display: flex; flex-direction: column; align-items: flex-start; }
+.hud-score .hud-btn { margin-top: 12px; }
 .hud-btn {
   font-family: var(--pixel);
   font-size: 0.7rem;
@@ -143,23 +166,86 @@ body::after { /* CRT scanlines */
 .hud-label { display: block; font-size: 0.7rem; color: var(--muted); text-transform: uppercase; }
 .hud-value { font-size: 1.15rem; color: var(--gold); white-space: nowrap; }
 .hud-value small { font-size: 0.7rem; color: var(--muted); }
-.hud-title { text-align: center; }
-h1 { /* dark plate: red straight on the blue sky is ~1.4:1 */
+.hud-title { grid-column: 2; text-align: center; }
+h1 {
   display: inline-block;
   margin: 0;
-  padding: 10px 14px 8px;
+  padding: 9px 14px 6px;
   font-family: var(--pixel);
   font-weight: 400;
   font-size: clamp(1rem, 3.2vw, 1.9rem);
-  color: var(--red-hi);
-  background: var(--panel);
-  text-shadow: 3px 3px 0 #6b0a1c;
-  box-shadow: 0 -3px var(--edge), 0 3px var(--edge), -3px 0 var(--edge), 3px 0 var(--edge), inset 0 3px var(--hi);
+  color: #fff;
+  text-shadow: 3px 3px 0 var(--red);
 }
-#subtitle { margin: 6px 0 8px; font-size: 1.15rem; color: #fff; text-shadow: 2px 2px 0 #000; text-transform: uppercase; letter-spacing: 0.06em; }
-.pips { list-style: none; display: flex; justify-content: center; gap: 6px; padding: 0; margin: 0; }
-.pip { width: 16px; height: 16px; background: var(--c, var(--well)); box-shadow: 0 0 0 2px var(--edge); }
-.pip.current { background: var(--well); box-shadow: 0 0 0 2px var(--gold); }
+#subtitle { margin: 8px 0 8px; font-size: 1.15rem; color: #fff; text-shadow: 2px 2px 0 #000; text-transform: uppercase; letter-spacing: 0.06em; }
+/* Rounds are paw prints: three toes and a pad, drawn with four hard-edged background tiles. */
+.pips { list-style: none; display: flex; justify-content: center; gap: 9px; padding: 0; margin: 0; }
+.pips li { filter: drop-shadow(0 2px 0 var(--edge)) drop-shadow(0 -2px 0 var(--edge)) drop-shadow(2px 0 0 var(--edge)) drop-shadow(-2px 0 0 var(--edge)); }
+.pip {
+  --paw: var(--c, #23233a);
+  width: 16px;
+  height: 16px;
+  background:
+    linear-gradient(var(--paw), var(--paw)) 0 2px / 4px 4px no-repeat,
+    linear-gradient(var(--paw), var(--paw)) 6px 0 / 4px 4px no-repeat,
+    linear-gradient(var(--paw), var(--paw)) 12px 2px / 4px 4px no-repeat,
+    linear-gradient(var(--paw), var(--paw)) 2px 8px / 12px 8px no-repeat;
+}
+.pip.current { --paw: var(--gold); animation: hop 0.6s steps(2) infinite; }
+@keyframes hop { 50% { transform: translateY(-3px); } }
+
+/* Scotty: on the score panel he reacts to each answer; on the dock he is the clock. */
+.scotty svg { display: block; width: 72px; height: 44px; overflow: visible; filter: drop-shadow(2px 0 0 #f3ecdf) drop-shadow(-2px 0 0 #f3ecdf) drop-shadow(0 -2px 0 #f3ecdf); }
+.dog-k { fill: #14141c; } .dog-o { fill: #fff; } .dog-r { fill: var(--red); } .dog-y { fill: var(--gold); }
+.dog { height: 44px; margin: 0 0 3px 10px; display: flex; flex-direction: row-reverse; align-items: flex-end; gap: 8px; }
+.dog .scotty { transform: scaleX(-1); } /* faces the pole */
+.bark { align-self: flex-start; font-family: var(--pixel); font-size: 0.5rem; line-height: 1; text-transform: uppercase; white-space: nowrap; padding: 5px 6px 4px; background: #fff; color: #000; box-shadow: 0 0 0 2px #000; }
+.bark:empty { visibility: hidden; }
+[data-mood="wag"] .dog .tail, [data-mood="jump"] .dog .tail { animation: wag 0.3s steps(2) infinite; }
+[data-mood="jump"] .dog svg { animation: jump 0.4s steps(2) infinite; }
+[data-mood="sad"] .dog .tail { transform: translate(1px, 3px); }
+[data-mood="sad"] .dog .dog-o { fill: #14141c; }
+[data-mood="watch"] .dog .head { transform: translateY(-1px); }
+@keyframes wag { 50% { transform: translateX(-1px); } }
+@keyframes jump { 50% { transform: translateY(-8px); } }
+
+/* The height rail: the pole as a gauge, zoned in the tier colors. The tag rides up with the climber. */
+.rail {
+  position: fixed;
+  z-index: 1;
+  right: 20px;
+  top: var(--rail-top);
+  bottom: var(--rail-bottom);
+  width: 176px;
+  display: flex;
+  flex-direction: column;
+  font-family: var(--pixel);
+  pointer-events: none;
+}
+.rail-cap { align-self: flex-start; margin-left: 46px; padding: 5px 10px 2px; }
+.rail-track { position: relative; flex: 1; width: 20px; margin: 26px 0 10px 80px; background: var(--well); box-shadow: 0 0 0 2px var(--edge), 0 0 0 4px var(--hi), 0 0 0 6px var(--edge); }
+.rail-fill { position: absolute; inset: 0; background: linear-gradient(to top, var(--zones)); clip-path: inset(calc((1 - var(--t, 0)) * 100%) 0 0 0); }
+.rail-ticks { position: absolute; inset: 0; width: 8px; background: repeating-linear-gradient(to top, rgba(255, 255, 255, 0.45) 0 2px, transparent 2px 10%); }
+.rail-mark { position: absolute; left: 100%; bottom: calc(var(--h) * 100%); width: 14px; height: 2px; margin-bottom: -1px; background: var(--edge); }
+.rail-mark b { position: absolute; left: 14px; top: -7px; font-weight: 400; font-size: 0.5rem; line-height: 1; text-transform: uppercase; white-space: nowrap; padding: 4px 5px 3px; background: var(--c); color: var(--edge); box-shadow: 0 0 0 2px var(--edge); }
+.rail-peak { position: absolute; left: -6px; right: -6px; bottom: calc(var(--peak, 0) * 100%); height: 2px; margin-bottom: -1px; background: #fff; box-shadow: 0 0 0 1px var(--edge); }
+.rail-cur {
+  position: absolute;
+  right: calc(100% + 14px);
+  bottom: calc(var(--t, 0) * 100%);
+  transform: translateY(50%);
+  min-width: 58px;
+  padding: 6px 6px 4px;
+  text-align: right;
+  font-size: 0.875rem;
+  line-height: 1;
+  white-space: nowrap;
+  color: var(--edge);
+  background: var(--band, var(--ink));
+  box-shadow: 0 0 0 2px var(--edge), 0 0 0 4px var(--gold), 0 0 0 6px var(--edge);
+}
+.rail-cur small { font-size: 0.5rem; }
+.rail-cur::after { content: ""; position: absolute; left: calc(100% + 6px); top: 50%; margin-top: -3px; width: 6px; height: 6px; background: var(--gold); box-shadow: 0 0 0 2px var(--edge); }
 
 /* ---- Dock: prompts and typing sit small at the bottom; the world is the show ---- */
 main {
@@ -173,6 +259,18 @@ main {
 }
 main, .reveal { grid-row: 2; grid-column: 1; }
 body.revealing main { display: none; }
+.dock { position: relative; width: min(540px, 100%); }
+.dock .card { /* the Carnegie tartan as a thick woven frame, the motto stitched on the hem */
+  width: 100%;
+  border: 12px solid transparent;
+  border-bottom-width: 28px;
+  background: linear-gradient(var(--slate), var(--slate)) padding-box, var(--tartan-lg);
+  box-shadow: 0 -4px var(--edge), 0 4px var(--edge), -4px 0 var(--edge), 4px 0 var(--edge), inset 0 0 0 2px var(--edge), inset 0 5px #24392f;
+}
+.motto { position: absolute; left: 50%; bottom: 7px; transform: translateX(-50%); margin: 0; white-space: nowrap; font-family: var(--pixel); font-size: 0.5rem; line-height: 1; letter-spacing: 0.08em; text-transform: uppercase; color: var(--gold); background: var(--edge); padding: 5px 8px 4px; }
+.clock-dog { position: absolute; z-index: 1; bottom: calc(100% + 4px); left: calc(var(--p, 1) * (100% - 54px)); }
+.clock-dog svg { width: 54px; height: 33px; }
+.clock-dog.step svg { transform: translateY(-2px); } /* a little trot */
 .card {
   width: min(540px, 100%);
   max-height: 46vh;
@@ -196,9 +294,9 @@ h2 { margin: 0 0 6px; font-family: var(--pixel); font-weight: 400; font-size: 0.
 .play-top { display: flex; justify-content: space-between; align-items: baseline; margin: 0 0 4px; }
 .play-top .eyebrow { margin: 0; }
 .prompt { font-size: 1.35rem; line-height: 1.2; margin: 0 0 8px; }
-.timer { height: 6px; background: var(--well); margin: 0 0 10px; }
-#bar { height: 100%; background: repeating-linear-gradient(90deg, var(--red-hi) 0 10px, transparent 10px 12px); }
-.clock { color: var(--muted); font-size: 1.1rem; }
+.timer { height: 6px; background: #050b08; margin: 0 0 10px; }
+#bar { height: 100%; background: repeating-linear-gradient(90deg, var(--gold) 0 10px, transparent 10px 12px); }
+.clock { color: #b9c9bf; font-size: 1.1rem; }
 
 form { display: flex; gap: 10px; }
 input {
@@ -208,10 +306,11 @@ input {
   font-size: 1.35rem;
   padding: 4px 10px;
   border: 0;
-  background: var(--well);
-  color: var(--ink);
-  caret-color: var(--gold);
+  background: #f3ecdf;
+  color: #14140f;
+  caret-color: var(--red);
 }
+input::placeholder { color: #6a655a; }
 input:focus { outline: none; box-shadow: 0 -2px var(--gold), 0 2px var(--gold), -2px 0 var(--gold), 2px 0 var(--gold); }
 
 .btn {
@@ -252,10 +351,10 @@ a { color: var(--gold); }
 .scotty { --c: var(--scotty); }
 .miss { --c: var(--miss); }
 
-.nope { min-height: 1.2em; margin: 6px 0 0; color: var(--tryhard); }
+.nope { min-height: 1.2em; margin: 6px 0 0; color: #ffb469; }
 #answer.shake { animation: shake 0.3s steps(3); }
 
-/* ---- Reveal: a small result panel at once, then the Fence grows up and takes over the bottom ---- */
+/* ---- Reveal: the dock gives way; the Fence grows up, takes over the bottom and carries the result ---- */
 .reveal {
   position: relative;
   z-index: 2;
@@ -265,27 +364,6 @@ a { color: var(--gold); }
   justify-content: flex-end;
   align-items: flex-start;
 }
-.result { /* off to the left: the climber has the centre, its tier signs hang to the right */
-  width: min(440px, 36vw);
-  max-height: none;
-  margin: 0 0 12px 24px;
-  padding: 12px 16px;
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
-  column-gap: 14px;
-  align-items: center;
-}
-.result > * { grid-column: 1; }
-.result p { margin: 0 0 4px; }
-.result-line { display: flex; align-items: center; gap: 12px; }
-.reveal-prompt { color: var(--muted); font-size: 1rem; }
-#reveal-tier { animation: pop 0.3s steps(3); }
-@keyframes pop { from { transform: scale(0.4); } }
-.reveal-answer { font-size: 1.7rem; line-height: 1.05; overflow-wrap: anywhere; }
-.reveal-answer:empty, .reveal-points:empty, #reveal-blurb:empty { display: none; }
-.reveal-points { font-family: var(--pixel); font-size: 1.1rem; color: var(--gold); }
-.result #next { grid-column: 2; grid-row: 1 / span 5; }
-
 .final { font-family: var(--pixel); font-size: 1.6rem; color: var(--gold); margin: 0 0 8px; }
 .final small { font-size: 0.8rem; color: var(--muted); }
 .recap { list-style: none; padding: 0; margin: 12px 0; }
@@ -298,39 +376,29 @@ a { color: var(--gold); }
 .takeover {
   align-self: stretch;
   display: flex;
-  justify-content: center; /* on phones the Fence is wider than the screen: both ends crop evenly */
+  flex-direction: column;
+  align-items: center; /* on phones the Fence is wider than the screen: both ends crop evenly */
   overflow: hidden;
   max-height: 0;
   padding: 0;
   background: rgba(5, 5, 8, 0.62);
   box-shadow: 0 -4px var(--edge), inset 0 4px var(--hi);
 }
-.takeover.up { max-height: 80vh; padding: 18px 0 30px; transition: max-height 0.45s steps(9), padding 0.45s steps(9); }
+.takeover.up { max-height: 90vh; padding: 18px 0 30px; transition: max-height 0.45s steps(9), padding 0.45s steps(9); }
 .fence-art { flex: none; width: var(--fence-w); height: auto; overflow: visible; }
 .fence-shadow { fill: #000; opacity: 0.25; }
-.fence-label text { font-family: var(--pixel); font-size: 9px; fill: #fff; }
+.fence-label text { font-family: var(--pixel); fill: #fff; }
 .fence-label .shadow { fill: rgba(0, 0, 0, 0.45); }
 #old-label text:not(.shadow) { fill: rgba(255, 255, 255, 0.85); }
 .lumps rect { fill: #fff; opacity: 0.3; }
 .groove { fill: #000; opacity: 0.15; }
-#drips rect { transform-box: fill-box; transform-origin: top; transform: scaleY(0); }
-#drips.drip rect { animation: drip 0.9s steps(6) forwards; }
-#drips.drip rect:nth-child(2) { animation-delay: 0.3s; }
-#drips.drip rect:nth-child(3) { animation-delay: 0.15s; }
-@keyframes drip { to { transform: scaleY(1); } }
-.splat { animation: splat 0.8s steps(8) forwards; }
-@keyframes splat {
-  50% { transform: translate(var(--dx), var(--dy)); }
-  to { transform: translate(calc(var(--dx) * 1.6), 26px); opacity: 0; }
-}
 .fence-art.gem { animation: shake 0.45s steps(4) 2; }
+.fence-art.thud { animation: thud 0.28s steps(4); } /* the coat lands: one short jolt */
+@keyframes thud { 25% { transform: translate(0, 4px); } 50% { transform: translate(-3px, -2px); } 75% { transform: translate(2px, 1px); } }
+.takeover-row { width: min(var(--fence-w), 100vw - 24px); min-height: 38px; margin-top: 14px; display: flex; align-items: center; justify-content: flex-end; gap: 14px; }
+.reveal-note { flex: 1; margin: 0; color: var(--ink); }
+.reveal-note:empty { display: none; }
 @keyframes shake { 25% { transform: translate(-4px, 0); } 50% { transform: translate(4px, -3px); } 75% { transform: translate(-2px, 2px); } }
-.brush .bristle { fill: var(--paint); }
-.brush .bristle-tip { fill: #000; opacity: 0.25; }
-.brush .ferrule { fill: #c9ced6; }
-.brush .ferrule-hi { fill: #fff; }
-.brush .handle { fill: #b5763e; }
-.brush .handle-end { fill: #7a4a24; }
 
 footer {
   position: fixed;
@@ -345,30 +413,39 @@ footer {
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
 @media (max-width: 699px) {
-  .hud { gap: 8px; padding: 10px 10px 6px; align-items: center; }
+  .hud { gap: 8px; padding: 20px 10px 6px; }
+  .hud::before { height: 10px; }
   .hud-title { grid-row: 1; grid-column: 1 / -1; }
-  .hud > .hud-panel, .hud-right { grid-row: 2; }
-  .hud-right { grid-column: 3; gap: 6px; } /* SFX tucks under Score, clear of the centred climber */
-  .hud-panel { padding: 6px 8px; }
+  /* Scotty and the score move to the right, the rail to the left: the tier signs hang right of the pole */
+  .hud-score { grid-row: 2; grid-column: 3; justify-self: end; align-items: flex-end; }
+  .hud-score .hud-btn { margin-top: 8px; font-size: 0.5rem; }
+  .dog { height: 33px; margin: 0 4px 3px 0; flex-direction: row; gap: 5px; }
+  .dog .scotty { transform: none; }
+  .dog svg { width: 54px; height: 33px; }
+  .plaid { border-width: 4px; }
+  .hud-panel { padding: 6px 8px 4px; }
+  .rail { left: 8px; right: auto; width: 110px; }
+  .rail-cap { margin-left: 0; padding: 4px 6px 1px; }
+  .rail-track { width: 12px; margin: 22px 0 8px 56px; }
+  .rail-ticks { width: 5px; }
+  .rail-cur { min-width: 40px; font-size: 0.625rem; right: calc(100% + 10px); padding: 5px 4px 3px; }
+  .rail-cur small { display: none; }
+  .rail-cur::after { width: 4px; left: calc(100% + 4px); }
+  .rail-mark { width: 10px; }
+  .rail-mark b { left: 10px; top: -4px; width: 10px; height: 10px; padding: 0; font-size: 0; }
+  .dock .card { border-width: 10px; border-bottom-width: 26px; }
   .hud-value { font-size: 0.8rem; }
   .hud-value small { display: none; }
   #subtitle { font-size: 1rem; }
   main { padding: 0 10px 24px; }
   .card { padding: 12px 14px; }
-  .reveal { align-items: center; }
-  .result { width: calc(100% - 20px); margin: 0 0 10px; padding: 10px 12px; grid-template-columns: minmax(0, 1fr); }
-  .result #next { grid-column: 1; grid-row: auto; justify-self: start; margin-top: 6px; }
-  .reveal-answer { font-size: 1.5rem; }
   footer { left: 0; right: 0; text-align: center; }
 }
-@media (max-height: 700px) { /* short screens: keep the verdict, drop the extras */
-  .reveal-prompt, #reveal-blurb { display: none; }
-  .result { padding: 10px 16px; margin-bottom: 8px; }
-  .reveal-answer { font-size: 1.6rem; }
+@media (max-height: 700px) { /* short screens */
   .takeover.up { padding: 10px 0 14px; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .cloud, .float, .splat, .fence-art.gem, #reveal-tier, #answer.shake { animation: none; }
+  .cloud, .float, .fence-art.gem, .fence-art.thud, #reveal-tier, #answer.shake, .pip.current, .dog svg, .dog .tail { animation: none; }
   .takeover.up { transition: none; }
-  #drips.drip rect { animation: none; transform: none; }
+  .clock-dog.step svg { transform: none; }
 }

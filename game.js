@@ -1,4 +1,5 @@
 import PROMPTS from './prompts.js';
+import { createPainter } from './paint.js';
 import { ROUNDS, SECONDS, TIERS, TIER_ORDER, MISS, band, judge, dayNumber, dailyPrompts, randomPrompts, shareText } from './logic.js';
 
 const $ = (id) => document.getElementById(id);
@@ -18,19 +19,20 @@ const HEIGHT = { freshman: 0.16, tryhard: 0.3, upper: 0.46, grad: 0.63, tenured:
 // dock (rest, measured), rising toward the top (peak) so the result and the Fence fit underneath.
 let rest = 0.62;
 let peak = 0.35;
-const cameraAt = (t) => rest + (peak - rest) * t;
-const BRUSH_ROWS = [0, 22, 44]; // three brushes, one per band of the Fence
-// Slow on purpose: the climb and the paint are the show. Enter or a tap skips them.
+const TAKEOVER_EXTRA = 104; // the takeover's padding plus the row under the Fence that holds the Next button
+let cap = 1; // during a reveal: the lowest the climber may sit, so the result and the Fence never hide them
+const cameraAt = (t) => Math.min(rest + (peak - rest) * t, cap);
+// Slow on purpose: the climb and the paint are the show, and they cannot be skipped.
 const climbMs = (dist) => 1200 + 2600 * dist; // a Scotty's Pick takes ~4s to reach the top
-const PAINT = reduceMotion ? { enter: 0, stroke: 500, lag: 0 } : { enter: 450, stroke: 1300, lag: 300 };
+const PAINT_ENTER = reduceMotion ? 0 : 450; // the Fence grows up from the bottom before the first bucket lands
 
 let results = (!unlimited && load()) || [];
 let timer = 0;
 let deadline = 0;
-let paintRun = 0;
 let climbRun = 0;
-let animating = false; // a reveal is still playing
-let fast = false; // the player asked to skip to the end of it
+// Scotty reacts to each answer from the score panel.
+const MOOD = { freshman: 'idle', tryhard: 'idle', upper: 'wag', grad: 'wag', tenured: 'jump', scotty: 'jump' };
+const BARK = { freshman: 'Hm.', tryhard: 'Ok.', upper: 'Nice!', grad: 'Ooh!', tenured: 'Wow!', scotty: 'Woof!!' };
 let meT = 0; // climber's position along the pole, 0..1
 let coat = null; // the Fence's current coat (a tier), shown on the little Fence on the Cut
 let G = null; // current world geometry, rebuilt on resize
@@ -47,20 +49,22 @@ const best = () => Math.max(0, ...results.map((r) => HEIGHT[r.tier] ?? 0));
 function show(id) {
   document.querySelectorAll('.screen').forEach((s) => (s.hidden = s.id !== id));
   document.body.classList.toggle('revealing', id === 'reveal');
+  $('clock-dog').hidden = id !== 'play';
   fitCamera();
 }
 // Stand the climber just above whatever panel is docked at the bottom.
 function fitCamera() {
   if (!$('reveal').hidden) return; // the reveal keeps the framing it started with
-  const top = document.querySelector('main .card').getBoundingClientRect().top;
+  const top = document.querySelector('main .card').getBoundingClientRect().top - ($('clock-dog').hidden ? 0 : 38); // Scotty walks the top edge while the clock runs
   rest = Math.min(0.62, Math.max(0.45, (top - 8) / innerHeight));
   peak = 0.35;
+  cap = 1;
   if (G) placeMe(meT, false);
 }
-// During a reveal, keep the climber above the result panel and the grown Fence (small phones are tight).
+// During a reveal, keep the climber above the grown Fence (small phones are tight).
 function fitReveal() {
-  const below = $('fence').getBoundingClientRect().height + 48 + $('result').offsetHeight + 22;
-  peak = Math.min(0.35, Math.max(0.2, (innerHeight - below) / innerHeight));
+  cap = Math.max(0.2, (innerHeight - (G.fenceH + TAKEOVER_EXTRA + 12)) / innerHeight); // computed, not measured: the Fence is still collapsed
+  peak = Math.min(0.35, cap);
 }
 
 function el(tag, className, text) {
@@ -95,6 +99,7 @@ const SPRITES = {
   puff: ['..####..', '.######.', '########'],
   tree: ['..###..', '.#####.', '#######', '#######', '.#####.', '...t...', '...t...', '...t...'],
 };
+const STATUE_COLORS = ['#ffd24a', '#6fc3ff', '#ffffff', '#6fe08f', '#ffa45c', '#c9a3ff'];
 const PIXEL_CLASS = { '#': 'px-body', h: 'px-head', t: 'px-trunk' };
 
 function sprite(rows, x0, y0, cls, s = 1) {
@@ -114,6 +119,48 @@ function walker(cls) {
   return g;
 }
 
+// Scotty, 18x11: k body, o eye, r/y scarf, T tail. The head and the tail are groups so they can move.
+const SCOTTY = [
+  '....k.k...........',
+  '....kkk.........T.',
+  '..kkkkkk........TT',
+  '.kokkkkk........TT',
+  'kkkkkkkkrrkkkkkkkT',
+  'kkkkkkkkyrkkkkkkkk',
+  'kkkkkkk.rrkkkkkkkk',
+  '.kkkk...kkkkkkkkkk',
+  '..kk....kkkkkkkkk.',
+  '........kk.kk.kk.k',
+  '........kk.kk.kk.k',
+];
+function scotty() {
+  const svg = svgEl('svg', { viewBox: '0 0 18 11', 'shape-rendering': 'crispEdges' });
+  const [tail, body, head] = ['tail', 'body', 'head'].map((cls) => svg.appendChild(svgEl('g', { class: cls })));
+  SCOTTY.forEach((row, y) => [...row].forEach((ch, x) => {
+    if (ch === '.') return;
+    (ch === 'T' ? tail : x < 8 && y < 9 ? head : body).append(svgEl('rect', { x, y, width: 1.02, height: 1.02, class: `dog-${ch === 'T' ? 'k' : ch}` }));
+  }));
+  return svg;
+}
+
+// The altimeter: a mark per tier at its height on the pole, and the track zoned in the tier colors.
+function buildRail() {
+  const start = (tier, i) => (i === TIER_ORDER.length - 1 ? HEIGHT[tier] - 0.04 : HEIGHT[tier]); // the top tier still needs a visible zone
+  const stops = [`var(--miss) 0 ${HEIGHT[TIER_ORDER[0]] * 100}%`];
+  TIER_ORDER.forEach((tier, i) => {
+    const next = TIER_ORDER[i + 1];
+    stops.push(`var(--${tier}) ${start(tier, i) * 100}% ${(next ? start(next, i + 1) : 1) * 100}%`);
+  });
+  $('rail').style.setProperty('--zones', stops.join(', '));
+  $('rail-marks').replaceChildren(...TIER_ORDER.map((tier) => {
+    const mark = el('span', `rail-mark ${tier}`);
+    mark.style.setProperty('--h', HEIGHT[tier]);
+    mark.append(el('b', '', TIERS[tier].short));
+    return mark;
+  }));
+}
+const tierAt = (t) => TIER_ORDER.findLast((tier) => HEIGHT[tier] <= t + 0.001);
+
 // --- The world: a zoomed-in campus about three screens tall. One art pixel is u screen pixels. ---
 
 function layout() {
@@ -124,7 +171,7 @@ function layout() {
   const W = Math.ceil(vw / u);
   const H = Math.ceil(vh / u);
   const TH = H + Math.round(H * 2.2); // the top of the pole starts well out of view
-  const lawn = Math.round(H * 0.62); // deep enough that the camera can lift the climber above a tall dock
+  const lawn = Math.round(H * (narrow ? 0.8 : 0.62)); // deep enough that the camera can lift the climber above a tall dock, or a phone's result panel
   const ground = TH - lawn;
   const lean = Math.round(W * 0.04);
   const pole = [ // centre stage, leaning gently into the sky
@@ -139,6 +186,10 @@ function layout() {
   p = Math.max(1, Math.min(p, (vh - 340) / 66)); // short screens: leave room for the HUD and the result
   if (p >= 3) p = Math.floor(p * 2) / 2; // half-pixel steps keep the pixel art even
   root.style.setProperty('--fence-w', `${Math.round(160 * p)}px`);
+  G.fenceH = Math.round(66 * p);
+  // The height rail hangs below the title on phones, and always stops above the dock, the result and the Fence.
+  root.style.setProperty('--rail-top', `${narrow ? Math.round(document.querySelector('.hud-title').getBoundingClientRect().bottom) + 12 : 16}px`);
+  root.style.setProperty('--rail-bottom', `${Math.round(Math.max(66 * p + TAKEOVER_EXTRA + 20, vh * 0.46 + 44))}px`);
 
   buildWorld();
   fitCamera();
@@ -232,15 +283,24 @@ function buildWorld() {
   cut.style.setProperty('--coat', coat ? `var(--${coat})` : 'var(--fence-base)');
 
   // Walking to the Sky
+  // A thick steel pole with a dark outline, so it reads against the sky and the buildings alike.
+  const half = s + 1;
   let polePath = '';
+  let edge = '';
   let shine = '';
   for (let y = pole[1].y; y <= pole[0].y; y++) {
     const x = Math.round(along((pole[0].y - y) / (pole[0].y - pole[1].y)).x);
-    polePath += `M${x - s} ${y}h${2 * s + 1}v1h-${2 * s + 1}z`;
-    shine += `M${x} ${y}h1v1h-1z`;
+    edge += `M${x - half - 1} ${y}h${2 * half + 3}v1h-${2 * half + 3}z`;
+    polePath += `M${x - half} ${y}h${2 * half + 1}v1h-${2 * half + 1}z`;
+    shine += `M${x - 1} ${y}h2v1h-2z`;
   }
+  const [base, tip] = pole;
   const poleG = svgEl('g');
-  poleG.append(svgEl('path', { class: 'pole', d: polePath }), svgEl('path', { class: 'pole-shine', d: shine }));
+  poleG.append(
+    svgEl('path', { class: 'pole-edge', d: edge }), svgEl('path', { class: 'pole', d: polePath }), svgEl('path', { class: 'pole-shine', d: shine }),
+    R(tip.x - half - 1, tip.y - 1, 2 * half + 3, 1, 'pole-edge'), // capped at the top
+    R(base.x - 12, base.y - 2, 25, 6, 'pole-edge'), R(base.x - 11, base.y - 1, 23, 4, 'plinth'), R(base.x - 11, base.y - 1, 23, 1, 'plinth-hi'), // and set in a concrete footing
+  );
 
   // A sign at each tier's height, so you can see how high a rarer answer would have taken you.
   const signs = svgEl('g', { class: 'signs' });
@@ -257,6 +317,7 @@ function buildWorld() {
   for (const t of [0.08, 0.23, 0.38, 0.54, 0.71, 0.88]) {
     const p = along(t);
     const w = walker('statue');
+    w.style.color = STATUE_COLORS[statues.childElementCount % STATUE_COLORS.length]; // the real figures are painted, life-size people
     w.setAttribute('transform', `translate(${Math.round(p.x)} ${Math.round(p.y)})`);
     statues.append(w);
   }
@@ -282,6 +343,9 @@ function placeMe(t, striding) {
   const cam = Math.min(Math.max(y - Math.round(G.H * cameraAt(t)), 0), G.TH - G.H);
   $('world').style.transform = `translate3d(0, ${-cam * G.u}px, 0)`;
   $('feet').textContent = Math.round(t * 100); // the sculpture is 100 ft tall
+  const reached = tierAt(t);
+  $('rail').style.setProperty('--t', Math.round(t * 100) / 100);
+  $('rail').style.setProperty('--band', reached ? `var(--${reached})` : 'var(--ink)');
 }
 
 function climbTo(target, done, dur = climbMs(Math.abs(target - meT))) {
@@ -298,7 +362,7 @@ function climbTo(target, done, dur = climbMs(Math.abs(target - meT))) {
   let lastStep = 0;
   const step = (now) => {
     if (run !== climbRun) return;
-    const k = fast ? 1 : Math.min(1, (now - start) / dur);
+    const k = Math.min(1, (now - start) / dur);
     meT = from + (target - from) * (1 - Math.cos(Math.PI * k)) / 2; // eases off the ground and into the tier
     const n = Math.floor((now - start) / 170);
     placeMe(meT, k < 1 && n % 2 === 0);
@@ -320,97 +384,75 @@ function floatPoints(r) {
   $('world').append(pop);
 }
 
-// --- The Fence takeover: three brushes paint the new tier's color over the previous coat ---
+// --- The Fence takeover: buckets of the new tier's color land on the previous coat (paint.js) ---
 
-function setLabel(id, text) {
-  $(id).querySelectorAll('text').forEach((t) => (t.textContent = text.toUpperCase()));
-}
+const painter = createPainter({ fence: $('fence'), wet: $('wet-path'), inside: $('paint-in'), outside: $('paint-out'), sparks: $('splats') });
+const coatColor = (tier) => (tier ? `var(--${tier})` : 'var(--fence-base)');
 
-function setFence(tier) {
-  coat = tier;
-  $('cut-fence')?.style.setProperty('--coat', tier ? `var(--${tier})` : 'var(--fence-base)');
-  $('old-coat').style.fill = tier ? `var(--${tier})` : 'var(--fence-base)';
-  setLabel('old-label', tier ? TIERS[tier].name : 'Paint me');
-  BRUSH_ROWS.forEach((_, i) => $(`wet-${i}`).setAttribute('width', 0));
-}
-
-function makeBrushes() {
-  $('brushes').replaceChildren(...BRUSH_ROWS.map(() => {
-    const b = svgEl('g', { class: 'brush' });
-    b.append(R(-6, 0, 6, 22, 'bristle'), R(-6, 0, 2, 22, 'bristle-tip'), R(0, 3, 3, 16, 'ferrule'), R(1, 3, 1, 16, 'ferrule-hi'));
-    for (let i = 0; i < 6; i++) b.append(R(3 + i * 2, 8 - i * 2, 3, 5, 'handle'));
-    b.append(R(14, -6, 4, 5, 'handle-end'));
-    return b;
-  }));
-}
-
-function splat(x, y0, color, n) {
-  for (let i = 0; i < n; i++) {
-    const p = R(Math.round(x - 4 + Math.random() * 6), Math.round(y0 + 2 + Math.random() * 18), 2, 2, 'splat');
-    p.style.fill = color;
-    p.style.setProperty('--dx', `${Math.round(Math.random() * 20 - 10)}px`);
-    p.style.setProperty('--dy', `${Math.round(-4 - Math.random() * 14)}px`);
-    p.addEventListener('animationend', () => p.remove());
-    $('splats').append(p);
+// What gets written on the Fence: the tier, the answer and the points, sized to fit the rail.
+// Press Start 2P is monospace and one em wide, so a line of n characters at size s is n * s wide.
+function fenceLines(r) {
+  if (!r?.tier) return [{ text: 'Paint me', y: 34, size: 9 }];
+  const room = Math.min(146, (innerWidth / G.fenceH) * 66 - 10); // phones crop the Fence's ends
+  const fit = (text, most) => Math.min(most, Math.floor((room / text.length) * 10) / 10);
+  const name = TIERS[r.tier].name;
+  const points = `+${r.points}`;
+  let rows = [r.answer];
+  if (fit(r.answer, 10) < 6 && r.answer.includes(' ')) { // a long answer wraps at the space nearest its middle
+    const mid = r.answer.length / 2;
+    const at = [...r.answer.matchAll(/ /g)].map((m) => m.index).sort((a, b) => Math.abs(a - mid) - Math.abs(b - mid))[0];
+    rows = [r.answer.slice(0, at), r.answer.slice(at + 1)];
   }
+  if (rows.length === 1) return [{ text: name, y: 20, size: fit(name, 6) }, { text: rows[0], y: 34, size: fit(rows[0], 10) }, { text: points, y: 46, size: 7 }];
+  const size = Math.min(...rows.map((t) => fit(t, 8)));
+  return [{ text: name, y: 18, size: fit(name, 5) }, { text: rows[0], y: 28, size }, { text: rows[1], y: 29 + size, size }, { text: points, y: 47, size: 6 }];
 }
 
-// Always animates: reduced motion gets one short, splatter-free pass.
-function paintCoat(tier, prevTier, done) {
-  const run = ++paintRun;
-  const color = tier ? `var(--${tier})` : 'transparent';
-  setFence(prevTier);
-  $('fence').classList.remove('gem');
-  $('new-coat').style.fill = color;
-  setLabel('new-label', tier ? TIERS[tier].name : '');
-  $('drips').style.fill = color;
-  $('drips').classList.remove('drip');
-  $('brushes').style.setProperty('--paint', tier ? color : 'var(--fence-base)'); // a miss is a dry brush
-  $('brushes').setAttribute('visibility', 'visible');
+function setLabel(id, lines) {
+  $(id).replaceChildren(...lines.flatMap(({ text, y, size }) => ['shadow', ''].map((cls, i) => {
+    const t = svgEl('text', { x: 81 - i, y: y + 1 - i, 'text-anchor': 'middle', class: cls }, text.toUpperCase());
+    t.style.fontSize = `${size}px`;
+    return t;
+  })));
+}
+
+// `last` is the result whose coat the Fence is wearing (null: bare wood).
+function setFence(last) {
+  coat = last?.tier;
+  $('cut-fence')?.style.setProperty('--coat', coatColor(coat));
+  $('old-coat').style.fill = coatColor(coat);
+  setLabel('old-label', fenceLines(last));
+  painter.reset();
+}
+
+// Always animates: reduced motion gets one short, splash-free pass. A miss only shakes a few flakes loose.
+// The coat carries the result: the tier, the answer and the points appear as the paint lands.
+function paintCoat(r, last, done) {
+  const tier = r.tier;
+  setFence(last);
+  $('fence').classList.remove('gem', 'thud');
+  $('new-coat').style.fill = coatColor(tier);
+  setLabel('new-label', tier ? fenceLines(r) : []);
+  $('reveal-note').textContent = tier ? '' : `${MISS.name} · +0 · The clock beat you to it.`;
   $('takeover').classList.add('up');
-  const { enter, stroke: dur, lag } = PAINT;
-  const brushes = [...$('brushes').children];
-  const lastSplat = BRUSH_ROWS.map(() => -99);
-  const started = BRUSH_ROWS.map(() => false);
-  const start = performance.now();
-  const step = (now) => {
-    if (run !== paintRun) return; // a newer coat took over
-    const t = fast ? Infinity : now - start - enter;
-    let finished = true;
-    BRUSH_ROWS.forEach((y, i) => {
-      const k = Math.min(1, Math.max(0, (t - i * lag) / dur));
-      if (k < 1) finished = false;
-      if (k > 0 && k < 1 && !started[i]) {
-        started[i] = true;
-        sfx.stroke(dur * (1 - k), !tier);
-      }
-      const x = Math.round((-8 + ((1 - Math.cos(Math.PI * k)) / 2) * 184) / 2) * 2; // 2-pixel steps
-      const bob = k > 0 && k < 1 ? Math.floor(x / 4) & 1 : 0;
-      brushes[i].setAttribute('transform', `translate(${x} ${y + bob})`);
-      $(`wet-${i}`).setAttribute('width', tier ? Math.max(0, x - 2) : 0);
-      if (tier && !reduceMotion && x > 0 && x < 160 && x - lastSplat[i] >= 8) {
-        lastSplat[i] = x;
-        splat(x, y, color, 2);
-      }
-    });
-    if (!finished) {
-      requestAnimationFrame(step);
-      return;
-    }
-    $('brushes').setAttribute('visibility', 'hidden');
-    if (tier) $('drips').classList.add('drip');
-    if (tier === 'scotty' && !reduceMotion) {
-      $('fence').classList.add('gem');
-      for (let i = 0; i < 8; i++) splat(10 + i * 19, 20, 'var(--gold)', 2);
-    }
-    if (tier) sfx.painted(tier);
-    if (tier) { // the little Fence on the Cut takes the new coat too
-      coat = tier;
-      $('cut-fence').style.setProperty('--coat', `var(--${tier})`);
+  painter.paint({
+    color: tier ? coatColor(tier) : null,
+    flake: coatColor(last?.tier),
+    reduce: reduceMotion,
+    delay: PAINT_ENTER,
+    on: { throw: (small) => sfx.splash(small) },
+  }, () => {
+    if (tier) {
+      sfx.painted(tier);
+      coat = tier; // the little Fence on the Cut takes the new coat too
+      $('cut-fence').style.setProperty('--coat', coatColor(tier));
+      // The only flourish: the Fence takes the weight of the wet coat with a jolt (a bigger one for the gem).
+      void $('fence').getBoundingClientRect();
+      $('fence').classList.add(tier === 'scotty' ? 'gem' : 'thud');
+      try { navigator.vibrate?.(tier === 'scotty' ? [40, 60, 80] : 30); } catch { /* no haptics here */ }
     }
     done();
-  };
-  requestAnimationFrame(step);
+  });
 }
 
 // --- Sound: tiny synthesized chiptune effects, no audio files ---
@@ -484,8 +526,11 @@ const sfx = {
     [0, 4, 7, 12, 16, 19, 24].slice(0, rank + 2).forEach((n, i) => beep(NOTE(n), 0.16, { vol: 0.045, at: i * 0.09 }));
     if (tier === 'scotty') [24, 28, 31, 36].forEach((n, i) => beep(NOTE(n), 0.3, { type: 'triangle', vol: 0.05, at: 0.7 + i * 0.12 }));
   },
-  stroke: (ms, dry) => hiss(ms / 1000, { vol: dry ? 0.025 : 0.06, freq: 1500 + Math.random() * 700 }),
-  painted: () => { beep(NOTE(12), 0.12, { vol: 0.04 }); beep(NOTE(19), 0.25, { vol: 0.04, at: 0.1 }); },
+  splash(small) { // a wet slap: a low thud under a short burst of noise
+    beep(small ? 190 : 120, 0.12, { type: 'triangle', vol: small ? 0.05 : 0.08, to: 55 });
+    hiss(small ? 0.12 : 0.22, { vol: small ? 0.04 : 0.07, freq: 700 + Math.random() * 600 });
+  },
+  painted: () => { beep(90, 0.18, { type: 'triangle', vol: 0.09, to: 45 }); beep(NOTE(12), 0.12, { vol: 0.04 }); beep(NOTE(19), 0.25, { vol: 0.04, at: 0.1 }); }, // a thud, then two notes
 };
 
 function setSound(on, keep = true) {
@@ -498,14 +543,13 @@ function setSound(on, keep = true) {
 // --- Rounds ---
 
 function renderPips() {
+  $('rail').style.setProperty('--peak', best()); // a line on the rail at the day's best height
   $('pips').replaceChildren(...prompts.map((_, i) =>
     el('li', i < results.length ? `pip ${results[i].tier ?? 'miss'}` : i === results.length && !$('play').hidden ? 'pip current' : 'pip')));
 }
 
 function startRound() {
-  ++paintRun; // stop a reveal that is still playing
-  animating = false;
-  fast = false;
+  painter.reset(); // stop a coat that is still going on
   $('takeover').classList.remove('up');
   const n = results.length;
   $('round').textContent = `Prompt ${n + 1} of ${ROUNDS}`;
@@ -513,6 +557,8 @@ function startRound() {
   $('answer').value = '';
   $('nope').textContent = '';
   $('paint').disabled = true;
+  $('hud').dataset.mood = 'idle';
+  $('bark').textContent = '';
   show('play');
   renderPips();
   $('answer').focus();
@@ -527,7 +573,10 @@ function tick() {
   const secs = Math.ceil(left);
   if (secs <= 5 && secs > 0 && String(secs) !== $('clock').textContent) sfx.tick(); // the last five seconds count down
   $('clock').textContent = secs;
-  $('bar').style.width = `${Math.ceil((left / SECONDS) * 25) * 4}%`; // drains one segment at a time
+  const segs = Math.ceil((left / SECONDS) * 25); // drains one segment at a time
+  $('bar').style.width = `${segs * 4}%`;
+  $('clock-dog').style.setProperty('--p', segs / 25);
+  $('clock-dog').classList.toggle('step', segs % 2 === 1);
   if (left === 0) submit(); // time's up: whatever is typed counts, if it is on the list
 }
 
@@ -550,17 +599,16 @@ function submit() {
   clearInterval(timer);
   $('answer').blur(); // drops the phone keyboard so the reveal has room
   const p = prompts[results.length];
-  const prevTier = results.findLast((x) => x.tier)?.tier;
+  const last = results.findLast((x) => x.tier);
   const r = { ...judge(p, $('answer').value), gem: p.scotty.split('|')[0] };
   results.push(r);
   save();
 
-  // The result shows at once; the climb and the paint play out behind it.
+  // The score and the round's paw update at once; the tier, answer and points are painted onto the Fence.
   const tier = r.tier ? TIERS[r.tier] : MISS;
   $('reveal-round').textContent = `Prompt ${results.length} of ${ROUNDS}`;
   $('reveal-prompt').textContent = p.q;
   $('reveal-tier').textContent = tier.name;
-  $('reveal-tier').className = `badge ${r.tier ?? 'miss'}`;
   $('reveal-answer').textContent = r.answer ? `“${r.answer}”` : '(no answer)';
   $('reveal-points').textContent = `+${r.points}`;
   $('reveal-blurb').textContent = r.tier ? tier.blurb : 'The clock beat you to it.';
@@ -570,15 +618,20 @@ function submit() {
   fitReveal();
   renderPips();
 
-  animating = true;
-  fast = false;
+  $('next').disabled = true; // no moving on until the climb and the paint have played out
+  $('hud').dataset.mood = r.tier ? 'watch' : 'sad';
+  $('bark').textContent = r.tier ? '' : 'Grr..';
   if (r.tier) sfx.go();
   else sfx.miss();
   climbTo(r.tier ? HEIGHT[r.tier] : 0, () => {
-    if (r.tier) sfx.land(r.tier);
+    if (r.tier) {
+      sfx.land(r.tier);
+      $('hud').dataset.mood = MOOD[r.tier];
+      $('bark').textContent = BARK[r.tier];
+    }
     floatPoints(r);
-    paintCoat(r.tier, prevTier, () => {
-      animating = false;
+    paintCoat(r, last, () => {
+      $('next').disabled = false;
       $('next').focus();
     });
   });
@@ -624,14 +677,6 @@ $('form').addEventListener('submit', (e) => {
 $('begin').addEventListener('click', startRound);
 $('sound').addEventListener('click', () => setSound(!soundOn));
 $('next').addEventListener('click', () => (results.length === ROUNDS ? summary() : startRound()));
-// Enter, or a tap anywhere on the reveal, skips the rest of it.
-addEventListener('keydown', (e) => {
-  if (e.key === 'Enter' && !e.repeat && animating && document.activeElement !== $('next')) {
-    e.preventDefault();
-    fast = true;
-  }
-});
-$('reveal').addEventListener('click', (e) => animating && e.target !== $('next') && (fast = true));
 $('share').addEventListener('click', async () => {
   const text = shareText(label, results, location.origin + location.pathname);
   try {
@@ -648,10 +693,11 @@ addEventListener('resize', () => {
   resizeTimer = setTimeout(layout, 150);
 });
 
-makeBrushes();
+document.querySelectorAll('[data-scotty]').forEach((e) => e.append(scotty()));
+buildRail();
 setSound(soundOn, false);
 layout();
-setFence(results.findLast((x) => x.tier)?.tier);
+setFence(results.findLast((x) => x.tier));
 $('score').textContent = total();
 if (results.length === ROUNDS) summary();
 else {

@@ -1,0 +1,442 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mellion: prompt box variants</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap">
+<style>
+/* Self-contained prototype: nothing here is imported from the game. Tokens copied from style.css :root. */
+:root {
+  --panel: #15151f; --well: #0d0d13; --edge: #050508; --hi: #34344a;
+  --ink: #f3ecdf; --muted: #a39fb3;
+  --red: #c41230; --red-hi: #ff3355; --red-deep: #4a0613; --gold: #fdb515; --tryhard: #ff9a3c;
+  --pixel: "Press Start 2P", ui-monospace, monospace;
+  --body: "VT323", ui-monospace, monospace;
+  --w: 600px;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body { margin: 0; padding: 20px 16px 60px; background: #1b1b26; color: var(--ink); font-family: var(--body); font-size: 20px; line-height: 1.3; }
+body.phone { --w: 375px; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/* ---- Page chrome ---- */
+.page-head { max-width: 1240px; margin: 0 auto 18px; }
+.page-head h1 { font-family: var(--pixel); font-weight: 400; font-size: 16px; line-height: 1.6; margin: 0 0 6px; color: var(--gold); }
+.page-head p { margin: 0 0 12px; color: var(--muted); max-width: 70ch; }
+.tools { display: flex; flex-wrap: wrap; gap: 12px; }
+.tool { font-family: var(--pixel); font-size: 10px; text-transform: uppercase; padding: 10px 12px; border: 0; background: var(--panel); color: var(--muted); cursor: pointer; box-shadow: 0 -2px var(--edge), 0 2px var(--edge), -2px 0 var(--edge), 2px 0 var(--edge); }
+.tool[aria-pressed="true"] { color: var(--edge); background: var(--gold); }
+.tool:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+.grid { max-width: 1240px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 28px 24px; justify-content: center; }
+.cell { width: var(--w); max-width: 100%; margin: 0; }
+.cell h2 { font-family: var(--pixel); font-weight: 400; font-size: 11px; line-height: 1.6; margin: 0 0 8px; color: #fff; text-transform: uppercase; }
+.cell h2 small { font-size: 8px; color: var(--edge); background: var(--gold); padding: 3px 5px; margin-left: 6px; vertical-align: 1px; }
+.cell h2 small.extra { background: var(--muted); }
+.cell figcaption { margin-top: 8px; font-size: 18px; line-height: 1.2; color: #d6d2e0; }
+.cell figcaption b { color: var(--gold); font-weight: 400; }
+
+/* ---- Backdrop: approximates the game world (sky bands, lawn, the pole) ---- */
+.stage {
+  position: relative; container-type: inline-size;
+  min-height: 310px; display: flex; align-items: flex-end; justify-content: center;
+  padding: 0 12px 26px; overflow: hidden;
+  background: linear-gradient(to bottom, #2f6fc4 0 11%, #3a7fd0 11% 22%, #4d93dc 22% 33%, #66a8e6 33% 43%, #86bfee 43% 51%, #a9d4f4 51% 58%, #7cc35a 58% 60%, #4e8f3a 60% 100%);
+}
+.stage::before { /* Walking to the Sky pole */
+  content: ""; position: absolute; left: calc(50% - 5px); top: 0; height: 62%; width: 10px;
+  background: linear-gradient(90deg, #eef2f7 0 3px, #8a93a0 3px);
+}
+.stage::after { /* CRT scanlines, as in the game */
+  content: ""; position: absolute; inset: 0; pointer-events: none; z-index: 5;
+  background: repeating-linear-gradient(to bottom, rgba(0, 0, 0, 0.12) 0 1px, transparent 1px 3px);
+}
+.bld { position: absolute; bottom: 40%; width: 96px; height: 60px; background: repeating-linear-gradient(90deg, transparent 0 10px, #ffd970 10px 18px, transparent 18px 24px) 0 14px / 100% 10px no-repeat, repeating-linear-gradient(90deg, transparent 0 10px, #ffd970 10px 18px, transparent 18px 24px) 0 34px / 100% 10px no-repeat, #b8875a; box-shadow: 0 -6px #5e4636; }
+.bld.l { left: 6%; } .bld.r { right: 4%; height: 78px; background-color: #a3744c; }
+.tuft { position: absolute; width: 8px; height: 4px; background: #3c7a2c; box-shadow: 4px -4px #3c7a2c; }
+@container (max-width: 480px) { .bld { width: 72px; } }
+
+/* ---- Base dock = the CURRENT #play panel (variant 0), every variant overrides from here ---- */
+.dock { position: relative; z-index: 1; width: min(540px, 100%); padding: 14px 18px; font-size: 18.4px; line-height: 1.4; color: var(--ink); background: rgba(21, 21, 31, 0.9); box-shadow: 0 -4px var(--edge), 0 4px var(--edge), -4px 0 var(--edge), 4px 0 var(--edge), inset 0 4px var(--hi); }
+.dock p { margin: 0; }
+.dock i { position: absolute; display: block; pointer-events: none; }
+.dock .top { display: flex; justify-content: space-between; align-items: baseline; margin: 0 0 4px; }
+.eyebrow { font-family: var(--pixel); font-size: 11.2px; color: var(--gold); letter-spacing: 0.1em; text-transform: uppercase; }
+.clock { color: var(--muted); font-size: 17.6px; white-space: nowrap; }
+.dock .prompt { font-size: 21.6px; line-height: 1.2; margin: 0 0 8px; }
+.timer { position: relative; height: 6px; background: var(--well); margin: 0 0 10px; }
+.bar { height: 100%; width: 100%; background: repeating-linear-gradient(90deg, var(--red-hi) 0 10px, transparent 10px 12px); }
+.ascii { display: none; }
+.dock form { display: flex; gap: 10px; margin: 0; }
+.field { flex: 1; min-width: 0; display: flex; align-items: center; }
+.dock input { flex: 1; min-width: 0; width: 100%; font-family: var(--body); font-size: 21.6px; line-height: 1.3; padding: 4px 10px; border: 0; border-radius: 0; background: var(--well); color: var(--ink); caret-color: var(--gold); box-shadow: 0 -2px var(--edge), 0 2px var(--edge), -2px 0 var(--edge), 2px 0 var(--edge); }
+.dock input:focus { outline: none; box-shadow: 0 -2px var(--gold), 0 2px var(--gold), -2px 0 var(--gold), 2px 0 var(--gold); }
+.btn { position: relative; font-family: var(--pixel); font-size: 11.2px; text-transform: uppercase; padding: 11px 14px; border: 0; border-radius: 0; background: var(--red); color: #fff; cursor: pointer; box-shadow: 0 -3px var(--edge), 0 3px var(--edge), -3px 0 var(--edge), 3px 0 var(--edge), inset 0 -4px rgba(0, 0, 0, 0.35), inset 0 3px rgba(255, 255, 255, 0.2); }
+.btn:hover { background: #d8173a; }
+.btn:active { transform: translateY(2px); }
+.btn:disabled { opacity: 0.45; cursor: not-allowed; transform: none; }
+.btn:focus-visible { outline: 3px solid var(--gold); outline-offset: 5px; }
+.dock .nope { min-height: 1.2em; line-height: 1.2; margin: 6px 0 0; color: var(--tryhard); }
+.field.shake { animation: shake 0.3s steps(3); }
+@keyframes shake { 25% { transform: translate(-4px, 0); } 50% { transform: translate(4px, -3px); } 75% { transform: translate(-2px, 2px); } }
+@container (max-width: 480px) { .dock { padding: 12px 14px; } }
+@media (prefers-reduced-motion: reduce) { .field.shake { animation: none; } }
+
+/* ================= 1. MINIMALIST: no box at all, only tight caption plates ================= */
+.v-min { background: none; box-shadow: none; padding: 0 2px; }
+.v-min .top { margin-bottom: 6px; align-items: center; }
+.v-min .eyebrow { background: var(--edge); color: #fff; padding: 5px 6px 4px; font-size: 9.6px; }
+.v-min .clock { background: var(--edge); color: #fff; padding: 0 6px; }
+.v-min .prompt { display: inline; background: var(--edge); color: #fff; padding: 2px 8px; line-height: 1.5; font-size: 23px; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+.v-min .timer { height: 4px; margin: 8px 0 8px; background: rgba(5, 5, 8, 0.55); }
+.v-min .bar { background: #fff; }
+.v-min form { gap: 6px; }
+.v-min input { background: rgba(5, 5, 8, 0.82); color: #fff; caret-color: #fff; box-shadow: inset 0 -2px #fff; }
+.v-min input::placeholder { color: #b9b9c6; }
+.v-min input:focus { background: var(--edge); box-shadow: inset 0 -4px var(--gold); }
+.v-min .btn { background: var(--edge); color: #fff; box-shadow: inset 0 -2px #fff; padding: 9px 12px; }
+.v-min .btn:hover { background: #fff; color: var(--edge); }
+.v-min .btn:disabled { opacity: 1; color: #8e8e9c; box-shadow: inset 0 -2px #8e8e9c; background: rgba(5, 5, 8, 0.82); }
+.v-min .nope { margin-top: 6px; }
+.v-min .nope span { background: var(--edge); color: #ffb469; padding: 1px 8px; }
+
+/* ================= 2. VERY RED ================= */
+.v-red { background: var(--red); color: #fff; padding: 0 18px 12px; box-shadow: 0 -4px var(--red-deep), 0 4px var(--red-deep), -4px 0 var(--red-deep), 4px 0 var(--red-deep), 8px 8px 0 rgba(74, 6, 19, 0.55), inset 0 -4px #8e0c22; }
+.v-red .top { margin: 0 -18px 10px; padding: 9px 18px 7px; background: #8e0c22; box-shadow: inset 0 4px var(--red-hi), 0 4px var(--red-deep); align-items: center; }
+.v-red .eyebrow { color: #fff; }
+.v-red .clock { font-family: var(--pixel); font-size: 11.2px; color: var(--red-deep); background: var(--gold); padding: 5px 6px 4px; }
+.v-red .prompt { font-size: 24px; color: #fff; text-shadow: 2px 2px 0 #6b0a1c; }
+.v-red .timer { height: 10px; background: var(--red-deep); }
+.v-red .bar { background: repeating-linear-gradient(90deg, var(--gold) 0 10px, transparent 10px 12px); }
+.v-red input { background: #fff6e6; color: #2a0810; caret-color: var(--red); box-shadow: 0 -3px var(--red-deep), 0 3px var(--red-deep), -3px 0 var(--red-deep), 3px 0 var(--red-deep); }
+.v-red input::placeholder { color: #8a5a60; }
+.v-red input:focus { box-shadow: 0 -4px var(--gold), 0 4px var(--gold), -4px 0 var(--gold), 4px 0 var(--gold); }
+.v-red .btn { background: var(--gold); color: #2a0810; box-shadow: 0 -3px var(--red-deep), 0 3px var(--red-deep), -3px 0 var(--red-deep), 3px 0 var(--red-deep), inset 0 -4px #c98a00, inset 0 3px #ffe08a; }
+.v-red .btn:hover { background: #ffc93f; }
+.v-red .btn:focus-visible { outline-color: #fff; }
+.v-red .btn:disabled { opacity: 1; background: #8e0c22; color: #ffb3c0; box-shadow: 0 -3px var(--red-deep), 0 3px var(--red-deep), -3px 0 var(--red-deep), 3px 0 var(--red-deep); }
+.v-red .nope { margin-top: 8px; }
+.v-red .nope span { background: var(--red-deep); color: #ffe9a8; padding: 1px 8px; }
+@container (max-width: 480px) { .v-red { padding: 0 14px 10px; } .v-red .top { margin: 0 -14px 8px; padding: 8px 14px 6px; } }
+
+/* ================= 3. CMU: tartan frame, Scotty walks the top edge, motto on the hem ================= */
+.v-cmu {
+  --tg: rgba(8, 45, 30, 0.8); --tn: rgba(12, 20, 60, 0.75);
+  padding: 12px 12px 28px; background-color: #b3122c;
+  background-image:
+    repeating-linear-gradient(90deg, transparent 0 12px, var(--tg) 12px 24px, transparent 24px 28px, #fdb515 28px 30px, transparent 30px 38px, var(--tn) 38px 42px, transparent 42px 46px, #f3ecdf 46px 47px, transparent 47px 52px),
+    repeating-linear-gradient(0deg, transparent 0 12px, var(--tg) 12px 24px, transparent 24px 28px, #fdb515 28px 30px, transparent 30px 38px, var(--tn) 38px 42px, transparent 42px 46px, #f3ecdf 46px 47px, transparent 47px 52px);
+  box-shadow: 0 -4px var(--edge), 0 4px var(--edge), -4px 0 var(--edge), 4px 0 var(--edge);
+}
+.v-cmu .play { background: #0f1c17; padding: 10px 14px 8px; box-shadow: 0 0 0 2px var(--edge), inset 0 3px #24392f; }
+.v-cmu .eyebrow { color: var(--gold); }
+.v-cmu .clock { color: #b9c9bf; }
+.v-cmu .timer { background: #050b08; }
+.v-cmu .bar { background: repeating-linear-gradient(90deg, var(--gold) 0 10px, transparent 10px 12px); }
+.v-cmu input { background: #f3ecdf; color: #14140f; caret-color: var(--red); }
+.v-cmu input::placeholder { color: #6a655a; }
+.v-cmu .nope { color: #ffb469; }
+.v-cmu .motto { position: absolute; left: 50%; bottom: 5px; transform: translateX(-50%); white-space: nowrap; font-family: var(--pixel); font-size: 8px; line-height: 1; letter-spacing: 0.08em; text-transform: uppercase; color: var(--gold); background: var(--edge); padding: 5px 8px 4px; }
+.v-cmu .scotty { position: absolute; bottom: calc(100% + 4px); left: calc(var(--p, 1) * (100% - 54px)); width: 54px; height: 33px; }
+.v-cmu .scotty svg { display: block; width: 54px; height: 33px; transform: scaleX(-1); }
+@container (max-width: 480px) { .v-cmu { padding: 10px 10px 26px; } .v-cmu .play { padding: 8px 10px 6px; } }
+
+/* ================= 4. THE FENCE: a painted rail between two posts, layers and drips ================= */
+.v-fence { --coat: #efe6d3; isolation: isolate; background: var(--coat); color: #1b1b26; padding: 12px 52px 14px; box-shadow: 0 -4px var(--edge), 0 4px var(--edge), -4px 0 var(--edge), 4px 0 var(--edge), inset 0 4px #fffaf0, inset 0 -6px #cfc4ae; }
+.v-fence::before, .v-fence::after { content: ""; position: absolute; z-index: -1; top: -16px; bottom: -22px; width: 26px; background: var(--coat); box-shadow: 0 -4px var(--edge), 0 4px var(--edge), -4px 0 var(--edge), 4px 0 var(--edge), inset 4px 0 #fffaf0, inset -4px 0 #cfc4ae; }
+.v-fence::before { left: 14px; } .v-fence::after { right: 14px; }
+.v-fence .seam { top: 0; bottom: 0; width: 2px; background: #cfc4ae; }
+.v-fence .seam.a { left: 12px; } .v-fence .seam.b { left: 40px; } .v-fence .seam.c { right: 12px; } .v-fence .seam.d { right: 40px; }
+.v-fence .chip { top: 0; right: 84px; width: 72px; height: 8px; background: linear-gradient(90deg, #47a3ff 0 4px, #fdb515 4px 8px, #3fcf7a 8px 12px, #c41230 12px 16px, #5b3a22 16px 56px, #c41230 56px 60px, #3fcf7a 60px 64px, #fdb515 64px 68px, #47a3ff 68px 72px); box-shadow: 0 2px #c41230, 0 4px #3fcf7a, 0 6px #fdb515, 0 8px #47a3ff; }
+.v-fence .lump { height: 2px; background: #fffaf0; }
+.v-fence .lump.a { left: 64px; top: 9px; width: 60px; } .v-fence .lump.b { right: 150px; bottom: 9px; width: 90px; }
+.v-fence .drip { top: calc(100% - 6px); width: 8px; background: var(--coat); box-shadow: -2px 0 var(--edge), 2px 0 var(--edge), 0 2px var(--edge), inset -2px 0 #cfc4ae; }
+.v-fence .drip.a { left: 96px; height: 20px; } .v-fence .drip.b { left: 55%; height: 13px; width: 6px; } .v-fence .drip.c { right: 110px; height: 24px; }
+.v-fence .drip.d { right: 128px; height: 10px; width: 6px; background: var(--red); box-shadow: -2px 0 var(--edge), 2px 0 var(--edge), 0 2px var(--edge); top: 100%; }
+.v-fence .eyebrow { color: #1b1b26; }
+.v-fence .clock { color: #4b463c; }
+.v-fence .prompt { font-family: var(--pixel); font-size: 12.5px; line-height: 1.55; color: #a80e28; text-transform: uppercase; margin: 4px 0 8px; }
+.v-fence .timer { height: 8px; background: #cfc4ae; }
+.v-fence .bar { background: repeating-linear-gradient(90deg, var(--red) 0 10px, transparent 10px 12px); }
+.v-fence input { background: #3b2616; color: #f3ecdf; box-shadow: 0 -2px var(--edge), 0 2px var(--edge), -2px 0 var(--edge), 2px 0 var(--edge), inset 0 3px #24160c; }
+.v-fence input::placeholder { color: #c9b79c; }
+.v-fence input:focus { box-shadow: 0 -3px var(--red), 0 3px var(--red), -3px 0 var(--red), 3px 0 var(--red); }
+.v-fence .btn::after { content: ""; position: absolute; left: 10px; top: calc(100% + 3px); width: 4px; height: 7px; background: var(--red); box-shadow: -2px 0 var(--edge), 2px 0 var(--edge), 0 2px var(--edge); }
+.v-fence .btn:focus-visible { outline-color: #1b1b26; }
+.v-fence .nope { color: #8e0c22; }
+@container (max-width: 480px) {
+  .v-fence { padding: 10px 34px 12px; }
+  .v-fence::before, .v-fence::after { width: 18px; } .v-fence::before { left: 6px; } .v-fence::after { right: 6px; }
+  .v-fence .seam.a { left: 4px; } .v-fence .seam.b { left: 24px; } .v-fence .seam.c { right: 4px; } .v-fence .seam.d { right: 24px; }
+  .v-fence .chip { right: 50px; } .v-fence .lump.a { left: 40px; } .v-fence .drip.a { left: 60px; } .v-fence .drip.c { right: 70px; } .v-fence .drip.d { right: 88px; }
+  .v-fence .prompt { font-size: 11.2px; }
+}
+
+/* ================= 5. CHALKBOARD ================= */
+.v-chalk { background: #1f4435; color: #f4f1e4; padding: 10px 16px 10px; border: 8px solid #8a5a2b; border-bottom-width: 18px; box-shadow: 0 -4px var(--edge), 0 4px var(--edge), -4px 0 var(--edge), 4px 0 var(--edge), inset 0 4px #17352a, inset 0 0 0 2px #17352a; }
+.v-chalk .smudge { background: rgba(244, 241, 228, 0.07); height: 10px; }
+.v-chalk .smudge.a { left: 30%; top: 12px; width: 120px; } .v-chalk .smudge.b { right: 8px; bottom: 44px; width: 70px; height: 6px; }
+.v-chalk .ledge { left: -8px; right: -8px; bottom: -8px; height: 4px; background: #b47a3e; }
+.v-chalk .chalk { bottom: -4px; height: 6px; width: 22px; background: #f4f1e4; box-shadow: inset -4px 0 #cfcab8; }
+.v-chalk .chalk.a { left: 18px; } .v-chalk .chalk.b { left: 48px; width: 14px; background: #ffe27a; box-shadow: inset -4px 0 #d9b84a; } .v-chalk .chalk.c { right: 30px; width: 16px; background: #ff9aa8; box-shadow: inset -4px 0 #d9707f; }
+.v-chalk .eyebrow { color: #ffe27a; }
+.v-chalk .clock { color: #cfe3d6; }
+.v-chalk .prompt { font-size: 24px; text-decoration: underline; text-decoration-color: rgba(244, 241, 228, 0.45); text-decoration-thickness: 2px; text-underline-offset: 4px; margin-bottom: 10px; }
+.v-chalk .timer { height: 14px; background: none; margin-bottom: 8px; }
+.v-chalk .bar { background: repeating-linear-gradient(90deg, #f4f1e4 0 3px, transparent 3px 4%); background-size: calc(var(--tw) * 1px) 100%; }
+.v-chalk .field::before { content: "A:"; font-family: var(--pixel); font-size: 11.2px; color: #ffe27a; margin-right: 8px; }
+.v-chalk input { background: none; color: #f4f1e4; caret-color: #ffe27a; padding: 2px 4px; box-shadow: none; border-bottom: 3px dashed rgba(244, 241, 228, 0.7); }
+.v-chalk input::placeholder { color: #a9c4b4; }
+.v-chalk input:focus { box-shadow: none; background: rgba(244, 241, 228, 0.1); border-bottom: 3px solid #ffe27a; }
+.v-chalk .btn { background: #d9b382; color: #1b140c; box-shadow: 0 -3px var(--edge), 0 3px var(--edge), -3px 0 var(--edge), 3px 0 var(--edge), inset 0 -6px #33333d, inset 0 3px #f0d3a8; padding-bottom: 14px; }
+.v-chalk .btn:hover { background: #e6c497; }
+.v-chalk .btn:focus-visible { outline-color: #ffe27a; }
+.v-chalk .nope { color: #ffb3bd; }
+@container (max-width: 480px) { .v-chalk { padding: 8px 10px; } }
+
+/* ================= 6. TERMINAL: an ssh session on an Andrew machine ================= */
+.v-term { --g: #6dff9a; --gd: #2f9c58; background: #06120a; color: var(--g); padding: 0 14px 10px; box-shadow: 0 -4px var(--edge), 0 4px var(--edge), -4px 0 var(--edge), 4px 0 var(--edge), 8px 8px 0 rgba(0, 0, 0, 0.35); font-size: 20px; line-height: 1.25; }
+.v-term .tbar { position: relative; display: flex; gap: 6px; align-items: center; margin: 0 -14px 8px; padding: 5px 10px; background: #c9ced6; color: var(--edge); font-size: 17px; line-height: 1; white-space: nowrap; overflow: hidden; }
+.v-term .tbar b { flex: none; width: 10px; height: 10px; background: var(--edge); }
+.v-term .tbar b:nth-child(2) { background: #6b7280; } .v-term .tbar span { margin-left: 4px; }
+.v-term .top { margin: 0; }
+.v-term .eyebrow { font-family: var(--body); font-size: 20px; letter-spacing: 0; text-transform: lowercase; color: var(--gd); }
+.v-term .eyebrow::before { content: "$ ./mellion --"; }
+.v-term .clock { color: var(--gd); font-size: 20px; } .v-term .clock::before { content: "["; } .v-term .clock::after { content: "]"; }
+.v-term .prompt { color: #eaffea; font-size: 22px; margin: 2px 0 2px; } .v-term .prompt::before { content: "> "; color: var(--g); }
+.v-term .timer { height: auto; background: none; margin: 0 0 6px; }
+.v-term .bar { display: none; }
+.v-term .ascii { display: block; white-space: pre; color: var(--g); overflow: hidden; }
+.v-term .ascii em { font-style: normal; color: #1f6b3c; }
+.v-term[data-low] .ascii { color: #ff7a7a; }
+.v-term .field { padding: 2px 6px; background: #0b2013; box-shadow: inset 3px 0 var(--gd); }
+.v-term .field::before { content: "andrew%"; color: var(--g); margin-right: 8px; white-space: nowrap; }
+.v-term .field:focus-within { background: #0f2e1b; box-shadow: inset 3px 0 var(--g), 0 -2px var(--g), 0 2px var(--g), -2px 0 var(--g), 2px 0 var(--g); }
+.v-term input { background: none; color: #eaffea; caret-color: var(--g); padding: 0; box-shadow: none; }
+.v-term input::placeholder { color: #4fae74; }
+.v-term input:focus { box-shadow: none; }
+.v-term .btn { font-family: var(--body); font-size: 20px; text-transform: lowercase; padding: 2px 8px; background: none; color: var(--g); box-shadow: 0 -2px var(--g), 0 2px var(--g), -2px 0 var(--g), 2px 0 var(--g); }
+.v-term .btn::before { content: "[ "; } .v-term .btn::after { content: " ]"; }
+.v-term .btn:hover:not(:disabled), .v-term .btn:focus-visible { background: var(--g); color: #06120a; outline: none; }
+.v-term .btn:disabled { color: var(--gd); box-shadow: 0 -2px var(--gd), 0 2px var(--gd), -2px 0 var(--gd), 2px 0 var(--gd); opacity: 1; }
+.v-term .nope { color: #ff8f8f; } .v-term .nope span::before { content: "paint: "; }
+@container (max-width: 480px) { .v-term .eyebrow::before { content: "$ "; } .v-term .nope span::before { content: "! "; } }
+
+/* ================= 7. CARNIVAL TICKET: perforated stub holds the clock ================= */
+.v-ticket {
+  --stock: #ffd45c; --tink: #4a0613; color: var(--tink); padding: 0 18px 10px; box-shadow: none;
+  background: linear-gradient(var(--stock), var(--stock)) center / calc(100% - 12px) 100% no-repeat, repeating-linear-gradient(180deg, var(--stock) 0 8px, transparent 8px 14px);
+  filter: drop-shadow(3px 0 0 #050508) drop-shadow(-3px 0 0 #050508) drop-shadow(0 3px 0 #050508) drop-shadow(0 -3px 0 #050508) drop-shadow(5px 5px 0 rgba(0, 0, 0, 0.3));
+}
+.v-ticket .play { position: relative; padding-right: 92px; }
+.v-ticket .top { margin: 0 0 8px -12px; padding: 8px 12px 6px; background: var(--red); }
+.v-ticket .eyebrow { color: #fff; }
+.v-ticket .clock { position: absolute; top: 0; bottom: -10px; right: -12px; width: 86px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; font-size: 0; border-left: 4px dashed var(--tink); background: #ffe08a; }
+.v-ticket .clock-n { font-family: var(--pixel); font-size: 26px; line-height: 1; color: var(--red); }
+.v-ticket .clock::before { content: "ADMIT"; font-family: var(--pixel); font-size: 8px; color: var(--tink); letter-spacing: 0.1em; }
+.v-ticket .clock::after { content: "SECONDS"; font-family: var(--pixel); font-size: 8px; color: var(--tink); }
+.v-ticket .prompt { color: #2a0810; }
+.v-ticket .timer { height: 8px; background: repeating-linear-gradient(90deg, rgba(74, 6, 19, 0.22) 0 10px, transparent 10px 12px); background-size: calc(var(--tw) * 1px) 100%; }
+.v-ticket .bar { background: repeating-linear-gradient(90deg, var(--tink) 0 10px, transparent 10px 12px); }
+.v-ticket input { background: #fffaf0; color: #2a0810; caret-color: var(--red); box-shadow: 0 -2px var(--tink), 0 2px var(--tink), -2px 0 var(--tink), 2px 0 var(--tink); }
+.v-ticket input::placeholder { color: #86656a; }
+.v-ticket input:focus { box-shadow: 0 -4px var(--red), 0 4px var(--red), -4px 0 var(--red), 4px 0 var(--red); }
+.v-ticket .btn { box-shadow: 0 -2px var(--tink), 0 2px var(--tink), -2px 0 var(--tink), 2px 0 var(--tink), inset 0 -4px rgba(0, 0, 0, 0.35), inset 0 3px rgba(255, 255, 255, 0.2); }
+.v-ticket .btn:focus-visible { outline-color: var(--tink); }
+.v-ticket .nope { color: #8e0c22; }
+@container (max-width: 480px) {
+  .v-ticket { padding: 0 14px 8px; }
+  .v-ticket .play { padding-right: 70px; } .v-ticket .clock { width: 66px; right: -8px; bottom: -8px; } .v-ticket .clock-n { font-size: 20px; }
+  .v-ticket .clock::before, .v-ticket .clock::after { font-size: 7px; letter-spacing: 0; }
+  .v-ticket .top { margin-left: -8px; padding-left: 8px; } .v-ticket .eyebrow { font-size: 9.6px; }
+  .v-ticket .btn { padding: 11px 9px; } .v-ticket form { gap: 8px; }
+}
+
+/* ================= 8. SIGNPOST: wooden campus sign standing in the lawn ================= */
+.v-sign { --wood: #7a4f2c; --wood-d: #4a2f18; isolation: isolate; color: #fff3d6; padding: 12px 20px 10px; margin-bottom: 14px;
+  background: repeating-linear-gradient(0deg, transparent 0 30px, var(--wood-d) 30px 32px), repeating-linear-gradient(90deg, transparent 0 46px, rgba(74, 47, 24, 0.5) 46px 60px, transparent 60px 130px) 0 12px / 100% 2px repeat-y, var(--wood);
+  box-shadow: 0 -4px var(--edge), 0 4px var(--edge), -4px 0 var(--edge), 4px 0 var(--edge), inset 0 4px #a3744c, inset 0 -4px var(--wood-d); }
+.v-sign::before, .v-sign::after { content: ""; position: absolute; bottom: calc(100% + 4px); height: 14px; width: 20px; background: linear-gradient(90deg, #8a5f3c 0 6px, #5b3a22 6px); box-shadow: 0 -4px var(--edge), -4px 0 var(--edge), 4px 0 var(--edge); }
+.v-sign .leg { top: calc(100% + 4px); height: 44px; width: 20px; background: linear-gradient(90deg, #8a5f3c 0 6px, #5b3a22 6px); box-shadow: -4px 0 var(--edge), 4px 0 var(--edge); }
+.v-sign .leg.l { left: 44px; } .v-sign .leg.r { right: 44px; }
+.v-sign::before { left: 44px; } .v-sign::after { right: 44px; }
+.v-sign .nail { width: 6px; height: 6px; background: #c9ced6; box-shadow: 2px 2px 0 var(--edge); }
+.v-sign .nail.a { left: 8px; top: 10px; } .v-sign .nail.b { right: 8px; top: 10px; } .v-sign .nail.c { left: 8px; bottom: 10px; } .v-sign .nail.d { right: 8px; bottom: 10px; }
+.v-sign .eyebrow { color: #ffd970; text-shadow: 2px 2px 0 var(--wood-d); }
+.v-sign .clock { color: #f0dcc0; }
+.v-sign .prompt { font-size: 24px; text-shadow: 2px 2px 0 var(--wood-d); }
+.v-sign .timer { background: var(--wood-d); box-shadow: 0 2px #a3744c; }
+.v-sign .bar { background: repeating-linear-gradient(90deg, #ffd970 0 10px, transparent 10px 12px); }
+.v-sign input { background: #f3ecdf; color: #2a1a10; caret-color: var(--red); box-shadow: 0 -2px var(--edge), 0 2px var(--edge), -2px 0 var(--edge), 2px 0 var(--edge), 4px 4px 0 var(--wood-d); }
+.v-sign input::placeholder { color: #6e5a48; }
+.v-sign input:focus { box-shadow: 0 -4px var(--gold), 0 4px var(--gold), -4px 0 var(--gold), 4px 0 var(--gold); }
+.v-sign .btn { background: var(--gold); color: #2a1a10; box-shadow: 0 -3px var(--edge), 0 3px var(--edge), -3px 0 var(--edge), 3px 0 var(--edge), inset 0 -4px #c98a00, inset 0 3px #ffe08a; }
+.v-sign .btn:hover { background: #ffc93f; }
+.v-sign .btn:focus-visible { outline-color: #fff3d6; }
+.v-sign .btn:disabled { opacity: 1; background: #a3744c; color: #3b2616; box-shadow: 0 -3px var(--edge), 0 3px var(--edge), -3px 0 var(--edge), 3px 0 var(--edge); }
+.v-sign .nope { color: #ffd9bd; text-shadow: 2px 2px 0 var(--wood-d); }
+@container (max-width: 480px) { .v-sign { padding: 10px 18px 8px; } .v-sign::before, .v-sign .leg.l { left: 26px; } .v-sign::after, .v-sign .leg.r { right: 26px; } }
+</style>
+</head>
+<body>
+<header class="page-head">
+  <h1>Mellion: prompt box, 8 directions</h1>
+  <p>Every panel is live: type, press Enter or Paint to trigger the "not on the list" error, Tab to see focus. Timers drain over 25s and loop. Variant 0 is the panel as it ships today, for reference.</p>
+  <div class="tools">
+    <button class="tool" id="t-phone" type="button" aria-pressed="false">Phone width 375px</button>
+    <button class="tool" id="t-err" type="button" aria-pressed="false">Show error on all</button>
+    <button class="tool" id="t-fill" type="button" aria-pressed="false">Fill sample answer</button>
+    <button class="tool" id="t-reset" type="button">Restart timers</button>
+  </div>
+</header>
+<main class="grid" id="grid"></main>
+
+<script>
+(function () {
+  var SECONDS = 25, PAUSE = 3, ERR = 'Not on the list. Try another answer.';
+
+  // Scotty, 18 x 11 pixels. X body, R scarf, W eye.
+  var SCOTTY = [
+    'X.............X.X.',
+    'X.............XXX.',
+    'XX...........XXXXX',
+    '.XXXXXXXXXXXRXXWXX',
+    '.XXXXXXXXXXXRXXXXX',
+    '.XXXXXXXXXXXRRXXXX',
+    '.XXXXXXXXXXXXR.XXX',
+    '.XXXXXXXXXXXX..XX.',
+    '.XXX.XX..XX.XX....',
+    '.XX..XX..XX.XX....',
+    '.XX..XX..XX.XX....'
+  ];
+  function sprite(rows) {
+    var fill = { X: '#0b0b10', R: '#c41230', W: '#ffffff' }, out = '';
+    rows.forEach(function (row, y) {
+      row.split('').forEach(function (ch, x) {
+        if (fill[ch]) out += '<rect x="' + x + '" y="' + y + '" width="1" height="1" fill="' + fill[ch] + '"/>';
+      });
+    });
+    return '<svg viewBox="0 0 ' + rows[0].length + ' ' + rows.length + '" shape-rendering="crispEdges" aria-hidden="true">' + out + '</svg>';
+  }
+
+  var VARIANTS = [
+    { cls: '', name: '0. Current', tag: 'reference', extra: true,
+      note: 'The panel as it is in the game today: a translucent black card.', adopt: 'Nothing.' },
+    { cls: 'v-min', name: '1. Minimalist', tag: 'requested',
+      note: 'No box. Each line of text gets its own tight black caption plate, like subtitles, so the lawn and pole show between and around them.',
+      adopt: 'The start and summary screens share .card and would need the same plate treatment (or keep their box). Disabled button stays fully opaque so it never fades into the grass.' },
+    { cls: 'v-red', name: '2. Very red', tag: 'requested',
+      note: 'A solid CMU-red slab with a deeper red header band, gold clock chip, gold timer and gold Paint button on a cream input.',
+      adopt: 'The red h1 title plate and red climber would now compete with it: consider switching the title plate to gold-on-dark. Error text moves from orange to cream on a dark-red plate.' },
+    { cls: 'v-cmu', name: '3. CMU: tartan and Scotty', tag: 'requested',
+      note: 'Carnegie tartan as a thick woven frame, "My heart is in the work" stitched on the hem, and Scotty walks the top edge right-to-left as the clock: when he reaches the left corner, time is up.',
+      adopt: 'Needs one extra element for Scotty and one for the motto, plus a --p (0 to 1) custom property set in tick(). Scotty needs about 40px of clear world above the dock.',
+      pre: '<div class="scotty" aria-hidden="true">' + sprite(SCOTTY) + '</div>', post: '<p class="motto" aria-hidden="true">My heart is in the work</p>' },
+    { cls: 'v-fence', name: '4. The Fence', tag: 'extra', extra: true,
+      note: 'The dock is the Fence: a fat painted rail between two posts, chipped at the top to show older coats, with paint running off the bottom. The prompt is the slogan painted on it.',
+      adopt: 'Set --coat from the tier colour of the last answer so the dock repaints each round (dark text needs a light coat, or flip ink per tier). Could replace the small Cut fence in the world. Pixel-font prompts run about 30% taller.',
+      pre: '<i class="seam a"></i><i class="seam b"></i><i class="seam c"></i><i class="seam d"></i><i class="chip"></i><i class="lump a"></i><i class="lump b"></i><i class="drip a"></i><i class="drip b"></i><i class="drip c"></i><i class="drip d"></i>' },
+    { cls: 'v-chalk', name: '5. Lecture-hall chalkboard', tag: 'extra', extra: true,
+      note: 'Green slate in a wood frame with a chalk tray. The prompt is underlined chalk, the timer is 25 tally marks rubbed out one per second, the answer goes on a dashed line, and Paint is the eraser.',
+      adopt: 'Timer becomes 25 marks rather than a bar (same width maths as today). Result and summary cards would want the same slate.',
+      pre: '<i class="smudge a"></i><i class="smudge b"></i><i class="ledge"></i><i class="chalk a"></i><i class="chalk b"></i><i class="chalk c"></i>' },
+    { cls: 'v-term', name: '6. Andrew terminal', tag: 'extra', extra: true,
+      note: 'An ssh session on unix.andrew.cmu.edu: window title bar, the prompt as program output, an ASCII progress bar that goes red in the last 5 seconds, an andrew% shell prompt, and errors as stderr.',
+      adopt: 'tick() writes the ASCII bar as text instead of setting a width. The least "in the world" of the set, but the most CMU-CS. Everything is VT323, so it is the most compact.',
+      pre: '<div class="tbar" aria-hidden="true"><b></b><b></b><b></b><span>ssh unix.andrew.cmu.edu : mellion</span></div>' },
+    { cls: 'v-ticket', name: '7. Spring Carnival ticket', tag: 'extra', extra: true,
+      note: 'A gold booth ticket with perforated edges. The clock lives on the tear-off stub as a big countdown, and the timer is a row of punch squares.',
+      adopt: 'Clock moves out of the top row into the stub (CSS only, same markup). The outline uses stacked zero-blur drop-shadow filters so it follows the perforations.' },
+    { cls: 'v-sign', name: '8. Campus signpost', tag: 'extra', extra: true,
+      note: 'A plank sign nailed to two posts planted in the lawn, with carved cream lettering, a paper-slip input and a gold plaque button.',
+      adopt: 'Needs about 40px of grass below the dock for the posts to stand in (main padding-bottom 26px to about 44px), so the footer credit would shift or overlap.',
+      pre: '<i class="leg l"></i><i class="leg r"></i><i class="nail a"></i><i class="nail b"></i><i class="nail c"></i><i class="nail d"></i>' }
+  ];
+
+  var grid = document.getElementById('grid');
+  VARIANTS.forEach(function (v, i) {
+    var fig = document.createElement('figure');
+    fig.className = 'cell';
+    fig.innerHTML =
+      '<h2>' + v.name + ' <small class="' + (v.extra ? 'extra' : '') + '">' + v.tag + '</small></h2>' +
+      '<div class="stage"><div class="bld l"></div><div class="bld r"></div>' +
+        '<div class="tuft" style="left:9%;top:66%"></div><div class="tuft" style="left:84%;top:72%"></div><div class="tuft" style="left:63%;top:64%"></div>' +
+        '<section class="dock ' + v.cls + '">' + (v.pre || '') +
+          '<div class="play">' +
+            '<p class="top"><span class="eyebrow">Prompt 3 of 7</span> <span class="clock"><span class="clock-n">25</span>s</span></p>' +
+            '<p class="prompt">Name a building on CMU’s campus</p>' +
+            '<div class="timer" aria-hidden="true"><div class="bar"></div><span class="ascii"></span></div>' +
+            '<form><label for="a' + i + '" class="sr-only">Your answer</label>' +
+              '<div class="field"><input id="a' + i + '" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="80" placeholder="type one answer…"></div>' +
+              '<button class="btn" disabled>Paint</button></form>' +
+            '<p class="nope" role="status"></p>' +
+          '</div>' + (v.post || '') +
+        '</section></div>' +
+      '<figcaption><b>Idea:</b> ' + v.note + '<br><b>To adopt:</b> ' + v.adopt + '</figcaption>';
+    grid.appendChild(fig);
+
+    var form = fig.querySelector('form'), input = fig.querySelector('input'), btn = fig.querySelector('.btn');
+    input.addEventListener('input', function () { btn.disabled = !input.value.trim(); });
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (!input.value.trim()) return;
+      showError(fig, true);
+      input.select();
+    });
+  });
+
+  function showError(scope, shake) {
+    scope.querySelectorAll('.nope').forEach(function (n) { n.innerHTML = '<span>' + ERR + '</span>'; });
+    if (!shake) return;
+    scope.querySelectorAll('.field').forEach(function (f) {
+      f.classList.remove('shake'); void f.offsetWidth; f.classList.add('shake');
+    });
+  }
+
+  // One shared clock drives every variant, same maths as game.js tick(): 25 segments of 4%.
+  var docks = [].slice.call(document.querySelectorAll('.dock'));
+  var t0 = Date.now();
+  function tick() {
+    var el = ((Date.now() - t0) / 1000) % (SECONDS + PAUSE);
+    var left = Math.max(0, SECONDS - el), segs = Math.ceil((left / SECONDS) * 25);
+    docks.forEach(function (d) {
+      d.querySelector('.clock-n').textContent = Math.ceil(left);
+      d.querySelector('.bar').style.width = segs * 4 + '%';
+      d.style.setProperty('--p', segs / 25);
+      d.style.setProperty('--tw', d.querySelector('.timer').clientWidth);
+      if (left <= 5) d.setAttribute('data-low', ''); else d.removeAttribute('data-low');
+      var a = d.querySelector('.ascii');
+      a.innerHTML = '[' + '#'.repeat(segs) + '<em>' + '.'.repeat(25 - segs) + '</em>] ' + Math.ceil(left) + 's left';
+    });
+  }
+  tick();
+  setInterval(tick, 100);
+
+  function toggle(id, fn) {
+    var b = document.getElementById(id);
+    b.addEventListener('click', function () {
+      var on = b.getAttribute('aria-pressed') !== 'true';
+      b.setAttribute('aria-pressed', on);
+      fn(on);
+    });
+  }
+  toggle('t-phone', function (on) { document.body.classList.toggle('phone', on); tick(); });
+  toggle('t-err', function (on) {
+    if (on) showError(document, true);
+    else document.querySelectorAll('.nope').forEach(function (n) { n.textContent = ''; });
+  });
+  toggle('t-fill', function (on) {
+    document.querySelectorAll('.dock input').forEach(function (inp) {
+      inp.value = on ? 'gates hillman' : '';
+      inp.dispatchEvent(new Event('input'));
+    });
+  });
+  document.getElementById('t-reset').addEventListener('click', function () { t0 = Date.now(); tick(); });
+  if (/[?&]phone\b/.test(location.search)) document.getElementById('t-phone').click();
+})();
+</script>
+</body>
+</html>

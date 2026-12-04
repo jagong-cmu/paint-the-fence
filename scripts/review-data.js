@@ -1,0 +1,44 @@
+// Builds the data file for the Mellion review board (the human-in-the-loop artifact):
+// every live prompt from prompts.js plus every researched prompt from research/db.
+// Usage: node scripts/review-data.js [out.json]
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import PROMPTS from '../prompts.js';
+import { TIER_ORDER } from '../logic.js';
+import { loadDb, computedTiers, prevalenceScore, finalTier } from './research-db.js';
+
+const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
+const out = process.argv[2] || path.join(ROOT, 'research', 'review-data.json');
+
+export const slug = (q) => 'live-' + q.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 60);
+
+// Generic Pittsburgh prompts with little CMU angle: flagged so a reviewer can retire them.
+const RETIRE = /Steelers|Penguins|Pirates|Mister Rogers|Warhol|Kennywood|suburb|highway|mall or shopping|day trip|mayor|college team nickname|hospital|TV or radio|headquartered|skyscraper|stadium or arena|sports team|sports moment|concert hall|Pittsburgher/;
+
+const rows = [];
+for (const p of PROMPTS) {
+  const answers = [];
+  for (const t of TIER_ORDER) for (const s of [].concat(p[t] ?? [])) {
+    const [c, ...a] = s.split('|');
+    answers.push({ id: 'a' + answers.length, c, a, t });
+  }
+  rows.push({ id: slug(p.q), src: 'live', q: p.q, scope: p.pgh ? 'pgh' : 'cmu', cat: p.pgh ? 'pittsburgh' : 'live-cmu', suggest: p.pgh && RETIRE.test(p.q) ? 'retire' : null, answers });
+}
+for (const { data } of loadDb()) {
+  for (const p of data.prompts) {
+    const ct = computedTiers(p);
+    rows.push({
+      id: p.id, src: 'research', q: p.q, scope: 'cmu', cat: data.category, status: p.status,
+      expands: p.existingPrompt ? slug(p.existingPrompt) : null, rule: p.inclusionRule || '',
+      answers: p.answers.map((a, i) => ({
+        id: 'a' + i, c: a.canonical, a: a.aliases || [], t: finalTier(a), v: a.humanStatus || a.verification,
+        s: prevalenceScore(a.prevalence), ct: ct[i], r: a.tierRationale || '',
+        pv: Object.fromEntries(Object.entries(a.prevalence || {}).filter(([, n]) => n)),
+        ev: (a.evidence || []).map((e) => ({ url: e.url, type: e.type, date: e.date, note: e.note })),
+      })),
+    });
+  }
+}
+fs.writeFileSync(out, JSON.stringify(rows));
+console.log(`${rows.length} prompts, ${rows.reduce((n, r) => n + r.answers.length, 0)} answers → ${out} (${(fs.statSync(out).size / 1e6).toFixed(2)} MB)`);

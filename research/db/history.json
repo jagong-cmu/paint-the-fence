@@ -1,0 +1,3815 @@
+{
+  "category": "history",
+  "researchedAt": "2026-12-03",
+  "prompts": [
+    {
+      "id": "history-former-names",
+      "q": "Name a former name of CMU or one of its colleges, schools or buildings",
+      "status": "proposed",
+      "existingPrompt": null,
+      "inclusionRule": "A name that the university, one of its colleges/schools/departments/centres, or a current campus building officially carried before being renamed (including pre-CMU names of buildings CMU took over); units that closed rather than being renamed belong in history-defunct-units.",
+      "edgeCases": [
+        "Carnegie Institute of Technology is both the 1912-1967 university name and the current College of Engineering name: accepted as a former university name.",
+        "Mellon Institute of Industrial Research accepted as a predecessor name (merged into CMU 1967), with \"Mellon Institute\" as alias even though the building keeps that name.",
+        "Margaret Morrison Carnegie College rejected here: it closed in 1973 rather than being renamed (it is the freshman answer in history-defunct-units).",
+        "\"Carnegie-Mellon University\" (hyphenated form) rejected: it normalises to the current name.",
+        "University Center accepted as the pre-2014 name of the Cohon Center; \"UC\" alias kept since students still say it (hence tryhard).",
+        "The three successive Painting department names are folded into one answer with aliases."
+      ],
+      "gem": "Industries Hall",
+      "answers": [
+        {
+          "canonical": "Carnegie Institute of Technology",
+          "aliases": [
+            "Carnegie Tech",
+            "CIT",
+            "Carnegie Institute"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 5,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 2,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "The name every student knows; on every history page and still used by alumni.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/about/history",
+              "type": "official",
+              "date": "2026",
+              "note": "Official history timeline"
+            },
+            {
+              "url": "https://www.cmu.edu/125/cmu-history/index.html",
+              "type": "official",
+              "date": "2025",
+              "note": "125th anniversary history page"
+            },
+            {
+              "url": "https://www.ece.cmu.edu/about/history.html",
+              "type": "official",
+              "date": "n.d. (accessed 2026-12)",
+              "note": "ECE department history"
+            },
+            {
+              "url": "https://www.cmu.edu/125/cmu-history/campus-life.html",
+              "type": "official",
+              "date": "2025",
+              "note": "125th anniversary campus life history"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Carnegie_Mellon_University",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Wikipedia CMU article (History section, Fence section)"
+            },
+            {
+              "url": "https://www.cs.cmu.edu/scs25/history",
+              "type": "official",
+              "date": "2011",
+              "note": "A history of SCS (SCS25)"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Mellon_College_of_Science",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Wikipedia MCS: Mellon College of Engineering and Science"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "University Center",
+          "aliases": [
+            "UC"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "tryhard",
+          "tierRationale": "Feels clever but students still call the Cohon Center \"the UC\" daily.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2014/october/cohon-university-center.html",
+              "type": "official",
+              "date": "2014-10",
+              "note": "Piper (search snippet): University Center named for Cohon"
+            },
+            {
+              "url": "https://www.cmu.edu/hr/news/2026/06-01-marcia-gerwig.html",
+              "type": "official",
+              "date": "2026-06",
+              "note": "HR news (search snippet): Skibo razed for the University Center"
+            },
+            {
+              "url": "https://wiki.cmukgb.org/index.php/Skibo",
+              "type": "studentPress",
+              "date": "n.d. (accessed 2026-12)",
+              "note": "KGB student wiki: Skibo = student center until 1994"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Carnegie Technical Schools",
+          "aliases": [
+            "Carnegie Tech Schools",
+            "Carnegie Technical School"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 5,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "The 1900-1912 founding name, on the official history page.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/about/history",
+              "type": "official",
+              "date": "2026",
+              "note": "Official history timeline"
+            },
+            {
+              "url": "https://www.cmu.edu/125/cmu-history/index.html",
+              "type": "official",
+              "date": "2025",
+              "note": "125th anniversary history page"
+            },
+            {
+              "url": "https://www.ece.cmu.edu/about/history.html",
+              "type": "official",
+              "date": "n.d. (accessed 2026-12)",
+              "note": "ECE department history"
+            },
+            {
+              "url": "https://www.cmu.edu/125/cmu-history/campus-life.html",
+              "type": "official",
+              "date": "2025",
+              "note": "125th anniversary campus life history"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Carnegie_Mellon_University",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Wikipedia CMU article (History section, Fence section)"
+            },
+            {
+              "url": "https://www.library.cmu.edu/history",
+              "type": "official",
+              "date": "n.d. (accessed 2026-12)",
+              "note": "History of CMU Libraries"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Mellon Institute of Industrial Research",
+          "aliases": [
+            "Mellon Institute",
+            "MIIR"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 2,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "The merger partner; the building name keeps it in students' heads.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/about/history",
+              "type": "official",
+              "date": "2026",
+              "note": "Official history timeline"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Carnegie_Mellon_University",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Wikipedia CMU article (History section, Fence section)"
+            },
+            {
+              "url": "https://www.cs.cmu.edu/scs25/history",
+              "type": "official",
+              "date": "2011",
+              "note": "A history of SCS (SCS25)"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Mellon_College_of_Science",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Wikipedia MCS: Mellon College of Engineering and Science"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Graduate School of Industrial Administration",
+          "aliases": [
+            "GSIA"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Tepper's name until 2004; GSIA still appears on plaques and in alumni talk.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/about/history",
+              "type": "official",
+              "date": "2026",
+              "note": "Official history timeline"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Tepper_School_of_Business",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Wikipedia Tepper: former names, Management Game, mini-semesters"
+            },
+            {
+              "url": "https://www.cs.cmu.edu/scs25/history",
+              "type": "official",
+              "date": "2011",
+              "note": "A history of SCS (SCS25)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "College of Humanities and Social Sciences",
+          "aliases": [
+            "H&SS",
+            "HSS",
+            "Humanities and Social Sciences"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 2,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Dietrich's name until 2011; H&SS is still used informally.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/about/history",
+              "type": "official",
+              "date": "2026",
+              "note": "Official history timeline"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Dietrich_College_of_Humanities_and_Social_Sciences",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Wikipedia Dietrich College: former name, Division of Applied Psychology"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Carnegie_Mellon_University",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Wikipedia CMU article (History section, Fence section)"
+            },
+            {
+              "url": "https://www.cmu.edu/125/stories/womens-education.html",
+              "type": "official",
+              "date": "2025",
+              "note": "125th story on Margaret Morrison"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "School of Urban and Public Affairs",
+          "aliases": [
+            "SUPA"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Heinz's 1968-1992 name; known mainly from Heinz history pages.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/about/history",
+              "type": "official",
+              "date": "2026",
+              "note": "Official history timeline"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Heinz_College",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Wikipedia Heinz College: former names"
+            },
+            {
+              "url": "https://heinz.cmu.edu/about/history.php",
+              "type": "official",
+              "date": "n.d. (accessed 2026-12)",
+              "note": "Heinz history page (search snippet): SUPA 1968, renamed 1992"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "H. John Heinz III School of Public Policy and Management",
+          "aliases": [
+            "Heinz School",
+            "School of Public Policy and Management"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "1992-2008 name; \"Heinz School\" survives in older alumni usage.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Heinz_College",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Wikipedia Heinz College: former names"
+            },
+            {
+              "url": "https://heinz.cmu.edu/about/history.php",
+              "type": "official",
+              "date": "n.d. (accessed 2026-12)",
+              "note": "Heinz history page (search snippet): SUPA 1968, renamed 1992"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Machinery Hall",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Hamerschlag Hall's original name; mentioned on admissions map.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/enrollment/admission/map/hamerschlag.html",
+              "type": "official",
+              "date": "n.d. (accessed 2026-12)",
+              "note": "Admission map entry (search snippet): former power plant / Machinery Hall, renamed 1965 for Hamerschlag"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Engineering Hall",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 1,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Doherty Hall until 1964; on a historical marker and CEE history.",
+          "evidence": [
+            {
+              "url": "https://cee.engineering.cmu.edu/news/2021/09/28-70th-anniversary-porter-hall.html",
+              "type": "official",
+              "date": "2021-09",
+              "note": "70th anniversary of Porter Hall"
+            },
+            {
+              "url": "https://www.hmdb.org/m.asp?m=239176",
+              "type": "archive",
+              "date": "n.d.",
+              "note": "Historical marker (search snippet): Engineering Hall 1908, renamed Doherty Hall 1964"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Science Hall",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Wean Hall's 1971 name per the Libraries history; few students know it.",
+          "evidence": [
+            {
+              "url": "https://www.library.cmu.edu/history",
+              "type": "official",
+              "date": "n.d. (accessed 2026-12)",
+              "note": "History of CMU Libraries"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Main Building of the U.S. Bureau of Mines",
+          "aliases": [
+            "Bureau of Mines",
+            "Bureau of Mines Building",
+            "US Bureau of Mines"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Hamburg Hall's pre-CMU identity; told on Heinz tours.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cdfd/buildings/building-list.html",
+              "type": "official",
+              "date": "n.d. (accessed 2026-12)",
+              "note": "Campus building list (search snippet): Hamburg Hall was main building of US Bureau of Mines"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Main_Building,_U.S._Bureau_of_Mines",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Wikipedia (search snippet): Bureau of Mines main building renamed Hamburg Hall"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Engineering and Science Library",
+          "aliases": [
+            "E&S Library",
+            "E and S Library"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Renamed Sorrells Library in 2012; older students and staff still say E&S.",
+          "evidence": [
+            {
+              "url": "https://www.library.cmu.edu/history",
+              "type": "official",
+              "date": "n.d. (accessed 2026-12)",
+              "note": "History of CMU Libraries"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Department of Electrical Engineering",
+          "aliases": [
+            "Electrical Engineering",
+            "EE"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "ECE's name until 1983; guessable but rarely thought of.",
+          "evidence": [
+            {
+              "url": "https://www.ece.cmu.edu/about/history.html",
+              "type": "official",
+              "date": "n.d. (accessed 2026-12)",
+              "note": "ECE department history"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "College of Engineering and Science",
+          "aliases": [
+            "Mellon College of Engineering and Science"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Combined college 1967-1970/71 before CIT and MCS split; history pages only.",
+          "evidence": [
+            {
+              "url": "https://www.ece.cmu.edu/about/history.html",
+              "type": "official",
+              "date": "n.d. (accessed 2026-12)",
+              "note": "ECE department history"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Mellon_College_of_Science",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Wikipedia MCS: Mellon College of Engineering and Science"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "School of Science and Technology",
+          "aliases": [
+            "School of Applied Science",
+            "School of Applied Science and Technology"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Founding-era name of the engineering school; only in history pages.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Carnegie_Mellon_University",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Wikipedia CMU article (History section, Fence section)"
+            },
+            {
+              "url": "https://www.ece.cmu.edu/about/history.html",
+              "type": "official",
+              "date": "n.d. (accessed 2026-12)",
+              "note": "ECE department history"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "School of Applied Design",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Founding-era name of the arts school (CFA timeline only).",
+          "evidence": [
+            {
+              "url": "https://cfa.cmu.edu/about",
+              "type": "official",
+              "date": "n.d. (accessed 2026-12)",
+              "note": "College of Fine Arts history timeline"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "School of Fine and Applied Arts",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "One of the four original 1912 schools per Wikipedia.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Carnegie_Mellon_University",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Wikipedia CMU article (History section, Fence section)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Division of the Arts",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "CFA's 1918-1921 name; CFA timeline only.",
+          "evidence": [
+            {
+              "url": "https://cfa.cmu.edu/about",
+              "type": "official",
+              "date": "n.d. (accessed 2026-12)",
+              "note": "College of Fine Arts history timeline"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Department of Painting and Illustration",
+          "aliases": [
+            "Painting and Illustration",
+            "Department of Painting and Design",
+            "Painting and Design",
+            "Department of Pictorial Design",
+            "Pictorial Design"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Successive names of what became the School of Art; CFA timeline only.",
+          "evidence": [
+            {
+              "url": "https://cfa.cmu.edu/about",
+              "type": "official",
+              "date": "n.d. (accessed 2026-12)",
+              "note": "College of Fine Arts history timeline"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Center for Machine Translation",
+          "aliases": [
+            "CMT"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Became the Language Technologies Institute; SCS history only.",
+          "evidence": [
+            {
+              "url": "https://www.cs.cmu.edu/scs25/history",
+              "type": "official",
+              "date": "2011",
+              "note": "A history of SCS (SCS25)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Center for Art and Technology",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Became the STUDIO for Creative Inquiry in 1989; CFA timeline only.",
+          "evidence": [
+            {
+              "url": "https://cfa.cmu.edu/about",
+              "type": "official",
+              "date": "n.d. (accessed 2026-12)",
+              "note": "College of Fine Arts history timeline"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Administration Hall",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 1,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Baker Hall's 1951-1960 name; CEE and Libraries history.",
+          "evidence": [
+            {
+              "url": "https://cee.engineering.cmu.edu/news/2021/09/28-70th-anniversary-porter-hall.html",
+              "type": "official",
+              "date": "2021-09",
+              "note": "70th anniversary of Porter Hall"
+            },
+            {
+              "url": "https://www.library.cmu.edu/history",
+              "type": "official",
+              "date": "n.d. (accessed 2026-12)",
+              "note": "History of CMU Libraries"
+            },
+            {
+              "url": "https://www.hmdb.org/m.asp?m=238750",
+              "type": "archive",
+              "date": "n.d.",
+              "note": "Historical marker (search snippet; page returned 403): former names Central Building, Administration Hall"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Central Building",
+          "aliases": [],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 1,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Earliest name of the Baker Hall block per one historical marker (seen only as a search snippet).",
+          "evidence": [
+            {
+              "url": "https://www.hmdb.org/m.asp?m=238750",
+              "type": "archive",
+              "date": "n.d.",
+              "note": "Historical marker (search snippet; page returned 403): former names Central Building, Administration Hall"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Hunt Botanical Library",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Name under which Hunt Library was funded in 1958; Libraries history only.",
+          "evidence": [
+            {
+              "url": "https://www.library.cmu.edu/history",
+              "type": "official",
+              "date": "n.d. (accessed 2026-12)",
+              "note": "History of CMU Libraries"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Industries Hall",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "scotty",
+          "tierRationale": "Gem: Porter Hall and Baker Hall were once one building, Industries Hall, the first building erected for the Carnegie Technical Schools; name discontinued in 1951.",
+          "evidence": [
+            {
+              "url": "https://cee.engineering.cmu.edu/news/2021/09/28-70th-anniversary-porter-hall.html",
+              "type": "official",
+              "date": "2021-09",
+              "note": "70th anniversary of Porter Hall"
+            },
+            {
+              "url": "https://www.library.cmu.edu/history",
+              "type": "official",
+              "date": "n.d. (accessed 2026-12)",
+              "note": "History of CMU Libraries"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "Margaret Morrison Carnegie College",
+          "reason": "Closed in 1973 rather than renamed; listed in history-defunct-units. Margaret Morrison Hall still carries the name."
+        },
+        {
+          "candidate": "Carnegie-Mellon University (hyphenated)",
+          "reason": "Normalises to the current name; matching would treat it as CMU."
+        },
+        {
+          "candidate": "Master of Science in Industrial Administration (MSIA)",
+          "reason": "Former name of a degree, not of a college/school/building."
+        },
+        {
+          "candidate": "Computer Science Department",
+          "reason": "Still exists inside SCS; not a former name."
+        },
+        {
+          "candidate": "Metallurgical Engineering (for MSE)",
+          "reason": "Could not verify a CMU-specific rename; search results were about other universities."
+        },
+        {
+          "candidate": "Skibo (for Cohon Center)",
+          "reason": "Skibo was a separate building that was razed, not a former name of the UC; listed in history-lost-buildings."
+        }
+      ]
+    },
+    {
+      "id": "history-defunct-units",
+      "q": "Name a CMU college, school, department or institute that no longer exists",
+      "status": "proposed",
+      "existingPrompt": null,
+      "inclusionRule": "An academic or research unit of Carnegie Tech/CMU that closed, merged away, or was transferred out, so that no CMU unit continues it under a new name; pure renamings belong in history-former-names.",
+      "edgeCases": [
+        "Mellon Institute accepted: it ceased as an independent institute in the 1967 merger (its research arm later became CMRI). Tryhard because students know the building.",
+        "Renamed units (GSIA, SUPA, H&SS) rejected here and pointed to history-former-names.",
+        "Units that merged into a new department (Graphic Arts and Industrial Design into Design, 1967) accepted as defunct.",
+        "Bureau of Personnel Research accepted as an alias of the Bureau of Salesmanship Research (same bureau renamed).",
+        "CMU Australia rejected: it is already an answer to the existing outside-Pittsburgh campus prompt.",
+        "Weakness: only Margaret Morrison is something nearly every undergraduate knows."
+      ],
+      "gem": "Carnegie Library School",
+      "answers": [
+        {
+          "canonical": "Margaret Morrison Carnegie College",
+          "aliases": [
+            "Margaret Morrison",
+            "MMCC",
+            "Margaret Morrison Carnegie School for Women",
+            "Maggie Murph",
+            "Maggie Murphs"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 4,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 3,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "The women's college that closed in 1973; its hall, street and Maggie Murph Cafe keep the name in front of students.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/about/history",
+              "type": "official",
+              "date": "2026",
+              "note": "Official history timeline"
+            },
+            {
+              "url": "https://www.cmu.edu/125/stories/womens-education.html",
+              "type": "official",
+              "date": "2025",
+              "note": "125th story on Margaret Morrison"
+            },
+            {
+              "url": "https://www.cmu.edu/125/cmu-history/index.html",
+              "type": "official",
+              "date": "2025",
+              "note": "125th anniversary history page"
+            },
+            {
+              "url": "https://www.cmu.edu/125/cmu-history/campus-life.html",
+              "type": "official",
+              "date": "2025",
+              "note": "125th anniversary campus life history"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Carnegie_Mellon_University",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Wikipedia CMU article (History section, Fence section)"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Margaret_Morrison_Carnegie_College",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Wikipedia MMCC article"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Dietrich_College_of_Humanities_and_Social_Sciences",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Wikipedia Dietrich College: former name, Division of Applied Psychology"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Mellon Institute of Industrial Research",
+          "aliases": [
+            "Mellon Institute",
+            "MIIR"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 2,
+            "firstMonth": false
+          },
+          "suggestedTier": "tryhard",
+          "tierRationale": "Feels clever but everyone has been in the Mellon Institute building.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/about/history",
+              "type": "official",
+              "date": "2026",
+              "note": "Official history timeline"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Carnegie_Mellon_University",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Wikipedia CMU article (History section, Fence section)"
+            },
+            {
+              "url": "https://www.cs.cmu.edu/scs25/history",
+              "type": "official",
+              "date": "2011",
+              "note": "A history of SCS (SCS25)"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Mellon_College_of_Science",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Wikipedia MCS: Mellon College of Engineering and Science"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "College of Engineering and Science",
+          "aliases": [
+            "Mellon College of Engineering and Science"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Combined college split into CIT and MCS in 1970/71.",
+          "evidence": [
+            {
+              "url": "https://www.ece.cmu.edu/about/history.html",
+              "type": "official",
+              "date": "n.d. (accessed 2026-12)",
+              "note": "ECE department history"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Mellon_College_of_Science",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Wikipedia MCS: Mellon College of Engineering and Science"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Printing Management program",
+          "aliases": [
+            "School of Printing",
+            "School of Printing Management",
+            "Department of Printing",
+            "Printing"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 1,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Phased out in 1960; turns up in archives and CFA timeline.",
+          "evidence": [
+            {
+              "url": "https://cfa.cmu.edu/about",
+              "type": "official",
+              "date": "n.d. (accessed 2026-12)",
+              "note": "College of Fine Arts history timeline"
+            },
+            {
+              "url": "https://digitalcollections.library.cmu.edu/taxonomy/term/8198",
+              "type": "archive",
+              "date": "n.d.",
+              "note": "Digital collections term (search result): School of Printing Management"
+            },
+            {
+              "url": "https://alexanderslawsonarchive.com/?p=3227",
+              "type": "reference",
+              "date": "n.d.",
+              "note": "Lawson archive (search snippet): School of Printing at Carnegie Tech"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Carnegie Mellon Research Institute",
+          "aliases": [
+            "CMRI"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Successor to Mellon Institute's research arm, dissolved in 2001.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Carnegie_Mellon_University",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Wikipedia CMU article (History section, Fence section)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "School of Apprentices and Journeymen",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "One of the four original schools; only in history pages.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Carnegie_Mellon_University",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Wikipedia CMU article (History section, Fence section)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Division of Applied Psychology",
+          "aliases": [
+            "Applied Psychology"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 3,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Bingham's 1915 division, \"first research-oriented department\"; psych history only.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Dietrich_College_of_Humanities_and_Social_Sciences",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Wikipedia Dietrich College: former name, Division of Applied Psychology"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Walter_Van_Dyke_Bingham",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Wikipedia Bingham: Division of Applied Psychology 1915"
+            },
+            {
+              "url": "https://txwes.pressbooks.pub/iopsychologytxwes/chapter/1-3-history-of-i-o-psychology/",
+              "type": "reference",
+              "date": "n.d.",
+              "note": "I/O textbook (search snippet): Scott hired by Bureau of Salesmanship Research at Carnegie Tech, 1916"
+            },
+            {
+              "url": "https://www.cmu.edu/dietrich/ehpp/documents/2008-The-University%20and-the-Community.pdf",
+              "type": "official",
+              "date": "2008",
+              "note": "\"He closed the Applied Psychology bureaus\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Bureau of Salesmanship Research",
+          "aliases": [
+            "Bureau of Personnel Research"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 1,
+            "reference": 2,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Opened June 1 1916 at Carnegie Tech, led by Walter Dill Scott; I/O psychology histories only.",
+          "evidence": [
+            {
+              "url": "https://icdicd-11-for-mental-and-behavioural-disorders.readthedocs.io/psychol_clin/1916/pmc5144589.html",
+              "type": "archive",
+              "date": "1916",
+              "note": "Mirror of 1916 Psychological Clinic notice (search snippet): Bureau of Salesmanship Research opens June 1 1916 at Carnegie Tech"
+            },
+            {
+              "url": "https://psychology.iresearchnet.com/industrial-organizational-psychology/i-o-psychology-history/i-o-psychology-in-north-america/",
+              "type": "reference",
+              "date": "n.d.",
+              "note": "I/O psychology history (search snippet): renamed Bureau of Personnel Research; Research Bureau of Retail Training"
+            },
+            {
+              "url": "https://txwes.pressbooks.pub/iopsychologytxwes/chapter/1-3-history-of-i-o-psychology/",
+              "type": "reference",
+              "date": "n.d.",
+              "note": "I/O textbook (search snippet): Scott hired by Bureau of Salesmanship Research at Carnegie Tech, 1916"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Research Bureau for Retail Training",
+          "aliases": [
+            "Research Bureau of Retail Training"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Mentioned in one I/O psychology history snippet only.",
+          "evidence": [
+            {
+              "url": "https://psychology.iresearchnet.com/industrial-organizational-psychology/i-o-psychology-history/i-o-psychology-in-north-america/",
+              "type": "reference",
+              "date": "n.d.",
+              "note": "I/O psychology history (search snippet): renamed Bureau of Personnel Research; Research Bureau of Retail Training"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Department of Graphic Arts",
+          "aliases": [
+            "Graphic Arts"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Existed 1960-1967 before merging into Design; CFA timeline only.",
+          "evidence": [
+            {
+              "url": "https://cfa.cmu.edu/about",
+              "type": "official",
+              "date": "n.d. (accessed 2026-12)",
+              "note": "College of Fine Arts history timeline"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Department of Industrial Design",
+          "aliases": [
+            "Industrial Design"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Merged into the Department of Design in 1967; CFA timeline only.",
+          "evidence": [
+            {
+              "url": "https://cfa.cmu.edu/about",
+              "type": "official",
+              "date": "n.d. (accessed 2026-12)",
+              "note": "College of Fine Arts history timeline"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Interior Decoration program",
+          "aliases": [
+            "Interior Decoration"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Discontinued 1949; CFA timeline only.",
+          "evidence": [
+            {
+              "url": "https://cfa.cmu.edu/about",
+              "type": "official",
+              "date": "n.d. (accessed 2026-12)",
+              "note": "College of Fine Arts history timeline"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Systems and Communications Sciences",
+          "aliases": [
+            "Systems and Communications Sciences program"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Interdisciplinary PhD program that seeded the CS department; SCS history only.",
+          "evidence": [
+            {
+              "url": "https://www.cs.cmu.edu/scs25/history",
+              "type": "official",
+              "date": "2011",
+              "note": "A history of SCS (SCS25)"
+            },
+            {
+              "url": "https://www.ece.cmu.edu/about/history.html",
+              "type": "official",
+              "date": "n.d. (accessed 2026-12)",
+              "note": "ECE department history"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Carnegie Library School",
+          "aliases": [
+            "Library School",
+            "Carnegie Tech Library School",
+            "Graduate Library School"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 2,
+            "archive": 1,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "scotty",
+          "tierRationale": "Gem: Carnegie Tech ran an ALA-accredited library school (part of Tech from 1930) that was handed to Pitt in 1962 and became the root of Pitt's iSchool. Confirmed by ALA, two Pitt pages and CMU Archives.",
+          "evidence": [
+            {
+              "url": "https://www.ala.org/educationcareers/accreditedprograms/directory/historicallist",
+              "type": "official",
+              "date": "n.d. (accessed 2026-12)",
+              "note": "ALA historical list: Carnegie Tech library school accredited 1924/25-1962, discontinued"
+            },
+            {
+              "url": "https://news.pitt.edu/node/21783",
+              "type": "news",
+              "date": "n.d.",
+              "note": "Pitt news (search snippet; fetch hit redirect loop): Carnegie Library School part of Carnegie Tech from 1930, reopened at Pitt 1962"
+            },
+            {
+              "url": "https://www.sci.pitt.edu/icds/about-icds",
+              "type": "news",
+              "date": "n.d.",
+              "note": "Pitt SCI (search snippet): Graduate Library School transfers from Carnegie Tech 1962-63"
+            },
+            {
+              "url": "https://digitalcollections.library.cmu.edu/node/393182",
+              "type": "archive",
+              "date": "1959-1961",
+              "note": "University Archives item titled \"Carnegie Library School 1959-1961\" (search result)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Evening school",
+          "aliases": [
+            "Night school",
+            "Evening division",
+            "Carnegie Tech night school",
+            "Evening classes"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Carnegie Tech's night school for working Pittsburghers is a staple of the founding story; closed 1971.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/dietrich/ehpp/documents/2008-The-University%20and-the-Community.pdf",
+              "type": "official",
+              "date": "2008",
+              "note": "CMU history-course report: \"the closing of the night school in 1971\", citing The Tartan, \"Evening School Discontinued\", 1971-10-07"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "School of Applied Industries",
+          "aliases": [
+            "Applied Industries"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "One of the four original Carnegie Tech schools; no unit continues it, but only one read source names it.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/dietrich/ehpp/documents/2008-The-University%20and-the-Community.pdf",
+              "type": "official",
+              "date": "2008",
+              "note": "1919 study of graduates of \"the School of Applied Industries\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Curriculum Centers",
+          "aliases": [
+            "History Curriculum Center",
+            "English Curriculum Center",
+            "Carnegie Tech Curriculum Centers"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "1960s Carnegie Corporation-funded centers that wrote school curricula; \"By the 1980s ... had been closed\".",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/dietrich/ehpp/documents/2008-The-University%20and-the-Community.pdf",
+              "type": "official",
+              "date": "2008",
+              "note": "\"two of four curriculum centers at the Carnegie Institute of Technology\"; closed by the 1980s"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Coal Research Laboratory",
+          "aliases": [
+            "Carnegie Coal Research Laboratory",
+            "Coal Research Lab"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 1,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "President Baker's 1930s coal lab; its building is filed under \"Former Buildings\", but no closing date was found.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/dietrich/ehpp/documents/2008-The-University%20and-the-Community.pdf",
+              "type": "official",
+              "date": "2008",
+              "note": "Baker \"opened a metals laboratory as well as the Carnegie Coal Research Laboratory\""
+            },
+            {
+              "url": "https://findingaids.library.cmu.edu/repositories/2/top_containers/1097",
+              "type": "archive",
+              "date": "2026-12",
+              "note": "Archives folder \"Former Buildings -- Coal Research Building -- Exterior\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Information Technology Center",
+          "aliases": [
+            "ITC",
+            "IBM Information Technology Center"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "The 1982 CMU-IBM center that built Andrew; students know Andrew, not the ITC. End date not documented.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Andrew_Project",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "ITC founded 1982 as a CMU-IBM partnership; AFS left it for Transarc in 1988"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "Graduate School of Industrial Administration (GSIA)",
+          "reason": "Renamed (Tepper), not closed; in history-former-names."
+        },
+        {
+          "candidate": "School of Urban and Public Affairs (SUPA)",
+          "reason": "Renamed (Heinz), not closed; in history-former-names."
+        },
+        {
+          "candidate": "College of Humanities and Social Sciences",
+          "reason": "Renamed (Dietrich), not closed."
+        },
+        {
+          "candidate": "Carnegie Mellon Australia",
+          "reason": "Already an answer to the existing \"CMU campus or location outside Pittsburgh\" prompt."
+        },
+        {
+          "candidate": "Department of Mining Engineering",
+          "reason": "Could not verify (shared search budget exhausted)."
+        },
+        {
+          "candidate": "Saxonburg Nuclear Research Center / synchrocyclotron",
+          "reason": "Lead only; could not verify (search budget exhausted). Worth checking in a future pass."
+        },
+        {
+          "candidate": "Division of General Studies / evening school",
+          "reason": "Evening school accepted in round 2 (closed 1971, via the 2008 CMU history report citing the Tartan). The \"Division of General Studies\" name is still unverified."
+        },
+        {
+          "candidate": "Center for Machine Translation",
+          "reason": "Became the Language Technologies Institute in 1996: a renaming, so it belongs in history-former-names."
+        },
+        {
+          "candidate": "Brainhub",
+          "reason": "An initiative succeeded by the Neuroscience Institute, not a closed academic unit."
+        }
+      ]
+    },
+    {
+      "id": "history-lost-traditions",
+      "q": "Name a CMU tradition that died out (even if it was later revived)",
+      "status": "proposed",
+      "existingPrompt": null,
+      "inclusionRule": "A recurring student or campus custom at Carnegie Tech/CMU that is documented as having ended, or as having lapsed for at least a decade before any revival; one-off events and equipment rules do not count.",
+      "edgeCases": [
+        "Revived traditions (Beaux Arts Ball, revived 2006 after a 10-year hiatus; chain-link stamping, revived 2014) are accepted because the prompt says \"even if later revived\".",
+        "The Thistle yearbook (ceased 2020) is accepted as an annual institution that ended; it is the gem of the existing mascot prompt but scores separately here.",
+        "Campus Queen, May Queen and Carnival Queen folded into one answer; Call Day kept separate as its own ceremony.",
+        "Victor the wrestling bear (1981) rejected as a one-off; two-wheeled buggies rejected as an equipment rule.",
+        "Canoe Tilting dates conflict between official sources (stopped in the 1930s vs. held in the 1950s); both agree it is gone.",
+        "Overlap: the traditions researcher covers living Carnival events; only dead ones are here."
+      ],
+      "gem": "Canoe Tilting",
+      "answers": [
+        {
+          "canonical": "Campus Queen",
+          "aliases": [
+            "Carnival Queen",
+            "May Queen",
+            "Spring Carnival Queen",
+            "Queen"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 4,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 1,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "The most obvious \"old Carnival\" thing; on four official history pages and an archive photo.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/125/stories/carnival-100.html",
+              "type": "official",
+              "date": "2025",
+              "note": "Carnival 100 history"
+            },
+            {
+              "url": "https://www.cmu.edu/125/stories/bygone-carnival.html",
+              "type": "official",
+              "date": "2025",
+              "note": "Bygone Traditions of Spring Carnival"
+            },
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2014/april/spring-carnival.html",
+              "type": "official",
+              "date": "2014-04",
+              "note": "Piper 2014 Carnival history sidebar"
+            },
+            {
+              "url": "https://news.pantheon.cmu.edu/stories/archives/2022/april/popular-spring-carnival-events-evolve-over-time",
+              "type": "official",
+              "date": "2022-04",
+              "note": "CMU News: Carnival events evolve over time"
+            },
+            {
+              "url": "https://digitalcollections.library.cmu.edu/node/393744",
+              "type": "archive",
+              "date": "1963",
+              "note": "University Archives photo (search snippet; page cert error): President Warner at Coronation and Call Day, naming the Carnival Queen"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Gazorching",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tryhard",
+          "tierRationale": "The odd word everyone who has read a Carnival-history post remembers; 1970s water-balloon launching.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/125/stories/bygone-carnival.html",
+              "type": "official",
+              "date": "2025",
+              "note": "Bygone Traditions of Spring Carnival"
+            },
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2014/april/spring-carnival.html",
+              "type": "official",
+              "date": "2014-04",
+              "note": "Piper 2014 Carnival history sidebar"
+            },
+            {
+              "url": "https://news.pantheon.cmu.edu/stories/archives/2022/april/popular-spring-carnival-events-evolve-over-time",
+              "type": "official",
+              "date": "2022-04",
+              "note": "CMU News: Carnival events evolve over time"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Campus Week",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "The 1920-1929 predecessor of Spring Carnival, where Buggy began.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/125/stories/carnival-100.html",
+              "type": "official",
+              "date": "2025",
+              "note": "Carnival 100 history"
+            },
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2014/april/spring-carnival.html",
+              "type": "official",
+              "date": "2014-04",
+              "note": "Piper 2014 Carnival history sidebar"
+            },
+            {
+              "url": "https://www.cmu.edu/125/cmu-history/index.html",
+              "type": "official",
+              "date": "2025",
+              "note": "125th anniversary history page"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Thistle yearbook",
+          "aliases": [
+            "Thistle",
+            "The Thistle",
+            "Yearbook"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 2,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Published from 1906, ceased 2020; the Thistle name is still around campus.",
+          "evidence": [
+            {
+              "url": "https://digitalcollections.library.cmu.edu/cmu-collection/thistle",
+              "type": "archive",
+              "date": "n.d. (accessed 2026-12)",
+              "note": "Digital collections (search snippet): Thistle ceased publishing 2020"
+            },
+            {
+              "url": "https://www.e-yearbook.com/yearbooks/Carnegie_Mellon_University_Thistle_Yearbook/1947/Page_1.html",
+              "type": "archive",
+              "date": "1947",
+              "note": "1947 Thistle: Freshman Regulations, Traditions Exam, Color Day"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Float parades",
+          "aliases": [
+            "Parade",
+            "Parades",
+            "Floats",
+            "Carnival parade"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Pre-1950s Carnival parades whose floats gave way to judged Booth in 1955.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2014/april/spring-carnival.html",
+              "type": "official",
+              "date": "2014-04",
+              "note": "Piper 2014 Carnival history sidebar"
+            },
+            {
+              "url": "https://news.pantheon.cmu.edu/stories/archives/2022/april/popular-spring-carnival-events-evolve-over-time",
+              "type": "official",
+              "date": "2022-04",
+              "note": "CMU News: Carnival events evolve over time"
+            },
+            {
+              "url": "https://the-tartan.org/2025/11/17/the-cmu-buildings-of-yesteryear-part-2/",
+              "type": "studentPress",
+              "date": "2025-11",
+              "note": "float parades up Margaret Morrison Street"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Plank Jousting",
+          "aliases": [
+            "Jousting",
+            "Pillow jousting"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Pillow fights on planks over mud pits; successor to the canoe tilt.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/125/stories/bygone-carnival.html",
+              "type": "official",
+              "date": "2025",
+              "note": "Bygone Traditions of Spring Carnival"
+            },
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2014/april/spring-carnival.html",
+              "type": "official",
+              "date": "2014-04",
+              "note": "Piper 2014 Carnival history sidebar"
+            },
+            {
+              "url": "https://news.pantheon.cmu.edu/stories/archives/2022/april/popular-spring-carnival-events-evolve-over-time",
+              "type": "official",
+              "date": "2022-04",
+              "note": "CMU News: Carnival events evolve over time"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Beaux Arts Ball",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Hornbostel's 1911 CFA costume ball; lapsed 10 years before a 2006 revival.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cmnews/extra/060203_beauxarts.html",
+              "type": "official",
+              "date": "2006-02",
+              "note": "CMU Today: Beaux Arts Ball revived after 10-year hiatus"
+            },
+            {
+              "url": "https://www.cmu.edu/cmtoday/issues/feb-2006-issue/news-flash/college-of-fine-arts-revives-beaux-arts-ball-march-4/index.html",
+              "type": "official",
+              "date": "2006-02",
+              "note": "CM Today (search snippet): CFA revives Beaux Arts Ball"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Freshman Regulations",
+          "aliases": [
+            "Plebe regulations",
+            "Plebes",
+            "Traditions Exam",
+            "Freshman rules"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 2,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Rules for \"plebes\" ending with a Traditions Exam; Thistle yearbooks only.",
+          "evidence": [
+            {
+              "url": "https://www.e-yearbook.com/yearbooks/Carnegie_Mellon_University_Thistle_Yearbook/1947/Page_1.html",
+              "type": "archive",
+              "date": "1947",
+              "note": "1947 Thistle: Freshman Regulations, Traditions Exam, Color Day"
+            },
+            {
+              "url": "https://www.e-yearbook.com/yearbooks/Carnegie_Mellon_University_Thistle_Yearbook/1926/Page_1.html",
+              "type": "archive",
+              "date": "1926",
+              "note": "1926 Thistle (search snippet): freshmen called Plebes"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Qualification Day",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "1915 \"official acceptance of freshman plebes\", a root of Carnival.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/125/stories/carnival-100.html",
+              "type": "official",
+              "date": "2025",
+              "note": "Carnival 100 history"
+            },
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2014/april/spring-carnival.html",
+              "type": "official",
+              "date": "2014-04",
+              "note": "Piper 2014 Carnival history sidebar"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "May Festival",
+          "aliases": [
+            "Margaret Morrison May Festival"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Margaret Morrison's spring festival, the other root of Carnival.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/125/stories/carnival-100.html",
+              "type": "official",
+              "date": "2025",
+              "note": "Carnival 100 history"
+            },
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2014/april/spring-carnival.html",
+              "type": "official",
+              "date": "2014-04",
+              "note": "Piper 2014 Carnival history sidebar"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Chain-link stamping",
+          "aliases": [
+            "Chain link stamping",
+            "Forge chain"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Lost when the forge was dismantled in WWII; revived 2014.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2014/april/spring-carnival.html",
+              "type": "official",
+              "date": "2014-04",
+              "note": "Piper 2014 Carnival history sidebar"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Call Day",
+          "aliases": [
+            "Coronation and Call Day"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 1,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Seen only as a 1963 archive photo caption; ceremony details not confirmed.",
+          "evidence": [
+            {
+              "url": "https://digitalcollections.library.cmu.edu/node/393744",
+              "type": "archive",
+              "date": "1963",
+              "note": "University Archives photo (search snippet; page cert error): President Warner at Coronation and Call Day, naming the Carnival Queen"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Color Day",
+          "aliases": [
+            "Color Day Assembly"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 1,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Margaret Morrison assembly presenting class colours; one 1947 Thistle mention.",
+          "evidence": [
+            {
+              "url": "https://www.e-yearbook.com/yearbooks/Carnegie_Mellon_University_Thistle_Yearbook/1947/Page_1.html",
+              "type": "archive",
+              "date": "1947",
+              "note": "1947 Thistle: Freshman Regulations, Traditions Exam, Color Day"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Canoe Tilting",
+          "aliases": [
+            "Canoe tilt",
+            "Canoe jousting"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "scotty",
+          "tierRationale": "Gem: two-person teams stood in canoes on Panther Hollow Lake trying to knock each other in; on three official CMU pages.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/125/stories/bygone-carnival.html",
+              "type": "official",
+              "date": "2025",
+              "note": "Bygone Traditions of Spring Carnival"
+            },
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2014/april/spring-carnival.html",
+              "type": "official",
+              "date": "2014-04",
+              "note": "Piper 2014 Carnival history sidebar"
+            },
+            {
+              "url": "https://news.pantheon.cmu.edu/stories/archives/2022/april/popular-spring-carnival-events-evolve-over-time",
+              "type": "official",
+              "date": "2022-04",
+              "note": "CMU News: Carnival events evolve over time"
+            },
+            {
+              "url": "https://the-tartan.org/2025/11/17/the-cmu-buildings-of-yesteryear-part-2/",
+              "type": "studentPress",
+              "date": "2025-11",
+              "note": "Carnival included \"a canoe tilt\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Migratory Dance",
+          "aliases": [
+            "Migratory dances"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Carnival dance that moved from fraternity to fraternity, banned by the late 1940s.",
+          "evidence": [
+            {
+              "url": "https://the-tartan.org/2025/11/17/the-cmu-buildings-of-yesteryear-part-2/",
+              "type": "studentPress",
+              "date": "2025-11",
+              "note": "Carnival \"Migratory Dance\" ... banned by the late 1940s"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Mustache-growing contest",
+          "aliases": [
+            "Mustache contest",
+            "Moustache contest",
+            "Moustache-growing contest"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Old Carnival contest named alongside canoe tilt and float parades.",
+          "evidence": [
+            {
+              "url": "https://the-tartan.org/2025/11/17/the-cmu-buildings-of-yesteryear-part-2/",
+              "type": "studentPress",
+              "date": "2025-11",
+              "note": "Carnival events included \"a mustache-growing contest\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Union afternoon tea",
+          "aliases": [
+            "Afternoon tea",
+            "Afternoon teas",
+            "Carnegie Union tea"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Tea service at the Carnegie Union with student waiters; gone with the building.",
+          "evidence": [
+            {
+              "url": "https://the-tartan.org/2025/11/10/the-cmu-buildings-of-yesteryear-part-1/",
+              "type": "studentPress",
+              "date": "2025-11",
+              "note": "Students could enjoy tea service at the Carnegie Union"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Unofficial Scotty costume",
+          "aliases": [
+            "Scotty costume",
+            "Dog costume",
+            "Unofficial mascot costume"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Students wore an unofficial dog costume at games for 50+ years until the official Scotty in 2007; mascot lore is fairly well known.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2021/august/tartan-traditions.html",
+              "type": "official",
+              "date": "2021-08",
+              "note": "unofficial dog costume at athletic events for \"more than 50 years\"; official mascot only in 2007"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "Victor the wrestling bear (1981)",
+          "reason": "One-off stunt, not a recurring tradition."
+        },
+        {
+          "candidate": "Two-wheeled buggies",
+          "reason": "Equipment banned for safety, not a tradition."
+        },
+        {
+          "candidate": "Interfraternity Motor Sweepstakes",
+          "reason": "Original name of Buggy, which still runs."
+        },
+        {
+          "candidate": "Greek Sing",
+          "reason": "Still active per CMU Fraternity and Sorority Life."
+        },
+        {
+          "candidate": "Male-only Kiltie Band",
+          "reason": "A membership policy, not a tradition."
+        },
+        {
+          "candidate": "Freshman dinks/beanies",
+          "reason": "No CMU-specific source found; general plebe rules are covered by Freshman Regulations."
+        },
+        {
+          "candidate": "Women's curfews (to 1969)",
+          "reason": "A rule, not a student custom."
+        },
+        {
+          "candidate": "Carnival skits",
+          "reason": "Named in a 1953 Tartan quote; no source says they ended."
+        }
+      ]
+    },
+    {
+      "id": "history-lost-buildings",
+      "q": "Name a CMU building or campus structure that has been demolished",
+      "status": "proposed",
+      "existingPrompt": null,
+      "inclusionRule": "A building or permanent structure on the Pittsburgh campus that is documented as demolished or razed; renamed buildings and buildings that were only expanded do not count.",
+      "edgeCases": [
+        "Scaife Hall accepted: the 1962 \"potato chip\" was demolished in 2020 even though a new Scaife Hall now stands on the site.",
+        "The Fence accepted (tryhard): the original wooden Fence collapsed in 1993 and was replaced with a concrete/steel one.",
+        "Skibo Gym rejected: an EHS list says \"demolished 2021\" but Highmark Center sources say it was kept and expanded; disputed.",
+        "Skibo (the student union) accepted; \"Skibo Gym\" is deliberately not an alias.",
+        "The Hut included as unverified: it is gone, but no source states when or how it was removed.",
+        "Weakness: only 12 answers; student-voice sources were unreachable."
+      ],
+      "gem": "Planetary Robotics Building",
+      "answers": [
+        {
+          "canonical": "Skibo",
+          "aliases": [
+            "Skibo Hall",
+            "Old Skibo",
+            "Skibo student center",
+            "Skibo student union"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 1,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "The old student union razed around 1994 for the UC; the name lives on in Skibo Gym and dining.",
+          "evidence": [
+            {
+              "url": "https://wiki.cmukgb.org/index.php/Skibo",
+              "type": "studentPress",
+              "date": "n.d. (accessed 2026-12)",
+              "note": "KGB student wiki: Skibo = student center until 1994"
+            },
+            {
+              "url": "https://www.cmu.edu/hr/news/2026/06-01-marcia-gerwig.html",
+              "type": "official",
+              "date": "2026-06",
+              "note": "HR news (search snippet): Skibo razed for the University Center"
+            },
+            {
+              "url": "https://findingaids.library.cmu.edu/repositories/2/top_containers/1097?page=3",
+              "type": "archive",
+              "date": "2026-12",
+              "note": "Archives folders \"Former Buildings -- Skibo -- Demolition ... 1994\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "The Fence",
+          "aliases": [
+            "Original Fence",
+            "Wooden Fence"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 2,
+            "firstMonth": true
+          },
+          "suggestedTier": "tryhard",
+          "tierRationale": "Everyone knows the 1993 collapse story; feels clever, is common.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Carnegie_Mellon_University_traditions",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Wikipedia CMU traditions: original Fence collapsed 1993"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Carnegie_Mellon_University",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Wikipedia CMU article (History section, Fence section)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Scaife Hall",
+          "aliases": [
+            "Old Scaife Hall",
+            "Old Scaife",
+            "Potato chip"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "The most recent demolition (2020) with a new Scaife Hall rising on the same spot during current students' time; with Skibo, the answer most students give.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2020/october/scaife-hall.html",
+              "type": "official",
+              "date": "2020-10",
+              "note": "Piper: 1962 Scaife Hall (\"potato chip\") demolished Oct-Dec 2020"
+            },
+            {
+              "url": "https://www.cmu.edu/piper/briefs/2020/october/scaife-hall.html",
+              "type": "official",
+              "date": "2020-10",
+              "note": "Piper brief: Demolition to pave way for new Scaife Hall"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Thistle Hall",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 1,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Demolished for the Highmark Center (opened 2024).",
+          "evidence": [
+            {
+              "url": "https://cmu.edu/cdfd/buildings/highmark-center/index.html",
+              "type": "official",
+              "date": "n.d. (accessed 2026-12)",
+              "note": "Highmark Center page (search snippet): Thistle Hall and North Gym demolished"
+            },
+            {
+              "url": "https://assets.noviams.com/novi-file-uploads/coaa/Awards/COAA_Award_-_CMU_Highmark.pdf",
+              "type": "news",
+              "date": "n.d.",
+              "note": "COAA award nomination (search snippet): two old buildings demolished on Highmark site"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "North Gym",
+          "aliases": [
+            "North Gymnasium"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 1,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Demolished for the Highmark Center (opened 2024), which every current student uses; the \"old gym\" is known to upperclassmen.",
+          "evidence": [
+            {
+              "url": "https://cmu.edu/cdfd/buildings/highmark-center/index.html",
+              "type": "official",
+              "date": "n.d. (accessed 2026-12)",
+              "note": "Highmark Center page (search snippet): Thistle Hall and North Gym demolished"
+            },
+            {
+              "url": "https://assets.noviams.com/novi-file-uploads/coaa/Awards/COAA_Award_-_CMU_Highmark.pdf",
+              "type": "news",
+              "date": "n.d.",
+              "note": "COAA award nomination (search snippet): two old buildings demolished on Highmark site"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Doherty Apartments",
+          "aliases": [
+            "Doherty Apartment Building"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Demolished 2020 under the housing master plan.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cdfd/campus-updates/index.html",
+              "type": "official",
+              "date": "n.d. (accessed 2026-12)",
+              "note": "Campus updates (search snippet): Doherty Apartment Building demolition, 2020"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Campus Printing and Publications Building",
+          "aliases": [
+            "Printing and Publications Building",
+            "Printing and Publications"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Razed in 2006 for the Gates Center.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cmnews/extra/060407_gates.html",
+              "type": "official",
+              "date": "2006-04",
+              "note": "CMU Today: four structures razed for Gates Center"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Row Garages",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Razed in 2006 for the Gates Center.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cmnews/extra/060407_gates.html",
+              "type": "official",
+              "date": "2006-04",
+              "note": "CMU Today: four structures razed for Gates Center"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Old Student Center",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Razed summer 2006 for the Gates Center; the building's earlier use is not described.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cmnews/extra/060407_gates.html",
+              "type": "official",
+              "date": "2006-04",
+              "note": "CMU Today: four structures razed for Gates Center"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Langley Aeronautical Laboratory",
+          "aliases": [
+            "Langley Lab",
+            "Langley Laboratory",
+            "Skibo Inn",
+            "Skibo Beanery",
+            "Beanery"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 1,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "WWI aircraft building that became the Skibo Beanery dining hall; razed 1959-60 for Hunt Library (Tartan 2025 + Archives). Deep cut.",
+          "evidence": [
+            {
+              "url": "https://eathealthy365.com/carnegie-mellons-main-campus-history/",
+              "type": "reference",
+              "date": "n.d.",
+              "note": "Content-farm page (search snippet, lead only): Langley Aeronautics Lab later Skibo Inn, torn down for Hunt Library"
+            },
+            {
+              "url": "https://the-tartan.org/2025/11/10/the-cmu-buildings-of-yesteryear-part-1/",
+              "type": "studentPress",
+              "date": "2025-11",
+              "note": "Skibo Beanery: WWI building that housed aircraft, dining hall until 1960, \"torn down to build Hunt Library\""
+            },
+            {
+              "url": "https://findingaids.library.cmu.edu/repositories/2/top_containers/1097?page=3",
+              "type": "archive",
+              "date": "2026-12",
+              "note": "Archives folder \"Former Buildings -- Skibo (Old) -- Demolition, 1959\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "The Hut",
+          "aliases": [
+            "Hut"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 1,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Converted WWI canteen used as the first central library (1920) and later dining; its demolition is not documented.",
+          "evidence": [
+            {
+              "url": "https://www.library.cmu.edu/history",
+              "type": "official",
+              "date": "n.d. (accessed 2026-12)",
+              "note": "History of CMU Libraries"
+            },
+            {
+              "url": "https://the-tartan.org/2025/11/10/the-cmu-buildings-of-yesteryear-part-1/",
+              "type": "studentPress",
+              "date": "2025-11",
+              "note": "WWI YMCA cottage, de facto library 1920s-1945"
+            },
+            {
+              "url": "https://findingaids.library.cmu.edu/repositories/2/top_containers/1097",
+              "type": "archive",
+              "date": "2026-12",
+              "note": "Archives folder \"Former Buildings -- The Hut\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Planetary Robotics Building",
+          "aliases": [
+            "Planetary Robotics",
+            "Planetary Robotics Lab"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "scotty",
+          "tierRationale": "Gem: the planetary-rover building was the first structure razed (from April 24 2006) to make room for the Gates Center.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cmnews/extra/060407_gates.html",
+              "type": "official",
+              "date": "2006-04",
+              "note": "CMU Today: four structures razed for Gates Center"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Carnegie Union",
+          "aliases": [
+            "Schiller Hall",
+            "The Union",
+            "Carnegie Tech Union"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 1,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Former Schiller mansion used as the student union from 1938, torn down late 1960s/early 1970s; only history buffs know it.",
+          "evidence": [
+            {
+              "url": "https://the-tartan.org/2025/11/10/the-cmu-buildings-of-yesteryear-part-1/",
+              "type": "studentPress",
+              "date": "2025-11",
+              "note": "\"torn down in the late 1960s or early 1970s\""
+            },
+            {
+              "url": "https://findingaids.library.cmu.edu/repositories/2/top_containers/1097?page=3",
+              "type": "archive",
+              "date": "2026-12",
+              "note": "Archives folder \"Former Buildings -- Schiller Hall -- Carnegie Union\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Forbes Hall",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 1,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Women's dorm turned faculty club that stood roughly where Warner Hall is.",
+          "evidence": [
+            {
+              "url": "https://the-tartan.org/2025/11/17/the-cmu-buildings-of-yesteryear-part-2/",
+              "type": "studentPress",
+              "date": "2025-11",
+              "note": "stood about where Warner Hall is now"
+            },
+            {
+              "url": "https://findingaids.library.cmu.edu/repositories/2/top_containers/1097",
+              "type": "archive",
+              "date": "2026-12",
+              "note": "Archives folder \"Former Buildings -- Forbes Hall -- Exterior\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Jones Hall",
+          "aliases": [],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 1,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Known only from an Archives photo folder titled \"Destruction, 1961\".",
+          "evidence": [
+            {
+              "url": "https://findingaids.library.cmu.edu/repositories/2/top_containers/1097",
+              "type": "archive",
+              "date": "2026-12",
+              "note": "Archives folder \"Former Buildings -- Jones Hall -- Destruction, 1961\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Whitfield Hall",
+          "aliases": [
+            "Brown mansion"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Women's dorm in the old Brown mansion (acquired 1932) on the site of today's Cohon Center; the dining plan \"Whitfield's Favor\" is its only trace.",
+          "evidence": [
+            {
+              "url": "https://the-tartan.org/2025/11/17/the-cmu-buildings-of-yesteryear-part-2/",
+              "type": "studentPress",
+              "date": "2025-11",
+              "note": "stood \"where the CUC now stands\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Forbes and Morewood stone entranceway",
+          "aliases": [
+            "Stone entranceway",
+            "Original campus entrance",
+            "Stone gate"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Original stone campus entrance at Forbes and Morewood; the Tartan columnist could not find when it was demolished.",
+          "evidence": [
+            {
+              "url": "https://the-tartan.org/2025/11/17/the-cmu-buildings-of-yesteryear-part-2/",
+              "type": "studentPress",
+              "date": "2025-11",
+              "note": "\"haven't been able to find out when or why this entranceway was demolished\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "Skibo Gym",
+          "reason": "Disputed: EHS asbestos list says demolished 2021, Highmark Center sources say it was kept and expanded."
+        },
+        {
+          "candidate": "Bureau of Mines Buildings C and D",
+          "reason": "Newell-Simon Hall was \"built atop\" them; demolition not confirmed."
+        },
+        {
+          "candidate": "Footbridge between Margaret Morrison and Carnegie Tech (removed 1916)",
+          "reason": "Uncited Wikipedia line only; not a building."
+        },
+        {
+          "candidate": "Donner House",
+          "reason": "No source found confirming demolition."
+        },
+        {
+          "candidate": "Fraternity row houses on the Tepper site",
+          "reason": "Tartan says Greeks lived there until the 1950s-60s but does not document demolition of named houses."
+        },
+        {
+          "candidate": "Mellon Hall, Coal Research Building, Studio Theater, Sylvan Theater, Carnegie Inn",
+          "reason": "Listed under \"Former Buildings\" in the Archives box but no source says they were demolished (some may have been renamed or sold)."
+        }
+      ]
+    },
+    {
+      "id": "history-firsts",
+      "q": "Name a degree, department or course CMU was the first to offer",
+      "status": "proposed",
+      "existingPrompt": null,
+      "inclusionRule": "An academic degree, department, program or course that an official CMU source or a named reference describes as the first of its kind in the U.S. or the world; inventions and research systems belong to the existing \"invented or pioneered\" prompt.",
+      "edgeCases": [
+        "Robotics Institute is also an answer in the existing \"invented or pioneered at CMU\" prompt; kept here because the claim is \"first robotics department\".",
+        "Robotics PhD and the Robotics Institute are separate answers (1989 PhD vs 1979 department).",
+        "Bagpipe degree: the 125th page says \"the first bagpiping degree program at CMU\"; the wider \"first in the US\" claim is common but rests on CMU materials. Kept as tryhard.",
+        "Wired campus / .edu domain / Wireless Andrew rejected: infrastructure, and Wireless Andrew is already in the invented prompt.",
+        "Only 11 answers; all \"first\" claims are CMU self-reported except the AI degree (news-confirmed)."
+      ],
+      "gem": "Industrial design degree",
+      "answers": [
+        {
+          "canonical": "Drama degree",
+          "aliases": [
+            "Drama",
+            "Theater degree",
+            "Theatre degree",
+            "School of Drama",
+            "Drama department"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "The famous \"first U.S. drama degree, 1914\" line on history pages and tours.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/about/history",
+              "type": "official",
+              "date": "2026",
+              "note": "Official history timeline"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Carnegie_Mellon_University",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Wikipedia CMU article (History section, Fence section)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Bachelor of Science in Artificial Intelligence",
+          "aliases": [
+            "AI degree",
+            "AI major",
+            "BS in AI",
+            "Artificial Intelligence"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 3,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "First US undergraduate AI degree (2018); widely reported in news.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2018/may/ai-undergraduate-degee.html",
+              "type": "official",
+              "date": "2018-05",
+              "note": "CMU news: first US BS in AI, first robotics PhD, first ML dept, first programming course"
+            },
+            {
+              "url": "https://www.cs.cmu.edu/news/2020/cmu-ai-undergraduate-program-confers-its-first-degrees",
+              "type": "official",
+              "date": "2020-05",
+              "note": "SCS news: first AI degrees conferred"
+            },
+            {
+              "url": "https://archive.triblive.com/business/technology/in-a-first-youll-be-able-to-major-in-artificial-intelligence-at-cmu",
+              "type": "news",
+              "date": "2018-05",
+              "note": "TribLive (search result): first AI major"
+            },
+            {
+              "url": "https://campustechnology.com/articles/2018/05/15/carnegie-mellon-to-offer-undergrad-ai-degrees.aspx",
+              "type": "news",
+              "date": "2018-05",
+              "note": "Campus Technology (search result) on first AI undergrad degree"
+            },
+            {
+              "url": "https://thenextweb.com/news/carnegie-mellon-becomes-first-us-university-to-offer-undergraduate-degree-in-ai",
+              "type": "news",
+              "date": "2018-05",
+              "note": "The Next Web (search result): first US undergrad AI degree"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Bagpipe degree",
+          "aliases": [
+            "Bagpipes",
+            "Bagpiping degree",
+            "Bagpipe major",
+            "Bagpipe performance"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tryhard",
+          "tierRationale": "The fun-fact answer everyone trying to be clever reaches for.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/125/cmu-history/index.html",
+              "type": "official",
+              "date": "2025",
+              "note": "125th anniversary history page"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Robotics Institute",
+          "aliases": [
+            "RI",
+            "Robotics department"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "First US academic robotics department (1979).",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2023/september/carnegie-mellon-university-launches-bachelor-of-science-in-robotics",
+              "type": "official",
+              "date": "2023-09",
+              "note": "CMU news (search snippet): RI founded 1979 as first US robotics dept; first robotics PhD 1989"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Robotics PhD",
+          "aliases": [
+            "PhD in Robotics",
+            "Robotics doctorate"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "First robotics PhD program in the world (1989).",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2023/september/carnegie-mellon-university-launches-bachelor-of-science-in-robotics",
+              "type": "official",
+              "date": "2023-09",
+              "note": "CMU news (search snippet): RI founded 1979 as first US robotics dept; first robotics PhD 1989"
+            },
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2018/may/ai-undergraduate-degee.html",
+              "type": "official",
+              "date": "2018-05",
+              "note": "CMU news: first US BS in AI, first robotics PhD, first ML dept, first programming course"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Machine Learning Department",
+          "aliases": [
+            "MLD",
+            "Machine Learning"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "World's first ML department (2006), per CMU.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2018/may/ai-undergraduate-degee.html",
+              "type": "official",
+              "date": "2018-05",
+              "note": "CMU news: first US BS in AI, first robotics PhD, first ML dept, first programming course"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Freshman programming course",
+          "aliases": [
+            "Intro programming course",
+            "Computer programming course",
+            "Programming course",
+            "First computing course"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Perlis's 1958 first freshman-level programming course in the US.",
+          "evidence": [
+            {
+              "url": "https://www.cs.cmu.edu/scs25/history",
+              "type": "official",
+              "date": "2011",
+              "note": "A history of SCS (SCS25)"
+            },
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2018/may/ai-undergraduate-degee.html",
+              "type": "official",
+              "date": "2018-05",
+              "note": "CMU news: first US BS in AI, first robotics PhD, first ML dept, first programming course"
+            },
+            {
+              "url": "https://www.cs.cmu.edu/education/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "\"the first undergraduate computing course all the way back in 1958 ... the first U.S. university to do so\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Management Game",
+          "aliases": [
+            "Carnegie Tech Management Game"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "GSIA's 1958 computer business simulation, first of its kind (Wikipedia).",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Tepper_School_of_Business",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Wikipedia Tepper: former names, Management Game, mini-semesters"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Division of Applied Psychology",
+          "aliases": [
+            "Applied psychology",
+            "Industrial psychology"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 2,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "\"First organized academic/industry cooperative personnel research program\" (Wikipedia).",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Walter_Van_Dyke_Bingham",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Wikipedia Bingham: Division of Applied Psychology 1915"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Dietrich_College_of_Humanities_and_Social_Sciences",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Wikipedia Dietrich College: former name, Division of Applied Psychology"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Mini-semester system",
+          "aliases": [
+            "Minis",
+            "Mini semesters"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Wikipedia says Tepper pioneered it; uncorroborated.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Tepper_School_of_Business",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Wikipedia Tepper: former names, Management Game, mini-semesters"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Industrial design degree",
+          "aliases": [
+            "Industrial design",
+            "Bachelor of industrial design"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "scotty",
+          "tierRationale": "Gem: Carnegie Tech awarded the world's first undergraduate degrees in industrial design in 1936 (CFA official timeline).",
+          "evidence": [
+            {
+              "url": "https://cfa.cmu.edu/about",
+              "type": "official",
+              "date": "n.d. (accessed 2026-12)",
+              "note": "College of Fine Arts history timeline"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Interaction design degree",
+          "aliases": [
+            "Interaction Design",
+            "Master of Design in Interaction Design",
+            "MDes"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Design students know CMU for interaction design; the first-degree claim itself is rarely cited.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Carnegie_Mellon_School_of_Design",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "1994: \"became the first institution to offer a degree in Interaction Design\" (citation not opened)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Master of Human-Computer Interaction",
+          "aliases": [
+            "MHCI",
+            "HCI master's",
+            "Masters in HCI",
+            "Master's in HCI"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Well-known program; few students know it was the world's first.",
+          "evidence": [
+            {
+              "url": "https://hcii.cmu.edu/about",
+              "type": "official",
+              "date": "2026-12",
+              "note": "MHCI \"was the first in the world dedicated to preparing professionals for careers in user-centered research and UX design\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Computational finance master's",
+          "aliases": [
+            "MSCF",
+            "Master of Science in Computational Finance",
+            "Computational Finance"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Tepper/MCS students know MSCF; the \"first in the world\" (1994) fact is niche.",
+          "evidence": [
+            {
+              "url": "https://www.math.cmu.edu/~bscf/cfatcmu.html",
+              "type": "official",
+              "date": "undated",
+              "note": "\"The MSCF program, begun in 1994, was the first computational finance Master's program in the world\""
+            },
+            {
+              "url": "https://www.cmu.edu/mscf/news/2026/alumni-reflect-on-the-mscf-programs-30th-anniversary.html",
+              "type": "official",
+              "date": "2026",
+              "note": "search result only: MSCF 30th anniversary"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Information Networking Institute",
+          "aliases": [
+            "INI",
+            "Information networking degree",
+            "MSIN"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Nation's first information-networking center (1989); known mainly to its own grad students.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/ini/about/history.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "\"the nation's first research and education center devoted to information networking\" (1989)"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Information_Networking_Institute",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "search result only"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Privacy engineering master's",
+          "aliases": [
+            "Privacy Engineering",
+            "MSIT-Privacy",
+            "MSIT-PE",
+            "Privacy master's"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 1,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "2013 first-of-its-kind master's in ISR/S3D; small program, deep cut.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2012/october/oct15_privacymasters.html",
+              "type": "official",
+              "date": "2012-10",
+              "note": "\"First-of-its-kind Program Covers Privacy by Design Principles\"; MSIT-Privacy starts fall 2013"
+            },
+            {
+              "url": "https://iapp.org/news/a/2012-12-01-carnegie-mellon-to-offer-privacy-professional-degree",
+              "type": "news",
+              "date": "2012-12",
+              "note": "search snippet: \"a first-of-its kind\" degree"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Global Cultures & Emerging Technologies",
+          "aliases": [
+            "GCET",
+            "Global Cultures and Emerging Technologies",
+            "BA in Global Cultures & Emerging Technologies"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Announced Jan 2026 as \"the first of its kind in the country\"; too new for most students to know.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/dietrich/news/news-stories/2026/global-cultures-emerging-technology-major-precollege",
+              "type": "official",
+              "date": "2026-01",
+              "note": "Dept. head: \"the first of its kind in the country\""
+            },
+            {
+              "url": "https://www.cmu.edu/dietrich/computational-humanities/news/global-cultures-emerging-technologies-major-precollege",
+              "type": "official",
+              "date": "2026-01",
+              "note": "search result only (duplicate story)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "First doctorate (Mao Yisheng, 1919)",
+          "reason": "First doctorate at CMU, not a first-of-its-kind program."
+        },
+        {
+          "candidate": "Bachelor of Humanities and Arts (BHA)",
+          "reason": "First intercollege degree at CMU only, not nationally."
+        },
+        {
+          "candidate": "Wired campus network / Andrew / Wireless Andrew",
+          "reason": "Infrastructure; Wireless Andrew is already in the invented prompt."
+        },
+        {
+          "candidate": "cmu.edu as one of the first .edu domains",
+          "reason": "Not a degree/department/course."
+        },
+        {
+          "candidate": "FAST trading center",
+          "reason": "A facility, not a program."
+        },
+        {
+          "candidate": "BS in Robotics",
+          "reason": "Claim is narrow (\"first from a leading CS program\"), not a true first."
+        },
+        {
+          "candidate": "School of Computer Science (1988)",
+          "reason": "Described only as \"among the first such schools in the country\", not a first."
+        },
+        {
+          "candidate": "Cybersecurity degree (INI, 2003) / PhD in Design (2000) / BS in HCI",
+          "reason": "All described as \"one of the first\" or \"among the first\", not first."
+        },
+        {
+          "candidate": "Entertainment Technology Center",
+          "reason": "ETC about page makes no first-of-its-kind claim."
+        }
+      ]
+    }
+  ]
+}

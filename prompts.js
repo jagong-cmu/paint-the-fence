@@ -42,6 +42,7 @@ export default [
   },
   {
     q: 'Name a Pittsburgh neighborhood',
+    pgh: true,
     freshman: ['Oakland', 'Squirrel Hill'],
     tryhard: ['Lawrenceville'],
     upper: ['Shadyside', 'Strip District|The Strip|Strip', 'South Side|Southside|South Side Flats', 'Downtown|Dahntahn|Golden Triangle', 'Bloomfield', 'East Liberty|East Lib', 'Mount Washington|Mt Washington', 'North Side|Northside|North Shore'],
@@ -51,6 +52,7 @@ export default [
   },
   {
     q: 'Name a Pittsburgh bridge',
+    pgh: true,
     freshman: ['Roberto Clemente Bridge|Clemente Bridge|Sixth Street Bridge', 'Fort Pitt Bridge'],
     tryhard: ['Hot Metal Bridge'],
     upper: ['Andy Warhol Bridge|Warhol Bridge|Seventh Street Bridge', 'Rachel Carson Bridge|Carson Bridge|Ninth Street Bridge', 'Smithfield Street Bridge|Smithfield Bridge', 'Fort Duquesne Bridge', 'West End Bridge', 'Liberty Bridge', 'Birmingham Bridge', 'Three Sisters|Three Sisters Bridges'],
@@ -60,6 +62,7 @@ export default [
   },
   {
     q: 'Name a Pittsburgh sports team (any sport, any era)',
+    pgh: true,
     freshman: ['Pittsburgh Steelers|Steelers|Stillers', 'Pittsburgh Penguins|Penguins|Pens', 'Pittsburgh Pirates|Pirates|Bucs|Buccos'],
     tryhard: ['Pittsburgh Riverhounds|Riverhounds|Hounds'],
     upper: ['Pitt Panthers|Panthers|Pitt', 'Duquesne Dukes|Dukes|Duquesne', 'Carnegie Mellon Tartans|Tartans|CMU Tartans', 'Robert Morris Colonials|Colonials|Robert Morris'],
@@ -69,6 +72,7 @@ export default [
   },
   {
     q: 'Name a word or phrase of Pittsburghese',
+    pgh: true,
     freshman: ["Yinz|Yins|You'uns"],
     tryhard: ['Jagoff|Jag|Jag-off'],
     upper: ["N'at|And that", 'Slippy', 'Redd up|Red up|Reddup', 'Nebby|Neb', 'Dahntahn|Dahn tahn', 'Gumband|Gum band|Gumbands', 'Buggy', 'Stillers', 'Jumbo'],
@@ -105,6 +109,7 @@ export default [
   },
   {
     q: 'Name a Pittsburgh food (or one invented nearby)',
+    pgh: true,
     freshman: ['Pierogies|Pierogi|Pierogy|Perogies', "Primanti Bros. sandwich|Primanti's|Primanti Brothers|Primanti|Primanti Bros|Primanti sandwich"],
     tryhard: ['Heinz ketchup|Ketchup|Heinz'],
     upper: ['Pittsburgh salad|Fries on salad|Salad with fries', 'Chipped chopped ham|Chipped ham|Chip chop ham', 'Haluski|Halushki', 'Kielbasa', "Pamela's pancakes|Pamela's|Pamelas", "Smiley cookie|Eat'n Park Smiley Cookie|Smiley cookies", 'Big Mac', 'Iron City beer|Iron City', 'Fish fry|Lenten fish fry|Fish sandwich'],
@@ -114,6 +119,7 @@ export default [
   },
   {
     q: 'Name a Pittsburgh museum or attraction',
+    pgh: true,
     freshman: ['Carnegie Museum of Natural History|Natural History Museum|Carnegie Natural History', 'The Andy Warhol Museum|Warhol Museum|Andy Warhol Museum|The Warhol', 'Phipps Conservatory|Phipps'],
     tryhard: ['Mattress Factory'],
     upper: ['Carnegie Museum of Art|Carnegie Art Museum', 'Carnegie Science Center|Kamin Science Center|Science Center', 'Kennywood', 'Duquesne Incline|Incline|Monongahela Incline|Mon Incline', 'Heinz History Center|History Center|Senator John Heinz History Center', 'National Aviary|Aviary', 'Cathedral of Learning|Nationality Rooms', 'Pittsburgh Zoo|Zoo|Pittsburgh Zoo and Aquarium', "Children's Museum of Pittsburgh|Children's Museum", 'Point State Park|The Point|Point fountain'],
@@ -123,6 +129,7 @@ export default [
   },
   {
     q: "Name a Mister Rogers' Neighborhood character",
+    pgh: true,
     freshman: ['Daniel Striped Tiger|Daniel Tiger|Daniel', 'King Friday XIII|King Friday|King Friday the 13th|King Friday the Thirteenth'],
     tryhard: ['Lady Elaine Fairchilde|Lady Elaine'],
     upper: ['Henrietta Pussycat|Henrietta', 'X the Owl|X Owl|X', 'Mr. McFeely|Mister McFeely|McFeely|Speedy Delivery', 'Trolley|Neighborhood Trolley', 'Queen Sara Saturday|Queen Sara', 'Officer Clemmons|Francois Clemmons|Clemmons', 'Lady Aberlin', 'Prince Tuesday'],
@@ -159,6 +166,7 @@ export default [
   },
   {
     q: 'Name a Pittsburgh street',
+    pgh: true,
     freshman: ['Forbes Avenue|Forbes|Forbes Ave', 'Fifth Avenue|Fifth|Fifth Ave|5th Ave|5th Avenue'],
     tryhard: ['Canton Avenue|Canton Ave|Canton'],
     upper: ['Murray Avenue|Murray', 'Craig Street|Craig', 'Liberty Avenue|Liberty', 'Penn Avenue|Penn', 'Walnut Street|Walnut', 'East Carson Street|Carson Street|Carson', 'Butler Street|Butler', 'Grant Street|Grant', 'Morewood Avenue|Morewood', 'Smithfield Street|Smithfield'],
@@ -168,6 +176,7 @@ export default [
   },
   {
     q: 'Name a Pittsburgh skyscraper or tower',
+    pgh: true,
     freshman: ['PPG Place|PPG', 'Cathedral of Learning|Cathedral|Cathy'],
     tryhard: ['U.S. Steel Tower|US Steel Tower|Steel Tower|UPMC Tower|US Steel Building'],
     upper: ['Gulf Tower|Gulf Building', 'BNY Mellon Center|Mellon Center|One Mellon Center', 'Tower at PNC Plaza|PNC Tower|PNC Plaza', 'Fifth Avenue Place|Highmark Building', 'One Oxford Centre|Oxford Centre', 'EQT Plaza', 'Grant Building'],
@@ -195,6 +204,7 @@ export default [
   },
   {
     q: 'Name a Pittsburgh college or university (not CMU)',
+    pgh: true,
     freshman: ['University of Pittsburgh|Pitt|UPitt', 'Duquesne University|Duquesne'],
     tryhard: ['Chatham University|Chatham'],
     upper: ['Point Park University|Point Park', 'Carlow University|Carlow', 'Robert Morris University|Robert Morris|RMU', 'Community College of Allegheny County|CCAC', 'Pittsburgh Theological Seminary'],
@@ -222,6 +232,7 @@ export default [
   },
   {
     q: 'Name something in or next to Schenley Park',
+    pgh: true,
     freshman: ['Phipps Conservatory|Phipps', 'Schenley Oval|Oval'],
     tryhard: ['Flagstaff Hill|Flagstaff'],
     upper: ['Panther Hollow Lake|Panther Hollow', 'Schenley Plaza', 'Schenley Park Ice Rink|Ice rink|Skating rink|Schenley Skating Rink', "Bob O'Connor Golf Course|Golf course|Schenley golf course", 'Junction Hollow Trail|Junction Hollow', 'Schenley Park Visitor Center|Visitor Center', 'PNC Carousel|Carousel'],
@@ -240,6 +251,7 @@ export default [
   },
   {
     q: 'Name something invented or first made in the Pittsburgh area',
+    pgh: true,
     freshman: ['Polio vaccine|Salk vaccine|Jonas Salk', 'Heinz ketchup|Ketchup'],
     tryhard: ['Ferris wheel'],
     upper: ['Big Mac', 'Smiley emoticon|Emoticon|Smiley', 'Commercial radio|KDKA|Radio station', 'Drive-in gas station|Gas station|Gulf gas station', 'Retractable-roof arena|Civic Arena|Igloo|Retractable dome', 'Self-driving car|Autonomous car', 'Aluminum|Alcoa'],
@@ -249,6 +261,7 @@ export default [
   },
   {
     q: 'Name a famous Pittsburgher',
+    pgh: true,
     freshman: ['Fred Rogers|Mister Rogers|Mr. Rogers', 'Andy Warhol|Warhol'],
     tryhard: ['Wiz Khalifa|Wiz'],
     upper: ['Mac Miller', 'Michael Keaton|Keaton', 'Jeff Goldblum|Goldblum', 'Gene Kelly', 'Billy Porter', 'Zachary Quinto|Quinto|Zach Quinto', 'Roberto Clemente|Clemente', 'Mario Lemieux|Lemieux|Mario', 'Sidney Crosby|Crosby|Sid', 'Andrew Carnegie|Carnegie', 'Rachel Carson', 'Ben Roethlisberger|Big Ben|Roethlisberger', 'Franco Harris|Franco', 'Troy Polamalu|Polamalu', 'Dan Marino|Marino', 'Joe Namath|Namath'],
@@ -258,6 +271,7 @@ export default [
   },
   {
     q: 'Name a Kennywood ride (past or present)',
+    pgh: true,
     freshman: ["Phantom's Revenge|Phantom|Phantoms Revenge", 'Thunderbolt', 'Jack Rabbit|Jackrabbit'],
     tryhard: ['Steel Curtain'],
     upper: ['Racer', 'Black Widow', 'Sky Rocket|Skyrocket', 'Raging Rapids', 'The Exterminator|Exterminator', 'Pittsburg Plunge|Pittsburgh Plunge', 'Ghostwood Estate|Ghostwood', "Old Mill|Garfield's Nightmare", 'Swing Shot|Swingshot', 'Merry-Go-Round|Carousel|Grand Carousel|Kennywood Carousel', "Noah's Ark|Noahs Ark", 'Steel Phantom'],
@@ -267,6 +281,7 @@ export default [
   },
   {
     q: 'Name a Pittsburgh-area park',
+    pgh: true,
     freshman: ['Schenley Park|Schenley', 'Frick Park|Frick', 'Point State Park|The Point'],
     tryhard: ['Highland Park'],
     upper: ['Riverview Park|Riverview', 'North Park', 'South Park', 'Hartwood Acres|Hartwood', 'Mellon Park', 'Allegheny Commons|Allegheny Commons Park', 'Emerald View Park|Emerald View', 'Boyce Park|Boyce', 'Schenley Plaza', 'North Shore Riverfront Park'],
@@ -276,6 +291,7 @@ export default [
   },
   {
     q: 'Name a Pittsburgh tunnel',
+    pgh: true,
     freshman: ['Fort Pitt Tunnel|Fort Pitt Tunnels|Fort Pitt', 'Squirrel Hill Tunnel|Squirrel Hill Tunnels'],
     tryhard: ['Liberty Tunnel|Liberty Tubes|Liberty Tunnels'],
     upper: ['Mount Washington Transit Tunnel|Mt. Washington Transit Tunnel|Transit tunnel', 'Armstrong Tunnel|Armstrong Tunnels'],
@@ -285,6 +301,7 @@ export default [
   },
   {
     q: 'Name a Pittsburgh-area hospital (past or present)',
+    pgh: true,
     freshman: ['UPMC Presbyterian|Presby|Presbyterian|Presbyterian Hospital', "UPMC Children's Hospital of Pittsburgh|Children's Hospital|Children's Hospital of Pittsburgh|Children's|CHP"],
     tryhard: ['UPMC Shadyside|Shadyside Hospital|Shadyside'],
     upper: ['UPMC Magee-Womens Hospital|Magee|Magee-Womens|Magee Womens Hospital', 'UPMC Mercy|Mercy|Mercy Hospital', 'Allegheny General Hospital|AGH|Allegheny General', 'West Penn Hospital|West Penn|Western Pennsylvania Hospital', 'Western Psychiatric Hospital|Western Psych|WPIC|UPMC Western Behavioral Health|Western Behavioral Health', 'UPMC Hillman Cancer Center|Hillman Cancer Center|Hillman', 'VA Pittsburgh|VA hospital|Oakland VA|University Drive VA|VA', 'St. Clair Hospital|St Clair|St. Clair'],
@@ -294,6 +311,7 @@ export default [
   },
   {
     q: 'Name a Pittsburgh-area river, creek, or island',
+    pgh: true,
     freshman: ['Allegheny River|Allegheny', 'Monongahela River|Monongahela|Mon|Mon River', 'Ohio River|Ohio'],
     tryhard: ['The fourth river|Fourth river|Underground river|Wisconsin Glacial Flow|Aquifer'],
     upper: ['Youghiogheny River|Youghiogheny|Yough', 'Neville Island|Neville', "Herrs Island|Herr's Island|Washington's Landing|Washingtons Landing", 'Brunot Island|Brunot', 'Chartiers Creek|Chartiers', 'Beaver River', 'Kiskiminetas River|Kiskiminetas|Kiski'],
@@ -303,6 +321,7 @@ export default [
   },
   {
     q: 'Name a Pittsburgh Steelers player (any era)',
+    pgh: true,
     freshman: ['Ben Roethlisberger|Big Ben|Roethlisberger', 'Troy Polamalu|Polamalu', 'Terry Bradshaw|Bradshaw'],
     tryhard: ['T. J. Watt|TJ Watt|Watt'],
     upper: ['Franco Harris|Franco', 'Hines Ward|Ward', 'Joe Greene|Mean Joe Greene', 'Jerome Bettis|The Bus|Bettis', 'Lynn Swann|Swann', 'John Stallworth|Stallworth', 'Jack Lambert|Lambert', 'Antonio Brown', "Le'Veon Bell|Leveon Bell", 'James Harrison|Harrison', 'Rod Woodson|Woodson', 'Mike Webster|Webster', 'Mel Blount|Blount', 'Jack Ham', 'Heath Miller', 'JuJu Smith-Schuster|JuJu|Smith-Schuster', 'Minkah Fitzpatrick|Minkah', 'Cameron Heyward|Cam Heyward|Heyward', 'Najee Harris|Najee', 'George Pickens|Pickens', 'Kenny Pickett|Pickett', 'Aaron Rodgers|Rodgers', 'Russell Wilson', 'Justin Fields', 'Rocky Bleier|Bleier'],
@@ -312,6 +331,7 @@ export default [
   },
   {
     q: 'Name a Pittsburgh Penguins player (any era)',
+    pgh: true,
     freshman: ['Sidney Crosby|Crosby|Sid|Sid the Kid', 'Mario Lemieux|Lemieux|Mario|Super Mario', 'Evgeni Malkin|Malkin|Geno'],
     tryhard: ['Kris Letang|Letang|Tanger'],
     upper: ['Jaromir Jagr|Jagr', 'Marc-Andre Fleury|Fleury|Flower', 'Jake Guentzel|Guentzel', 'Phil Kessel|Kessel', 'Bryan Rust|Rust', 'Tristan Jarry|Jarry', 'Matt Murray', 'Ron Francis', 'Kevin Stevens', 'Tom Barrasso|Barrasso', 'Erik Karlsson|Karlsson', 'Chris Kunitz|Kunitz', 'Jordan Staal', 'Pascal Dupuis|Dupuis', 'Max Talbot|Maxime Talbot', 'Paul Coffey', 'Larry Murphy', 'Rickard Rakell|Rakell', 'Brooks Orpik|Orpik', 'Sergei Gonchar|Gonchar'],
@@ -321,6 +341,7 @@ export default [
   },
   {
     q: 'Name a Pittsburgh Pirates player (any era)',
+    pgh: true,
     freshman: ['Roberto Clemente|Clemente', 'Andrew McCutchen|McCutchen|Cutch', 'Paul Skenes|Skenes'],
     tryhard: ['Honus Wagner|Wagner'],
     upper: ['Willie Stargell|Stargell|Pops', 'Barry Bonds|Bonds', 'Bill Mazeroski|Mazeroski|Maz', 'Ralph Kiner|Kiner', 'Dave Parker|The Cobra', 'Pie Traynor|Traynor', 'Paul Waner|Big Poison', 'Starling Marte|Marte', 'Gerrit Cole', 'Bryan Reynolds', "Ke'Bryan Hayes|KeBryan Hayes", 'Oneil Cruz', 'Jason Kendall', 'Brian Giles', 'Andy Van Slyke|Van Slyke', 'Bobby Bonilla|Bonilla', 'Doug Drabek', 'Kent Tekulve|Tekulve|Teke', 'Dock Ellis', 'Mitch Keller', 'David Bednar|Bednar', 'Josh Bell'],
@@ -330,6 +351,7 @@ export default [
   },
   {
     q: 'Name a movie or TV show filmed in Pittsburgh',
+    pgh: true,
     freshman: ['The Dark Knight Rises|Dark Knight Rises', 'The Perks of Being a Wallflower|Perks of Being a Wallflower|Perks', 'Flashdance'],
     tryhard: ['Night of the Living Dead'],
     upper: ['The Silence of the Lambs|Silence of the Lambs', 'Dawn of the Dead', 'Fences', 'Jack Reacher', 'Mindhunter', 'The Deer Hunter|Deer Hunter', 'Wonder Boys', 'Adventureland', 'The Fault in Our Stars|Fault in Our Stars', 'Me and Earl and the Dying Girl|Me & Earl & the Dying Girl|Me and Earl', 'Zack and Miri Make a Porno|Zack and Miri', 'Concussion', 'Unstoppable', "Mister Rogers' Neighborhood|Mister Rogers Neighborhood|Mr. Rogers' Neighborhood", "Ma Rainey's Black Bottom|Ma Rainey"],
@@ -339,6 +361,7 @@ export default [
   },
   {
     q: 'Name an Andy Warhol work',
+    pgh: true,
     freshman: ["Campbell's Soup Cans|Campbell's Soup|Soup Cans|Campbell's Soup Can|Soup can", 'Marilyn Diptych|Marilyn Monroe|Marilyn|Marilyns'],
     tryhard: ['The Velvet Underground & Nico banana|Banana|Velvet Underground banana|Banana album cover|The Velvet Underground & Nico'],
     upper: ['Brillo Boxes|Brillo Box|Brillo', 'Eight Elvises|Elvis|Double Elvis|Triple Elvis', 'Mao', 'Liz|Liz Taylor|Elizabeth Taylor', 'Green Coca-Cola Bottles|Coca-Cola Bottles|Coca-Cola|Coke bottles', 'Flowers', 'Death and Disaster|Car Crash|Silver Car Crash|Car crashes', 'Electric Chair|Electric Chairs', 'Shot Marilyns', 'Gold Marilyn Monroe|Gold Marilyn', 'Sixteen Jackies|16 Jackies|Jackie|Jackie Kennedy', 'Self-Portrait|Self Portraits|Fright Wig', 'Cow Wallpaper|Cows', 'Interview Magazine|Interview', 'Mick Jagger'],
@@ -438,6 +461,7 @@ export default [
   },
   {
     q: 'Name a Pittsburgh-based store, restaurant chain, or brand',
+    pgh: true,
     freshman: ["Eat'n Park|Eat n Park|Eatn Park", 'Giant Eagle'],
     tryhard: ["Primanti Bros.|Primanti's|Primanti Brothers|Primanti|Primanti Bros"],
     upper: ['GetGo|Get Go', "Pamela's Diner|Pamela's|Pamelas", 'Mad Mex', 'Burgatory', 'Sarris Candies|Sarris', "Uncle Sam's Subs|Uncle Sam's|Uncle Sams", "Bruster's Real Ice Cream|Bruster's|Brusters", 'Heinz|H. J. Heinz|Heinz Ketchup', 'American Eagle Outfitters|American Eagle|AEO', "Dick's Sporting Goods|Dick's", 'GNC', 'Iron City Beer|Iron City', "Kaufmann's|Kaufmanns", 'Market District', 'Crazy Mocha'],
@@ -447,6 +471,7 @@ export default [
   },
   {
     q: 'Name an Oakland or Squirrel Hill restaurant (past or present)',
+    pgh: true,
     freshman: ["Primanti Bros.|Primanti's|Primanti Brothers|Primanti", "Pamela's Diner|Pamela's|Pamelas"],
     tryhard: ['The Original Hot Dog Shop|Original Hot Dog Shop|The O|Dirty O'],
     upper: ['Mad Mex', "Uncle Sam's Subs|Uncle Sam's|Uncle Sams", "Hemingway's|Hemingways", 'Fuel and Fuddle|Fuel & Fuddle', "Mineo's Pizza House|Mineo's|Mineos", "Aiello's Pizza|Aiello's|Aiellos", 'Ali Baba', "Lulu's Noodles|Lulu's", 'Union Grill', "Stack'd|Stackd", 'Everyday Noodles', 'Sichuan Gourmet', 'Chengdu Gourmet', 'Rose Tea Cafe|Rose Tea', "Eat'n Park|Eat n Park"],
@@ -456,6 +481,7 @@ export default [
   },
   {
     q: 'Name a Pittsburgh TV or radio station',
+    pgh: true,
     freshman: ['KDKA|KDKA-TV|KDKA Radio|KDKA 2|CBS 2|Channel 2|1020', 'WQED|WQED-TV|WQED-FM|Channel 13|89.3'],
     tryhard: ['WRCT|WRCT 88.3|88.3'],
     upper: ['WTAE|WTAE-TV|Channel 4', 'WPXI|Channel 11', 'WPGH|Fox 53|Channel 53', 'WESA|90.5', 'WYEP|91.3', 'WDVE|DVE|102.5', 'WXDX|105.9 The X|The X|105.9', 'WKST|Kiss FM|96.1 Kiss|96.1', 'KDKA-FM|93.7 The Fan|The Fan|93.7'],
@@ -465,6 +491,7 @@ export default [
   },
   {
     q: 'Name a Pittsburgh newspaper or news outlet (past or present)',
+    pgh: true,
     freshman: ['Pittsburgh Post-Gazette|Post-Gazette|PG|P-G', 'Pittsburgh Tribune-Review|Tribune-Review|Trib|TribLive|Trib Live'],
     tryhard: ['The Tartan|Tartan'],
     upper: ['Pittsburgh City Paper|City Paper', 'The Pitt News|Pitt News', 'Pittsburgh Courier|New Pittsburgh Courier|Courier', 'The Pittsburgh Press|Pittsburgh Press', 'Pittsburgh Business Times|Business Times', 'PublicSource|Public Source', 'Pittsburgh Union Progress|Union Progress', 'NEXTpittsburgh|Next Pittsburgh', 'Pittsburgh Magazine', 'Axios Pittsburgh|Axios', 'Pittsburgh Jewish Chronicle|Jewish Chronicle'],
@@ -474,6 +501,7 @@ export default [
   },
   {
     q: 'Name a Pittsburgh-area beer or brewery',
+    pgh: true,
     freshman: ['Iron City|Iron City Beer|Iron City Brewing|Pittsburgh Brewing Company|Pittsburgh Brewing', 'IC Light|Iron City Light'],
     tryhard: ['Rolling Rock'],
     upper: ['Penn Brewery|Penn Pilsner|Penn Brewing', 'East End Brewing|East End', 'Church Brew Works|Church Brew', 'Grist House|Grist House Brewing', 'Dancing Gnome', 'Cinderlands', 'Hitchhiker Brewing|Hitchhiker', 'Hofbräuhaus Pittsburgh|Hofbrauhaus|Hofbräuhaus', 'Fort Pitt Brewing|Fort Pitt Ale|Fort Pitt', 'Brew Gentlemen', 'Eleventh Hour Brewing|Eleventh Hour', 'Allegheny City Brewing|Allegheny City'],
@@ -483,6 +511,7 @@ export default [
   },
   {
     q: 'Name a Pittsburgh festival, event, or seasonal tradition',
+    pgh: true,
     freshman: ['Light Up Night', 'Picklesburgh'],
     tryhard: ['Anthrocon'],
     upper: ['Three Rivers Arts Festival|Arts Festival', 'Three Rivers Regatta|EQT Regatta|Regatta', 'Pittsburgh Marathon|Marathon', 'Pittsburgh Pride|Pride', "St. Patrick's Day Parade|St. Patrick's Parade|St Patty's parade", 'Little Italy Days', 'Lenten fish fry|Fish fry|Fish fries', 'Fourth of July fireworks|Fireworks|Fourth of July', 'Rink at PPG Place|PPG Place rink|PPG ice rink', 'Peoples Gas Holiday Market|Holiday Market|Market Square holiday market|Christmas market', 'Phipps Winter Flower Show|Winter Flower Show|Winter Light Garden', 'Kennywood Holiday Lights|Holiday Lights', 'Phantom Fall Fest|Kennywood Halloween', 'Great Race', 'Pittsburgh International Jazz Festival|Jazz Festival', 'First Night|First Night Pittsburgh|Highmark First Night'],
@@ -492,6 +521,7 @@ export default [
   },
   {
     q: 'Name a Nationality Room in the Cathedral of Learning',
+    pgh: true,
     freshman: ['Chinese Classroom|Chinese Room|Chinese', 'Italian Classroom|Italian Room|Italian'],
     tryhard: ['Early American Room|Early American|Early American Classroom'],
     upper: ['English Classroom|English Room|English', 'French Classroom|French Room|French', 'German Classroom|German Room|German', 'Greek Classroom|Greek Room|Greek', 'Irish Classroom|Irish Room|Irish', 'Japanese Classroom|Japanese Room|Japanese', 'Korean Heritage Classroom|Korean Classroom|Korean Room|Korean', 'Indian Classroom|Indian Room|Indian', 'Polish Classroom|Polish Room|Polish', 'Russian Classroom|Russian Room|Russian', 'Scottish Classroom|Scottish Room|Scottish', 'Swedish Classroom|Swedish Room|Swedish'],
@@ -501,6 +531,7 @@ export default [
   },
   {
     q: 'Name a Pittsburgh bus route or T line (number or name)',
+    pgh: true,
     freshman: ['61C|61C McKeesport-Homestead|McKeesport-Homestead', '61D|61D Murray|Murray'],
     tryhard: ['28X|28X Airport Flyer|Airport Flyer'],
     upper: ['61A|61A North Braddock|North Braddock', '61B|61B Braddock-Swissvale|Braddock-Swissvale', '71A|71A Negley|Negley', '71B|71B Highland Park|Highland Park', '71C|71C Point Breeze|Point Breeze', '71D|71D Hamilton|Hamilton', '67|67 Monroeville|Monroeville', '69|69 Trafford|Trafford', '54|54 North Side-Oakland-South Side', '58|58 Greenfield|Greenfield', 'P1|P1 East Busway All Stops', 'P3|P3 East Busway-Oakland', 'Red Line|Red', 'Blue Line|Blue', 'Silver Line|Silver', 'The T|T|Light rail|Subway'],
@@ -510,6 +541,7 @@ export default [
   },
   {
     q: "Name something from Pittsburgh's steel-making history",
+    pgh: true,
     freshman: ['Andrew Carnegie|Carnegie', 'U.S. Steel|US Steel|United States Steel'],
     tryhard: ['Homestead Strike|Battle of Homestead|Homestead strike of 1892'],
     upper: ['Carnegie Steel Company|Carnegie Steel', 'Henry Clay Frick|Frick', 'Bessemer process|Bessemer converter|Bessemer', 'Edgar Thomson Works|Edgar Thomson|ET Works|Braddock', 'Homestead Works|Homestead Steel Works', 'Jones & Laughlin|J&L|J&L Steel|Jones and Laughlin Steel', 'Carrie Furnace|Carrie Furnaces|Carrie Blast Furnaces', 'Blast furnace|Blast furnaces', 'Coke|Coke ovens|Coking', 'Pinkertons|Pinkerton agents', 'Smoky City|Smoke|Smog|Hell with the lid off', 'Mon Valley|Monongahela Valley', 'United Steelworkers|USW|Steelworkers union', 'Hot Metal Bridge', 'Slag|Slag heaps'],
@@ -519,6 +551,7 @@ export default [
   },
   {
     q: 'Name a big company headquartered in the Pittsburgh area (past or present)',
+    pgh: true,
     freshman: ['PNC|PNC Bank|PNC Financial Services', 'Heinz|H. J. Heinz|Kraft Heinz|H. J. Heinz Company'],
     tryhard: ['U.S. Steel|US Steel|United States Steel'],
     upper: ['PPG|PPG Industries|Pittsburgh Plate Glass', 'Alcoa|Aluminum Company of America', 'Westinghouse|Westinghouse Electric', 'UPMC', 'Highmark|Highmark Health', "Dick's Sporting Goods|Dick's", 'American Eagle Outfitters|American Eagle', 'Duolingo', 'Giant Eagle'],
@@ -528,6 +561,7 @@ export default [
   },
   {
     q: 'Name a Pittsburgh suburb (outside city limits)',
+    pgh: true,
     freshman: ['Mt. Lebanon|Mount Lebanon|Mt Lebo|Lebo', 'Monroeville'],
     tryhard: ['Carnegie'],
     upper: ['Cranberry Township|Cranberry', 'Bethel Park', 'Upper St. Clair|Upper Saint Clair|USC', 'Fox Chapel', 'Sewickley', 'Wexford', 'Penn Hills', 'Wilkinsburg', 'Homestead', 'McKeesport', 'Dormont', 'Braddock', 'Millvale', 'Sharpsburg', 'Ross Township|Ross', 'Moon Township|Moon', 'Robinson Township|Robinson', 'West Mifflin', 'Edgewood', 'Swissvale', 'Shaler|Shaler Township', 'Aspinwall', 'Oakmont'],
@@ -537,6 +571,7 @@ export default [
   },
   {
     q: 'Name a Pittsburgh-area highway or road',
+    pgh: true,
     freshman: ['I-376|376|Interstate 376|Penn Lincoln Parkway|Parkway', 'Parkway East', 'Parkway West'],
     tryhard: ['Route 28|PA 28|28|Allegheny Valley Expressway'],
     upper: ['I-279|279|Parkway North', 'I-79|79|Interstate 79', 'Pennsylvania Turnpike|PA Turnpike|Turnpike|I-76|76', 'I-70|70|Interstate 70', 'I-579|579|Crosstown Boulevard', 'McKnight Road|McKnight', 'Route 51|51|Saw Mill Run Boulevard', 'Route 65|Ohio River Boulevard', 'Route 8|William Flynn Highway', 'US 19|Route 19|19', 'US 22|Route 22|William Penn Highway|22', 'US 30|Route 30|Lincoln Highway|30'],
@@ -546,6 +581,7 @@ export default [
   },
   {
     q: 'Name a Pittsburgh-area mall or shopping center (past or present)',
+    pgh: true,
     freshman: ['Ross Park Mall|Ross Park', 'Monroeville Mall'],
     tryhard: ['Station Square|Shops at Station Square'],
     upper: ['South Hills Village', 'The Waterfront|Waterfront', 'SouthSide Works|South Side Works', 'Pittsburgh Mills', 'The Mall at Robinson|Mall at Robinson|Robinson Mall', 'Bakery Square', 'Century III Mall|Century III|Century 3 Mall', 'Settlers Ridge', 'Tanger Outlets|Tanger Outlets Pittsburgh', 'Grove City Premium Outlets|Grove City Outlets'],
@@ -555,6 +591,7 @@ export default [
   },
   {
     q: 'Name a Pittsburgh concert hall, theater, or music venue',
+    pgh: true,
     freshman: ['Heinz Hall', 'PPG Paints Arena|PPG Arena|Consol Energy Center'],
     tryhard: ["Mr. Smalls|Mr Smalls|Mr. Smalls Theatre"],
     upper: ['Benedum Center|Benedum', 'Byham Theater|Byham', 'Stage AE', "O'Reilly Theater|O'Reilly|Pittsburgh Public Theater", 'Carnegie Music Hall', 'Petersen Events Center|The Pete|Petersen', 'The Pavilion at Star Lake|Star Lake|S&T Bank Music Park|First Niagara Pavilion|Post-Gazette Pavilion|KeyBank Pavilion', 'Roxian Theatre|Roxian', 'City Theatre', 'August Wilson African American Cultural Center|August Wilson Center', 'Kelly Strayhorn Theater|Kelly Strayhorn', 'Thunderbird Cafe|Thunderbird Music Hall|Thunderbird', 'Club Cafe', 'Rex Theater', 'Pittsburgh Playhouse|Playhouse', 'Civic Arena|Mellon Arena|Igloo'],
@@ -564,6 +601,7 @@ export default [
   },
   {
     q: 'Name a Pittsburgh stadium or arena (past or present)',
+    pgh: true,
     freshman: ['PNC Park', 'Acrisure Stadium|Heinz Field|Acrisure'],
     tryhard: ['Three Rivers Stadium|Three Rivers'],
     upper: ['PPG Paints Arena|PPG Arena|Consol Energy Center|Consol', 'Civic Arena|Mellon Arena|Igloo|Public Auditorium', 'Forbes Field', 'Petersen Events Center|The Pete|Petersen', 'Highmark Stadium', 'Pitt Stadium'],
@@ -582,6 +620,7 @@ export default [
   },
   {
     q: 'Name a Pittsburgh sports moment, mascot, or symbol',
+    pgh: true,
     freshman: ['Terrible Towel', 'Immaculate Reception'],
     tryhard: ['Steel Curtain'],
     upper: ["Mazeroski's home run|Maz home run|Mazeroski home run|1960 World Series", 'We Are Family', 'Iceburgh', 'Pirate Parrot|Parrot', 'Steely McBeam', 'Great Pierogi Race|Pierogi Race|Pierogi races|Racing Pierogies', 'Myron Cope|Cope', 'Six Super Bowls|Sixburgh|Six rings|Super Bowls', 'City of Champions', 'Black and gold', 'Jolly Roger|Raise It|Raise the Jolly Roger', 'Stanley Cups|Stanley Cup|Five Stanley Cups'],
@@ -591,6 +630,7 @@ export default [
   },
   {
     q: 'Name a western Pennsylvania college team nickname (not CMU)',
+    pgh: true,
     freshman: ['Pitt Panthers|Panthers|Pitt Panther|Panther', 'Duquesne Dukes|Dukes|Duke'],
     tryhard: ['Roc|Roc the Panther'],
     upper: ['Robert Morris Colonials|Colonials', 'Point Park Pioneers|Pioneers', 'Chatham Cougars|Cougars', 'Carlow Celtics|Celtics', 'La Roche Red Hawks|Red Hawks|Redhawks', 'Slippery Rock The Rock|The Rock|Rocky', 'Washington & Jefferson Presidents|W&J Presidents|Presidents', 'Saint Vincent Bearcats|Bearcats', 'Seton Hill Griffins|Griffins', 'IUP Crimson Hawks|Crimson Hawks'],
@@ -600,6 +640,7 @@ export default [
   },
   {
     q: 'Name a Pittsburgh mayor (past or present)',
+    pgh: true,
     freshman: ["Corey O'Connor", 'Ed Gainey|Gainey', 'Bill Peduto|Peduto'],
     tryhard: ['David L. Lawrence|David Lawrence|Lawrence'],
     upper: ['Luke Ravenstahl|Ravenstahl', 'Tom Murphy|Thomas Murphy|Murphy', 'Sophie Masloff|Masloff', 'Richard Caliguiri|Caliguiri', "Bob O'Connor"],
@@ -627,6 +668,7 @@ export default [
   },
   {
     q: 'Name a Pennsylvania day trip from Pittsburgh',
+    pgh: true,
     freshman: ['Fallingwater|Falling Water', 'Ohiopyle|Ohiopyle State Park'],
     tryhard: ["Punxsutawney|Gobbler's Knob|Punxsutawney Phil"],
     upper: ['Seven Springs|Seven Springs Mountain Resort', 'Idlewild|Idlewild and Soak Zone|Idlewild Park', 'Flight 93 National Memorial|Flight 93 Memorial|Shanksville', 'Presque Isle|Presque Isle State Park', 'Erie|Lake Erie', 'Laurel Highlands', 'Hidden Valley|Hidden Valley Resort', 'Kentuck Knob', 'McConnells Mill|McConnells Mill State Park', 'Cook Forest|Cook Forest State Park', 'Moraine State Park|Lake Arthur|Moraine', 'Raccoon Creek State Park|Raccoon Creek', 'Latrobe', 'Great Allegheny Passage|GAP|GAP trail'],

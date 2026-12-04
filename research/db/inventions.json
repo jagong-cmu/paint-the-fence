@@ -1,0 +1,2358 @@
+{
+  "category": "inventions",
+  "researchedAt": "2026-12-04",
+  "prompts": [
+    {
+      "id": "inventions-expansion",
+      "q": "Name something invented or pioneered at CMU",
+      "status": "proposed",
+      "existingPrompt": "Name something invented or pioneered at CMU",
+      "inclusionRule": "A technology, system, algorithm, method, theory, product or first that an authoritative source says was created or first done by people working at CMU, Carnegie Tech or the Mellon Institute, as part of that work; not alumni inventions made elsewhere, not companies, not degrees or departments, and not ordinary robots.",
+      "edgeCases": [
+        "Alumni inventions made elsewhere (Kevlar, Java, hashtag, DRAM) are rejected even though CMU promotes them.",
+        "Joint inventions (EteRNA with Stanford, IPL with RAND, EyeVision with CBS) are kept when CMU was a named co-developer; separation logic stays single-source because the CMU share was not documented.",
+        "Products of CMU research that later became companies (Cognitive Tutor, GraphLab, Jibbigo) are kept as the product; the company names go to the companies prompt.",
+        "Carnegie School economic theories (rational expectations, Modigliani-Miller, RBC, life-cycle, bounded rationality) count as discoveries when a CMU or reference source places the work at GSIA.",
+        "Mellon Institute industrial-fellowship work counts (it merged into CMU in 1967); claims only CMU repeats (skinless hot dogs, WWI gas mask) are single-source.",
+        "Software (ALVINN) that ran on a live robot (Navlab) is a separate answer; robots themselves stay in the robot prompt.",
+        "Centers already in acad2-research-centers (CERT) appear here only as the first-of-its-kind response team."
+      ],
+      "gem": "EyeVision",
+      "answers": [
+        {
+          "canonical": "Autolab",
+          "aliases": [
+            "Autograder"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Every CS student submits to it from 15-112/15-122 on, but few realise CMU built it (students, ~2010; open-sourced 2014).",
+          "evidence": [
+            {
+              "url": "https://raw.githubusercontent.com/autolab/Autolab/master/README.md",
+              "type": "official",
+              "date": "2024-07",
+              "note": "Project README: developed at CMU, open-sourced Fall 2014, used by ~5,000 CMU students a semester"
+            },
+            {
+              "url": "https://autolab.github.io/2015/03/autolab-autograding-for-all",
+              "type": "official",
+              "date": "2015-03",
+              "note": "Project blog: 3,000 CMU CS undergrads, 100,000 autograded jobs a semester"
+            },
+            {
+              "url": "https://engineering.buffalo.edu/computer-science-engineering/information-for-faculty-and-staff/instruction/autolab.html",
+              "type": "official",
+              "date": "2026",
+              "note": "University at Buffalo: originally developed at CMU"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Audacity",
+          "aliases": [
+            "Audacity audio editor",
+            "CMU Visual Audio"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Household-name software that almost nobody knows began at CMU (Mazzoni and Dannenberg, 1999); a satisfying upper-tier find.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Audacity_(audio_editor)",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "\"started in the autumn of 1999 by Dominic Mazzoni and Roger Dannenberg at Carnegie Mellon University\", first called CMU Visual Audio"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "CERT Coordination Center",
+          "aliases": [
+            "CERT",
+            "CERT/CC",
+            "Computer emergency response team",
+            "First computer emergency response team"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "First organisation of its kind (1988, after the Morris worm); the SEI and CERT are well known on campus. Also an answer (as a center) in acad2-research-centers, a different prompt.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/CERT_Coordination_Center",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "\"The first organization of its kind, the CERT/CC was created in Pittsburgh in November 1988 at DARPA's direction in response to the Morris worm incident\""
+            },
+            {
+              "url": "https://www.cs.cmu.edu/scs25/history",
+              "type": "official",
+              "date": "2011",
+              "note": "SEI context in SCS history"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Capability Maturity Model",
+          "aliases": [
+            "CMM",
+            "CMMI",
+            "Capability Maturity Model Integration"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 2,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "The SEI's best-known product (Watts Humphrey, 1986 on); software-engineering students meet it in 17-313-style courses.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Capability_Maturity_Model",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Developed by Watts Humphrey at the SEI at Carnegie Mellon from 1986"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Carnegie_Mellon_University",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Wikipedia CMU article, discoveries/innovations list"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "CMU CS Academy",
+          "aliases": [
+            "CS Academy",
+            "Computer Science Academy",
+            "CMU Graphics",
+            "cmu_graphics"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 2,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Free high-school CS curriculum (piloted 2017-18); many incoming students learned Python on it, and 15-112 uses its graphics library.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2019/january/cmu-launches-high-school-computer-science-curriculum.html",
+              "type": "official",
+              "date": "2019-01",
+              "note": "CMU launches free high-school CS curriculum, Kosbie and Stehlik"
+            },
+            {
+              "url": "https://campustechnology.com/articles/2019/02/13/carnegie-mellon-cs-academy-creating-free-high-school-coding-curriculum.aspx",
+              "type": "news",
+              "date": "2019-02",
+              "note": "Campus Technology coverage"
+            },
+            {
+              "url": "https://thejournal.com/articles/2019/02/13/carnegie-mellon-cs-academy-creating-free-high-school-coding-curriculum.aspx",
+              "type": "news",
+              "date": "2019-02",
+              "note": "THE Journal coverage"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Cognitive Tutor",
+          "aliases": [
+            "Cognitive Tutors",
+            "Cognitive tutoring",
+            "Cognitive Tutor Algebra",
+            "MATHia"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "CMU's flagship learning-science product (Anderson and Koedinger, 1980s on), later commercialised by Carnegie Learning; product, not the company.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/brag",
+              "type": "official",
+              "date": "2026-12",
+              "note": "CMU \"brag\" facts page"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Cognitive_tutor",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Developed since the early 1980s to test ACT-R; CMU PACT Center algebra tutor commercialised by Carnegie Learning"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "picoCTF",
+          "aliases": [
+            "pico CTF"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "CyLab's hacking competition (2013), billed as the largest high-school cybersecurity event in the US; known to security-minded students. Kept on a \"pioneered\" basis, not a first.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/PicoCTF",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Hosted by CyLab, established 2013, 6,000 participants in its first year"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "ACT-R",
+          "aliases": [
+            "ACT R",
+            "Adaptive Control of Thought-Rational",
+            "Adaptive Control of Thought"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 2,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Cognitive architecture by John Anderson; psych and HCI students know it, few would produce it.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/ACT-R",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "\"mainly developed by John Robert Anderson and Christian Lebiere at Carnegie Mellon University\""
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Cognitive_tutor",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Cognitive tutors built to test ACT-R"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Soar",
+          "aliases": [
+            "Soar cognitive architecture"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 2,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Laird, Newell and Rosenbloom's architecture (1983 thesis); a Newell legacy at the same depth as ACT-R.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Soar_(cognitive_architecture)",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Created by John Laird, Allen Newell and Paul Rosenbloom at Carnegie Mellon University, 1983"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Carnegie_Mellon_University",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Wikipedia CMU article, discoveries/innovations list"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Open Learning Initiative",
+          "aliases": [
+            "OLI"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Free online courses begun 2002 with Hewlett funding; known to education-minded students.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/homepage/images/pdf/oli_timeline.pdf",
+              "type": "official",
+              "date": "2012",
+              "note": "OLI timeline"
+            },
+            {
+              "url": "https://www.cmu.edu/125/cmu-history/firsts-innovations.html",
+              "type": "official",
+              "date": "2025",
+              "note": "CMU 125th \"Firsts & Innovations\" page"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Kidney exchange algorithm",
+          "aliases": [
+            "Kidney exchange",
+            "Kidney matching algorithm",
+            "Kidney paired donation algorithm",
+            "Kidney swap algorithm"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 1,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Sandholm, Blum and Abraham's 2006 algorithm runs the UNOS national kidney exchange (2010 on); striking once heard, rarely guessed.",
+          "evidence": [
+            {
+              "url": "https://cs.cmu.edu/news/2010/organ-network-uses-carnegie-mellon-algorithm-match-live-kidney-donors-recipients",
+              "type": "official",
+              "date": "2010",
+              "note": "UNOS national pilot uses CMU algorithm"
+            },
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2019/may/kidney-liver-swap.html",
+              "type": "official",
+              "date": "2019-05",
+              "note": "First kidney-liver swap inspired by the research; ~70% of US centres in the exchange"
+            },
+            {
+              "url": "https://www.cmu.edu/brag",
+              "type": "official",
+              "date": "2026-12",
+              "note": "CMU \"brag\" facts page"
+            },
+            {
+              "url": "https://www.eurekalert.org/news-releases/649740",
+              "type": "news",
+              "date": "2010",
+              "note": "EurekAlert release"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Surtrac",
+          "aliases": [
+            "Smart traffic lights",
+            "Smart traffic signals",
+            "Adaptive traffic signals"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 4,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Stephen Smith's adaptive signals, piloted in East Liberty in 2012 (about 25% shorter travel times); Pittsburgh-visible but rarely named.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2012/october/smart-signals.html",
+              "type": "official",
+              "date": "2012-10",
+              "note": "East Liberty pilot, ~26% travel-time cut"
+            },
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2016/october/stephen-smith-frontiers.html",
+              "type": "official",
+              "date": "2016-10",
+              "note": "25% travel time, 21% emissions"
+            },
+            {
+              "url": "https://www.itskrs.its.dot.gov/2013-b00820",
+              "type": "official",
+              "date": "2013",
+              "note": "US DOT ITS evaluation of the pilot"
+            },
+            {
+              "url": "https://www.transportation.gov/utc/surtrac-people-upgrading-surtrac-pittsburgh-deployment-incorporate-pedestrian-friendly",
+              "type": "official",
+              "date": "2026",
+              "note": "US DOT UTC project page"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Lucas-Kanade method",
+          "aliases": [
+            "Lucas Kanade",
+            "Lucas-Kanade optical flow",
+            "KLT tracker",
+            "Kanade-Lucas-Tomasi"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "The 1981 optical-flow method every vision student learns (16-385); few think of it as \"invented at CMU\".",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Lucas%E2%80%93Kanade_method",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Developed by Bruce D. Lucas and Takeo Kanade, 1981"
+            },
+            {
+              "url": "https://ri.cmu.edu/?p=15101",
+              "type": "official",
+              "date": "1981",
+              "note": "Robotics Institute record of the IJCAI 1981 paper"
+            },
+            {
+              "url": "https://ri.cmu.edu/?p=108770",
+              "type": "official",
+              "date": "2004",
+              "note": "RI project \"Lucas-Kanade 20 Years On\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "OpenPose",
+          "aliases": [
+            "Open Pose"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Yaser Sheikh's group, 2017: \"the first open-source realtime system for multi-person 2D pose detection\"; ML students know it.",
+          "evidence": [
+            {
+              "url": "https://www.cs.cmu.edu/news/computer-reads-body-language",
+              "type": "official",
+              "date": "2017-07",
+              "note": "CMU news: computer reads body language"
+            },
+            {
+              "url": "https://arxiv.org/pdf/1812.08008",
+              "type": "reference",
+              "date": "2018-12",
+              "note": "OpenPose paper: first open-source realtime multi-person 2D pose system"
+            },
+            {
+              "url": "https://ri.cmu.edu/?p=26355",
+              "type": "official",
+              "date": "2017-07",
+              "note": "RI news"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Atom transfer radical polymerization",
+          "aliases": [
+            "ATRP"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Matyjaszewski and Wang, 1995; chemistry students know it as CMU's signature discovery. Sawamoto discovered it independently in Kyoto the same year (noted, not a dispute about the CMU claim).",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/brag",
+              "type": "official",
+              "date": "2026-12",
+              "note": "CMU \"brag\" facts page"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Atom_transfer_radical_polymerization",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Discovered 1995 by Matyjaszewski and Wang, and independently by Sawamoto"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Gaussian",
+          "aliases": [
+            "Gaussian 70",
+            "Gaussian software",
+            "Gaussian program"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "John Pople's quantum-chemistry program, released 1970 at CMU; Nobel-linked but obscure to non-chemists. Bare \"Gaussian\" is safe: no other answer uses it.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Gaussian_(software)",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Initially released in 1970 by John Pople and his group at Carnegie Mellon University as Gaussian 70"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Rational expectations",
+          "aliases": [
+            "Rational expectations theory",
+            "Rational expectations hypothesis"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 2,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "John Muth, 1961, as a GSIA assistant professor; a Carnegie School theory econ students meet but rarely tie to CMU.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Rational_expectations",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "First introduced by John F. Muth (1961)"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/John_F._Muth",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Muth was a CMU assistant professor 1959-62"
+            },
+            {
+              "url": "https://www.cmu.edu/tepper/about/nobel-laureates",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Tepper Nobel laureates page"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Carnegie_Mellon_University",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Wikipedia CMU article, discoveries/innovations list"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Modigliani-Miller theorem",
+          "aliases": [
+            "Modigliani Miller",
+            "M&M theorem",
+            "MM theorem",
+            "Capital structure irrelevance"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Derived 1958 while both were GSIA professors; Tepper and finance students know it.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Modigliani%E2%80%93Miller_theorem",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Derived and published when both were professors at GSIA, 1958"
+            },
+            {
+              "url": "https://www.cmu.edu/tepper/about/nobel-laureates",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Tepper Nobel laureates page"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Real business cycle theory",
+          "aliases": [
+            "Real business cycle",
+            "RBC theory",
+            "Real business cycles"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 2,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Kydland and Prescott's 1982 \"Time to Build\" (with their time-consistency paper, the 2004 Nobel), done while both were at GSIA.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Real_business-cycle_theory",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Introduced by Kydland and Prescott, 1982"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Finn_E._Kydland",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Research primarily conducted while both were at GSIA"
+            },
+            {
+              "url": "https://www.cmu.edu/cmnews/extra/041011_nobel.html",
+              "type": "official",
+              "date": "2004-10",
+              "note": "CMU news on the 2004 Nobel"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Carnegie_Mellon_University",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Wikipedia CMU article, discoveries/innovations list"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Bounded rationality",
+          "aliases": [
+            "Satisficing",
+            "Satisficer"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 2,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Herbert Simon coined \"satisficing\" in 1956 at Carnegie Tech; Simon is famous on campus, the idea less so as a CMU product.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Satisficing",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Coined by Herbert Simon in 1956"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Carnegie_Mellon_University",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Wikipedia CMU article, discoveries/innovations list"
+            },
+            {
+              "url": "https://www.cmu.edu/tepper/about/nobel-laureates",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Tepper Nobel laureates page"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Claytronics",
+          "aliases": [
+            "Programmable matter"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 2,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Goldstein and Mowry with Intel, 2002; a sci-fi-sounding project students sometimes hear of.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Claytronics",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Started by Seth Goldstein and Todd Mowry at Carnegie Mellon in 2002"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Carnegie_Mellon_University",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Wikipedia CMU article, discoveries/innovations list"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Cloudlets",
+          "aliases": [
+            "Cloudlet",
+            "Edge computing"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Satyanarayanan's 2009 \"VM-based cloudlets\" paper and CMU prototype are the root of edge computing. \"Edge computing\" alias kept, but CMU pioneered rather than solely invented it.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Cloudlet",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Term coined by Satyanarayanan, Bahl, Caceres and Davies (2009); CMU prototype"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "GigaPan",
+          "aliases": [
+            "Gigapan"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Robotic panorama mount from Nourbakhsh and Sargent with NASA Ames (built from Mars-rover camera work).",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/brag",
+              "type": "official",
+              "date": "2026-12",
+              "note": "CMU \"brag\" facts page"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/GigaPan",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Collaborative project between Carnegie Mellon and NASA Ames, team led by Sargent and Nourbakhsh"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "FRESH bioprinting",
+          "aliases": [
+            "FRESH",
+            "FRESH 3D bioprinting",
+            "3D printed heart",
+            "Bioprinted heart",
+            "3D bioprinting collagen"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 2,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Adam Feinberg's method (2015; Science 2019 collagen heart parts); widely covered, rarely named.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2019/august/3d-printing-heart-tissue.html",
+              "type": "official",
+              "date": "2019-08",
+              "note": "CMU news on the Science paper"
+            },
+            {
+              "url": "https://engineering.cmu.edu/news-events/news/2019/08/01-feinberg-science-paper.html",
+              "type": "official",
+              "date": "2019-08",
+              "note": "CIT news"
+            },
+            {
+              "url": "https://physicsworld.com/a/3d-bioprinting-creates-collagen-to-rebuild-hearts/",
+              "type": "news",
+              "date": "2019-08",
+              "note": "Physics World"
+            },
+            {
+              "url": "https://www.eurekalert.org/news-releases/539303",
+              "type": "news",
+              "date": "2019-08",
+              "note": "EurekAlert"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Symbolic model checking",
+          "aliases": [
+            "Model checking",
+            "SMV",
+            "Symbolic Model Verifier"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 2,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "McMillan built SMV at CMU (1987-92) with Clarke; Clarke's Turing Award is a CS-student fact. Model checking itself was invented by Clarke and Emerson at Harvard in 1981, so the \"Model checking\" alias is generous (see evidence file).",
+          "evidence": [
+            {
+              "url": "https://awards.acm.org/award-recipients/mcmillan_8694897",
+              "type": "reference",
+              "date": "2026",
+              "note": "ACM citation: McMillan developed SMV in 1987, the origin of symbolic model checking"
+            },
+            {
+              "url": "https://www.cs.cmu.edu/%7Eemc/15414-f12/lecture/bdd.pdf",
+              "type": "official",
+              "date": "2012",
+              "note": "Clarke's 15-414 notes: 1992 Futurebus+ verification with SMV at CMU"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Carnegie_Mellon_University",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Wikipedia CMU article, discoveries/innovations list"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "ALVINN",
+          "aliases": [
+            "Autonomous Land Vehicle in a Neural Network"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Pomerleau's 1989 neural network that steered Navlab; software, not a robot. Navlab is live, ALVINN is the deeper follow-up.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/ALVINN",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Developed 1988-89 at CMU, steered Navlab 1"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Coda",
+          "aliases": [
+            "Coda file system"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "AFS successor (Satyanarayanan, 1987) that introduced disconnected operation; systems deep cut.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Coda_(file_system)",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "CMU research project from 1987 under Satyanarayanan; disconnected operation"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Jibbigo",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Alex Waibel's 2009 app, \"first commercially available speech-to-speech mobile translation app\", bought by Facebook. Product of CMU research, not a company answer.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/125/cmu-history/firsts-innovations.html",
+              "type": "official",
+              "date": "2025",
+              "note": "CMU 125th \"Firsts & Innovations\" page"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Jibbigo",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "First offline speech translation app, 2009; Facebook acquisition 2013"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Computer-generated MLB schedule",
+          "aliases": [
+            "MLB schedule",
+            "Baseball schedule",
+            "Major League Baseball schedule",
+            "MLB master schedule"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 1,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Michael Trick (Tepper) and colleagues produced the first computer-generated MLB master schedule (2005); delightful, nearly unknown. With Georgia Tech's Nemhauser, credited to the Sports Scheduling Group.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cmnews/extra/050404_trick.html",
+              "type": "official",
+              "date": "2005-04",
+              "note": "First computer-generated master schedule for MLB"
+            },
+            {
+              "url": "https://www.cmu.edu/cmtoday/issues/april-2005-issue/feature-stories/mlb-master-scheduler/index.html",
+              "type": "official",
+              "date": "2005-04",
+              "note": "CMU Today feature"
+            },
+            {
+              "url": "https://vault.si.com/vault/2004/11/01/matchmakers-vs-the-machine",
+              "type": "news",
+              "date": "2004-11",
+              "note": "Sports Illustrated: 2005 schedule produced by a team from CMU, Georgia Tech and the SSG"
+            },
+            {
+              "url": "https://www.cmu.edu/brag",
+              "type": "official",
+              "date": "2026-12",
+              "note": "CMU \"brag\" facts page"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Binary decision diagrams",
+          "aliases": [
+            "BDD",
+            "BDDs",
+            "ROBDD",
+            "Reduced ordered binary decision diagram"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Randal Bryant's 1986 paper (made at CMU) turned BDDs into the standard tool; 15-213 students know Bryant, not this.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Binary_decision_diagram",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Bryant at CMU, 1986 paper, for a time one of the most-cited papers in CS"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Rete algorithm",
+          "aliases": [
+            "Rete"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Charles Forgy's pattern-matching algorithm (1974-79) behind rule engines.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Rete_algorithm",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "\"designed by Charles L. Forgy of Carnegie Mellon University\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "XCON",
+          "aliases": [
+            "R1",
+            "R1/XCON",
+            "eXpert CONfigurer"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "John McDermott's expert system for DEC (1978, used from 1980); commonly called the first commercially successful expert system, but the cited Wikipedia page makes no \"first\" claim, so it is listed as invented here, not as a first.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Xcon",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Created by John P. McDermott of CMU in 1978, used at DEC from 1980"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Information Processing Language",
+          "aliases": [
+            "IPL",
+            "Linked list",
+            "Linked lists",
+            "List processing"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Newell, Shaw and Simon, about 1956, at RAND and Carnegie Tech; SCS credits them with linked-list data structures. Joint RAND/Carnegie Tech origin, like the live Logic Theorist.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Information_Processing_Language",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Created at RAND and Carnegie Tech about 1956; introduced list processing"
+            },
+            {
+              "url": "https://www.cs.cmu.edu/scs25/history",
+              "type": "official",
+              "date": "2011",
+              "note": "SCS 25th-anniversary history"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "C.mmp",
+          "aliases": [
+            "Cmmp",
+            "Hydra",
+            "Hydra operating system"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "William Wulf's 1971 16-processor machine, which SCS calls \"the first shared-memory multiprocessor computer\"; still on display in Wean 9. Wikipedia says only \"early\", so the first claim is CMU's.",
+          "evidence": [
+            {
+              "url": "https://www.cs.cmu.edu/scs25/history",
+              "type": "official",
+              "date": "2011",
+              "note": "SCS 25th-anniversary history"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/C.mmp",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Early MIMD multiprocessor, Wulf 1971; Hydra OS; on display in Wean Hall"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "BLISS",
+          "aliases": [
+            "BLISS programming language"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 2,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Systems language by Wulf, Russell and Habermann, about 1970; deep cut.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/BLISS",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Developed at CMU by Wulf, Russell and Habermann around 1970"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Carnegie_Mellon_University",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Wikipedia CMU article, discoveries/innovations list"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "ZOG",
+          "aliases": [
+            "ZOG hypertext",
+            "KMS"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "1970s CMU hypertext system that ran the USS Carl Vinson's logistics in 1983; a gem-grade story with thin coverage.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/ZOG_(hypertext)",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Developed at CMU in the 1970s; installed on the USS Carl Vinson in 1983"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Cyrus IMAP server",
+          "aliases": [
+            "Cyrus",
+            "Cyrus IMAP",
+            "Project Cyrus"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Mail server begun by CMU Computing Services in 1994 to replace the Andrew Message System; deep cut.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Cyrus_IMAP_server",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Cyrus Project started by CMU Computing Services in 1994"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Net-SNMP",
+          "aliases": [
+            "CMU SNMP",
+            "SNMP toolkit"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Began as Steve Waldbusser's CMU SNMP toolkit (1992); deep systems cut.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Net-SNMP",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "\"Steve Waldbusser of CMU started a freely available SNMP tool kit in 1992\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "CMU Pronouncing Dictionary",
+          "aliases": [
+            "CMUdict",
+            "CMU Dict",
+            "Pronouncing dictionary"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Open 134,000-word pronunciation lexicon from the Speech Group; NLP students use it unknowingly.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/CMU_Pronouncing_Dictionary",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Created by the CMU Speech Group; 134,000+ entries"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Let's Go",
+          "aliases": [
+            "Let's Go bus information system",
+            "Let's Go Pittsburgh",
+            "Bus information system"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 4,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Maxine Eskenazi's spoken-dialogue system answered Port Authority bus calls after hours from 2005; very Pittsburgh, nearly unknown.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cmnews/extra/050307_pat.html",
+              "type": "official",
+              "date": "2005-03",
+              "note": "Port Authority introduces CMU voice dialogue system"
+            },
+            {
+              "url": "https://cmu.edu/cmtoday/issues/april-2005-issue/news-flash/port-authority-pilots-voice-activated-dialogue-system-developed-by-carnegie-mellon-researchers/index.html",
+              "type": "official",
+              "date": "2005-04",
+              "note": "CMU Today"
+            },
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2014/june/june12_letsgophoneline.html",
+              "type": "official",
+              "date": "2014-06",
+              "note": "Expansion to 24 hours"
+            },
+            {
+              "url": "https://lti.cmu.edu/research/research-articles/lets-go.html",
+              "type": "official",
+              "date": "2026",
+              "note": "LTI research page"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "EteRNA",
+          "aliases": [
+            "Eterna"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 2,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "RNA-design game (2010), joint CMU and Stanford (Treuille and Das); joint origin noted.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/EteRNA",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Developed by scientists at Carnegie Mellon and Stanford; 2010"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Carnegie_Mellon_University",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Wikipedia CMU article, discoveries/innovations list"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "TAML catalysts",
+          "aliases": [
+            "TAML",
+            "Fe-TAML",
+            "TAML activators"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 4,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Terry Collins's green-chemistry catalysts that break down pollutants with hydrogen peroxide; EPA award 1999.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/chemistry/people/faculty/collins.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Principal inventor of TAML catalysts"
+            },
+            {
+              "url": "https://www.cmu.edu/cmtoday/issues/april-2004-issue/news-flash/using-green-chemistry-to-battle-pollution/index.html",
+              "type": "official",
+              "date": "2004-04",
+              "note": "CMU Today"
+            },
+            {
+              "url": "https://www.cmu.edu/steinbrenner/people/affiliates/terry-collins.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Steinbrenner Institute profile"
+            },
+            {
+              "url": "https://www.cmu.edu/chemistry/news-events/2024/0822_sustainable-catalysis.html",
+              "type": "official",
+              "date": "2024-08",
+              "note": "Chemistry news"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "GraphLab",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Carlos Guestrin's 2009 open-source ML framework (later the company Turi, bought by Apple); the framework is the answer.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/GraphLab",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "\"started by Prof. Carlos Guestrin of Carnegie Mellon University in 2009\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Million Book Project",
+          "aliases": [
+            "Universal Digital Library",
+            "Universal Library"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Raj Reddy's 2001-08 mass book-digitisation project, a precursor to Google Books.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Million_Book_Project",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Led by Raj Reddy at CMU, 2001-2008"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Privacy nutrition label",
+          "aliases": [
+            "Privacy label",
+            "Privacy labels",
+            "Privacy nutrition labels"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 1,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "CMU says Cranor's CUPS lab has pioneered privacy nutrition labels for more than a decade (from 2009); no source found tying Apple's 2020 labels to it, so the \"inspired Apple\" story is not claimed.",
+          "evidence": [
+            {
+              "url": "https://cylab.cmu.edu/news/2022/04/28-privacy-labels.html",
+              "type": "official",
+              "date": "2022-04",
+              "note": "CyLab: CMU has worked to pioneer privacy nutrition labels for more than a decade"
+            },
+            {
+              "url": "https://cups.cs.cmu.edu/privacy-decisions.html",
+              "type": "official",
+              "date": "2026",
+              "note": "CUPS lab project page"
+            },
+            {
+              "url": "https://iapp.org/news/a/mobile-app-privacy-nutrition-labels-often-inconsistent-with-app-privacy-notices/",
+              "type": "news",
+              "date": "2022",
+              "note": "IAPP coverage of CMU label studies"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Robot Hall of Fame",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Created by CMU's SCS (Dean James Morris) in 2003; a \"first\" and a program, not a robot.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Robot_Hall_of_Fame",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Established in 2003 by Carnegie Mellon University"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Girl Scout negotiation badge",
+          "aliases": [
+            "Win-Win badge",
+            "Win-Win",
+            "Negotiation badge"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 4,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 1,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Linda Babcock's PROGRESS program created the first Girl Scout negotiation badge (2006); NPR covered it. Delightful backup gem.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/brag",
+              "type": "official",
+              "date": "2026-12",
+              "note": "CMU \"brag\" facts page"
+            },
+            {
+              "url": "https://www.cmu.edu/cmtoday/issues/june-2006-issue/feature-stories/win-win/index.html",
+              "type": "official",
+              "date": "2006-06",
+              "note": "CMU Today feature \"One Badge Away from a Tipping Point\""
+            },
+            {
+              "url": "https://www.cmu.edu/cmnews/extra/060922_gs.html",
+              "type": "official",
+              "date": "2006-09",
+              "note": "CMU news on the badge"
+            },
+            {
+              "url": "https://www.npr.org/2011/02/14/133599768/ask-for-a-raise-most-women-hesitate",
+              "type": "news",
+              "date": "2011-02",
+              "note": "NPR: Girl Scouts do 10 negotiations for the Win-Win badge"
+            },
+            {
+              "url": "https://blog.girlscouts.org/2011/02/npr-teaching-negotiation-skills-to.html",
+              "type": "official",
+              "date": "2011-02",
+              "note": "Girl Scouts blog"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "First LEED-certified dorm",
+          "aliases": [
+            "New House",
+            "Stever House",
+            "Green dorm",
+            "First green dorm",
+            "LEED dorm"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 5,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "New House (now Stever) was LEED Silver in 2003; CMU calls it the first LEED-certified residence hall in the nation. Only CMU sources found, and a building is an edge case for \"invented or pioneered\".",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/brag",
+              "type": "official",
+              "date": "2026-12",
+              "note": "CMU \"brag\" facts page"
+            },
+            {
+              "url": "https://www.cmu.edu/cmnews/031120/031120_green.html",
+              "type": "official",
+              "date": "2003-11",
+              "note": "New House first residence hall to receive LEED certification"
+            },
+            {
+              "url": "https://www.cmu.edu/cmnews/extra/050330_newhouse.html",
+              "type": "official",
+              "date": "2005-03",
+              "note": "Greener by the Minute"
+            },
+            {
+              "url": "https://www.cmu.edu/environment/campus-green-design/green-buildings/stever-house.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Stever House green-building page"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Skinless hot dog",
+          "aliases": [
+            "Skinless hot dogs",
+            "Skinless frankfurter",
+            "Hot dog casing",
+            "Cellulose hot dog casing",
+            "Cellulose casing"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 1,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "CMU, its Libraries and the 2013 ACS landmark designation credit Mellon Institute fellows with the cellulose casing that made skinless hot dogs possible. Outside accounts credit Erwin Freund's Visking company (1925) and none found names the Mellon fellowship, so the CMU claim is unconfirmed by an independent source.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2013/march/march25_chemicallandmark.html",
+              "type": "official",
+              "date": "2013-03-25",
+              "note": "ACS National Historic Chemical Landmark designation of the Mellon Institute"
+            },
+            {
+              "url": "https://library.cmu.edu/about/news/2017-11/frozen-oj-fertilizer-and-mellon-institute",
+              "type": "archive",
+              "date": "2017-11",
+              "note": "CMU Libraries Archives post on Mellon Institute products"
+            },
+            {
+              "url": "https://www.cmu.edu/125/stories/frozen-juice.html",
+              "type": "official",
+              "date": "2025",
+              "note": "CMU 125th story on the Mellon Institute"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Viskase",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Freund's Visking team made the cellulose casing; no Mellon Institute mention"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Silicone caulk",
+          "aliases": [
+            "Silicone rubber",
+            "Silicone adhesive",
+            "Silicone sealant",
+            "Silicones"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 1,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Mellon Institute fellows (Warrick, Speier, McGregor) did foundational silicone work; WESA: \"Whenever you open a tube of silicone adhesive or caulk you should think about Earl Warrick.\" Developed in a Mellon fellowship, not invented from scratch there.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2013/march/march25_chemicallandmark.html",
+              "type": "official",
+              "date": "2013-03-25",
+              "note": "ACS National Historic Chemical Landmark designation of the Mellon Institute"
+            },
+            {
+              "url": "https://www.wesanews.org/post/cmu-mellon-institute-designated-chemistry-landmark",
+              "type": "news",
+              "date": "2013-03-28",
+              "note": "WESA on the ACS landmark designation"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Ethylene glycol antifreeze",
+          "aliases": [
+            "Ethylene glycol",
+            "Antifreeze",
+            "Ethylene chemistry",
+            "Prestone"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 1,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "George Curme's ethylene-glycol research at the Mellon Institute led to car antifreeze; called \"father of ethylene chemistry\". Prestone alias is the brand that resulted (Union Carbide).",
+          "evidence": [
+            {
+              "url": "https://www.wesanews.org/post/cmu-mellon-institute-designated-chemistry-landmark",
+              "type": "news",
+              "date": "2013-03-28",
+              "note": "WESA on the ACS landmark designation"
+            },
+            {
+              "url": "https://www.cmu.edu/chemistry/news/2013/0326-ACS-Landmark.html",
+              "type": "official",
+              "date": "2013-03",
+              "note": "Chemistry department news on the ACS landmark"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "World War I gas mask",
+          "aliases": [
+            "Gas mask",
+            "Gas masks",
+            "WWI gas mask"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "CMU says the first gas mask used in WWI was developed at the Mellon Institute, and the ACS landmark release lists WWI gas masks. Only CMU-authored sources; \"first gas mask used in the war\" is the kind of claim to treat with suspicion.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2013/march/march25_chemicallandmark.html",
+              "type": "official",
+              "date": "2013-03-25",
+              "note": "ACS National Historic Chemical Landmark designation of the Mellon Institute"
+            },
+            {
+              "url": "https://www.cmu.edu/125/stories/frozen-juice.html",
+              "type": "official",
+              "date": "2025",
+              "note": "CMU 125th story on the Mellon Institute"
+            },
+            {
+              "url": "https://www.cmu.edu/chemistry/news/2013/0124-ACSlandmark.html",
+              "type": "official",
+              "date": "2013-01",
+              "note": "Chemistry news announcing the landmark"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Life-cycle hypothesis",
+          "aliases": [
+            "Life cycle hypothesis",
+            "Life-cycle theory",
+            "Life cycle theory of consumption"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Tepper says Modigliani did the foundational life-cycle work at CMU (with Brumberg, 1950s); Wikipedia lists it among Carnegie School theories.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/tepper/about/nobel-laureates",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Tepper Nobel laureates page"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Carnegie_Mellon_University",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Wikipedia CMU article, discoveries/innovations list"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Separation logic",
+          "aliases": [],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Co-developed 2001-02 by John Reynolds (CMU) with O'Hearn, Ishtiaq and Yang (Queen Mary, London); joint origin, CMU share not documented in a source I could read.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Separation_logic",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Developed by Reynolds, O'Hearn, Ishtiaq and Yang (no institutions named)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Panoptic Studio",
+          "aliases": [
+            "Panoptic dome"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Two-story dome with about 500 cameras (2015) for capturing social motion; the source of OpenPose's training data.",
+          "evidence": [
+            {
+              "url": "https://www.cs.cmu.edu/~hanbyulj/panoptic-studio/",
+              "type": "official",
+              "date": "2015",
+              "note": "Project page, 480 synchronized video streams"
+            },
+            {
+              "url": "https://ri.cmu.edu/publications/panoptic-studio-a-massively-multiview-system-for-social-motion-capture",
+              "type": "official",
+              "date": "2015",
+              "note": "ICCV 2015 paper record"
+            },
+            {
+              "url": "https://www.cs.cmu.edu/news/computer-reads-body-language",
+              "type": "official",
+              "date": "2017-07",
+              "note": "Two-story dome with 500 video cameras"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "EyeVision",
+          "aliases": [
+            "Eye Vision",
+            "Super Bowl replay",
+            "Matrix replay",
+            "Virtualized Reality"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 2,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "scotty",
+          "tierRationale": "Takeo Kanade's team built the 30-plus-camera \"Matrix-style\" fly-around replay CBS used at Super Bowl XXXV (2001), from his Virtualized Reality research. Gem candidate for this expansion: on merge it should DROP TO TENURED and the internet Coke machine should stay the gem. The Coke machine is a cleaner CMU-only first with decades of coverage; EyeVision was co-developed with CBS, Princeton Video Imaging and Core Digital.",
+          "evidence": [
+            {
+              "url": "https://ri.cmu.edu/project/eyevision",
+              "type": "official",
+              "date": "2001",
+              "note": "RI project page"
+            },
+            {
+              "url": "https://www.cs.cmu.edu/~virtualized-reality/page_Press.html",
+              "type": "official",
+              "date": "2001",
+              "note": "Virtualized Reality press page"
+            },
+            {
+              "url": "https://www.sciencedaily.com/releases/2001/01/010124075009.htm",
+              "type": "news",
+              "date": "2001-01",
+              "note": "ScienceDaily release before Super Bowl XXXV"
+            },
+            {
+              "url": "https://www.hpcwire.com/2001/02/09/supr-bwl-replay-technlgy-draws-on-carnegie-mellon-and-psc/",
+              "type": "news",
+              "date": "2001-02",
+              "note": "HPCwire: replay technology draws on CMU and PSC"
+            },
+            {
+              "url": "https://electronics.howstuffworks.com/eyevision.htm/printable",
+              "type": "reference",
+              "date": "2001",
+              "note": "HowStuffWorks: CBS, Kanade, Princeton Video Imaging, Core Digital"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "Kevlar",
+          "reason": "Invented by alumna Stephanie Kwolek at DuPont (1965), not at CMU, though CMU's brag page lists it."
+        },
+        {
+          "candidate": "Java",
+          "reason": "James Gosling (alumnus) created it at Sun Microsystems."
+        },
+        {
+          "candidate": "Hashtag",
+          "reason": "Chris Messina (alumnus) proposed it on Twitter in 2007; not CMU research."
+        },
+        {
+          "candidate": "One-transistor DRAM cell",
+          "reason": "Robert Dennard (alumnus) invented it at IBM."
+        },
+        {
+          "candidate": "MIME",
+          "reason": "Nathaniel Borenstein (alumnus) co-created it at Bellcore."
+        },
+        {
+          "candidate": "Zero-knowledge proofs / semantic security",
+          "reason": "Shafi Goldwasser (alumna) did this work at MIT/Berkeley."
+        },
+        {
+          "candidate": "Electron diffraction (Davisson)",
+          "reason": "Davisson taught at Carnegie Tech but the experiment was at Bell Labs."
+        },
+        {
+          "candidate": "Xerox PARC",
+          "reason": "Founded by CMU-linked people, but a Xerox lab in California."
+        },
+        {
+          "candidate": "Watson (Jeopardy!)",
+          "reason": "IBM system; CMU was one of several university contributors."
+        },
+        {
+          "candidate": "Deep Blue",
+          "reason": "Built at IBM by CMU alumni from Deep Thought (already live); not invented at CMU."
+        },
+        {
+          "candidate": "Frozen orange juice",
+          "reason": "CMU credits a Mellon Institute process, but USDA and Florida sources credit Moore, MacDowell and Atkins (USDA, 1945). Contested; left out rather than single-sourced."
+        },
+        {
+          "candidate": "Razor blades",
+          "reason": "CMU lists a Mellon Institute razor-blade process with no detail; too vague to be an answer."
+        },
+        {
+          "candidate": "Synthetic rubber",
+          "reason": "CMU says the Mellon Institute \"helped develop\" it in WWII, one of many contributors."
+        },
+        {
+          "candidate": "Calgon water softener",
+          "reason": "Seen only in a search snippet with no source I could read."
+        },
+        {
+          "candidate": "Silly Putty",
+          "reason": "Mellon/Dow Corning silicone link is folklore; GE's James Wright is the usual inventor."
+        },
+        {
+          "candidate": "Skinput",
+          "reason": "Chris Harrison (then a CMU PhD student) built it at Microsoft Research."
+        },
+        {
+          "candidate": "Backpropagation / Boltzmann machine",
+          "reason": "Hinton was at CMU in the 1980s, but the work was multi-institution (UCSD, Johns Hopkins); \"invented at CMU\" overclaims."
+        },
+        {
+          "candidate": "Model checking (as a separate answer)",
+          "reason": "Invented by Clarke and Emerson at Harvard in 1981; kept only as an alias of Symbolic model checking."
+        },
+        {
+          "candidate": "Dragon speech recognition / Hearsay-II / Harpy",
+          "reason": "CMU origins plausible (Baker's 1975 DRAGON), but no source read ties it to CMU explicitly; blackboard-architecture origin not stated."
+        },
+        {
+          "candidate": "Data envelopment analysis",
+          "reason": "Cooper was at CMU but the source read does not mention CMU."
+        },
+        {
+          "candidate": "Wi-Fi / first campus wireless network",
+          "reason": "Already live as Wireless Andrew."
+        },
+        {
+          "candidate": "Andrew network / first wired campus",
+          "reason": "Infrastructure; Andrew File System and Wireless Andrew are already live."
+        },
+        {
+          "candidate": "Robotics Institute, drama degree, bagpipe degree, freshman programming course, Master of Technology degree",
+          "reason": "Degrees and departments belong to history-firsts or are already live."
+        },
+        {
+          "candidate": "Carnegie Learning, YinzCam, Astrobotic, Duolingo-the-company",
+          "reason": "Companies; separate live prompt."
+        },
+        {
+          "candidate": "STRIDE water-walking robot, Iris rover, CHIMP and other robots",
+          "reason": "Robots; separate live prompt \"Name a robot built at CMU\"."
+        },
+        {
+          "candidate": "Management Game / management science",
+          "reason": "Management Game is in history-firsts; \"management science\" is a field, not a thing."
+        },
+        {
+          "candidate": "Transaction cost economics, search-and-matching theory",
+          "reason": "Tepper page does not place the work at CMU (Williamson and Mortensen trained there)."
+        },
+        {
+          "candidate": "Behavioral theory of the firm",
+          "reason": "Real (Cyert and March, 1963) but a book title; left out to keep theory answers to ones with clean CMU sourcing. Reviewer may add at tenured."
+        },
+        {
+          "candidate": "Time consistency (Kydland-Prescott)",
+          "reason": "Folded into Real business cycle theory to avoid two answers for one Nobel; reviewer may split."
+        },
+        {
+          "candidate": "Hydra OS",
+          "reason": "Folded in as an alias of C.mmp."
+        },
+        {
+          "candidate": "Shadow Open Market Committee",
+          "reason": "A policy group, not an invention."
+        },
+        {
+          "candidate": "Pittsburgh Supercomputing Center, CyLab, SEI",
+          "reason": "Centers; covered by acad2-research-centers."
+        }
+      ]
+    }
+  ]
+}
