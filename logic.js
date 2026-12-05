@@ -69,6 +69,7 @@ export function entries(prompt) {
   entryCache.set(prompt, out);
   return out;
 }
+export const forgetEntries = (prompt) => entryCache.delete(prompt); // after adding answers to a prompt
 
 // Edit distance from `a` to the closest start of `b` that is at least `from` characters long.
 // "skateboard" is 0 edits from the first 10 letters of "skateboarding".

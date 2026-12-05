@@ -24,6 +24,7 @@ const test = base.extend({
     // No hand-picked days unless a test opts in (the admin test talks to the local server's store).
     await page.route('**/api/schedule**', (r) => r.fulfill({ json: { picks: null } }));
     await page.route('**/api/event', (r) => r.fulfill({ status: 204 })); // play stats: only the stats test sends them
+    await page.route('**/api/learned', (r) => r.fulfill({ json: { answers: [] } })); // learned answers: only their test uses the server's
     await page.clock.install({ time: NOW.getTime() - 60_000 });
     await page.clock.pauseAt(NOW); // time moves only when a test says so
     await use(errors);
@@ -585,4 +586,37 @@ test('admin stats: a game played shows up as a player, its answers, and what bou
   await expect(page.locator('#table-bounced')).toContainText(marker);
   await expect(page.locator('#table-recent tbody tr').filter({ hasText: marker }).first()).toContainText('Not on list');
   await expect(page.locator('#table-recent')).toContainText(pick(p, 'freshman'));
+});
+
+test('learned answers: 6 different players typing an unlisted answer makes it Plaid; admin can remove it for good', async ({ page }) => {
+  await page.unroute('**/api/learned');
+  await page.goto('/');
+  await page.locator('#begin').click();
+  const p = await currentPrompt(page);
+  const marker = `zzlearn${Date.now().toString(36)}`;
+  const bounce = (pid) => page.request.post('/api/event', { data: { pid, type: 'answer', mode: 'daily', q: p.q, text: marker, result: 'bounce', secs: 2 } });
+  for (let i = 0; i < 4; i++) expect((await bounce('sameplayer01')).status()).toBe(204); // one player, many tries: one vote
+  for (let i = 2; i <= 5; i++) await bounce(`learnplayer0${i}`);
+  await page.reload();
+  await page.locator('#begin').click();
+  await submit(page, marker);
+  await expect(page.locator('#nope')).toContainText('Not on the list'); // 5 players: not yet
+
+  await bounce('learnplayer06');
+  await page.reload();
+  await page.locator('#begin').click();
+  await submit(page, marker);
+  await expect(page.locator('#reveal-tier')).toHaveText(TIERS.freshman.name);
+
+  await page.goto('/admin.html');
+  await page.locator('#pw').fill('local');
+  await page.locator('#unlock button').click();
+  await page.getByRole('button', { name: 'Stats' }).click();
+  const row = page.locator('#table-learned tr').filter({ hasText: marker });
+  await expect(row).toContainText(p.q);
+  await row.getByRole('button', { name: 'Remove' }).click();
+  await expect(page.locator('#learned-status')).toContainText("won't be learned again");
+  await expect(page.locator('#table-learned')).not.toContainText(marker);
+  await bounce('learnplayer07'); // blocked: more players don't bring it back
+  expect((await (await page.request.get('/api/learned')).json()).answers.some((x) => x.a === marker)).toBe(false);
 });

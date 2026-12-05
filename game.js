@@ -2,6 +2,7 @@ import PROMPTS from './prompts.js';
 import { createPainter } from './paint.js';
 import { BUCKETS, bucketLabel, bucketOf, standing } from './scores.js';
 import { resolveDay } from './schedule.js';
+import { mergeLearned } from './learned.js';
 import { ROUNDS, SECONDS, TIERS, TIER_ORDER, MISS, band, judge, dayNumber, dailyPrompts, randomPrompts, shareText } from './logic.js';
 
 const $ = (id) => document.getElementById(id);
@@ -1039,21 +1040,23 @@ addEventListener('resize', () => {
 });
 
 // A hand-picked day (chosen on /admin.html) replaces the automatic set. No answer in 1.5s, or no picks: automatic.
-async function fetchPicks(n) {
+// A slow or missing server never holds the game up for long: both fall back to nothing after 1.5s.
+async function fetchJson(url) {
   const stop = new AbortController();
   const t = setTimeout(() => stop.abort(), 1500);
   try {
-    const res = await fetch(`./api/schedule?day=${n}`, { signal: stop.signal });
-    return res.ok ? (await res.json()).picks : null;
+    const res = await fetch(url, { signal: stop.signal });
+    return res.ok ? await res.json() : null;
   } catch {
     return null;
   } finally {
     clearTimeout(t);
   }
 }
-if (!unlimited) {
-  const picks = await fetchPicks(day);
-  if (picks) prompts.splice(0, prompts.length, ...resolveDay(PROMPTS, day, picks));
+{
+  const [sched, learned] = await Promise.all([unlimited ? null : fetchJson(`./api/schedule?day=${day}`), fetchJson('./api/learned')]);
+  mergeLearned(PROMPTS, learned?.answers); // answers enough players typed become Plaid (learned.js)
+  if (sched?.picks) prompts.splice(0, prompts.length, ...resolveDay(PROMPTS, day, sched.picks));
 }
 
 document.querySelectorAll('[data-scotty]').forEach((e) => e.append(scotty()));

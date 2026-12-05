@@ -290,10 +290,42 @@ async function loadStats() {
     if (!res.ok) throw new Error(data.error || `error ${res.status}`);
     statsLoaded = true;
     renderStats(data);
+    loadLearned();
     $('stats-status').textContent = `Updated ${new Date().toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' })}`;
   } catch (e) {
     $('stats-status').textContent = `Couldn't load stats: ${e.message}`;
   }
+}
+
+// Answers the players taught the game (learned.js): list them, and remove the ones that shouldn't count.
+async function loadLearned() {
+  try {
+    const res = await fetch('./api/learned', { headers: { 'x-admin-key': key } });
+    const data = await res.json().catch(() => ({}));
+    if (!res.ok) throw new Error(data.error || `error ${res.status}`);
+    renderLearned(data.answers ?? []);
+  } catch (e) {
+    $('learned-status').textContent = `Couldn't load learned answers: ${e.message}`;
+  }
+}
+function renderLearned(list) {
+  $('table-learned').replaceChildren(table(['Answer', 'Prompt', ''], list.map((x) => {
+    const b = el('button', 'btn ghost', 'Remove');
+    b.setAttribute('aria-label', `Remove ${x.a} from ${x.q}`);
+    b.addEventListener('click', async () => {
+      b.disabled = true;
+      try {
+        const res = await fetch(`./api/learned?key=${encodeURIComponent(x.key)}`, { method: 'DELETE', headers: { 'x-admin-key': key } });
+        if (!res.ok) throw new Error(`error ${res.status}`);
+        $('learned-status').textContent = `Removed "${x.a}". It won't be learned again.`;
+        loadLearned();
+      } catch (e) {
+        b.disabled = false;
+        $('learned-status').textContent = `Couldn't remove it: ${e.message}`;
+      }
+    });
+    return [x.a, x.q, b];
+  })));
 }
 
 function table(head, rows, numeric = []) {

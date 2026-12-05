@@ -11,6 +11,7 @@ import { cleanReport } from '../reports.js';
 import PROMPTS from '../prompts.js';
 import { cleanPicks, publicDay, MAX_RANGE } from '../schedule.js';
 import { cleanEvent, eventCommands, summaryCommands, summarize } from '../stats.js';
+import { LEARN_AT, LEARNED_KEY, learnable, learnCommands, promoteCheck, promoteCommands, learnedList, removeCommands } from '../learned.js';
 
 const root = fileURLToPath(new URL('..', import.meta.url));
 const port = Number(process.argv[2]) || 8080;
@@ -105,6 +106,11 @@ function memRedis([cmd, key, ...a]) {
     case 'LTRIM': { const l = get(key, () => []); l.splice(Number(a[1]) + 1); return 'OK'; }
     case 'LRANGE': return (mem.get(key) ?? []).slice(Number(a[0]), Number(a[1]) + 1);
     case 'EXPIRE': return 1;
+    case 'SADD': { const st = get(key, () => new Set()); const had = st.has(a[0]); st.add(a[0]); return had ? 0 : 1; }
+    case 'SCARD': return (mem.get(key) ?? new Set()).size;
+    case 'SISMEMBER': return (mem.get(key) ?? new Set()).has(a[0]) ? 1 : 0;
+    case 'HSETNX': { const h = get(key, () => ({})); if (a[0] in h) return 0; h[a[0]] = a[1]; return 1; }
+    case 'HDEL': { const h = get(key, () => ({})); const had = a[0] in h; delete h[a[0]]; return had ? 1 : 0; }
     default: throw new Error(`memRedis: ${cmd}`);
   }
 }
@@ -115,8 +121,19 @@ async function event(req, res) {
   try { e = JSON.parse(body); } catch { e = null; }
   const ev = cleanEvent(e, QUESTIONS);
   if (!ev) return res.writeHead(400).end();
-  eventCommands(ev, dayNumber(new Date()), Date.now()).forEach(memRedis);
+  const base = eventCommands(ev, dayNumber(new Date()), Date.now());
+  const out = [...base, ...learnCommands(ev)].map(memRedis);
+  if (learnable(ev) && out[base.length + 1] >= LEARN_AT && !promoteCheck(ev).map(memRedis)[0]) promoteCommands(ev).forEach(memRedis);
   return res.writeHead(204).end();
+}
+function learned(req, res, url) {
+  const send = (status, b) => res.writeHead(status, { 'Content-Type': 'application/json', 'Cache-Control': 'no-store' }).end(b === undefined ? undefined : JSON.stringify(b));
+  const admin = req.headers['x-admin-key'] != null;
+  if (admin && req.headers['x-admin-key'] !== ADMIN) return send(401, { error: 'wrong password' });
+  const list = () => learnedList(memRedis(['HGETALL', LEARNED_KEY]));
+  if (req.method === 'GET') return send(200, { answers: admin ? list() : list().map(({ q, a }) => ({ q, a })) });
+  if (req.method === 'DELETE' && admin) { removeCommands(url.searchParams.get('key') ?? '').forEach(memRedis); return send(204); }
+  return send(admin ? 405 : 401, { error: 'not allowed' });
 }
 function stats(req, res, url) {
   const send = (status, b) => res.writeHead(status, { 'Content-Type': 'application/json', 'Cache-Control': 'no-store' }).end(JSON.stringify(b));
@@ -135,6 +152,7 @@ createServer(async (req, res) => {
   if (url.pathname === '/api/schedule') return schedule(req, res, url);
   if (url.pathname === '/api/event') return event(req, res);
   if (url.pathname === '/api/stats') return stats(req, res, url);
+  if (url.pathname === '/api/learned') return learned(req, res, url);
   const path = normalize(decodeURIComponent(url.pathname)).replace(/^[/\\]+/, '');
   if (path.startsWith('..')) return res.writeHead(403).end();
   const file = path || 'index.html';
