@@ -1,0 +1,1175 @@
+{
+  "category": "x3-campus",
+  "researchedAt": "2026-12-05",
+  "prompts": [
+    {
+      "id": "x3-campus-residence",
+      "q": "Name a CMU residence hall or apartment",
+      "status": "shipped",
+      "existingPrompt": "Name a CMU residence hall or apartment",
+      "inclusionRule": "University-owned undergraduate housing (hall, house, apartment building or house community) listed by Housing Services or on the official campus map, current or within the last ten years; former names are aliases.",
+      "edgeCases": [
+        "Morewood Gardens towers A-D are wings of one hall, not separate halls: added as \"Morewood X Tower\" aliases of Morewood Gardens. Bare \"A/B/C Tower\" left out because Mudge House also has A, B and C Towers.",
+        "Doherty Apartments was on the 2018 map residential list and was demolished in 2020, so it is within ten years.",
+        "Boss/Donner/McGill: official names are \"Boss House\", \"Donner House\", \"McGill House\"; these are already aliases and score. Renaming the canonical is a manual edit (apply-suggestions cannot rename)."
+      ],
+      "gem": null,
+      "answers": [
+        {
+          "canonical": "Doherty Apartments",
+          "aliases": [
+            "Doherty Apartment Building",
+            "Doherty Apts",
+            "DOH"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Upper-class apartments listed on the 2018 map; demolished 2020 (site of Forbes Beeler). Only students from before 2020 remember it.",
+          "evidence": [
+            {
+              "url": "https://www.ri.cmu.edu/app/uploads/2018/08/campus-map-2018-8.5x11.pdf",
+              "type": "official",
+              "date": "2018-07",
+              "note": "Official campus map legend (updated 07-11-2018)"
+            },
+            {
+              "url": "https://www.cmu.edu/cdfd/campus-updates/index.html",
+              "type": "official",
+              "date": "2020",
+              "note": "CDFD campus updates: Doherty Apartment Building demolition through Aug 31 2020"
+            },
+            {
+              "url": "https://the-tartan.org/2025/12/08/the-cmu-buildings-of-yesteryear-part-3/",
+              "type": "studentPress",
+              "date": "2025-12",
+              "note": "Tartan: Tech Field stood between Donner and Maggie Mo; Tech Bowl was where the soccer field is today; Doherty Apartments now the site of Forbes Beeler; Porter was Industries Hall, Doherty Engineering Hall, Wean Science Hall, Hamerschlag Machinery Hall"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "A Tower / B Tower / C Tower / D Tower (bare)",
+          "reason": "Wings of Morewood Gardens, but Mudge House also has A, B and C Towers, so bare letters are ambiguous; only \"Morewood X Tower\" forms added as aliases."
+        },
+        {
+          "candidate": "Morewood Towers",
+          "reason": "No source uses this collective form; it still fuzzy-matches Morewood E-Tower."
+        },
+        {
+          "candidate": "Solar Decathlon House",
+          "reason": "On the 2018 map in the Donner Ditch, but it was a demonstration house, not student housing, and is gone from the 2021 and 2024 maps."
+        },
+        {
+          "candidate": "Donner \"Fish Tank\" and \"Dungeon\"",
+          "reason": "Rooms inside Donner (Tartan 2024-03), not halls."
+        }
+      ],
+      "aliasSuggestions": [
+        {
+          "answer": "Stever House",
+          "add": [
+            "New House"
+          ],
+          "evidence": "https://www.cmu.edu/cdfd/buildings/stever/index.html"
+        },
+        {
+          "answer": "Donner Hall",
+          "add": [
+            "Big Blue"
+          ],
+          "evidence": "https://www.cmu.edu/housing/our-communities/index.html"
+        },
+        {
+          "answer": "Morewood Gardens",
+          "add": [
+            "Morewood A Tower",
+            "Morewood B Tower",
+            "Morewood C Tower",
+            "Morewood D Tower",
+            "Morewood Gardens C Tower",
+            "Morewood Gardens D Tower"
+          ],
+          "evidence": "https://www.cmu.edu/computing/services/teach-learn/tes/computer-labs/locations/morewood-labs.html ; https://www.cmu.edu/fms/restrooms/index.html ; https://talk.collegeconfidential.com/t/dorm/132196"
+        }
+      ]
+    },
+    {
+      "id": "x3-campus-gates",
+      "q": "Name something inside (or attached to) the Gates Hillman Center",
+      "status": "shipped",
+      "existingPrompt": "Name something inside (or attached to) the Gates Hillman Center",
+      "inclusionRule": "A named space, room, feature, facility, department office or piece of art inside the Gates and Hillman Centers or physically attached to them, current or within the last ten years.",
+      "edgeCases": [
+        "The third-floor patio sits on the roof of the Gates Garage; the patio-with-volleyball-court and the garage are separate answers because one is outdoor space and one is parking.",
+        "Gates patios also appear on the outdoor-space prompt; that is fine, they are different prompts."
+      ],
+      "gem": null,
+      "answers": [
+        {
+          "canonical": "Third-floor patio and volleyball court",
+          "aliases": [
+            "Gates volleyball court",
+            "Sand volleyball court",
+            "Volleyball court",
+            "Gates sand volleyball",
+            "Third floor patio",
+            "3rd floor patio",
+            "Gates patio",
+            "Gates third floor patio"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Exterior patio and sand volleyball court off the 3rd floor, above the garage; known to Gates regulars.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/environment/campus-green-design/green-roofs/gates-center.html",
+              "type": "official",
+              "date": "2025",
+              "note": "Gates sixth-floor patio; third-floor patio and volleyball court above the Gates Garage"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Sixth-floor patio",
+          "aliases": [
+            "6th floor patio",
+            "Gates sixth floor patio",
+            "Gates 6th floor patio",
+            "Sixth floor terrace"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Accessible outdoor patio next to a green roof, reached via a 6th-floor hallway; deep cut.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/environment/campus-green-design/green-roofs/gates-center.html",
+              "type": "official",
+              "date": "2025",
+              "note": "Gates sixth-floor patio; third-floor patio and volleyball court above the Gates Garage"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Gates Garage",
+          "aliases": [
+            "Gates parking garage",
+            "Gates Hillman garage",
+            "GHC garage",
+            "Parking garage"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 4,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Underground garage beneath the third-floor patio; on every campus map parking list.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/environment/campus-green-design/green-roofs/gates-center.html",
+              "type": "official",
+              "date": "2025",
+              "note": "Gates sixth-floor patio; third-floor patio and volleyball court above the Gates Garage"
+            },
+            {
+              "url": "https://www.ri.cmu.edu/app/uploads/2018/08/campus-map-2018-8.5x11.pdf",
+              "type": "official",
+              "date": "2018-07",
+              "note": "Official campus map legend (updated 07-11-2018)"
+            },
+            {
+              "url": "https://www.lti.cmu.edu/contact/files/campus-map_october-2021.pdf",
+              "type": "official",
+              "date": "2021-10",
+              "note": "Official campus map legend (updated 10-24-2021)"
+            },
+            {
+              "url": "https://www.arl.org/wp-content/uploads/2025/07/CMU-campus-map-for-Futurescapes-with-building-labels.pdf",
+              "type": "official",
+              "date": "2024-08",
+              "note": "Official CMU campus map (updated 8-12-2024), reposted by ARL"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "SCS Building Facilities",
+          "aliases": [
+            "SCS Building Facilities office",
+            "GHC 4107",
+            "Gates 4107",
+            "4107",
+            "Building Facilities"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Building support office in GHC 4107; mostly staff and grad students go there.",
+          "evidence": [
+            {
+              "url": "https://building.cs.cmu.edu/policy/",
+              "type": "official",
+              "date": "2026",
+              "note": "SCS Building Facilities, GHC 4107; Gates/Hillman posting areas"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "Robotics Institute",
+          "reason": "SCS space page puts RI in Newell-Simon and Smith Halls, not Gates."
+        },
+        {
+          "candidate": "Planetary Robotics Building/Center",
+          "reason": "The Planetary Robotics Building was razed in 2006 to make room for Gates (history-lost-buildings); it is a predecessor, not part of the complex."
+        },
+        {
+          "candidate": "Goats on the hill behind Gates",
+          "reason": "Tartan 2026-11 mentions seasonal goats visible from Gates La Prima; not a named space and not attached."
+        }
+      ],
+      "aliasSuggestions": [
+        {
+          "answer": "SCS Help Center",
+          "add": [
+            "Loaner laptops",
+            "SCS loaner laptops"
+          ],
+          "evidence": "https://computing.cs.cmu.edu/help-support/location-map"
+        }
+      ]
+    },
+    {
+      "id": "x3-campus-hunt",
+      "q": "Name something inside Hunt Library",
+      "status": "shipped",
+      "existingPrompt": "Name something inside Hunt Library",
+      "inclusionRule": "A named space, floor, facility, service desk, collection, cafe, artwork or lendable-equipment service physically inside Hunt Library (including the IDeATe basement), current per library and IDeATe pages.",
+      "edgeCases": [
+        "Open concerns settled with the Libraries \"One Day at Hunt Library\" article (2024-11): Sci Fi Station (2nd floor), Ideation stairwell sculpture, the Fridge sculpture (4th floor), Hunt 308, phone booths and the 3rd-floor quiet floor are all confirmed.",
+        "Bloomberg Terminals confirmed: the Libraries Bloomberg guide lists one terminal on Hunt's first floor.",
+        "Emma Sharp Alcove: the 2024 Libraries article spells it \"Emma Sharp Alcove\", another page \"Emma Sharpe\"; both spellings already score. It houses the Hunt Library Gallery; merging is the owner's call."
+      ],
+      "gem": null,
+      "answers": [
+        {
+          "canonical": "Course reserves",
+          "aliases": [
+            "Course reserve",
+            "Reserves",
+            "Reserve desk",
+            "Course reserves shelf"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Students borrow reserved textbooks at Hunt; a service at the circulation desk rather than a room.",
+          "evidence": [
+            {
+              "url": "https://www.library.cmu.edu/about/news/2024-11/hunt-library",
+              "type": "official",
+              "date": "2024-11",
+              "note": "\"One Day at Hunt Library\": course reserves, mailroom, Sci Fi Station (2nd fl), Ideation, Fridge (4th fl), Hunt 308, phone booths, quiet 3rd floor"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "Mailroom",
+          "reason": "Staff-only space (2024 Libraries article); no student would name it."
+        },
+        {
+          "candidate": "Architecture Archives",
+          "reason": "Appears only as an exhibit title in Hunt; location of the archive itself not confirmed."
+        },
+        {
+          "candidate": "Libraries Digitization Lab",
+          "reason": "Only a passing mention in a search snippet; location not confirmed."
+        }
+      ],
+      "retierSuggestions": [
+        {
+          "answer": "CNC router",
+          "from": "grad",
+          "to": "remove",
+          "why": "Not on the IDeATe Fabrication Lab, Wood Shop or equipment-safety pages (which list laser cutters, 3D printers and woodworking only); the CNC machines students use are in TechSpark (Ansys Hall).",
+          "evidence": "https://ideate.cmu.edu/resources/classrooms-and-labs/wood-shop.html"
+        }
+      ],
+      "aliasSuggestions": [
+        {
+          "answer": "Bloomberg Terminals",
+          "add": [
+            "Bloomberg Terminal Workstation"
+          ],
+          "evidence": "https://guides.library.cmu.edu/bloomberg"
+        }
+      ]
+    },
+    {
+      "id": "x3-campus-cuc",
+      "q": "Name a room or space inside the Cohon University Center",
+      "status": "shipped",
+      "existingPrompt": "Name a room or space inside the Cohon University Center",
+      "inclusionRule": "A named room, office suite, lounge, store or facility physically inside the Cohon University Center, per CUC, Student Affairs or Student Government pages; food counters and outdoor spaces do not count.",
+      "edgeCases": [
+        "Student Government, GSA and student-org offices (CUC 304, 306, 329; Tartan and Thistle offices) are folded into one answer to avoid padding.",
+        "The two PNC ATMs and the vacant former PNC Bank office are one answer."
+      ],
+      "gem": null,
+      "answers": [
+        {
+          "canonical": "Center for Student Diversity & Inclusion",
+          "aliases": [
+            "CSDI",
+            "Center for Student Diversity and Inclusion",
+            "Student Diversity Center",
+            "LL75",
+            "Center for Diversity and Inclusion"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Office on the CUC lower level across from the University Store; known to students who use it.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/student-diversity/student-resources/frequently-asked-questions.html",
+              "type": "official",
+              "date": "2026",
+              "note": "CSDI is in the Cohon Center at LL75, across from the University Store"
+            },
+            {
+              "url": "https://www.cmu.edu/stugov/gsa/Resources-for-Graduate-Students/All-Offices.html",
+              "type": "official",
+              "date": "2026",
+              "note": "GSA office list: GSA CUC Rm 304; Student Involvement and Traditions Suite 103; CSDI Lower Level; Parking in East Campus Garage"
+            },
+            {
+              "url": "https://www.arl.org/wp-content/uploads/2025/07/CMU-campus-map-for-Futurescapes-with-building-labels.pdf",
+              "type": "official",
+              "date": "2024-08",
+              "note": "Official CMU campus map (updated 8-12-2024), reposted by ARL"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Student Involvement & Traditions office",
+          "aliases": [
+            "Student Involvement and Traditions",
+            "SIT office",
+            "Student Involvement office",
+            "Suite 103",
+            "CUC 103"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Org-support office on the first floor (Suite 103) near the Info Desk; org leaders know it.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/stugov/gsa/Resources-for-Graduate-Students/All-Offices.html",
+              "type": "official",
+              "date": "2026",
+              "note": "GSA office list: GSA CUC Rm 304; Student Involvement and Traditions Suite 103; CSDI Lower Level; Parking in East Campus Garage"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Student organization offices",
+          "aliases": [
+            "Student org offices",
+            "Student Government offices",
+            "Student Government conference rooms",
+            "Senate office",
+            "GSA office",
+            "CUC 304",
+            "CUC 306",
+            "CUC 329",
+            "Tartan office",
+            "The Tartan office",
+            "Thistle office"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Third-floor offices and conference rooms for Student Government, GSA and student media.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/stugov/senate/conference-room-reservations.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Student Government Conference Rooms CUC 306 and 329; TCC on CUC 3rd floor"
+            },
+            {
+              "url": "https://www.cmu.edu/stugov/gsa/Resources-for-Graduate-Students/All-Offices.html",
+              "type": "official",
+              "date": "2026",
+              "note": "GSA office list: GSA CUC Rm 304; Student Involvement and Traditions Suite 103; CSDI Lower Level; Parking in East Campus Garage"
+            },
+            {
+              "url": "https://www.andrew.cmu.edu/user/nsbe/ImportantDocuments/General/TourCMU.pdf",
+              "type": "studentPress",
+              "date": "c. 2008",
+              "note": "Copy of the admissions walking-tour booklet: Hamerschlag bas-relief nose rubbing in Baker Hall; Scaife \"Potato Chip\"; Skibo \"old gym\"; UC basement holds WRCT and Scotland Yard; newspaper and yearbook offices on the UC third floor"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "ATMs",
+          "aliases": [
+            "ATM",
+            "PNC ATMs",
+            "PNC ATM",
+            "PNC",
+            "PNC Bank",
+            "PNC office",
+            "Bank"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Two PNC ATMs on the first floor; a former PNC office sits empty in the basement.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cohon-university-center/stores-and-services/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "CUC Stores & Services: two PNC Bank ATMs on the first floor near the University Store"
+            },
+            {
+              "url": "https://the-tartan.org/2026/02/09/cmu-imo-proposes-new-practice-room-in-cuc/",
+              "type": "studentPress",
+              "date": "2026-02",
+              "note": "Tartan: vacant former PNC office in the CUC basement"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "WRCT studio",
+          "aliases": [
+            "WRCT",
+            "WRCT 88.3",
+            "Radio station",
+            "WRCT radio"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Only the c. 2008 tour booklet places WRCT in the UC basement; needs a current source.",
+          "evidence": [
+            {
+              "url": "https://www.andrew.cmu.edu/user/nsbe/ImportantDocuments/General/TourCMU.pdf",
+              "type": "studentPress",
+              "date": "c. 2008",
+              "note": "Copy of the admissions walking-tour booklet: Hamerschlag bas-relief nose rubbing in Baker Hall; Scaife \"Potato Chip\"; Skibo \"old gym\"; UC basement holds WRCT and Scotland Yard; newspaper and yearbook offices on the UC third floor"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "Credit Union",
+          "reason": "Listed on the CUC stores page but its room is still unconfirmed (unchanged from the audit)."
+        },
+        {
+          "candidate": "Student organization mailboxes",
+          "reason": "Already covered by Postal Services / Information Desk."
+        },
+        {
+          "candidate": "IMO music practice room",
+          "reason": "Only proposed (Tartan 2026-02); the current one is in Morewood."
+        }
+      ],
+      "aliasSuggestions": [
+        {
+          "answer": "Rangos Ballroom",
+          "add": [
+            "Rangos 1",
+            "Rangos 2",
+            "Rangos 3"
+          ],
+          "evidence": "https://www.cmu.edu/cohon-university-center/center-facilities/index.html"
+        }
+      ]
+    },
+    {
+      "id": "x3-campus-outdoor",
+      "q": "Name an outdoor space on CMU's Pittsburgh campus",
+      "status": "shipped",
+      "existingPrompt": "Name an outdoor space on CMU's Pittsburgh campus",
+      "inclusionRule": "A named outdoor lawn, plaza, courtyard, field, garden, patio or bridge on CMU's Pittsburgh campus, current, per official maps, green-roof pages or two student sources.",
+      "edgeCases": [
+        "CMU tennis courts vs Donner Ditch (open concern): settled as different places. The six tennis courts are at Tech and Frew Streets next to Gesling Stadium (athletics listing and the 2018/2021/2024 maps). Donner Ditch is the sunken green beside Donner with basketball courts (Tartan 2024-09). Keep both.",
+        "The intramural soccer field is labelled separately from Gesling Stadium on every official map, so it is a separate answer."
+      ],
+      "gem": null,
+      "answers": [
+        {
+          "canonical": "Intramural Soccer Field",
+          "aliases": [
+            "Intramural field",
+            "IM field",
+            "Soccer field",
+            "IM soccer field",
+            "Intramural fields"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Labelled field beside Gesling and the tennis courts; intramural players know it, others lump it with Gesling.",
+          "evidence": [
+            {
+              "url": "https://www.ri.cmu.edu/app/uploads/2018/08/campus-map-2018-8.5x11.pdf",
+              "type": "official",
+              "date": "2018-07",
+              "note": "Official campus map legend (updated 07-11-2018)"
+            },
+            {
+              "url": "https://www.lti.cmu.edu/contact/files/campus-map_october-2021.pdf",
+              "type": "official",
+              "date": "2021-10",
+              "note": "Official campus map legend (updated 10-24-2021)"
+            },
+            {
+              "url": "https://www.arl.org/wp-content/uploads/2025/07/CMU-campus-map-for-Futurescapes-with-building-labels.pdf",
+              "type": "official",
+              "date": "2024-08",
+              "note": "Official CMU campus map (updated 8-12-2024), reposted by ARL"
+            },
+            {
+              "url": "https://the-tartan.org/2025/12/08/the-cmu-buildings-of-yesteryear-part-3/",
+              "type": "studentPress",
+              "date": "2025-12",
+              "note": "Tartan: Tech Field stood between Donner and Maggie Mo; Tech Bowl was where the soccer field is today; Doherty Apartments now the site of Forbes Beeler; Porter was Industries Hall, Doherty Engineering Hall, Wean Science Hall, Hamerschlag Machinery Hall"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "West Quad",
+          "aliases": [
+            "West Quadrangle",
+            "CMU West Quad"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Appears as a labelled area on the 2021 and 2024 official maps; students rarely use the name.",
+          "evidence": [
+            {
+              "url": "https://www.lti.cmu.edu/contact/files/campus-map_october-2021.pdf",
+              "type": "official",
+              "date": "2021-10",
+              "note": "Official campus map legend (updated 10-24-2021)"
+            },
+            {
+              "url": "https://www.arl.org/wp-content/uploads/2025/07/CMU-campus-map-for-Futurescapes-with-building-labels.pdf",
+              "type": "official",
+              "date": "2024-08",
+              "note": "Official CMU campus map (updated 8-12-2024), reposted by ARL"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Mudge pond",
+          "aliases": [
+            "Mudge koi pond",
+            "Mudge fish pond",
+            "Koi pond",
+            "Fish pond",
+            "Mudge House pond"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 2,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Koi pond at Mudge House; two Tartan pieces mention it; Mudge residents know it.",
+          "evidence": [
+            {
+              "url": "https://the-tartan.org/2024/03/18/in-defense-of-donner/",
+              "type": "studentPress",
+              "date": "2024-03",
+              "note": "Tartan: \"If I lived in Mudge, I would have a fish pond\"; Donner Ditch"
+            },
+            {
+              "url": "https://the-tartan.org/2026/03/16/horoscopes-march-16-22/",
+              "type": "studentPress",
+              "date": "2026-03",
+              "note": "Tartan: \"the koi fish that Mudge RAs don't want you to know died in the pond\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "Margaret Morrison Plaza",
+          "reason": "On the 2018 map only as part of \"Margaret Morrison Apartments/Plaza\" (a housing complex name); not clearly an outdoor space."
+        },
+        {
+          "candidate": "Tech Field / Tech Bowl",
+          "reason": "Demolished stadium and old field (Tartan 2025-12); not current."
+        },
+        {
+          "candidate": "Midway",
+          "reason": "Temporary Carnival site, not a standing space."
+        },
+        {
+          "candidate": "Wean-Doherty patio",
+          "reason": "Only in a Tartan humour list (2023-12); not confirmable."
+        }
+      ],
+      "aliasSuggestions": [
+        {
+          "answer": "Donner Ditch",
+          "add": [
+            "Donner basketball courts",
+            "Ditch basketball courts"
+          ],
+          "evidence": "https://the-tartan.org/2024/09/23/an-examination-of-the-highmark-center/"
+        }
+      ]
+    },
+    {
+      "id": "x3-campus-public-art",
+      "q": "Name a piece of public art or a monument on CMU's Pittsburgh campus",
+      "status": "shipped",
+      "existingPrompt": "Name a piece of public art or a monument on CMU's Pittsburgh campus",
+      "inclusionRule": "A permanent or long-term artwork, sculpture, mural or memorial on CMU's Pittsburgh campus (catalogued by Public Art & Art Properties, or a named campus memorial documented by CMU).",
+      "edgeCases": [
+        "The official catalogue is exhausted (every Outdoor and Indoor work already on the list). New finds come from tour material and student lore.",
+        "The Hamerschlag bas-relief in Baker Hall is not in the eMuseum catalogue; it counts as a monument to the first president."
+      ],
+      "gem": null,
+      "answers": [
+        {
+          "canonical": "Hamerschlag bas-relief",
+          "aliases": [
+            "Hamerschlag's nose",
+            "Hamerschlag nose",
+            "Hamerschlag relief",
+            "Arthur Hamerschlag bas-relief",
+            "Hamerschlag plaque",
+            "Baker Hall bas-relief",
+            "Hamerschlag sculpture"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Bas-relief of the first president inside Baker Hall whose nose students rub before exams; tour lore, little known today.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/enrollment/admission/walkingtours/tour_4.html",
+              "type": "official",
+              "date": "pre-2025 (search snippet; page now redirects)",
+              "note": "Admissions walking tour: bas-relief of Arthur A. Hamerschlag inside Baker Hall; students rub his nose before exams"
+            },
+            {
+              "url": "https://www.andrew.cmu.edu/user/nsbe/ImportantDocuments/General/TourCMU.pdf",
+              "type": "studentPress",
+              "date": "c. 2008",
+              "note": "Copy of the admissions walking-tour booklet: Hamerschlag bas-relief nose rubbing in Baker Hall; Scaife \"Potato Chip\"; Skibo \"old gym\"; UC basement holds WRCT and Scotland Yard; newspaper and yearbook offices on the UC third floor"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "Wall of Distinction",
+          "reason": "Donor/alumni recognition wall (May 2025); page 404 and location not confirmed; a donor wall, not public art."
+        },
+        {
+          "candidate": "Lepper \"Reliefs\"",
+          "reason": "Already on the list (different 1951 marble relief)."
+        }
+      ]
+    },
+    {
+      "id": "x3-campus-study",
+      "q": "Name a place to study at CMU",
+      "status": "shipped",
+      "existingPrompt": "Name a place to study at CMU",
+      "inclusionRule": "A named building, room, lounge, cafe or space on or next to CMU's Pittsburgh campus that CMU pages or student writing describe as a place students study.",
+      "edgeCases": [
+        "Maggie Murph Cafe is a separate answer from Hunt Library on the same grounds that La Prima is separate from Gates.",
+        "\"3rd floor uc\" (tenured) duplicates Tartan Collaborative Commons; suggested removal plus an alias on TCC so the form still scores."
+      ],
+      "gem": null,
+      "answers": [
+        {
+          "canonical": "Maggie Murph Cafe",
+          "aliases": [
+            "Maggie Murph",
+            "De Fer",
+            "De Fer Hunt",
+            "Hunt cafe",
+            "De Fer Coffee and Tea",
+            "Hunt Library cafe"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Reopened Jan 2026 at four times the size; Tartan quotes students who study there between classes.",
+          "evidence": [
+            {
+              "url": "https://the-tartan.org/2026/02/02/de-fer-reopens-hunt-location/",
+              "type": "studentPress",
+              "date": "2026-02",
+              "note": "Tartan: De Fer reopened in Hunt's Maggie Murph Cafe; students study there"
+            },
+            {
+              "url": "https://www.library.cmu.edu/visit/hunt",
+              "type": "official",
+              "date": "2026-12",
+              "note": "De Fer Coffee & Tea at Maggie Murph Cafe listed among Hunt services"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "Smith Hall La Prima, Wean-Doherty patio, Column 45, Jameson Hall",
+          "reason": "From the Tartan satirical \"Most obscure study spots\" (2023-12)."
+        },
+        {
+          "candidate": "Off-campus cafes (1:11 Juice Bar, Margaux, Georgie's)",
+          "reason": "Content-farm list only; not next to campus."
+        }
+      ],
+      "retierSuggestions": [
+        {
+          "answer": "3rd floor uc",
+          "from": "tenured",
+          "to": "remove",
+          "why": "Same place as Tartan Collaborative Commons (CUC 3rd floor); duplicate answer lets one place score twice.",
+          "evidence": "https://www.cmu.edu/stugov/senate/conference-room-reservations.html"
+        }
+      ],
+      "aliasSuggestions": [
+        {
+          "answer": "Tartan Collaborative Commons",
+          "add": [
+            "3rd floor UC",
+            "Third floor UC"
+          ],
+          "evidence": "https://www.cmu.edu/stugov/senate/conference-room-reservations.html"
+        },
+        {
+          "answer": "Cathedral of Learning",
+          "add": [
+            "Cathy"
+          ],
+          "evidence": "https://www.pittsburghmagazine.com/?p=146674"
+        }
+      ]
+    },
+    {
+      "id": "x3-campus-building",
+      "q": "Name a building on CMU's campus",
+      "status": "shipped",
+      "existingPrompt": "Name a building on CMU's campus",
+      "inclusionRule": "A building CMU owns or operates on its Pittsburgh campus or a CMU site in the city, current or under construction, as named on the official campus map or master building list; former names and nicknames are aliases.",
+      "edgeCases": [
+        "Former names (Machinery Hall, Engineering Hall, Science Hall, Administration Hall, Bureau of Mines, GSIA, New House) are aliases on the current building, sourced in history-former-names.md and the Tartan 2025-12 history column.",
+        "\"Industries Hall\" left out: it was Porter and Baker together, so it cannot point at one answer.",
+        "Demolished buildings (Doherty Apartments, Solar Decathlon House, Thistle Hall) are out: the rule is current buildings."
+      ],
+      "gem": null,
+      "answers": [
+        {
+          "canonical": "East Campus Garage",
+          "aliases": [
+            "ECG",
+            "East Campus Parking Garage"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 4,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Big garage by the Highmark Center; houses Parking & Transportation and student-org space; students park there but rarely call it a building.",
+          "evidence": [
+            {
+              "url": "https://www.ri.cmu.edu/app/uploads/2018/08/campus-map-2018-8.5x11.pdf",
+              "type": "official",
+              "date": "2018-07",
+              "note": "Official campus map legend (updated 07-11-2018)"
+            },
+            {
+              "url": "https://www.lti.cmu.edu/contact/files/campus-map_october-2021.pdf",
+              "type": "official",
+              "date": "2021-10",
+              "note": "Official campus map legend (updated 10-24-2021)"
+            },
+            {
+              "url": "https://www.arl.org/wp-content/uploads/2025/07/CMU-campus-map-for-Futurescapes-with-building-labels.pdf",
+              "type": "official",
+              "date": "2024-08",
+              "note": "Official CMU campus map (updated 8-12-2024), reposted by ARL"
+            },
+            {
+              "url": "https://www.cmu.edu/stugov/gsa/Resources-for-Graduate-Students/All-Offices.html",
+              "type": "official",
+              "date": "2026",
+              "note": "GSA office list: GSA CUC Rm 304; Student Involvement and Traditions Suite 103; CSDI Lower Level; Parking in East Campus Garage"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "4551 Filmore",
+          "aliases": [
+            "4551 Filmore St",
+            "4551 Filmore Street",
+            "UPD"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "University Police building on the 2024 map; known by address only.",
+          "evidence": [
+            {
+              "url": "https://www.arl.org/wp-content/uploads/2025/07/CMU-campus-map-for-Futurescapes-with-building-labels.pdf",
+              "type": "official",
+              "date": "2024-08",
+              "note": "Official CMU campus map (updated 8-12-2024), reposted by ARL"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "Solar Decathlon House",
+          "reason": "On the 2018 map only; gone from the 2021 and 2024 maps."
+        },
+        {
+          "candidate": "Osher Lifelong Learning Institute, The Frame Gallery, Children's School",
+          "reason": "Programs or spaces listed on the map, not clearly standalone CMU buildings."
+        },
+        {
+          "candidate": "Industries Hall",
+          "reason": "Former name of Porter and Baker together; ambiguous."
+        },
+        {
+          "candidate": "Planetary Robotics Building",
+          "reason": "Razed 2006 for Gates."
+        }
+      ],
+      "aliasSuggestions": [
+        {
+          "answer": "Stever House",
+          "add": [
+            "New House"
+          ],
+          "evidence": "https://www.cmu.edu/cdfd/buildings/stever/index.html"
+        },
+        {
+          "answer": "Hamerschlag Hall",
+          "add": [
+            "Machinery Hall"
+          ],
+          "evidence": "https://the-tartan.org/2025/12/08/the-cmu-buildings-of-yesteryear-part-3/"
+        },
+        {
+          "answer": "Doherty Hall",
+          "add": [
+            "Engineering Hall"
+          ],
+          "evidence": "https://cee.engineering.cmu.edu/news/2021/09/28-70th-anniversary-porter-hall.html"
+        },
+        {
+          "answer": "Wean Hall",
+          "add": [
+            "Science Hall"
+          ],
+          "evidence": "https://www.library.cmu.edu/history"
+        },
+        {
+          "answer": "Baker Hall",
+          "add": [
+            "Administration Hall"
+          ],
+          "evidence": "https://www.library.cmu.edu/history"
+        },
+        {
+          "answer": "Hamburg Hall",
+          "add": [
+            "Bureau of Mines",
+            "Bureau of Mines Building",
+            "US Bureau of Mines Building"
+          ],
+          "evidence": "https://www.cmu.edu/cdfd/buildings/building-list.html"
+        },
+        {
+          "answer": "Hall of the Arts",
+          "add": [
+            "GSIA",
+            "GSIA Building",
+            "Old GSIA Building"
+          ],
+          "evidence": "https://www.ri.cmu.edu/app/uploads/2018/08/campus-map-2018-8.5x11.pdf ; https://www.cmu.edu/cdfd/buildings/building-list.html"
+        },
+        {
+          "answer": "Warner Hall",
+          "add": [
+            "Flashcube"
+          ],
+          "evidence": "http://web.archive.org/web/20250317173430/https://www.cmu.edu/enrollment/admission/map/warner.html"
+        },
+        {
+          "answer": "Scaife Hall",
+          "add": [
+            "Potato Chip"
+          ],
+          "evidence": "https://www.cmu.edu/piper/news/archives/2020/october/scaife-hall.html"
+        },
+        {
+          "answer": "Skibo Gymnasium",
+          "add": [
+            "Old Gym"
+          ],
+          "evidence": "https://www.andrew.cmu.edu/user/nsbe/ImportantDocuments/General/TourCMU.pdf"
+        },
+        {
+          "answer": "Cohon University Center",
+          "add": [
+            "Cohon",
+            "Jared L. Cohon University Center",
+            "Cohon UC"
+          ],
+          "evidence": "https://www.cmu.edu/cohon-university-center/center-facilities/index.html"
+        },
+        {
+          "answer": "Smith Hall",
+          "add": [
+            "Elliott Dunlap Smith Hall",
+            "Elliot Dunlap Smith Hall"
+          ],
+          "evidence": "https://scsdean.cs.cmu.edu/space/index.html"
+        },
+        {
+          "answer": "Morewood Gardens",
+          "add": [
+            "Morewood A Tower",
+            "Morewood B Tower",
+            "Morewood C Tower",
+            "Morewood D Tower"
+          ],
+          "evidence": "https://www.cmu.edu/computing/services/teach-learn/tes/computer-labs/locations/morewood-labs.html ; https://www.cmu.edu/fms/restrooms/index.html"
+        }
+      ]
+    }
+  ]
+}

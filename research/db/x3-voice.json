@@ -1,0 +1,3067 @@
+{
+  "category": "x3-voice",
+  "researchedAt": "2026-12-05",
+  "prompts": [
+    {
+      "id": "x3-voice-slang",
+      "q": "Name a piece of CMU slang or insider vocabulary",
+      "status": "shipped",
+      "existingPrompt": "Name a piece of CMU slang or insider vocabulary",
+      "inclusionRule": "An informal word, nickname or phrase with a CMU-specific meaning (unofficial place name, tradition jargon, campus-life jargon) documented in CMU or student sources; slang needs two independent student sources (distinct Tartan articles by different authors count) or an official glossary; acronyms and course numbers are left to other prompts.",
+      "edgeCases": [
+        "Residence-hall nicknames (Maggie Mo) count as slang; the hall names themselves do not.",
+        "Tradition jargon (Raceday, Prelims, guarding the Fence) counts; whole event names (Greek Sing, Lunar Gala) were left to the traditions prompt.",
+        "'Dear Old Tech' is accepted as a student nickname for CMU (two Tartan writers in 2024); the plain former name 'Carnegie Tech' is not added here.",
+        "The university motto counts as insider vocabulary because students quote and riff on it in The Tartan."
+      ],
+      "gem": null,
+      "answers": [
+        {
+          "canonical": "Donner Ditch",
+          "aliases": [
+            "The Ditch"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 5,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Grassy dip by Donner; used offhand in three Tartan pieces by different writers and in BAA Carnival schedules, but only people who live or party near Donner say it.",
+          "evidence": [
+            {
+              "url": "https://the-tartan.org/2024/03/18/in-defense-of-donner/",
+              "type": "studentPress",
+              "date": "2024-03",
+              "note": "'screams ... came from the Donner Ditch'"
+            },
+            {
+              "url": "https://the-tartan.org/2024/09/23/an-examination-of-the-highmark-center/",
+              "type": "studentPress",
+              "date": "2024-09",
+              "note": "Highmark Center 'located across from Donner Ditch'"
+            },
+            {
+              "url": "https://the-tartan.org/2024/02/25/one-last-lockup-longtime-cmu-security-officer-retires/",
+              "type": "studentPress",
+              "date": "2024-02",
+              "note": "Kiltie Band 'walked from the Donner ditch to Merson Courtyard'"
+            },
+            {
+              "url": "https://cmubuggy.org/news/2017/04/friday-events-schedule/",
+              "type": "studentPress",
+              "date": "2017-04",
+              "note": "'Reserved area in Donner Ditch Tent' (cmubuggy.org)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Maggie Mo",
+          "aliases": [
+            "Maggie Mo Houses",
+            "Maggie Mo dorm"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 3,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Nickname for Margaret Morrison (street, apartments and the hall); Tartan 2007 and 2025, an r/cmu thread title and the orientation site all use it.",
+          "evidence": [
+            {
+              "url": "https://web.archive.org/web/2020/http://thetartan.org/2007/8/27/forum/housing_gripes",
+              "type": "archive",
+              "date": "2007-08",
+              "note": "Housing staff: 'I don't know the layout of Maggie Mo'"
+            },
+            {
+              "url": "https://the-tartan.org/2025/12/08/the-cmu-buildings-of-yesteryear-part-3/",
+              "type": "studentPress",
+              "date": "2025-12",
+              "note": "'between Donner and Maggie Mo'"
+            },
+            {
+              "url": "https://reddit.birdcat.cafe/r/cmu/comments/1l204lf/maggie_mo_dorm",
+              "type": "reddit",
+              "date": "2025",
+              "note": "r/cmu thread 'Maggie Mo dorm' (search snippet, mirror)"
+            },
+            {
+              "url": "https://www.cmu.edu/first-year-orientation/about-us/communities/margaret-morrison.html",
+              "type": "official",
+              "date": "read 2026-12",
+              "note": "'Maggie Mo Houses, Boss, & McGill' orientation community (search snippet)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "The Hill",
+          "aliases": [
+            "Hill dorms",
+            "The Hill dorms"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 2,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Student name for the hillside first-year halls (Boss, McGill, Hamerschlag House, Scobell, Welch...); upgrades the earlier single-source lead.",
+          "evidence": [
+            {
+              "url": "https://the-tartan.org/2024/03/18/in-defense-of-donner/",
+              "type": "studentPress",
+              "date": "2024-03",
+              "note": "'If I lived on The Hill, I would have a massive ego'"
+            },
+            {
+              "url": "https://the-tartan.org/2024/11/11/tartan-exit-poll-finds-88-of-cmu-students-voted-for-harris/",
+              "type": "studentPress",
+              "date": "2024-11",
+              "note": "'all of the residences on The Hill'"
+            },
+            {
+              "url": "https://www.cmu.edu/visit/campus-tours/self-guided-campus-tour",
+              "type": "official",
+              "date": "read 2026-12",
+              "note": "Self-guided tour names 'The Hill' as a first-year neighborhood (search snippet)"
+            },
+            {
+              "url": "https://www.cmu.edu/housing/about-us/news/2018/desk-services.html",
+              "type": "official",
+              "date": "2018",
+              "note": "Housing notice uses The Hill (earlier evidence)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Dear Old Tech",
+          "aliases": [
+            "Old Tech",
+            "Our dear old Tech"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 2,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Affectionate-ironic name for CMU from its Carnegie Tech days; two different Tartan writers used it in 2024.",
+          "evidence": [
+            {
+              "url": "https://the-tartan.org/2024/09/16/why-does-nobody-know-where-i-go-to-school/",
+              "type": "studentPress",
+              "date": "2024-09",
+              "note": "'going on and on about Dear Old Tech'"
+            },
+            {
+              "url": "https://the-tartan.org/2024/04/22/cease-the-cmu-cynicism/",
+              "type": "studentPress",
+              "date": "2024-04",
+              "note": "'At a school as rigorous as our dear old Tech'"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "CFA Lawn",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 3,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "The lawn in front of the College of Fine Arts, between the Cut and the Mall; in the official glossary and used casually in several Tartan pieces.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/pre-college/admitted-students/cmu-glossary.pdf",
+              "type": "official",
+              "date": "read 2026-12",
+              "note": "'Concrete fence between The Cut and the CFA Lawn'"
+            },
+            {
+              "url": "https://the-tartan.org/2026/10/05/i-desire-pathways/",
+              "type": "studentPress",
+              "date": "2026-10",
+              "note": "'cut across the CFA lawn'"
+            },
+            {
+              "url": "https://the-tartan.org/2024/02/19/rating-cmu-academic-buildings-again-because-i-didnt-offend-enough-people-the-first-time-around/",
+              "type": "studentPress",
+              "date": "2024-02",
+              "note": "'footprints of the tent embedded in the CFA lawn'"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Steam tunnels",
+          "aliases": [
+            "The steam tunnels",
+            "Steam tunnel"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 4,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Campus-lore tunnels under CMU; four Tartan writers mention them (jokes about sneaking in, a 2026 class tour).",
+          "evidence": [
+            {
+              "url": "https://the-tartan.org/2025/02/09/how-cmu-should-spend-the-extra-tuition-money/",
+              "type": "studentPress",
+              "date": "2025-02",
+              "note": "'no, I don't mean the steam tunnels'"
+            },
+            {
+              "url": "https://the-tartan.org/2024/10/28/bring-back-sword-n-sorcery-fixing-the-problems-with-fantasy-tv/",
+              "type": "studentPress",
+              "date": "2024-10",
+              "note": "'sneaking into the Carnegie Mellon steam tunnels'"
+            },
+            {
+              "url": "https://the-tartan.org/2026/10/05/inside-private-tour-of-underground-steam-tunnels/",
+              "type": "studentPress",
+              "date": "2026-10",
+              "note": "Photo feature on the tunnels"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Guarding the Fence",
+          "aliases": [
+            "Guard the Fence",
+            "Taking the Fence",
+            "Fence guarding"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 4,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Fence rule that painters must guard it (sit by it overnight); written into the Poster and Graffiti Policy and in Tartan coverage since 2009 ('taking the Fence').",
+          "evidence": [
+            {
+              "url": "https://the-tartan.org/2026/07/29/admin-expands-iex-investigations-to-10-fence-painters-9-restricted-from-campus-including-1-facing-possible-expulsion/",
+              "type": "studentPress",
+              "date": "2026-07",
+              "note": "Policy quote: 'students guarding the Fence'"
+            },
+            {
+              "url": "https://the-tartan.org/2023/10/29/edboard-civility-and-solidarity-on-campus/",
+              "type": "studentPress",
+              "date": "2023-10",
+              "note": "'those guarding the Fence faced confrontation'"
+            },
+            {
+              "url": "https://web.archive.org/web/2020/http://thetartan.org/2009/8/15/pillbox/traditions",
+              "type": "archive",
+              "date": "2009-08",
+              "note": "'taking the Fence is your fail-safe solution'"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "O-Week",
+          "aliases": [
+            "Orientation Week",
+            "O Week"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 4,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "What students call first-year Orientation; every first-year lives it and Tartan writers use it unglossed.",
+          "evidence": [
+            {
+              "url": "https://the-tartan.org/2024/03/25/edboard-a-mid-year-reflection-on-o-week/",
+              "type": "studentPress",
+              "date": "2024-03",
+              "note": "EdBoard on O-week"
+            },
+            {
+              "url": "https://the-tartan.org/2024/09/16/a-realistic-o-week-day-in-the-life/",
+              "type": "studentPress",
+              "date": "2024-09",
+              "note": "O-week humour piece"
+            },
+            {
+              "url": "https://the-tartan.org/2026/04/06/making-friends-is-as-hard-as-you-make-it/",
+              "type": "studentPress",
+              "date": "2026-04",
+              "note": "'people I met during O-week'"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Playfair",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 2,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "The big icebreaker of Orientation; two Tartan pieces by different writers name it, but students forget it after first year.",
+          "evidence": [
+            {
+              "url": "https://the-tartan.org/2024/03/25/edboard-a-mid-year-reflection-on-o-week/",
+              "type": "studentPress",
+              "date": "2024-03",
+              "note": "'disorienting ones like Playfair and Carnegie Cup'"
+            },
+            {
+              "url": "https://the-tartan.org/2026/04/06/making-friends-is-as-hard-as-you-make-it/",
+              "type": "studentPress",
+              "date": "2026-04",
+              "note": "'orientation events like Playfair and Carnegie Cup'"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Raceday",
+          "aliases": [
+            "Race day",
+            "Buggy Raceday"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 6,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Buggy word for Carnival race days; constant on cmubuggy.org and used in Tartan news.",
+          "evidence": [
+            {
+              "url": "https://the-tartan.org/2024/04/15/buggy-sweepstakes-final-race-results/",
+              "type": "studentPress",
+              "date": "2024-04",
+              "note": "'Raceday 2024 started and finished on Saturday'"
+            },
+            {
+              "url": "https://the-tartan.org/2024/11/11/police-car-nearly-collides-with-buggy-during-rolls/",
+              "type": "studentPress",
+              "date": "2024-11",
+              "note": "'the yearly Carnival Raceday'"
+            },
+            {
+              "url": "https://cmubuggy.org/news/history/raceday-previews",
+              "type": "studentPress",
+              "date": "read 2026-12",
+              "note": "cmubuggy.org Raceday previews (400 posts use the word)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Prelims",
+          "aliases": [
+            "Prelim races",
+            "Preliminary races"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 3,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 1,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Friday preliminary Buggy heats before Saturday finals; Buggy-world jargon.",
+          "evidence": [
+            {
+              "url": "https://web.archive.org/web/2020/http://thetartan.org/2009/8/15/pillbox/traditions",
+              "type": "archive",
+              "date": "2009-08",
+              "note": "'two race days in Carnival - the preliminary and the finals races'"
+            },
+            {
+              "url": "https://cmubuggy.org/news/2017/04/friday-events-schedule/",
+              "type": "studentPress",
+              "date": "2017-04",
+              "note": "'8am - 12pm - Prelim Races'"
+            },
+            {
+              "url": "https://cmubuggy.org/news/2017/03/no-rolls-mar5/",
+              "type": "studentPress",
+              "date": "2017-03",
+              "note": "'Friday 8am - Prelim Races @ Tech and Frew Street'"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Stress culture",
+          "aliases": [
+            "CMU stress culture"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 6,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 2,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Students' own name for CMU's overwork norm; Tartan headlines since 2013 and 'not a single issue ... in which the words stress culture were not mentioned'.",
+          "evidence": [
+            {
+              "url": "https://web.archive.org/web/2020/http://thetartan.org/2013/4/8/forum/stress-culture",
+              "type": "archive",
+              "date": "2013-04",
+              "note": "Forum piece slug stress-culture"
+            },
+            {
+              "url": "https://web.archive.org/web/2020/http://thetartan.org/2016/3/28/forum/stress_culture",
+              "type": "archive",
+              "date": "2016-03",
+              "note": "Forum piece on stress culture"
+            },
+            {
+              "url": "https://the-tartan.org/2025/02/23/cmu-and-the-city-4/",
+              "type": "studentPress",
+              "date": "2025-02",
+              "note": "'the words “stress” or “stress culture”'"
+            },
+            {
+              "url": "https://the-tartan.org/2025/11/03/silence-systemic-gaps-and-a-petition-cmu-community-pushes-for-mental-health-reform/",
+              "type": "studentPress",
+              "date": "2025-11",
+              "note": "'conversations about the “stress culture”'"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "My heart is in the work",
+          "aliases": [
+            "Heart is in the work",
+            "My heart is in the work!"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 4,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Andrew Carnegie's line and the university motto; students quote it and riff on it ('when our hearts are too much in the work').",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/125/cmu-history/uniquely-cmu.html",
+              "type": "official",
+              "date": "2025",
+              "note": "Motto on the 125th-anniversary site"
+            },
+            {
+              "url": "https://the-tartan.org/2024/04/22/cease-the-cmu-cynicism/",
+              "type": "studentPress",
+              "date": "2024-04",
+              "note": "'After all, our hearts are in the work'"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "The Center",
+          "aliases": [
+            "Center for Student Diversity and Inclusion"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Insider short name for the CSDI space in the lower level of the UC, defined in the official CMU glossary; few students would offer it.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/pre-college/admitted-students/cmu-glossary.pdf",
+              "type": "official",
+              "date": "read 2026-12",
+              "note": "'The Center: The Center for Student Diversity and Inclusion (Lower Level, CUC)'"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Club Hunt",
+          "aliases": [
+            "Hunt Hotel"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Nicknames for Hunt Library as a social/sleeping spot; each seen once (Tartan 2012 “Club Hunt”, Her Campus “Hunt Hotel”).",
+          "evidence": [
+            {
+              "url": "https://web.archive.org/web/2020/http://thetartan.org/2012/8/19/pillbox/etiquetteguide",
+              "type": "archive",
+              "date": "2012-08",
+              "note": "'Its nickname may be Club Hunt, but it is still first and foremost a library'"
+            },
+            {
+              "url": "https://www.hercampus.com/?p=628212",
+              "type": "social",
+              "date": "c. 2013",
+              "note": "'22 Signs You Go to Carnegie Mellon': Hunt Hotel"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Dog Hill",
+          "aliases": [],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Hill by the tennis courts where people bring dogs; one Tartan EdBoard use, web search found nothing else.",
+          "evidence": [
+            {
+              "url": "https://the-tartan.org/2025/03/16/edboard-missed-connections-and-huzz-hunting-on-campus/",
+              "type": "studentPress",
+              "date": "2025-03",
+              "note": "'performatively reading on Dog Hill'"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Fish Tank",
+          "aliases": [
+            "The Fish Tank"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Glass-walled lounge in Donner's lobby; one Tartan source.",
+          "evidence": [
+            {
+              "url": "https://the-tartan.org/2024/03/18/in-defense-of-donner/",
+              "type": "studentPress",
+              "date": "2024-03",
+              "note": "'playing poker in the Fish Tank'"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "The Dungeon",
+          "aliases": [
+            "Donner Dungeon"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Donner basement game room; one Tartan source ('play pool in the Dungeon').",
+          "evidence": [
+            {
+              "url": "https://the-tartan.org/2024/03/18/in-defense-of-donner/",
+              "type": "studentPress",
+              "date": "2024-03",
+              "note": "'play pool in the Dungeon'"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Mini-Raceday",
+          "aliases": [
+            "Mini Raceday"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Fall practice race day; many cmubuggy.org posts but no independent second site.",
+          "evidence": [
+            {
+              "url": "https://cmubuggy.org/news/2026/11/rolls-report-november-21-and-22-mini-raceday-mega-report",
+              "type": "studentPress",
+              "date": "2026-11",
+              "note": "Rolls report: Mini Raceday"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "H&Less Stress",
+          "aliases": [
+            "H and Less Stress"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 1,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Old jab at the humanities college ('H & Less Stress'), alongside “CFA = Can't F*** Add”; one 2005 Tartan column.",
+          "evidence": [
+            {
+              "url": "https://web.archive.org/web/2020/http://thetartan.org/2005/11/14/forum/complaining",
+              "type": "archive",
+              "date": "2005-11",
+              "note": "'the cheap rhyme “H & Less Stress”'"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "aliasSuggestions": [
+        {
+          "answer": "Buggy",
+          "add": [
+            "Sweeps"
+          ],
+          "evidence": "https://cmubuggy.org/news/2026/11/rolls-report-october-31-and-november-1-happy-halloweekend"
+        },
+        {
+          "answer": "The Fence",
+          "add": [
+            "Painting the Fence",
+            "Fence painting"
+          ],
+          "evidence": "https://web.archive.org/web/2020/http://thetartan.org/2012/8/19/pillbox/etiquetteguide"
+        }
+      ],
+      "retierSuggestions": [],
+      "rejected": [
+        {
+          "candidate": "Where fun goes to die",
+          "reason": "Still no CMU source in web search or the 1,975-post Tartan corpus."
+        },
+        {
+          "candidate": "Dramats",
+          "reason": "Zero hits in Tartan 2021-26; already live, no change."
+        },
+        {
+          "candidate": "Greek Sing, Lunar Gala, Polar Plunge, Mini Carnival",
+          "reason": "Event names, not slang; belong to the traditions prompt."
+        },
+        {
+          "candidate": "Farnam (the president by first name)",
+          "reason": "A person, not vocabulary."
+        },
+        {
+          "candidate": "Sidechat, CMU Confessions",
+          "reason": "Websites; put on the website prompt instead."
+        },
+        {
+          "candidate": "13th grade, Wean bottle-cap mecha lore, Tartan turbulence",
+          "reason": "One source each; too thin to list."
+        }
+      ]
+    },
+    {
+      "id": "x3-voice-complaints",
+      "q": "Name something CMU students complain about",
+      "status": "shipped",
+      "existingPrompt": "Name something CMU students complain about",
+      "inclusionRule": "A specific, recurring CMU complaint confirmed by at least two independent student sources (or one Tartan article whose subject is the complaint).",
+      "edgeCases": [
+        "Historic complaints about systems that are gone (Blackboard outages) count, like the live Blackboard entry on the website prompt.",
+        "Political Fence-policy disputes of 2026 were left out as time-bound and contentious."
+      ],
+      "gem": null,
+      "answers": [
+        {
+          "canonical": "Gen eds",
+          "aliases": [
+            "Gen ed",
+            "General education",
+            "Gen ed requirements",
+            "GenEd",
+            "Required courses"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 3,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Two Tartan writers grumble about gen-ed essays; a student course-review blog says the same.",
+          "evidence": [
+            {
+              "url": "https://the-tartan.org/2025/02/03/cfa-senior-sophie-chao-tackles-american-media-in-solo-exhibition/",
+              "type": "studentPress",
+              "date": "2025-02",
+              "note": "'three essays for gen eds they complained about'"
+            },
+            {
+              "url": "https://the-tartan.org/2025/02/09/on-using-ai-detectors/",
+              "type": "studentPress",
+              "date": "2025-02",
+              "note": "'unless everyone in my gen eds...'"
+            },
+            {
+              "url": "https://yswcyswc.github.io/posts/2023/12/CMU course review",
+              "type": "studentPress",
+              "date": "2023-12",
+              "note": "Student review: gen-ed essays 'a cardinal sin in my book' (search snippet)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Nothing open late",
+          "aliases": [
+            "Late-night food",
+            "Late night food",
+            "Nothing is open late",
+            "Dining hours",
+            "Nothing open at night",
+            "Meal block times"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 1,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "A whole 2024 Tartan column (\"Nothing is open late on campus\") and a 2014 column on block times say the same.",
+          "evidence": [
+            {
+              "url": "https://the-tartan.org/2024/10/28/nothing-is-open-late-on-campus/",
+              "type": "studentPress",
+              "date": "2024-10",
+              "note": "'12:02 a.m. Nothing is open.'"
+            },
+            {
+              "url": "https://web.archive.org/web/2020/http://thetartan.org/2014/4/14/forum/meal",
+              "type": "archive",
+              "date": "2014-04",
+              "note": "'Meal block times not suited to students'"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "School spirit",
+          "aliases": [
+            "No school spirit",
+            "Lack of school spirit",
+            "CMU cynicism",
+            "No sports culture"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 2,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Two 2024 Tartan pieces lament the lack of school spirit and constant CMU cynicism.",
+          "evidence": [
+            {
+              "url": "https://the-tartan.org/2024/04/22/cease-the-cmu-cynicism/",
+              "type": "studentPress",
+              "date": "2024-04",
+              "note": "'it often seems like a lot of people don't [care]'"
+            },
+            {
+              "url": "https://the-tartan.org/2024/03/31/whether-the-weather-is-good/",
+              "type": "studentPress",
+              "date": "2024-03",
+              "note": "'feel like we are at a college with some semblance of school spirit'"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Gender ratio",
+          "aliases": [
+            "Guy-to-girl ratio",
+            "Male-female ratio",
+            "Ratio"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 3,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "SCS gender ratio recurs in Tartan opinion and Senate coverage; Unigo and Her Campus mention the ratio too.",
+          "evidence": [
+            {
+              "url": "https://the-tartan.org/2026/11/02/reflections-on-the-3-billion-dollar-donation/",
+              "type": "studentPress",
+              "date": "2026-11",
+              "note": "'infamously undiverse SCS ... roughly 80:20 gender ratio'"
+            },
+            {
+              "url": "https://the-tartan.org/2025/11/03/41175/",
+              "type": "studentPress",
+              "date": "2025-11",
+              "note": "'President Jahanian explains gender ratio'"
+            },
+            {
+              "url": "https://www.unigo.com/colleges/carnegie-mellon-university/what-do-you-consider-the-worst-thing-about-your-school-why",
+              "type": "social",
+              "date": "read 2026-12",
+              "note": "Unigo worst-thing answer on the ratio"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Administration",
+          "aliases": [
+            "Admin",
+            "The administration",
+            "Admins",
+            "Not listening to students"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 2,
+            "reddit": 0,
+            "social": 2,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Two Unigo answers (\"faculty’s reluctance to accept student opinions\") and frequent Tartan forum pieces.",
+          "evidence": [
+            {
+              "url": "https://www.unigo.com/colleges/carnegie-mellon-university/what-do-you-consider-the-worst-thing-about-your-school-why",
+              "type": "social",
+              "date": "read 2026-12",
+              "note": "Two answers about administration ignoring students"
+            },
+            {
+              "url": "https://the-tartan.org/2025/02/09/how-cmu-should-spend-the-extra-tuition-money/",
+              "type": "studentPress",
+              "date": "2025-02",
+              "note": "Satire aimed at 'a Carnegie Mellon administrator'"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Internships",
+          "aliases": [
+            "Internship search",
+            "Recruiting",
+            "Career fair",
+            "Job search",
+            "Getting a job",
+            "Career pressure",
+            "Pre-professional culture"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 2,
+            "reddit": 0,
+            "social": 2,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Tartan columns (\"Why is it so hard to get an internship?\", \"CMU wants you to be employed at the cost of our lives\") and Unigo answers about career obsession.",
+          "evidence": [
+            {
+              "url": "https://the-tartan.org/2024/03/31/why-is-it-so-hard-to-get-an-internship/",
+              "type": "studentPress",
+              "date": "2024-03",
+              "note": "Column on the internship hunt"
+            },
+            {
+              "url": "https://the-tartan.org/2026/02/23/edboard-carnegie-mellon-university-wants-you-to-be-employed-at-the-cost-of-our-lives/",
+              "type": "studentPress",
+              "date": "2026-02",
+              "note": "EdBoard on career pressure"
+            },
+            {
+              "url": "https://www.unigo.com/colleges/carnegie-mellon-university/what-do-you-consider-the-worst-thing-about-your-school-why",
+              "type": "social",
+              "date": "read 2026-12",
+              "note": "'Students are too focused ... academics/careers'"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Donner",
+          "aliases": [
+            "Donner House",
+            "Donner Hall"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 2,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "The notorious first-year dorm; \"In defense of Donner\" and a 2025 satire both start from everyone hating it.",
+          "evidence": [
+            {
+              "url": "https://the-tartan.org/2024/03/18/in-defense-of-donner/",
+              "type": "studentPress",
+              "date": "2024-03",
+              "note": "'the most notorious first-year building on campus'"
+            },
+            {
+              "url": "https://the-tartan.org/2025/02/09/how-cmu-should-spend-the-extra-tuition-money/",
+              "type": "studentPress",
+              "date": "2025-02",
+              "note": "'despite all the haters ... all the vitriol'"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Blackboard outages",
+          "aliases": [
+            "Blackboard",
+            "Blackboard down"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 2,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Pre-Canvas complaint: 2012-13 Tartan forum pieces on outages (\"a pain in the butt\").",
+          "evidence": [
+            {
+              "url": "https://web.archive.org/web/2020/http://thetartan.org/2013/3/4/forum/blackboard-out",
+              "type": "archive",
+              "date": "2013-03",
+              "note": "'approximately eight downtimes' this semester"
+            },
+            {
+              "url": "https://web.archive.org/web/2020/http://thetartan.org/2012/4/30/forum/sio",
+              "type": "archive",
+              "date": "2012-04",
+              "note": "'Blackboard? It's a pain in the butt'"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Nobody knows CMU",
+          "aliases": [
+            "Central Michigan",
+            "Name recognition",
+            "Nobody knows where I go to school"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "One Tartan column; Reddit/College Confidential show the Central Michigan mix-up but not as a complaint.",
+          "evidence": [
+            {
+              "url": "https://the-tartan.org/2024/09/16/why-does-nobody-know-where-i-go-to-school/",
+              "type": "studentPress",
+              "date": "2024-09",
+              "note": "'someone asked me how my second year at Central Michigan was going and I snapped'"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Campus tours",
+          "aliases": [
+            "Tour groups",
+            "Tours"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "One EdBoard piece on the urge to warn tour groups.",
+          "evidence": [
+            {
+              "url": "https://the-tartan.org/2024/02/25/edboard-why-do-we-get-upset-by-tours/",
+              "type": "studentPress",
+              "date": "2024-02",
+              "note": "'Don't come here! Turn back while you can!'"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Broken water fountains",
+          "aliases": [
+            "Water fountains"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Named in one Tartan column as a typical gripe.",
+          "evidence": [
+            {
+              "url": "https://the-tartan.org/2024/04/22/cease-the-cmu-cynicism/",
+              "type": "studentPress",
+              "date": "2024-04",
+              "note": "'typically in the department of broken water fountains or bad weather'"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "aliasSuggestions": [
+        {
+          "answer": "Mental health",
+          "add": [
+            "Imposter syndrome"
+          ],
+          "evidence": "https://the-tartan.org/2024/11/19/talk-about-the-good-and-the-bad-at-cmu/"
+        },
+        {
+          "answer": "Competition",
+          "add": [
+            "Competitive complaining",
+            "Suffering Olympics"
+          ],
+          "evidence": "https://web.archive.org/web/2020/http://thetartan.org/2005/11/14/forum/complaining"
+        },
+        {
+          "answer": "Dining",
+          "add": [
+            "Chartwells",
+            "Food poisoning"
+          ],
+          "evidence": "https://the-tartan.org/2024/02/25/edboard-why-do-we-get-upset-by-tours/"
+        }
+      ],
+      "retierSuggestions": [],
+      "rejected": [
+        {
+          "candidate": "Duo two-factor",
+          "reason": "No student source found (Tartan hits were the word duo)."
+        },
+        {
+          "candidate": "Squirrels, geese",
+          "reason": "Mentions are jokes, not complaints."
+        },
+        {
+          "candidate": "Fence policy (2026)",
+          "reason": "Time-bound political dispute."
+        }
+      ]
+    },
+    {
+      "id": "x3-voice-housing",
+      "q": "Name a CMU housing or res-life term",
+      "status": "shipped",
+      "existingPrompt": "Name a CMU housing or res-life term",
+      "inclusionRule": "A term from CMU Housing Services or Residential Education, current or used within living memory (official pages or Tartan Room Selection explainers), or a widely used student name for a housing area; hall names themselves are excluded.",
+      "edgeCases": [
+        "Room Selection phases from the 2010s (retention, pull-ins, block housing) are accepted as historical terms; the Tartan printed official explainers three years running.",
+        "Room-in-a-dorm nicknames (Fish Tank) went to the slang prompt."
+      ],
+      "gem": null,
+      "answers": [
+        {
+          "canonical": "Room retention",
+          "aliases": [
+            "Retention",
+            "Retaining your room",
+            "Retain",
+            "Room retainer"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 3,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "First phase of 2010s Room Selection: keep your current room. Upperclass students of that era all knew it.",
+          "evidence": [
+            {
+              "url": "https://web.archive.org/web/2020/http://thetartan.org/2012/2/13/special/room_selection",
+              "type": "archive",
+              "date": "2012-02",
+              "note": "'Room retention, the first phase'"
+            },
+            {
+              "url": "https://web.archive.org/web/2020/http://thetartan.org/2013/3/4/special/room-selection",
+              "type": "archive",
+              "date": "2013-03",
+              "note": "Same explainer, 2013"
+            },
+            {
+              "url": "https://web.archive.org/web/2020/http://thetartan.org/2014/3/3/special/housing_special",
+              "type": "archive",
+              "date": "2014-03",
+              "note": "'The first phase is retention'"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Pull-in",
+          "aliases": [
+            "Pull-ins",
+            "Pulled in",
+            "Room with a retainer"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 3,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Being \"pulled in\" to a retained room by a friend; the Tartan explainers quote it as the students’ term.",
+          "evidence": [
+            {
+              "url": "https://web.archive.org/web/2020/http://thetartan.org/2012/2/13/special/room_selection",
+              "type": "archive",
+              "date": "2012-02",
+              "note": "'room with a retainer (also known as “pull-in”)'"
+            },
+            {
+              "url": "https://web.archive.org/web/2020/http://thetartan.org/2013/3/4/special/room-selection",
+              "type": "archive",
+              "date": "2013-03",
+              "note": "'fill any vacancies ... with “pull-ins”'"
+            },
+            {
+              "url": "https://web.archive.org/web/2020/http://thetartan.org/2014/3/3/special/housing_special",
+              "type": "archive",
+              "date": "2014-03",
+              "note": "'The second phase is pull-ins'"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Block housing",
+          "aliases": [
+            "Housing block",
+            "Block selection"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 3,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Groups of 6-12 choosing a block of nearby rooms; a 2010s Room Selection phase.",
+          "evidence": [
+            {
+              "url": "https://web.archive.org/web/2020/http://thetartan.org/2014/3/3/special/housing_special",
+              "type": "archive",
+              "date": "2014-03",
+              "note": "'Block housing is a process that allows groups ... 6 to 12 students'"
+            },
+            {
+              "url": "https://web.archive.org/web/2020/http://thetartan.org/2012/2/13/special/room_selection",
+              "type": "archive",
+              "date": "2012-02",
+              "note": "Lists block housing as an option"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Special-interest housing",
+          "aliases": [
+            "Special interest housing",
+            "Special-interest house"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 3,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Old name for themed group housing; settles the audit, which dropped it as unconfirmed.",
+          "evidence": [
+            {
+              "url": "https://web.archive.org/web/2020/http://thetartan.org/2012/2/13/special/room_selection",
+              "type": "archive",
+              "date": "2012-02",
+              "note": "'Special-interest housing allows groups of students to apply for group housing centered around a certain interest'"
+            },
+            {
+              "url": "https://web.archive.org/web/2020/http://thetartan.org/2013/3/4/special/room-selection",
+              "type": "archive",
+              "date": "2013-03",
+              "note": "Same, 2013"
+            },
+            {
+              "url": "https://web.archive.org/web/2020/http://thetartan.org/2014/3/3/special/housing_special",
+              "type": "archive",
+              "date": "2014-03",
+              "note": "'not in special interest housing'"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "The Hill",
+          "aliases": [
+            "Hill dorms",
+            "Hill neighborhood"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 2,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Everyday name for the hillside first-year neighborhood; distinct from the official neighborhood names already listed.",
+          "evidence": [
+            {
+              "url": "https://the-tartan.org/2024/11/11/tartan-exit-poll-finds-88-of-cmu-students-voted-for-harris/",
+              "type": "studentPress",
+              "date": "2024-11",
+              "note": "'all of the residences on The Hill'"
+            },
+            {
+              "url": "https://the-tartan.org/2024/03/18/in-defense-of-donner/",
+              "type": "studentPress",
+              "date": "2024-03",
+              "note": "'If I lived on The Hill'"
+            },
+            {
+              "url": "https://www.cmu.edu/visit/campus-tours/self-guided-campus-tour",
+              "type": "official",
+              "date": "read 2026-12",
+              "note": "'The Hill' first-year neighborhood (search snippet)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Housing fair",
+          "aliases": [
+            "Housing fairs"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 1,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Room Selection info fairs; one 2013 Tartan mention.",
+          "evidence": [
+            {
+              "url": "https://web.archive.org/web/2020/http://thetartan.org/2013/2/11/forum/campus-housing",
+              "type": "archive",
+              "date": "2013-02",
+              "note": "'Housing and Dining Services begins its housing fairs'"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "aliasSuggestions": [
+        {
+          "answer": "All-Gender Housing",
+          "add": [
+            "Gender-neutral housing",
+            "Gender neutral housing"
+          ],
+          "evidence": "https://web.archive.org/web/2020/http://thetartan.org/2012/2/13/special/room_selection"
+        },
+        {
+          "answer": "Housing Contract",
+          "add": [
+            "Housing license agreement",
+            "License agreement"
+          ],
+          "evidence": "https://web.archive.org/web/2020/http://thetartan.org/2012/2/13/special/room_selection"
+        },
+        {
+          "answer": "Cancellation fee",
+          "add": [
+            "Open cancellation period"
+          ],
+          "evidence": "https://web.archive.org/web/2020/http://thetartan.org/2012/2/13/special/room_selection"
+        },
+        {
+          "answer": "Timeslot",
+          "add": [
+            "Room selection number",
+            "Selection number"
+          ],
+          "evidence": "https://web.archive.org/web/2020/http://thetartan.org/2013/3/4/special/room-selection"
+        }
+      ],
+      "retierSuggestions": [],
+      "rejected": [
+        {
+          "candidate": "Room draw",
+          "reason": "Only a 2008 Tartan URL slug; page unreadable in the Wayback Machine."
+        },
+        {
+          "candidate": "Squatting",
+          "reason": "No CMU use found."
+        },
+        {
+          "candidate": "Fish Tank, the Dungeon, Donner Ditch",
+          "reason": "Places, not res-life terms; listed under slang."
+        }
+      ]
+    },
+    {
+      "id": "x3-voice-dining",
+      "q": "Name a CMU dining plan or a term from one",
+      "status": "shipped",
+      "existingPrompt": "Name a CMU dining plan or a term from one",
+      "inclusionRule": "A CMU dining plan or a term in its rules (official Dining pages, current or archived), or the student shorthand for one.",
+      "edgeCases": [
+        "Dining contractors (CulinArt, Chartwells) are vendors, not plan terms: rejected."
+      ],
+      "gem": null,
+      "answers": [
+        {
+          "canonical": "Biweekly meals",
+          "aliases": [
+            "Biweekly meal plan",
+            "Meal plan period",
+            "Two-week block period",
+            "Meal plan cycle",
+            "Biweekly blocks"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 4,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Until the 2010s blocks reset every 14 days (\"meal plan period\"); the official 2000-01 plan page and Tartan 2010-14 columns describe it.",
+          "evidence": [
+            {
+              "url": "https://web.archive.org/web/2015/http://www.cmu.edu/dining/meal_plan/1999-2000.html",
+              "type": "archive",
+              "date": "2000",
+              "note": "'your choice of biweekly meals and DineXtra'"
+            },
+            {
+              "url": "https://web.archive.org/web/2015/http://www.cmu.edu/dining/meal_plan/FAQ.html",
+              "type": "archive",
+              "date": "2001",
+              "note": "'at the end of any fourteen (14) day meal plan period'"
+            },
+            {
+              "url": "https://web.archive.org/web/2020/http://thetartan.org/2010/10/4/news/mealplan",
+              "type": "archive",
+              "date": "2010-10",
+              "note": "'the two-week period of the meal block system'"
+            },
+            {
+              "url": "https://web.archive.org/web/2020/http://thetartan.org/2010/11/15/forum/meal_plans",
+              "type": "archive",
+              "date": "2010-11",
+              "note": "'do not roll over after each two-week period'"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "aliasSuggestions": [
+        {
+          "answer": "Meal blocks",
+          "add": [
+            "Meal passes",
+            "Breakfast block",
+            "Lunch block",
+            "Dinner block"
+          ],
+          "evidence": "https://web.archive.org/web/2015/http://www.cmu.edu/dining/incoming/diningplaninfo_i/your-options.html"
+        },
+        {
+          "answer": "Dining Plan Agreement",
+          "add": [
+            "Dining contract",
+            "Meal plan contract"
+          ],
+          "evidence": "https://web.archive.org/web/2015/http://www.cmu.edu/dining/meal_plan/FAQ.html"
+        },
+        {
+          "answer": "Green Plan",
+          "add": [
+            "Green 3",
+            "Green 1"
+          ],
+          "evidence": "https://web.archive.org/web/2020/http://thetartan.org/2010/10/4/news/mealplan"
+        },
+        {
+          "answer": "Red Plan",
+          "add": [
+            "Red 9"
+          ],
+          "evidence": "https://web.archive.org/web/2020/http://thetartan.org/2010/10/4/news/mealplan"
+        },
+        {
+          "answer": "House meal plan",
+          "add": [
+            "Fraternity house meal plan"
+          ],
+          "evidence": "https://web.archive.org/web/2015/http://www.cmu.edu/dining/meal_plan/FAQ.html"
+        }
+      ],
+      "retierSuggestions": [],
+      "rejected": [
+        {
+          "candidate": "CulinArt, Chartwells",
+          "reason": "Contractors, not plan terms."
+        },
+        {
+          "candidate": "Meatless Mondays",
+          "reason": "2010 initiative, not part of a plan."
+        },
+        {
+          "candidate": "Rollover / carryover / exemption",
+          "reason": "Not on any current or archived plan page."
+        }
+      ]
+    },
+    {
+      "id": "x3-voice-websites",
+      "q": "Name a website or system CMU students use",
+      "status": "shipped",
+      "existingPrompt": "Name a website or system CMU students use",
+      "inclusionRule": "A website, app or computing system that CMU students use for CMU life, current or former, confirmed by an official page or student press; generic consumer apps need CMU-specific use (a CMU instance or a CMU-only community).",
+      "edgeCases": [
+        "Student-built CMU tools (CMU Maps) and CMU-only communities (Sidechat CMU, r/cmu, CMU Confessions) count.",
+        "Former systems (OLR, TartanTRAK) count, like the live Blackboard entry."
+      ],
+      "gem": null,
+      "answers": [
+        {
+          "canonical": "Sidechat",
+          "aliases": [
+            "Side chat",
+            "CMU Sidechat"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 6,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Anonymous campus app; six Tartan pieces 2024-26 call it 'Carnegie Mellon's well-loved, anonymous Sidechat'.",
+          "evidence": [
+            {
+              "url": "https://the-tartan.org/2026/11/16/if-youre-gonna-say-something-say-it-with-your-chest/",
+              "type": "studentPress",
+              "date": "2026-11",
+              "note": "'Carnegie Mellon's well-loved, anonymous Sidechat'"
+            },
+            {
+              "url": "https://the-tartan.org/2026/10/26/review-greek-sing-stuns-audiences-despite-shortened-timeline/",
+              "type": "studentPress",
+              "date": "2026-10",
+              "note": "'don't dox us on Sidechat'"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "r/cmu",
+          "aliases": [
+            "CMU subreddit",
+            "Reddit",
+            "r/CMU subreddit"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 3,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "The CMU subreddit; active threads turn up in every search, and the Tartan lists Reddit beside Sidechat.",
+          "evidence": [
+            {
+              "url": "https://lr.eu.psf.lt/r/cmu/comments/1f9uirt/megathread_10_ask_generic_questions_about_cmu_here",
+              "type": "reddit",
+              "date": "2024-09",
+              "note": "r/cmu megathread (mirror, search snippet)"
+            },
+            {
+              "url": "https://the-tartan.org/2026/11/16/if-youre-gonna-say-something-say-it-with-your-chest/",
+              "type": "studentPress",
+              "date": "2026-11",
+              "note": "'Uncensored Reddit pages ... Sidechat'"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "CMU Confessions",
+          "aliases": [
+            "CMU Confessions page"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 2,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Anonymous Facebook confessions page from 2013 that the Tartan wrote about in 2013 and again in 2020.",
+          "evidence": [
+            {
+              "url": "https://web.archive.org/web/2020/http://thetartan.org/2013/2/4/forum/cmu-confessions",
+              "type": "archive",
+              "date": "2013-02",
+              "note": "'the Facebook page “CMU Confessions” ... over 900 likes'"
+            },
+            {
+              "url": "https://web.archive.org/web/2020/http://thetartan.org/2020/1/27/forum/confessions",
+              "type": "archive",
+              "date": "2020-01",
+              "note": "Forum piece slug confessions (unread)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "CMU Maps",
+          "aliases": [
+            "cmumaps",
+            "CMUMaps"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 2,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "ScottyLabs campus map app; Tartan story plus the live site.",
+          "evidence": [
+            {
+              "url": "https://the-tartan.org/2024/11/25/never-get-lost-again-with-cmumaps/",
+              "type": "studentPress",
+              "date": "2024-11",
+              "note": "Tartan story on CMUMaps by ScottyLabs"
+            },
+            {
+              "url": "https://cmumaps.com",
+              "type": "official",
+              "date": "read 2026-12",
+              "note": "Live site titled CMU Maps"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "CS Academy",
+          "aliases": [
+            "CMU CS Academy",
+            "academy.cs.cmu.edu"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 2,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "15-112's notes and exercises live on CMU CS Academy; every 112 student uses it.",
+          "evidence": [
+            {
+              "url": "https://www.cs.cmu.edu/~112/",
+              "type": "official",
+              "date": "read 2026-12",
+              "note": "'Course notes on CMU CS Academy'"
+            },
+            {
+              "url": "https://the-tartan.org/2021/01/12/amazon-donation-to-cmu-cs-academy/",
+              "type": "studentPress",
+              "date": "2021-01",
+              "note": "Tartan on CMU CS Academy"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Computer clusters",
+          "aliases": [
+            "Clusters",
+            "Cluster",
+            "Andrew clusters",
+            "Computer labs",
+            "Public computing clusters"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 2,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Public computer labs; 'pulling an all-nighter in the cluster' was a CMU staple.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/computing/",
+              "type": "official",
+              "date": "read 2026-12",
+              "note": "Nav: 'Computer Labs'"
+            },
+            {
+              "url": "https://web.archive.org/web/2009/http://www.cmu.edu/computing/",
+              "type": "archive",
+              "date": "2009",
+              "note": "'public computing clusters'"
+            },
+            {
+              "url": "https://web.archive.org/web/2020/http://thetartan.org/2010/10/4/news/virtualandrew",
+              "type": "archive",
+              "date": "2010-10",
+              "note": "'Pulling an all-nighter in the cluster'"
+            },
+            {
+              "url": "https://web.archive.org/web/2020/http://thetartan.org/2012/8/19/pillbox/etiquetteguide",
+              "type": "archive",
+              "date": "2012-08",
+              "note": "'Do leave the computer clusters'"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "The HUB website",
+          "aliases": [
+            "The HUB",
+            "HUB",
+            "hub.cmu.edu"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Enrollment services portal with the academic calendar and registration info; brand page lists it as a top tool.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/",
+              "type": "official",
+              "date": "read 2026-12",
+              "note": "'The HUB is your one-stop-shop for enrollment services'"
+            },
+            {
+              "url": "https://brand.cmu.edu/resources/faqs",
+              "type": "official",
+              "date": "read 2026-12",
+              "note": "Top tools: 'The HUB: The university portal, which also hosts the academic calendar'"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Online Registration",
+          "aliases": [
+            "OLR",
+            "On-Line Registration"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 2,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Course registration system before SIO (to 2010); deep cut for alumni.",
+          "evidence": [
+            {
+              "url": "https://web.archive.org/web/2008/http://www.cmu.edu/hub/registration/",
+              "type": "archive",
+              "date": "2008",
+              "note": "'Online Registration (OLR)'"
+            },
+            {
+              "url": "https://web.archive.org/web/2020/http://thetartan.org/2012/4/30/forum/sio",
+              "type": "archive",
+              "date": "2012-04",
+              "note": "'the usual Online Registration (OLR)'"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "TartanTRAK",
+          "aliases": [
+            "Tartan TRAK",
+            "Tartan Trak"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Career Center job board before Handshake.",
+          "evidence": [
+            {
+              "url": "https://web.archive.org/web/2015/http://www.cmu.edu/career/",
+              "type": "archive",
+              "date": "2015",
+              "note": "'Login to TartanTRAK'"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Shark machines",
+          "aliases": [
+            "Sharks",
+            "Shark machine",
+            "shark.ics.cs.cmu.edu"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "15-213 lab servers; 213 students live on them, others never hear of them.",
+          "evidence": [
+            {
+              "url": "https://www.cs.cmu.edu/~213/faq.html",
+              "type": "official",
+              "date": "read 2026-12",
+              "note": "'Your work will be graded on the shark machines'"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "ScheduleMan",
+          "aliases": [
+            "Schedule Man"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 1,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Old student-built schedule planner; one 2012 Tartan mention.",
+          "evidence": [
+            {
+              "url": "https://web.archive.org/web/2020/http://thetartan.org/2012/4/30/news/sioproblems",
+              "type": "archive",
+              "date": "2012-04",
+              "note": "'unites OLR with the schedule-planning utility of ScheduleMan'"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Yik Yak",
+          "aliases": [
+            "YikYak"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "One Tartan mention.",
+          "evidence": [
+            {
+              "url": "https://the-tartan.org/2026/03/16/instagram-activism-is-destroying-our-idea-of-what-journalistic-integrity-is/",
+              "type": "studentPress",
+              "date": "2026-03",
+              "note": "'I see the posts on YikYak'"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "OMG CMU",
+          "aliases": [],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "2011 Facebook page about CMU quirks; one Her Campus article.",
+          "evidence": [
+            {
+              "url": "https://www.hercampus.com/?p=671336",
+              "type": "social",
+              "date": "2011-11",
+              "note": "'The Hilarity of “OMG CMU”'"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "aliasSuggestions": [
+        {
+          "answer": "Library Search",
+          "add": [
+            "Cameo",
+            "CAMEO catalog"
+          ],
+          "evidence": "https://web.archive.org/web/2006/http://www.library.cmu.edu/"
+        },
+        {
+          "answer": "Stellic",
+          "add": [
+            "Academic Audit Report"
+          ],
+          "evidence": "https://web.archive.org/web/2008/http://www.cmu.edu/hub/registration/"
+        }
+      ],
+      "retierSuggestions": [],
+      "rejected": [
+        {
+          "candidate": "Fizz",
+          "reason": "No Tartan or other CMU source."
+        },
+        {
+          "candidate": "OLI",
+          "reason": "Exists, but no source shows CMU students using it for courses."
+        },
+        {
+          "candidate": "Slack, Discord, GroupMe",
+          "reason": "Generic apps with no CMU-specific instance found."
+        },
+        {
+          "candidate": "MyFiles",
+          "reason": "One 2010 mention; too thin."
+        }
+      ]
+    },
+    {
+      "id": "x3-voice-acronyms",
+      "q": "Name a CMU acronym or abbreviation",
+      "status": "shipped",
+      "existingPrompt": "Name a CMU acronym or abbreviation",
+      "inclusionRule": "An acronym or abbreviation for a CMU unit, office, program, role, event, system or student body that is written as such in an official page or student press.",
+      "edgeCases": [
+        "Conference and league acronyms (UAA, PAC) count because they appear constantly in CMU athletics coverage.",
+        "Generic acronyms (DEI, ROTC, PRT) are rejected as not CMU's."
+      ],
+      "gem": null,
+      "answers": [
+        {
+          "canonical": "CMUPD",
+          "aliases": [
+            "UPD",
+            "University Police",
+            "University Police Department",
+            "CMU Police"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 30,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Campus police; in every Tartan crime report and the official glossary (UPD).",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/pre-college/admitted-students/cmu-glossary.pdf",
+              "type": "official",
+              "date": "read 2026-12",
+              "note": "'UPD: University Police Department'"
+            },
+            {
+              "url": "https://the-tartan.org/2026/11/26/armed-individual-reported-in-cohon-university-center/",
+              "type": "studentPress",
+              "date": "2026-11",
+              "note": "'CMUPD Chief Aaron Lauth'"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "RA",
+          "aliases": [
+            "Resident Assistant",
+            "Resident Advisor"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 10,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Housing role every first-year meets; the list already has CA but not RA.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/pre-college/admitted-students/cmu-glossary.pdf",
+              "type": "official",
+              "date": "read 2026-12",
+              "note": "'RA: Resident Advisor (Floor)'"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "OC",
+          "aliases": [
+            "Orientation Counselor",
+            "Orientation Leader"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 2,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Orientation Counselors run O-Week; already on the slang list, missing here.",
+          "evidence": [
+            {
+              "url": "https://the-tartan.org/2024/09/16/a-realistic-o-week-day-in-the-life/",
+              "type": "studentPress",
+              "date": "2024-09",
+              "note": "Orientation counselors"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "HOC",
+          "aliases": [
+            "Head Orientation Counselor",
+            "HOCs"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 2,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Student leads of Orientation.",
+          "evidence": [
+            {
+              "url": "https://the-tartan.org/2024/09/16/a-realistic-o-week-day-in-the-life/",
+              "type": "studentPress",
+              "date": "2024-09",
+              "note": "'The Head Orientation Counselors (HOCs)'"
+            },
+            {
+              "url": "https://web.archive.org/web/2020/http://thetartan.org/2013/8/19/forum/firstyear",
+              "type": "archive",
+              "date": "2013-08",
+              "note": "'A Letter from Your Head Orientation Counselors'"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "FSL",
+          "aliases": [
+            "Fraternity and Sorority Life"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 2,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Greek-life office and community; Tartan glosses it as 'colloquially referred to as Greek Life'.",
+          "evidence": [
+            {
+              "url": "https://the-tartan.org/2026/10/27/theater-meets-philanthropy-greek-sing-raises-over-20k-for-cancer-bridges/",
+              "type": "studentPress",
+              "date": "2026-10",
+              "note": "'Fraternity and Sorority Life (FSL)'"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "JFC",
+          "aliases": [
+            "Joint Funding Committee"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 23,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Student-government committee that funds orgs; 23 Tartan articles, but only org treasurers think of it.",
+          "evidence": [
+            {
+              "url": "https://the-tartan.org/2026/11/02/proposal-would-lower-student-senates-yearly-share-of-activities-fee-funding/",
+              "type": "studentPress",
+              "date": "2026-11",
+              "note": "'Joint Funding Committee (JFC)'"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "UAA",
+          "aliases": [
+            "University Athletic Association"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 34,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "CMU's athletic conference; in nearly every Tartan sports story.",
+          "evidence": [
+            {
+              "url": "https://the-tartan.org/2026/11/23/mens-soccer-team-forward-james-ashbycarnegie-mellon-athlete-of-the-week-for-nov-16/",
+              "type": "studentPress",
+              "date": "2026-11",
+              "note": "'the last UAA conference game'"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "PAC",
+          "aliases": [
+            "Presidents' Athletic Conference",
+            "Presidents Athletic Conference"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 14,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Football's conference; known to sports followers.",
+          "evidence": [
+            {
+              "url": "https://the-tartan.org/2024/12/01/womens-basketball-crushes-oberlin/",
+              "type": "studentPress",
+              "date": "2024-12",
+              "note": "'All-Presidents' Athletic Conference (PAC)'"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "WRCT",
+          "aliases": [
+            "WRCT 88.3",
+            "WRCT Radio"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 15,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Student radio station call letters.",
+          "evidence": [
+            {
+              "url": "https://the-tartan.org/2024/12/08/senate-gsa-change-jfc-budget-process-introduce-tier-system/",
+              "type": "studentPress",
+              "date": "2024-12",
+              "note": "'Activities Board (AB), WRCT, ... cmuTV'"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "CMU EMS",
+          "aliases": [
+            "EMS",
+            "Emergency Medical Service"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 16,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Student-run campus EMS.",
+          "evidence": [
+            {
+              "url": "https://the-tartan.org/2024/11/18/cmu-student-operated-medical-unit-responds-to-emergency-calls/",
+              "type": "studentPress",
+              "date": "2024-11",
+              "note": "'Carnegie Mellon University Emergency Medical Service (CMU EMS)'"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "SCC",
+          "aliases": [
+            "Spring Carnival Committee"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 9,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Runs Carnival.",
+          "evidence": [
+            {
+              "url": "https://the-tartan.org/2026/10/27/mini-carnival-2027/",
+              "type": "studentPress",
+              "date": "2026-10",
+              "note": "'the Spring Carnival Committee (SCC)'"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "CIA",
+          "aliases": [
+            "Carnegie Involvement Association"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 4,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Buggy powerhouse org; Buggy fans know the acronym.",
+          "evidence": [
+            {
+              "url": "https://cmubuggy.org/news/2020/02/celebrating-black-history-month-the-rise-of-spirit-buggy/",
+              "type": "studentPress",
+              "date": "2020-02",
+              "note": "'Carnegie Involvement Association (CIA)'"
+            },
+            {
+              "url": "https://the-tartan.org/2024/04/15/buggy-sweepstakes-final-race-results/",
+              "type": "studentPress",
+              "date": "2024-04",
+              "note": "'CIA A took the top spot'"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "ODR",
+          "aliases": [
+            "Office of Disability Resources",
+            "Disability Resources"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Accommodations office.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/pre-college/admitted-students/cmu-glossary.pdf",
+              "type": "official",
+              "date": "read 2026-12",
+              "note": "'Office of Disability Resources (ODR)'"
+            },
+            {
+              "url": "https://the-tartan.org/2026/04/27/no-perfect-solution-students-faculty-speak-on-accommodations-experiences/",
+              "type": "studentPress",
+              "date": "2026-04",
+              "note": "'Office of Disability Resources (ODR)'"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "FMCS",
+          "aliases": [
+            "Facilities Management and Campus Services",
+            "FMS",
+            "Facilities Management Services"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 2,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Facilities office; FMS in older Tartan crime reports.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/pre-college/admitted-students/cmu-glossary.pdf",
+              "type": "official",
+              "date": "read 2026-12",
+              "note": "'FMCS: Facilities Management and Campus Services'"
+            },
+            {
+              "url": "https://the-tartan.org/2026/02/23/campus-facilities-closed-due-to-winter-storm/",
+              "type": "studentPress",
+              "date": "2026-02",
+              "note": "'Facilities Management and Campus Services (FMCS)'"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "CES",
+          "aliases": [
+            "Conference and Event Services",
+            "Conference & Event Services"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Summer and event housing office; official glossary only.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/pre-college/admitted-students/cmu-glossary.pdf",
+              "type": "official",
+              "date": "read 2026-12",
+              "note": "'CES: Conference & Event Services'"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "ABP",
+          "aliases": [
+            "Au Bon Pain"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 3,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "The UC Au Bon Pain; students say ABP.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/pre-college/admitted-students/cmu-glossary.pdf",
+              "type": "official",
+              "date": "read 2026-12",
+              "note": "'ABP: Au Bon Pain (2nd floor, CUC)'"
+            },
+            {
+              "url": "https://the-tartan.org/2026/11/09/three-coffee-spots-on-campus-ranked/",
+              "type": "studentPress",
+              "date": "2026-11",
+              "note": "'The Exchange, Zebra Lounge, ABP, and even Entropy'"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "AWU",
+          "aliases": [
+            "Academic Workers United"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 3,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Grad-worker union; 2026 Fence coverage.",
+          "evidence": [
+            {
+              "url": "https://the-tartan.org/2026/09/21/fence-timeline/",
+              "type": "studentPress",
+              "date": "2026-09",
+              "note": "'Academic Workers United (AWU)'"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "TOC",
+          "aliases": [
+            "Technical Opportunities Conference",
+            "STEM Career Fair",
+            "SCF"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "The big fall technical career fair for decades, now the STEM Career Fair.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2013/september/sept16_techcareerfair.html",
+              "type": "official",
+              "date": "2013-09",
+              "note": "Technical Opportunities Conference release"
+            },
+            {
+              "url": "https://engineering.cmu.edu/accelerator/partnerships/recruit.html",
+              "type": "official",
+              "date": "read 2026-12",
+              "note": "'formerly the Technical Opportunities Conference (TOC)'"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "EOC",
+          "aliases": [
+            "Employment Opportunities Conference",
+            "Spring EOC"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 2,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Spring career fair ('the semester's largest career fair').",
+          "evidence": [
+            {
+              "url": "https://web.archive.org/web/2020/http://thetartan.org/2015/2/9/special/firstyear",
+              "type": "archive",
+              "date": "2015-02",
+              "note": "'Spring Employment Opportunities Conference (EOC)'"
+            },
+            {
+              "url": "https://web.archive.org/web/2020/http://thetartan.org/2011/2/7/special/eoc_tips",
+              "type": "archive",
+              "date": "2011-02",
+              "note": "Tartan EOC tips (slug)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "OLR",
+          "aliases": [
+            "Online Registration"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 2,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Pre-2010 registration system.",
+          "evidence": [
+            {
+              "url": "https://web.archive.org/web/2008/http://www.cmu.edu/hub/registration/",
+              "type": "archive",
+              "date": "2008",
+              "note": "'Online Registration (OLR)'"
+            },
+            {
+              "url": "https://web.archive.org/web/2020/http://thetartan.org/2012/4/30/forum/sio",
+              "type": "archive",
+              "date": "2012-04",
+              "note": "'Online Registration (OLR)'"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "OURSD",
+          "aliases": [
+            "Office of Undergraduate Research and Scholar Development",
+            "URO",
+            "Undergraduate Research Office"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Office that runs SURG/SURF (formerly URO).",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/uro/",
+              "type": "official",
+              "date": "read 2026-12",
+              "note": "'Office of Undergraduate Research and Scholar Development'; 'History of the URO'; 'OURSD on YouTube'"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "ISURG",
+          "aliases": [
+            "International Small Undergraduate Research Grant"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "International version of SURG.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/uro/",
+              "type": "official",
+              "date": "read 2026-12",
+              "note": "'ISURG: International Small Undergraduate Research Grant'"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "ISURF",
+          "aliases": [
+            "International Summer Undergraduate Research Fellowship"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "International version of SURF.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/uro/",
+              "type": "official",
+              "date": "read 2026-12",
+              "note": "'ISURF: International Summer Undergraduate Research Fellowships'"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "aliasSuggestions": [
+        {
+          "answer": "sura",
+          "add": [
+            "Summer Research Apprenticeship",
+            "Summer Research Apprenticeships"
+          ],
+          "evidence": "https://www.cmu.edu/uro/"
+        },
+        {
+          "answer": "huray",
+          "add": [
+            "Highway to Undergraduate Research in the Academic Year"
+          ],
+          "evidence": "https://www.cmu.edu/uro/"
+        }
+      ],
+      "retierSuggestions": [],
+      "rejected": [
+        {
+          "candidate": "KGB",
+          "reason": "Student org, expansion not found."
+        },
+        {
+          "candidate": "GCC (Global Communication Center), CNBC",
+          "reason": "Official pages did not load; unverified."
+        },
+        {
+          "candidate": "DEI, ROTC, PRT, IEX",
+          "reason": "Not CMU's own acronyms (IEX is a Tartan pun on Title IX)."
+        },
+        {
+          "candidate": "asa",
+          "reason": "Expansion still not found; left as is."
+        }
+      ]
+    }
+  ]
+}

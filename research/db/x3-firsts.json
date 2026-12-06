@@ -1,0 +1,1142 @@
+{
+  "category": "x3-firsts",
+  "researchedAt": "2026-12-05",
+  "prompts": [
+    {
+      "id": "x3-firsts",
+      "q": "Name a degree, department or course CMU was the first to offer",
+      "status": "shipped",
+      "existingPrompt": null,
+      "inclusionRule": "An academic degree, department, institute, program or course that an official CMU page or a named outside source explicitly calls the first of its kind (in the U.S. or the world, or with a stated qualifier such as \"first within a computer science school\"); \"one of the first\", \"among the first\", \"pioneering\" and \"arguably the first\" do not count. Inventions and research systems belong to the \"invented or pioneered\" prompt.",
+      "edgeCases": [
+        "Robotics Institute and Robotics PhD stay separate answers (1979 department vs 1989 degree). Bare \"Robotics\" goes to the Robotics Institute.",
+        "Bagpipe degree (bachelor's, 1990/91, \"world's first\") and Master's in bagpipe performance (2013, \"first known in the U.S.\") are separate degrees and separate answers; generic \"Bagpipes\" goes to the bachelor's.",
+        "HCI: bare \"HCI\" and \"Human-computer interaction\" go to the Master of HCI (as on the invented prompt); \"HCII\" and \"Human-Computer Interaction Institute\" go to the HCI PhD, because the Link says the HCII was the first program to offer an HCI Ph.D.",
+        "\"AI\" goes to the BS in AI; the AI Engineering master's takes only \"AI Engineering\"/\"MSAIE\".",
+        "\"ETC\" credits the Master of Entertainment Technology: the ETC exists to offer that degree.",
+        "Qualified firsts admitted: Computational Biology Department (\"first created within a computer science school\") and MISM (\"first of its kind housed at a school of public policy\"). Both rest on one official page each. The lead may prefer to cut them; without them the prompt has 20 verified answers.",
+        "Management Game and Division of Applied Psychology are programs rather than degrees; kept because the prompt says \"degree, department or course\" loosely and both are classic CMU firsts.",
+        "All claims except the AI degree, bagpipes and Computational Cultural Studies rest on CMU's own pages; that is the norm for this kind of claim.",
+        "Doctor of Arts stays single-source: Wikipedia (citing J. Higher Ed. 1968) is the only source that says \"first\"; CMU pages confirm the degree only."
+      ],
+      "gem": "Industrial design degree",
+      "answers": [
+        {
+          "canonical": "Drama degree",
+          "aliases": [
+            "Drama",
+            "Drama major",
+            "Theater degree",
+            "Theatre degree",
+            "Theater",
+            "Theatre",
+            "School of Drama",
+            "Drama department",
+            "CMU Drama",
+            "First drama degree",
+            "Acting degree"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "The famous \"first U.S. drama degree, 1914\" line on history pages and tours.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/about/history.html",
+              "type": "official",
+              "date": "2026-12-05",
+              "note": "Re-fetched: \"The first U.S. drama degree was awarded in 1914 at Carnegie Tech.\""
+            },
+            {
+              "url": "https://www.cmu.edu/brag/",
+              "type": "official",
+              "date": "2026-12-05",
+              "note": "Re-fetched: \"it awarded the U.S.'s first undergraduate degree in drama\""
+            },
+            {
+              "url": "https://www.cmu.edu/assets/pdfs/cmu-fact-sheet.pdf",
+              "type": "official",
+              "date": "2026-09",
+              "note": "\"The first U.S. school to award a degree in drama in 1914\""
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Carnegie_Mellon_University",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Wikipedia CMU article"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Bachelor of Science in Artificial Intelligence",
+          "aliases": [
+            "AI degree",
+            "AI major",
+            "BS in AI",
+            "BSAI",
+            "AI",
+            "Artificial Intelligence",
+            "Artificial intelligence major",
+            "First AI major",
+            "AI undergrad degree",
+            "Undergraduate AI degree",
+            "AI bachelor's"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 4,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 5,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "First US undergraduate AI degree (2018); widely reported in news.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2018/may/ai-undergraduate-degee.html",
+              "type": "official",
+              "date": "2018-05",
+              "note": "CMU news: first US BS in AI, first robotics PhD, first ML dept, first programming course"
+            },
+            {
+              "url": "https://www.cs.cmu.edu/news/2020/cmu-ai-undergraduate-program-confers-its-first-degrees",
+              "type": "official",
+              "date": "2020-05",
+              "note": "SCS news: first AI degrees conferred"
+            },
+            {
+              "url": "https://archive.triblive.com/business/technology/in-a-first-youll-be-able-to-major-in-artificial-intelligence-at-cmu",
+              "type": "news",
+              "date": "2018-05",
+              "note": "TribLive (search result): first AI major"
+            },
+            {
+              "url": "https://campustechnology.com/articles/2018/05/15/carnegie-mellon-to-offer-undergrad-ai-degrees.aspx",
+              "type": "news",
+              "date": "2018-05",
+              "note": "Campus Technology (search result) on first AI undergrad degree"
+            },
+            {
+              "url": "https://thenextweb.com/news/carnegie-mellon-becomes-first-us-university-to-offer-undergraduate-degree-in-ai",
+              "type": "news",
+              "date": "2018-05",
+              "note": "The Next Web (search result): first US undergrad AI degree"
+            },
+            {
+              "url": "https://www.cs.cmu.edu/education/",
+              "type": "official",
+              "date": "2026-12-05",
+              "note": "Re-fetched: \"we launched the nation's first undergraduate degree in AI in 2018.\""
+            },
+            {
+              "url": "https://www.bloomberg.com/news/articles/2018-05-10/coming-this-fall-to-carnegie-mellon-america-s-first-ai-degree",
+              "type": "news",
+              "date": "2018-05",
+              "note": "Headline: \"America's First AI Degree\" (search result)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Bagpipe degree",
+          "aliases": [
+            "Bagpipes",
+            "Bagpipe",
+            "Bagpiping",
+            "Bagpiping degree",
+            "Bagpipe major",
+            "Bagpipe performance",
+            "Bachelor's in bagpipe performance",
+            "Bagpipe performance degree"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 2,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "tryhard",
+          "tierRationale": "The fun-fact answer everyone trying to be clever reaches for. Now confirmed as the world's first bagpipe degree program (1990/91).",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2021/february/jimmy-mcintosh.html",
+              "type": "official",
+              "date": "2021-02-16",
+              "note": "\"In 1991, McIntosh founded the world's first degree program in bagpiping at Carnegie Mellon.\""
+            },
+            {
+              "url": "https://archive.triblive.com/local/regional/cmu-finds-musical-niche-in-bagpiping-now-boasts-5-majors",
+              "type": "news",
+              "date": "n.d.",
+              "note": "Search snippet: CMU's school of music \"launched the world's first bachelor's degree in bagpipe performance in 1990\" (page 403 on fetch)"
+            },
+            {
+              "url": "https://www.cmu.edu/125/cmu-history/index.html",
+              "type": "official",
+              "date": "2025",
+              "note": "\"established the first bagpiping degree program\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Robotics Institute",
+          "aliases": [
+            "RI",
+            "Robotics",
+            "Robotics department",
+            "Robotics Institute department",
+            "First robotics department",
+            "CMU RI"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 5,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "First US academic robotics department (1979).",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2023/september/carnegie-mellon-university-launches-bachelor-of-science-in-robotics",
+              "type": "official",
+              "date": "2023-09",
+              "note": "CMU news (search snippet): RI founded 1979 as first US robotics dept; first robotics PhD 1989"
+            },
+            {
+              "url": "https://www.cs.cmu.edu/education/",
+              "type": "official",
+              "date": "2026-12-05",
+              "note": "\"Our Robotics Institute was the first academic department in the world dedicated exclusively to robotics.\""
+            },
+            {
+              "url": "https://www.cmu.edu/brag/",
+              "type": "official",
+              "date": "2026-12-05",
+              "note": "\"established the nation's first Robotics Institute\" (1979)"
+            },
+            {
+              "url": "https://www.cmu.edu/assets/pdfs/cmu-fact-sheet.pdf",
+              "type": "official",
+              "date": "2026-09",
+              "note": "\"The world's first university robotics department, founded in 1979\""
+            },
+            {
+              "url": "https://www.cmu.edu/admission/sites/default/files/2024-05/ADM-24-016_SCS_Fact%20Sheet_04_MECH-Access.pdf",
+              "type": "official",
+              "date": "2024-02",
+              "note": "SCS fact sheet: Robotics Institute \"the first of its kind in the world\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Robotics PhD",
+          "aliases": [
+            "PhD in Robotics",
+            "Robotics Ph.D.",
+            "Robotics doctorate",
+            "Robotics doctoral program",
+            "Doctorate in robotics"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "First robotics PhD program in the world (1989).",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2023/september/carnegie-mellon-university-launches-bachelor-of-science-in-robotics",
+              "type": "official",
+              "date": "2023-09",
+              "note": "CMU news (search snippet): RI founded 1979 as first US robotics dept; first robotics PhD 1989"
+            },
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2018/may/ai-undergraduate-degee.html",
+              "type": "official",
+              "date": "2018-05",
+              "note": "CMU news: first US BS in AI, first robotics PhD, first ML dept, first programming course"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Machine Learning Department",
+          "aliases": [
+            "MLD",
+            "ML",
+            "Machine Learning",
+            "ML department",
+            "ML Dept",
+            "First machine learning department"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "World's first ML department (2006), per CMU.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2018/may/ai-undergraduate-degee.html",
+              "type": "official",
+              "date": "2018-05",
+              "note": "CMU news: first US BS in AI, first robotics PhD, first ML dept, first programming course"
+            },
+            {
+              "url": "https://www.cs.cmu.edu/education/",
+              "type": "official",
+              "date": "2026-12-05",
+              "note": "\"We founded the Machine Learning Department in 2006 — the first of its kind in the world.\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Freshman programming course",
+          "aliases": [
+            "Intro programming course",
+            "Computer programming course",
+            "Programming course",
+            "First computing course",
+            "First programming course",
+            "Undergraduate computing course",
+            "Intro to programming",
+            "Perlis programming course",
+            "Freshman computing course"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Perlis's 1958 first freshman-level programming course in the US.",
+          "evidence": [
+            {
+              "url": "https://www.cs.cmu.edu/scs25/history",
+              "type": "official",
+              "date": "2011",
+              "note": "A history of SCS (SCS25)"
+            },
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2018/may/ai-undergraduate-degee.html",
+              "type": "official",
+              "date": "2018-05",
+              "note": "CMU news: first US BS in AI, first robotics PhD, first ML dept, first programming course"
+            },
+            {
+              "url": "https://www.cs.cmu.edu/education/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "\"the first undergraduate computing course all the way back in 1958 ... the first U.S. university to do so\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Management Game",
+          "aliases": [
+            "Carnegie Tech Management Game",
+            "Business simulation game",
+            "Management simulation"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "GSIA's 1958 computer business simulation; deep Tepper history.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Tepper_School_of_Business",
+              "type": "reference",
+              "date": "2026-12-05",
+              "note": "Re-fetched: \"Management Game was the first to use computer simulations for experiential learning of business roles\" (ref. 7), 1958"
+            },
+            {
+              "url": "https://www.cmu.edu/tepper/anniversary/our-history/digital-timeline.html",
+              "type": "official",
+              "date": "2026-12-05",
+              "note": "Search snippet of Tepper timeline: Management Game the first to use computer simulations for experiential learning (1958). Page itself now redirects to a generic Tepper page, so the wording was seen only in the snippet."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Division of Applied Psychology",
+          "aliases": [
+            "Applied psychology",
+            "Industrial psychology",
+            "Applied psychology division",
+            "Personnel research program"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 2,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "\"First organized academic/industry cooperative personnel research program\" (Wikipedia).",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Walter_Van_Dyke_Bingham",
+              "type": "reference",
+              "date": "2026-12-05",
+              "note": "Re-fetched: set up 1916, \"developed into the first organized academic/industry cooperative personnel research program\""
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Dietrich_College_of_Humanities_and_Social_Sciences",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Wikipedia Dietrich College: former name, Division of Applied Psychology"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Master of Human-Computer Interaction",
+          "aliases": [
+            "MHCI",
+            "HCI",
+            "Human-computer interaction",
+            "HCI master's",
+            "Masters in HCI",
+            "Master's in HCI",
+            "Master of HCI"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Well-known program; few students know it was the world's first.",
+          "evidence": [
+            {
+              "url": "https://hcii.cmu.edu/about",
+              "type": "official",
+              "date": "2026-12-05",
+              "note": "Re-fetched: MHCI \"was the first in the world dedicated to preparing professionals for careers in user-centered research and UX design.\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Computational finance master's",
+          "aliases": [
+            "MSCF",
+            "Master of Science in Computational Finance",
+            "Computational Finance",
+            "Comp finance",
+            "Computational finance degree"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Tepper/MCS students know MSCF; the \"first in the world\" (1994) fact is niche.",
+          "evidence": [
+            {
+              "url": "https://www.math.cmu.edu/~bscf/cfatcmu.html",
+              "type": "official",
+              "date": "2026-12-05",
+              "note": "Re-fetched: \"The MSCF program, begun in 1994, was the first computational finance Master's program in the world\""
+            },
+            {
+              "url": "https://www.cmu.edu/mscf/news/2026/alumni-reflect-on-the-mscf-programs-30th-anniversary.html",
+              "type": "official",
+              "date": "2026",
+              "note": "search result only: MSCF 30th anniversary"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Information Networking Institute",
+          "aliases": [
+            "INI",
+            "Information networking degree",
+            "Information networking",
+            "MSIN"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Nation's first information-networking center (1989); known mainly to its own grad students.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/ini/about/history.html",
+              "type": "official",
+              "date": "2026-12-05",
+              "note": "Re-fetched: \"The INI was founded in 1989 as the nation's first research and education center devoted to information networking.\""
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Information_Networking_Institute",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "search result only"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Privacy engineering master's",
+          "aliases": [
+            "Privacy Engineering",
+            "MSIT-Privacy",
+            "MSIT-PE",
+            "Privacy master's"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 1,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "2013 first-of-its-kind master's in ISR/S3D; small program, deep cut.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2012/october/oct15_privacymasters.html",
+              "type": "official",
+              "date": "2012-10-15",
+              "note": "Re-fetched: headline \"First-of-its-kind Program Covers 'Privacy by Design' Principles\""
+            },
+            {
+              "url": "https://iapp.org/news/a/2012-12-01-carnegie-mellon-to-offer-privacy-professional-degree",
+              "type": "news",
+              "date": "2012-12",
+              "note": "search snippet: \"a first-of-its kind\" degree"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Global Cultures & Emerging Technologies",
+          "aliases": [
+            "GCET",
+            "Global Cultures and Emerging Technologies",
+            "BA in Global Cultures & Emerging Technologies"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Announced Jan 2026 as \"the first of its kind in the country\"; too new for most students to know.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/dietrich/news/news-stories/2026/global-cultures-emerging-technology-major-precollege",
+              "type": "official",
+              "date": "2026-01",
+              "note": "Dept. head: \"the first of its kind in the country\""
+            },
+            {
+              "url": "https://www.cmu.edu/dietrich/computational-humanities/news/global-cultures-emerging-technologies-major-precollege",
+              "type": "official",
+              "date": "2026-01",
+              "note": "search result only (duplicate story)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Master of Entertainment Technology",
+          "aliases": [
+            "MET",
+            "ETC",
+            "Entertainment Technology Center",
+            "Entertainment technology",
+            "Entertainment Technology degree",
+            "ETC master's"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "The ETC is well known on campus (games, Randy Pausch); few know CMU calls its MET the first degree of its kind.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/brag/",
+              "type": "official",
+              "date": "2026-12-05",
+              "note": "\"the ETC also gave the U.S. its first Master of Technology degree\" (CMU means the Master of Entertainment Technology)"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Entertainment_Technology_Center",
+              "type": "reference",
+              "date": "2026-12-05",
+              "note": "\"The ETC is the first and only to offer a Master of Entertainment Technology (MET) degree\" (no inline citation)"
+            },
+            {
+              "url": "https://www.python.org/pipermail/edu-sig/2000-February/000171.html",
+              "type": "archive",
+              "date": "2000-02",
+              "note": "Feb 2000 press release reposted: new two-year Masters of Entertainment Technology, co-directed by Don Marinelli and Randy Pausch"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "HCI PhD",
+          "aliases": [
+            "HCII",
+            "PhD in HCI",
+            "PhD in Human-Computer Interaction",
+            "HCI Ph.D.",
+            "HCI doctorate",
+            "Human-Computer Interaction Institute",
+            "HCI Institute"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "The HCII is well known to SCS students; its \"first HCI Ph.D.\" claim is a grad-level fact.",
+          "evidence": [
+            {
+              "url": "https://www.cs.cmu.edu/link/inventing-future",
+              "type": "official",
+              "date": "2014-11-14",
+              "note": "The Link (SCS magazine): \"Founded in 1994, HCII was the first academic program to offer a Ph.D. in human-computer interaction.\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Master of Science in AI Engineering",
+          "aliases": [
+            "MSAIE",
+            "AI Engineering",
+            "Artificial Intelligence Engineering",
+            "Master's in AI Engineering",
+            "MS in AI Engineering",
+            "AI Engineering master's"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 4,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Launched fall 2022 across the College of Engineering departments; too new and too grad-specific for most students.",
+          "evidence": [
+            {
+              "url": "https://www.meche.engineering.cmu.edu/education/graduate-programs/ai-education.html",
+              "type": "official",
+              "date": "2026-12-05",
+              "note": "\"Carnegie Mellon is home to the world's first Master of Science in AI Engineering.\""
+            },
+            {
+              "url": "https://engineering.cmu.edu/education/graduate-studies/programs/ms-aie.html",
+              "type": "official",
+              "date": "2026-12-05",
+              "note": "Search snippet: \"a new first-of-its-kind program in Artificial Intelligence Engineering\""
+            },
+            {
+              "url": "https://cee.engineering.cmu.edu/news/2022/09/29-new-masters-program-ai-engineering-in-cee.html",
+              "type": "official",
+              "date": "2022-09-29",
+              "note": "Search snippet: CEE track \"first of its kind in the nation\""
+            },
+            {
+              "url": "https://www.cmu.edu/ini/news/2022/ai-engineering-is.html",
+              "type": "official",
+              "date": "2022",
+              "note": "Search snippet: INI calls MSAIE-IS a first-of-its-kind program"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Computational Cultural Studies PhD",
+          "aliases": [
+            "Computational Cultural Studies",
+            "PhD in Computational Cultural Studies",
+            "CCS PhD",
+            "Computational cultural studies Ph.D."
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 1,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "English department Ph.D. starting fall 2026; almost no undergraduate would know it.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/dietrich/english/academic-programs/computational-cultural-studies/",
+              "type": "official",
+              "date": "2026-12-05",
+              "note": "\"The first doctoral program of its kind, Carnegie Mellon's Ph.D. in Computational Cultural Studies (CCS) trains students...\""
+            },
+            {
+              "url": "https://www.cmu.edu/ambassadors/january-2026/pdf/insidehighered.pdf",
+              "type": "news",
+              "date": "2025-09-24",
+              "note": "Inside Higher Ed (Kathryn Palmer), reprinted by CMU: Ph.D. in computational cultural studies, \"which it says is the first program of its kind in the country\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Computational Biology Department",
+          "aliases": [
+            "Computational biology",
+            "CompBio",
+            "Comp Bio",
+            "CBD",
+            "Ray and Stephanie Lane Computational Biology Department",
+            "Lane Computational Biology Department",
+            "Computational biology department"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Students know the department; the qualified \"first in a CS school\" claim is a deep cut.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/admission/sites/default/files/2024-05/ADM-24-016_SCS_Fact%20Sheet_04_MECH-Access.pdf",
+              "type": "official",
+              "date": "2024-02",
+              "note": "SCS admission fact sheet: \"Our Ray and Stephanie Lane Computational Biology Department was the first to be created within a computer science school.\""
+            },
+            {
+              "url": "https://www.cmu.edu/cbd/about-us/timeline.html",
+              "type": "official",
+              "date": "2026-12-05",
+              "note": "Timeline: 1987 pioneering undergraduate program, first degrees 1989; no wider \"first\" claim on this page"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Master of Information Systems Management",
+          "aliases": [
+            "MISM",
+            "Information Systems Management",
+            "Information systems management master's",
+            "MISM degree"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Heinz grad students know MISM; the qualified \"first at a public policy school\" fact is obscure.",
+          "evidence": [
+            {
+              "url": "https://heinz.cmu.edu/about/history.php",
+              "type": "official",
+              "date": "2026-12-05",
+              "note": "Heinz history: MISM launched \"in 1996, the first program of its kind to be housed at a school of public policy.\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Master's in bagpipe performance",
+          "aliases": [
+            "Bagpipe master's",
+            "Bagpipe masters degree",
+            "Master of bagpipe performance",
+            "Master's in bagpipes",
+            "Bagpipe graduate degree"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "The bagpipe major is famous; that CMU also awarded the first U.S. bagpipe master's (2013) is not.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2013/may/master-piper.html",
+              "type": "official",
+              "date": "2013-05-13",
+              "note": "Andrew Bova's master's in bagpipe performance: \"The degree is the first one known to be granted in the United States.\""
+            },
+            {
+              "url": "https://www.cmu.edu/homepage/creativity/2013/spring/master-piper.shtml",
+              "type": "official",
+              "date": "2013",
+              "note": "Same story on the CMU homepage feature (search result)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Industrial design degree",
+          "aliases": [
+            "Industrial design",
+            "Bachelor of industrial design",
+            "Industrial design major",
+            "First industrial design degree"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "scotty",
+          "tierRationale": "Gem: Carnegie Tech awarded the world's first undergraduate degrees in industrial design in 1936 (CFA official timeline).",
+          "evidence": [
+            {
+              "url": "https://cfa.cmu.edu/about",
+              "type": "official",
+              "date": "2026-12-05",
+              "note": "Re-fetched CFA timeline, 1936: \"The world's first undergraduate degrees in industrial design are awarded to three women and two men.\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Doctor of Arts",
+          "aliases": [
+            "D.A.",
+            "Doctor of Arts degree",
+            "DA degree"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Discontinued degree (1967-1985); deep history. The \"first in the U.S.\" rests on Wikipedia citing J. Higher Ed. 39(5), 1968, which could not be opened.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Doctor_of_Arts",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "CMU \"began to offer the D.A.\" in 1967, \"conferring the first such Doctor of Arts degrees in the United States\" in 1968 (cites Journal of Higher Education 39(5), 1968; citation not opened)"
+            },
+            {
+              "url": "https://www.cmu.edu/dietrich/history/department/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "History Department offered the Doctor of Arts and discontinued the D.A. in 1985"
+            },
+            {
+              "url": "https://www.mathgenealogy.org/id.php?id=124034",
+              "type": "reference",
+              "date": "2026-12-05",
+              "note": "Search snippet: Donald H. Taranto, Doctor of Arts, Carnegie Mellon University 1968 (confirms the 1968 D.A., not that it was the first)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "First doctorate (Mao Yisheng, 1919)",
+          "reason": "First doctorate at CMU, not a first-of-its-kind program."
+        },
+        {
+          "candidate": "Bachelor of Humanities and Arts (BHA)",
+          "reason": "First intercollege degree at CMU only, not nationally."
+        },
+        {
+          "candidate": "Wired campus network / Andrew / Wireless Andrew",
+          "reason": "Infrastructure; Wireless Andrew is already in the invented prompt."
+        },
+        {
+          "candidate": "cmu.edu as one of the first .edu domains",
+          "reason": "Not a degree/department/course."
+        },
+        {
+          "candidate": "FAST trading center",
+          "reason": "A facility, not a program."
+        },
+        {
+          "candidate": "BS in Robotics",
+          "reason": "Claim is narrow (\"first from a leading CS program\"), not a true first."
+        },
+        {
+          "candidate": "School of Computer Science (1988)",
+          "reason": "Described only as \"among the first such schools in the country\", not a first."
+        },
+        {
+          "candidate": "Cybersecurity degree (INI, 2003) / PhD in Design (2000) / BS in HCI",
+          "reason": "All described as \"one of the first\" or \"among the first\", not first."
+        },
+        {
+          "candidate": "Entertainment Technology Center",
+          "reason": "ETC about page makes no first-of-its-kind claim."
+        },
+        {
+          "candidate": "Mini-semester system",
+          "reason": "Downgraded from single-source and removed: Wikipedia says only \"pioneered by the Tepper School\"; Tepper's timeline calls it an \"educational innovation\" (1970-71). No source says \"first\"."
+        },
+        {
+          "candidate": "Interaction design degree (MDes)",
+          "reason": "Downgraded and removed: the School of Design says it was \"one of the first programs worldwide\" to offer an interaction design master's (design.cmu.edu); only Wikipedia says \"first\"."
+        },
+        {
+          "candidate": "BS in Human-Computer Interaction (2020)",
+          "reason": "CMU says \"one of the first universities worldwide\" and \"among the first of its kind in the nation\"; not a first."
+        },
+        {
+          "candidate": "School of Computer Science as the first CS college",
+          "reason": "SCS history says \"arguably the first college devoted solely to computer science\"; hedged, and other pages say \"among the first\"."
+        },
+        {
+          "candidate": "Machine Learning PhD",
+          "reason": "ml.cmu.edu PhD page makes no \"first\" claim; the first claim belongs to the department (kept)."
+        },
+        {
+          "candidate": "Language Technologies Institute",
+          "reason": "No \"first\" claim found on LTI or Wikipedia pages."
+        },
+        {
+          "candidate": "Master of Software Engineering (MSE, 1989)",
+          "reason": "Program history says it was at the forefront \"when no academic programs existed\" but never says \"first\"; Wikipedia page has no first claim."
+        },
+        {
+          "candidate": "Engineering and Public Policy (EPP)",
+          "reason": "EPP pages call its curriculum \"pioneering\" and \"groundbreaking\", never \"first\"."
+        },
+        {
+          "candidate": "BS in Computational Finance",
+          "reason": "The first claim belongs to the MSCF (kept); the BSCF page only notes its own first class (2003)."
+        },
+        {
+          "candidate": "Societal Computing PhD",
+          "reason": "Program began 2003, renamed 2015; no \"first\" claim found."
+        },
+        {
+          "candidate": "Master of Science in Product Management",
+          "reason": "Launch story (2017) and AACSB profile make no \"first\" claim (\"at the forefront\")."
+        },
+        {
+          "candidate": "Professional Writing / Rhetoric PhD / Master of Arts Management / Logic & Computation / Music Technology",
+          "reason": "Searched; no \"first\" claim found."
+        },
+        {
+          "candidate": "Entrepreneurship program (Tepper, 1972)",
+          "reason": "Tepper timeline: \"one of the first business schools\" to introduce one."
+        },
+        {
+          "candidate": "Management science (GSIA)",
+          "reason": "Tepper calls management science \"the first approach to integrate scientific...\" methods; it is a field/approach, not a degree, department or course offered."
+        },
+        {
+          "candidate": "CFA as a comprehensive arts institute (1905)",
+          "reason": "\"one of the first comprehensive arts teaching institutes\"."
+        },
+        {
+          "candidate": "BXA intercollege degrees",
+          "reason": "First intercollege degree at CMU only."
+        },
+        {
+          "candidate": "Computational Biology undergraduate program (1987)",
+          "reason": "Described as \"pioneering\", not first; the department claim is kept separately."
+        }
+      ]
+    }
+  ]
+}

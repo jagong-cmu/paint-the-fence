@@ -1,0 +1,1353 @@
+{
+  "category": "x3-streets",
+  "researchedAt": "2026-12-05",
+  "prompts": [
+    {
+      "id": "x3-streets",
+      "q": "Name a street on or bordering CMU's Pittsburgh campus",
+      "status": "shipped",
+      "existingPrompt": null,
+      "inclusionRule": "A public street, private campus drive or named way that runs through or along the edge of CMU's main Pittsburgh campus or its contiguous Fifth Avenue and Craig Street blocks, as shown by name on an official CMU campus map or carrying a CMU building or housing address there; former names count as their own answers if the street bore them while the school stood on it (1905 on).",
+      "edgeCases": [
+        "Stop line: streets named on the official campus map (2017-2025 editions) inside the main campus, the Fifth Avenue housing blocks and the Craig Street block, or carrying a CMU address there. Outlying CMU sites do not make their streets count: Mill 19 (Lytle St), NREC (40th St), Pittsburgh Technology Center (Technology Dr), 6555 Penn Ave / Bakery Square, 477 Melwood Ave.",
+        "Orientation labels on the map that touch no CMU property are out: Bigelow Boulevard, Ellsworth Avenue, Route 28.",
+        "North/South halves (N./S. Craig, N./S. Neville, S. Dithridge, S. Bellefield) are one answer each, with the directional forms as aliases.",
+        "Former names are separate answers when the name was used while the school occupied the site: Woodlawn Avenue (1891-1925), Baretto Street (1911-1925), Roberts Drive (until 2015). Fralich Street (1880-1891) and Joncaire Street's campus stretch (until 1891) predate the school and are rejected.",
+        "Frew Avenue (the 1925 ordinance name) and Frew Street Extension (south end until 2015) are aliases of Frew Street, not separate answers.",
+        "Frank Curto Drive counts separately from Schenley Drive: it is the official name of the stretch at the Frew corner even though signs read Schenley Dr.",
+        "Overlap with 'Name a Pittsburgh street' and the Buggy prompt is intended; tiers here are about what CMU students say."
+      ],
+      "gem": "Woodlawn Avenue",
+      "answers": [
+        {
+          "canonical": "Forbes Avenue",
+          "aliases": [
+            "Forbes",
+            "Forbes Ave",
+            "Forbes Av"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 6,
+            "studentPress": 7,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "CMU's own address (5000 Forbes Ave); the main street through campus, the first answer out of everyone's mouth.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/assets/pdfs/cmu-master-building-list-09-2019.pdf",
+              "type": "official",
+              "date": "2019-09",
+              "note": "University address 5000 Forbes Avenue; Warner, CUC, Gates, Tepper, Cyert, Alumni House all on Forbes Ave."
+            },
+            {
+              "url": "https://www.cmu.edu/assets/pdfs/2020-campus-map.pdf",
+              "type": "official",
+              "date": "2020",
+              "note": "FORBES AVE labelled through the middle of the campus map."
+            },
+            {
+              "url": "https://the-tartan.org/2024/10/07/students-stage-die-in-for-gaza-at-morewood-forbes-intersection/",
+              "type": "studentPress",
+              "date": "2024-10",
+              "note": "Students marched to the Forbes and Morewood intersection."
+            },
+            {
+              "url": "http://thetartan.org/2007/9/17/news/accident",
+              "type": "studentPress",
+              "date": "2007-09",
+              "note": "Carnegie Mellon student struck by vehicle on Forbes."
+            },
+            {
+              "url": "https://the-tartan.org/2025/11/17/the-cmu-buildings-of-yesteryear-part-2/",
+              "type": "studentPress",
+              "date": "2025-11",
+              "note": "Whitfield 'stood on a knoll high above Forbes Avenue'; original stone entranceway at Forbes and Morewood."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Fifth Avenue",
+          "aliases": [
+            "Fifth",
+            "Fifth Ave",
+            "5th Ave",
+            "5th Avenue"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 6,
+            "studentPress": 2,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Northern edge of campus; Residence on Fifth, Fifth & Clyde, Fifth Neville, Mudge and the Fifth Avenue Neighborhood Commons put most first-years on it.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/assets/pdfs/cmu-master-building-list-09-2019.pdf",
+              "type": "official",
+              "date": "2019-09",
+              "note": "Residence on Fifth 4700 Fifth Ave; Mellon Institute 4400 Fifth; SEI 4500 Fifth; WQED 4802 Fifth."
+            },
+            {
+              "url": "https://www.cmu.edu/assets/pdfs/2020-campus-map.pdf",
+              "type": "official",
+              "date": "2020",
+              "note": "FIFTH AVE labelled along the north edge of the campus map."
+            },
+            {
+              "url": "https://www.cmu.edu/housing/our-communities/residences/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Housing Services at 4700 Fifth Avenue; 'Fifth Avenue Neighborhood Commons'."
+            },
+            {
+              "url": "https://www.cmu.edu/housing/our-communities/residences/fifth-neville.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Fifth Neville Apartments at 4705 Fifth Avenue."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Morewood Avenue",
+          "aliases": [
+            "Morewood",
+            "Morewood Ave"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 5,
+            "studentPress": 4,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Morewood Gardens, Mudge/Stever 'Morewood Avenue Neighborhood' and the Forbes-and-Morewood corner every first-year crosses.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/assets/pdfs/cmu-master-building-list-09-2019.pdf",
+              "type": "official",
+              "date": "2019-09",
+              "note": "Morewood Gardens 1060 Morewood Ave.; Bramer House 1045 Morewood."
+            },
+            {
+              "url": "https://www.cmu.edu/assets/pdfs/2020-campus-map.pdf",
+              "type": "official",
+              "date": "2020",
+              "note": "Morewood Ave labelled on the campus map."
+            },
+            {
+              "url": "https://www.cmu.edu/housing/our-communities/residences/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Office of Residential Education, 1060 Morewood Avenue."
+            },
+            {
+              "url": "https://thetartan.org/2023/4/10/forum/morewood",
+              "type": "studentPress",
+              "date": "2023-04",
+              "note": "Tartan forum on crossing the Morewood Gardens parking lot."
+            },
+            {
+              "url": "https://the-tartan.org/2024/10/07/students-stage-die-in-for-gaza-at-morewood-forbes-intersection/",
+              "type": "studentPress",
+              "date": "2024-10",
+              "note": "Morewood/Forbes intersection die-in."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Tech Street",
+          "aliases": [
+            "Tech St"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 4,
+            "studentPress": 2,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": true
+          },
+          "suggestedTier": "tryhard",
+          "tierRationale": "The 'clever' campus street everyone trying to beat Forbes lands on: Buggy start, Skibo Gym and Hall of the Arts addresses.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/assets/pdfs/cmu-master-building-list-09-2019.pdf",
+              "type": "official",
+              "date": "2019-09",
+              "note": "Skibo Gymnasium 100 Tech St.; Hall of the Arts 121 Tech St."
+            },
+            {
+              "url": "https://www.lti.cmu.edu/contact/files/campus-map_october-2021.pdf",
+              "type": "official",
+              "date": "2021-10",
+              "note": "Tech St labelled; metered parking along Tech St."
+            },
+            {
+              "url": "https://cmubuggy.org/news/?p=7909",
+              "type": "studentPress",
+              "date": "2026",
+              "note": "Course starts at the intersection of Margaret Morrison and Tech St and finishes at Tech St and Frew St."
+            },
+            {
+              "url": "https://zifyoip.com/pittsburgh-streets/Tech_Street",
+              "type": "reference",
+              "date": "2025-06",
+              "note": "Named in 1925 for the Carnegie Institute of Technology, through whose campus it runs."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Margaret Morrison Street",
+          "aliases": [
+            "Margaret Morrison",
+            "Margaret Morrison St"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 6,
+            "studentPress": 2,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": true
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Home street of the 'Margaret Morrison Street Neighborhood' first-year houses and the Buggy start; known after a semester.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/assets/pdfs/cmu-master-building-list-09-2019.pdf",
+              "type": "official",
+              "date": "2019-09",
+              "note": "Margaret Morrison Carnegie Hall 5001 Margaret Morrison; Posner Center, Posner Hall, West Wing on Margaret Morrison."
+            },
+            {
+              "url": "https://www.cmu.edu/assets/pdfs/2020-campus-map.pdf",
+              "type": "official",
+              "date": "2020",
+              "note": "Margaret Morrison St. labelled on the campus map."
+            },
+            {
+              "url": "https://www.cmu.edu/housing/our-communities/residences/spirit.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Spirit House is located on Margaret Morrison Street; Margaret Morrison Street Neighborhood Commons."
+            },
+            {
+              "url": "https://cmubuggy.org/news/?p=7909",
+              "type": "studentPress",
+              "date": "2026",
+              "note": "Buggy course starts at Margaret Morrison and Tech St."
+            },
+            {
+              "url": "https://the-tartan.org/2025/11/17/the-cmu-buildings-of-yesteryear-part-2/",
+              "type": "studentPress",
+              "date": "2025-11",
+              "note": "Greek floats paraded 'up Margaret Morrison Street'."
+            },
+            {
+              "url": "https://www.zifyoip.com/pittsburgh-streets/Margaret_Morrison_Street",
+              "type": "reference",
+              "date": "2025",
+              "note": "Named 1925 for Andrew Carnegie's mother / Margaret Morrison Carnegie College."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Frew Street",
+          "aliases": [
+            "Frew",
+            "Frew St",
+            "Frew Avenue",
+            "Frew Street Extension"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 5,
+            "studentPress": 2,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Address of Baker, Porter, Scaife, CFA and Hunt, and the Buggy finish; students walk it daily but name it less than Forbes.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/assets/pdfs/cmu-master-building-list-09-2019.pdf",
+              "type": "official",
+              "date": "2019-09",
+              "note": "Baker Hall 4825 Frew St.; CFA 4919 Frew; Hunt Library 4909 Frew; Porter Hall 4815 Frew; Scaife Hall 4805 Frew."
+            },
+            {
+              "url": "https://www.cmu.edu/assets/pdfs/2020-campus-map.pdf",
+              "type": "official",
+              "date": "2020",
+              "note": "Frew St. listed in the map index (FS E7) and 'metered parking along Frew St.'"
+            },
+            {
+              "url": "https://cmubuggy.org/news/?p=7909",
+              "type": "studentPress",
+              "date": "2026",
+              "note": "Finish line at the end of Frew St. in front of the Hall of Arts."
+            },
+            {
+              "url": "https://www.zifyoip.com/pittsburgh-streets/Frew_Street",
+              "type": "reference",
+              "date": "2025",
+              "note": "Named 1925 for William N. Frew, first president of Carnegie Institute's board; 'Frew Avenue' was the 1925 ordinance name and the south end was 'Frew Street Extension' until 2015."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Craig Street",
+          "aliases": [
+            "Craig",
+            "Craig St",
+            "South Craig Street",
+            "South Craig",
+            "S Craig St",
+            "North Craig Street",
+            "N Craig St"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 4,
+            "studentPress": 2,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "The food street; CMU buildings line South Craig (Craig Street Crawl, 300/407/417 S. Craig). Students say 'Craig'.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/assets/pdfs/cmu-master-building-list-09-2019.pdf",
+              "type": "official",
+              "date": "2019-09",
+              "note": "205, 300, 311, 319, 407 and 417 S. Craig St. are CMU buildings; Whitfield Hall 143 N. Craig St."
+            },
+            {
+              "url": "https://www.cmu.edu/assets/pdfs/2020-campus-map.pdf",
+              "type": "official",
+              "date": "2020",
+              "note": "S. Craig St and N. Craig St labelled on the campus map."
+            },
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2016/august/craig-street-crawl.html",
+              "type": "official",
+              "date": "2016-08",
+              "note": "Craig Street Crawl block party for CMU students between Forbes Avenue and Winthrop Street."
+            },
+            {
+              "url": "https://the-tartan.org/2025/11/17/the-cmu-buildings-of-yesteryear-part-2/",
+              "type": "studentPress",
+              "date": "2025-11",
+              "note": "Students visited the 'Craig and Forbes Emporium' (1940s recollection)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Schenley Drive",
+          "aliases": [
+            "Schenley Dr"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "The park road at campus's south-west edge: Buggy freeroll and the route to Phipps. Known, but a step behind the campus streets.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/assets/pdfs/2020-campus-map.pdf",
+              "type": "official",
+              "date": "2020",
+              "note": "Schenley Dr labelled on the campus map."
+            },
+            {
+              "url": "https://cmubuggy.org/news/?p=7909",
+              "type": "studentPress",
+              "date": "2026",
+              "note": "Course runs 'down Schenley Dr.'; last push around the Schenley Dr. crosswalk."
+            },
+            {
+              "url": "https://www.cmu.edu/homepage/beyond/2008/spring/spring-carnival.shtml",
+              "type": "official",
+              "date": "2008-04",
+              "note": "Spring Carnival feature describes the course on Schenley Drive."
+            },
+            {
+              "url": "https://www.zifyoip.com/pittsburgh-streets/Schenley_Drive",
+              "type": "reference",
+              "date": "2025",
+              "note": "Schenley Drive runs through Schenley Park, named by 1936 ordinance."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Beeler Street",
+          "aliases": [
+            "Beeler",
+            "Beeler St"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 4,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Forbes & Beeler Apartments (266 upper-class residents) and decades of Beeler Street off-campus housing; on every upper-class housing search.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/housing/our-communities/residences/forbes-beeler.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Forbes & Beeler Apartments, LOCATION: Forbes Avenue and Beeler Street."
+            },
+            {
+              "url": "https://www.cmu.edu/cdfd/buildings/forbes-beeler/index.html",
+              "type": "official",
+              "date": "2024",
+              "note": "Forbes Beeler Apartments mark the east entrance to campus at Forbes and Beeler."
+            },
+            {
+              "url": "https://www.cmu.edu/assets/pdfs/2020-campus-map.pdf",
+              "type": "official",
+              "date": "2020",
+              "note": "Beeler St labelled on the campus map."
+            },
+            {
+              "url": "https://thetartan.org/2014/3/24/special/upperclasshouse",
+              "type": "studentPress",
+              "date": "2014-03",
+              "note": "Tartan housing guide: Forbes/Beeler apartments."
+            },
+            {
+              "url": "http://thetartan.org/2013/11/11/news/crime",
+              "type": "studentPress",
+              "date": "2013-11",
+              "note": "Crime report at Forbes and Beeler."
+            },
+            {
+              "url": "https://thetartan.org/2016/11/14/news/crime-and-incident",
+              "type": "studentPress",
+              "date": "2016-11",
+              "note": "Two-vehicle crash at Forbes and Beeler involving CMU students."
+            },
+            {
+              "url": "https://thetartan.org/2022/10/10/news/c-i-10-10",
+              "type": "studentPress",
+              "date": "2022-10",
+              "note": "Alcohol amnesty response on Beeler Street."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Neville Street",
+          "aliases": [
+            "Neville",
+            "Neville St",
+            "North Neville Street",
+            "South Neville Street",
+            "N Neville St",
+            "S Neville St"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 4,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Neville Apartments and Fifth Neville; known to residents of the Fifth Avenue neighborhood, rarely named by others.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/housing/our-communities/residences/neville.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Neville Apartment building located at 617 Neville Street."
+            },
+            {
+              "url": "https://www.cmu.edu/housing/our-communities/residences/fifth-neville.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Fifth Neville Apartments at 4705 Fifth Avenue (Fifth and Neville corner)."
+            },
+            {
+              "url": "https://www.cmu.edu/assets/pdfs/2020-campus-map.pdf",
+              "type": "official",
+              "date": "2020",
+              "note": "N. Neville St and S. Neville St labelled on the campus map."
+            },
+            {
+              "url": "https://thetartan.org/2014/3/24/special/upperclasshouse",
+              "type": "studentPress",
+              "date": "2014-03",
+              "note": "Tartan housing guide: Neville Apartments."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Clyde Street",
+          "aliases": [
+            "Clyde",
+            "Clyde St"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 4,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Clyde House, Highlands (618 Clyde) and the Clyde St. Lot; Fifth Avenue neighborhood only.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/housing/our-communities/residences/highlands.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Highlands Apartments, LOCATION: 618 Clyde Street in Oakland, next door to Clyde House."
+            },
+            {
+              "url": "https://www.cmu.edu/assets/pdfs/2020-campus-map.pdf",
+              "type": "official",
+              "date": "2020",
+              "note": "Clyde St. Lot (CLY) and Clyde St labelled on the campus map."
+            },
+            {
+              "url": "https://www.ri.cmu.edu/app/uploads/2017/01/CMU_MapColor_8x11.pdf",
+              "type": "official",
+              "date": "2017-01",
+              "note": "CLYDE STREET labelled; P4 Clyde Street Lot."
+            },
+            {
+              "url": "https://thetartan.org/2014/3/24/special/upperclasshouse",
+              "type": "studentPress",
+              "date": "2014-03",
+              "note": "Tartan housing guide: 601 Clyde Street apartments."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Hamerschlag Drive",
+          "aliases": [
+            "Hamerschlag Dr"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 4,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Official address of Wean, Doherty, Scott, Roberts, ANSYS and Hamerschlag Hall, but students call it the road behind Wean, not by name.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/assets/pdfs/cmu-master-building-list-09-2019.pdf",
+              "type": "official",
+              "date": "2019-09",
+              "note": "ANSYS Hall 431 Hamerschlag Dr.; Doherty 281; FMS 233; Wean 311; Scott Hall 346; Roberts 364; Hamerschlag Hall 425."
+            },
+            {
+              "url": "https://www.lti.cmu.edu/contact/files/campus-map_october-2021.pdf",
+              "type": "official",
+              "date": "2021-10",
+              "note": "Hamerschlag Dr labelled on the campus map."
+            },
+            {
+              "url": "https://www.ri.cmu.edu/app/uploads/2017/01/CMU_MapColor_8x11.pdf",
+              "type": "official",
+              "date": "2017-01",
+              "note": "HAMERSCHLAG DRIVE labelled."
+            },
+            {
+              "url": "https://www.zifyoip.com/pittsburgh-streets/Hamerschlag_Drive",
+              "type": "reference",
+              "date": "2025",
+              "note": "On-campus roadway between Hamerschlag Hall and Roberts Hall, named for Arthur Hamerschlag; formerly Roberts Drive until 2015."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Roselawn Terrace",
+          "aliases": [
+            "Roselawn Ter",
+            "Roselawn"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "The 'charming, private street' of the 12 Roselawn Houses; known to upper-class residents.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/housing/our-communities/residences/roselawn.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "The 12 Roselawn Houses are located on a charming, private street (page breadcrumb: Roselawn Terrace)."
+            },
+            {
+              "url": "https://www.cmu.edu/assets/pdfs/2020-campus-map.pdf",
+              "type": "official",
+              "date": "2020",
+              "note": "Roselawn Terrace (ROS I6) in the campus map index."
+            },
+            {
+              "url": "https://www.arl.org/wp-content/uploads/2025/07/CMU-campus-map-for-Futurescapes-with-building-labels.pdf",
+              "type": "official",
+              "date": "2025-07",
+              "note": "Roselawn Terrace. on the 2025 visitor map."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Henry Street",
+          "aliases": [
+            "Henry St"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "INI (4616 Henry) and the other Henry Street buildings; grad students know it, undergrads rarely.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/assets/pdfs/cmu-master-building-list-09-2019.pdf",
+              "type": "official",
+              "date": "2019-09",
+              "note": "4516, 4612, 4616 (INI) and 4620 Henry St. are CMU buildings."
+            },
+            {
+              "url": "https://www.cmu.edu/assets/pdfs/2020-campus-map.pdf",
+              "type": "official",
+              "date": "2020",
+              "note": "Henry St. (HY) parking and 4516/4620 Henry in the map index."
+            },
+            {
+              "url": "https://www.ri.cmu.edu/app/uploads/2017/01/CMU_MapColor_8x11.pdf",
+              "type": "official",
+              "date": "2017-01",
+              "note": "41 4616 Henry (INI); P14 Henry Street."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Boundary Street",
+          "aliases": [
+            "Boundary",
+            "Boundary St"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Runs through Junction Hollow below the campus west edge, by the railroad tracks; few students know its name.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/assets/pdfs/2020-campus-map.pdf",
+              "type": "official",
+              "date": "2020",
+              "note": "Boundary St labelled next to the railroad tracks and Gesling Stadium area."
+            },
+            {
+              "url": "https://www.lti.cmu.edu/contact/files/campus-map_october-2021.pdf",
+              "type": "official",
+              "date": "2021-10",
+              "note": "Boundary St labelled."
+            },
+            {
+              "url": "https://www.zifyoip.com/pittsburgh-streets/Boundary_Street",
+              "type": "reference",
+              "date": "2025",
+              "note": "Junction Hollow segment; named as the old Pitt Township boundary, today near the Oakland/Squirrel Hill line."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Winthrop Street",
+          "aliases": [
+            "Winthrop",
+            "Winthrop St"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Craig Street block (4609 Winthrop); deep cut.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/assets/pdfs/cmu-master-building-list-09-2019.pdf",
+              "type": "official",
+              "date": "2019-09",
+              "note": "4609 Winthrop St. is a CMU building."
+            },
+            {
+              "url": "https://www.cmu.edu/assets/pdfs/2020-campus-map.pdf",
+              "type": "official",
+              "date": "2020",
+              "note": "Winthrop St labelled on the campus map."
+            },
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2016/august/craig-street-crawl.html",
+              "type": "official",
+              "date": "2016-08",
+              "note": "Craig Street Crawl ran between Forbes Avenue and Winthrop Street."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Dithridge Street",
+          "aliases": [
+            "Dithridge",
+            "Dithridge St",
+            "South Dithridge Street"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Dithridge Street Garage (a CMU garage) near Craig Street; deep cut.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/assets/pdfs/2020-campus-map.pdf",
+              "type": "official",
+              "date": "2020",
+              "note": "S. Dithridge St labelled; Dithridge St. Garage (DS B3) in the index."
+            },
+            {
+              "url": "https://www.ri.cmu.edu/app/uploads/2017/01/CMU_MapColor_8x11.pdf",
+              "type": "official",
+              "date": "2017-01",
+              "note": "SOUTH DITHRIDGE STREET labelled; P5 Dithridge Street Garage."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Filmore Street",
+          "aliases": [
+            "Filmore",
+            "Filmore St",
+            "Fillmore Street"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Side street behind the Craig Street buildings, drawn on every campus map; almost nobody names it.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/assets/pdfs/2020-campus-map.pdf",
+              "type": "official",
+              "date": "2020",
+              "note": "Filmore St labelled on the campus map."
+            },
+            {
+              "url": "https://www.lti.cmu.edu/contact/files/campus-map_october-2021.pdf",
+              "type": "official",
+              "date": "2021-10",
+              "note": "Filmore St labelled."
+            },
+            {
+              "url": "https://www.ri.cmu.edu/app/uploads/2017/01/CMU_MapColor_8x11.pdf",
+              "type": "official",
+              "date": "2017-01",
+              "note": "FILMORE STREET labelled."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Bellefield Avenue",
+          "aliases": [
+            "Bellefield",
+            "South Bellefield Avenue",
+            "S Bellefield"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "West edge of the Craig Street/Mellon Institute area on the campus map; more of a Pitt street to most students.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/assets/pdfs/2020-campus-map.pdf",
+              "type": "official",
+              "date": "2020",
+              "note": "S. Bellefield St labelled on the campus map."
+            },
+            {
+              "url": "https://www.ri.cmu.edu/app/uploads/2017/01/CMU_MapColor_8x11.pdf",
+              "type": "official",
+              "date": "2017-01",
+              "note": "BELLEFIELD AVENUE labelled."
+            },
+            {
+              "url": "https://www.arl.org/wp-content/uploads/2025/07/CMU-campus-map-for-Futurescapes-with-building-labels.pdf",
+              "type": "official",
+              "date": "2025-07",
+              "note": "S. Bellefield St labelled on the 2025 visitor map."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Devon Road",
+          "aliases": [
+            "Devon Rd",
+            "Devon"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Off Fifth near Mudge; the 2017 map lists a CMU building at 1094 Devon. Deep cut.",
+          "evidence": [
+            {
+              "url": "https://www.ri.cmu.edu/app/uploads/2017/01/CMU_MapColor_8x11.pdf",
+              "type": "official",
+              "date": "2017-01",
+              "note": "Building 69 '1094 Devon' and DEVON ROAD labelled."
+            },
+            {
+              "url": "https://www.cmu.edu/assets/pdfs/2020-campus-map.pdf",
+              "type": "official",
+              "date": "2020",
+              "note": "Devon Rd labelled on the campus map."
+            },
+            {
+              "url": "https://www.lti.cmu.edu/contact/files/campus-map_october-2021.pdf",
+              "type": "official",
+              "date": "2021-10",
+              "note": "Devon Rd labelled."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Devonshire Road",
+          "aliases": [
+            "Devonshire",
+            "Devonshire Rd"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Drawn beside the Fraternity/Sorority Quadrangle on the 2017 campus map only; later maps and the address lists do not show it, so its edge status is unconfirmed.",
+          "evidence": [
+            {
+              "url": "https://www.ri.cmu.edu/app/uploads/2017/01/CMU_MapColor_8x11.pdf",
+              "type": "official",
+              "date": "2017-01",
+              "note": "DEVONSHIRE ROAD labelled next to building 48 (Fraternity/Sorority Quadrangle)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Zebina Way",
+          "aliases": [
+            "Zebina"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Alley behind Craig Street with a CMU parking lot named for it; real deep cut.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/assets/pdfs/2020-campus-map.pdf",
+              "type": "official",
+              "date": "2020",
+              "note": "Zebina Way (ZW C3) in the map index and on the map."
+            },
+            {
+              "url": "https://www.ri.cmu.edu/app/uploads/2017/01/CMU_MapColor_8x11.pdf",
+              "type": "official",
+              "date": "2017-01",
+              "note": "P23 Zebina Way parking."
+            },
+            {
+              "url": "https://www.lti.cmu.edu/contact/files/campus-map_october-2021.pdf",
+              "type": "official",
+              "date": "2021-10",
+              "note": "Zebina Way labelled."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "CIC Drive",
+          "aliases": [
+            "CIC Dr"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Private drive by the Collaborative Innovation Center and its garage, labelled on the campus map.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/assets/pdfs/2020-campus-map.pdf",
+              "type": "official",
+              "date": "2020",
+              "note": "CIC Dr labelled beside CIC."
+            },
+            {
+              "url": "https://www.lti.cmu.edu/contact/files/campus-map_october-2021.pdf",
+              "type": "official",
+              "date": "2021-10",
+              "note": "CIC Dr labelled."
+            },
+            {
+              "url": "https://www.arl.org/wp-content/uploads/2025/07/CMU-campus-map-for-Futurescapes-with-building-labels.pdf",
+              "type": "official",
+              "date": "2025-07",
+              "note": "CIC Dr labelled."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Frank Curto Drive",
+          "aliases": [
+            "Frank Curto",
+            "Frank Curto Way"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Official name of the Schenley Drive stretch at the Frew Street corner ('rolling the gazebo'); signs still say Schenley Dr.",
+          "evidence": [
+            {
+              "url": "https://cmubuggy.org/news/?p=7909",
+              "type": "studentPress",
+              "date": "2026",
+              "note": "'Rolling the gazebo' is stopping at the corner of Frew and Frank Curto/Schenley Drive."
+            },
+            {
+              "url": "https://www.zifyoip.com/pittsburgh-streets/Schenley_Drive",
+              "type": "reference",
+              "date": "2025",
+              "note": "Westernmost Schenley Drive renamed Frank Curto Drive in 1977; signs still read Schenley Dr."
+            },
+            {
+              "url": "https://www.zifyoip.com/pittsburgh-streets/Frew_Street",
+              "type": "reference",
+              "date": "2025",
+              "note": "Frew Street continues south past Frank Curto Drive (Schenley Drive)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Roberts Drive",
+          "aliases": [
+            "Roberts Dr"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Former name (until 2015) of the campus drive between Roberts and Hamerschlag Halls; still on the 2017 map.",
+          "evidence": [
+            {
+              "url": "https://www.ri.cmu.edu/app/uploads/2017/01/CMU_MapColor_8x11.pdf",
+              "type": "official",
+              "date": "2017-01",
+              "note": "ROBERTS DRIVE labelled on the January 2017 campus map."
+            },
+            {
+              "url": "https://www.zifyoip.com/pittsburgh-streets/Hamerschlag_Drive",
+              "type": "reference",
+              "date": "2025",
+              "note": "Hamerschlag Drive was Roberts Drive until city ordinance 2015-19 (April 2015)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Woodlawn Avenue",
+          "aliases": [
+            "Woodlawn Ave",
+            "Woodlawn"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 3,
+            "firstMonth": false
+          },
+          "suggestedTier": "scotty",
+          "tierRationale": "Gem: the street Carnegie Tech was built on (1891-1925). In 1925 the city split it into Frew, Tech and Margaret Morrison Streets, all named for the school.",
+          "evidence": [
+            {
+              "url": "https://www.zifyoip.com/pittsburgh-streets/Woodlawn_Avenue",
+              "type": "reference",
+              "date": "2025-06",
+              "note": "Woodlawn Avenue created 1891 (ordinances 257-260); divided 1925 (ordinance 175) into Frew, Tech and Margaret Morrison Streets; cites Municipal Record and Pittsburgh Post, April 1925."
+            },
+            {
+              "url": "https://www.zifyoip.com/pittsburgh-streets/Margaret_Morrison_Street",
+              "type": "reference",
+              "date": "2025",
+              "note": "Margaret Morrison Street was part of Woodlawn Avenue 1891-1925."
+            },
+            {
+              "url": "https://zifyoip.com/pittsburgh-streets/Tech_Street",
+              "type": "reference",
+              "date": "2025-06",
+              "note": "Tech Street was Woodlawn Avenue until 1925."
+            },
+            {
+              "url": "https://thetartan.org/2006/4/17/pillbox/tech_buildings",
+              "type": "studentPress",
+              "date": "2006-04",
+              "note": "Tartan, 'The Carnegie Tech that almost was': 'at one time Joncaire Street and later Woodlawn Avenue -- one section of which we now know as Margaret Morrison Street -- ran through this property.' (search snippet; page fetch failed on an expired certificate)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Skibo Drive",
+          "aliases": [
+            "Skibo Dr"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 2,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Campus drive named by city ordinance in 2020 (it meets Margaret Morrison); only the street wiki places it, no CMU map yet.",
+          "evidence": [
+            {
+              "url": "https://www.zifyoip.com/pittsburgh-streets/Skibo_Drive",
+              "type": "reference",
+              "date": "2025-06",
+              "note": "Skibo Drive, Squirrel Hill North, officially named by city ordinance no. 21 of 2020."
+            },
+            {
+              "url": "https://www.zifyoip.com/pittsburgh-streets/Margaret_Morrison_Street",
+              "type": "reference",
+              "date": "2025",
+              "note": "Margaret Morrison Street's former Joncaire/Fralich split was at 'Skibo Drive'."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Baretto Street",
+          "aliases": [
+            "Baretto St"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Old (1911-1925) name of Frew Street east of Tech Street; only one source.",
+          "evidence": [
+            {
+              "url": "https://www.zifyoip.com/pittsburgh-streets/Frew_Street",
+              "type": "reference",
+              "date": "2025",
+              "note": "Section of Frew east of Tech Street was opened as Baretto Street by a 1911 ordinance and renamed in 1925."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "Panther Hollow Road",
+          "reason": "Runs through Panther Hollow in Schenley Park, south of Schenley Drive; not on or bordering campus and not on the campus map."
+        },
+        {
+          "candidate": "Wilkins Avenue",
+          "reason": "Squirrel Hill street with no CMU building; not on the campus map."
+        },
+        {
+          "candidate": "Bigelow Boulevard",
+          "reason": "Map orientation label only (Pitt side); no CMU property on it."
+        },
+        {
+          "candidate": "Ellsworth Avenue",
+          "reason": "Shadyside street drawn on the 2017 map for orientation; no CMU property on it."
+        },
+        {
+          "candidate": "Melwood Avenue",
+          "reason": "CMU building at 477 Melwood, but in North Oakland well off campus (outlying site)."
+        },
+        {
+          "candidate": "Lytle Street / 40th Street / Technology Drive / Penn Avenue",
+          "reason": "Outlying CMU sites (Mill 19, NREC, PTC, 6555 Penn), not the Pittsburgh campus."
+        },
+        {
+          "candidate": "Fralich Street",
+          "reason": "Name of the Margaret Morrison stretch 1880-1891, before the school existed."
+        },
+        {
+          "candidate": "Joncaire Street",
+          "reason": "Its campus stretch became Woodlawn Avenue in 1891, before the school; today Joncaire runs in Central Oakland off campus."
+        },
+        {
+          "candidate": "Junction Hollow Trail",
+          "reason": "A trail, not a street; Boundary Street is the street in the hollow."
+        }
+      ]
+    }
+  ]
+}

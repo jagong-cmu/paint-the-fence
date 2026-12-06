@@ -1009,7 +1009,7 @@
     {
       "id": "history-defunct-units",
       "q": "Name a CMU college, school, department or institute that no longer exists",
-      "status": "proposed",
+      "status": "rejected",
       "existingPrompt": null,
       "inclusionRule": "An academic or research unit of Carnegie Tech/CMU that closed, merged away, or was transferred out, so that no CMU unit continues it under a new name; pure renamings belong in history-former-names.",
       "edgeCases": [
@@ -1824,7 +1824,7 @@
     {
       "id": "history-lost-traditions",
       "q": "Name a CMU tradition that died out (even if it was later revived)",
-      "status": "proposed",
+      "status": "rejected",
       "existingPrompt": null,
       "inclusionRule": "A recurring student or campus custom at Carnegie Tech/CMU that is documented as having ended, or as having lapsed for at least a decade before any revival; one-off events and equipment rules do not count.",
       "edgeCases": [
@@ -2591,7 +2591,7 @@
     {
       "id": "history-lost-buildings",
       "q": "Name a CMU building or campus structure that has been demolished",
-      "status": "proposed",
+      "status": "rejected",
       "existingPrompt": null,
       "inclusionRule": "A building or permanent structure on the Pittsburgh campus that is documented as demolished or razed; renamed buildings and buildings that were only expanded do not count.",
       "edgeCases": [
@@ -3259,7 +3259,7 @@
     {
       "id": "history-firsts",
       "q": "Name a degree, department or course CMU was the first to offer",
-      "status": "proposed",
+      "status": "rejected",
       "existingPrompt": null,
       "inclusionRule": "An academic degree, department, program or course that an official CMU source or a named reference describes as the first of its kind in the U.S. or the world; inventions and research systems belong to the existing \"invented or pioneered\" prompt.",
       "edgeCases": [

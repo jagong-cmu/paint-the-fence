@@ -1,4 +1,4 @@
-# Suggestions applied 2026-12-04
+# Suggestions applied 2026-12-06
 
 - REMOVE Name a CMU major :: Anthropology (Program Finder lists Anthropology as Minor only; it is also a live answer to 'Name a CMU minor that isn't also a major', so the two prompts contradict each other.)
 - REMOVE Name a CMU major :: Science, Technology, and Society (Program Finder: Minor only; live answer on the minor prompt.)
@@ -6,62 +6,156 @@
 - REMOVE Name a CMU major :: Arabic Studies (Program Finder and LCAL minors page: Arabic Studies is a minor only; live answer on the minor prompt.)
 - REMOVE Name a CMU major :: Korean Studies (Not on the Program Finder (major or minor) nor on the LCAL undergraduate page, which mentions Korea only as a study-abroad site.)
 - REMOVE Name a CMU major :: Italian Studies (Not on the Program Finder (major or minor) nor on the LCAL undergraduate page.)
-- RETIER Name a CMU residence hall or apartment :: Webster Hall grad -> tenured
-- RETIER Name a CMU course (number or name) :: 73-102 Principles of Microeconomics tenured -> upper
-- RETIER Name a CMU course (number or name) :: 09-105 Introduction to Modern Chemistry I tenured -> upper
-- RETIER Name a CMU course (number or name) :: 70-122 Introduction to Accounting tenured -> grad
-- RETIER Name a CMU course (number or name) :: 33-104 Experimental Physics tenured -> grad
-- RETIER Name a CMU course (number or name) :: 18-240 tenured -> grad
-- RETIER Name a CMU course (number or name) :: 15-411 tenured -> grad
-- RETIER Name a CMU course (number or name) :: 21-241 grad -> upper
-- RETIER Name a CMU course (number or name) :: 21-122 grad -> upper
-- RETIER Name a CMU course (number or name) :: 21-259 grad -> upper
-- RETIER Name a CMU course (number or name) :: 15-451 grad -> upper
-- RETIER Name a CMU course (number or name) :: 33-141 grad -> upper
-- RETIER Name a CMU course (number or name) :: 36-200 grad -> upper
-- RETIER Name a CMU course (number or name) :: 18-100 grad -> upper
-- RETIER Name a CMU course (number or name) :: 95-760 Decision Making Under Uncertainty upper -> grad
+- RETIER Name a CMU residence hall or apartment :: Webster Hall tenured -> tenured
+- RETIER Name a CMU course (number or name) :: 73-102 Principles of Microeconomics upper -> upper
+- RETIER Name a CMU course (number or name) :: 09-105 Introduction to Modern Chemistry I upper -> upper
+- RETIER Name a CMU course (number or name) :: 70-122 Introduction to Accounting grad -> grad
+- RETIER Name a CMU course (number or name) :: 33-104 Experimental Physics grad -> grad
+- RETIER Name a CMU course (number or name) :: 18-240 grad -> grad
+- RETIER Name a CMU course (number or name) :: 15-411 grad -> grad
+- RETIER Name a CMU course (number or name) :: 21-241 upper -> upper
+- RETIER Name a CMU course (number or name) :: 21-122 upper -> upper
+- RETIER Name a CMU course (number or name) :: 21-259 upper -> upper
+- RETIER Name a CMU course (number or name) :: 15-451 upper -> upper
+- RETIER Name a CMU course (number or name) :: 33-141 upper -> upper
+- RETIER Name a CMU course (number or name) :: 36-200 upper -> upper
+- RETIER Name a CMU course (number or name) :: 18-100 upper -> upper
+- RETIER Name a CMU course (number or name) :: 95-760 Decision Making Under Uncertainty grad -> grad
 - RETIER Name a CMU course (number or name) :: 94-433 Optimization for DAS grad -> grad
-- RETIER Name a CMU course (number or name) :: 48-510 Advanced Options Studio upper -> grad
-- RETIER Name a CMU course (number or name) :: 48-410 Advanced Options Studio II upper -> grad
-- RETIER Name a CMU course (number or name) :: 57-411 Musical Theater on Stage and Screen upper -> grad
-- RETIER Name a CMU course (number or name) :: 24-204 TechSpark: Metal Jewelry upper -> grad
-- RETIER Name a CMU course (number or name) :: 24-207 TechSpark: Wood Shop CNC Router upper -> grad
+- RETIER Name a CMU course (number or name) :: 48-510 Advanced Options Studio grad -> grad
+- RETIER Name a CMU course (number or name) :: 48-410 Advanced Options Studio II grad -> grad
+- RETIER Name a CMU course (number or name) :: 57-411 Musical Theater on Stage and Screen grad -> grad
+- RETIER Name a CMU course (number or name) :: 24-204 TechSpark: Metal Jewelry grad -> grad
+- RETIER Name a CMU course (number or name) :: 24-207 TechSpark: Wood Shop CNC Router grad -> grad
+- SKIP (alias taken) Name a CMU course (number or name) :: 15-651
 - SKIP (alias taken) Name a CMU course (number or name) :: 15651
 - ALIAS Name a CMU course (number or name) :: 15-451 +[15-651, 15651] -[]
+- SKIP (alias taken) Name a CMU course (number or name) :: 15-645
 - SKIP (alias taken) Name a CMU course (number or name) :: 15645
 - ALIAS Name a CMU course (number or name) :: 15-445 +[15-645, 15645] -[]
+- SKIP (alias taken) Name a CMU course (number or name) :: 15-513
 - SKIP (alias taken) Name a CMU course (number or name) :: 15513
 - SKIP (alias taken) Name a CMU course (number or name) :: 14-513
 - SKIP (alias taken) Name a CMU course (number or name) :: 14513
 - ALIAS Name a CMU course (number or name) :: 15-213 +[15-513, 15513, 14-513, 14513] -[]
+- SKIP (alias taken) Name a CMU course (number or name) :: 15-640
 - SKIP (alias taken) Name a CMU course (number or name) :: 15640
 - ALIAS Name a CMU course (number or name) :: 15-440 +[15-640, 15640] -[]
+- SKIP (alias taken) Name a CMU course (number or name) :: 15-559
 - SKIP (alias taken) Name a CMU course (number or name) :: 15559
 - ALIAS Name a CMU course (number or name) :: 15-259 Probability and Computing +[15-559, 15559] -[]
+- SKIP (alias taken) Name a CMU course (number or name) :: 17-514
 - SKIP (alias taken) Name a CMU course (number or name) :: 17514
+- SKIP (alias taken) Name a CMU course (number or name) :: Agentic Software Development
 - ALIAS Name a CMU course (number or name) :: 17-214 Principles of Software Construction +[17-514, 17514, Agentic Software Development] -[]
+- SKIP (alias taken) Name a CMU course (number or name) :: 11-685
 - SKIP (alias taken) Name a CMU course (number or name) :: 11685
+- SKIP (alias taken) Name a CMU course (number or name) :: 11-485
 - SKIP (alias taken) Name a CMU course (number or name) :: 11485
 - ALIAS Name a CMU course (number or name) :: 11-785 +[11-685, 11685, 11-485, 11485] -[]
+- SKIP (alias taken) Name a CMU course (number or name) :: 15-605
 - SKIP (alias taken) Name a CMU course (number or name) :: 15605
 - ALIAS Name a CMU course (number or name) :: 15-410 +[15-605, 15605] -[]
-- SKIP (gem aliases need a human) Name a CMU course (number or name) :: 99-102, 99102, Core@CMU, Core at CMU
+- SKIP (alias taken) Name a CMU course (number or name) :: 99-102
+- SKIP (alias taken) Name a CMU course (number or name) :: 99102
+- SKIP (alias taken) Name a CMU course (number or name) :: Core@CMU
+- SKIP (alias taken) Name a CMU course (number or name) :: Core at CMU
+- ALIAS Name a CMU course (number or name) :: 99-101 +[99-102, 99102, Core@CMU, Core at CMU] -[]
+- SKIP (alias taken) Name a 15-122 topic, tool, or assignment :: Editor
 - ALIAS Name a 15-122 topic, tool, or assignment :: Gap buffers +[Editor] -[]
+- SKIP (alias taken) Name a 15-122 topic, tool, or assignment :: Ints
+- SKIP (alias taken) Name a 15-122 topic, tool, or assignment :: Integers
 - ALIAS Name a 15-122 topic, tool, or assignment :: Two's complement +[Ints, Integers] -[]
 - SKIP (alias taken) Name a 15-122 topic, tool, or assignment :: Dos Lingos
 - ALIAS Name a 15-122 topic, tool, or assignment :: Doslingos +[Dos Lingos] -[]
+- SKIP (alias taken) Name a website or system CMU students use :: Timeshare Linux
 - ALIAS Name a website or system CMU students use :: unix.andrew.cmu.edu +[Timeshare Linux] -[]
+- SKIP (alias taken) Name a CMU professor students know from class :: Dilsun Kaynar
+- SKIP (alias taken) Name a CMU professor students know from class :: Dilsun
 - ALIAS Name a CMU professor students know from class :: Zeliha Dilsun Kaynar +[Dilsun Kaynar, Dilsun] -[]
+- SKIP (alias taken) Name a CMU professor students know from class :: Jim McCann
 - ALIAS Name a CMU professor students know from class :: James McCann +[Jim McCann] -[]
+- SKIP (alias taken) Name a CMU professor students know from class :: Phil Gibbons
 - ALIAS Name a CMU professor students know from class :: Phillip Gibbons +[Phil Gibbons] -[]
+- SKIP (alias taken) Name a CMU professor students know from class :: Rashmi Vinayak
 - ALIAS Name a CMU professor students know from class :: Rashmi Korlakai Vinayak +[Rashmi Vinayak] -[]
+- SKIP (alias taken) Name a CMU professor students know from class :: Patrick Virtue
 - ALIAS Name a CMU professor students know from class :: Pat Virtue +[Patrick Virtue] -[]
 - ALIAS Name a CMU professor students know from class :: Andreas Pfenning +[] -[Pfenning]
-- RETIER Name a CMU student organization :: KGB tenured -> grad
-- RETIER Name a CMU student organization :: Pi Kappa Alpha tenured -> grad
-- RETIER Name a CMU student organization :: Sigma Phi Epsilon tenured -> grad
-- RETIER Name a CMU student organization :: Kappa Alpha Theta tenured -> grad
-- RETIER Name a CMU student organization :: Thistle tenured -> grad
-- RETIER Name a CMU student organization :: The Oakland Review tenured -> grad
-- REMOVE Name a famous CMU alum or professor :: Kathleen Marshall (Her Wikipedia bio gives Smith College (1985) as her only education; no CMU tie found. Likely confused with her brother Rob Marshall (CMU 1982). An earlier pass could not confirm her either.)
+- RETIER Name a CMU student organization :: KGB grad -> grad
+- RETIER Name a CMU student organization :: Pi Kappa Alpha grad -> grad
+- RETIER Name a CMU student organization :: Sigma Phi Epsilon grad -> grad
+- RETIER Name a CMU student organization :: Kappa Alpha Theta grad -> grad
+- RETIER Name a CMU student organization :: Thistle grad -> grad
+- RETIER Name a CMU student organization :: The Oakland Review grad -> grad
+- SKIP (not found) Name a famous CMU alum or professor :: Kathleen Marshall
+- ALIAS Name a CMU residence hall or apartment :: Stever House +[New House] -[]
+- ALIAS Name a CMU residence hall or apartment :: Donner Hall +[Big Blue] -[]
+- ALIAS Name a CMU residence hall or apartment :: Morewood Gardens +[Morewood A Tower, Morewood B Tower, Morewood C Tower, Morewood D Tower, Morewood Gardens C Tower, Morewood Gardens D Tower] -[]
+- ALIAS Name something inside (or attached to) the Gates Hillman Center :: SCS Help Center +[Loaner laptops, SCS loaner laptops] -[]
+- REMOVE Name something inside Hunt Library :: CNC router (Not on the IDeATe Fabrication Lab, Wood Shop or equipment-safety pages (which list laser cutters, 3D printers and woodworking only); the CNC machines students use are in TechSpark (Ansys Hall).)
+- ALIAS Name something inside Hunt Library :: Bloomberg Terminals +[Bloomberg Terminal Workstation] -[]
+- ALIAS Name a room or space inside the Cohon University Center :: Rangos Ballroom +[Rangos 1, Rangos 2, Rangos 3] -[]
+- SKIP (gem aliases need a human) Name an outdoor space on CMU's Pittsburgh campus :: Donner basketball courts, Ditch basketball courts
+- REMOVE Name a place to study at CMU :: 3rd floor uc (Same place as Tartan Collaborative Commons (CUC 3rd floor); duplicate answer lets one place score twice.)
+- ALIAS Name a place to study at CMU :: Tartan Collaborative Commons +[3rd floor UC, Third floor UC] -[]
+- ALIAS Name a place to study at CMU :: Cathedral of Learning +[Cathy] -[]
+- ALIAS Name a building on CMU's campus :: Stever House +[New House] -[]
+- ALIAS Name a building on CMU's campus :: Hamerschlag Hall +[Machinery Hall] -[]
+- ALIAS Name a building on CMU's campus :: Doherty Hall +[Engineering Hall] -[]
+- ALIAS Name a building on CMU's campus :: Wean Hall +[Science Hall] -[]
+- ALIAS Name a building on CMU's campus :: Baker Hall +[Administration Hall] -[]
+- ALIAS Name a building on CMU's campus :: Hamburg Hall +[Bureau of Mines, Bureau of Mines Building, US Bureau of Mines Building] -[]
+- ALIAS Name a building on CMU's campus :: Hall of the Arts +[GSIA, GSIA Building, Old GSIA Building] -[]
+- ALIAS Name a building on CMU's campus :: Warner Hall +[Flashcube] -[]
+- ALIAS Name a building on CMU's campus :: Scaife Hall +[Potato Chip] -[]
+- ALIAS Name a building on CMU's campus :: Skibo Gymnasium +[Old Gym] -[]
+- ALIAS Name a building on CMU's campus :: Cohon University Center +[Cohon, Jared L. Cohon University Center, Cohon UC] -[]
+- ALIAS Name a building on CMU's campus :: Smith Hall +[Elliott Dunlap Smith Hall, Elliot Dunlap Smith Hall] -[]
+- ALIAS Name a building on CMU's campus :: Morewood Gardens +[Morewood A Tower, Morewood B Tower, Morewood C Tower, Morewood D Tower] -[]
+- ALIAS Name a former name of CMU or one of its colleges, schools or buildings :: Administration Hall +[Central Building] -[]
+- ALIAS Name a former name of CMU or one of its colleges, schools or buildings :: Engineering Hall +[Engineering and Science Hall] -[]
+- ALIAS Name a former name of CMU or one of its colleges, schools or buildings :: Collaborative Innovation Center +[Center for Technology Research and Development] -[]
+- ALIAS Name a former name of CMU or one of its colleges, schools or buildings :: School of Applied Design +[Department of Applied Design] -[]
+- ALIAS Name a person something at CMU is named after :: Jared Cohon +[Jerry Cohon] -[]
+- ALIAS Name a person something at CMU is named after :: John Warner +[Jake Warner] -[]
+- SKIP (alias taken) Name a CMU student-run publication or media outlet (past or present) :: Slant
+- ALIAS Name a CMU student-run publication or media outlet (past or present) :: The Weekly Slant +[The Slant, Slant] -[]
+- ALIAS Name a CMU music, a cappella, theater, or comedy group (not dance) :: Scotch'n'Soda +[Scotch] -[]
+- ALIAS Name a CMU music, a cappella, theater, or comedy group (not dance) :: Jazz Club +[Carnegie Mellon Jazz Club, CMU Jazz Club] -[]
+- ALIAS Name a CMU music, a cappella, theater, or comedy group (not dance) :: Independent Musicians Organization +[IMO] -[]
+- SKIP (alias taken) Name a CMU dining spot (past or present) :: Si Senor
+- ALIAS Name a CMU dining spot (past or present) :: El Gallo de Oro +[Si Señor, Si Senor] -[]
+- ALIAS Name a CMU dining spot (past or present) :: Downtown Deli +[East Street Deli] -[]
+- ALIAS Name a CMU dining spot (past or present) :: Stir Crazy +[Bento Bowl] -[]
+- ALIAS Name a CMU dining spot (past or present) :: The Exchange +[Ginger's Deli, Ginger's Deli in Posner] -[]
+- SKIP (alias taken) Name a CMU dining spot (past or present) :: R Bar Cafe
+- ALIAS Name a CMU dining spot (past or present) :: Tazza D'Oro +[R-Bar, R-Bar Café, R Bar Cafe] -[]
+- ALIAS Name a CMU dining spot (past or present) :: Mitchell's +[Mitchell's Main Street Market] -[]
+- ALIAS Name a CMU dining spot (past or present) :: Revolution Noodle +[Rev Noodle] -[]
+- ALIAS Name a Booth term, role, category, or award :: Robert Andrig Safety Award +[Robert Anderegg Safety Award, Bob Anderegg Safety Award, Anderegg Safety Award, Anderegg] -[]
+- REMOVE Name something you see at Spring Carnival :: 329 (Still unexplained and unsourced after two audits; no Tartan Carnival article 2004-2022 in the archive crawl or official page uses it.)
+- REMOVE Name a CMU tradition :: midnight breakfast (Duplicate of Almost Midnight Breakfast (upper); a player typing it should score as that answer. Re-add it as an alias once removed.)
+- REMOVE Name a CMU tradition :: the fair (Same event as Activities Fair (officially "The FAIR"); re-add as an alias of Activities Fair once removed.)
+- ALIAS Name a CMU tradition :: Kresge autographs +[Green Room, Green Room signatures, Signing the Green Room] -[]
+- ALIAS Name a CMU mascot, symbol, or school-spirit thing :: Scotty +[Scottie dog costume, Scotty costume, Mascot costume] -[]
+- ALIAS Name a CMU mascot, symbol, or school-spirit thing :: Kresge autographs +[Green Room, Green Room signatures] -[]
+- ALIAS Name a piece of CMU slang or insider vocabulary :: Buggy +[Sweeps] -[]
+- ALIAS Name a piece of CMU slang or insider vocabulary :: The Fence +[Painting the Fence, Fence painting] -[]
+- ALIAS Name something CMU students complain about :: Mental health +[Imposter syndrome] -[]
+- ALIAS Name something CMU students complain about :: Competition +[Competitive complaining, Suffering Olympics] -[]
+- ALIAS Name something CMU students complain about :: Dining +[Chartwells, Food poisoning] -[]
+- SKIP (alias taken) Name a CMU housing or res-life term :: Gender neutral housing
+- ALIAS Name a CMU housing or res-life term :: All-Gender Housing +[Gender-neutral housing, Gender neutral housing] -[]
+- ALIAS Name a CMU housing or res-life term :: Housing Contract +[Housing license agreement, License agreement] -[]
+- ALIAS Name a CMU housing or res-life term :: Cancellation fee +[Open cancellation period] -[]
+- ALIAS Name a CMU housing or res-life term :: Timeslot +[Room selection number, Selection number] -[]
+- ALIAS Name a CMU dining plan or a term from one :: Meal blocks +[Meal passes, Breakfast block, Lunch block, Dinner block] -[]
+- ALIAS Name a CMU dining plan or a term from one :: Dining Plan Agreement +[Dining contract, Meal plan contract] -[]
+- ALIAS Name a CMU dining plan or a term from one :: Green Plan +[Green 3, Green 1] -[]
+- ALIAS Name a CMU dining plan or a term from one :: Red Plan +[Red 9] -[]
+- ALIAS Name a CMU dining plan or a term from one :: House meal plan +[Fraternity house meal plan] -[]
+- ALIAS Name a website or system CMU students use :: Library Search +[Cameo, CAMEO catalog] -[]
+- ALIAS Name a website or system CMU students use :: Stellic +[Academic Audit Report] -[]
+- ALIAS Name a CMU acronym or abbreviation :: sura +[Summer Research Apprenticeship, Summer Research Apprenticeships] -[]
+- ALIAS Name a CMU acronym or abbreviation :: huray +[Highway to Undergraduate Research in the Academic Year] -[]

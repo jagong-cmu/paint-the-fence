@@ -1,0 +1,2509 @@
+{
+  "category": "x3-history",
+  "researchedAt": "2026-12-05",
+  "prompts": [
+    {
+      "id": "x3-former-name",
+      "q": "Name a former name of CMU or one of its colleges, schools or buildings",
+      "status": "shipped",
+      "existingPrompt": "Name a former name of CMU or one of its colleges, schools or buildings",
+      "inclusionRule": "A name that CMU, Carnegie Tech, one of its colleges, schools, departments, institutes, campuses or buildings officially used before being renamed (including pre-CMU names of buildings CMU took over), per an official CMU page, the CMU Architecture Archives buildings database, or a cited reference.",
+      "edgeCases": [
+        "Architecture Archives \"Other Names\" that are only construction-project labels (Research/Computer Building for Wean, Buildings A-D, Power Plant) are rejected; names a building actually carried are accepted.",
+        "Court of Honor is the original name of Hornbostel Mall, a landscape rather than a building; accepted as a loose fit. Drop it if the owner reads \"buildings\" strictly.",
+        "Department names count when the department was later renamed (Modern Languages -> LCAL in 2024; the CFA departments became schools in 1995).",
+        "Hill dorms listed as \"Boss Hall\", \"Donner Hall\" etc. in the archives database are now \"House\"; no source documents a formal rename, and the forms differ only by Hall/House, so they are not added.",
+        "Concern settled: the CEE Porter Hall history confirms Industries Hall (live gem) was the building's name until Sept 1951, when the west end became Porter Hall and the rest Administration Hall (Baker Hall from 1960)."
+      ],
+      "gem": null,
+      "answers": [
+        {
+          "canonical": "New House",
+          "aliases": [
+            "Stever House (New House)"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 1,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Opened 2003 as New House, renamed Stever House at 2008 commencement; recent alumni still say it, current students mostly do not.",
+          "evidence": [
+            {
+              "url": "https://stanley.library.cmu.edu/buildings/findrecords.php",
+              "type": "archive",
+              "date": "2026-12",
+              "note": "CMU Libraries Architecture Archives, Buildings and Plans Database (full record list via POST recordlist.php): record 147: Current Name Stever House, Other Names New House (1996; 2000-2003)"
+            },
+            {
+              "url": "https://www.cmu.edu/cmnews/030425/030425_newhouse.html",
+              "type": "official",
+              "date": "2003-04",
+              "note": "2003 CMU news: \"New House\" to become home for incoming first-year students"
+            },
+            {
+              "url": "https://www.cmu.edu/environment/campus-green-design/green-buildings/stever-house.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Stever House (New House), first LEED Silver dorm"
+            },
+            {
+              "url": "https://chrisjshull.blogspot.com/2008/08/whats-in-name.html",
+              "type": "studentPress",
+              "date": "2008-08",
+              "note": "2008 blog: Cohon told the Class of 2008 New House would become Stever House"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Department of Modern Languages",
+          "aliases": [
+            "Modern Languages",
+            "Modern Languages Department"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Renamed Languages, Cultures & Applied Linguistics only in March 2024, so most current upperclassmen knew the old name.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2024/March/modern-lanuages-renaming",
+              "type": "official",
+              "date": "2024-03",
+              "note": "Department of Modern Languages renamed Department of Languages, Cultures & Applied Linguistics"
+            },
+            {
+              "url": "https://www.cmu.edu/dietrich/lcal/news-events/2024/lcal-announcement.html",
+              "type": "official",
+              "date": "2024-03",
+              "note": "Same announcement on the LCAL site"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Department of Drama",
+          "aliases": [
+            "Drama Department"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "The 1914 department that became the School of Drama when CFA departments were designated schools in 1995; few would name the old unit.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cfa/about/history/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "CFA timeline: \"1914 The Department of Drama is established\" (seen in search result)"
+            },
+            {
+              "url": "https://cfa.cmu.edu/about",
+              "type": "official",
+              "date": "2026-12",
+              "note": "1995: the five CFA departments formally designated as schools"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Department of Music",
+          "aliases": [
+            "Music Department"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Name of the School of Music until the 1990s; deep cut.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cfa/music/about/history.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "\"The Carnegie Mellon Department of Music became a School of Music\"; Department of Music from 1912"
+            },
+            {
+              "url": "https://cfa.cmu.edu/about",
+              "type": "official",
+              "date": "2026-12",
+              "note": "1995: CFA departments designated as schools"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "School of Applied Industries",
+          "aliases": [
+            "Applied Industries"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 1,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "One of the original Carnegie Technical Schools; the name of the Porter and Baker Halls complex. Archive-only knowledge.",
+          "evidence": [
+            {
+              "url": "https://stanley.library.cmu.edu/buildings/findrecords.php",
+              "type": "archive",
+              "date": "2026-12",
+              "note": "CMU Libraries Architecture Archives, Buildings and Plans Database (full record list via POST recordlist.php): record 20: Porter and Baker Halls, Other Names School of Applied Industries / Buildings A, B & C (1905-1906); record 37 Porter Hall, School of Applied Industries -- Tower and Artisans Shop"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "College Club",
+          "aliases": [
+            "The College Club"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 1,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Whitfield Hall was built in 1931 as the College Club and later acquired by CMU.",
+          "evidence": [
+            {
+              "url": "https://stanley.library.cmu.edu/buildings/findrecords.php",
+              "type": "archive",
+              "date": "2026-12",
+              "note": "CMU Libraries Architecture Archives, Buildings and Plans Database (full record list via POST recordlist.php): record 55: Current Name Whitfield Hall, Other Names College Club (1931 / acquired)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Canterbury House",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 1,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Pre-CMU name of the building that is now Spirit House.",
+          "evidence": [
+            {
+              "url": "https://stanley.library.cmu.edu/buildings/findrecords.php",
+              "type": "archive",
+              "date": "2026-12",
+              "note": "CMU Libraries Architecture Archives, Buildings and Plans Database (full record list via POST recordlist.php): records 14 and 67: Spirit House, Other Names Canterbury House (alterations 1948)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Administration Building",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 1,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Original name of Warner Hall (1966); distinct from the older Administration Hall (Baker).",
+          "evidence": [
+            {
+              "url": "https://stanley.library.cmu.edu/buildings/findrecords.php",
+              "type": "archive",
+              "date": "2026-12",
+              "note": "CMU Libraries Architecture Archives, Buildings and Plans Database (full record list via POST recordlist.php): record 102: Current Name Warner Hall, Other Names Administration Building (1966)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "University Computer Center",
+          "aliases": [
+            "ITC",
+            "Information Technology Center",
+            "Computer Center"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 1,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Cyert Hall (1982-83) was built for the ITC / University Computer Center (Andrew project era).",
+          "evidence": [
+            {
+              "url": "https://stanley.library.cmu.edu/buildings/findrecords.php",
+              "type": "archive",
+              "date": "2026-12",
+              "note": "CMU Libraries Architecture Archives, Buildings and Plans Database (full record list via POST recordlist.php): record 118: Current Name Cyert Hall, Other Names ITC / University Computer Center (1982-1983)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Electronic Materials Technology Building",
+          "aliases": [
+            "EMT Building"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 1,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Project and early name of Roberts Engineering Hall (1993-96).",
+          "evidence": [
+            {
+              "url": "https://stanley.library.cmu.edu/buildings/findrecords.php",
+              "type": "archive",
+              "date": "2026-12",
+              "note": "CMU Libraries Architecture Archives, Buildings and Plans Database (full record list via POST recordlist.php): record 143: Roberts Hall, Other Names Electronic Materials Technology Building / George A. Roberts Engineering Hall; record 136 EMT Building feasibility study"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Carnegie Mellon Child Center",
+          "aliases": [
+            "Child Center",
+            "CMU Child Center"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 1,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Former name of the Cyert Center for Early Education.",
+          "evidence": [
+            {
+              "url": "https://stanley.library.cmu.edu/buildings/findrecords.php",
+              "type": "archive",
+              "date": "2026-12",
+              "note": "CMU Libraries Architecture Archives, Buildings and Plans Database (full record list via POST recordlist.php): record 151: Current Name Cyert Center for Early Education, Other Names Carnegie Mellon Child Center (1996-1998)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Charles Dreifuss House",
+          "aliases": [
+            "Dreifuss House"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 1,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "The 1914 house at 5563 Northumberland St acquired in 1999 as the President's House.",
+          "evidence": [
+            {
+              "url": "https://stanley.library.cmu.edu/buildings/findrecords.php",
+              "type": "archive",
+              "date": "2026-12",
+              "note": "CMU Libraries Architecture Archives, Buildings and Plans Database (full record list via POST recordlist.php): record 152: President's House / 5563 Northumberland Street, Other Names Charles Dreifuss House (1914 / acquired 1999)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Court of Honor",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 1,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Hornbostel's original name for the central lawn now called Hornbostel Mall; delightful deep cut (landscape, see edge cases).",
+          "evidence": [
+            {
+              "url": "https://stanley.library.cmu.edu/buildings/findrecords.php",
+              "type": "archive",
+              "date": "2026-12",
+              "note": "CMU Libraries Architecture Archives, Buildings and Plans Database (full record list via POST recordlist.php): record 161: Current Name Hornbostel Mall, Other Names Court of Honor (1904-ca. 1920)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Nano Bio Energy Technologies Building",
+          "aliases": [
+            "Nano Bio Energy Building"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 1,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Working name of Scott Hall before it opened in 2016.",
+          "evidence": [
+            {
+              "url": "https://stanley.library.cmu.edu/buildings/findrecords.php",
+              "type": "archive",
+              "date": "2026-12",
+              "note": "CMU Libraries Architecture Archives, Buildings and Plans Database (full record list via POST recordlist.php): record 174: Sherman and Joyce Bowie Scott Hall / Claire and John Bertucci Nanotechnology Laboratory, Other Names Nano Bio Energy Technologies Building (2012-2016)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Mine Safety Laboratory Building",
+          "aliases": [
+            "Mine Safety Laboratory"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 1,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Bureau of Mines building absorbed into Newell-Simon Hall.",
+          "evidence": [
+            {
+              "url": "https://stanley.library.cmu.edu/buildings/findrecords.php",
+              "type": "archive",
+              "date": "2026-12",
+              "note": "CMU Libraries Architecture Archives, Buildings and Plans Database (full record list via POST recordlist.php): records 58 and 149: Newell-Simon Hall, Other Names U.S. Bureau of Mines warehouse and carbarn / Building D / Mine Safety Laboratory Building"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "aliasSuggestions": [
+        {
+          "answer": "Administration Hall",
+          "add": [
+            "Central Building"
+          ],
+          "evidence": "https://stanley.library.cmu.edu/buildings/findrecords.php (record 35: Baker Hall, Other Names Central Building / Administration Hall)"
+        },
+        {
+          "answer": "Engineering Hall",
+          "add": [
+            "Engineering and Science Hall"
+          ],
+          "evidence": "https://stanley.library.cmu.edu/buildings/findrecords.php (records 27, 69, 98: Doherty Hall, Other Names Engineering and Science Hall)"
+        },
+        {
+          "answer": "Collaborative Innovation Center",
+          "add": [
+            "Center for Technology Research and Development"
+          ],
+          "evidence": "https://stanley.library.cmu.edu/buildings/findrecords.php (record 162: Robert Mehrabian Collaborative Innovation Center, Other Names Center for Technology Research & Development)"
+        },
+        {
+          "answer": "School of Applied Design",
+          "add": [
+            "Department of Applied Design"
+          ],
+          "evidence": "https://cfa.cmu.edu/about (1918: \"The Department of Applied Design is renamed the Division of the Arts\")"
+        }
+      ],
+      "retierSuggestions": [],
+      "rejected": [
+        {
+          "candidate": "Research/Computer Building (Wean Hall)",
+          "reason": "Construction-project label in the archives database, not a name the building carried."
+        },
+        {
+          "candidate": "Buildings A, B, C, D; Building NE/NC/ND; Power Plant",
+          "reason": "Generic construction labels."
+        },
+        {
+          "candidate": "Fine Arts Garden (Peace Garden), Sculpture Garden (Kraus Campo)",
+          "reason": "Generic landscape labels, not buildings."
+        },
+        {
+          "candidate": "East Campus (Gesling Stadium, garage, Resnik/West Wing)",
+          "reason": "Project name still in use for the area."
+        },
+        {
+          "candidate": "Department of Architecture / Design / Art",
+          "reason": "Only implied by the 1995 \"departments designated as schools\" line; no page gives the exact old names."
+        },
+        {
+          "candidate": "College of Industries",
+          "reason": "Plausible later name of the School of Applied Industries; not seen on a page read this pass."
+        },
+        {
+          "candidate": "Donner Hall, Boss Hall, McGill Hall, Henderson Hall, Scobell Hall, Welch Hall",
+          "reason": "Hall/House variants only; no documented rename."
+        },
+        {
+          "candidate": "LTV Coke Works (Robot City / Hazelwood)",
+          "reason": "Former industrial site, not a CMU building name."
+        }
+      ]
+    },
+    {
+      "id": "x3-namesake",
+      "q": "Name a person something at CMU is named after",
+      "status": "shipped",
+      "existingPrompt": "Name a person something at CMU is named after",
+      "inclusionRule": "A real person for whom a CMU (Pittsburgh) building, hall, house, college, school, department, center, lab, library, auditorium, bridge, mall or garden is named, per an official CMU page, the CMU Architecture Archives, or a cited reference; spouses and families share one answer.",
+      "edgeCases": [
+        "Porter Hall: CMU CEE says the 1951 name came from the bequest of Augusta F. Porter and ties it to trustee and board chair John L. Porter; the Find a Grave claim for Henry Kirke Porter is contradicted and rejected.",
+        "Hornbostel Mall: named for campus architect Henry Hornbostel; the archives database gives the name and Wikipedia confirms he designed the campus."
+      ],
+      "gem": null,
+      "answers": [
+        {
+          "canonical": "John L. Porter",
+          "aliases": [
+            "Porter",
+            "John Porter",
+            "Augusta Porter",
+            "Augusta F. Porter",
+            "John and Augusta Porter"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Porter Hall is one of the best-known buildings, so \"Porter\" will be typed often even by players who do not know who he was.",
+          "evidence": [
+            {
+              "url": "https://cee.engineering.cmu.edu/news/2021/09/28-70th-anniversary-porter-hall.html",
+              "type": "official",
+              "date": "2021-09",
+              "note": "West end of Industries Hall renamed Porter Hall in Sept 1951 from the bequest of Augusta F. Porter; John L. Porter (1868-1937) was trustee and board chair"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Henry Hornbostel",
+          "aliases": [
+            "Hornbostel"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 1,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Hornbostel Mall is a known campus name; architecture and history-minded students know Hornbostel.",
+          "evidence": [
+            {
+              "url": "https://stanley.library.cmu.edu/buildings/findrecords.php",
+              "type": "archive",
+              "date": "2026-12",
+              "note": "CMU Libraries Architecture Archives, Buildings and Plans Database (full record list via POST recordlist.php): record 161: Current Name Hornbostel Mall (formerly Court of Honor)"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Henry_Hornbostel",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Palmer & Hornbostel won the 1903 Carnegie Technical Schools campus competition; he helped found the School of Architecture"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Thomas Mellon",
+          "aliases": [
+            "Judge Thomas Mellon",
+            "Judge Mellon"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Mellon Institute was founded in honour of the Mellon brothers' father; few players would go past Andrew Mellon.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Carnegie_Mellon_University",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Mellon Institute founded by Andrew and Richard B. Mellon \"in honor of their father, Thomas Mellon\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Claire and John Bertucci",
+          "aliases": [
+            "Bertucci",
+            "John Bertucci",
+            "Claire Bertucci"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 1,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Claire and John Bertucci Nanotechnology Laboratory in Scott Hall; known only to ECE/nanofab users.",
+          "evidence": [
+            {
+              "url": "https://www.ece.cmu.edu/news-and-events/story/2016/07/scott-hall-nanofab.html",
+              "type": "official",
+              "date": "2016-07",
+              "note": "2016: the new Claire and John Bertucci Nanotechnology Laboratory, below the Scott Hall courtyard"
+            },
+            {
+              "url": "https://nanofab.ece.cmu.edu/about/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Gianluca Piazza, Director of the John and Claire Bertucci Nanotechnology Laboratory"
+            },
+            {
+              "url": "https://stanley.library.cmu.edu/buildings/findrecords.php",
+              "type": "archive",
+              "date": "2026-12",
+              "note": "CMU Libraries Architecture Archives, Buildings and Plans Database (full record list via POST recordlist.php): record 174: Claire and John Bertucci Nanotechnology Laboratory"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "aliasSuggestions": [
+        {
+          "answer": "Jared Cohon",
+          "add": [
+            "Jerry Cohon"
+          ],
+          "evidence": "https://www.cmu.edu/leadership/president/campus-comms/03-17-24 (\"the passing of CMU President Emeritus Jerry Cohon\")"
+        },
+        {
+          "answer": "John Warner",
+          "add": [
+            "Jake Warner"
+          ],
+          "evidence": "https://en.wikipedia.org/wiki/John_Warner_(college_president) (\"known best as Jake Warner\")"
+        }
+      ],
+      "retierSuggestions": [],
+      "rejected": [
+        {
+          "candidate": "Henry Kirke Porter (Porter Hall)",
+          "reason": "Only Find a Grave says so; CMU CEE page names John L. Porter."
+        },
+        {
+          "candidate": "Robert E. Gesling (Gesling Stadium)",
+          "reason": "Only LLM-generated sites (LLMpedia, GPTKB) name him, with wrong dates; CMU and Wikipedia are silent."
+        },
+        {
+          "candidate": "Purnell, Rangos, Wiegand, Kirr",
+          "reason": "Searched again; no page names the person."
+        },
+        {
+          "candidate": "Louise Whitfield Carnegie (Whitfield Hall)",
+          "reason": "No source ties Whitfield Hall (former College Club) to her."
+        },
+        {
+          "candidate": "Eden Hall Foundation Cleanroom",
+          "reason": "Foundation named for a farm, not a person."
+        }
+      ]
+    },
+    {
+      "id": "x3-campus-outside-pgh",
+      "q": "Name a CMU campus or location outside Pittsburgh",
+      "status": "shipped",
+      "existingPrompt": "Name a CMU campus or location outside Pittsburgh",
+      "inclusionRule": "A city, country or named site where CMU (or Carnegie Tech / Mellon Institute) runs or ran a campus, instructional site, research center or formal joint institute; exchange-only partnerships do not count.",
+      "edgeCases": [
+        "Saxonburg is a research site, not a campus; accepted on the same footing as the live SEI offices (Arlington, Huntsville, Denver).",
+        "Bushy Run: Mellon Institute labs near Export, PA that came to CMU in the 1967 merger; only one source, so single-source.",
+        "cmu.edu/about/locations (Dec 2026) names only Miami, Africa, Portugal and Qatar; Silicon Valley is still live on sv.cmu.edu, so nothing is removed."
+      ],
+      "gem": null,
+      "answers": [
+        {
+          "canonical": "Saxonburg",
+          "aliases": [
+            "Saxonburg Pennsylvania",
+            "Nuclear Research Center",
+            "Carnegie Tech Nuclear Research Center",
+            "Synchrocyclotron",
+            "Cyclotron"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 2,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Carnegie Tech's 1948-1950s synchrocyclotron site in Butler County; archive story few students know.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/125/stories/synchrocyclotron.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "CMU 125 story: synchrocyclotron built on a 60-acre site near Saxonburg, PA"
+            },
+            {
+              "url": "https://www.library.cmu.edu/about/news/2023-10/archives-synchrocyclotron",
+              "type": "archive",
+              "date": "2023-10",
+              "note": "University Archives: Doherty broke ground for the Nuclear Research Center, March 12 1948"
+            },
+            {
+              "url": "https://stanley.library.cmu.edu/buildings/findrecords.php",
+              "type": "archive",
+              "date": "2026-12",
+              "note": "CMU Libraries Architecture Archives, Buildings and Plans Database (full record list via POST recordlist.php): records 68 and 88: Cyclotron and Laboratory Building / Nuclear Research Center @ Saxonburg (1948-1951, addition 1960)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Bushy Run",
+          "aliases": [
+            "Bushy Run Research Center",
+            "Export Pennsylvania"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 1,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Mellon Institute Chemical Hygiene and Nuclear Research labs, acquired with the 1967 merger.",
+          "evidence": [
+            {
+              "url": "https://stanley.library.cmu.edu/buildings/findrecords.php",
+              "type": "archive",
+              "date": "2026-12",
+              "note": "CMU Libraries Architecture Archives, Buildings and Plans Database (full record list via POST recordlist.php): records 80 and 81: Mellon Institute -- Chemical Hygiene Laboratory and Nuclear Research Laboratory @ Bushy Run (1957-1958 / acquired 1967 / sold?)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "aliasSuggestions": [],
+      "retierSuggestions": [],
+      "rejected": [
+        {
+          "candidate": "Robotics Innovation Center, Mill 19, NREC Lawrenceville",
+          "reason": "Inside Pittsburgh."
+        }
+      ]
+    },
+    {
+      "id": "x3-andrew-carnegie",
+      "q": "Name something associated with Andrew Carnegie",
+      "status": "shipped",
+      "existingPrompt": "Name something associated with Andrew Carnegie",
+      "inclusionRule": "A person, place, company, institution, work or idea that a reference source directly ties to Andrew Carnegie (his life, businesses, writing or philanthropy).",
+      "edgeCases": [
+        "Phipps Conservatory is Henry Phipps's gift, not Carnegie's, so it is not added as an alias of Henry Phipps.",
+        "Apatosaurus louisae is named for Louise Carnegie; kept separate from the live Louise Whitfield Carnegie answer because it is a different thing (a dinosaur in the Carnegie Museum)."
+      ],
+      "gem": null,
+      "answers": [
+        {
+          "canonical": "Henry Phipps",
+          "aliases": [
+            "Phipps",
+            "Henry Phipps Jr."
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 2,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Carnegie's childhood friend and second-largest Carnegie Steel shareholder; Pittsburghers know the name from Phipps Conservatory.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Henry_Phipps_Jr.",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Formed Union Iron Mills with Andrew and Thomas Carnegie (1865); Carnegie's partner in Carnegie Steel"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Lake Carnegie",
+          "aliases": [
+            "Carnegie Lake"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Princeton's rowing lake, funded by Carnegie and opened 1906.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Lake_Carnegie",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "\"Andrew Carnegie donated money for the construction of the lake\"; opened December 5, 1906"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Apatosaurus louisae",
+          "aliases": [
+            "Apatosaurus",
+            "Louisae"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Dippy's neighbour at the Carnegie Museum, named for Louise Carnegie.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Apatosaurus",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Named by W. J. Holland in 1916 after Louise Carnegie; holotype CM 3018 mounted at the Carnegie Museum of Natural History"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Carnegie Quarry",
+          "aliases": [
+            "Dinosaur National Monument",
+            "Earl Douglass"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "The Utah quarry the Carnegie Museum dug from 1909 until funding fell after Carnegie's death.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Carnegie_Quarry",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Carnegie Museum sent Earl Douglass in 1909; excavations ceased 1922 after funding dropped following Carnegie's death"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Herbert Spencer",
+          "aliases": [
+            "Spencer"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "The philosopher Carnegie befriended and followed.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Andrew_Carnegie",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Lists \"the English philosopher Herbert Spencer\" among Carnegie's friends"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Mark Twain",
+          "aliases": [
+            "Twain",
+            "Samuel Clemens"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Friend and fellow Anti-Imperialist League member.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Andrew_Carnegie",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "\"the American humorist Mark Twain\" among his friends; anti-imperialist"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Lucy Furnaces",
+          "aliases": [
+            "Lucy Furnace"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Carnegie blast furnaces (named for his sister-in-law Lucy).",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Andrew_Carnegie",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Carnegie's empire \"grew to include\" the Lucy Furnaces"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Pittsburgh Bessemer Steel Works",
+          "aliases": [
+            "Pittsburgh Bessemer Steel Company",
+            "Pittsburgh Bessemer"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Holding listed alongside the Lucy Furnaces.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Andrew_Carnegie",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Holdings include \"the Pittsburgh Bessemer Steel Works\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "George Pullman",
+          "aliases": [
+            "Pullman",
+            "Pullman Company"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Carnegie arranged the merger of Woodruff's sleeping-car firm with Pullman's.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Andrew_Carnegie",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "\"Carnegie arranged a merger between Woodruff's company and that of George Pullman\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "James Bertram",
+          "aliases": [
+            "Bertram"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Carnegie's secretary who ran the library-grant programme.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Andrew_Carnegie",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "James Bertram named in the libraries section"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Anchor Cotton Mills",
+          "aliases": [
+            "Anchor Cotton Mill",
+            "Cotton mill"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Where the young Carnegie worked as a bobbin boy.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Andrew_Carnegie",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Anchor Cotton Mills named in his early life"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "An American Four-in-Hand in Britain",
+          "aliases": [
+            "Four-in-Hand",
+            "American Four-in-Hand in Britain"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "His 1883 coaching-trip travel book.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Andrew_Carnegie",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Listed among his works"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "William Ewart Gladstone",
+          "aliases": [
+            "Gladstone",
+            "William Gladstone"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Asked for The Gospel of Wealth to be published in Britain.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Andrew_Carnegie",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "\"After reading it, Gladstone requested its publication in Britain\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "aliasSuggestions": [],
+      "retierSuggestions": [],
+      "rejected": [
+        {
+          "candidate": "Social Darwinism",
+          "reason": "Not stated in the part of the Wikipedia article read; Herbert Spencer added instead."
+        },
+        {
+          "candidate": "Phipps Conservatory",
+          "reason": "Henry Phipps's gift, not Carnegie's."
+        },
+        {
+          "candidate": "Brontosaurus",
+          "reason": "Not sourced as the same mount."
+        }
+      ]
+    },
+    {
+      "id": "x3-turing-or-nobel",
+      "q": "Name a Turing Award or Nobel Prize winner tied to CMU",
+      "status": "shipped",
+      "existingPrompt": null,
+      "inclusionRule": "A Nobel laureate or ACM Turing Award winner who earned a CMU, Carnegie Tech or Mellon Institute degree or held a CMU faculty, research or postdoctoral appointment, as listed on CMU's official awards page (21 Nobel, 13 Turing; Simon and Hinton on both).",
+      "edgeCases": [
+        "Merged set of the live Nobel prompt (21) and the retired Turing prompt (13): 32 people, because Herbert Simon and Geoffrey Hinton won both. Could replace the live Nobel prompt.",
+        "Checked for newer winners: 2025 Turing (Bennett, Brassard, announced March 2026) and the 2026 Nobel laureates named by NSF have no CMU tie; cmu.edu still lists 21 and 13 (Dec 2026).",
+        "Edward Rubin counts through the IPCC 2007 Peace Prize because CMU lists him.",
+        "Leslie Valiant counts for his 1973-74 CMU faculty year; Ada Yonath for her 1969 Mellon Institute postdoc."
+      ],
+      "gem": "Clinton Davisson",
+      "answers": [
+        {
+          "canonical": "Herbert Simon",
+          "aliases": [
+            "Herb Simon",
+            "Herbert A. Simon",
+            "Simon",
+            "Herbert Alexander Simon"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Won both prizes; the first name out of most mouths.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/about/awards.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Nobel 1978 and Turing 1975; Dietrich/SCS/Tepper former faculty"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Listed with the same CMU connection"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "John Nash",
+          "aliases": [
+            "Nash",
+            "John Forbes Nash",
+            "John F. Nash Jr."
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "A Beautiful Mind; every student hears he studied here.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/about/awards.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Nobel 1994; Mellon College of Science 1948"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Listed with the same CMU connection"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Geoffrey Hinton",
+          "aliases": [
+            "Hinton",
+            "Geoff Hinton"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tryhard",
+          "tierRationale": "The clever recent answer (2024 Physics, 2018 Turing) everyone trying to be clever lands on.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/about/awards.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Nobel Physics 2024 and Turing; former SCS faculty"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Listed with the same CMU connection"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Allen Newell",
+          "aliases": [
+            "Newell"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Newell-Simon Hall makes him familiar.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/about/awards.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Turing 1975; SCS former faculty"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Listed with the same CMU connection"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Raj Reddy",
+          "aliases": [
+            "Reddy"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Still on campus; known to SCS students.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/about/awards.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Turing 1994; SCS faculty"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Listed with the same CMU connection"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Manuel Blum",
+          "aliases": [
+            "Blum"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Famous theory professor; CAPTCHA.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/about/awards.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Turing 1995; SCS faculty"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Listed with the same CMU connection"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Finn Kydland",
+          "aliases": [
+            "Kydland"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Tepper economics name students meet.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/about/awards.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Nobel 2004; Tepper faculty and PhD 1973"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Listed with the same CMU connection"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Edward Prescott",
+          "aliases": [
+            "Prescott",
+            "Ed Prescott"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Kydland-Prescott pairing.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/about/awards.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Nobel 2004; Tepper former faculty, PhD 1967"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Listed with the same CMU connection"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Lars Peter Hansen",
+          "aliases": [
+            "Lars Hansen",
+            "Hansen"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Economics laureate on the official list.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/about/awards.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Nobel 2013; Tepper former faculty"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Listed with the same CMU connection"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Robert Lucas",
+          "aliases": [
+            "Robert Lucas Jr.",
+            "Lucas",
+            "Bob Lucas"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Rational expectations; GSIA era.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/about/awards.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Nobel 1995; Tepper former faculty"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Listed with the same CMU connection"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Franco Modigliani",
+          "aliases": [
+            "Modigliani"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Modigliani-Miller is taught to every business student.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/about/awards.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Nobel 1985; Tepper former faculty"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Listed with the same CMU connection"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Edmund Clarke",
+          "aliases": [
+            "Ed Clarke",
+            "Clarke"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Model checking; known in CS.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/about/awards.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Turing 2007; SCS/Engineering faculty"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Listed with the same CMU connection"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Dana Scott",
+          "aliases": [
+            "Scott",
+            "Dana S. Scott"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Logic and CS; known to theory students.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/about/awards.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Turing 1976; faculty"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Listed with the same CMU connection"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Alan Perlis",
+          "aliases": [
+            "Perlis"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "First Turing winner, Carnegie Tech alum and faculty.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/about/awards.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Turing 1966; MCS 1942, SCS former faculty"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Listed with the same CMU connection"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Shafi Goldwasser",
+          "aliases": [
+            "Goldwasser"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Cryptography; CMU BS 1979.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/about/awards.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Turing 2012; MCS 1979"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Listed with the same CMU connection"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Edward Feigenbaum",
+          "aliases": [
+            "Ed Feigenbaum",
+            "Feigenbaum"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Expert systems; Carnegie Tech BS and PhD.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/about/awards.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Turing 1994; Engineering 1956, Tepper 1960"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Listed with the same CMU connection"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Merton Miller",
+          "aliases": [
+            "Miller",
+            "Merton H. Miller"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Modigliani-Miller partner.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/about/awards.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Nobel 1990; Tepper former faculty"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Listed with the same CMU connection"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "John Pople",
+          "aliases": [
+            "Pople"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Computational chemistry; chemistry students know him.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/about/awards.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Nobel 1998; MCS former faculty"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Listed with the same CMU connection"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Oliver Williamson",
+          "aliases": [
+            "Williamson"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Transaction-cost economics; GSIA PhD.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/about/awards.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Nobel 2009; Tepper 1962, 1963"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Listed with the same CMU connection"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Clifford Shull",
+          "aliases": [
+            "Shull",
+            "Cliff Shull"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Neutron scattering; Carnegie Tech BS 1937.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/about/awards.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Nobel 1994; MCS 1937"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Listed with the same CMU connection"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Walter Kohn",
+          "aliases": [
+            "Kohn"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Density functional theory; Carnegie Tech faculty in the 1950s.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/about/awards.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Nobel 1998; MCS former faculty"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Listed with the same CMU connection"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Dale Mortensen",
+          "aliases": [
+            "Mortensen"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Search theory; GSIA PhD.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/about/awards.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Nobel 2010; Tepper 1967"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Listed with the same CMU connection"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Ivan Sutherland",
+          "aliases": [
+            "Sutherland"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Father of computer graphics; Carnegie Tech BS, rarely linked to CMU.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/about/awards.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Turing 1988; Engineering 1959"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Listed with the same CMU connection"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Robert Floyd",
+          "aliases": [
+            "Floyd"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Floyd-Warshall is known, his 1960s CMU years are not.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/about/awards.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Turing 1978; SCS former faculty"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Listed with the same CMU connection"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Leslie Valiant",
+          "aliases": [
+            "Les Valiant",
+            "Valiant"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "One year on CMU faculty; deep cut.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/about/awards.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Turing 2010; SCS former faculty"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Listed with the same CMU connection"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Otto Stern",
+          "aliases": [
+            "Stern"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Stern-Gerlach; Carnegie Tech professor after fleeing Germany.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/about/awards.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Nobel 1943; MCS former faculty"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Listed with the same CMU connection"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Paul Flory",
+          "aliases": [
+            "Flory"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Polymer chemist at Mellon Institute.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/about/awards.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Nobel 1974; Mellon Institute former researcher"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Listed with the same CMU connection"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Paul Lauterbur",
+          "aliases": [
+            "Lauterbur"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "MRI pioneer; Mellon Institute researcher.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/about/awards.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Nobel 2003; Mellon Institute former researcher"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Listed with the same CMU connection"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Ada Yonath",
+          "aliases": [
+            "Yonath"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Ribosome structure; Mellon Institute postdoc 1969.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/about/awards.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Nobel 2009; MCS postdoctoral fellow 1969"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Listed with the same CMU connection"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Edward Rubin",
+          "aliases": [
+            "Ed Rubin",
+            "Edward S. Rubin",
+            "Rubin",
+            "IPCC"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Shared the 2007 Peace Prize as an IPCC member; few know.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/about/awards.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Nobel Peace 2007 (IPCC); Engineering faculty"
+            },
+            {
+              "url": "https://www.cmu.edu/125/stories/nobel-prizes.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Listed under Peace"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "John L. Hall",
+          "aliases": [
+            "John Hall",
+            "Jan Hall",
+            "Hall"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Laser physicist with three Carnegie Tech degrees; the live Nobel prompt's gem.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/about/awards.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Nobel 2005; Engineering 1956, 1961"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Listed with the same CMU connection"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Clinton Davisson",
+          "aliases": [
+            "Davisson",
+            "Clinton J. Davisson"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 2,
+            "firstMonth": false
+          },
+          "suggestedTier": "scotty",
+          "tierRationale": "Every physics student meets the Davisson-Germer electron-diffraction experiment; almost nobody knows he taught physics at Carnegie Tech from 1911 to 1917 before doing the Nobel work at Western Electric.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/about/awards.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Nobel Physics 1937; College of Engineering former faculty"
+            },
+            {
+              "url": "https://www.cmu.edu/125/stories/nobel-prizes.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Shared the 1937 Physics Prize with George P. Thomson for electron diffraction by crystals"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Clinton_Davisson",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "\"In 1911, Davisson was appointed Assistant Professor of Physics at the Carnegie Institute of Technology\"; left in 1917 for Western Electric"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "Charles Bennett, Gilles Brassard (2025 Turing)",
+          "reason": "No CMU tie."
+        },
+        {
+          "candidate": "2026 Nobel laureates named by NSF (Robert E. Hall, Woodford, Halzen, Deisseroth, Hegemann, Nagel)",
+          "reason": "No CMU tie found; not on the cmu.edu list."
+        },
+        {
+          "candidate": "Alvin Roth",
+          "reason": "Pitt, not CMU."
+        }
+      ]
+    }
+  ]
+}
