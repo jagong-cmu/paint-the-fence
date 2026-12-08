@@ -39,7 +39,7 @@ const HEIGHT = { freshman: 0.16, tryhard: 0.3, upper: 0.46, grad: 0.63, tenured:
 // dock (rest, measured), rising toward the top (peak) so the result and the Fence fit underneath.
 let rest = 0.62;
 let peak = 0.35;
-const TAKEOVER_EXTRA = 104; // the takeover's padding plus the row under the Fence that holds the Next button
+const TAKEOVER_EXTRA = 160; // the takeover's padding, the question above the Fence (up to 2 lines) and the row under it that holds the Next button
 let cap = 1; // during a reveal: the lowest the climber may sit, so the result and the Fence never hide them
 const cameraAt = (t) => Math.min(rest + (peak - rest) * t, cap);
 // Slow on purpose: the climb and the paint are the show, and they cannot be skipped.
@@ -269,7 +269,7 @@ function layout() {
 
   // The Fence takeover: as big as fits. Phones crop its ends so it still fills the screen.
   let p = narrow ? Math.min((vh * 0.28) / 66, (vw * 1.4) / 160) : Math.min((vh * 0.45) / 66, (vw * 0.92) / 160);
-  p = Math.max(1, Math.min(p, (vh - 340) / 66)); // short screens: leave room for the HUD and the result
+  p = Math.max(1, Math.min(p, (vh - 396) / 66)); // short screens: leave room for the HUD and the result
   if (p >= 3) p = Math.floor(p * 2) / 2; // half-pixel steps keep the pixel art even
   root.style.setProperty('--fence-w', `${Math.round(160 * p)}px`);
   G.fenceH = Math.round(66 * p);
@@ -793,6 +793,7 @@ function submit() {
   const tier = r.tier ? TIERS[r.tier] : MISS;
   $('reveal-round').textContent = roundLabel(results.length);
   $('reveal-prompt').textContent = p.q;
+  $('takeover-q').textContent = p.q; // the question stays in view above the Fence
   $('reveal-tier').textContent = tier.name;
   $('reveal-answer').textContent = r.answer ? `“${r.answer}”` : '(no answer)';
   $('reveal-points').textContent = `+${r.points}`;
