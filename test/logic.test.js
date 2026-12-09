@@ -44,6 +44,62 @@ test('judge: blank and unknown answers miss', () => {
   assert.deepEqual(judge(bridges, 'Golden Gate'), { tier: null, answer: 'Golden Gate', points: 0 });
 });
 
+// Real guesses players typed that bounced (Dec 2026 logs), and what they should have been.
+const prompt = (start) => PROMPTS.find((p) => p.q.startsWith(start));
+test('judge: word order, filler words, plurals and kind-of-thing words do not matter', () => {
+  const orgs = prompt('Name a CMU student organization');
+  assert.equal(judge(orgs, 'k circle').answer, 'Circle K');
+  assert.equal(judge(orgs, 'cmu grappling club').answer, 'Grappling Club');
+  assert.equal(judge(orgs, 'cmu witchcraft society').answer, 'Witchcraft@CMU');
+  assert.equal(judge(orgs, 'wushu').answer, 'CMU Wushu Club');
+  assert.equal(judge(orgs, 'star wars club').answer, 'CMU Star Wars');
+  assert.equal(judge(orgs, 'cmu vegans').answer, 'CMU Vegan Society');
+  assert.equal(judge(prompt('Name a street on'), 'beeler ave').answer, 'Beeler Street');
+  assert.equal(judge(prompt('Name a CMU residence'), 'spirit hall').answer, 'Spirit House');
+  assert.equal(judge(prompt('Name a former name'), 'industry hall').answer, 'Industries Hall');
+  assert.equal(judge(prompt('Name a Booth'), 'best dog house').answer, 'Doghouse');
+  assert.equal(judge(prompt('Name something CMU students complain'), 'bad weather').answer, 'Weather');
+  assert.equal(judge(prompt('Name a place to study'), 'gates 6721').answer, 'Gates Hillman Center', 'a room number');
+  assert.equal(judge(prompt('Name a CMU course ('), 'ethics and safety in chemical engineering').answer, '06-362 Ethics and Safety for Chemical Engineering');
+});
+
+test('judge: swapped letters, sound-alike spellings and long answers with several typos', () => {
+  assert.equal(judge(prompt('Name a place to study'), 'dohrety').answer, 'Doherty Hall');
+  assert.equal(judge(prompt('Name a sport CMU'), 'firsbee').answer, 'Ultimate Frisbee');
+  assert.equal(judge(prompt('Name a Pittsburgh sports team'), 'penginus').answer, 'Pittsburgh Penguins');
+  assert.equal(judge(prompt('Name a CMU major'), 'archeticure').answer, 'Architecture');
+  assert.equal(judge(prompt('Name a CMU professor'), 'jayson lee').answer, 'Jason Li');
+  assert.equal(judge(prompt('Name a famous Pittsburgher'), 'andy whorhal').answer, 'Andy Warhol');
+  assert.equal(judge(prompt('Name a Pittsburgh skyscraper'), 'himark').answer, 'Fifth Avenue Place');
+  assert.equal(judge(prompt('Name a CMU student organization'), 'student uses data for social good').answer, 'Students Using Data for Social-Good');
+  assert.equal(judge(prompt('Name a Pittsburgh neighborhood'), 'morewood').tier, null, 'Morewood does not sound like Homewood');
+  assert.equal(judge(prompt('Name a CMU major'), 'gender studies').tier, null, 'not German Studies');
+});
+
+test('judge: a part of an answer, or an answer inside a longer phrase, when nothing else fits', () => {
+  assert.equal(judge(prompt('Name a CMU course ('), 'weapons of mass destruction').answer, '79-145 Genocide and Weapons of Mass Destruction');
+  assert.equal(judge(prompt('Name a CMU course ('), 'doomscroll').answer, '88-310 Doomscroll: Understanding the Platforms That Understand Us', 'a title before its subtitle');
+  assert.equal(judge(prompt('Name a CMU student organization'), 'tartan links').answer, 'Tartan Links Golf Club');
+  assert.equal(judge(prompt('Name a Pittsburgh neighborhood'), 'highland').answer, 'Highland Park');
+  assert.equal(judge(prompt('Name a musician'), 'noah ka').answer, 'Noah Kahan', 'the clock ran out mid-word');
+  assert.equal(judge(prompt('Name a 15-122'), 'reversed linked list').answer, 'Linked lists');
+  assert.equal(judge(prompt('Name a CMU tradition'), 'fsl midnight breakfast').answer, 'Almost Midnight Breakfast');
+  assert.equal(judge(prompt('Name a Pittsburgh concert'), 'heinz chapel').tier, null, 'mostly not Heinz Hall');
+  assert.equal(judge(prompt('Name a Buggy'), 'heat the wheel').tier, null, 'two Buggy terms');
+  assert.equal(judge(prompt('Name a CMU course ('), 'ideate portal').tier, null, 'many IDeATe Portal courses');
+  assert.equal(judge(prompt('Name a CMU course ('), 'intro t').tier, null);
+  assert.equal(judge(prompt('Name a robot'), 'mars rover').tier, null);
+});
+
+test('judge: a guess that fits several answers misses, and says so', () => {
+  const steelers = prompt('Name a Pittsburgh Steelers');
+  for (const name of ['james', 'ryan', 'john']) assert.deepEqual(judge(steelers, name), { tier: null, answer: name, points: 0, vague: true });
+  assert.equal(judge(steelers, 'harison').answer, 'James Harrison');
+  assert.equal(judge(prompt('Name a Pittsburgh mayor'), "o'connor").vague, true, 'Bob or Corey');
+  assert.equal(judge(prompt('Name a Pittsburgh newspaper'), 'pitt').vague, true);
+  assert.equal(judge(prompt('Name a former name'), 'industrial').tier, null, 'a word of three other answers, not a typo of Industries Hall');
+});
+
 test('prompt bank is well-formed', () => {
   assert.ok(PROMPTS.length >= ROUNDS);
   for (const p of PROMPTS) {

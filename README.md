@@ -56,10 +56,17 @@ The maximum is 700 per day. Final bands: 0–150 Plaid, 151–250 Piping, 251–
 Matching is generous:
 - case, punctuation, accents and a leading "the" are ignored;
 - every answer has aliases (`Gates|GHC|Gates Hillman`);
-- small typos are forgiven: 1 edit for 5+ characters, 2 edits for 9+;
-- an unfinished answer counts when at least 75% of it is typed and at most 3 letters (or 20% of it) are missing: "skateboard" scores Skateboarding, "Hunt Librar" scores Hunt Library, but "Carnegie Mellon University" is not the Carnegie Mellon University Math Club. A finished answer with a typo beats one the input merely starts;
+- typos are forgiven, more on longer answers: one slip for 4 characters, 1 edit for 5–8, 2 for 9–15, 3 for 16–23, 4 for 24+. Two swapped letters ("dohrety") or a neighbouring key ("a0ex") counts as less than a full edit;
+- spelling it the way it sounds counts: "jayson lee" scores Jason Li, "himark" the Highmark Building;
+- words are matched in any order, plurals and common abbreviations are evened out (Ave/Avenue, centre/center, tech/technology), and filler like "the", "CMU" or "best" is ignored: "k circle" is Circle K, "cmu grappling club" is Grappling Club, "best dog house" is Doghouse;
+- the last word can be swapped or left off when it is just the kind of thing many answers here end with: "wushu" is CMU Wushu Club, "beeler ave" is Beeler Street, "spirit hall" is Spirit House. A room number is ignored too ("gates 6721");
+- a part of an answer counts when it is most of it, spelled right, and no other answer has it: "tartan links" is Tartan Links Golf Club, "weapons of mass destruction" is the course 79-145 Genocide and Weapons of Mass Destruction, and a course counts by its title before the colon ("doomscroll");
+- an answer inside a longer phrase counts when it is most of what was typed and the extra words are not part of another answer: "seasonal depression" is Mental health, but "heinz chapel" is not Heinz Hall and "heat the wheel" (two Buggy terms) misses;
+- an unfinished answer counts when at least 75% of it is typed and at most 3 letters (or 20% of it) are missing: "skateboard" scores Skateboarding, "Hunt Librar" scores Hunt Library, but "Carnegie Mellon University" is not the Carnegie Mellon University Math Club. A finished answer with a typo beats one the input merely starts. The last word may also be cut short: "noah ka" is Noah Kahan;
 - typos are never forgiven on anything containing digits, since 15-112 and 15-122 are different courses;
-- a typo equally close to two different answers ("romer": Romero or Bomer?) is a miss, not a coin flip.
+- a guess that fits two different answers about equally ("romer": Romero or Bomer? "o'connor": Bob or Corey?) is a miss, not a coin flip. The game then says "More than one answer fits. Be more specific." instead of "Not on the list", so "james" among Steelers asks for a last name.
+
+`node scripts/autocorrect-report.js` replays every guess the live store logged through the matcher and lists the bounces it would now accept, so a change to matching can be checked against what players really typed.
 
 ## Adding prompts
 
