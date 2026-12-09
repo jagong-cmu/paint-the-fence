@@ -619,6 +619,43 @@ test('admin stats: a game played shows up as a player, its answers, and what bou
   await expect(page.locator('#table-recent')).toContainText(pick(p, 'freshman'));
 });
 
+test('admin: player reports are listed by kind; a missing answer can be added from one, the rest dismissed', async ({ page, request }) => {
+  await page.unroute('**/api/learned');
+  const q = PROMPTS[1].q;
+  const tag = Date.now().toString(36);
+  const missing = `zzreport${tag}`;
+  const note = `The wording is off ${tag}`;
+  expect((await request.get('/api/reports')).status()).toBe(401); // reading them needs the password
+  expect((await request.post('/api/reports', { data: { kind: 'missing', q, answer: missing, note: 'It is a real place', day: 3 } })).status()).toBe(200);
+  expect((await request.post('/api/reports', { data: { kind: 'question', q, answer: '', note } })).status()).toBe(200);
+
+  await page.goto('/admin.html');
+  await page.locator('#pw').fill('local');
+  await page.locator('#unlock button').click();
+  await page.getByRole('button', { name: 'Reports' }).click();
+  const noteRow = page.locator('#table-reports tbody tr').filter({ hasText: note });
+  await expect(noteRow).toContainText('Question problem');
+  await expect(noteRow).toContainText(q);
+  const missingRow = page.locator('#table-reports tbody tr').filter({ has: page.locator(`input[value="${missing}"]`) });
+  await expect(missingRow).toContainText('It is a real place');
+
+  await page.locator('#report-kinds').getByRole('button', { name: /Question problem/ }).click(); // filter by kind
+  await expect(missingRow).toHaveCount(0);
+  await noteRow.getByRole('button', { name: 'Dismiss' }).click();
+  await expect(noteRow).toHaveCount(0);
+  await page.locator('#report-kinds').getByRole('button', { name: /All/ }).click();
+
+  await missingRow.locator('select').selectOption('tenured');
+  await missingRow.getByRole('button', { name: 'Add' }).click();
+  await expect(page.locator('#reports-status')).toContainText(`Added "${missing}"`);
+  await expect(missingRow).toHaveCount(0); // adding it clears the report
+  await page.getByRole('button', { name: 'Refresh' }).click();
+  await expect(page.locator('#table-reports')).not.toContainText(note); // gone for good
+  await expect(page.locator('#table-reports')).not.toContainText('It is a real place');
+  const added = (await (await page.request.get('/api/learned')).json()).answers;
+  expect(added.some((x) => x.q === q && x.a === missing && x.tier === 'tenured')).toBe(true);
+});
+
 test('learned answers: 6 different players typing an unlisted answer makes it Plaid; admin can remove it for good', async ({ page }) => {
   await page.unroute('**/api/learned');
   await page.goto('/');

@@ -8,6 +8,7 @@ import { fileURLToPath } from 'node:url';
 import { bucketOf, distribution, validSubmission } from '../scores.js';
 import { dayNumber } from '../logic.js';
 import { cleanReport } from '../reports.js';
+import { listed, SHOW } from '../api/reports.js';
 import PROMPTS from '../prompts.js';
 import { cleanPicks, publicDay, MAX_RANGE } from '../schedule.js';
 import { cleanEvent, eventCommands, summaryCommands, summarize } from '../stats.js';
@@ -36,20 +37,26 @@ async function scores(req, res, url) {
   return send(200, distribution(counts));
 }
 
-// Stand-in for api/reports.js: keeps reports in memory, and (local only) lists them on GET.
+// Stand-in for api/reports.js: keeps reports in memory as the stored strings; GET and DELETE need the admin password.
 const reportList = [];
 const QUESTIONS = new Set(PROMPTS.map((p) => p.q));
 async function reports(req, res) {
   const send = (status, body) => res.writeHead(status, { 'Content-Type': 'application/json', 'Cache-Control': 'no-store' }).end(JSON.stringify(body));
-  if (req.method === 'GET') return send(200, reportList);
-  if (req.method !== 'POST') return send(405, { error: 'method not allowed' });
+  if (!['GET', 'POST', 'DELETE'].includes(req.method)) return send(405, { error: 'method not allowed' });
+  if (req.method !== 'POST' && req.headers['x-admin-key'] !== ADMIN) return send(401, { error: 'wrong password' });
+  if (req.method === 'GET') return send(200, { reports: listed(reportList.slice(0, SHOW)), total: reportList.length });
   let body = '';
   for await (const chunk of req) body += chunk;
   let parsed;
   try { parsed = JSON.parse(body); } catch { parsed = null; }
+  if (req.method === 'DELETE') {
+    const i = typeof parsed?.raw === 'string' ? reportList.indexOf(parsed.raw) : -1;
+    if (i >= 0) reportList.splice(i, 1);
+    return send(200, { removed: i >= 0 ? 1 : 0 });
+  }
   const report = cleanReport(parsed, QUESTIONS);
   if (!report) return send(400, { error: 'bad report' });
-  reportList.unshift(report);
+  reportList.unshift(JSON.stringify(report));
   console.log(`report: ${report.kind} · ${report.q} · ${report.answer} ${report.note}`);
   return send(200, { ok: true });
 }

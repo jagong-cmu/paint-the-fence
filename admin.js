@@ -276,11 +276,13 @@ document.querySelectorAll('#tabs button').forEach((b) => b.addEventListener('cli
   document.querySelectorAll('#tabs button').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
   $('view-picks').hidden = b.dataset.view !== 'picks';
   $('view-stats').hidden = b.dataset.view !== 'stats';
+  $('view-reports').hidden = b.dataset.view !== 'reports';
   if (b.dataset.view === 'stats' && !statsLoaded) loadStats();
+  if (b.dataset.view === 'reports' && !reportsLoaded) loadReports();
 }));
-document.querySelectorAll('.stats-bar .seg button').forEach((b) => b.addEventListener('click', () => {
+document.querySelectorAll('#view-stats .stats-bar .seg button').forEach((b) => b.addEventListener('click', () => {
   span = Number(b.dataset.span);
-  document.querySelectorAll('.stats-bar .seg button').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+  document.querySelectorAll('#view-stats .stats-bar .seg button').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
   loadStats();
 }));
 $('refresh').addEventListener('click', () => loadStats());
@@ -357,39 +359,102 @@ function renderMissed() {
   for (const x of lastStats.typed) if (x.r === 'miss') put(x.q, x.a, x.n, 'Out of time');
   const list = [...rows.values()].sort((a, b) => b.n - a.n);
   $('table-bounced').replaceChildren(table(['Answer (fix the spelling, pick a rarity, Add)', 'Prompt', 'Times'], list.map((x) => {
-    const text = Object.assign(el('input', 'answer-edit'), { type: 'text', defaultValue: x.a, maxLength: 60 }); // stats keep it lowercase: fix the spelling first
-    text.setAttribute('aria-label', `Answer to add for ${x.q}`);
-    const pick = el('select');
-    pick.setAttribute('aria-label', `Rarity for ${x.a}`);
-    for (const t of ADDABLE) pick.append(Object.assign(el('option', '', TIERS[t].name), { value: t }));
-    const b = el('button', 'btn', 'Add');
-    b.setAttribute('aria-label', `Add ${x.a} to ${x.q}`);
-    b.addEventListener('click', async () => {
-      b.disabled = true;
-      pick.disabled = true;
-      text.disabled = true;
-      try {
-        const res = await fetch('./api/learned', { method: 'POST', headers: { 'Content-Type': 'application/json', 'x-admin-key': key }, body: JSON.stringify({ q: x.q, a: text.value, tier: pick.value }) });
-        const data = await res.json().catch(() => ({}));
-        if (!res.ok) throw new Error(data.error || `error ${res.status}`);
-        $('missed-status').textContent = `Added "${data.a}" as ${TIERS[data.tier].name}. It counts in the game within a minute.`;
-        loadLearned(); // refreshes both tables: it moves from here to Added answers
-      } catch (e) {
-        b.disabled = false;
-        pick.disabled = false;
-        text.disabled = false;
-        $('missed-status').textContent = `Couldn't add it: ${e.message}`;
-      }
-    });
+    const add = addRow(x.q, x.a, 'missed-status', () => loadLearned()); // refreshes both tables: it moves from here to Added answers
     const prompt = el('span', '', x.q);
     const how = el('span', 'muted fine', ` · ${[...x.how].join(', ')}`);
     const cell = el('span');
     cell.append(prompt, how);
-    const add = el('span', 'add-row'); // wraps on a phone
-    add.append(text, pick, b);
     return [add, cell, num(x.n)];
   }), [2]));
 }
+
+// An editable answer, a rarity picker and an Add button that teaches the game that answer (api/learned.js).
+function addRow(q, a, statusId, done) {
+  const text = Object.assign(el('input', 'answer-edit'), { type: 'text', defaultValue: a, maxLength: 60 }); // stats keep it lowercase: fix the spelling first
+  text.setAttribute('aria-label', `Answer to add for ${q}`);
+  const pick = el('select');
+  pick.setAttribute('aria-label', `Rarity for ${a}`);
+  for (const t of ADDABLE) pick.append(Object.assign(el('option', '', TIERS[t].name), { value: t }));
+  const b = el('button', 'btn', 'Add');
+  b.setAttribute('aria-label', `Add ${a} to ${q}`);
+  const lock = (on) => { b.disabled = on; pick.disabled = on; text.disabled = on; };
+  b.addEventListener('click', async () => {
+    lock(true);
+    try {
+      const res = await fetch('./api/learned', { method: 'POST', headers: { 'Content-Type': 'application/json', 'x-admin-key': key }, body: JSON.stringify({ q, a: text.value, tier: pick.value }) });
+      const data = await res.json().catch(() => ({}));
+      if (!res.ok) throw new Error(data.error || `error ${res.status}`);
+      $(statusId).textContent = `Added "${data.a}" as ${TIERS[data.tier].name}. It counts in the game within a minute.`;
+      done?.(data);
+    } catch (e) {
+      lock(false);
+      $(statusId).textContent = `Couldn't add it: ${e.message}`;
+    }
+  });
+  const row = el('span', 'add-row'); // wraps on a phone
+  row.append(text, pick, b);
+  return row;
+}
+
+// ---- player reports (the game's "Report a problem" form) ----
+const REPORT_KIND = { missing: 'Missing answer', wrong: 'Wrong answer', question: 'Question problem' };
+let reportsLoaded = false;
+let reportList = [];
+let reportKind = 'all';
+
+async function loadReports() {
+  $('reports-status').textContent = 'Loading…';
+  try {
+    const res = await fetch('./api/reports', { headers: { 'x-admin-key': key } });
+    const data = await res.json().catch(() => ({}));
+    if (!res.ok) throw new Error(data.error || `error ${res.status}`);
+    reportsLoaded = true;
+    reportList = data.reports ?? [];
+    renderReports();
+    const more = data.total > reportList.length ? ` (the newest ${reportList.length} of ${data.total})` : '';
+    $('reports-status').textContent = `${reportList.length} open${more} · updated ${new Date().toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' })}`;
+  } catch (e) {
+    $('reports-status').textContent = `Couldn't load reports: ${e.message}`;
+  }
+}
+
+async function dismiss(r) {
+  const res = await fetch('./api/reports', { method: 'DELETE', headers: { 'Content-Type': 'application/json', 'x-admin-key': key }, body: JSON.stringify({ raw: r.raw }) });
+  if (!res.ok) throw new Error(`error ${res.status}`);
+  reportList = reportList.filter((x) => x !== r);
+  renderReports();
+}
+
+function renderReports() {
+  for (const b of document.querySelectorAll('#report-kinds button')) {
+    const k = b.dataset.kind;
+    const n = k === 'all' ? reportList.length : reportList.filter((r) => r.kind === k).length;
+    b.textContent = `${k === 'all' ? 'All' : REPORT_KIND[k]} (${n})`;
+    b.setAttribute('aria-pressed', String(k === reportKind));
+  }
+  const shown = reportList.filter((r) => reportKind === 'all' || r.kind === reportKind);
+  $('table-reports').replaceChildren(table(['Report', 'Prompt', 'When', ''], shown.map((r) => {
+    const what = el('div', 'report');
+    what.append(el('span', `chip kind-${r.kind}`, REPORT_KIND[r.kind] ?? r.kind));
+    const known = byQ.has(r.q);
+    if (r.kind === 'missing' && r.answer && known) {
+      what.append(addRow(r.q, r.answer, 'reports-status', () => dismiss(r).catch(() => {}))); // adding it settles the report
+    } else if (r.answer) {
+      what.append(el('span', 'report-answer', `"${r.answer}"`));
+    }
+    if (r.note) what.append(el('p', 'report-note', r.note));
+    const when = el('span', 'muted', [r.at ? ago(Date.parse(r.at)) : '', r.day ? `day ${r.day}` : ''].filter(Boolean).join(' · '));
+    const b = el('button', 'btn ghost', 'Dismiss');
+    b.setAttribute('aria-label', `Dismiss report about ${r.q}`);
+    b.addEventListener('click', async () => {
+      b.disabled = true;
+      try { await dismiss(r); } catch (e) { b.disabled = false; $('reports-status').textContent = `Couldn't dismiss it: ${e.message}`; }
+    });
+    return [what, known ? r.q : `${r.q} (no longer in the game)`, when, b];
+  })));
+}
+document.querySelectorAll('#report-kinds button').forEach((b) => b.addEventListener('click', () => { reportKind = b.dataset.kind; renderReports(); }));
+$('reports-refresh').addEventListener('click', () => loadReports());
 
 function table(head, rows, numeric = []) {
   if (!rows.length) return el('p', 'empty-note', 'Nothing yet.');
