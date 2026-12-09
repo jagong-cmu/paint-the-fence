@@ -374,6 +374,30 @@ test('share falls back to showing the text when the clipboard is blocked', async
   await expect(page.locator('#share-status')).toContainText('Mellion #3 · 100/700 coats');
 });
 
+test('share images: a round card from the reveal and a stats card from the end screen (downloads where there is no share sheet)', async ({ page }) => {
+  const isPng = async (d) => {
+    const bytes = await (await import('node:fs/promises')).readFile(await d.path());
+    expect(bytes.subarray(1, 4).toString()).toBe('PNG');
+    expect(bytes.length).toBeGreaterThan(10_000);
+  };
+  await page.goto('/');
+  await page.locator('#begin').click();
+  const p = await currentPrompt(page);
+  await submit(page, pick(p, 'grad'));
+  await finishReveal(page);
+  const [round] = await Promise.all([page.waitForEvent('download'), page.locator('#share-round').click()]);
+  expect(round.suggestedFilename()).toBe('mellion-3-prompt-1.png');
+  await isPng(round);
+  await expect(page.locator('#share-round')).toHaveText('Saved!');
+
+  await seed(page);
+  await page.goto('/');
+  await expect(page.locator('#summary')).toBeVisible();
+  const [day] = await Promise.all([page.waitForEvent('download'), page.locator('#share-image').click()]);
+  expect(day.suggestedFilename()).toBe('mellion-3.png');
+  await isPng(day);
+});
+
 test('reduced motion: no flight, but the Fence still paints', async ({ page }) => {
   await page.emulateMedia({ reducedMotion: 'reduce' });
   await page.goto('/');
@@ -468,7 +492,7 @@ test('blocked storage (private mode) still plays', async ({ page }) => {
 });
 
 test('static assets and 404s', async ({ request }) => {
-  for (const [path, type] of [['/', 'text/html'], ['/index.html', 'text/html'], ['/style.css', 'text/css'], ['/game.js', 'text/javascript'], ['/logic.js', 'text/javascript'], ['/prompts.js', 'text/javascript']]) {
+  for (const [path, type] of [['/', 'text/html'], ['/index.html', 'text/html'], ['/style.css', 'text/css'], ['/game.js', 'text/javascript'], ['/logic.js', 'text/javascript'], ['/share-card.js', 'text/javascript'], ['/prompts.js', 'text/javascript']]) {
     const res = await request.get(path);
     expect(res.status(), path).toBe(200);
     expect(res.headers()['content-type'], path).toBe(type);

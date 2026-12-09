@@ -3,6 +3,7 @@ import { createPainter } from './paint.js';
 import { BUCKETS, bucketLabel, bucketOf, standing } from './scores.js';
 import { resolveDay } from './schedule.js';
 import { mergeLearned } from './learned.js';
+import { roundCard, dayCard, shareImage } from './share-card.js';
 import { ROUNDS, SECONDS, TIERS, TIER_ORDER, MISS, band, judge, dayNumber, dailyPrompts, randomPrompts, shareText } from './logic.js';
 
 const $ = (id) => document.getElementById(id);
@@ -973,6 +974,35 @@ $('share').addEventListener('click', async () => {
   } catch {
     $('share-status').textContent = text; // clipboard blocked: show it so they can copy by hand
   }
+});
+
+// Share images: one round's result (from the reveal), or the day's stats with no answers (from the end screen).
+const shareUrl = () => location.host + location.pathname.replace(/\/index\.html$/, '/').replace(/\/$/, '') + (unlimited ? '/?unlimited' : '');
+async function shareFrom(button, make, filename, text) {
+  if (button.disabled) return;
+  const was = button.textContent;
+  button.disabled = true;
+  try {
+    const done = await shareImage(await make(), filename, text);
+    button.textContent = done === 'saved' ? 'Saved!' : done === 'shared' ? 'Shared!' : was;
+  } catch {
+    button.textContent = 'Could not share';
+  }
+  button.disabled = false;
+  setTimeout(() => { button.textContent = was; }, 2000);
+}
+$('share-round').addEventListener('click', (e) => {
+  const n = results.length - 1;
+  const r = results[n];
+  const name = r.tier ? TIERS[r.tier].name : MISS.name;
+  shareFrom(e.currentTarget, () => roundCard({ q: prompts[n].q, answer: r.answer, tier: r.tier, points: r.points, label, round: n + 1, url: shareUrl() }),
+    `mellion-${unlimited ? 'unlimited' : day}-prompt-${n + 1}.png`, `${name} on Mellion ${label}: ${location.origin}${location.pathname}`);
+});
+$('share-image').addEventListener('click', (e) => {
+  const score = total();
+  const b = band(Math.round((score / (maxScore() || 1)) * ROUNDS * TIERS.scotty.points));
+  shareFrom(e.currentTarget, () => dayCard({ results, label, score, max: maxScore(), band: b, heights: HEIGHT, url: shareUrl() }),
+    `mellion-${unlimited ? 'unlimited' : day}.png`, shareText(label, results, location.origin + location.pathname + (unlimited ? '?unlimited' : ''), maxScore()));
 });
 
 // ---- Report form: suggest a missing answer, flag a wrong one, or flag the question ----

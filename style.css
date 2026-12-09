@@ -444,6 +444,7 @@ body.summing .rail { display: none; } /* the pole is in the panel now, large */
 .recap p { margin: 4px 0; overflow-wrap: anywhere; }
 .recap-q { color: var(--gold); }
 .share-status { white-space: pre-wrap; }
+.share-row { display: flex; flex-wrap: wrap; gap: 14px; }
 
 /* ---- The Fence takeover ---- */
 .takeover {

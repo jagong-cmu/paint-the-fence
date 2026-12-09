@@ -106,7 +106,10 @@
         </div>
         <h2 class="recap-title">Round by round</h2>
         <ol id="recap" class="recap"></ol>
-        <button id="share" class="btn">Copy results</button>
+        <div class="share-row">
+          <button id="share" class="btn">Copy results</button>
+          <button id="share-image" class="btn">Share image</button>
+        </div>
         <p id="share-status" class="muted share-status" role="status"></p>
         <p class="links"><a class="alt-mode" href="./?unlimited"></a></p>
       </div>
@@ -154,6 +157,7 @@
       </svg>
       <div class="takeover-row">
         <p id="reveal-note" class="reveal-note" aria-hidden="true"></p>
+        <button id="share-round" class="link-btn" type="button">Share</button>
         <button id="report-round" class="link-btn" type="button">Suggest an answer / report</button>
         <button class="link-btn stop-run" type="button" hidden>Stop &amp; see score</button>
         <button id="next" class="btn"></button>
