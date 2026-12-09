@@ -39,6 +39,11 @@ const maxScore = () => (unlimited ? results.length : ROUNDS) * TIERS.scotty.poin
 const CLIMB = ROUNDS * TIERS.scotty.points;
 const heightOf = (score) => Math.min(1, score / CLIMB);
 const MARKS = Array.from({ length: CLIMB / 100 }, (_, i) => (i + 1) * 100); // a marker every 100 ft
+// How tall the climb is drawn: every 100 ft is this many screen heights, whatever the screen. A One in a
+// Mellion carries you more than a screen up and a Plaid an eighth of one, so every answer visibly moves you.
+// (Fitting all 700 ft into ~2 screens made a Mellion a third of a screen and a Plaid a few pixels.)
+const SCREENS_PER_100FT = 1.25;
+const TICK_FT = 10; // a small tick up the pole every 10 ft, so even a Plaid climbs past one
 const HEIGHT = Object.fromEntries(TIER_ORDER.map((tier) => [tier, TIERS[tier].points / TIERS.scotty.points])); // one answer's climb, for the share card's bars
 // Where the camera keeps the climber, as a fraction down the screen: at the base, just above the
 // dock (rest, measured), rising toward the top (peak) so the result and the Fence fit underneath.
@@ -48,7 +53,8 @@ const TAKEOVER_EXTRA = 160; // the takeover's padding, the question above the Fe
 let cap = 1; // during a reveal: the lowest the climber may sit, so the result and the Fence never hide them
 const cameraAt = (t) => Math.min(rest + (peak - rest) * t, cap);
 // Slow on purpose: the climb and the paint are the show, and they cannot be skipped.
-const climbMs = (dist) => 1200 + 2600 * dist; // a One in a Mellion takes ~4s to reach the top
+// By the feet climbed: a Plaid ~1.2s, a One in a Mellion ~2.5s, and never more than 4.5s (the end screen's climb).
+const climbMs = (dist) => Math.min(4500, 1100 + 14 * dist * CLIMB);
 const PAINT_ENTER = reduceMotion ? 0 : 450; // the Fence grows up from the bottom before the first bucket lands
 
 let results = (!unlimited && load()) || [];
@@ -256,8 +262,9 @@ function layout() {
   const u = Math.max(3, Math.round(Math.min(vw / 256, vh / 160)));
   const W = Math.ceil(vw / u);
   const H = Math.ceil(vh / u);
-  const TH = H + Math.round(H * 2.2); // the top of the pole starts well out of view
   const lawn = Math.round(H * (narrow ? 0.8 : 0.62)); // deep enough that the camera can lift the climber above a tall dock, or a phone's result panel
+  const climb = Math.round((CLIMB / 100) * SCREENS_PER_100FT * H); // the pole's height: see SCREENS_PER_100FT
+  const TH = Math.round(H * 0.36) + climb + lawn - Math.round(lawn * 0.1); // the top of the pole starts many screens out of view
   const ground = TH - lawn;
   const lean = Math.round(W * 0.04);
   const pole = [ // centre stage, leaning gently into the sky
@@ -301,7 +308,8 @@ function buildWorld() {
     sky.append(svgEl('rect', { x: 0, y: Math.floor((ground * i) / bands), width: W, height: Math.ceil(ground / bands) + 1, fill: `rgb(${c})` }));
   }
   const stars = svgEl('g', { class: 'stars' });
-  for (let i = 0; i < W / 3; i++) stars.append(R(Math.floor(rand() * W), Math.floor(rand() * H * 0.9), 1, 1));
+  const night = Math.round(ground * 0.45); // stars come out over the upper sky, thinning as it lightens
+  for (let i = 0, n = Math.round((W / 3) * (night / H)); i < n; i++) stars.append(R(Math.floor(rand() * W), Math.floor(night * rand() ** 1.6), 1, 1));
 
   const sun = svgEl('g', { class: 'sun' });
   const r = Math.max(5, Math.round(H * (narrow ? 0.03 : 0.05)));
@@ -390,6 +398,11 @@ function buildWorld() {
 
   // A sign every 100 ft up the pole.
   const signs = svgEl('g', { class: 'signs' });
+  for (let ft = TICK_FT; ft < CLIMB; ft += TICK_FT) {
+    if (ft % 100 === 0) continue; // the 100 ft signs below
+    const m = along(heightOf(ft));
+    signs.append(R(Math.round(m.x) + s + 2, Math.round(m.y), ft % 50 ? 4 : 6, 1, 'tick'));
+  }
   for (const ft of MARKS) {
     const m = along(heightOf(ft));
     const [x, y] = [Math.round(m.x) + s + 2, Math.round(m.y)];
@@ -488,7 +501,7 @@ function jumpDown() {
   const p0 = along(from);
   const base = along(0);
   const top = along(1);
-  const dur = 650 + 650 * from;
+  const dur = 700 + 1300 * from; // the pole is many screens tall now: a long fall gets a little longer
   const hop = 8 * s + 10 * s * from; // the spring off the pole
   const swing = W * (0.08 + 0.1 * from); // out over the lawn, away from the pole
   const spins = from > 0.55 ? 1 : 0; // a flip on the big drops

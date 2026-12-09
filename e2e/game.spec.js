@@ -6,7 +6,7 @@ import { dailyPrompts, judge, norm, shareText, TIERS } from '../logic.js';
 const NOW = new Date(2026, 11, 3, 12, 0, 0); // daily climb #3
 const TODAY = 3;
 const feetFor = (score) => Math.min(score, 700); // every point is a foot; the top of the sculpture is 700 ft
-const climbMs = (feet) => 1200 + 26 * feet; // climbMs in game.js
+const climbMs = (feet) => Math.min(4500, 1100 + 14 * feet); // climbMs in game.js
 const PAINT_ENTER = 450; // PAINT_ENTER in game.js; the buckets then take about 3.5s
 const OTHERS = [1, 2, 4, 6, 8, 7, 5, 3, 2, 1, 1, 0, 0, 0, 0]; // players per 50-point bar
 const first = (answer) => answer.split('|')[0];
@@ -104,7 +104,7 @@ test('full daily game: result is instant, the climb adds up over the game, the F
     await expect(page.locator('#next')).not.toBeFocused();
 
     // Then the Fence slides up and buckets of paint land on it, in patches.
-    await page.clock.runFor((tier ? climbMs(points / 7) : 0) + PAINT_ENTER + 700); // a few throws in
+    await page.clock.runFor((tier ? climbMs(points) : 0) + PAINT_ENTER + 700); // a few throws in
     await expect(page.locator('#takeover')).toHaveClass(/up/);
     const mid = await painted(page);
     if (tier) expect(mid, 'partly painted').toBeGreaterThan(0), expect(mid).toBeLessThan(100);
