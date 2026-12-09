@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import PROMPTS from '../prompts.js';
-import { judge, entries, dailyPrompts, randomPrompts, dayNumber, band, shareText, ROUNDS, TIER_ORDER } from '../logic.js';
+import { judge, entries, dailyPrompts, randomPrompts, dayNumber, shareText, ROUNDS, TIER_ORDER } from '../logic.js';
 
 const bridges = PROMPTS.find((p) => p.q === 'Name a Pittsburgh bridge');
 const courses = PROMPTS.find((p) => p.q.startsWith('Name a CMU course'));
@@ -101,16 +101,9 @@ test('dayNumber counts local days from 2026-12-01', () => {
   assert.equal(dayNumber(new Date(2020, 0, 1)), 1);
 });
 
-test('score bands and share text', () => {
-  assert.equal(band(0).tier, 'freshman');
-  assert.equal(band(69).tier, 'freshman');
-  assert.equal(band(105).tier, 'tryhard');
-  assert.equal(band(419).tier, 'upper');
-  assert.equal(band(420).tier, 'grad');
-  assert.equal(band(699).tier, 'tenured');
-  assert.equal(band(700).tier, 'scotty');
+test('share text', () => {
   const text = shareText('#3', [{ tier: 'scotty', points: 100 }, { tier: null, points: 0 }], 'https://x');
-  assert.equal(text, 'Mellion #3 · 100/700 coats\n🟥⬛\nhttps://x');
+  assert.equal(text, 'Mellion #3 · climbed 100 ft of 700\n🟥⬛\nhttps://x');
 });
 
 test('quality gate: every prompt in the game has more than 15 answers', () => {

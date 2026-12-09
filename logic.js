@@ -16,22 +16,6 @@ export const TIERS = {
 export const TIER_ORDER = Object.keys(TIERS);
 export const MISS = { name: 'Miss', points: 0, emoji: '⬛' };
 
-// The final rating is the zone of Walking to the Sky you finish in. Each tier's line is where seven answers at
-// that tier would take you (Fence-worthy: 7 × 60 = 420), so only seven Mellions reach the top.
-const VERDICT = {
-  scotty: 'You ARE campus lore.',
-  tenured: 'Someone give this person an office in Gates.',
-  grad: 'Deep in the stacks of Hunt.',
-  upper: "You've survived a few finals weeks.",
-  tryhard: 'Dressed up for the climb. Keep going.',
-  freshman: 'Plenty of fence left to paint.',
-};
-export const BANDS = Object.keys(TIERS).reverse().map((tier) => ({
-  min: tier === 'freshman' ? 0 : TIERS[tier].points * ROUNDS,
-  tier,
-  verdict: VERDICT[tier],
-}));
-export const band = (score) => BANDS.find((b) => score >= b.min);
 
 export function norm(s) {
   return s
@@ -199,5 +183,5 @@ export function randomPrompts(all) {
 export function shareText(label, results, url, max = MAX_SCORE) { // max: an unlimited run is out of 100 per prompt played
   const score = results.reduce((s, r) => s + r.points, 0);
   const grid = results.map((r) => (r.tier ? TIERS[r.tier].emoji : MISS.emoji)).join('');
-  return `Mellion ${label} · ${score}/${max} coats\n${grid}\n${url}`;
+  return `Mellion ${label} · climbed ${score} ft of ${max}\n${grid}\n${url}`;
 }

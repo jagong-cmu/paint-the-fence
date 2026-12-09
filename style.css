@@ -120,6 +120,7 @@ body::after { /* CRT scanlines */
 .pole-shine { fill: var(--steel-shine); }
 .signs .tick { fill: var(--edge); }
 .signs .plate { fill: var(--c); stroke: var(--edge); stroke-width: 1px; }
+.signs .plate.ft { --c: var(--gold); }
 .world text { font-family: var(--pixel); }
 .signs text { fill: var(--edge); }
 
@@ -254,8 +255,8 @@ body::after { /* CRT scanlines */
 .rail-fill { position: absolute; inset: 0; background: linear-gradient(to top, var(--zones)); clip-path: inset(calc((1 - var(--t, 0)) * 100%) 0 0 0); }
 .rail-ticks { position: absolute; inset: 0; width: 8px; background: repeating-linear-gradient(to top, rgba(255, 255, 255, 0.45) 0 2px, transparent 2px 10%); }
 .rail-mark { position: absolute; left: 100%; bottom: calc(var(--h) * 100%); width: 14px; height: 2px; margin-bottom: -1px; background: var(--edge); }
-.rail-mark.freshman b { top: 1px; } /* Plaid (70) and Kilted (105) sit close: one label hangs below its line, the other above */
-.rail-mark.tryhard b { top: -15px; }
+.rail-mark.ft { --c: var(--hi); }
+.rail-mark.ft b { color: var(--ink); }
 .rail-mark b { position: absolute; left: 14px; top: -7px; font-weight: 400; font-size: 0.5rem; line-height: 1; text-transform: uppercase; white-space: nowrap; padding: 4px 5px 3px; background: var(--c); color: var(--edge); box-shadow: 0 0 0 2px var(--edge); }
 .rail-peak { position: absolute; left: -6px; right: -6px; bottom: calc(var(--peak, 0) * 100%); height: 2px; margin-bottom: -1px; background: #fff; box-shadow: 0 0 0 1px var(--edge); }
 .rail-cur {
@@ -270,7 +271,7 @@ body::after { /* CRT scanlines */
   line-height: 1;
   white-space: nowrap;
   color: var(--edge);
-  background: var(--band, var(--ink));
+  background: var(--gold);
   box-shadow: 0 0 0 2px var(--edge), 0 0 0 4px var(--gold), 0 0 0 6px var(--edge);
 }
 .rail-cur small { font-size: 0.5rem; }
@@ -425,8 +426,8 @@ body.summing .rail { display: none; } /* the pole is in the panel now, large */
 .climb-level.miss .climb-chip { color: var(--ink); }
 .climb-level.step .climb-tick { width: 18px; } /* where you stood after each prompt */
 .climb-level.step .climb-chips { padding-right: calc(var(--shift, 0) * 24px); }
-.climb-level.freshman:not(.step) :is(.climb-name, .climb-points) { position: relative; top: 8px; } /* Plaid (70) and Kilted (105) sit close */
-.climb-level.tryhard:not(.step) :is(.climb-name, .climb-points) { position: relative; top: -8px; }
+.climb-level.ft { --c: var(--hi); }
+.climb-level.ft .climb-name { color: var(--ink); }
 .climb-tick { flex: none; width: 46px; height: 2px; margin-left: 4px; background: var(--edge); box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.35); }
 .climb-name { margin-left: 8px; padding: 4px 6px 3px; font-size: 0.5rem; line-height: 1; text-transform: uppercase; white-space: nowrap; color: var(--edge); background: var(--c); box-shadow: 0 0 0 2px var(--edge); }
 .climb-level.miss .climb-name { color: var(--ink); }
@@ -521,8 +522,6 @@ footer {
   .rail-cur::after { width: 4px; left: calc(100% + 4px); }
   .rail-mark { width: 10px; }
   .rail-mark b { left: 10px; top: -4px; width: 10px; height: 10px; padding: 0; font-size: 0; }
-  .rail-mark.freshman b { top: 1px; }
-  .rail-mark.tryhard b { top: -9px; }
   .dock .card { border-width: 10px; border-bottom-width: 26px; }
   body.summing .card { max-height: calc(100dvh - 255px); } /* leaves the title, Scotty and the score in view */
   .summary-top { grid-template-columns: minmax(0, 1fr); }

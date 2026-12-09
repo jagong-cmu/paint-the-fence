@@ -4,7 +4,7 @@ import { BUCKETS, bucketLabel, bucketOf, standing } from './scores.js';
 import { resolveDay } from './schedule.js';
 import { mergeLearned } from './learned.js';
 import { roundCard, dayCard, shareImage } from './share-card.js';
-import { ROUNDS, SECONDS, TIERS, TIER_ORDER, MISS, band, judge, dayNumber, dailyPrompts, randomPrompts, shareText } from './logic.js';
+import { ROUNDS, SECONDS, TIERS, TIER_ORDER, MISS, judge, dayNumber, dailyPrompts, randomPrompts, shareText } from './logic.js';
 
 const $ = (id) => document.getElementById(id);
 const NS = 'http://www.w3.org/2000/svg';
@@ -34,11 +34,12 @@ function promptFor(n) {
 const finished = () => !unlimited && results.length === ROUNDS;
 const maxScore = () => (unlimited ? results.length : ROUNDS) * TIERS.scotty.points;
 
-// One climb for the whole game: every answer adds its points and you keep going up. The top of Walking to the Sky
-// (1) is seven Mellions (700); each tier's line is where seven answers at that tier would put you (Fence-worthy: 420).
+// One climb for the whole game, measured in feet: every point is a foot. Each answer's rarity decides how far that
+// answer takes you; the top of Walking to the Sky is 700 ft (seven Mellions).
 const CLIMB = ROUNDS * TIERS.scotty.points;
 const heightOf = (score) => Math.min(1, score / CLIMB);
-const HEIGHT = Object.fromEntries(TIER_ORDER.map((tier) => [tier, heightOf(TIERS[tier].points * ROUNDS)]));
+const MARKS = Array.from({ length: CLIMB / 100 }, (_, i) => (i + 1) * 100); // a marker every 100 ft
+const HEIGHT = Object.fromEntries(TIER_ORDER.map((tier) => [tier, TIERS[tier].points / TIERS.scotty.points])); // one answer's climb, for the share card's bars
 // Where the camera keeps the climber, as a fraction down the screen: at the base, just above the
 // dock (rest, measured), rising toward the top (peak) so the result and the Fence fit underneath.
 let rest = 0.62;
@@ -235,23 +236,16 @@ function scotty() {
   return svg;
 }
 
-// The altimeter: a mark per tier at its height on the pole, and the track zoned in the tier colors.
+// The altimeter: one colour, with a mark every 100 ft.
 function buildRail() {
-  const start = (tier, i) => (i === TIER_ORDER.length - 1 ? HEIGHT[tier] - 0.04 : HEIGHT[tier]); // the top tier still needs a visible zone
-  const stops = [`var(--miss) 0 ${HEIGHT[TIER_ORDER[0]] * 100}%`];
-  TIER_ORDER.forEach((tier, i) => {
-    const next = TIER_ORDER[i + 1];
-    stops.push(`var(--${tier}) ${start(tier, i) * 100}% ${(next ? start(next, i + 1) : 1) * 100}%`);
-  });
-  document.documentElement.style.setProperty('--zones', stops.join(', ')); // shared with the end screen's pole
-  $('rail-marks').replaceChildren(...TIER_ORDER.map((tier) => {
-    const mark = el('span', `rail-mark ${tier}`);
-    mark.style.setProperty('--h', HEIGHT[tier]);
-    mark.append(el('b', '', TIERS[tier].short));
+  document.documentElement.style.setProperty('--zones', 'var(--gold) 0 100%'); // shared with the end screen's pole
+  $('rail-marks').replaceChildren(...MARKS.map((ft) => {
+    const mark = el('span', 'rail-mark ft');
+    mark.style.setProperty('--h', heightOf(ft));
+    mark.append(el('b', '', String(ft)));
     return mark;
   }));
 }
-const tierAt = (t) => TIER_ORDER.findLast((tier) => HEIGHT[tier] <= t + 0.001);
 
 // --- The world: a zoomed-in campus about three screens tall. One art pixel is u screen pixels. ---
 
@@ -394,14 +388,14 @@ function buildWorld() {
     R(base.x - 12, base.y - 2, 25, 6, 'pole-edge'), R(base.x - 11, base.y - 1, 23, 4, 'plinth'), R(base.x - 11, base.y - 1, 23, 1, 'plinth-hi'), // and set in a concrete footing
   );
 
-  // A sign at each tier's line, with the score that reaches it.
+  // A sign every 100 ft up the pole.
   const signs = svgEl('g', { class: 'signs' });
-  for (const tier of TIER_ORDER) {
-    const m = along(HEIGHT[tier]);
+  for (const ft of MARKS) {
+    const m = along(heightOf(ft));
     const [x, y] = [Math.round(m.x) + s + 2, Math.round(m.y)];
-    const name = TIERS[tier].name.toUpperCase() + (narrow ? '' : ` ${TIERS[tier].points * ROUNDS}`);
+    const name = `${ft} FT`;
     const w = name.length * fs + 4;
-    signs.append(R(x, y - 1, 4, 2, 'tick'), svgEl('rect', { x: x + 4, y: y - fs / 2 - 2, width: w, height: fs + 4, class: `plate ${tier}` }));
+    signs.append(R(x, y - 1, 4, 2, 'tick'), svgEl('rect', { x: x + 4, y: y - fs / 2 - 2, width: w, height: fs + 4, class: 'plate ft' }));
     signs.append(svgEl('text', { x: x + 6, y: y + fs / 2, 'font-size': fs }, name));
   }
 
@@ -449,10 +443,8 @@ function placeAt(px, py, t, striding, pose = '') {
   $('me').classList.toggle('striding', striding);
   const cam = Math.min(Math.max(y - Math.round(G.H * cameraAt(t)), 0), G.TH - G.H);
   $('world').style.transform = `translate3d(0, ${-cam * G.u}px, 0)`;
-  $('feet').textContent = Math.round(t * 100); // the sculpture is 100 ft tall
-  const reached = tierAt(t);
+  $('feet').textContent = Math.round(t * CLIMB); // every point is a foot
   $('rail').style.setProperty('--t', Math.round(t * 100) / 100);
-  $('rail').style.setProperty('--band', reached ? `var(--${reached})` : 'var(--ink)');
 }
 
 function climbTo(target, done, dur = climbMs(Math.abs(target - meT))) {
@@ -549,7 +541,7 @@ function fenceLines(r) {
   const room = Math.min(146, (innerWidth / G.fenceH) * 66 - 10); // phones crop the Fence's ends
   const fit = (text, most) => Math.min(most, Math.floor((room / text.length) * 10) / 10);
   const name = r.tier ? TIERS[r.tier].name : MISS.name;
-  const points = `+${r.points}`;
+  const points = `+${r.points} FT`;
   const answer = r.answer || 'No answer';
   let rows = [answer];
   if (fit(answer, 10) < 6 && answer.includes(' ')) { // a long answer wraps at the space nearest its middle
@@ -828,8 +820,8 @@ function submit() {
   });
 }
 
-// The end screen's pole: the corner rail enlarged. Each tier's line shows the score that reaches it, and a numbered
-// chip marks how high you had climbed after each prompt.
+// The end screen's pole: the corner rail enlarged, with a line every 100 ft. A numbered chip, in that answer's
+// rarity colour, marks how high you had climbed after each prompt.
 function buildClimb() {
   const track = el('div', 'climb-track');
   const level = (h, cls, name, points, rounds) => {
@@ -855,7 +847,7 @@ function buildClimb() {
   let shift = 0;
   $('climb').replaceChildren(track,
     level(0, 'miss', '', '', []), // the lawn: just the line
-    ...TIER_ORDER.map((tier) => level(HEIGHT[tier], tier, TIERS[tier].name, String(TIERS[tier].points * ROUNDS), [])),
+    ...MARKS.map((ft) => level(heightOf(ft), 'ft', `${ft} ft`, '', [])),
     ...[...steps].map(([h, s], i, all) => { // chips that would overlap the one below step sideways
       const row = level(h, `step ${s.tier}`, '', '', s.rounds);
       shift = i && h - all[i - 1][0] < 0.08 ? (shift + 1) % 3 : 0;
@@ -864,7 +856,7 @@ function buildClimb() {
     }));
   $('climb').style.setProperty('--t', finalHeight()); // filled to the final score, where you stand on the sculpture
   $('climb').setAttribute('role', 'img');
-  $('climb').setAttribute('aria-label', `You finished ${Math.round(finalHeight() * 100)}% of the way up, with ${total()} points. ${results.map((r, n) => `Round ${n + 1}: ${r.tier ? TIERS[r.tier].name : MISS.name}`).join('. ')}.`);
+  $('climb').setAttribute('aria-label', `You climbed ${total()} feet. ${results.map((r, n) => `Round ${n + 1}: ${r.tier ? TIERS[r.tier].name : MISS.name}`).join('. ')}.`);
 }
 
 // The day's finished games as a histogram, 50 points to a bar, with this player's bar marked.
@@ -930,13 +922,10 @@ const finalHeight = best;
 function summary() {
   clearInterval(timer);
   const score = total();
-  const b = band(Math.round((score / (maxScore() || 1)) * ROUNDS * TIERS.scotty.points)); // unlimited is judged per prompt, like a daily
   $('takeover').classList.remove('up');
   $('final-score').textContent = score;
-  $('final-max').textContent = `/${maxScore()}`;
-  $('final-band').textContent = TIERS[b.tier].name;
-  $('final-band').className = `badge ${b.tier}`;
-  $('verdict').textContent = b.verdict;
+  $('final-max').textContent = ' ft';
+  $('final-sub').textContent = unlimited ? `up Walking to the Sky in ${results.length} prompts` : `up Walking to the Sky. The top is ${CLIMB} ft.`;
   $('recap').replaceChildren(...results.map((r, n) => {
     const li = el('li');
     const line = el('p');
@@ -1023,8 +1012,7 @@ $('share-round').addEventListener('click', (e) => {
 });
 $('share-image').addEventListener('click', (e) => {
   const score = total();
-  const b = band(Math.round((score / (maxScore() || 1)) * ROUNDS * TIERS.scotty.points));
-  shareFrom(e.currentTarget, () => dayCard({ results, label, score, max: maxScore(), band: b, heights: HEIGHT, url: shareUrl() }),
+  shareFrom(e.currentTarget, () => dayCard({ results, label, score, top: CLIMB, heights: HEIGHT, url: shareUrl() }),
     `mellion-${unlimited ? 'unlimited' : day}.png`, shareText(label, results, location.origin + location.pathname + (unlimited ? '?unlimited' : ''), maxScore()));
 });
 

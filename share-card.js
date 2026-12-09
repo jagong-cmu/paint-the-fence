@@ -138,14 +138,15 @@ export async function roundCard({ q, answer, tier, points, label, round, url }) 
   setFont(g, fit(g, said, W - 300, 96, BODY, 36), BODY);
   say(g, said, W / 2, mid + fh * 0.07, text, shadow, 4);
   setFont(g, 44, PIXEL);
-  say(g, `+${points}`, W / 2, mid + fh * 0.27, text, shadow, 4);
+  say(g, `+${points} FT`, W / 2, mid + fh * 0.27, text, shadow, 4);
 
   footer(g, W, W, C, url);
   return c;
 }
 
-// heights: how far up the sculpture each tier climbs (0..1), from game.js.
-export async function dayCard({ results, label, score, max, band, heights, url }) {
+// The height you climbed (every point is a foot) and one bar per answer. top: the sculpture's height in feet.
+// heights: how far one answer of each tier climbs (0..1), from game.js.
+export async function dayCard({ results, label, score, top: topFt, heights, url }) {
   await fontsReady();
   const W = 1080;
   const H = 1350;
@@ -154,31 +155,21 @@ export async function dayCard({ results, label, score, max, band, heights, url }
   frame(g, W, H, C);
   header(g, W, C, label === '∞' ? `Unlimited run · ${results.length} prompts` : `Daily climb ${label}`);
 
-  g.textAlign = 'center';
+  // "420 FT", then what it means.
   setFont(g, 120, PIXEL);
   const s = String(score);
   const sw = g.measureText(s).width;
-  setFont(g, 44, PIXEL);
-  const mw = g.measureText(`/${max}`).width;
-  setFont(g, 120, PIXEL);
+  setFont(g, 52, PIXEL);
+  const fw = g.measureText('FT').width;
   g.textAlign = 'left';
-  say(g, s, (W - sw - mw - 10) / 2, 420, C.gold, C.edge, 6);
-  setFont(g, 44, PIXEL);
-  say(g, `/${max}`, (W + sw - mw + 10) / 2, 420, C.muted, C.edge, 3);
-
-  // The rating badge and its verdict.
+  setFont(g, 120, PIXEL);
+  say(g, s, (W - sw - fw - 24) / 2, 440, C.gold, C.edge, 6);
+  setFont(g, 52, PIXEL);
+  say(g, 'FT', (W + sw - fw + 24) / 2, 440, C.ink, C.edge, 3);
   g.textAlign = 'center';
-  const badge = TIERS[band.tier].name.toUpperCase();
-  setFont(g, 30, PIXEL);
-  const bw = g.measureText(badge).width + 44;
-  g.fillStyle = C.edge;
-  g.fillRect((W - bw) / 2 - 5, 465, bw + 10, 66);
-  g.fillStyle = C.tier(band.tier);
-  g.fillRect((W - bw) / 2, 470, bw, 56);
-  g.fillStyle = C.edge;
-  g.fillText(badge, W / 2, 512);
-  setFont(g, fit(g, band.verdict, W - 160, 50, BODY), BODY);
-  say(g, band.verdict, W / 2, 598, C.ink, C.edge, 3);
+  const sub = label === '∞' ? 'climbed up Walking to the Sky' : `climbed up Walking to the Sky (the top is ${topFt} ft)`;
+  setFont(g, fit(g, sub, W - 160, 50, BODY), BODY);
+  say(g, sub, W / 2, 540, C.ink, C.edge, 3);
 
   // The climb: one bar per round, as high as that answer took you.
   const top = 660;
