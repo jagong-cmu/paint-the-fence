@@ -760,13 +760,11 @@ function tick() {
 
 // Only answers on the list can be painted; anything else is bounced back while the clock keeps running.
 function tryAnswer() {
-  const verdict = judge(prompts[results.length], $('answer').value);
-  if (!verdict.tier) {
+  if (!judge(prompts[results.length], $('answer').value).tier) {
     sfx.nope();
     bounced = $('answer').value.trim();
     track({ type: 'answer', q: prompts[results.length].q, text: bounced, result: 'bounce', secs: elapsed() });
-    // "james" among Steelers fits several answers: ask for more rather than saying it is wrong.
-    $('nope').textContent = verdict.vague ? 'More than one answer fits. Be more specific.' : 'Not on the list. Try another answer.';
+    $('nope').textContent = 'Not on the list. Try another answer.';
     $('answer').classList.remove('shake');
     void $('answer').offsetWidth; // restart the shake
     $('answer').classList.add('shake');

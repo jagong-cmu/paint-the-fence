@@ -64,7 +64,7 @@ Matching is generous:
 - an answer inside a longer phrase counts when it is most of what was typed and the extra words are not part of another answer: "seasonal depression" is Mental health, but "heinz chapel" is not Heinz Hall and "heat the wheel" (two Buggy terms) misses;
 - an unfinished answer counts when at least 75% of it is typed and at most 3 letters (or 20% of it) are missing: "skateboard" scores Skateboarding, "Hunt Librar" scores Hunt Library, but "Carnegie Mellon University" is not the Carnegie Mellon University Math Club. A finished answer with a typo beats one the input merely starts. The last word may also be cut short: "noah ka" is Noah Kahan;
 - typos are never forgiven on anything containing digits, since 15-112 and 15-122 are different courses;
-- a guess that fits two different answers about equally ("romer": Romero or Bomer? "o'connor": Bob or Corey?) is a miss, not a coin flip. The game then says "More than one answer fits. Be more specific." instead of "Not on the list", so "james" among Steelers asks for a last name.
+- a guess that fits two different answers about equally ("romer": Romero or Bomer? "o'connor": Bob or Corey?) is a miss, not a coin flip. It bounces like any answer not on the list ("james" among Steelers fits several, so it bounces).
 
 `node scripts/autocorrect-report.js` replays every guess the live store logged through the matcher and lists the bounces it would now accept, so a change to matching can be checked against what players really typed.
 
