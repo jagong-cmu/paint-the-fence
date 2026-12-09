@@ -30,10 +30,20 @@ These keep the user's accounts safe and the classmates whose posts are read out 
    cannot see or sign in to them; use the default profile.
 2. Ask the user to sign in in those tabs. Check with `ORCA tab list --json` (a signed-in tab no longer shows
    the login URL).
-3. Sidechat: Sidechat is a phone app; the user needs it on the desktop somehow (an Android emulator, or a
-   phone-mirroring app). Find its window with `ORCA computer list-apps --json` and
-   `ORCA computer list-windows`. If the list is empty, run `ORCA computer permissions` and ask the user to
-   allow access.
+3. Sidechat runs as an app on the user's Mac (the iPhone app runs on Apple-silicon Macs), not on this PC.
+   The user does these on the Mac:
+   - open Sidechat and sign in to the CMU community (they sign in, not Claude);
+   - open Orca, and in System Settings → Privacy & Security allow Orca under **Accessibility** and
+     **Screen Recording** (`orca computer permissions` on the Mac opens the right panes);
+   - create a pairing code in the Mac's Orca (an `orca://pair?...` code) and paste it into the chat.
+
+   Then, here: `ORCA environment add --name mac --pairing-code '<code>' --json`, and check with
+   `ORCA computer list-apps --environment mac --json` that Sidechat is listed. Every `ORCA computer`
+   command takes `--environment mac` to act on the Mac. Never pass `--restore-window` without asking:
+   it brings the window forward and takes over the user's screen.
+
+   No Mac session available? The user can screenshot or screen-record the feed on their phone and drop
+   the files in a folder; transcribe those the same way as below.
 
 ## What to read
 
@@ -58,13 +68,19 @@ Instagram and LinkedIn (built-in browser, see the orca-cli browser reference):
 3. Collect the posts as JSON lines in a scratch file:
    `{"platform":"instagram","source":"@<account>","url":"<post url>","postedAt":"2026-11-02","text":"<caption>"}`.
 
-Sidechat (desktop app):
+Sidechat (app on the paired Mac):
 
-1. `ORCA computer get-app-state` for the window. If the post text is in the accessibility tree, read it
-   from there; if not, take a screenshot and read the posts off it.
-2. Scroll with `ORCA computer scroll`, a screen at a time, with a pause between scrolls.
-3. Save `{"platform":"sidechat","source":"CMU <feed or search>","postedAt":"<if shown>","text":"<post text>"}`.
-   No usernames, no URLs, no images.
+1. Pick the feed by hand first if needed (Hot, Top this month, or a search) — ask the user to leave the
+   app on it, since switching tabs means clicking.
+2. `bash scripts/sidechat-read.sh mac <scratch dir> 40` reads 41 screens: for each it saves Orca's app
+   state as `NNN.json`, the screenshot as `NNN.png` and the accessibility text as `NNN.txt`
+   (`scripts/sidechat-extract.mjs`). It only scrolls, waits 5–10 s between screens, and stops at a login,
+   verification or CAPTCHA screen. Keep the scratch dir outside the repo.
+3. Read the `.txt` first (the post text is often in the accessibility tree); use the `.png` when it is not.
+   Consecutive screens overlap, so drop repeated posts.
+4. Save `{"platform":"sidechat","source":"CMU <feed or search>","postedAt":"<if shown>","text":"<post + top comments>"}`.
+   No usernames, no URLs, no images; replace any classmate's name or identifying description with
+   `[person]`. Professors and public figures may stay.
 
 Then:
 
