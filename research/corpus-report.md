@@ -4,51 +4,56 @@ Generated 2026-12-09 by `node scripts/corpus.js count`. Counts are distinct post
 
 Corpus:
 - reddit:r/cmu: 75,219 docs (2020-01-01 to 2026-12-09)
-- instagram:@a2f.cmu: 19 docs (2026-12-09 to 2026-12-09)
-- instagram:@acmatcmu: 13 docs (2026-12-09 to 2026-12-09)
-- instagram:@activitiesboard: 10 docs (2026-10-03 to 2026-12-09)
-- instagram:@lifeatcmu: 29 docs (2026-12-09 to 2026-12-09)
-- instagram:@carnegiemellon: 12 docs (2026-12-09 to 2026-12-09)
-- instagram:@carnegiemellonadmission: 6 docs (2026-12-09 to 2026-12-09)
-- instagram:@carnegiemellonracing: 13 docs (2026-10-08 to 2026-12-09)
-- instagram:@carnegiemellonstores: 6 docs (2026-12-09 to 2026-12-09)
-- instagram:@cmu.scottylabs: 11 docs (2026-10-03 to 2026-12-09)
-- instagram:@cmu.uea: 9 docs (2026-10-20 to 2026-12-09)
-- instagram:@cmu_asa: 19 docs (2026-10-07 to 2026-12-09)
-- instagram:@cmu_is: 13 docs (2026-12-09 to 2026-12-09)
-- instagram:@cmu_kasa: 22 docs (2026-10-01 to 2026-12-09)
-- instagram:@cmu_tfg: 7 docs (2026-12-09 to 2026-12-09)
-- instagram:@cmuakpsi: 2 docs (2026-12-09 to 2026-12-09)
-- instagram:@cmubtg: 14 docs (2026-09-30 to 2026-12-09)
+- instagram:@a2f.cmu: 36 docs (2025-04-30 to 2026-12-09)
+- instagram:@acmatcmu: 35 docs (2020-10-26 to 2026-12-09)
+- instagram:@activitiesboard: 36 docs (2026-04-06 to 2026-12-09)
+- instagram:@lifeatcmu: 31 docs (2026-09-22 to 2026-12-09)
+- instagram:@carnegiemellon: 26 docs (2026-10-29 to 2026-12-09)
+- instagram:@carnegiemellonadmission: 36 docs (2026-07-28 to 2026-12-09)
+- instagram:@carnegiemellonracing: 36 docs (2026-07-01 to 2026-12-09)
+- instagram:@carnegiemellonstores: 36 docs (2026-10-02 to 2026-12-09)
+- instagram:@cmu.scottylabs: 35 docs (2025-05-11 to 2026-12-09)
+- instagram:@cmu.uea: 36 docs (2025-04-11 to 2026-12-09)
+- instagram:@cmu_asa: 36 docs (2026-08-17 to 2026-12-09)
+- instagram:@cmu_is: 35 docs (2025-10-30 to 2026-12-09)
+- instagram:@cmu_kasa: 36 docs (2026-02-26 to 2026-12-09)
+- instagram:@cmu_tfg: 35 docs (2024-08-21 to 2026-08-27)
+- instagram:@cmuakpsi: 36 docs (2025-09-01 to 2026-12-09)
+- instagram:@cmubtg: 27 docs (2026-04-23 to 2026-12-09)
 - instagram:@cmucarnival: 19 docs (2026-10-07 to 2026-12-09)
 - instagram:@cmucsharp: 13 docs (2026-10-20 to 2026-12-09)
 - instagram:@cmufantasy: 2 docs (2026-12-09 to 2026-12-09)
-- instagram:@cmugetinvolved: 13 docs (2026-11-09 to 2026-12-09)
-- instagram:@cmupike: 3 docs (2026-12-09 to 2026-12-09)
-- instagram:@cmupokerclub: 2 docs (2026-12-09 to 2026-12-09)
-- instagram:@cmusenate: 17 docs (2026-10-03 to 2026-12-09)
-- instagram:@cmusep: 5 docs (2026-12-09 to 2026-12-09)
-- instagram:@cmutartansbaseball: 14 docs (2026-12-09 to 2026-12-09)
-- instagram:@coffeeatcmu: 4 docs (2026-10-17 to 2026-12-09)
-- instagram:@moneythink_cmu: 2 docs (2026-12-09 to 2026-12-09)
-- instagram:@phideltcmu: 1 docs (2026-12-09 to 2026-12-09)
-- instagram:@revnoodlecmu: 1 docs (2026-12-09 to 2026-12-09)
-- instagram:@scottie_ventures: 2 docs (2026-12-09 to 2026-12-09)
+- instagram:@cmugetinvolved: 34 docs (2025-06-30 to 2026-12-09)
+- instagram:@cmupike: 36 docs (2025-01-12 to 2026-12-09)
+- instagram:@cmupokerclub: 7 docs (2026-03-16 to 2026-12-09)
+- instagram:@cmusenate: 21 docs (2026-09-02 to 2026-12-07)
+- instagram:@cmusep: 36 docs (2024-11-04 to 2026-12-09)
+- instagram:@cmutartansbaseball: 36 docs (2023-09-23 to 2026-12-09)
+- instagram:@coffeeatcmu: 5 docs (2026-10-17 to 2026-12-09)
+- instagram:@moneythink_cmu: 32 docs (2023-02-03 to 2026-12-09)
+- instagram:@phideltcmu: 24 docs (2025-09-14 to 2026-12-09)
+- instagram:@revnoodlecmu: 4 docs (2025-11-26 to 2026-12-09)
+- instagram:@scottie_ventures: 36 docs (2024-09-08 to 2026-12-09)
 - instagram:@storiesofcmu: 64 docs (2026-08-16 to 2026-12-09)
-- instagram:@sudscmu: 3 docs (2026-12-09 to 2026-12-09)
-- instagram:@tartanlinks: 6 docs (2026-11-23 to 2026-12-09)
-- instagram:@themellonlife: 18 docs (2026-10-09 to 2026-12-09)
+- instagram:@sudscmu: 36 docs (2019-01-24 to 2026-12-09)
+- instagram:@tartanlinks: 22 docs (2023-07-23 to 2026-12-09)
+- instagram:@themellonlife: 24 docs (2026-02-25 to 2026-12-09)
 - instagram:@cmu.2029: 6 docs (2025-08-02 to 2025-08-03)
 - instagram:@cmu.missed.connections: 36 docs (2025-08-22 to 2026-11-19)
 - instagram:@cmu_2028: 36 docs (2024-07-02 to 2024-08-18)
 - instagram:@cmu_2030: 36 docs (2026-05-24 to 2026-08-12)
-- instagram:@cmu_ifs: 12 docs (2026-10-01 to 2026-11-11)
-- instagram:@cmufunny: 36 docs (2026-12-09 to 2026-12-09)
-- instagram:@cmu_tma: 10 docs (2026-09-30 to 2026-12-01)
+- instagram:@cmu_ifs: 34 docs (2025-10-31 to 2026-11-11)
+- instagram:@cmufunny: 36 docs (2025-02-18 to 2026-12-09)
+- instagram:@cmu_tma: 36 docs (2026-06-06 to 2026-12-01)
 - instagram:@blockmarketapp: 23 docs (2025-08-26 to 2026-12-09)
 - instagram:@cmufence: 36 docs (2021-09-03 to 2026-12-06)
-- instagram:@cmufilmmakers: 4 docs (2026-10-31 to 2026-11-16)
-- instagram:@cmuucc: 10 docs (2026-10-05 to 2026-12-01)
+- instagram:@cmufilmmakers: 8 docs (2026-09-08 to 2026-11-16)
+- instagram:@cmuucc: 36 docs (2025-11-27 to 2026-12-01)
+- instagram:@akpsi_alphapi: 6 docs (2025-02-25 to 2026-06-25)
+- instagram:@cmu.asa.ssins: 36 docs (2026-03-09 to 2026-11-15)
+- instagram:@cmu.cmba: 36 docs (2025-12-10 to 2026-11-12)
+- instagram:@cmu180dc: 35 docs (2025-10-17 to 2026-11-08)
+- instagram:@cmu_collegecart: 3 docs (2026-04-02 to 2026-04-02)
 - linkedin:own activity: 29 docs (2026-12-09 to 2026-12-09)
 - linkedin:search: Carnegie Mellon: 3 docs (2026-12-09 to 2026-12-09)
 - linkedin:home feed: 89 docs (2026-12-09 to 2026-12-09)
@@ -62,7 +67,7 @@ Corpus:
 
 Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top 20% of mentions for its prompt (and 5+ mentions), so it probably scores too high. **Tiered Freshman, but rarely mentioned** means it is at or below the prompt's median. A mention count is a proxy: Reddit over-represents CS, housing and admissions talk, and a word can be popular for reasons unrelated to the prompt. `cap` after an alias means it is an ordinary English word, so only capitalised mid-sentence uses were counted.
 
-## 581 flags
+## 597 flags
 
 | Prompt | Answer | Tier | Mentions | Flag |
 |---|---|---|---|---|
@@ -71,172 +76,185 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Name something CMU students complain about | 15-122 | grad | 372 | common, but tiered grad |
 | Name a 15-122 topic, tool, or assignment | Ed | tenured | 358 | common, but tiered tenured |
 | Name a 15-112 topic, tool, or assignment | Ed | grad | 358 | common, but tiered grad |
-| Name a CMU acronym or abbreviation | MechE | grad | 333 | common, but tiered grad |
+| Name a CMU acronym or abbreviation | MechE | grad | 334 | common, but tiered grad |
 | Name something CMU students complain about | Gen eds | grad | 307 | common, but tiered grad |
 | Name something in or next to Schenley Park | Squirrel Hill | grad | 223 | common, but tiered grad |
-| Name an academic department, school, or institute at CMU | Economics | grad | 206 | common, but tiered grad; mostly via the one-word alias "Econ", check it means this |
-| Name a CMU acronym or abbreviation | MISM | tenured | 197 | common, but tiered tenured |
+| Name an academic department, school, or institute at CMU | Economics | grad | 207 | common, but tiered grad; mostly via the one-word alias "Econ", check it means this |
 | Name something CMU students complain about | Mental health | grad | 188 | common, but tiered grad |
 | Name a CMU course (number or name) | 11-785 | grad | 187 | common, but tiered grad |
 | Name a CMU major | English | grad | 184 | common, but tiered grad |
-| Name a term from CMU's academic calendar, registration or grading | Summer session | tenured | 169 | common, but tiered tenured; mostly via the one-word alias "Summer", check it means this |
-| Name a CMU major | Robotics | grad | 165 | common, but tiered grad |
-| Name a 15-112 topic, tool, or assignment | Robotics | tenured | 165 | common, but tiered tenured |
+| Name a term from CMU's academic calendar, registration or grading | Summer session | tenured | 172 | common, but tiered tenured; mostly via the one-word alias "Summer", check it means this |
+| Name a CMU major | Robotics | grad | 166 | common, but tiered grad |
+| Name a 15-112 topic, tool, or assignment | Robotics | tenured | 166 | common, but tiered tenured |
+| Name a CMU acronym or abbreviation | MISM | tenured | 162 | common, but tiered tenured |
 | Name a CMU acronym or abbreviation | MSE | tenured | 153 | common, but tiered tenured |
 | Name a CMU acronym or abbreviation | MSCS | tenured | 153 | common, but tiered tenured |
+| Name a buggy organization (past or present) | SWE | tenured | 150 | common, but tiered tenured |
 | Name a CMU music, a cappella, theater, or comedy group (not dance) | Independent Musicians Organization | tenured | 149 | common, but tiered tenured; mostly via the one-word alias "IMO", check it means this |
-| Name a buggy organization (past or present) | SWE | tenured | 148 | common, but tiered tenured |
 | Name a CMU acronym or abbreviation | BXA | grad | 142 | common, but tiered grad |
 | Name a term from CMU's academic calendar, registration or grading | AD grade | tenured | 142 | common, but tiered tenured |
 | Name something CMU students complain about | No air conditioning | grad | 139 | common, but tiered grad; mostly via the one-word alias "AC", check it means this |
-| Name something CMU students complain about | Internships | grad | 127 | common, but tiered grad |
+| Name something CMU students complain about | Internships | grad | 131 | common, but tiered grad |
 | Name a CMU acronym or abbreviation | MCDS | tenured | 124 | common, but tiered tenured |
-| Name a CMU professor students know from class | Rebekah Apple | grad | 121 | common, but tiered grad; mostly via the one-word alias "Apple", check it means this |
-| Name a CMU acronym or abbreviation | ChemE | grad | 116 | common, but tiered grad |
+| Name a CMU professor students know from class | Rebekah Apple | grad | 122 | common, but tiered grad; mostly via the one-word alias "Apple", check it means this |
+| Name a CMU acronym or abbreviation | ChemE | grad | 117 | common, but tiered grad |
 | Name a college CMU has faced in varsity sports (past or present) | Georgia Tech | tenured | 106 | common, but tiered tenured |
 | Name a Nationality Room in the Cathedral of Learning | Israel Heritage Classroom | grad | 102 | common, but tiered grad; mostly via the one-word alias "Israel", check it means this |
-| Name a room or space inside the Cohon University Center | ATMs | tenured | 95 | common, but tiered tenured; mostly via the one-word alias "Bank", check it means this |
-| Name a CMU acronym or abbreviation | BME | tenured | 93 | common, but tiered tenured |
-| Name an Andy Warhol work | America | tenured | 93 | common, but tiered tenured |
-| Name a website or system CMU students use | ChatGPT Edu | grad | 89 | common, but tiered grad; mostly via the one-word alias "ChatGPT", check it means this |
+| Name a room or space inside the Cohon University Center | ATMs | tenured | 101 | common, but tiered tenured; mostly via the one-word alias "Bank", check it means this |
+| Name an Andy Warhol work | America | tenured | 95 | common, but tiered tenured |
+| Name a CMU acronym or abbreviation | BME | tenured | 94 | common, but tiered tenured |
+| Name a website or system CMU students use | ChatGPT Edu | grad | 90 | common, but tiered grad; mostly via the one-word alias "ChatGPT", check it means this |
 | Name a CMU acronym or abbreviation | CaPS | grad | 87 | common, but tiered grad |
 | Name a CMU campus or location outside Pittsburgh | China | tenured | 87 | common, but tiered tenured |
 | Name a CMU course (number or name) | 15-440 | grad | 85 | common, but tiered grad |
 | Name a college CMU has faced in varsity sports (past or present) | USC | tenured | 83 | common, but tiered tenured |
 | Name a college CMU has faced in varsity sports (past or present) | Purdue University | tenured | 81 | common, but tiered tenured; mostly via the one-word alias "Purdue", check it means this |
 | Name a CMU acronym or abbreviation | RI | grad | 80 | common, but tiered grad |
+| Name a CMU acronym or abbreviation | AB | grad | 78 | common, but tiered grad |
 | Name a CMU acronym or abbreviation | INI | tenured | 78 | common, but tiered tenured |
 | Name a CMU building code (the letters before a room number on your schedule) | INI | tenured | 78 | common, but tiered tenured |
 | Name a CMU course (number or name) | 18-240 | grad | 76 | common, but tiered grad |
 | Name a CMU acronym or abbreviation | BCSA | tenured | 75 | common, but tiered tenured |
+| Name a CMU major | Art | grad | 73 | common, but tiered grad |
 | Name a CMU course (number or name) | 15-410 | grad | 71 | common, but tiered grad |
-| Name a CMU acronym or abbreviation | AB | grad | 71 | common, but tiered grad |
-| Name a CMU major | Art | grad | 70 | common, but tiered grad |
 | Name a 15-112 topic, tool, or assignment | Comps | grad | 70 | common, but tiered grad; mostly via the one-word alias "Comp", check it means this |
+| Name a 15-112 topic, tool, or assignment | Final exam | grad | 69 | common, but tiered grad |
 | Name an academic department, school, or institute at CMU | Department of Chemistry | grad | 69 | common, but tiered grad; mostly via the one-word alias "Chem", check it means this |
 | Name a CMU course (number or name) | 21-325 Probability | grad | 68 | common, but tiered grad |
 | Name a CMU acronym or abbreviation | LTI | grad | 68 | common, but tiered grad |
-| Name a 15-112 topic, tool, or assignment | Final exam | grad | 67 | common, but tiered grad |
+| Name a CMU acronym or abbreviation | asa | grad | 67 | common, but tiered grad |
 | Name a CMU acronym or abbreviation | MRSD | tenured | 66 | common, but tiered tenured |
-| Name an academic department, school, or institute at CMU | School of Art | grad | 64 | common, but tiered grad |
-| Name a piece of CMU slang or insider vocabulary | The HUB | grad | 64 | common, but tiered grad |
-| Name a building on CMU's campus | Morewood Gardens | grad | 63 | common, but tiered grad |
+| Name an academic department, school, or institute at CMU | School of Art | grad | 65 | common, but tiered grad |
+| Name a piece of CMU slang or insider vocabulary | The HUB | grad | 65 | common, but tiered grad |
+| Name a building on CMU's campus | Morewood Gardens | grad | 64 | common, but tiered grad |
 | Name a CMU acronym or abbreviation | OIE | grad | 60 | common, but tiered grad |
+| Name a buggy organization (past or present) | ASA | tenured | 60 | common, but tiered tenured |
 | Name a piece of CMU slang or insider vocabulary | Maggie Mo | grad | 60 | common, but tiered grad |
+| Name a Pittsburgh newspaper or news outlet (past or present) | NewPeople | tenured | 59 | common, but tiered tenured |
 | Name a piece of CMU slang or insider vocabulary | StuCo | grad | 59 | common, but tiered grad |
 | Name a Buggy (Sweepstakes) term, role, or course feature | Rolling the plug | tenured | 57 | common, but tiered tenured; mostly via the one-word alias "Windows", check it means this |
 | Name a CMU course (number or name) | 16-385 Computer Vision | grad | 55 | common, but tiered grad |
 | Name a CMU major | Cognitive Science | grad | 55 | common, but tiered grad |
 | Name a CMU course (number or name) | StuCo | grad | 54 | common, but tiered grad |
+| Name a CMU tradition | Move On | tenured | 53 | common, but tiered tenured |
+| Name a piece of CMU slang or insider vocabulary | Move On | tenured | 53 | common, but tiered tenured |
+| Name a Booth term, role, category, or award | Move On | grad | 53 | common, but tiered grad |
 | Name a CMU course (number or name) | 36-225 Introduction to Probability Theory | grad | 52 | common, but tiered grad |
-| Name a CMU tradition | Move On | tenured | 52 | common, but tiered tenured |
-| Name a piece of CMU slang or insider vocabulary | Move On | tenured | 52 | common, but tiered tenured |
-| Name a Booth term, role, category, or award | Move On | grad | 52 | common, but tiered grad |
-| Name a CMU acronym or abbreviation | MSCV | tenured | 51 | common, but tiered tenured |
+| Name a place to study at CMU | The Cut | tenured | 51 | common, but tiered tenured |
+| Name a CMU student organization | The Cut | tenured | 51 | common, but tiered tenured |
+| Name a CMU student-run publication or media outlet (past or present) | The Cut | grad | 51 | common, but tiered grad |
 | Name a CMU course (number or name) | 15-445 | grad | 50 | common, but tiered grad |
+| Name a Pittsburgh street | Jane Street | tenured | 49 | common, but tiered tenured |
+| Name a CMU major | Biomedical Engineering | grad | 49 | common, but tiered grad |
+| Name a CMU major | Music Performance | grad | 49 | common, but tiered grad |
 | Name a CMU major | Computational Biology | grad | 49 | common, but tiered grad |
 | Name a building on CMU's campus | Fairfax Apartments | grad | 48 | common, but tiered grad; mostly via the one-word alias "Fairfax", check it means this |
 | Name a CMU course (number or name) | 11-411 Natural Language Processing | grad | 48 | common, but tiered grad; mostly via the one-word alias "NLP", check it means this |
 | Name a CMU course (number or name) | 21-128 Mathematical Concepts and Proofs | grad | 48 | common, but tiered grad |
-| Name a Pittsburgh street | Jane Street | tenured | 48 | common, but tiered tenured |
-| Name a CMU major | Biomedical Engineering | grad | 48 | common, but tiered grad |
 | Name a CMU building code (the letters before a room number on your schedule) | CA | tenured | 48 | common, but tiered tenured |
 | Name a college CMU has faced in varsity sports (past or present) | Yale University/Yale | tenured | 48 | common, but tiered tenured; mostly via the one-word alias "Yale", check it means this |
-| Name a CMU major | Music Performance | grad | 47 | common, but tiered grad |
+| Name a CMU student organization | Allied Scholars for Animal Protection | tenured | 47 | common, but tiered tenured; mostly via the one-word alias "ASAP", check it means this |
 | Name a term from CMU's academic calendar, registration or grading | Plus/minus grades | tenured | 46 | common, but tiered tenured |
 | Name a movie or TV show filmed in Pittsburgh | The Road | grad | 45 | common, but tiered grad |
-| Name a CMU student organization | Allied Scholars for Animal Protection | tenured | 45 | common, but tiered tenured; mostly via the one-word alias "ASAP", check it means this |
-| Name a place to study at CMU | The Cut | tenured | 44 | common, but tiered tenured |
-| Name a CMU student organization | The Cut | tenured | 44 | common, but tiered tenured |
-| Name a Pittsburgh newspaper or news outlet (past or present) | NewPeople | tenured | 44 | common, but tiered tenured |
+| Name a place to study at CMU | Cathedral of Learning | tenured | 44 | common, but tiered tenured |
 | Name a Pittsburgh suburb (outside city limits) | Boston | tenured | 44 | common, but tiered tenured |
 | Name a Pittsburgh concert hall, theater, or music venue | Harris Theater | grad | 44 | common, but tiered grad; mostly via the one-word alias "Harris", check it means this |
 | Name a website or system CMU students use | CMU Courses | grad | 44 | common, but tiered grad |
-| Name a CMU student-run publication or media outlet (past or present) | The Cut | grad | 44 | common, but tiered grad |
-| Name a place to study at CMU | Cathedral of Learning | tenured | 43 | common, but tiered tenured |
+| Name a CMU student organization | CMU Europe Club | tenured | 43 | common, but tiered tenured; mostly via the one-word alias "Europe", check it means this |
 | Name a CMU housing or res-life term | The Hill | grad | 43 | common, but tiered grad |
 | Name a place to study at CMU | Schenley Park | tenured | 42 | common, but tiered tenured |
-| Name a CMU student organization | CMU Europe Club | tenured | 42 | common, but tiered tenured; mostly via the one-word alias "Europe", check it means this |
 | Name a CMU course (number or name) | 10-315 Introduction to Machine Learning (SCS Majors) | grad | 41 | common, but tiered grad |
 | Name a CMU student organization | Quant | tenured | 41 | common, but tiered tenured |
+| Name a famous CMU alum or professor | Farnam Jahanian | grad | 39 | common, but tiered grad |
 | Name a Pittsburgh-based store, restaurant chain, or brand | Highmark | grad | 39 | common, but tiered grad |
-| Name something invented or first made in the Pittsburgh area | Robotics Institute | tenured | 38 | common, but tiered tenured |
-| Name a famous CMU alum or professor | Farnam Jahanian | grad | 37 | common, but tiered grad |
+| Name something invented or first made in the Pittsburgh area | Robotics Institute | tenured | 37 | common, but tiered tenured |
 | Name a CMU course (number or name) | 15-411 | grad | 36 | common, but tiered grad |
+| Name a building on CMU's campus | McGill House | grad | 35 | common, but tiered grad; mostly via the one-word alias "McGill", check it means this |
+| Name a CMU course (number or name) | 48-561 Professional Development | grad | 35 | common, but tiered grad |
 | Name a place to study at CMU | College of Fine Arts | tenured | 35 | common, but tiered tenured |
 | Name a CMU housing or res-life term | Semi-suite | grad | 35 | common, but tiered grad |
-| Name a building on CMU's campus | McGill House | grad | 34 | common, but tiered grad; mostly via the one-word alias "McGill", check it means this |
 | Name a CMU course (number or name) | 21-270 Introduction to Mathematical Finance | grad | 33 | common, but tiered grad |
 | Name a CMU course (number or name) | 21-355 Principles of Real Analysis I | grad | 33 | common, but tiered grad |
 | Name a CMU course (number or name) | 10-701 | grad | 33 | common, but tiered grad |
 | Name a CMU course (number or name) | 18-447 | tenured | 33 | common, but tiered tenured |
 | Name a Pittsburgh-area river, creek, or island | Long Run | tenured | 33 | common, but tiered tenured |
+| Name a CMU lecture hall, auditorium or theater (by name or room number) | Tepper 2700 | tenured | 33 | common, but tiered tenured |
+| Name a CMU residence hall or apartment | Residence on Fifth | grad | 31 | common, but tiered grad |
+| Name a place to study at CMU | La Prima | grad | 31 | common, but tiered grad |
 | Name a 15-122 topic, tool, or assignment | Check-ins | tenured | 31 | common, but tiered tenured |
-| Name a CMU residence hall or apartment | Residence on Fifth | grad | 30 | common, but tiered grad |
 | Name something CMU students complain about | Iliano | freshman | 30 | tiered Freshman, but rarely mentioned |
 | Name a CMU student organization | Carnegie Mellon Embedded Systems Club | tenured | 30 | common, but tiered tenured |
 | Name a building on CMU's campus | Fifth and Clyde | grad | 29 | common, but tiered grad |
 | Name a building on CMU's campus | Forbes Beeler Apartments | grad | 29 | common, but tiered grad |
+| Name a CMU professor students know from class | Sarah Christian | grad | 29 | common, but tiered grad; mostly via the one-word alias "Christian", check it means this |
 | Name something inside (or attached to) the Gates Hillman Center | SCS Help Center | tenured | 29 | common, but tiered tenured |
 | Name a CMU course (number or name) | 15-259 Probability and Computing | grad | 28 | common, but tiered grad |
 | Name a CMU course (number or name) | 10-423 Generative AI | grad | 28 | common, but tiered grad |
 | Name a 15-150 concept | Lists | grad | 28 | common, but tiered grad; mostly via the one-word alias "List", check it means this |
 | Name a CMU course (number or name) | 15-319 Cloud Computing | grad | 27 | common, but tiered grad |
 | Name a movie or TV show filmed in Pittsburgh | Smart People | scotty | 27 | common, but tiered scotty |
-| Name a CMU professor students know from class | Sarah Christian | grad | 27 | common, but tiered grad; mostly via the one-word alias "Christian", check it means this |
+| Name a CMU student organization | Consulting Club | tenured | 27 | common, but tiered tenured; mostly via the one-word alias "Consulting", check it means this |
+| Name a CMU student organization | Sigma Eta Pi | tenured | 27 | common, but tiered tenured; mostly via the one-word alias "SEP", check it means this |
+| Name a CMU student organization | Undergraduate Entrepreneurship Association | tenured | 27 | common, but tiered tenured; mostly via the one-word alias "UEA", check it means this |
 | Name a college CMU has faced in varsity sports (past or present) | Georgetown University | tenured | 27 | common, but tiered tenured; mostly via the one-word alias "Georgetown", check it means this |
+| Name a CMU fraternity or sorority (past or present) | Sigma Eta Pi | tenured | 27 | common, but tiered tenured; mostly via the one-word alias "SEP", check it means this |
+| Name a sport CMU has a varsity or club team in | Skiing | tenured | 27 | common, but tiered tenured |
 | Name a CMU course (number or name) | 80-100 Introduction to Philosophy | grad | 26 | common, but tiered grad |
+| Name something you see at Spring Carnival | Scotty | grad | 26 | common, but tiered grad |
 | Name a 15-122 topic, tool, or assignment | Practice problems | grad | 26 | common, but tiered grad |
 | Name a website or system CMU students use | GitHub Enterprise | tenured | 26 | common, but tiered tenured; mostly via the one-word alias "GitHub", check it means this |
+| Name a CMU student organization | Carnegie Mellon Business Association | grad | 25 | common, but tiered grad; mostly via the one-word alias "CMBA", check it means this |
 | Name a CMU student organization | KGB | grad | 25 | common, but tiered grad |
 | Name a CMU student organization | Quantum Computing at Carnegie Mellon | tenured | 25 | common, but tiered tenured |
-| Name a sport CMU has a varsity or club team in | Skiing | tenured | 25 | common, but tiered tenured |
 | Name a CMU student engineering, robotics, or tech club, team, or hackathon | Quantum Computing at Carnegie Mellon | tenured | 25 | common, but tiered tenured |
 | Name a CMU dining spot (past or present) | Revolution Noodle | grad | 24 | common, but tiered grad |
-| Name a CMU student organization | Carnegie Mellon University Poker Club | tenured | 24 | common, but tiered tenured |
+| Name a CMU minor that isn't also a major | Hispanic Studies | grad | 24 | common, but tiered grad; mostly via the one-word alias "Spanish", check it means this |
 | Name a CMU housing or res-life term | Room Tours | grad | 24 | common, but tiered grad |
 | Name a Pittsburgh street | Frew Street | scotty | 23 | common, but tiered scotty |
+| Name a CMU student organization | Carnegie Mellon University Poker Club | tenured | 23 | common, but tiered tenured |
 | Name a western Pennsylvania college team nickname (not CMU) | IUP Indians | tenured | 23 | common, but tiered tenured; mostly via the one-word alias "Indians", check it means this |
-| Name a CMU minor that isn't also a major | Hispanic Studies | grad | 23 | common, but tiered grad; mostly via the one-word alias "Spanish", check it means this |
+| Name a Spring Carnival theme (any year) | Around the World | tenured | 23 | common, but tiered tenured |
 | Name a CMU course (number or name) | 36-235 Probability and Statistical Inference I | grad | 22 | common, but tiered grad |
+| Name something invented or first made in the Pittsburgh area | Duolingo | grad | 22 | common, but tiered grad |
+| Name a CMU professor students know from class | Pat Virtue | grad | 22 | common, but tiered grad; mostly via the one-word alias "Virtue", check it means this |
 | Name a building on CMU's campus | East Campus Garage | tenured | 21 | common, but tiered tenured |
-| Name a CMU course (number or name) | 48-561 Professional Development | grad | 21 | common, but tiered grad |
 | Name a CMU course (number or name) | 15-780 | tenured | 21 | common, but tiered tenured |
-| Name something invented or first made in the Pittsburgh area | Duolingo | grad | 21 | common, but tiered grad |
-| Name a buggy organization (past or present) | ASA | tenured | 21 | common, but tiered tenured |
+| Name something invented or pioneered at CMU | Boss | grad | 21 | common, but tiered grad |
+| Name something associated with Andrew Carnegie | J. P. Morgan | grad | 21 | common, but tiered grad |
+| Name something associated with Andrew Carnegie | My heart is in the work | tenured | 21 | common, but tiered tenured |
+| Name a CMU student organization | THE FAIR | tenured | 21 | common, but tiered tenured |
+| Name a Pittsburgh suburb (outside city limits) | Wall | tenured | 21 | common, but tiered tenured |
 | Name a Pittsburgh suburb (outside city limits) | Library | tenured | 21 | common, but tiered tenured |
 | Name a CMU professor students know from class | Bhiksha Raj | grad | 21 | common, but tiered grad |
-| Name a CMU professor students know from class | Pat Virtue | grad | 21 | common, but tiered grad; mostly via the one-word alias "Virtue", check it means this |
 | Name a CMU student engineering, robotics, or tech club, team, or hackathon | IEEE | grad | 21 | common, but tiered grad |
-| Name a Spring Carnival theme (any year) | Around the World | tenured | 21 | common, but tiered tenured |
+| Name a musician or band that played a CMU Spring Carnival concert | Live | tenured | 21 | common, but tiered tenured |
 | Name a degree, department or course CMU was the first to offer | Freshman programming course | grad | 21 | common, but tiered grad |
 | Name a building on CMU's campus | West Wing | grad | 20 | common, but tiered grad |
 | Name a CMU course (number or name) | 18-422 Digital Integrated Circuit Design | grad | 20 | common, but tiered grad |
 | Name a CMU course (number or name) | 36-218 Probability Theory for Computer Scientists | grad | 20 | common, but tiered grad |
-| Name something invented or pioneered at CMU | Boss | grad | 20 | common, but tiered grad |
-| Name something associated with Andrew Carnegie | My heart is in the work | tenured | 20 | common, but tiered tenured |
 | Name a CMU dining spot (past or present) | The Edge Cafe & Market | grad | 20 | common, but tiered grad |
+| Name a CMU student organization | Out@CMU | grad | 20 | common, but tiered grad |
 | Name a CMU professor students know from class | Barbara George | grad | 20 | common, but tiered grad; mostly via the one-word alias "George", check it means this |
 | Name a college CMU has faced in varsity sports (past or present) | Illinois Tech | tenured | 20 | common, but tiered tenured; mostly via the one-word alias "IIT", check it means this |
-| Name a sport CMU has a varsity or club team in | Baseball | grad | 20 | common, but tiered grad |
+| Name a CMU housing or res-life term | Neighborhood Commons | tenured | 20 | common, but tiered tenured; mostly via the one-word alias "Commons", check it means this |
 | Name a Buggy (Sweepstakes) term, role, or course feature | Mechanic | grad | 20 | common, but tiered grad; mostly via the one-word alias "Mechanics", check it means this |
 | Name a CMU course (number or name) | 79-234 Technology and Society | grad | 19 | common, but tiered grad |
 | Name a CMU course (number or name) | 15-462 | tenured | 19 | common, but tiered tenured |
-| Name something associated with Andrew Carnegie | J. P. Morgan | grad | 19 | common, but tiered grad |
-| Name something you see at Spring Carnival | Scotty | grad | 19 | common, but tiered grad |
-| Name a CMU student organization | Out@CMU | grad | 19 | common, but tiered grad |
+| Name a buggy organization (past or present) | AKPsi | tenured | 19 | common, but tiered tenured |
+| Name a CMU student organization | Pakistani Student Association | tenured | 19 | common, but tiered tenured; mostly via the one-word alias "PSA", check it means this |
+| Name a CMU student organization | Scottie Ventures | tenured | 19 | common, but tiered tenured |
+| Name something inside Hunt Library | Hunt Institute for Botanical Documentation | grad | 19 | common, but tiered grad |
+| Name a CMU student-run publication or media outlet (past or present) | Dialog | tenured | 19 | common, but tiered tenured; mostly via the one-word alias "Dialogue", check it means this |
 | Name a CMU housing or res-life term | Community Bathroom | grad | 19 | common, but tiered grad |
-| Name a CMU housing or res-life term | Neighborhood Commons | tenured | 19 | common, but tiered tenured; mostly via the one-word alias "Commons", check it means this |
+| Name a Spring Carnival theme (any year) | Planet Earth | grad | 19 | common, but tiered grad; mostly via the one-word alias "Planet", check it means this |
 | Name a CMU course (number or name) | 21-242 Matrix Theory | grad | 18 | common, but tiered grad |
 | Name a CMU tradition | Alma Mater | grad | 18 | common, but tiered grad |
 | Name something CMU students complain about | Sleep | freshman | 18 | tiered Freshman, but rarely mentioned |
 | Name a 15-150 concept | Imperative programming | grad | 18 | common, but tiered grad; mostly via the one-word alias "ref", check it means this |
-| Name a CMU student organization | Pakistani Student Association | tenured | 18 | common, but tiered tenured; mostly via the one-word alias "PSA", check it means this |
 | Name a CMU minor that isn't also a major | Discrete Mathematics and Logic | grad | 18 | common, but tiered grad |
 | Name a CMU professor students know from class | David Handron | grad | 18 | common, but tiered grad; mostly via the one-word alias "Handron", check it means this |
 | Name a CMU professor students know from class | Jonathan Simone | grad | 18 | common, but tiered grad; mostly via the one-word alias "Simone", check it means this |
 | Name a room or space inside the Cohon University Center | CPDC study rooms | tenured | 18 | common, but tiered tenured |
-| Name a CMU student-run publication or media outlet (past or present) | Dialog | tenured | 18 | common, but tiered tenured; mostly via the one-word alias "Dialogue", check it means this |
 | Name a building on CMU's campus | Warner Hall | grad | 17 | common, but tiered grad |
 | Name a CMU course (number or name) | 18-341 Logic Design and Verification | grad | 17 | common, but tiered grad |
 | Name a CMU course (number or name) | 70-106 Business Science | grad | 17 | common, but tiered grad |
@@ -244,19 +262,24 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Name a Pittsburgh street | Beeler Street | tenured | 17 | common, but tiered tenured |
 | Name a company founded by CMU alumni or faculty | 412 Food Rescue | tenured | 17 | common, but tiered tenured |
 | Name a programming language taught in a CMU course | Rust | grad | 17 | common, but tiered grad |
+| Name a programming language taught in a CMU course | Max | tenured | 17 | common, but tiered tenured |
 | Name a CMU student organization | Astronomy Club | tenured | 17 | common, but tiered tenured; mostly via the one-word alias "Astronomy", check it means this |
 | Name a CMU student organization | CMU Global | tenured | 17 | common, but tiered tenured; mostly via the one-word alias "Global", check it means this |
+| Name a CMU student organization | Korean American Students' Association | tenured | 17 | common, but tiered tenured; mostly via the one-word alias "KASA", check it means this |
 | Name a big company headquartered in the Pittsburgh area (past or present) | Ansys | tenured | 17 | common, but tiered tenured |
+| Name a Pittsburgh suburb (outside city limits) | Duquesne | grad | 17 | common, but tiered grad |
 | Name a Pittsburgh suburb (outside city limits) | Findlay Township | tenured | 17 | common, but tiered tenured; mostly via the one-word alias "Imperial", check it means this |
 | Name a website or system CMU students use | Google Gemini | grad | 17 | common, but tiered grad; mostly via the one-word alias "Gemini", check it means this |
-| Name something inside Hunt Library | Hunt Institute for Botanical Documentation | grad | 17 | common, but tiered grad |
-| Name a Spring Carnival theme (any year) | Planet Earth | grad | 17 | common, but tiered grad; mostly via the one-word alias "Planet", check it means this |
+| Name a Booth term, role, category, or award | Electrical Committee | tenured | 17 | common, but tiered tenured; mostly via the one-word alias "Electrical", check it means this |
+| Name a building on CMU's campus | Smith Hall | grad | 16 | common, but tiered grad; mostly via the one-word alias "Smith", check it means this |
 | Name a CMU course (number or name) | 15-330 Introduction to Computer Security | grad | 16 | common, but tiered grad |
 | Name a CMU course (number or name) | 18-349 Introduction to Embedded Systems | grad | 16 | common, but tiered grad |
 | Name a CMU course (number or name) | 21-269 Vector Analysis | grad | 16 | common, but tiered grad |
 | Name a CMU course (number or name) | 16-720 | tenured | 16 | common, but tiered tenured |
-| Name a Pittsburgh suburb (outside city limits) | Duquesne | grad | 16 | common, but tiered grad |
-| Name a Pittsburgh suburb (outside city limits) | Wall | tenured | 16 | common, but tiered tenured |
+| Name a famous CMU alum or professor | Po-Shen Loh | grad | 16 | common, but tiered grad |
+| Name something you see at Spring Carnival | Giveaways | tenured | 16 | common, but tiered tenured |
+| Name a 15-150 concept | Game trees | grad | 16 | common, but tiered grad; mostly via the one-word alias "Game", check it means this |
+| Name a CMU student organization | Product @ CMU | tenured | 16 | common, but tiered tenured; mostly via the one-word alias "Product", check it means this |
 | Name a Pittsburgh-area highway or road | Centre Avenue | grad | 16 | common, but tiered grad |
 | Name a Pittsburgh-area highway or road | Walnut Street | grad | 16 | common, but tiered grad |
 | Name a CMU professor students know from class | Agoston Pisztora | tenured | 16 | common, but tiered tenured; mostly via the one-word alias "Pisztora", check it means this |
@@ -264,9 +287,8 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Name a CMU building code (the letters before a room number on your schedule) | HL | grad | 16 | common, but tiered grad |
 | Name a CMU building code (the letters before a room number on your schedule) | SEI | tenured | 16 | common, but tiered tenured |
 | Name a CMU housing or res-life term | First-Year Housing | grad | 16 | common, but tiered grad |
-| Name a Booth term, role, category, or award | Electrical Committee | tenured | 16 | common, but tiered tenured; mostly via the one-word alias "Electrical", check it means this |
 | Name a building on CMU's campus | Scaife Hall | grad | 15 | common, but tiered grad |
-| Name a building on CMU's campus | Smith Hall | grad | 15 | common, but tiered grad; mostly via the one-word alias "Smith", check it means this |
+| Name a building on CMU's campus | Welch House | grad | 15 | common, but tiered grad; mostly via the one-word alias "Welch", check it means this |
 | Name a CMU course (number or name) | 17-214 Principles of Software Construction | grad | 15 | common, but tiered grad |
 | Name a CMU course (number or name) | 07-280 Artificial Intelligence and Machine Learning I | grad | 15 | common, but tiered grad |
 | Name a CMU course (number or name) | 10-414 Deep Learning Systems: Algorithms and Implementation | grad | 15 | common, but tiered grad |
@@ -274,56 +296,58 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Name a CMU course (number or name) | 36-401 Modern Regression | grad | 15 | common, but tiered grad |
 | Name a CMU course (number or name) | 03-121 | tenured | 15 | common, but tiered tenured |
 | Name a Pittsburgh neighborhood | Greenfield | grad | 15 | common, but tiered grad |
-| Name a famous CMU alum or professor | Po-Shen Loh | grad | 15 | common, but tiered grad |
 | Name something in or next to Schenley Park | Greenfield | grad | 15 | common, but tiered grad |
 | Name a movie or TV show filmed in Pittsburgh | Only You | tenured | 15 | common, but tiered tenured |
-| Name something you see at Spring Carnival | Giveaways | tenured | 15 | common, but tiered tenured |
+| Name a buggy organization (past or present) | Beta | grad | 15 | common, but tiered grad |
+| Name a buggy organization (past or present) | KKG | grad | 15 | common, but tiered grad; mostly via the one-word alias "Kappa", check it means this |
 | Name a CMU student organization | CMU Data Structures and Algorithms Club | tenured | 15 | common, but tiered tenured |
-| Name a CMU lecture hall, auditorium or theater (by name or room number) | Tepper 2700 | tenured | 15 | common, but tiered tenured |
+| Name a website or system CMU students use | Google Drive | grad | 15 | common, but tiered grad |
 | Name a CMU student engineering, robotics, or tech club, team, or hackathon | CMU Data Structures and Algorithms Club | tenured | 15 | common, but tiered tenured |
 | Name a food truck that has served CMU's campus (past or present) | Taste of India | grad | 15 | common, but tiered grad |
 | Name a Buggy (Sweepstakes) term, role, or course feature | Frew Street | grad | 15 | common, but tiered grad |
-| Name a building on CMU's campus | Welch House | grad | 14 | common, but tiered grad; mostly via the one-word alias "Welch", check it means this |
+| Name a Buggy (Sweepstakes) term, role, or course feature | Flagstaff Hill | grad | 15 | common, but tiered grad |
 | Name a CMU course (number or name) | 21-268 Multidimensional Calculus | grad | 14 | common, but tiered grad |
 | Name a CMU course (number or name) | 54-103 Speech I | grad | 14 | common, but tiered grad |
+| Name a CMU course (number or name) | 70-496 Venture Capital | grad | 14 | common, but tiered grad |
 | Name a CMU course (number or name) | 80-305 Game Theory | grad | 14 | common, but tiered grad |
 | Name something invented or pioneered at CMU | XCON | tenured | 14 | common, but tiered tenured |
 | Name a CMU tradition | Midway | grad | 14 | common, but tiered grad |
 | Name a CMU tradition | Commencement | grad | 14 | common, but tiered grad |
 | Name a Pittsburgh museum or attraction | Point of View statue | tenured | 14 | common, but tiered tenured |
-| Name a 15-150 concept | Game trees | grad | 14 | common, but tiered grad; mostly via the one-word alias "Game", check it means this |
 | Name a programming language taught in a CMU course | OCaml | grad | 14 | common, but tiered grad |
-| Name a programming language taught in a CMU course | Max | tenured | 14 | common, but tiered tenured |
-| Name a CMU student organization | Product @ CMU | tenured | 14 | common, but tiered tenured; mostly via the one-word alias "Product", check it means this |
-| Name an Oakland or Squirrel Hill restaurant (past or present) | Subway | grad | 14 | common, but tiered grad |
 | Name something from Pittsburgh's steel-making history | J. P. Morgan | grad | 14 | common, but tiered grad |
 | Name a Pittsburgh concert hall, theater, or music venue | Spirit | grad | 14 | common, but tiered grad |
-| Name a website or system CMU students use | Google Drive | grad | 14 | common, but tiered grad |
 | Name a website or system CMU students use | Xfinity On Campus | tenured | 14 | common, but tiered tenured; mostly via the one-word alias "Xfinity", check it means this |
 | Name a Pennsylvania day trip from Pittsburgh | State College | grad | 14 | common, but tiered grad |
 | Name a CMU professor students know from class | Emma Fries | grad | 14 | common, but tiered grad; mostly via the one-word alias "Fries", check it means this |
+| Name a Buggy (Sweepstakes) term, role, or course feature | Head Judge | grad | 14 | common, but tiered grad; mostly via the one-word alias "Judges", check it means this |
 | Name a Booth term, role, category, or award | Frames and flats | tenured | 14 | common, but tiered tenured; mostly via the one-word alias "Frames", check it means this |
+| Name a Turing Award or Nobel Prize winner tied to CMU | John L. Hall | tenured | 14 | common, but tiered tenured; mostly via the one-word alias "Hall", check it means this |
 | Name a CMU course (number or name) | 11-711 Advanced Natural Language Processing | grad | 13 | common, but tiered grad |
 | Name a CMU course (number or name) | 21-228 Discrete Mathematics | grad | 13 | common, but tiered grad |
 | Name a CMU course (number or name) | 21-240 Matrix Algebra with Applications | grad | 13 | common, but tiered grad |
 | Name a CMU course (number or name) | 10-725 | tenured | 13 | common, but tiered tenured |
 | Name a Pittsburgh street | Boundary Street | grad | 13 | common, but tiered grad; mostly via the one-word alias "Boundary", check it means this |
-| Name a company founded by CMU alumni or faculty | del.icio.us | tenured | 13 | common, but tiered tenured |
 | Name a company founded by CMU alumni or faculty | Symphony Technology Group | tenured | 13 | common, but tiered tenured; mostly via the one-word alias "Symphony", check it means this |
+| Name something in or next to Schenley Park | Tennis courts | grad | 13 | common, but tiered grad |
 | Name an Andy Warhol work | Ads | tenured | 13 | common, but tiered tenured |
+| Name a 15-122 topic, tool, or assignment | Gap buffers | grad | 13 | common, but tiered grad; mostly via the one-word alias "Editor", check it means this |
 | Name a 15-122 topic, tool, or assignment | Gradescope | grad | 13 | common, but tiered grad |
-| Name a CMU student organization | THE FAIR | tenured | 13 | common, but tiered tenured |
+| Name a 15-150 concept | Let expressions | grad | 13 | common, but tiered grad; mostly via the one-word alias "Binding", check it means this |
+| Name a CMU student organization | Ice Hockey | grad | 13 | common, but tiered grad; mostly via the one-word alias "Hockey", check it means this |
+| Name a CMU student organization | Tepper Finance Group | tenured | 13 | common, but tiered tenured |
 | Name a Pittsburgh-area beer or brewery | Mindful Brewing | grad | 13 | common, but tiered grad; mostly via the one-word alias "Mindful", check it means this |
 | Name a Nationality Room in the Cathedral of Learning | Ukrainian Classroom | grad | 13 | common, but tiered grad; mostly via the one-word alias "Ukraine", check it means this |
 | Name a Pittsburgh-area mall or shopping center (past or present) | Walnut Street | grad | 13 | common, but tiered grad |
 | Name a website or system CMU students use | VPN | grad | 13 | common, but tiered grad |
 | Name a 15-112 topic, tool, or assignment | Gradescope | grad | 13 | common, but tiered grad |
+| Name a CMU research center, lab, or institute (not an academic department) | Next Manufacturing Center | tenured | 13 | common, but tiered tenured; mostly via the one-word alias "NEXT", check it means this |
 | Name something inside Hunt Library | Bloomberg Terminals | tenured | 13 | common, but tiered tenured; mostly via the one-word alias "Bloomberg", check it means this |
 | Name a CMU building code (the letters before a room number on your schedule) | TCS | grad | 13 | common, but tiered grad |
 | Name a college CMU has faced in varsity sports (past or present) | Penn State/Penn State University/Pennsylvania State University/PSU | grad | 13 | common, but tiered grad; mostly via the one-word alias "PSU", check it means this |
+| Name a sport CMU has a varsity or club team in | Cheerleading | tenured | 13 | common, but tiered tenured; mostly via the one-word alias "Cheer", check it means this |
 | Name a CMU housing or res-life term | Summer Housing | grad | 13 | common, but tiered grad |
 | Name a CMU housing or res-life term | Studio apartment | tenured | 13 | common, but tiered tenured |
-| Name a Buggy (Sweepstakes) term, role, or course feature | Flagstaff Hill | grad | 13 | common, but tiered grad |
 | Name a Booth term, role, category, or award | Environmental Award | tenured | 13 | common, but tiered tenured |
 | Name a CMU course (number or name) | 15-312 Foundations of Programming Languages | grad | 12 | common, but tiered grad |
 | Name a CMU course (number or name) | 21-295 Putnam Seminar | grad | 12 | common, but tiered grad |
@@ -331,18 +355,16 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Name a CMU course (number or name) | 73-104 Principles of Microeconomics Accelerated | grad | 12 | common, but tiered grad |
 | Name a CMU course (number or name) | 80-180 Introduction to Linguistics | grad | 12 | common, but tiered grad |
 | Name a famous CMU alum or professor | John Wells | grad | 12 | common, but tiered grad; mostly via the one-word alias "Wells", check it means this |
+| Name a CMU dining spot (past or present) | Redhawk Coffee | grad | 12 | common, but tiered grad; mostly via the one-word alias "Redhawk", check it means this |
 | Name a Pittsburgh street | Shady Avenue | tenured | 12 | common, but tiered tenured; mostly via the one-word alias "Shady", check it means this |
-| Name something in or next to Schenley Park | Tennis courts | grad | 12 | common, but tiered grad |
 | Name something you see at Spring Carnival | Food trucks | grad | 12 | common, but tiered grad |
-| Name a 15-122 topic, tool, or assignment | Gap buffers | grad | 12 | common, but tiered grad; mostly via the one-word alias "Editor", check it means this |
-| Name a 15-150 concept | Let expressions | grad | 12 | common, but tiered grad; mostly via the one-word alias "Binding", check it means this |
-| Name a CMU student organization | Ice Hockey | grad | 12 | common, but tiered grad; mostly via the one-word alias "Hockey", check it means this |
-| Name a CMU student organization | ACM@CMU | tenured | 12 | common, but tiered tenured |
-| Name a CMU student organization | Undergraduate Entrepreneurship Association | tenured | 12 | common, but tiered tenured; mostly via the one-word alias "UEA", check it means this |
-| Name a CMU research center, lab, or institute (not an academic department) | Next Manufacturing Center | tenured | 12 | common, but tiered tenured; mostly via the one-word alias "NEXT", check it means this |
+| Name a CMU student organization | Moneythink CMU | tenured | 12 | common, but tiered tenured; mostly via the one-word alias "Moneythink", check it means this |
+| Name an Oakland or Squirrel Hill restaurant (past or present) | Redhawk Coffee | tenured | 12 | common, but tiered tenured; mostly via the one-word alias "Redhawk", check it means this |
 | Name a movie, TV show, book, musical or game that features CMU, was filmed there, or was born there | Anya | tenured | 12 | common, but tiered tenured |
+| Name a CMU lecture hall, auditorium or theater (by name or room number) | Tepper 2611 | tenured | 12 | common, but tiered tenured |
+| Name a CMU president or provost (past or present) | Angel Jordan | tenured | 12 | common, but tiered tenured; mostly via the one-word alias "Jordan", check it means this |
+| Name a sport CMU has a varsity or club team in | Baseball | grad | 12 | common, but tiered grad |
 | Name a CMU student-run publication or media outlet (past or present) | readme | grad | 12 | common, but tiered grad |
-| Name a CMU student engineering, robotics, or tech club, team, or hackathon | ACM@CMU | grad | 12 | common, but tiered grad |
 | Name a Spring Carnival theme (any year) | The Best of the Best | tenured | 12 | common, but tiered tenured |
 | Name a CMU course (number or name) | 03-220 Genetics | grad | 11 | common, but tiered grad; mostly via the one-word alias "Genetics", check it means this |
 | Name a CMU course (number or name) | 10-403 Deep Reinforcement Learning & Control | grad | 11 | common, but tiered grad |
@@ -351,25 +373,20 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Name a CMU course (number or name) | 11-868 Large Language Model Systems | grad | 11 | common, but tiered grad |
 | Name a CMU course (number or name) | 16-831 | tenured | 11 | common, but tiered tenured |
 | Name a Pittsburgh museum or attraction | Frick Park | grad | 11 | common, but tiered grad |
-| Name a CMU dining spot (past or present) | Redhawk Coffee | grad | 11 | common, but tiered grad; mostly via the one-word alias "Redhawk", check it means this |
 | Name a CMU dining spot (past or present) | Rooted | tenured | 11 | common, but tiered tenured |
 | Name something in or next to Schenley Park | Carnegie Museum of Natural History | grad | 11 | common, but tiered grad |
+| Name a Kennywood ride (past or present) | Olde Kennywood Railroad | grad | 11 | common, but tiered grad; mostly via the one-word alias "Thomas", check it means this |
 | Name a Kennywood ride (past or present) | Satellite | tenured | 11 | common, but tiered tenured |
 | Name a movie or TV show filmed in Pittsburgh | Going Home | tenured | 11 | common, but tiered tenured |
 | Name an Andy Warhol work | Kiss | tenured | 11 | common, but tiered tenured |
 | Name an Andy Warhol work | Andy Warhol's Bad | tenured | 11 | common, but tiered tenured; mostly via the one-word alias "Bad", check it means this |
 | Name something you see at Spring Carnival | Virtual reality | tenured | 11 | common, but tiered tenured; mostly via the one-word alias "VR", check it means this |
 | Name a 15-122 topic, tool, or assignment | VSCode | tenured | 11 | common, but tiered tenured |
-| Name a CMU student organization | Consulting Club | tenured | 11 | common, but tiered tenured; mostly via the one-word alias "Consulting", check it means this |
-| Name a CMU student organization | Sigma Eta Pi | tenured | 11 | common, but tiered tenured; mostly via the one-word alias "SEP", check it means this |
-| Name an Oakland or Squirrel Hill restaurant (past or present) | Redhawk Coffee | tenured | 11 | common, but tiered tenured; mostly via the one-word alias "Redhawk", check it means this |
+| Name a CMU student organization | CMU EMS | grad | 11 | common, but tiered grad; mostly via the one-word alias "EMS", check it means this |
 | Name a Pittsburgh TV or radio station | WZUM | tenured | 11 | common, but tiered tenured |
-| Name a Pittsburgh newspaper or news outlet (past or present) | The Mystery | tenured | 11 | common, but tiered tenured |
+| Name a Pittsburgh newspaper or news outlet (past or present) | The Globe | grad | 11 | common, but tiered grad |
 | Name something from Pittsburgh's steel-making history | The Waterfront | grad | 11 | common, but tiered grad |
-| Name a CMU president or provost (past or present) | Angel Jordan | tenured | 11 | common, but tiered tenured; mostly via the one-word alias "Jordan", check it means this |
-| Name a CMU fraternity or sorority (past or present) | Sigma Eta Pi | tenured | 11 | common, but tiered tenured; mostly via the one-word alias "SEP", check it means this |
-| Name a musician or band that played a CMU Spring Carnival concert | Live | tenured | 11 | common, but tiered tenured |
-| Name a Turing Award or Nobel Prize winner tied to CMU | John L. Hall | tenured | 11 | common, but tiered tenured; mostly via the one-word alias "Hall", check it means this |
+| Name a CMU professor students know from class | Kelly Rivers | grad | 11 | common, but tiered grad; mostly via the one-word alias "Rivers", check it means this |
 | Name a CMU course (number or name) | 15-441 Networking and the Internet | grad | 10 | common, but tiered grad |
 | Name a CMU course (number or name) | 18-461 Introduction to Machine Learning for Engineers | grad | 10 | common, but tiered grad |
 | Name a CMU course (number or name) | 18-525 Advanced Digital Integrated Circuit Design | grad | 10 | common, but tiered grad |
@@ -378,27 +395,30 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Name a CMU course (number or name) | 94-413 Project Management | grad | 10 | common, but tiered grad |
 | Name a CMU course (number or name) | 05-391 Designing Human-Centered Software | tenured | 10 | common, but tiered tenured |
 | Name a CMU course (number or name) | 15-051 Discrete Math Primer | tenured | 10 | common, but tiered tenured |
+| Name a CMU tradition | Greek Sing | grad | 10 | common, but tiered grad |
+| Name a CMU tradition | Family Weekend | grad | 10 | common, but tiered grad |
 | Name a CMU tradition | Orientation | grad | 10 | common, but tiered grad |
 | Name a CMU dining spot (past or present) | True Burger | grad | 10 | common, but tiered grad |
 | Name a Pittsburgh street | Dallas Avenue | tenured | 10 | common, but tiered tenured; mostly via the one-word alias "Dallas", check it means this |
-| Name a CMU student organization | CMU EMS | grad | 10 | common, but tiered grad; mostly via the one-word alias "EMS", check it means this |
+| Name a buggy organization (past or present) | NROTC | tenured | 10 | common, but tiered tenured |
+| Name something you see at Spring Carnival | Comedy show | grad | 10 | common, but tiered grad; mostly via the one-word alias "Comedy", check it means this |
+| Name a CMU student organization | Greek Sing | grad | 10 | common, but tiered grad |
 | Name a CMU student organization | Plaid Parliament of Pwning | grad | 10 | common, but tiered grad; mostly via the one-word alias "PPP", check it means this |
-| Name a CMU student organization | Tepper Finance Group | tenured | 10 | common, but tiered tenured |
+| Name a CMU student organization | CMU Fishing Club | tenured | 10 | common, but tiered tenured; mostly via the one-word alias "Fishing", check it means this |
 | Name a Pittsburgh TV or radio station | WPGR | tenured | 10 | common, but tiered tenured |
-| Name a Pittsburgh newspaper or news outlet (past or present) | The Globe | grad | 10 | common, but tiered grad |
+| Name a Pittsburgh festival, event, or seasonal tradition | Doors Open Pittsburgh | tenured | 10 | common, but tiered tenured |
 | Name a big company headquartered in the Pittsburgh area (past or present) | Coherent | tenured | 10 | common, but tiered tenured |
 | Name a Pittsburgh suburb (outside city limits) | Clinton | tenured | 10 | common, but tiered tenured |
 | Name a Pittsburgh-area highway or road | Grant Street | grad | 10 | common, but tiered grad; mostly via the one-word alias "Grant", check it means this |
 | Name a Pittsburgh stadium or arena (past or present) | Highmark Center | grad | 10 | common, but tiered grad |
 | Name a 15-112 topic, tool, or assignment | Preps | grad | 10 | common, but tiered grad; mostly via the one-word alias "Prep", check it means this |
-| Name a CMU professor students know from class | Kelly Rivers | grad | 10 | common, but tiered grad; mostly via the one-word alias "Rivers", check it means this |
+| Name a CMU professor students know from class | Jignesh Patel | grad | 10 | common, but tiered grad; mostly via the one-word alias "Patel", check it means this |
 | Name a CMU music, a cappella, theater, or comedy group (not dance) | Carnegie Mellon Opera | tenured | 10 | common, but tiered tenured; mostly via the one-word alias "Opera", check it means this |
 | Name a sport CMU has a varsity or club team in | Cycling | grad | 10 | common, but tiered grad |
 | Name a sport CMU has a varsity or club team in | Table tennis | tenured | 10 | common, but tiered tenured |
 | Name a CMU student engineering, robotics, or tech club, team, or hackathon | Plaid Parliament of Pwning | scotty | 10 | common, but tiered scotty; mostly via the one-word alias "PPP", check it means this |
-| Name a Buggy (Sweepstakes) term, role, or course feature | Head Judge | grad | 10 | common, but tiered grad; mostly via the one-word alias "Judges", check it means this |
+| Name a Buggy (Sweepstakes) term, role, or course feature | Wheels | grad | 10 | common, but tiered grad; mostly via the one-word alias "Wheel", check it means this |
 | Name a Buggy (Sweepstakes) term, role, or course feature | Nose of the buggy | tenured | 10 | common, but tiered tenured; mostly via the one-word alias "Nose", check it means this |
-| Name a musician or band that played a CMU Spring Carnival concert | The Roots | grad | 10 | common, but tiered grad |
 | Name a CMU course (number or name) | 07-131 Great Practical Ideas for Computer Scientists | grad | 9 | common, but tiered grad |
 | Name a CMU course (number or name) | 02-120 Programming for Scientists | grad | 9 | common, but tiered grad |
 | Name a CMU course (number or name) | 03-125 Evolution | grad | 9 | common, but tiered grad; mostly via the one-word alias "Evolution", check it means this |
@@ -409,14 +429,11 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Name a CMU course (number or name) | 21-369 Numerical Methods | grad | 9 | common, but tiered grad |
 | Name a CMU course (number or name) | 18-613 | grad | 9 | common, but tiered grad |
 | Name a CMU course (number or name) | 10-707 Advanced Deep Learning | grad | 9 | common, but tiered grad |
+| Name something invented or pioneered at CMU | Machine Learning Department | grad | 9 | common, but tiered grad |
 | Name something invented or pioneered at CMU | Let's Go | tenured | 9 | common, but tiered tenured |
 | Name a company founded by CMU alumni or faculty | Boom Supersonic | grad | 9 | common, but tiered grad; mostly via the one-word alias "Boom", check it means this |
 | Name something invented or first made in the Pittsburgh area | Zombie movie | grad | 9 | common, but tiered grad; mostly via the one-word alias "Zombie", check it means this |
 | Name an Andy Warhol work | Horse | tenured | 9 | common, but tiered tenured |
-| Name a buggy organization (past or present) | Beta | grad | 9 | common, but tiered grad |
-| Name a buggy organization (past or present) | NROTC | tenured | 9 | common, but tiered tenured |
-| Name something you see at Spring Carnival | Comedy show | grad | 9 | common, but tiered grad; mostly via the one-word alias "Comedy", check it means this |
-| Name something you see at Spring Carnival | Morewood parking lot | tenured | 9 | common, but tiered tenured |
 | Name a 15-150 concept | Trees | grad | 9 | common, but tiered grad; mostly via the one-word alias "Tree", check it means this |
 | Name an Oakland or Squirrel Hill restaurant (past or present) | Bao | tenured | 9 | common, but tiered tenured |
 | Name a Pittsburgh newspaper or news outlet (past or present) | The Incline | grad | 9 | common, but tiered grad |
@@ -426,18 +443,19 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Name a CMU professor students know from class | Hael Collins | grad | 9 | common, but tiered grad; mostly via the one-word alias "Collins", check it means this |
 | Name a CMU professor students know from class | Emily Drill | grad | 9 | common, but tiered grad; mostly via the one-word alias "Drill", check it means this |
 | Name a CMU professor students know from class | Gianni Downs | grad | 9 | common, but tiered grad; mostly via the one-word alias "Downs", check it means this |
-| Name a CMU professor students know from class | Jignesh Patel | grad | 9 | common, but tiered grad; mostly via the one-word alias "Patel", check it means this |
-| Name a sport CMU has a varsity or club team in | Cheerleading | tenured | 9 | common, but tiered tenured; mostly via the one-word alias "Cheer", check it means this |
+| Name a CMU professor students know from class | Daniel Oppenheimer | grad | 9 | common, but tiered grad; mostly via the one-word alias "Oppenheimer", check it means this |
+| Name a room or space inside the Cohon University Center | Danforth Lounge | grad | 9 | common, but tiered grad |
 | Name a CMU student engineering, robotics, or tech club, team, or hackathon | Carnegie Mellon Artificial Intelligence Club | grad | 9 | common, but tiered grad |
-| Name a Buggy (Sweepstakes) term, role, or course feature | Wheels | grad | 9 | common, but tiered grad; mostly via the one-word alias "Wheel", check it means this |
 | Name something inside (or attached to) the Gates Hillman Center | SCS Dean's Office | grad | 9 | common, but tiered grad |
 | Name something inside (or attached to) the Gates Hillman Center | Gates Garage | tenured | 9 | common, but tiered tenured |
+| Name a degree, department or course CMU was the first to offer | Master of Entertainment Technology | grad | 9 | common, but tiered grad; mostly via the one-word alias "MET", check it means this |
 | Name a CMU course (number or name) | 09-107 Honors Chemistry: Fundamentals, Concepts and Applications | grad | 8 | common, but tiered grad |
 | Name a CMU course (number or name) | 11-344 Machine Learning in Practice | grad | 8 | common, but tiered grad |
 | Name a CMU course (number or name) | 12-212 Statics | grad | 8 | common, but tiered grad; mostly via the one-word alias "Statics", check it means this |
 | Name a CMU course (number or name) | 15-317 Constructive Logic | grad | 8 | common, but tiered grad |
 | Name a CMU course (number or name) | 18-420 Design, Integration, and Tapeout of IoT Systems | grad | 8 | common, but tiered grad |
 | Name a CMU course (number or name) | 21-329 Set Theory | grad | 8 | common, but tiered grad |
+| Name a CMU course (number or name) | 24-351 Dynamics | grad | 8 | common, but tiered grad; mostly via the one-word alias "Dynamics", check it means this |
 | Name a CMU course (number or name) | 36-315 Statistical Graphics and Visualization | grad | 8 | common, but tiered grad |
 | Name a CMU course (number or name) | 42-444 Medical Devices | grad | 8 | common, but tiered grad |
 | Name a CMU course (number or name) | 70-391 Finance | grad | 8 | common, but tiered grad |
@@ -445,52 +463,53 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Name a CMU course (number or name) | 82-139 Chinese Learning Through Cultural Practices and Community Engagement | grad | 8 | common, but tiered grad |
 | Name a CMU course (number or name) | 76-102 | grad | 8 | common, but tiered grad |
 | Name a CMU course (number or name) | 11-667 | tenured | 8 | common, but tiered tenured |
-| Name something invented or pioneered at CMU | Machine Learning Department | grad | 8 | common, but tiered grad |
 | Name a Pittsburgh neighborhood | Point Breeze | grad | 8 | common, but tiered grad |
-| Name a CMU tradition | Greek Sing | grad | 8 | common, but tiered grad |
+| Name a famous CMU alum or professor | Severin Hacker | grad | 8 | common, but tiered grad; mostly via the one-word alias "Hacker", check it means this |
 | Name a Pittsburgh street | Clyde Street | tenured | 8 | common, but tiered tenured |
 | Name an Andy Warhol work | Myths | tenured | 8 | common, but tiered tenured |
 | Name a 15-150 concept | Specifications | grad | 8 | common, but tiered grad |
 | Name a CMU student organization | Fringe | grad | 8 | common, but tiered grad |
 | Name a CMU student organization | Carnegie Mellon Data Science Club | grad | 8 | common, but tiered grad |
-| Name a CMU student organization | Greek Sing | grad | 8 | common, but tiered grad |
+| Name a CMU student organization | Chess Club | grad | 8 | common, but tiered grad |
 | Name a CMU student organization | African Business Collective | tenured | 8 | common, but tiered tenured; mostly via the one-word alias "ABC", check it means this |
-| Name a CMU student organization | CMU Fishing Club | tenured | 8 | common, but tiered tenured; mostly via the one-word alias "Fishing", check it means this |
-| Name a CMU student organization | Korean American Students' Association | tenured | 8 | common, but tiered tenured; mostly via the one-word alias "KASA", check it means this |
+| Name a CMU student organization | Bridge Club | tenured | 8 | common, but tiered tenured; mostly via the one-word alias "Bridge", check it means this |
 | Name a CMU student organization | PRISM | tenured | 8 | common, but tiered tenured |
 | Name a CMU student organization | Theta Xi | tenured | 8 | common, but tiered tenured; mostly via the one-word alias "TX", check it means this |
 | Name a CMU student organization | Sigma Alpha Iota | tenured | 8 | common, but tiered tenured; mostly via the one-word alias "SAI", check it means this |
+| Name a Pittsburgh suburb (outside city limits) | Liberty | tenured | 8 | common, but tiered tenured |
 | Name a 15-112 topic, tool, or assignment | Modes | tenured | 8 | common, but tiered tenured; mostly via the one-word alias "Screens", check it means this |
 | Name a CMU minor that isn't also a major | Music Theory | tenured | 8 | common, but tiered tenured |
 | Name a CMU minor that isn't also a major | History of the Arts | tenured | 8 | common, but tiered tenured |
 | Name a CMU professor students know from class | Irina Gheorghiciuc | grad | 8 | common, but tiered grad; mostly via the one-word alias "Gheorghiciuc", check it means this |
 | Name a CMU professor students know from class | Lauren Shapiro | grad | 8 | common, but tiered grad; mostly via the one-word alias "Shapiro", check it means this |
 | Name a CMU professor students know from class | Claudia Carroll | grad | 8 | common, but tiered grad; mostly via the one-word alias "Carroll", check it means this |
-| Name a CMU professor students know from class | Daniel Oppenheimer | grad | 8 | common, but tiered grad; mostly via the one-word alias "Oppenheimer", check it means this |
-| Name a room or space inside the Cohon University Center | Information Desk | grad | 8 | common, but tiered grad |
 | Name a college CMU has faced in varsity sports (past or present) | University at Buffalo | tenured | 8 | common, but tiered tenured; mostly via the one-word alias "Buffalo", check it means this |
 | Name a CMU fraternity or sorority (past or present) | Sigma Alpha Iota | tenured | 8 | common, but tiered tenured; mostly via the one-word alias "SAI", check it means this |
 | Name a CMU student engineering, robotics, or tech club, team, or hackathon | Carnegie Mellon Data Science Club | grad | 8 | common, but tiered grad |
+| Name a CMU alum who founded or led a tech company | Severin Hacker | grad | 8 | common, but tiered grad; mostly via the one-word alias "Hacker", check it means this |
+| Name a Buggy (Sweepstakes) term, role, or course feature | Finals | grad | 8 | common, but tiered grad |
 | Name a Buggy (Sweepstakes) term, role, or course feature | Lanes | grad | 8 | common, but tiered grad |
 | Name a Spring Carnival theme (any year) | How Things Work | tenured | 8 | common, but tiered tenured |
-| Name a degree, department or course CMU was the first to offer | Master of Entertainment Technology | grad | 8 | common, but tiered grad; mostly via the one-word alias "MET", check it means this |
 | Name a CMU course (number or name) | 09-217 Organic Chemistry I | grad | 7 | common, but tiered grad |
 | Name a CMU course (number or name) | 15-316 Software Foundations of Security and Privacy | grad | 7 | common, but tiered grad |
 | Name a CMU course (number or name) | 15-346 Computer Architecture: Design and Simulation | grad | 7 | common, but tiered grad |
 | Name a CMU course (number or name) | 18-344 Computer Systems and the Hardware-Software Interface | grad | 7 | common, but tiered grad |
 | Name a CMU course (number or name) | 21-090 Precalculus | grad | 7 | common, but tiered grad |
 | Name a CMU course (number or name) | 24-221 Thermodynamics | grad | 7 | common, but tiered grad; mostly via the one-word alias "Thermodynamics", check it means this |
-| Name a CMU course (number or name) | 24-351 Dynamics | grad | 7 | common, but tiered grad |
 | Name a CMU course (number or name) | 33-211 Physics III: Modern Essentials | grad | 7 | common, but tiered grad |
 | Name a CMU course (number or name) | 42-202 Physiology | grad | 7 | common, but tiered grad; mostly via the one-word alias "Physiology", check it means this |
+| Name a CMU course (number or name) | 70-491 Private Equity | grad | 7 | common, but tiered grad |
+| Name a CMU course (number or name) | 76-201 Public Speaking | grad | 7 | common, but tiered grad |
 | Name a CMU course (number or name) | 85-170 Foundations of Brain and Behavior | grad | 7 | common, but tiered grad |
 | Name a CMU course (number or name) | 88-223 Decision Analysis | grad | 7 | common, but tiered grad |
 | Name a CMU course (number or name) | 70-122 | grad | 7 | common, but tiered grad |
 | Name a CMU course (number or name) | 85-102 | tenured | 7 | common, but tiered tenured |
 | Name a CMU course (number or name) | 07-128 Freshman Immigration Course | tenured | 7 | common, but tiered tenured; mostly via the one-word alias "FIC", check it means this |
+| Name something invented or pioneered at CMU | Girl Scout negotiation badge | tenured | 7 | common, but tiered tenured; mostly via the one-word alias "Win-Win", check it means this |
+| Name something invented or pioneered at CMU | Master of Entertainment Technology | tenured | 7 | common, but tiered tenured; mostly via the one-word alias "MET", check it means this |
 | Name a Pittsburgh neighborhood | Highland Park | grad | 7 | common, but tiered grad |
 | Name a Pittsburgh neighborhood | Westwood | tenured | 7 | common, but tiered tenured |
-| Name a CMU tradition | ScottyCon | tenured | 7 | common, but tiered tenured |
+| Name a word or phrase of Pittsburghese | 'Burgh | grad | 7 | common, but tiered grad |
 | Name a Pittsburgh museum or attraction | Highland Park | grad | 7 | common, but tiered grad |
 | Name a CMU dining spot (past or present) | Wild Blue Sushi | grad | 7 | common, but tiered grad |
 | Name a Pittsburgh street | Wightman Street | tenured | 7 | common, but tiered tenured; mostly via the one-word alias "Wightman", check it means this |
@@ -500,24 +519,22 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Name a movie or TV show filmed in Pittsburgh | Martin | tenured | 7 | common, but tiered tenured |
 | Name a movie or TV show filmed in Pittsburgh | Roommates | tenured | 7 | common, but tiered tenured |
 | Name an Andy Warhol work | Kitchen | tenured | 7 | common, but tiered tenured |
+| Name an Andy Warhol work | Sunset | tenured | 7 | common, but tiered tenured |
 | Name an Andy Warhol work | Advertisement | tenured | 7 | common, but tiered tenured |
-| Name a buggy organization (past or present) | AKPsi | tenured | 7 | common, but tiered tenured |
-| Name a CMU student organization | Bridge Club | tenured | 7 | common, but tiered tenured; mostly via the one-word alias "Bridge", check it means this |
+| Name a CMU student organization | AB Tech | grad | 7 | common, but tiered grad |
 | Name a CMU student organization | Carnegie Mellon University Math Club | tenured | 7 | common, but tiered tenured |
 | Name a CMU student organization | ScottyCon | tenured | 7 | common, but tiered tenured |
 | Name an Oakland or Squirrel Hill restaurant (past or present) | Berry Fresh | tenured | 7 | common, but tiered tenured |
 | Name a Pittsburgh-area beer or brewery | Mondays Brewing/Mondays Brewing Company/Mondays | tenured | 7 | common, but tiered tenured; mostly via the one-word alias "Mondays", check it means this |
 | Name a Pittsburgh-area beer or brewery | Insurrection Ale Works/Insurrection Brewing/Insurrection | tenured | 7 | common, but tiered tenured; mostly via the one-word alias "Insurrection", check it means this |
-| Name a Pittsburgh suburb (outside city limits) | Liberty | tenured | 7 | common, but tiered tenured |
 | Name a 15-112 topic, tool, or assignment | Sorting | grad | 7 | common, but tiered grad |
 | Name a CMU research center, lab, or institute (not an academic department) | Field Robotics Center | grad | 7 | common, but tiered grad; mostly via the one-word alias "FRC", check it means this |
 | Name a CMU research center, lab, or institute (not an academic department) | Center for Collaboration Science/CoLab | tenured | 7 | common, but tiered tenured; mostly via the one-word alias "CoLab", check it means this |
 | Name a CMU professor students know from class | Josh Sunshine | grad | 7 | common, but tiered grad; mostly via the one-word alias "Sunshine", check it means this |
-| Name a room or space inside the Cohon University Center | Wright-Rogal Chapel | grad | 7 | common, but tiered grad; mostly via the one-word alias "Chapel", check it means this |
 | Name a CMU fraternity or sorority (past or present) | Alpha Kappa Alpha | grad | 7 | common, but tiered grad; mostly via the one-word alias "AKA", check it means this |
 | Name a CMU student engineering, robotics, or tech club, team, or hackathon | Women@SCS | grad | 7 | common, but tiered grad |
+| Name a CMU student engineering, robotics, or tech club, team, or hackathon | AB Tech | tenured | 7 | common, but tiered tenured |
 | Name a CMU alum who founded or led a tech company | David Kelley | tenured | 7 | common, but tiered tenured; mostly via the one-word alias "Kelley", check it means this |
-| Name a Buggy (Sweepstakes) term, role, or course feature | Finals | grad | 7 | common, but tiered grad |
 | Name a Buggy (Sweepstakes) term, role, or course feature | Penalty | grad | 7 | common, but tiered grad |
 | Name a CMU course (number or name) | 76-100 Reading and Writing in an Academic Context | grad | 6 | common, but tiered grad |
 | Name a CMU course (number or name) | 16-299 Introduction to Feedback Control Systems | grad | 6 | common, but tiered grad |
@@ -529,51 +546,47 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Name a CMU course (number or name) | 36-219 Probability Theory and Random Processes | grad | 6 | common, but tiered grad |
 | Name a CMU course (number or name) | 36-350 Statistical Computing | grad | 6 | common, but tiered grad |
 | Name a CMU course (number or name) | 36-402 Advanced Methods for Data Analysis | grad | 6 | common, but tiered grad |
-| Name a CMU course (number or name) | 70-491 Private Equity | grad | 6 | common, but tiered grad |
 | Name a CMU course (number or name) | 15-211 | tenured | 6 | common, but tiered tenured |
 | Name a CMU course (number or name) | 18-740 Modern Computer Architecture and Design | tenured | 6 | common, but tiered tenured |
 | Name a CMU course (number or name) | 18-742 Computer Architecture and Systems | tenured | 6 | common, but tiered tenured |
 | Name a CMU course (number or name) | 18-785 Data, Inference, and Applied Machine Learning | tenured | 6 | common, but tiered tenured |
-| Name something invented or pioneered at CMU | Girl Scout negotiation badge | tenured | 6 | common, but tiered tenured; mostly via the one-word alias "Win-Win", check it means this |
-| Name something invented or pioneered at CMU | Master of Entertainment Technology | tenured | 6 | common, but tiered tenured; mostly via the one-word alias "MET", check it means this |
 | Name a Pittsburgh neighborhood | Friendship | grad | 6 | common, but tiered grad |
 | Name a Pittsburgh neighborhood | Regent Square | grad | 6 | common, but tiered grad |
-| Name a famous CMU alum or professor | Severin Hacker | grad | 6 | common, but tiered grad; mostly via the one-word alias "Hacker", check it means this |
 | Name a company founded by CMU alumni or faculty | Juicy Couture | grad | 6 | common, but tiered grad; mostly via the one-word alias "Juicy", check it means this |
 | Name a company founded by CMU alumni or faculty | Dragon Systems/Dragon NaturallySpeaking/Dragon | tenured | 6 | common, but tiered tenured; mostly via the one-word alias "Dragon", check it means this |
 | Name something invented or first made in the Pittsburgh area | Internet Coke machine | tenured | 6 | common, but tiered tenured; mostly via the one-word alias "IoT", check it means this |
 | Name a famous Pittsburgher | David Tepper | tenured | 6 | common, but tiered tenured |
-| Name a Kennywood ride (past or present) | Olde Kennywood Railroad | grad | 6 | common, but tiered grad; mostly via the one-word alias "Thomas", check it means this |
 | Name a Kennywood ride (past or present) | Enterprise | tenured | 6 | common, but tiered tenured |
 | Name a Kennywood ride (past or present) | Monster | tenured | 6 | common, but tiered tenured |
+| Name a Pittsburgh-area hospital (past or present) | Suburban General Hospital | tenured | 6 | common, but tiered tenured; mostly via the one-word alias "Suburban", check it means this |
 | Name a Pittsburgh Penguins player (any era) | Syl Apps | grad | 6 | common, but tiered grad; mostly via the one-word alias "Apps", check it means this |
 | Name a movie or TV show filmed in Pittsburgh | Warrior | grad | 6 | common, but tiered grad |
 | Name an Andy Warhol work | Sleep | grad | 6 | common, but tiered grad |
 | Name an Andy Warhol work | Eat | tenured | 6 | common, but tiered tenured |
 | Name an Andy Warhol work | Before and After | tenured | 6 | common, but tiered tenured |
 | Name an Andy Warhol work | Do It Yourself | tenured | 6 | common, but tiered tenured |
-| Name an Andy Warhol work | Sunset | tenured | 6 | common, but tiered tenured |
-| Name a CMU student organization | AB Tech | grad | 6 | common, but tiered grad |
+| Name an Andy Warhol work | Flash – November 22, 1963 | tenured | 6 | common, but tiered tenured; mostly via the one-word alias "Flash", check it means this |
+| Name an Andy Warhol work | Gems | tenured | 6 | common, but tiered tenured |
 | Name an Oakland or Squirrel Hill restaurant (past or present) | Tamarind Flavor of India | grad | 6 | common, but tiered grad; mostly via the one-word alias "Tamarind", check it means this |
 | Name an Oakland or Squirrel Hill restaurant (past or present) | Food for Thought Deli | tenured | 6 | common, but tiered tenured |
 | Name an Oakland or Squirrel Hill restaurant (past or present) | Eat Unique | tenured | 6 | common, but tiered tenured |
 | Name a Pittsburgh TV or radio station | WPIT | tenured | 6 | common, but tiered tenured |
 | Name a Pittsburgh TV or radio station | WAOB | tenured | 6 | common, but tiered tenured |
 | Name a Pittsburgh-area beer or brewery | Balance Brewing/Balance | tenured | 6 | common, but tiered tenured; mostly via the one-word alias "Balance", check it means this |
-| Name a Pittsburgh festival, event, or seasonal tradition | Doors Open Pittsburgh | tenured | 6 | common, but tiered tenured |
 | Name something from Pittsburgh's steel-making history | Coal | grad | 6 | common, but tiered grad |
 | Name a Pittsburgh-area highway or road | Ellsworth Avenue | grad | 6 | common, but tiered grad |
+| Name a Pittsburgh concert hall, theater, or music venue | PNC Park | grad | 6 | common, but tiered grad |
 | Name a Pittsburgh stadium or arena (past or present) | Schenley Oval | tenured | 6 | common, but tiered tenured; mostly via the one-word alias "Oval", check it means this |
 | Name a CMU professor students know from class | Matt Gormley | grad | 6 | common, but tiered grad |
 | Name a CMU professor students know from class | Peter Freeman | grad | 6 | common, but tiered grad |
 | Name a CMU professor students know from class | Rochel Gasson | grad | 6 | common, but tiered grad; mostly via the one-word alias "Gasson", check it means this |
 | Name a CMU professor students know from class | Derek Leben | grad | 6 | common, but tiered grad; mostly via the one-word alias "Leben", check it means this |
 | Name a CMU professor students know from class | Katharine Burns | grad | 6 | common, but tiered grad; mostly via the one-word alias "Burns", check it means this |
+| Name a CMU president or provost (past or present) | Nathan Urban | tenured | 6 | common, but tiered tenured; mostly via the one-word alias "Urban", check it means this |
 | Name a CMU alum who went into politics, government, the military or NASA | Malia Cohen | grad | 6 | common, but tiered grad; mostly via the one-word alias "Cohen", check it means this |
 | Name a CMU music, a cappella, theater, or comedy group (not dance) | No Parking Players | grad | 6 | common, but tiered grad |
 | Name a CMU music, a cappella, theater, or comedy group (not dance) | All University Orchestra | grad | 6 | common, but tiered grad; mostly via the one-word alias "AUO", check it means this |
-| Name a CMU student engineering, robotics, or tech club, team, or hackathon | AB Tech | tenured | 6 | common, but tiered tenured |
-| Name a CMU alum who founded or led a tech company | Severin Hacker | grad | 6 | common, but tiered grad; mostly via the one-word alias "Hacker", check it means this |
+| Name a Buggy (Sweepstakes) term, role, or course feature | Timer | tenured | 6 | common, but tiered tenured |
 | Name a Buggy (Sweepstakes) term, role, or course feature | Steering | tenured | 6 | common, but tiered tenured |
 | Name a CMU course (number or name) | 15-466 Computer Game Programming | grad | 5 | common, but tiered grad |
 | Name a CMU course (number or name) | 15-311 Logic and Mechanized Reasoning | grad | 5 | common, but tiered grad |
@@ -588,36 +601,42 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Name a CMU course (number or name) | 33-120 Science and Science Fiction | grad | 5 | common, but tiered grad |
 | Name a CMU course (number or name) | 36-220 Engineering Statistics and Quality Control | grad | 5 | common, but tiered grad |
 | Name a CMU course (number or name) | 66-221 Topics of Law: Introduction to Intellectual Property Law | grad | 5 | common, but tiered grad |
+| Name a CMU course (number or name) | 67-100 Information Systems First Year Colloquium | grad | 5 | common, but tiered grad |
 | Name a CMU course (number or name) | 70-110 Business Computing | grad | 5 | common, but tiered grad |
 | Name a CMU course (number or name) | 70-207 Probability and Statistics for Business Applications | grad | 5 | common, but tiered grad |
 | Name a CMU course (number or name) | 70-492 Investment Analysis | grad | 5 | common, but tiered grad |
-| Name a CMU course (number or name) | 70-496 Venture Capital | grad | 5 | common, but tiered grad |
-| Name a CMU course (number or name) | 76-201 Public Speaking | grad | 5 | common, but tiered grad |
 | Name a CMU course (number or name) | 80-413 Category Theory | grad | 5 | common, but tiered grad |
 | Name a CMU course (number or name) | 85-150 Social Psychology | grad | 5 | common, but tiered grad |
 | Name a CMU course (number or name) | 88-120 Reason, Passion and Cognition | grad | 5 | common, but tiered grad |
+| Name a CMU course (number or name) | 88-230 Human Intelligence and Human Stupidity | grad | 5 | common, but tiered grad |
 | Name a CMU course (number or name) | 15-721 | tenured | 5 | common, but tiered tenured |
 | Name a CMU course (number or name) | 16-820 Advanced Computer Vision | tenured | 5 | common, but tiered tenured |
 | Name a CMU course (number or name) | 18-681 Power Electronics | tenured | 5 | common, but tiered tenured |
 | Name a Pittsburgh sports team (any sport, any era) | Allegheny Athletic Association | tenured | 5 | common, but tiered tenured; mostly via the one-word alias "AAA", check it means this |
-| Name a word or phrase of Pittsburghese | 'Burgh | grad | 5 | common, but tiered grad |
+| Name a word or phrase of Pittsburghese | Pop | grad | 5 | common, but tiered grad |
 | Name a famous CMU alum or professor | Mahadev Satyanarayanan | tenured | 5 | common, but tiered tenured; mostly via the one-word alias "Satya", check it means this |
 | Name a Pittsburgh museum or attraction | Carnegie Library of Pittsburgh | grad | 5 | common, but tiered grad |
 | Name a Pittsburgh museum or attraction | Schenley Plaza | grad | 5 | common, but tiered grad |
 | Name a Pittsburgh street | Bayard Street | grad | 5 | common, but tiered grad |
 | Name a Pittsburgh street | Melwood Avenue | tenured | 5 | common, but tiered tenured; mostly via the one-word alias "Melwood", check it means this |
 | Name a Pittsburgh street | Murdoch Road | tenured | 5 | common, but tiered tenured; mostly via the one-word alias "Murdoch", check it means this |
+| Name a company founded by CMU alumni or faculty | Lunar Hard Seltzer/Lunar | tenured | 5 | common, but tiered tenured; mostly via the one-word alias "Lunar", check it means this |
 | Name a famous Pittsburgher | Andrew Mellon | grad | 5 | common, but tiered grad |
-| Name a Pittsburgh-area hospital (past or present) | Suburban General Hospital | tenured | 5 | common, but tiered tenured; mostly via the one-word alias "Suburban", check it means this |
 | Name a Pittsburgh Steelers player (any era) | Devlin Hodges | grad | 5 | common, but tiered grad; mostly via the one-word alias "Duck", check it means this |
-| Name an Andy Warhol work | Flash – November 22, 1963 | tenured | 5 | common, but tiered tenured; mostly via the one-word alias "Flash", check it means this |
 | Name a buggy organization (past or present) | S&C | tenured | 5 | common, but tiered tenured |
+| Name a buggy organization (past or present) | Alpha Pi | tenured | 5 | common, but tiered tenured |
 | Name a CMU student organization | Graduate Student Assembly | grad | 5 | common, but tiered grad |
-| Name a CMU student organization | Chess Club | grad | 5 | common, but tiered grad |
+| Name a CMU student organization | CMU Board Game Club | grad | 5 | common, but tiered grad |
 | Name a CMU student organization | CMU Debate | grad | 5 | common, but tiered grad; mostly via the one-word alias "Debate", check it means this |
+| Name a CMU student organization | ACM@CMU | tenured | 5 | common, but tiered tenured |
+| Name a CMU student organization | CMU Business Technology Group | tenured | 5 | common, but tiered tenured |
+| Name a CMU student organization | CMU Cubing Club | tenured | 5 | common, but tiered tenured; mostly via the one-word alias "Cubing", check it means this |
 | Name a CMU student organization | Cosplay@CMU | tenured | 5 | common, but tiered tenured; mostly via the one-word alias "Cosplay", check it means this |
+| Name a CMU student organization | Lemon | tenured | 5 | common, but tiered tenured |
 | Name a CMU student organization | Origami Club | tenured | 5 | common, but tiered tenured; mostly via the one-word alias "Origami", check it means this |
+| Name a CMU student organization | Traders at Carnegie Mellon | tenured | 5 | common, but tiered tenured; mostly via the one-word alias "Traders", check it means this |
 | Name an Oakland or Squirrel Hill restaurant (past or present) | The Porch at Schenley | grad | 5 | common, but tiered grad |
+| Name an Oakland or Squirrel Hill restaurant (past or present) | Subway | grad | 5 | common, but tiered grad |
 | Name a Pittsburgh TV or radio station | WAMO | grad | 5 | common, but tiered grad |
 | Name a Pittsburgh newspaper or news outlet (past or present) | The Bulletin | tenured | 5 | common, but tiered tenured |
 | Name a Pittsburgh concert hall, theater, or music venue | Mr. Roboto Project | tenured | 5 | common, but tiered tenured |
@@ -629,26 +648,28 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Name a CMU professor students know from class | Henry Chai | grad | 5 | common, but tiered grad; mostly via the one-word alias "Chai", check it means this |
 | Name a CMU professor students know from class | Bill Nace | tenured | 5 | common, but tiered tenured; mostly via the one-word alias "Nace", check it means this |
 | Name a former name of CMU or one of its colleges, schools or buildings | Department of Modern Languages | grad | 5 | common, but tiered grad |
+| Name a CMU fraternity or sorority (past or present) | Alpha Pi | tenured | 5 | common, but tiered tenured |
 | Name a CMU student dance group (past or present) | KPDC | grad | 5 | common, but tiered grad |
+| Name a CMU student engineering, robotics, or tech club, team, or hackathon | ACM@CMU | grad | 5 | common, but tiered grad |
 | Name a food truck that has served CMU's campus (past or present) | Sree's Foods | scotty | 5 | common, but tiered scotty |
 | Name a Buggy (Sweepstakes) term, role, or course feature | Transition zone | grad | 5 | common, but tiered grad; mostly via the one-word alias "Transitions", check it means this |
 | Name a Buggy (Sweepstakes) term, role, or course feature | All Gender division | grad | 5 | common, but tiered grad |
 | Name a Buggy (Sweepstakes) term, role, or course feature | Spin | grad | 5 | common, but tiered grad |
 | Name a Buggy (Sweepstakes) term, role, or course feature | Starter | tenured | 5 | common, but tiered tenured; mostly via the one-word alias "Starters", check it means this |
-| Name a Buggy (Sweepstakes) term, role, or course feature | Timer | tenured | 5 | common, but tiered tenured |
+| Name a musician or band that played a CMU Spring Carnival concert | The Roots | grad | 5 | common, but tiered grad |
 | Name a musician or band that played a CMU Spring Carnival concert | Spoon | tenured | 5 | common, but tiered tenured |
 | Name a Turing Award or Nobel Prize winner tied to CMU | Merton Miller | grad | 5 | common, but tiered grad; mostly via the one-word alias "Miller", check it means this |
-| Name something inside Hunt Library | Maggie Murph Cafe | freshman | 4 | tiered Freshman, but rarely mentioned; mostly via the one-word alias "Coffee", check it means this |
 | Name a building on CMU's campus | Gates Hillman Center | freshman | 3 | tiered Freshman, but rarely mentioned |
 | Name a place to study at CMU | Gates Hillman Center | freshman | 3 | tiered Freshman, but rarely mentioned |
+| Name a CMU building code (the letters before a room number on your schedule) | WEH | freshman | 3 | tiered Freshman, but rarely mentioned |
 | Name a 15-122 topic, tool, or assignment | Loop invariants | freshman | 2 | tiered Freshman, but rarely mentioned |
 | Name a programming language taught in a CMU course | C | freshman | 2 | tiered Freshman, but rarely mentioned |
 | Name a 15-150 concept | Induction | freshman | 1 | tiered Freshman, but rarely mentioned |
-| Name a room or space inside the Cohon University Center | McConomy Auditorium | freshman | 1 | tiered Freshman, but rarely mentioned |
+| Name a Buggy (Sweepstakes) term, role, or course feature | Pusher | freshman | 1 | tiered Freshman, but rarely mentioned |
 | Name a Booth term, role, category, or award | Theme | freshman | 1 | tiered Freshman, but rarely mentioned |
 | Name a Nationality Room in the Cathedral of Learning | Chinese Classroom | freshman | 0 | tiered Freshman, but rarely mentioned |
 
-8649 of 12268 live answers have no mentions since 2023-12-10.
+8584 of 12268 live answers have no mentions since 2023-12-10.
 
 ## Every live prompt
 
@@ -656,34 +677,34 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 
 | Answer | Tier | Since 2023-12-10 | All time | Top alias | Flag |
 |---|---|---|---|---|---|
-| Morewood Gardens | grad | 63 | 88 | Morewood Gardens (63) | common, but tiered grad |
+| Morewood Gardens | grad | 64 | 89 | Morewood Gardens (64) | common, but tiered grad |
 | Fairfax Apartments | grad | 48 | 75 | Fairfax (46) | common, but tiered grad; mostly via the one-word alias "Fairfax", check it means this |
-| Wean Hall | freshman | 41 | 46 | Wean Hall (41) |  |
-| McGill House | grad | 34 | 45 | McGill (33) | common, but tiered grad; mostly via the one-word alias "McGill", check it means this |
-| Hunt Library | freshman | 33 | 49 | Hunt Library (33) |  |
-| Cohon University Center | freshman | 32 | 41 | Cohon University Center (25) |  |
+| Wean Hall | freshman | 40 | 45 | Wean Hall (40) |  |
+| Hunt Library | freshman | 35 | 51 | Hunt Library (35) |  |
+| McGill House | grad | 35 | 46 | McGill (34) | common, but tiered grad; mostly via the one-word alias "McGill", check it means this |
 | Mellon Institute | tryhard | 31 | 42 | Mellon Institute (31) |  |
 | Fifth and Clyde | grad | 29 | 37 | Fifth and Clyde (28) | common, but tiered grad |
 | Forbes Beeler Apartments | grad | 29 | 47 | Forbes Beeler (22) | common, but tiered grad |
+| Cohon University Center | freshman | 24 | 33 | Cohon University Center (17) |  |
 | East Campus Garage | tenured | 21 | 38 | East Campus Garage (18) | common, but tiered tenured |
 | West Wing | grad | 20 | 36 | West Wing (20) | common, but tiered grad |
 | Warner Hall | grad | 17 | 17 | Warner Hall (16) | common, but tiered grad |
+| Smith Hall | grad | 16 | 18 | Smith (16) | common, but tiered grad; mostly via the one-word alias "Smith", check it means this |
 | Scaife Hall | grad | 15 | 17 | Scaife Hall (15) | common, but tiered grad |
-| Smith Hall | grad | 15 | 17 | Smith (15) | common, but tiered grad; mostly via the one-word alias "Smith", check it means this |
-| Welch House | grad | 14 | 21 | Welch (12) | common, but tiered grad; mostly via the one-word alias "Welch", check it means this |
+| Welch House | grad | 15 | 22 | Welch (13) | common, but tiered grad; mostly via the one-word alias "Welch", check it means this |
+| Baker Hall | upper | 14 | 19 | Baker Hall (14) |  |
 | Newell-Simon Hall | upper | 13 | 18 | Newell Simon (12) |  |
-| Baker Hall | upper | 12 | 17 | Baker Hall (12) |  |
-| Tepper Building | upper | 9 | 15 | Tepper Building (9) |  |
-| Residence on Fifth | tenured | 9 | 12 | Residence on Fifth (9) |  |
+| Tepper Building | upper | 10 | 16 | Tepper Building (10) |  |
+| Residence on Fifth | tenured | 10 | 13 | Residence on Fifth (10) |  |
 | Clyde House | tenured | 9 | 10 | Clyde House (9) |  |
-| Doherty Hall | upper | 7 | 13 | Doherty Hall (7) |  |
 | Porter Hall | upper | 7 | 9 | Porter Hall (7) |  |
 | Roselawn Houses | tenured | 7 | 10 | ROS (7) |  |
-| Hamburg Hall | grad | 6 | 11 | Hamburg Hall (6) |  |
+| Hamburg Hall | grad | 6 | 13 | Hamburg Hall (6) |  |
 | Cyert Hall | grad | 6 | 6 | Cyert Hall (6) |  |
+| Donner House | grad | 6 | 9 | Donner House (5) |  |
 | Greek Quad | tenured | 6 | 9 | Greek Quad (5) |  |
+| Doherty Hall | upper | 5 | 11 | Doherty Hall (5) |  |
 | Scott Hall | upper | 5 | 8 | Scott Hall (5) |  |
-| Donner House | grad | 5 | 8 | Donner House (4) |  |
 | Mudge House | grad | 5 | 7 | Mudge House (5) |  |
 | Morewood E-Tower | tenured | 5 | 11 | Morewood E-Tower (5) |  |
 | Rand Building | tenured | 5 | 6 | Rand (5) |  |
@@ -698,20 +719,20 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Posner Hall | grad | 3 | 11 | Posner Hall (3) |  |
 | Skibo Gymnasium | grad | 3 | 5 | Skibo Gym (2) |  |
 | TCS Hall | grad | 3 | 6 | TCS Hall (3) |  |
+| Richard King Mellon Hall of Sciences | grad | 3 | 4 | Richard King Mellon Hall of Sciences (2) |  |
 | Mill 19 | tenured | 3 | 3 | Mill 19 (3) |  |
+| Robotics Innovation Center | tenured | 3 | 4 | Robotics Innovation Center (3) |  |
 | Whitfield Hall | tenured | 3 | 3 | WF (3) |  |
+| Fifth Neville Apartments | tenured | 3 | 11 | Fifth Neville (2) |  |
+| 4721 Fifth Avenue | tenured | 3 | 3 | MC (3) |  |
 | Margaret Morrison Carnegie Hall | upper | 2 | 5 | Margaret Morrison Carnegie Hall (2) |  |
 | Gesling Stadium | grad | 2 | 3 | Gesling Stadium (2) |  |
 | Hall of the Arts | grad | 2 | 2 | Hall of the Arts (2) |  |
-| Richard King Mellon Hall of Sciences | grad | 2 | 3 | Richard King Mellon Hall of Sciences (1) |  |
 | Boss House | grad | 2 | 4 | Boss House (2) |  |
 | Scobell House | grad | 2 | 4 | Scobell House (2) |  |
 | Posner Center | tenured | 2 | 2 | Posner Center (2) |  |
-| Robotics Innovation Center | tenured | 2 | 3 | Robotics Innovation Center (2) |  |
 | Bramer House | tenured | 2 | 7 | BR (2) |  |
 | Facilities Management Services Building | tenured | 2 | 2 | Facilities Management Services Building (1) |  |
-| Fifth Neville Apartments | tenured | 2 | 10 | Fifth Neville (1) |  |
-| 4721 Fifth Avenue | tenured | 2 | 2 | MC (2) |  |
 | Mehrabian Collaborative Innovation Center | grad | 1 | 2 | Mehrabian CIC (1) |  |
 | Hamerschlag House | grad | 1 | 3 | Hamerschlag House (1) |  |
 | Alumni House | tenured | 1 | 2 | Alumni House (1) |  |
@@ -743,24 +764,24 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 
 | Answer | Tier | Since 2023-12-10 | All time | Top alias | Flag |
 |---|---|---|---|---|---|
-| Morewood Gardens | freshman | 63 | 88 | Morewood Gardens (63) |  |
+| Morewood Gardens | freshman | 64 | 89 | Morewood Gardens (64) |  |
 | Fairfax Apartments | upper | 48 | 75 | Fairfax (46) |  |
 | The Hill | upper | 43 | 54 | The Hill (41) |  |
 | Fifth and Clyde | upper | 38 | 50 | Fifth and Clyde (28) |  |
-| McGill House | upper | 34 | 45 | McGill (33) |  |
-| Residence on Fifth | grad | 30 | 38 | Rez on 5th (10) | common, but tiered grad |
+| McGill House | upper | 35 | 46 | McGill (34) |  |
+| Residence on Fifth | grad | 31 | 39 | Residence on Fifth (10) | common, but tiered grad |
 | Forbes Beeler Apartments | upper | 29 | 48 | Forbes Beeler (22) |  |
 | West Wing | upper | 20 | 36 | West Wing (20) |  |
+| Welch House | tenured | 14 | 21 | Welch (13) |  |
 | Webster Hall | tenured | 14 | 26 | Webster Hall (12) |  |
-| Welch House | tenured | 13 | 20 | Welch (12) |  |
 | Clyde House | grad | 9 | 10 | Clyde House (9) |  |
+| Donner House | freshman | 6 | 9 | Donner House (5) |  |
 | Morewood E-Tower | upper | 6 | 13 | Morewood E-Tower (5) |  |
-| Donner House | freshman | 5 | 8 | Donner House (4) |  |
 | Mudge House | tryhard | 5 | 7 | Mudge House (5) |  |
 | Stever House | upper | 4 | 5 | Stever House (4) |  |
 | Boss House | upper | 4 | 6 | Boss House (2) |  |
+| Fifth Neville Apartments | grad | 4 | 12 | Fifth Neville (2) |  |
 | FSL Quad | grad | 4 | 7 | The Quad (4) |  |
-| Fifth Neville Apartments | grad | 3 | 11 | Fifth Neville (1) |  |
 | Scobell House | grad | 2 | 4 | Scobell House (2) |  |
 | The Highlands | tenured | 2 | 4 | The Highlands (2) |  |
 | Shirley Apartments | tenured | 2 | 3 | Shirley (2) |  |
@@ -783,7 +804,7 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | 15-112 | freshman | 518 | 774 | 112 (248) |  |
 | 21-127 | upper | 400 | 568 | 21-127 (146) |  |
 | 15-213 | tryhard | 394 | 739 | 213 (174) |  |
-| 21-120 | upper | 382 | 488 | Calc (142, cap) |  |
+| 21-120 | upper | 383 | 489 | Calc (142, cap) |  |
 | 15-122 | upper | 375 | 646 | 15-122 (192) |  |
 | 21-241 | upper | 294 | 433 | Linear Algebra (120) |  |
 | 21-259 | upper | 224 | 295 | 21-259 (71) |  |
@@ -793,9 +814,9 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | 21-122 | upper | 164 | 186 | Calc 2 (74) |  |
 | 10-301 | upper | 138 | 257 | Intro to ML (30) |  |
 | 33-141 | upper | 121 | 150 | Physics 1 (62) |  |
-| 15-110 Principles of Computing | upper | 100 | 144 | 110 (51) |  |
+| 15-110 Principles of Computing | upper | 101 | 145 | 110 (52) |  |
 | 15-151 | upper | 96 | 125 | 151 (41) |  |
-| 15-210 | upper | 92 | 195 | 210 (58) |  |
+| 15-210 | upper | 93 | 196 | 210 (59) |  |
 | 15-440 | grad | 85 | 146 | Distributed Systems (26) | common, but tiered grad |
 | 18-100 | upper | 80 | 115 | 18-100 (43) |  |
 | 33-142 Physics II for Engineering and Physics Students | upper | 76 | 112 | Physics 2 (37) |  |
@@ -810,16 +831,17 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | 36-225 Introduction to Probability Theory | grad | 52 | 99 | 36-225 (29) | common, but tiered grad |
 | 15-445 | grad | 50 | 96 | 445 (18) | common, but tiered grad |
 | 73-102 | upper | 49 | 75 | 73-102 (25) |  |
+| 15-451 | upper | 48 | 100 | 15-451 (17) |  |
 | 11-411 Natural Language Processing | grad | 48 | 106 | NLP (38) | common, but tiered grad; mostly via the one-word alias "NLP", check it means this |
 | 21-128 Mathematical Concepts and Proofs | grad | 48 | 68 | 21-128 (26) | common, but tiered grad |
 | 21-256 Multivariate Analysis | upper | 47 | 75 | 21256 (25) |  |
-| 15-451 | upper | 46 | 95 | 15-451 (17) |  |
 | 15-418 Parallel Computer Architecture and Programming | upper | 44 | 83 | 418 (14) |  |
 | 99-101 | upper | 41 | 41 | Core@CMU (26) |  |
 | 10-315 Introduction to Machine Learning (SCS Majors) | grad | 41 | 100 | 315 (15) | common, but tiered grad |
 | 21-254 Linear Algebra and Vector Calculus for Engineers | upper | 39 | 50 | 21254 (20) |  |
 | 36-202 Methods for Statistics & Data Science | upper | 38 | 59 | 36202 (21) |  |
 | 15-411 | grad | 36 | 57 | 15-411 (11) | common, but tiered grad |
+| 48-561 Professional Development | grad | 35 | 37 | Professional Development (35) | common, but tiered grad |
 | 09-105 | upper | 34 | 47 | Modern Chem (14) |  |
 | 18-202 Mathematical Foundations of Electrical Engineering | upper | 33 | 54 | 18-202 (17) |  |
 | 21-270 Introduction to Mathematical Finance | grad | 33 | 41 | 21-270 (24) | common, but tiered grad |
@@ -835,7 +857,6 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | 36-235 Probability and Statistical Inference I | grad | 22 | 26 | 36235 (16) | common, but tiered grad |
 | 18-290 Signals and Systems | upper | 21 | 36 | 18290 (12) |  |
 | 36-226 Introduction to Statistical Inference | upper | 21 | 36 | 36226 (14) |  |
-| 48-561 Professional Development | grad | 21 | 23 | Professional Development (21) | common, but tiered grad |
 | 15-780 | tenured | 21 | 30 | 780 (18) | common, but tiered tenured |
 | 76-107 Writing about Data | upper | 20 | 34 | Writing about Data (10) |  |
 | 18-422 Digital Integrated Circuit Design | grad | 20 | 23 | 18-622 (10) | common, but tiered grad |
@@ -861,6 +882,7 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | 03-121 | tenured | 15 | 27 | Modern Bio (6) | common, but tiered tenured |
 | 21-268 Multidimensional Calculus | grad | 14 | 28 | 21-268 (8) | common, but tiered grad |
 | 54-103 Speech I | grad | 14 | 14 | Speech I (14) | common, but tiered grad |
+| 70-496 Venture Capital | grad | 14 | 15 | Venture Capital (14) | common, but tiered grad |
 | 80-305 Game Theory | grad | 14 | 26 | Game Theory (14) | common, but tiered grad |
 | 76-270 Writing for the Professions | upper | 13 | 26 | 76270 (6) |  |
 | 11-711 Advanced Natural Language Processing | grad | 13 | 19 | ANLP (6) | common, but tiered grad |
@@ -910,6 +932,7 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | 15-317 Constructive Logic | grad | 8 | 20 | 15-317 (4) | common, but tiered grad |
 | 18-420 Design, Integration, and Tapeout of IoT Systems | grad | 8 | 8 | 18620 (5) | common, but tiered grad |
 | 21-329 Set Theory | grad | 8 | 13 | Set Theory (7) | common, but tiered grad |
+| 24-351 Dynamics | grad | 8 | 8 | Dynamics (5, cap) | common, but tiered grad; mostly via the one-word alias "Dynamics", check it means this |
 | 36-315 Statistical Graphics and Visualization | grad | 8 | 11 | 36-315 (5) | common, but tiered grad |
 | 42-444 Medical Devices | grad | 8 | 10 | Medical Devices (8) | common, but tiered grad |
 | 70-391 Finance | grad | 8 | 12 | 70391 (5) | common, but tiered grad |
@@ -926,9 +949,10 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | 18-344 Computer Systems and the Hardware-Software Interface | grad | 7 | 9 | 18344 (6) | common, but tiered grad |
 | 21-090 Precalculus | grad | 7 | 8 | Precalculus (4) | common, but tiered grad |
 | 24-221 Thermodynamics | grad | 7 | 10 | Thermodynamics (6) | common, but tiered grad; mostly via the one-word alias "Thermodynamics", check it means this |
-| 24-351 Dynamics | grad | 7 | 7 | Dynamics (4, cap) | common, but tiered grad |
 | 33-211 Physics III: Modern Essentials | grad | 7 | 9 | 33-211 (4) | common, but tiered grad |
 | 42-202 Physiology | grad | 7 | 22 | Physiology (7) | common, but tiered grad; mostly via the one-word alias "Physiology", check it means this |
+| 70-491 Private Equity | grad | 7 | 8 | Private Equity (7) | common, but tiered grad |
+| 76-201 Public Speaking | grad | 7 | 8 | Public Speaking (7) | common, but tiered grad |
 | 85-170 Foundations of Brain and Behavior | grad | 7 | 7 | Foundations of Brain and Behavior (5) | common, but tiered grad |
 | 88-223 Decision Analysis | grad | 7 | 9 | Decision Analysis (4) | common, but tiered grad |
 | 70-122 | grad | 7 | 13 | 70-122 (6) | common, but tiered grad |
@@ -946,7 +970,6 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | 36-219 Probability Theory and Random Processes | grad | 6 | 16 | 36219 (3) | common, but tiered grad |
 | 36-350 Statistical Computing | grad | 6 | 12 | 36350 (3) | common, but tiered grad |
 | 36-402 Advanced Methods for Data Analysis | grad | 6 | 8 | 36402 (4) | common, but tiered grad |
-| 70-491 Private Equity | grad | 6 | 7 | Private Equity (6) | common, but tiered grad |
 | 15-211 | tenured | 6 | 12 | 211 (4) | common, but tiered tenured |
 | 18-740 Modern Computer Architecture and Design | tenured | 6 | 10 | 18-740 (5) | common, but tiered tenured |
 | 18-742 Computer Architecture and Systems | tenured | 6 | 9 | 18-742 (3) | common, but tiered tenured |
@@ -967,14 +990,14 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | 33-120 Science and Science Fiction | grad | 5 | 6 | 33-120 Science and Science Fiction (2) | common, but tiered grad |
 | 36-220 Engineering Statistics and Quality Control | grad | 5 | 7 | 36220 (4) | common, but tiered grad |
 | 66-221 Topics of Law: Introduction to Intellectual Property Law | grad | 5 | 5 | 66-221 (3) | common, but tiered grad |
+| 67-100 Information Systems First Year Colloquium | grad | 5 | 5 | 67-100 (3) | common, but tiered grad |
 | 70-110 Business Computing | grad | 5 | 9 | 70-110 Business Computing (2) | common, but tiered grad |
 | 70-207 Probability and Statistics for Business Applications | grad | 5 | 9 | 70207 (3) | common, but tiered grad |
 | 70-492 Investment Analysis | grad | 5 | 6 | Investment Analysis (3) | common, but tiered grad |
-| 70-496 Venture Capital | grad | 5 | 6 | Venture Capital (5) | common, but tiered grad |
-| 76-201 Public Speaking | grad | 5 | 6 | Public Speaking (5) | common, but tiered grad |
 | 80-413 Category Theory | grad | 5 | 14 | Category Theory (3) | common, but tiered grad |
 | 85-150 Social Psychology | grad | 5 | 9 | 85-150 (3) | common, but tiered grad |
 | 88-120 Reason, Passion and Cognition | grad | 5 | 11 | 88120 (4) | common, but tiered grad |
+| 88-230 Human Intelligence and Human Stupidity | grad | 5 | 6 | 88230 (2) | common, but tiered grad |
 | 15-721 | tenured | 5 | 7 | Advanced Database Systems (3) | common, but tiered tenured |
 | 16-820 Advanced Computer Vision | tenured | 5 | 5 | 16-820 (4) | common, but tiered tenured |
 | 18-681 Power Electronics | tenured | 5 | 5 | Power Electronics (5) | common, but tiered tenured |
@@ -1000,7 +1023,6 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | 33-115 Physics for Future Presidents | grad | 4 | 5 | Physics for Future Presidents (3) |  |
 | 33-228 Electronics I | grad | 4 | 4 | 33-228 (2) |  |
 | 36-309 Experimental Design for Behavioral & Social Sciences | grad | 4 | 5 | 36-309 (3) |  |
-| 67-100 Information Systems First Year Colloquium | grad | 4 | 4 | 67100 (2) |  |
 | 67-262 Database Design and Development | grad | 4 | 8 | 67-262 (3) |  |
 | 70-350 Acting for Business | grad | 4 | 5 | Acting for Business (4) |  |
 | 70-364 Business Law | grad | 4 | 4 | Business Law (3) |  |
@@ -1008,7 +1030,7 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | 82-282 Interpreting Global Texts & Cultures | grad | 4 | 11 | 82282 (3) |  |
 | 84-373 International Law | grad | 4 | 6 | International Law (4) |  |
 | 85-213 Human Information Processing and Artificial Intelligence | grad | 4 | 5 | 85-213 (3) |  |
-| 88-230 Human Intelligence and Human Stupidity | grad | 4 | 5 | 88230 (2) |  |
+| 85-413 Perception | grad | 4 | 9 | Perception (4, cap) |  |
 | 88-302 Behavioral Decision Making | grad | 4 | 4 | 88302 (4) |  |
 | 15-458 Discrete Differential Geometry | tenured | 4 | 10 | Discrete Differential Geometry (3) |  |
 | 15-745 | tenured | 4 | 5 | 745 (2) |  |
@@ -1053,7 +1075,7 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | 79-266 Russian History and Revolutionary Socialism | grad | 3 | 3 | 79-266 (2) |  |
 | 80-306 Decision Theory | grad | 3 | 5 | Decision Theory (3) |  |
 | 85-110 Cognitive Psychology | grad | 3 | 10 | Cognitive Psychology (2) |  |
-| 85-413 Perception | grad | 3 | 8 | Perception (3, cap) |  |
+| 95-422 Managing Digital Transformation | grad | 3 | 4 | 95-422 Managing Digital Transformation (2) |  |
 | 15-850 Advanced Algorithms | grad | 3 | 4 | Advanced Algorithms (2) |  |
 | 16-745 Dynamic Optimization | grad | 3 | 7 | Optimal Control and Reinforcement Learning (2) |  |
 | 15-414 Bug Catching: Automated Program Verification | tenured | 3 | 5 | 15-414 (3) |  |
@@ -1065,6 +1087,7 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | 15-740 Computer Architecture (Graduate) | tenured | 3 | 6 | 15-740 (3) |  |
 | 36-705 Intermediate Statistics | tenured | 3 | 9 | 36-705 (3) |  |
 | 16-824 Visual Learning and Recognition | tenured | 3 | 7 | 16-824 (2) |  |
+| 18-614 Microelectromechanical Systems | tenured | 3 | 3 | MEMS (2) |  |
 | 18-617 Memory Devices and Technology | tenured | 3 | 3 | 18-617 (2) |  |
 | 18-631 Introduction to Information Security | tenured | 3 | 3 | Introduction to Information Security (2) |  |
 | 18-648 Embedded Real-Time Systems | tenured | 3 | 6 | 18-648 (2) |  |
@@ -1123,6 +1146,7 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | 57-422 Singers | grad | 2 | 2 | Singers (2) |  |
 | 57-500 Major Studio (Voice) | grad | 2 | 2 | 57500 (1) |  |
 | 60-157 Drawing for Non-Majors | grad | 2 | 3 | Drawing for Non-Majors (2) |  |
+| 67-428 Innovation and Entrepreneurship: A Focus on Startups and Emerging Technologies | grad | 2 | 2 | 67428 (1) |  |
 | 67-443 Mobile Application Design and Development | grad | 2 | 2 | 67443 (1) |  |
 | 69-130 Beginning Tennis | grad | 2 | 2 | 69130 (2) |  |
 | 70-246 Innovation & Entrepreneurial Mindset | grad | 2 | 3 | 70-246 (2) |  |
@@ -1148,7 +1172,7 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | 94-408 Management Consulting | grad | 2 | 3 | Management Consulting (2) |  |
 | 94-423 Measuring Social | grad | 2 | 3 | 94-823 (2) |  |
 | 94-491 Lean Innovation Lab | grad | 2 | 6 | 94491 (1) |  |
-| 95-422 Managing Digital Transformation | grad | 2 | 3 | 95-422 Managing Digital Transformation (2) |  |
+| 99-120 Charpie Leadership Institute | grad | 2 | 2 | Charpie Leadership Institute (2) |  |
 | 15-252 More Great Ideas in Theoretical Computer Science | grad | 2 | 2 | 15-252 (2) |  |
 | 10-716 Advanced Machine Learning: Theory and Methods | grad | 2 | 4 | 10-716 (2) |  |
 | 15-113 Effective Coding with AI | tenured | 2 | 2 | 113 (1) |  |
@@ -1162,7 +1186,6 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | 10-718 Machine Learning in Practice (Graduate) | tenured | 2 | 4 | Machine Learning in Practice (2) |  |
 | 16-867 Human Robot Interaction | tenured | 2 | 5 | 16-867 (1) |  |
 | 16-761 Mobile Robots | tenured | 2 | 3 | Mobile Robots (2) |  |
-| 18-614 Microelectromechanical Systems | tenured | 2 | 2 | Microelectromechanical Systems (1) |  |
 | 18-619 Introduction to Quantum Computing | tenured | 2 | 2 | 18-619 (2) |  |
 | 18-749 Building Reliable Distributed Systems | tenured | 2 | 2 | 18-749 (1) |  |
 | 18-873 Spacecraft Design-Build-Fly Laboratory | tenured | 2 | 2 | 18-873 (2) |  |
@@ -1282,7 +1305,6 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | 66-155 DC Grand Challenge Seminar: Sports Betting, Highs and Lows:Your Brain on Stats | grad | 1 | 1 | 66-155 (1) |  |
 | 66-504 Senior Capstone I | grad | 1 | 1 | Senior Capstone I (1) |  |
 | 67-240 Human-Centered Mobile Web Design & Development | grad | 1 | 2 | 67-240 (1) |  |
-| 67-428 Innovation and Entrepreneurship: A Focus on Startups and Emerging Technologies | grad | 1 | 1 | 67428 (1) |  |
 | 69-110 Personal Fitness | grad | 1 | 1 | 69-110 (1) |  |
 | 69-132 Team Sports | grad | 1 | 2 | Team Sports (1) |  |
 | 69-136 Basketball Skills | grad | 1 | 1 | Basketball Skills (1) |  |
@@ -2985,7 +3007,6 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | 95-499 Linux and Open Source | grad | 0 | 0 |  |  |
 | 99-020 Doing Modern Research: AI, Open Science & Navigating the New Research Landscape | grad | 0 | 0 |  |  |
 | 99-107 AI Fluency Fundamentals, Applications, and Ethics | grad | 0 | 0 |  |  |
-| 99-120 Charpie Leadership Institute | grad | 0 | 0 |  |  |
 | 99-194 Intimate Relationships & Sexual Health | grad | 0 | 0 |  |  |
 | 99-250 Seminar for Peer Tutors | grad | 0 | 0 |  |  |
 | 99-251 Seminar for Supplemental Instruction | grad | 0 | 1 |  |  |
@@ -3190,25 +3211,26 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 
 | Answer | Tier | Since 2023-12-10 | All time | Top alias | Flag |
 |---|---|---|---|---|---|
-| Robotics Institute | upper | 39 | 56 | Robotics Institute (34) |  |
-| Duolingo | freshman | 21 | 26 | Duolingo (21) |  |
-| Buggy | upper | 20 | 33 | Buggy (19, cap) |  |
-| Boss | grad | 20 | 28 | Boss (20, cap) | common, but tiered grad |
+| Robotics Institute | upper | 38 | 55 | Robotics Institute (33) |  |
+| Buggy | upper | 24 | 37 | Buggy (23, cap) |  |
+| Duolingo | freshman | 22 | 27 | Duolingo (22) |  |
+| Boss | grad | 21 | 29 | Boss (21, cap) | common, but tiered grad |
 | XCON | tenured | 14 | 15 | R1 (14) | common, but tiered tenured |
 | CMU CS Academy | upper | 11 | 16 | CMU CS Academy (11) |  |
+| Machine Learning Department | grad | 9 | 12 | Machine Learning Department (9) | common, but tiered grad |
 | Let's Go | tenured | 9 | 11 | Let's Go (9) | common, but tiered tenured |
-| Machine Learning Department | grad | 8 | 11 | Machine Learning Department (8) | common, but tiered grad |
-| Girl Scout negotiation badge | tenured | 6 | 9 | Win-Win (6) | common, but tiered tenured; mostly via the one-word alias "Win-Win", check it means this |
-| Master of Entertainment Technology | tenured | 6 | 8 | MET (6) | common, but tiered tenured; mostly via the one-word alias "MET", check it means this |
+| Girl Scout negotiation badge | tenured | 7 | 10 | Win-Win (7) | common, but tiered tenured; mostly via the one-word alias "Win-Win", check it means this |
+| Master of Entertainment Technology | tenured | 7 | 9 | MET (7) | common, but tiered tenured; mostly via the one-word alias "MET", check it means this |
 | Autolab | upper | 5 | 10 | Autograder (3) |  |
 | First drama degree | upper | 4 | 5 | Drama program (4) |  |
 | Audacity | upper | 3 | 9 | Audacity (3) |  |
 | Libratus | grad | 3 | 3 | Poker AI (2) |  |
+| Alice | grad | 3 | 5 | Alice (3) |  |
 | The smiley emoticon | tryhard | 2 | 2 | Smiley face (2) |  |
 | First bachelor's degree in AI | upper | 2 | 2 | BS in Artificial Intelligence (2) |  |
-| Alice | grad | 2 | 4 | Alice (2) |  |
 | Sphinx | grad | 2 | 2 | Speech recognition (2) |  |
 | Gaussian | grad | 2 | 3 | Gaussian (2) |  |
+| FRESH bioprinting | grad | 2 | 2 | FRESH (2) |  |
 | Iris rover | grad | 2 | 3 | Iris rover (2) |  |
 | Wireless Andrew | tenured | 2 | 3 | Campus wifi (2) |  |
 | The internet Coke machine | scotty | 2 | 2 | Coke machine (2) |  |
@@ -3221,7 +3243,6 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Open Learning Initiative | grad | 1 | 1 | Open Learning Initiative (1) |  |
 | Lucas-Kanade method | grad | 1 | 1 | Lucas Kanade (1) |  |
 | Bounded rationality | grad | 1 | 1 | Bounded rationality (1) |  |
-| FRESH bioprinting | grad | 1 | 1 | FRESH (1) |  |
 | Symbolic model checking | grad | 1 | 1 | Model checking (1) |  |
 | CMU Pronouncing Dictionary | tenured | 1 | 1 | CMU Pronouncing Dictionary (1) |  |
 | Management science | tenured | 1 | 1 | Management science (1) |  |
@@ -3306,14 +3327,14 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 |---|---|---|---|---|---|
 | Squirrel Hill | freshman | 223 | 338 | Squirrel Hill (213) |  |
 | Shadyside | upper | 220 | 324 | Shadyside (220) |  |
-| Oakland | freshman | 180 | 258 | Oakland (144) |  |
+| Oakland | freshman | 181 | 259 | Oakland (145) |  |
 | South Side | upper | 36 | 42 | South Side (19) |  |
 | Strip District | upper | 29 | 44 | The Strip (13) |  |
 | East Liberty | upper | 29 | 34 | East Liberty (29) |  |
 | Bloomfield | upper | 26 | 33 | Bloomfield (26) |  |
 | Lawrenceville | tryhard | 17 | 23 | Lawrenceville (17) |  |
 | Greenfield | grad | 15 | 18 | Greenfield (15) | common, but tiered grad |
-| Downtown | upper | 13 | 21 | Downtown (9, cap) |  |
+| Downtown | upper | 14 | 22 | Downtown (10, cap) |  |
 | Point Breeze | grad | 8 | 11 | Point Breeze (8) | common, but tiered grad |
 | Highland Park | grad | 7 | 8 | Highland Park (7) | common, but tiered grad |
 | Westwood | tenured | 7 | 7 | Westwood (7) | common, but tiered tenured |
@@ -3479,15 +3500,15 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 
 | Answer | Tier | Since 2023-12-10 | All time | Top alias | Flag |
 |---|---|---|---|---|---|
-| Pittsburgh Penguins | freshman | 24 | 29 | Pens (11) |  |
-| Pittsburgh Pirates | freshman | 13 | 19 | Pirates (12) |  |
+| Pittsburgh Penguins | freshman | 25 | 30 | Pens (11) |  |
+| Pittsburgh Pirates | freshman | 16 | 22 | Pirates (15) |  |
 | Allegheny Athletic Association | tenured | 5 | 6 | AAA (5) | common, but tiered tenured; mostly via the one-word alias "AAA", check it means this |
 | Pittsburgh Bankers | tenured | 4 | 4 | Bankers (4) |  |
 | Pittsburgh Allegheny | tenured | 4 | 4 | Pittsburgh Allegheny (4) |  |
 | Pitt Panthers | upper | 2 | 4 | Panthers (2) |  |
+| Carnegie Mellon Tartans | upper | 2 | 2 | Carnegie Mellon Tartans (2) |  |
 | Pittsburgh Riverhounds | tryhard | 1 | 4 | Riverhounds (1) |  |
 | Duquesne Dukes | upper | 1 | 1 | Dukes (1) |  |
-| Carnegie Mellon Tartans | upper | 1 | 1 | Carnegie Mellon Tartans (1) |  |
 | Pittsburgh Passion | grad | 1 | 1 | Passion (1, cap) |  |
 | Pittsburgh Steelers | freshman | 0 | 0 |  |  |
 | Robert Morris Colonials | upper | 0 | 0 |  |  |
@@ -3564,20 +3585,20 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 
 | Answer | Tier | Since 2023-12-10 | All time | Top alias | Flag |
 |---|---|---|---|---|---|
-| N'at | upper | 485 | 620 | And that (484) |  |
-| Buggy | upper | 20 | 33 | Buggy (19, cap) |  |
+| N'at | upper | 488 | 623 | And that (486) |  |
+| Buggy | upper | 24 | 37 | Buggy (23, cap) |  |
 | Yinz | freshman | 13 | 16 | Yinz (13) |  |
-| 'Burgh | grad | 5 | 7 | The Burgh (5) | common, but tiered grad |
-| Pop | grad | 4 | 7 | Pop (4, cap) |  |
+| 'Burgh | grad | 7 | 9 | The Burgh (6) | common, but tiered grad |
+| Pop | grad | 5 | 8 | Pop (5, cap) | common, but tiered grad |
+| Sweeper | grad | 3 | 4 | Sweep (3) |  |
 | Yinzer | grad | 3 | 3 | Yinzer (3) |  |
 | Squill | grad | 2 | 2 | Squill (2) |  |
+| Trick | tenured | 2 | 3 | Trick (2, cap) |  |
 | Jagoff | tryhard | 1 | 2 | Jag (1) |  |
 | Jumbo | upper | 1 | 2 | Jumbo (1) |  |
-| Sweeper | grad | 1 | 2 | Sweep (1) |  |
 | Needs washed | grad | 1 | 1 | Needs washed (1) |  |
 | Berm | tenured | 1 | 1 | Berm (1) |  |
 | Diamond | tenured | 1 | 2 | Diamond (1) |  |
-| Trick | tenured | 1 | 2 | Trick (1, cap) |  |
 | Slippy | upper | 0 | 0 |  |  |
 | Redd up | upper | 0 | 0 |  |  |
 | Nebby | upper | 0 | 0 |  |  |
@@ -3643,44 +3664,46 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 
 | Answer | Tier | Since 2023-12-10 | All time | Top alias | Flag |
 |---|---|---|---|---|---|
-| Move On | tenured | 52 | 66 | Move On (52) | common, but tiered tenured |
-| Spring Carnival | upper | 34 | 41 | Spring Carnival (34) |  |
-| Buggy | freshman | 19 | 29 | Buggy (19, cap) |  |
-| Scotty | upper | 19 | 28 | Scotty (19) |  |
+| Move On | tenured | 53 | 67 | Move On (53) | common, but tiered tenured |
+| Spring Carnival | upper | 36 | 43 | Spring Carnival (36) |  |
+| Scotty | upper | 26 | 35 | Scotty (26) |  |
+| Buggy | freshman | 23 | 33 | Buggy (23, cap) |  |
 | Alma Mater | grad | 18 | 21 | Alma Mater (18) | common, but tiered grad |
 | Painting the Fence | freshman | 17 | 25 | Painting the Fence (17) |  |
 | Booth | tryhard | 16 | 18 | Booth (14, cap) |  |
+| Scotch'n'Soda | upper | 14 | 15 | Scotch'n'Soda (14) |  |
 | Midway | grad | 14 | 17 | Midway (14) | common, but tiered grad |
 | Commencement | grad | 14 | 15 | Commencement (8, cap) | common, but tiered grad |
-| Scotch'n'Soda | upper | 13 | 14 | Scotch'n'Soda (13) |  |
+| Greek Sing | grad | 10 | 12 | Greek Sing (10) | common, but tiered grad |
+| Family Weekend | grad | 10 | 11 | Family Weekend (10) | common, but tiered grad |
 | Orientation | grad | 10 | 16 | Orientation (8, cap) | common, but tiered grad |
-| Greek Sing | grad | 8 | 10 | Greek Sing (8) | common, but tiered grad |
-| Kiltie Band | upper | 7 | 11 | Kiltie Band (7) |  |
-| Homecoming | upper | 7 | 7 | Homecoming (7) |  |
-| ScottyCon | tenured | 7 | 9 | ScottyCon (7) | common, but tiered tenured |
-| Family Weekend | grad | 6 | 7 | Family Weekend (6) |  |
+| Homecoming | upper | 9 | 9 | Homecoming (9) |  |
+| Kiltie Band | upper | 8 | 12 | Kiltie Band (8) |  |
+| Carnival Concert | grad | 8 | 9 | Carnival Concert (3) |  |
+| ScottyCon | tenured | 7 | 9 | ScottyCon (7) |  |
+| Democracy Day | tenured | 7 | 7 | Democracy Day (7) |  |
 | Carnegie Cup | upper | 5 | 6 | Carnegie Cup (5) |  |
 | Activities Fair | grad | 5 | 6 | Activities Fair (5) |  |
-| Carnival Concert | grad | 5 | 6 | Carnival Concert (2) |  |
 | Bagpipes | upper | 4 | 5 | Bagpipes (4) |  |
 | Mobot | upper | 4 | 4 | Mobot (4) |  |
-| Democracy Day | tenured | 4 | 4 | Democracy Day (4) |  |
+| Winter FAIR | tenured | 4 | 5 | Winter FAIR (4) |  |
 | Reunion | tenured | 4 | 4 | Reunion (4) |  |
 | Lunar Gala | upper | 3 | 8 | Lunar Gala (3) |  |
+| scotty saturday | upper | 3 | 3 | scotty saturday (3) |  |
 | Mini-Carnival | grad | 3 | 3 | Mini-Carnival (3) |  |
-| Winter FAIR | tenured | 3 | 3 | Winter FAIR (3) |  |
+| Emerging Leaders | tenured | 3 | 3 | Emerging Leaders (3) |  |
 | The Natrat | tenured | 3 | 3 | Natrat (2) |  |
 | Dancers' Symposium | grad | 2 | 2 | Dancers' Symposium (2) |  |
 | Build18 | grad | 2 | 2 | Build18 (2) |  |
-| Emerging Leaders | tenured | 2 | 2 | Emerging Leaders (2) |  |
+| Pittsburgh Connections | tenured | 2 | 2 | Pittsburgh Connections (2) |  |
 | Meeting of the Minds | tenured | 2 | 5 | MoM (2, cap) |  |
-| scotty saturday | upper | 1 | 1 | scotty saturday (1) |  |
 | Douse-a-Dean | grad | 1 | 1 | Dunk tank (1) |  |
 | Holi | grad | 1 | 4 | Holi (1) |  |
+| Senior Week | tenured | 1 | 1 | Senior Week (1) |  |
 | Rollout | tenured | 1 | 1 | Rollout (1) |  |
+| Senior Leadership Recognition | tenured | 1 | 1 | Senior Leadership Recognition (1) |  |
 | Sleeping Bag Weekend | tenured | 1 | 2 | Sleeping Bag Weekend (1) |  |
 | Arts Pass | tenured | 1 | 1 | Arts Pass (1) |  |
-| Pittsburgh Connections | tenured | 1 | 1 | Pittsburgh Connections (1) |  |
 | Do A Flip | tenured | 1 | 1 | Do A Flip (1) |  |
 | Great Scots | tenured | 1 | 1 | Scottish heritage (1) |  |
 | Float parade | tenured | 1 | 1 | Floats (1) |  |
@@ -3691,12 +3714,10 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Freeroll | tenured | 0 | 0 |  |  |
 | Bagpipe degree | tenured | 0 | 0 |  |  |
 | Kresge autographs | tenured | 0 | 0 |  |  |
-| Senior Week | tenured | 0 | 0 |  |  |
 | Winter Welcome | tenured | 0 | 0 |  |  |
 | Dog costume contest | tenured | 0 | 0 |  |  |
 | Maggie's Muffins | tenured | 0 | 0 |  |  |
 | Bhangra in the Burgh | tenured | 0 | 0 |  |  |
-| Senior Leadership Recognition | tenured | 0 | 0 |  |  |
 | ECE Day | tenured | 0 | 0 |  |  |
 | Tartans Got Talent | tenured | 0 | 1 |  |  |
 | Community Engagement Fair | tenured | 0 | 0 |  |  |
@@ -3720,13 +3741,13 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 
 | Answer | Tier | Since 2023-12-10 | All time | Top alias | Flag |
 |---|---|---|---|---|---|
-| Pittsburgh | upper | 2149 | 2957 | Pittsburgh (2149) |  |
-| Carnegie Mellon University | freshman | 552 | 764 | Carnegie Mellon (333) |  |
-| Tartan | upper | 168 | 194 | Tartan (168) |  |
-| My heart is in the work | tenured | 20 | 24 | My heart is in the work (20) | common, but tiered tenured |
-| J. P. Morgan | grad | 19 | 19 | J. P. Morgan (10) | common, but tiered grad |
+| Pittsburgh | upper | 2181 | 2989 | Pittsburgh (2181) |  |
+| Carnegie Mellon University | freshman | 559 | 772 | Carnegie Mellon (356) |  |
+| Tartan | upper | 145 | 172 | Tartan (145) |  |
+| J. P. Morgan | grad | 21 | 21 | J. P. Morgan (10) | common, but tiered grad |
+| My heart is in the work | tenured | 21 | 25 | My heart is in the work (21) | common, but tiered tenured |
+| Philanthropy | upper | 12 | 12 | Philanthropy (11) |  |
 | Scotland | upper | 9 | 9 | Scotland (9) |  |
-| Philanthropy | upper | 8 | 8 | Philanthropy (7) |  |
 | Carnegie Museums | upper | 7 | 12 | Carnegie Museums (7) |  |
 | Steel | freshman | 4 | 4 | Steel (3, cap) |  |
 | Carnegie libraries | upper | 4 | 4 | Carnegie libraries (2) |  |
@@ -3737,16 +3758,17 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Margaret Carnegie Miller | tenured | 2 | 2 | His daughter (2) |  |
 | Homestead Strike | upper | 1 | 1 | Homestead Strike (1) |  |
 | Railroads | upper | 1 | 1 | Railroads (1) |  |
+| Bessemer process | grad | 1 | 1 | Bessemer (1) |  |
 | Carnegie Institution for Science | grad | 1 | 1 | Carnegie Institution (1) |  |
 | Telegraph | grad | 1 | 1 | Telegraph (1) |  |
 | Carnegie Foundation for the Advancement of Teaching | grad | 1 | 1 | Carnegie Classification (1) |  |
 | Carnegie Music Hall | grad | 1 | 4 | Carnegie Music Hall (1) |  |
 | Richest American | grad | 1 | 1 | Richest man in the world (1) |  |
 | Church organs | tenured | 1 | 3 | Organs (1) |  |
+| Herbert Spencer | tenured | 1 | 1 | Spencer (1) |  |
 | Carnegie Steel Company | upper | 0 | 0 |  |  |
 | The Gospel of Wealth | upper | 0 | 0 |  |  |
 | Henry Clay Frick | grad | 0 | 0 |  |  |
-| Bessemer process | grad | 0 | 0 |  |  |
 | Skibo Castle | grad | 0 | 0 |  |  |
 | Carnegie Endowment for International Peace | grad | 0 | 0 |  |  |
 | Carnegie Hero Fund | grad | 0 | 0 |  |  |
@@ -3791,7 +3813,6 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Lake Carnegie | tenured | 0 | 0 |  |  |
 | Apatosaurus louisae | tenured | 0 | 0 |  |  |
 | Carnegie Quarry | tenured | 0 | 0 |  |  |
-| Herbert Spencer | tenured | 0 | 0 |  |  |
 | Mark Twain | tenured | 0 | 0 |  |  |
 | Lucy Furnaces | tenured | 0 | 0 |  |  |
 | Pittsburgh Bessemer Steel Works | tenured | 0 | 0 |  |  |
@@ -3807,29 +3828,31 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Answer | Tier | Since 2023-12-10 | All time | Top alias | Flag |
 |---|---|---|---|---|---|
 | David Kosbie | upper | 50 | 58 | Kosbie (43) |  |
-| Farnam Jahanian | grad | 37 | 44 | Jahanian (21) | common, but tiered grad |
-| Po-Shen Loh | grad | 15 | 23 | Po-Shen Loh (13) | common, but tiered grad |
+| Farnam Jahanian | grad | 39 | 46 | Jahanian (21) | common, but tiered grad |
+| Po-Shen Loh | grad | 16 | 24 | Po-Shen Loh (14) | common, but tiered grad |
 | John Wells | grad | 12 | 14 | Wells (12) | common, but tiered grad; mostly via the one-word alias "Wells", check it means this |
+| Severin Hacker | grad | 8 | 8 | Hacker (8) | common, but tiered grad; mostly via the one-word alias "Hacker", check it means this |
 | David Tepper | upper | 6 | 7 | David Tepper (6) |  |
-| Severin Hacker | grad | 6 | 6 | Hacker (6) | common, but tiered grad; mostly via the one-word alias "Hacker", check it means this |
 | Mahadev Satyanarayanan | tenured | 5 | 6 | Satya (5) | common, but tiered tenured; mostly via the one-word alias "Satya", check it means this |
 | Yishan Wong | grad | 4 | 5 | Yishan Wong (4) |  |
 | Allen Newell | grad | 3 | 4 | Newell (2) |  |
+| Jesse Schell | grad | 3 | 3 | Jesse Schell (3) |  |
 | Jared Cohon | tenured | 3 | 4 | Jared Cohon (3) |  |
 | Andy Warhol | freshman | 2 | 2 | Andy Warhol (2) |  |
 | Zachary Quinto | upper | 2 | 2 | Zachary Quinto (2) |  |
 | Josh Gad | upper | 2 | 3 | Josh Gad (1) |  |
 | Vinod Khosla | grad | 2 | 2 | Vinod Khosla (1) |  |
 | Zico Kolter | grad | 2 | 4 | Zico Kolter (2) |  |
-| Jesse Schell | grad | 2 | 2 | Jesse Schell (2) |  |
 | Lenore Blum | tenured | 2 | 2 | Lenore Blum (2) |  |
 | Noam Brown | tenured | 2 | 2 | Noam Brown (2) |  |
 | René Auberjonois | tenured | 2 | 2 | René Auberjonois (2) |  |
 | Randy Pausch | tryhard | 1 | 2 | Randy Pausch (1) |  |
 | John Nash | upper | 1 | 3 | John Nash (1) |  |
 | Ted Danson | upper | 1 | 1 | Ted Danson (1) |  |
+| Leslie Odom Jr. | upper | 1 | 1 | Leslie Odom Jr. (1) |  |
 | Herbert Simon | upper | 1 | 2 | Herbert Simon (1) |  |
 | Raj Reddy | grad | 1 | 1 | Reddy (1) |  |
+| Stephen Schwartz | grad | 1 | 1 | Stephen Schwartz (1) |  |
 | Red Whittaker | grad | 1 | 3 | Red Whittaker (1) |  |
 | Andrew Ng | grad | 1 | 1 | Andrew Ng (1) |  |
 | Judith Resnik | grad | 1 | 2 | Judith Resnik (1) |  |
@@ -3843,6 +3866,7 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Robert Harper | tenured | 1 | 3 | Bob Harper (1) |  |
 | Anthony Daniels | tenured | 1 | 1 | Anthony Daniels (1) |  |
 | Nancy Marchand | tenured | 1 | 1 | Marchand (1) |  |
+| Tamara Tunie | tenured | 1 | 1 | Tamara Tunie (1) |  |
 | Jonathan Borofsky | tenured | 1 | 1 | Jonathan Borofsky (1) |  |
 | John L. Hall | tenured | 1 | 1 | John Hall (1) |  |
 | George Loewenstein | tenured | 1 | 1 | George Loewenstein (1) |  |
@@ -3850,14 +3874,12 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Scott Fahlman | scotty | 1 | 1 | Scott Fahlman (1) |  |
 | Holly Hunter | upper | 0 | 0 |  |  |
 | Billy Porter | upper | 0 | 1 |  |  |
-| Leslie Odom Jr. | upper | 0 | 0 |  |  |
 | Luis von Ahn | upper | 0 | 2 |  |  |
 | Matt Bomer | upper | 0 | 0 |  |  |
 | James Gosling | grad | 0 | 0 |  |  |
 | Ming-Na Wen | grad | 0 | 0 |  |  |
 | Patrick Wilson | grad | 0 | 0 |  |  |
 | Rob Marshall | grad | 0 | 0 |  |  |
-| Stephen Schwartz | grad | 0 | 0 |  |  |
 | Judith Light | grad | 0 | 0 |  |  |
 | George Romero | grad | 0 | 0 |  |  |
 | Ethan Hawke | grad | 0 | 0 |  |  |
@@ -3932,7 +3954,6 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Keith Lockhart | tenured | 0 | 0 |  |  |
 | Greg Mottola | tenured | 0 | 0 |  |  |
 | Mark Frost | tenured | 0 | 0 |  |  |
-| Tamara Tunie | tenured | 0 | 0 |  |  |
 | Katy Mixon | tenured | 0 | 0 |  |  |
 | Ian Harding | tenured | 0 | 0 |  |  |
 | Denée Benton | tenured | 0 | 0 |  |  |
@@ -4098,7 +4119,7 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 
 | Answer | Tier | Since 2023-12-10 | All time | Top alias | Flag |
 |---|---|---|---|---|---|
-| Cathedral of Learning | upper | 43 | 51 | Cathedral of Learning (25) |  |
+| Cathedral of Learning | upper | 44 | 52 | Cathedral of Learning (25) |  |
 | Schenley Park | upper | 42 | 55 | Schenley Park (42) |  |
 | Strip District | upper | 19 | 27 | The Strip (13) |  |
 | Phipps Conservatory | freshman | 18 | 23 | Phipps Conservatory (17) |  |
@@ -4106,16 +4127,16 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Carnegie Museum of Natural History | freshman | 11 | 12 | Natural History Museum (6) |  |
 | Frick Park | grad | 11 | 13 | Frick Park (11) | common, but tiered grad |
 | National Aviary | upper | 10 | 13 | Aviary (6) |  |
+| Pittsburgh Zoo | upper | 8 | 12 | Zoo (8) |  |
 | The Andy Warhol Museum | freshman | 7 | 10 | The Andy Warhol Museum (4) |  |
 | Highland Park | grad | 7 | 8 | Highland Park (7) | common, but tiered grad |
 | Duquesne Incline | upper | 6 | 6 | Duquesne Incline (6) |  |
-| Pittsburgh Zoo | upper | 6 | 10 | Zoo (6) |  |
+| PNC Park | upper | 6 | 6 | PNC Park (6) |  |
 | Carnegie Science Center | upper | 5 | 7 | Carnegie Science Center (3) |  |
+| Kennywood | upper | 5 | 8 | Kennywood (5) |  |
 | Carnegie Library of Pittsburgh | grad | 5 | 5 | CLP (3) | common, but tiered grad |
 | Schenley Plaza | grad | 5 | 6 | Schenley Plaza (5) | common, but tiered grad |
 | Mattress Factory | tryhard | 4 | 5 | Mattress Factory (4) |  |
-| Kennywood | upper | 4 | 7 | Kennywood (4) |  |
-| PNC Park | upper | 4 | 4 | PNC Park (4) |  |
 | Mellon Park | tenured | 4 | 7 | Mellon Park (4) |  |
 | Point State Park | upper | 3 | 4 | Point State Park (3) |  |
 | Mount Washington | upper | 3 | 4 | Mount Washington (3) |  |
@@ -4190,11 +4211,11 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 
 | Answer | Tier | Since 2023-12-10 | All time | Top alias | Flag |
 |---|---|---|---|---|---|
-| Daniel Striped Tiger | freshman | 8 | 8 | Daniel (8) |  |
+| Daniel Striped Tiger | freshman | 12 | 12 | Daniel (12) |  |
 | Mister Rogers | freshman | 3 | 3 | Fred (3) |  |
 | Trolley | upper | 2 | 3 | Trolley (2) |  |
+| Ana Platypus | tenured | 2 | 2 | Ana (2) |  |
 | Mr. McFeely | upper | 1 | 1 | Speedy Delivery (1) |  |
-| Ana Platypus | tenured | 1 | 1 | Ana (1) |  |
 | King Friday XIII | freshman | 0 | 0 |  |  |
 | Lady Elaine Fairchilde | tryhard | 0 | 0 |  |  |
 | Henrietta Pussycat | upper | 0 | 0 |  |  |
@@ -4266,65 +4287,66 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 
 | Answer | Tier | Since 2023-12-10 | All time | Top alias | Flag |
 |---|---|---|---|---|---|
-| CMU | freshman | 9848 | 13554 | CMU (9848) |  |
-| ECE | upper | 1158 | 1603 | ECE (1158) |  |
-| SCS | freshman | 1050 | 1455 | SCS (1050) |  |
-| TA | upper | 393 | 631 | TA (382) |  |
-| MechE | grad | 333 | 438 | MechE (333) | common, but tiered grad |
-| MCS | upper | 269 | 362 | MCS (269) |  |
-| CIT | upper | 266 | 346 | CIT (266) |  |
-| MISM | tenured | 197 | 269 | MISM (197) | common, but tiered tenured |
+| CMU | freshman | 9962 | 13672 | CMU (9962) |  |
+| ECE | upper | 1159 | 1604 | ECE (1159) |  |
+| SCS | freshman | 1049 | 1454 | SCS (1049) |  |
+| TA | upper | 394 | 632 | TA (383) |  |
+| MechE | grad | 334 | 439 | MechE (334) | common, but tiered grad |
+| MCS | upper | 270 | 363 | MCS (270) |  |
+| CIT | upper | 267 | 347 | CIT (267) |  |
 | RA | upper | 195 | 268 | RA (192) |  |
+| MISM | tenured | 162 | 227 | MISM (162) | common, but tiered tenured |
 | CFA | upper | 160 | 231 | CFA (160) |  |
 | MSE | tenured | 153 | 208 | MSE (153) | common, but tiered tenured |
 | MSCS | tenured | 153 | 219 | MSCS (153) | common, but tiered tenured |
 | BXA | grad | 142 | 169 | BXA (142) | common, but tiered grad |
 | MCDS | tenured | 124 | 173 | MCDS (123) | common, but tiered tenured |
-| ChemE | grad | 116 | 150 | ChemE (116) | common, but tiered grad |
+| ChemE | grad | 117 | 151 | ChemE (117) | common, but tiered grad |
 | SIO | upper | 111 | 181 | SIO (111) |  |
-| BME | tenured | 93 | 142 | BME (93) | common, but tiered tenured |
+| BME | tenured | 94 | 143 | BME (94) | common, but tiered tenured |
 | CaPS | grad | 87 | 132 | CaPS (86) | common, but tiered grad |
 | QPA | tryhard | 82 | 110 | QPA (82) |  |
 | RI | grad | 80 | 103 | RI (80) | common, but tiered grad |
+| AB | grad | 78 | 101 | AB (78) | common, but tiered grad |
 | INI | tenured | 78 | 110 | INI (78) | common, but tiered tenured |
 | BCSA | tenured | 75 | 108 | BCSA (75) | common, but tiered tenured |
 | FCE | upper | 73 | 140 | FCE (72) |  |
-| AB | grad | 71 | 94 | AB (71) | common, but tiered grad |
 | LTI | grad | 68 | 85 | LTI (68) | common, but tiered grad |
+| asa | grad | 67 | 69 | asa (67) | common, but tiered grad |
 | MRSD | tenured | 66 | 81 | MRSD (66) | common, but tiered tenured |
 | OIE | grad | 60 | 80 | OIE (59) | common, but tiered grad |
-| MSCV | tenured | 51 | 65 | MSCV (51) | common, but tiered tenured |
+| CUC | upper | 58 | 72 | CUC (58) |  |
+| MSCV | tenured | 51 | 65 | MSCV (51) |  |
 | CA | upper | 49 | 66 | CA (48) |  |
-| CUC | upper | 48 | 62 | CUC (48) |  |
 | CMUQ | tenured | 46 | 66 | CMUQ (46) |  |
 | MLD | grad | 42 | 57 | MLD (42) |  |
 | MSAII | tenured | 42 | 69 | MSAII (42) |  |
 | MIIS | tenured | 36 | 51 | MIIS (36) |  |
 | IDeATe | grad | 35 | 62 | IDeATe (35) |  |
 | MSISPM | tenured | 35 | 45 | MSISPM (35) |  |
+| CPDC | grad | 33 | 41 | CPDC (33) |  |
+| ETC | tenured | 33 | 53 | ETC (33) |  |
 | CEE | tenured | 32 | 61 | CEE (32) |  |
-| ETC | tenured | 32 | 52 | ETC (32) |  |
+| TEP | grad | 31 | 31 | TEP (31) |  |
 | sura | tenured | 31 | 48 | sura (31) |  |
-| CPDC | grad | 29 | 37 | CPDC (29) |  |
-| asa | grad | 27 | 29 | asa (27) |  |
 | EPP | tenured | 27 | 37 | EPP (27) |  |
 | MHCI | tenured | 27 | 49 | MHCI (27) |  |
 | CMUPD | grad | 25 | 31 | CMU Police (15) |  |
 | CSD | tenured | 24 | 30 | CSD (24) |  |
 | SURF | tenured | 23 | 30 | SURF (23) |  |
 | CMU-Africa | tenured | 23 | 24 | CMU-Africa (23) |  |
+| ODR | tenured | 23 | 28 | Office of Disability Resources (18) |  |
 | NSH | grad | 21 | 27 | NSH (21) |  |
 | BHA | grad | 21 | 28 | BHA (21) |  |
 | GSA | grad | 21 | 42 | GSA (21) |  |
 | BSA | tenured | 21 | 22 | BSA (21) |  |
 | MSPPM | tenured | 21 | 31 | MSPPM (21) |  |
 | UHS | grad | 20 | 32 | UHS (19) |  |
+| SASC | grad | 18 | 24 | SASC (9) |  |
 | HCII | grad | 17 | 23 | HCII (17) |  |
-| SASC | grad | 17 | 23 | SASC (9) |  |
 | MLT | tenured | 17 | 32 | MLT (17) |  |
 | SEI | grad | 16 | 19 | SEI (16) |  |
 | HL | grad | 16 | 17 | HL (16) |  |
-| ODR | tenured | 15 | 20 | Office of Disability Resources (10) |  |
 | MSHCA | tenured | 14 | 17 | MSHCA (14) |  |
 | SDS | grad | 13 | 15 | SDS (13) |  |
 | S3D | tenured | 13 | 14 | S3D (13) |  |
@@ -4333,15 +4355,13 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | GHC | upper | 12 | 13 | GHC (12) |  |
 | OC | grad | 11 | 12 | OC (9) |  |
 | ABP | grad | 11 | 15 | ABP (11) |  |
+| CMU EMS | tenured | 11 | 11 | EMS (7) |  |
 | CIA | tenured | 11 | 15 | CIA (11) |  |
-| CMU EMS | tenured | 10 | 10 | EMS (7) |  |
-| TEP | grad | 9 | 9 | TEP (9) |  |
 | C@CM | grad | 9 | 14 | C@CM (9) |  |
 | CMIST | tenured | 9 | 9 | CMIST (9) |  |
 | H&SS | upper | 8 | 9 | H&SS (8) |  |
 | MSCB | tenured | 8 | 9 | MSCB (8) |  |
 | WRCT | tenured | 7 | 11 | WRCT (7) |  |
-| WEH | upper | 6 | 6 | WEH (6) |  |
 | PH | grad | 6 | 6 | PH (6) |  |
 | CIC | tenured | 6 | 7 | CIC (6) |  |
 | NREC | tenured | 6 | 6 | NREC (6) |  |
@@ -4356,11 +4376,14 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | TOC | grad | 4 | 10 | STEM Career Fair (3) |  |
 | PTC | tenured | 4 | 5 | PTC (4) |  |
 | JFC | tenured | 4 | 6 | JFC (4) |  |
+| WEH | upper | 3 | 3 | WEH (3) |  |
 | SLICE | grad | 3 | 8 | SLICE (3) |  |
 | I&A | grad | 3 | 3 | I&A (3) |  |
 | FSL | grad | 3 | 3 | FSL (2) |  |
+| UAA | grad | 3 | 4 | UAA (3) |  |
 | HBH | tenured | 3 | 3 | HBH (3) |  |
 | SDC | tenured | 3 | 5 | SDC (3) |  |
+| SIT | tenured | 3 | 4 | SIT (3) |  |
 | WH | tenured | 3 | 3 | WH (3) |  |
 | SC | tenured | 3 | 3 | SC (3) |  |
 | MAM | tenured | 3 | 4 | MAM (3) |  |
@@ -4369,9 +4392,7 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | POS | grad | 2 | 3 | POS (2) |  |
 | HH | grad | 2 | 2 | HH (2) |  |
 | PCA | grad | 2 | 2 | PCA (2) |  |
-| UAA | grad | 2 | 3 | UAA (2) |  |
 | ISR | tenured | 2 | 4 | ISR (2) |  |
-| SIT | tenured | 2 | 3 | SIT (2) |  |
 | CERT | tenured | 2 | 2 | CERT (2) |  |
 | AIM | tenured | 2 | 2 | AIM (2) |  |
 | SCC | tenured | 2 | 2 | SCC (2) |  |
@@ -4412,45 +4433,45 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 
 | Answer | Tier | Since 2023-12-10 | All time | Top alias | Flag |
 |---|---|---|---|---|---|
-| Dorm room | upper | 146 | 208 | My room (60) |  |
-| The Cut | tenured | 44 | 62 | The Cut (44) | common, but tiered tenured |
-| Wean Hall | upper | 43 | 50 | Wean Hall (41) |  |
-| Cathedral of Learning | tenured | 43 | 51 | Cathedral of Learning (25) | common, but tiered tenured |
+| Dorm room | upper | 149 | 211 | My room (60) |  |
+| The Cut | tenured | 51 | 69 | The Cut (51) | common, but tiered tenured |
+| Cathedral of Learning | tenured | 44 | 52 | Cathedral of Learning (25) | common, but tiered tenured |
+| Wean Hall | upper | 42 | 49 | Wean Hall (40) |  |
 | Schenley Park | tenured | 42 | 55 | Schenley Park (42) | common, but tiered tenured |
-| Hunt Library | freshman | 38 | 54 | Hunt Library (33) |  |
-| Cohon University Center | upper | 35 | 44 | Cohon University Center (25) |  |
+| Hunt Library | freshman | 40 | 56 | Hunt Library (35) |  |
 | College of Fine Arts | tenured | 35 | 44 | College of Fine Arts (35) | common, but tiered tenured |
-| La Prima | grad | 28 | 39 | La Prima (27) |  |
+| La Prima | grad | 31 | 42 | La Prima (30) | common, but tiered grad |
+| Cohon University Center | upper | 27 | 36 | Cohon University Center (17) |  |
 | Hamerschlag Hall | tenured | 26 | 40 | Hammerschlag (22) |  |
 | Computer lab | grad | 22 | 31 | Computer lab (15) |  |
+| The Mall | tenured | 15 | 17 | The Mall (15) |  |
+| Baker Hall | grad | 14 | 19 | Baker Hall (14) |  |
 | Newell-Simon Hall | grad | 13 | 18 | Newell-Simon (12) |  |
-| The Mall | tenured | 13 | 15 | The Mall (13) |  |
 | Margaret Morrison | grad | 12 | 18 | Margaret Morrison (12) |  |
-| Baker Hall | grad | 12 | 17 | Baker Hall (12) |  |
 | Tartan Collaborative Commons | grad | 12 | 13 | UC 3rd floor (5) |  |
 | Highmark Center | upper | 10 | 13 | Highmark Center (10) |  |
 | Graduate Student Lounge | tenured | 8 | 11 | Graduate Student Lounge (2) |  |
-| Doherty Hall | upper | 7 | 13 | Doherty Hall (7) |  |
 | Porter Hall | grad | 7 | 9 | Porter Hall (7) |  |
 | Hillman Library | tenured | 7 | 8 | Hillman Library (6) |  |
+| Tepper Quad | upper | 6 | 10 | Tepper Quad (6) |  |
+| The Black Chairs | upper | 6 | 7 | The Black Chairs (6) |  |
 | Neighborhood Commons | tenured | 6 | 8 | Fifth Avenue Commons (3) |  |
 | Cyert Hall | tenured | 6 | 6 | Cyert Hall (6) |  |
-| Tepper Quad | upper | 5 | 9 | Tepper Quad (5) |  |
+| Doherty Hall | upper | 5 | 11 | Doherty Hall (5) |  |
 | Scott Hall | grad | 5 | 8 | Scott Hall (5) |  |
 | Carnegie Library of Pittsburgh | tenured | 5 | 6 | CLP (3) |  |
 | Sorrells Library | tryhard | 4 | 5 | Sorrells Library (4) |  |
-| The Black Chairs | upper | 4 | 5 | The Black Chairs (4) |  |
 | Empty classroom | upper | 4 | 11 | Empty classroom (3) |  |
 | Gates Hillman Center | freshman | 3 | 5 | Gates Hillman Center (2) | tiered Freshman, but rarely mentioned |
 | Posner Hall | grad | 3 | 11 | Posner Hall (3) |  |
+| Rangos Ballroom | grad | 3 | 5 | Rangos (3) |  |
 | Department lounge | grad | 3 | 3 | Department lounge (1) |  |
 | Purnell Center | grad | 2 | 3 | Purnell Center (2) |  |
-| Rangos Ballroom | grad | 2 | 4 | Rangos (2) |  |
+| Merson Courtyard | tenured | 2 | 2 | Merson Courtyard (1) |  |
 | Kraus Campo | scotty | 2 | 2 | Kraus Campo (2) |  |
 | Mellon Institute Library | upper | 1 | 1 | Mellon Library (1) |  |
 | Hunt Library basement | grad | 1 | 1 | Hunt Library basement (1) |  |
 | Maggie Murph Cafe | grad | 1 | 1 | Hunt Library cafe (1) |  |
-| Merson Courtyard | tenured | 1 | 1 | Merson (1) |  |
 | Kirr Commons | grad | 0 | 0 |  |  |
 | Modern Language Resource Center | tenured | 0 | 0 |  |  |
 | CPDC Study Rooms | tenured | 0 | 1 |  |  |
@@ -4459,7 +4480,7 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 
 | Answer | Tier | Since 2023-12-10 | All time | Top alias | Flag |
 |---|---|---|---|---|---|
-| The Exchange | freshman | 35 | 42 | The Exchange (35) |  |
+| The Exchange | freshman | 36 | 43 | The Exchange (36) |  |
 | Hunan Express | upper | 24 | 27 | Hunan (13, cap) |  |
 | Revolution Noodle | grad | 24 | 29 | Rev Noodle (13) | common, but tiered grad |
 | Entropy+ | tryhard | 20 | 39 | Entropy (18) |  |
@@ -4469,7 +4490,7 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Taste of India | upper | 15 | 20 | Taste of India (15) |  |
 | Tahini | upper | 14 | 16 | Tahini (14) |  |
 | Food trucks | upper | 12 | 15 | Food trucks (9) |  |
-| Redhawk Coffee | grad | 11 | 11 | Redhawk (10) | common, but tiered grad; mostly via the one-word alias "Redhawk", check it means this |
+| Redhawk Coffee | grad | 12 | 12 | Redhawk (11) | common, but tiered grad; mostly via the one-word alias "Redhawk", check it means this |
 | Rooted | tenured | 11 | 13 | Rooted (11) | common, but tiered tenured |
 | True Burger | grad | 10 | 10 | True Burger (10) | common, but tiered grad |
 | The Underground | freshman | 9 | 23 | Stack'd Underground (5) |  |
@@ -4495,6 +4516,7 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Tazza D'Oro | grad | 1 | 1 | Tazza D'Oro (1) |  |
 | Tartans Pavilion | grad | 1 | 1 | Tartans Pavillion (1) |  |
 | Rohr Commons | grad | 1 | 1 | Rohr Commons (1) |  |
+| Mr. Bulgogi | grad | 1 | 1 | Mr. Bulgogi (1) |  |
 | Highlander Café | tenured | 1 | 1 | Highlander Café (1) |  |
 | iNoodle | tenured | 1 | 1 | iNoodle (1) |  |
 | Crisp and Crust | tenured | 1 | 1 | Crisp and Crust (1) |  |
@@ -4517,7 +4539,6 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | The Grill at Scotty's | grad | 0 | 0 |  |  |
 | Fire and Stone | grad | 0 | 0 |  |  |
 | Stack'd Dessert Bar | grad | 0 | 0 |  |  |
-| Mr. Bulgogi | grad | 0 | 0 |  |  |
 | Heinz Café | tenured | 0 | 0 |  |  |
 | Fresh52 | tenured | 0 | 0 |  |  |
 | Innovation Kitchen | tenured | 0 | 3 |  |  |
@@ -4569,8 +4590,8 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Answer | Tier | Since 2023-12-10 | All time | Top alias | Flag |
 |---|---|---|---|---|---|
 | Craig Street | upper | 80 | 106 | Craig (36) |  |
-| Fifth Avenue | freshman | 74 | 108 | Fifth (26, cap) |  |
-| Jane Street | tenured | 48 | 52 | Jane Street (46) | common, but tiered tenured |
+| Fifth Avenue | freshman | 75 | 109 | Fifth (27, cap) |  |
+| Jane Street | tenured | 49 | 53 | Jane Street (47) | common, but tiered tenured |
 | Forbes Avenue | freshman | 41 | 55 | Forbes Ave (24) |  |
 | Walnut Street | upper | 26 | 46 | Walnut Street (13) |  |
 | Frew Street | scotty | 23 | 27 | Frew Street (9) | common, but tiered scotty |
@@ -4584,13 +4605,14 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Bayard Street | grad | 5 | 5 | Bayard Street (2) | common, but tiered grad |
 | Melwood Avenue | tenured | 5 | 6 | Melwood (5) | common, but tiered tenured; mostly via the one-word alias "Melwood", check it means this |
 | Murdoch Road | tenured | 5 | 11 | Murdoch (5) | common, but tiered tenured; mostly via the one-word alias "Murdoch", check it means this |
+| Bigelow Boulevard | grad | 4 | 4 | Bigelow (3) |  |
 | Darlington Road | grad | 4 | 5 | Darlington (3) |  |
 | Dithridge Street | grad | 4 | 5 | Dithridge (4) |  |
 | Tech Street | grad | 4 | 5 | Tech Street (2) |  |
 | Aylesboro Avenue | tenured | 4 | 4 | Aylesboro (4) |  |
 | Butler Street | upper | 3 | 3 | Butler (2) |  |
+| Baum Boulevard | grad | 3 | 4 | Baum Blvd (2) |  |
 | Centre Avenue | grad | 3 | 5 | Centre Avenue (3) |  |
-| Bigelow Boulevard | grad | 3 | 3 | Bigelow (2) |  |
 | Beechwood Boulevard | grad | 3 | 5 | Beechwood (2) |  |
 | Schenley Drive | grad | 3 | 5 | Schenley Drive (3) |  |
 | Aiken Avenue | grad | 3 | 5 | Aiken (3) |  |
@@ -4600,7 +4622,6 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Main Street | tenured | 3 | 3 | Main Street (3) |  |
 | Penn Avenue | upper | 2 | 2 | Penn Avenue (2) |  |
 | East Carson Street | upper | 2 | 3 | Carson Street (1) |  |
-| Baum Boulevard | grad | 2 | 3 | Baum (1) |  |
 | Boulevard of the Allies | grad | 2 | 3 | Boulevard of the Allies (1) |  |
 | Bouquet Street | grad | 2 | 2 | Bouquet (2) |  |
 | Wood Street | grad | 2 | 2 | Wood Street (1) |  |
@@ -4804,7 +4825,7 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 
 | Answer | Tier | Since 2023-12-10 | All time | Top alias | Flag |
 |---|---|---|---|---|---|
-| Cathedral of Learning | freshman | 44 | 52 | Cathedral of Learning (25) |  |
+| Cathedral of Learning | freshman | 45 | 53 | Cathedral of Learning (25) |  |
 | Fifth Avenue Place | upper | 3 | 3 | Highmark Building (3) |  |
 | William S. Moorhead Federal Building | tenured | 1 | 1 | William S. Moorhead Federal Building (1) |  |
 | City View | tenured | 1 | 1 | City View (1) |  |
@@ -4870,42 +4891,42 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 
 | Answer | Tier | Since 2023-12-10 | All time | Top alias | Flag |
 |---|---|---|---|---|---|
-| Computer Science | freshman | 361 | 523 | Computer Science (360) |  |
-| Statistics and Machine Learning | upper | 258 | 384 | StatML (187) |  |
-| Economics | upper | 200 | 276 | Econ (179) |  |
+| Computer Science | freshman | 364 | 526 | Computer Science (363) |  |
+| Statistics and Machine Learning | upper | 261 | 387 | StatML (188) |  |
+| Economics | upper | 201 | 277 | Econ (180) |  |
 | Physics | upper | 192 | 245 | Physics (178, cap) |  |
 | English | grad | 184 | 245 | English (184) | common, but tiered grad |
-| Robotics | grad | 165 | 242 | Robotics (165, cap) | common, but tiered grad |
-| Information Systems | upper | 141 | 214 | Information Systems (141) |  |
-| Business Administration | freshman | 129 | 181 | Business (81, cap) |  |
-| Mechanical Engineering | tryhard | 128 | 193 | Mechanical Engineering (115) |  |
-| Design | upper | 96 | 145 | Design (76, cap) |  |
-| Mathematics | upper | 90 | 110 | Applied Math (59) |  |
-| Electrical and Computer Engineering | freshman | 81 | 120 | Electrical and Computer Engineering (38) |  |
-| Computational Finance | upper | 71 | 107 | Computational Finance (70) |  |
-| Art | grad | 70 | 94 | Art (55, cap) | common, but tiered grad |
+| Robotics | grad | 166 | 243 | Robotics (166, cap) | common, but tiered grad |
+| Information Systems | upper | 147 | 220 | Information Systems (147) |  |
+| Business Administration | freshman | 141 | 194 | Business (87, cap) |  |
+| Mechanical Engineering | tryhard | 132 | 197 | Mechanical Engineering (118) |  |
+| Design | upper | 100 | 157 | Design (80, cap) |  |
+| Mathematics | upper | 91 | 111 | Applied Math (59) |  |
+| Electrical and Computer Engineering | freshman | 84 | 123 | Electrical and Computer Engineering (41) |  |
+| Art | grad | 73 | 97 | Art (58, cap) | common, but tiered grad |
+| Computational Finance | upper | 69 | 103 | Computational Finance (68) |  |
 | Civil and Environmental Engineering | upper | 55 | 75 | Civil Engineering (37) |  |
 | Cognitive Science | grad | 55 | 82 | Cognitive Science (30) | common, but tiered grad |
-| Drama | upper | 52 | 61 | Drama (46, cap) |  |
+| Drama | upper | 54 | 63 | Drama (47, cap) |  |
+| Biomedical Engineering | grad | 49 | 76 | Biomedical Engineering (33) | common, but tiered grad |
+| Music Performance | grad | 49 | 62 | Music Performance (11) | common, but tiered grad |
 | Computational Biology | grad | 49 | 72 | Computational Biology (49) | common, but tiered grad |
-| Biomedical Engineering | grad | 48 | 75 | Biomedical Engineering (32) | common, but tiered grad |
-| Music Performance | grad | 47 | 60 | Music Performance (11) | common, but tiered grad |
+| Statistics | tryhard | 42 | 60 | Statistics (42, cap) |  |
 | Chemical Engineering | upper | 41 | 68 | Chemical Engineering (37) |  |
-| Statistics | tryhard | 40 | 57 | Statistics (40, cap) |  |
-| Architecture | upper | 37 | 56 | Architecture (35, cap) |  |
-| Chemistry | upper | 34 | 51 | Chemistry (34, cap) |  |
+| Architecture | upper | 39 | 58 | Architecture (37, cap) |  |
+| Chemistry | upper | 35 | 52 | Chemistry (35, cap) |  |
+| Artificial Intelligence | upper | 34 | 48 | Artificial Intelligence (34) |  |
 | Biological Sciences | upper | 33 | 41 | Biological Sciences (33) |  |
-| Artificial Intelligence | upper | 33 | 47 | Artificial Intelligence (33) |  |
 | International Relations and Politics | grad | 32 | 47 | Political Science (13) |  |
 | History | grad | 28 | 111 | History (28, cap) |  |
 | Music Technology | grad | 28 | 35 | Music tech (20) |  |
-| Hispanic Studies | tenured | 23 | 36 | Spanish (23) |  |
-| Vocal Performance | tenured | 23 | 29 | Vocal (14) |  |
+| Vocal Performance | tenured | 25 | 31 | Vocal (15) |  |
+| Hispanic Studies | tenured | 24 | 37 | Spanish (24) |  |
 | Engineering Design, Innovation, and Entrepreneurship | grad | 22 | 24 | EDIE (20) |  |
+| Materials Science and Engineering | upper | 21 | 39 | Materials Science and Engineering (8) |  |
 | Professional Writing | tenured | 21 | 23 | Professional Writing (21) |  |
 | Psychology | upper | 20 | 29 | Psychology (20, cap) |  |
-| Materials Science and Engineering | upper | 20 | 38 | Materials Science and Engineering (8) |  |
-| Music Theater | grad | 19 | 20 | Musical Theater (8) |  |
+| Music Theater | grad | 20 | 21 | Musical Theater (9) |  |
 | Bachelor of Engineering Studies and Arts | tenured | 18 | 20 | BESA (18) |  |
 | Design and Production | upper | 16 | 19 | Production (7, cap) |  |
 | Linguistics | grad | 15 | 16 | Linguistics (15, cap) |  |
@@ -4915,18 +4936,18 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Technical Writing and Communication | tenured | 12 | 17 | Technical Writing (12) |  |
 | Decision Science | tenured | 12 | 18 | Decision Science (12) |  |
 | Piano Performance | tenured | 12 | 13 | Piano Performance (8) |  |
-| Directing | tenured | 11 | 13 | Directing (11) |  |
+| Directing | tenured | 12 | 14 | Directing (12) |  |
 | Economics and Mathematical Sciences | grad | 10 | 13 | Econ and Math (3) |  |
 | Behavioral Economics, Policy, and Organizations | grad | 10 | 12 | Behavioral Economics (10) |  |
 | Philosophy | grad | 9 | 25 | Philosophy (9, cap) |  |
 | Neuroscience | grad | 9 | 14 | Neuroscience (6, cap) |  |
 | Environmental Engineering | grad | 9 | 17 | Environmental Engineering (9) |  |
+| Electronic Music | tenured | 9 | 13 | Electronic Music (9) |  |
 | Literature and Culture | grad | 8 | 13 | Literature (7, cap) |  |
 | Biomedical Technology | tenured | 8 | 8 | Biomedical Technology (8) |  |
-| Electronic Music | tenured | 8 | 12 | Electronic Music (8) |  |
+| Film and Visual Media | grad | 7 | 14 | Film (5, cap) |  |
 | Ethics, History, and Public Policy | tenured | 7 | 8 | EHPP (6) |  |
 | Engineering and Public Policy | tenured | 7 | 16 | Engineering and Public Policy (7) |  |
-| Film and Visual Media | grad | 6 | 13 | Film (4, cap) |  |
 | Lighting Design | tenured | 6 | 6 | Lighting Design (6) |  |
 | Costume Design | tenured | 5 | 5 | Costume Design (5) |  |
 | Arabic Studies | tenured | 5 | 7 | Arabic (5) |  |
@@ -4977,36 +4998,36 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Answer | Tier | Since 2023-12-10 | All time | Top alias | Flag |
 |---|---|---|---|---|---|
 | 15-112 | upper | 513 | 765 | 112 (248) |  |
-| Social life | upper | 478 | 627 | Social life (376) |  |
+| Social life | upper | 479 | 628 | Social life (377) |  |
 | 122 | grad | 383 | 576 | 122 (383) | common, but tiered grad |
 | 15-122 | grad | 372 | 638 | 15-122 (192) | common, but tiered grad |
 | Gen eds | grad | 307 | 463 | Gen ed (152) | common, but tiered grad |
 | 15-213 | upper | 291 | 573 | 213 (174) |  |
 | Mental health | grad | 188 | 284 | Mental health (140) | common, but tiered grad |
 | No air conditioning | grad | 139 | 187 | AC (108) | common, but tiered grad; mostly via the one-word alias "AC", check it means this |
-| Internships | grad | 127 | 168 | Getting a job (39) | common, but tiered grad |
+| Internships | grad | 131 | 172 | Getting a job (39) | common, but tiered grad |
+| Dining | upper | 111 | 175 | Meal plan (65) |  |
 | SIO | grad | 111 | 181 | SIO (111) |  |
-| Dining | upper | 110 | 174 | Meal plan (64) |  |
-| Workload | freshman | 107 | 138 | Hard classes (32) |  |
+| Workload | freshman | 108 | 139 | Problem sets (32) |  |
 | Donner | grad | 104 | 122 | Donner (104) |  |
 | Administration | tenured | 96 | 121 | The administration (55) |  |
-| Tuition | grad | 82 | 111 | Cost of attendance (42) |  |
-| Buses | grad | 80 | 118 | PRT (30) |  |
-| Weather | upper | 64 | 80 | Winter (17, cap) |  |
+| Tuition | grad | 83 | 112 | Cost of attendance (42) |  |
+| Buses | grad | 82 | 120 | PRT (31) |  |
+| Weather | upper | 66 | 82 | Winter (18, cap) |  |
 | Housing | upper | 59 | 95 | Housing (53, cap) |  |
 | Canvas | grad | 54 | 90 | Canvas (54) |  |
-| Course registration | grad | 47 | 71 | Course registration (32) |  |
+| Course registration | grad | 49 | 73 | Course registration (34) |  |
 | Grade deflation | upper | 43 | 62 | Grade deflation (40) |  |
-| Wean Hall | grad | 41 | 46 | Wean Hall (41) |  |
+| Wean Hall | grad | 40 | 45 | Wean Hall (40) |  |
 | Iliano | freshman | 30 | 48 | Iliano (25) | tiered Freshman, but rarely mentioned |
+| Competition | grad | 29 | 39 | Competition (22, cap) |  |
 | Stress culture | upper | 27 | 45 | Stress culture (21) |  |
 | Piazza | grad | 27 | 59 | Piazza (27) |  |
 | Hills | upper | 22 | 26 | Hills (22) |  |
-| Competition | grad | 21 | 30 | Competition (14, cap) |  |
 | Wi-Fi | upper | 19 | 32 | Internet (10, cap) |  |
 | Sleep | freshman | 18 | 28 | Lack of sleep (8) | tiered Freshman, but rarely mentioned |
-| Exams | upper | 18 | 44 | Exam (12, cap) |  |
 | Gender ratio | tenured | 16 | 19 | Gender ratio (12) |  |
+| Exams | upper | 15 | 32 | Exam (10, cap) |  |
 | School spirit | tenured | 15 | 23 | School spirit (14) |  |
 | Gradescope | grad | 13 | 26 | Gradescope (13) |  |
 | Parking | grad | 11 | 24 | Parking (11, cap) |  |
@@ -5026,10 +5047,11 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 
 | Answer | Tier | Since 2023-12-10 | All time | Top alias | Flag |
 |---|---|---|---|---|---|
-| University of Pittsburgh | freshman | 102 | 135 | UPitt (69) |  |
+| University of Pittsburgh | freshman | 103 | 136 | UPitt (69) |  |
 | Community College of Allegheny County | upper | 9 | 9 | CCAC (9) |  |
 | ITT Technical Institute | grad | 3 | 3 | ITT (2) |  |
 | Duquesne University | freshman | 2 | 2 | Duquesne University (1) |  |
+| Penn State Beaver | tenured | 2 | 2 | Penn State Beaver (2) |  |
 | Point Park University | upper | 1 | 1 | Point Park University (1) |  |
 | La Roche University | grad | 1 | 1 | La Roche (1) |  |
 | Pittsburgh Technical College | grad | 1 | 3 | Pittsburgh Tech (1) |  |
@@ -5037,7 +5059,6 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Pittsburgh Institute of Aeronautics | tenured | 1 | 1 | PIA (1) |  |
 | All-State Career School | tenured | 1 | 2 | All-State (1) |  |
 | Everest Institute | tenured | 1 | 1 | Everest (1) |  |
-| Penn State Beaver | tenured | 1 | 1 | Penn State Beaver (1) |  |
 | Chatham University | tryhard | 0 | 3 |  |  |
 | Carlow University | upper | 0 | 1 |  |  |
 | Robert Morris University | upper | 0 | 0 |  |  |
@@ -5074,19 +5095,19 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 
 | Answer | Tier | Since 2023-12-10 | All time | Top alias | Flag |
 |---|---|---|---|---|---|
-| Duolingo | freshman | 21 | 26 | Duolingo (21) |  |
+| Duolingo | freshman | 22 | 27 | Duolingo (22) |  |
 | 412 Food Rescue | tenured | 17 | 39 | 412 (17) | common, but tiered tenured |
 | Adobe | upper | 14 | 24 | Adobe (14) |  |
-| del.icio.us | tenured | 13 | 14 | Delicious (13) | common, but tiered tenured |
 | Symphony Technology Group | tenured | 13 | 17 | Symphony (13) | common, but tiered tenured; mostly via the one-word alias "Symphony", check it means this |
 | Boom Supersonic | grad | 9 | 10 | Boom (8) | common, but tiered grad; mostly via the one-word alias "Boom", check it means this |
 | Scale AI | upper | 8 | 8 | Scale AI (4) |  |
-| Sun Microsystems | scotty | 7 | 9 | Sun (7, cap) | common, but tiered scotty; mostly via the one-word alias "Sun", check it means this |
+| Sun Microsystems | scotty | 7 | 10 | Sun (7, cap) | common, but tiered scotty; mostly via the one-word alias "Sun", check it means this |
 | Juicy Couture | grad | 6 | 7 | Juicy (6) | common, but tiered grad; mostly via the one-word alias "Juicy", check it means this |
 | Dragon Systems/Dragon NaturallySpeaking/Dragon | tenured | 6 | 7 | Dragon (6) | common, but tiered tenured; mostly via the one-word alias "Dragon", check it means this |
 | Coursera | upper | 5 | 12 | Coursera (5) |  |
-| Lunar Hard Seltzer/Lunar | tenured | 4 | 10 | Lunar (4) |  |
+| Lunar Hard Seltzer/Lunar | tenured | 5 | 11 | Lunar (5) | common, but tiered tenured; mostly via the one-word alias "Lunar", check it means this |
 | Niche | grad | 3 | 4 | Niche (2, cap) |  |
+| del.icio.us | tenured | 3 | 3 | Delicious (3, cap) |  |
 | Edge Case Research | tenured | 3 | 3 | Edge Case (3) |  |
 | Abridge | grad | 2 | 2 | Abridge (2) |  |
 | koyal | tenured | 2 | 2 | koyal (2) |  |
@@ -5098,9 +5119,12 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Wombat Security | grad | 1 | 1 | Wombat (1) |  |
 | Khosla Ventures | grad | 1 | 1 | Khosla Ventures (1) |  |
 | Udacity | grad | 1 | 2 | Udacity (1) |  |
+| Schell Games | grad | 1 | 1 | Schell Games (1) |  |
 | ForAllSecure/Mayhem Security/Mayhem | grad | 1 | 1 | Mayhem (1) |  |
+| Gecko Robotics/Gecko | grad | 1 | 2 | Gecko (1) |  |
 | RedZone Robotics | tenured | 1 | 1 | RedZone Robotics (1) |  |
 | DeepLearning.AI | tenured | 1 | 1 | DeepLearning.AI (1) |  |
+| Ardent Computer/Ardent/Stardent | tenured | 1 | 1 | Ardent (1) |  |
 | Lycos | tryhard | 0 | 0 |  |  |
 | Argo AI | upper | 0 | 1 |  |  |
 | Carnegie Learning | upper | 0 | 0 |  |  |
@@ -5120,8 +5144,6 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | IDEO | grad | 0 | 0 |  |  |
 | Arista Networks/Arista/Arastra | grad | 0 | 0 |  |  |
 | 4moms/Four Moms | grad | 0 | 0 |  |  |
-| Schell Games | grad | 0 | 0 |  |  |
-| Gecko Robotics/Gecko | grad | 0 | 1 |  |  |
 | NoWait | grad | 0 | 0 |  |  |
 | Ottomatika | tenured | 0 | 0 |  |  |
 | Bossa Nova Robotics | tenured | 0 | 0 |  |  |
@@ -5175,7 +5197,6 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | MAYA Design/MAYA | tenured | 0 | 0 |  |  |
 | Carnegie Group/Carnegie Group Inc | tenured | 0 | 0 |  |  |
 | Encore Computer/Encore | tenured | 0 | 0 |  |  |
-| Ardent Computer/Ardent/Stardent | tenured | 0 | 0 |  |  |
 | Interview Magazine/Interview | tenured | 0 | 0 |  |  |
 | Food & Wine | tenured | 0 | 0 |  |  |
 | Food Arts | tenured | 0 | 0 |  |  |
@@ -5196,7 +5217,7 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 
 | Answer | Tier | Since 2023-12-10 | All time | Top alias | Flag |
 |---|---|---|---|---|---|
-| Data Lab | upper | 114 | 180 | Data (108, cap) |  |
+| Data Lab | upper | 116 | 186 | Data (110, cap) |  |
 | Cache Lab | upper | 12 | 25 | Cache (8) |  |
 | Malloc Lab | tryhard | 11 | 24 | Malloc Lab (9) |  |
 | SFS Lab | grad | 6 | 7 | SFS (3) |  |
@@ -5204,9 +5225,9 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Proxy Lab | upper | 4 | 7 | Proxy Lab (3) |  |
 | Cord Lab | tenured | 3 | 5 | Cord (3) |  |
 | Garbage Collector Lab | tenured | 3 | 6 | GC (3) |  |
+| Attack Lab | upper | 2 | 4 | Attack Lab (1) |  |
 | Shell Lab | upper | 2 | 9 | Shell Lab (1) |  |
 | Buffer Lab | grad | 2 | 4 | Buffer (2) |  |
-| Attack Lab | upper | 1 | 3 | Attack Lab (1) |  |
 | C Programming Lab | upper | 1 | 2 | cprogramminglab (1) |  |
 | Architecture Lab | tenured | 0 | 1 |  |  |
 | Chat Client Lab | tenured | 0 | 0 |  |  |
@@ -5219,22 +5240,22 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 
 | Answer | Tier | Since 2023-12-10 | All time | Top alias | Flag |
 |---|---|---|---|---|---|
-| Carnegie Mellon University | tryhard | 552 | 764 | Carnegie Mellon (333) |  |
+| Carnegie Mellon University | tryhard | 559 | 772 | Carnegie Mellon (356) |  |
 | Squirrel Hill | grad | 223 | 338 | Squirrel Hill (213) | common, but tiered grad |
-| Oakland | upper | 161 | 224 | Oakland (144) |  |
-| Cathedral of Learning | upper | 43 | 51 | Cathedral of Learning (25) |  |
-| University of Pittsburgh | upper | 32 | 41 | University of Pittsburgh (32) |  |
+| Oakland | upper | 162 | 225 | Oakland (145) |  |
+| Cathedral of Learning | upper | 44 | 52 | Cathedral of Learning (25) |  |
+| University of Pittsburgh | upper | 33 | 42 | University of Pittsburgh (33) |  |
 | Phipps Conservatory | freshman | 18 | 23 | Phipps Conservatory (17) |  |
+| Flagstaff Hill | tryhard | 15 | 22 | Flagstaff Hill (11) |  |
 | Greenfield | grad | 15 | 18 | Greenfield (15) | common, but tiered grad |
-| Flagstaff Hill | tryhard | 13 | 20 | Flagstaff Hill (9) |  |
-| Tennis courts | grad | 12 | 15 | Tennis courts (12) | common, but tiered grad |
+| Tennis courts | grad | 13 | 16 | Tennis courts (13) | common, but tiered grad |
+| Bob O'Connor Golf Course | upper | 11 | 14 | Golf course (8) |  |
 | Carnegie Museum of Natural History | grad | 11 | 12 | Natural history museum (6) | common, but tiered grad |
-| Bob O'Connor Golf Course | upper | 10 | 12 | Golf course (7) |  |
 | Schenley Oval | freshman | 9 | 12 | Oval (5) |  |
 | Frew Street | tenured | 9 | 9 | Frew Street (9) |  |
+| Christopher Columbus statue | grad | 6 | 18 | Columbus (5) |  |
 | Hillman Library | tenured | 6 | 7 | Hillman Library (6) |  |
 | Schenley Plaza | upper | 5 | 6 | Schenley Plaza (5) |  |
-| Christopher Columbus statue | grad | 5 | 17 | Columbus (4) |  |
 | The Porch at Schenley | grad | 5 | 5 | The Porch (5) |  |
 | Hiking trails | upper | 3 | 5 | Hiking trails (3) |  |
 | Westinghouse Memorial | grad | 3 | 3 | Westinghouse Memorial (3) |  |
@@ -5281,27 +5302,28 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 
 | Answer | Tier | Since 2023-12-10 | All time | Top alias | Flag |
 |---|---|---|---|---|---|
-| The Fence | tryhard | 240 | 298 | The Fence (240) |  |
-| Tartans | freshman | 66 | 80 | Tartans (60) |  |
-| Spring Carnival | upper | 34 | 41 | Spring Carnival (34) |  |
-| Scotty | freshman | 30 | 40 | Scotty (19) |  |
-| My heart is in the work | upper | 25 | 31 | My heart is in the work (20) |  |
-| Andrew Carnegie | upper | 20 | 23 | Andrew Carnegie (20) |  |
-| Buggy | upper | 20 | 33 | Buggy (19, cap) |  |
+| The Fence | tryhard | 244 | 302 | The Fence (244) |  |
+| Tartans | freshman | 82 | 99 | Tartans (75) |  |
+| Scotty | freshman | 40 | 50 | Scotty (26) |  |
+| Spring Carnival | upper | 36 | 43 | Spring Carnival (36) |  |
+| My heart is in the work | upper | 26 | 32 | My heart is in the work (21) |  |
+| Buggy | upper | 24 | 37 | Buggy (23, cap) |  |
+| Andrew Carnegie | upper | 21 | 24 | Andrew Carnegie (21) |  |
 | Alma Mater | grad | 18 | 21 | Alma Mater (18) |  |
 | Booth | upper | 15 | 17 | Booth (14, cap) |  |
 | Skibo | tenured | 12 | 17 | Skibo (12) |  |
-| Carnegie Tech | grad | 9 | 11 | Carnegie Tech (9) |  |
-| Greek Sing | tenured | 8 | 10 | Greek Sing (8) |  |
-| Kiltie Band | upper | 7 | 11 | Kiltie Band (7) |  |
+| Carnegie Tech | grad | 11 | 13 | Carnegie Tech (11) |  |
+| Greek Sing | tenured | 10 | 12 | Greek Sing (10) |  |
+| Kiltie Band | upper | 8 | 12 | Kiltie Band (8) |  |
 | The Tartan newspaper | upper | 7 | 9 | Newspaper (7) |  |
 | Kilt | grad | 7 | 9 | Kilts (7) |  |
 | University seal | upper | 5 | 6 | Seal (5) |  |
 | Bagpipes | upper | 4 | 5 | Bagpipes (4) |  |
 | Mobot | tenured | 4 | 4 | Mobot (4) |  |
+| Scotty Saturday | tenured | 3 | 3 | Scotty Saturday (3) |  |
 | Lunar Gala | tenured | 3 | 8 | Lunar Gala (3) |  |
 | Carnegie tartan | grad | 2 | 2 | Carnegie Mellon tartan (2) |  |
-| Scotty Saturday | tenured | 1 | 1 | Scotty Saturday (1) |  |
+| Mascot Shield | tenured | 1 | 1 | Scotty shield (1) |  |
 | Carnegie red | upper | 0 | 0 |  |  |
 | Fight for the Glory of Carnegie | upper | 0 | 0 |  |  |
 | Scotty statue | grad | 0 | 0 |  |  |
@@ -5313,7 +5335,6 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Skibo Song | tenured | 0 | 0 |  |  |
 | Dear Old Tech | tenured | 0 | 0 |  |  |
 | Scotland the Brave | tenured | 0 | 0 |  |  |
-| Mascot Shield | tenured | 0 | 0 |  |  |
 | McBlare | tenured | 0 | 0 |  |  |
 | Kresge autographs | tenured | 0 | 0 |  |  |
 | Almost Midnight Breakfast | tenured | 0 | 0 |  |  |
@@ -5324,19 +5345,19 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 
 | Answer | Tier | Since 2023-12-10 | All time | Top alias | Flag |
 |---|---|---|---|---|---|
-| Robotics Institute | tenured | 38 | 53 | Robotics Institute (34) | common, but tiered tenured |
-| Duolingo | grad | 21 | 26 | Duolingo (21) | common, but tiered grad |
+| Robotics Institute | tenured | 37 | 52 | Robotics Institute (33) | common, but tiered tenured |
+| Duolingo | grad | 22 | 27 | Duolingo (22) | common, but tiered grad |
 | Zombie movie | grad | 9 | 13 | Zombie (6) | common, but tiered grad; mostly via the one-word alias "Zombie", check it means this |
 | Internet Coke machine | tenured | 6 | 8 | IoT (4) | common, but tiered tenured; mostly via the one-word alias "IoT", check it means this |
+| Bingo | grad | 4 | 4 | Bingo (4) |  |
 | Aluminum | upper | 3 | 6 | Aluminum (3) |  |
+| Nickelodeon | grad | 3 | 4 | Movie theater (3) |  |
 | Jeep | grad | 3 | 3 | Jeep (3) |  |
-| Bingo | grad | 3 | 3 | Bingo (3) |  |
 | Rosie the Riveter poster | grad | 3 | 3 | We Can Do It! (2) |  |
 | Ferris wheel | tryhard | 2 | 2 | Ferris wheel (2) |  |
 | Smiley emoticon | upper | 2 | 2 | Smiley face (2) |  |
 | Drive-in gas station | upper | 2 | 2 | Gas station (2) |  |
 | Self-driving car | upper | 2 | 3 | Self-driving vehicle (1) |  |
-| Nickelodeon | grad | 2 | 3 | Movie theater (2) |  |
 | Polio vaccine | freshman | 1 | 1 | Polio vaccine (1) |  |
 | CAPTCHA | grad | 1 | 1 | CAPTCHA (1) |  |
 | Professional football | grad | 1 | 1 | Pro football (1) |  |
@@ -5369,7 +5390,7 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 
 | Answer | Tier | Since 2023-12-10 | All time | Top alias | Flag |
 |---|---|---|---|---|---|
-| Andrew Carnegie | upper | 20 | 23 | Andrew Carnegie (20) |  |
+| Andrew Carnegie | upper | 21 | 24 | Andrew Carnegie (21) |  |
 | Mario Lemieux | upper | 6 | 7 | Mario (6) |  |
 | David Tepper | tenured | 6 | 7 | David Tepper (6) | common, but tiered tenured |
 | Andrew Mellon | grad | 5 | 5 | Andrew Mellon (5) | common, but tiered grad |
@@ -5381,6 +5402,7 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Franco Harris | upper | 2 | 2 | Franco (2) |  |
 | Fred Rogers | freshman | 1 | 1 | Fred Rogers (1) |  |
 | Jeff Goldblum | upper | 1 | 2 | Jeff Goldblum (1) |  |
+| Ben Roethlisberger | upper | 1 | 1 | Big Ben (1) |  |
 | Gertrude Stein | grad | 1 | 1 | Stein (1) |  |
 | Joe Manganiello | grad | 1 | 1 | Joe Manganiello (1) |  |
 | Honus Wagner | grad | 1 | 1 | Wagner (1) |  |
@@ -5394,7 +5416,6 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Roberto Clemente | upper | 0 | 0 |  |  |
 | Sidney Crosby | upper | 0 | 0 |  |  |
 | Rachel Carson | upper | 0 | 0 |  |  |
-| Ben Roethlisberger | upper | 0 | 0 |  |  |
 | Troy Polamalu | upper | 0 | 0 |  |  |
 | Dan Marino | upper | 0 | 0 |  |  |
 | Joe Namath | upper | 0 | 0 |  |  |
@@ -5615,20 +5636,20 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 
 | Answer | Tier | Since 2023-12-10 | All time | Top alias | Flag |
 |---|---|---|---|---|---|
+| Olde Kennywood Railroad | grad | 11 | 12 | Thomas (11) | common, but tiered grad; mostly via the one-word alias "Thomas", check it means this |
 | Satellite | tenured | 11 | 15 | Satellite (11) | common, but tiered tenured |
 | Round-Up | tenured | 7 | 12 | Round-Up (7) | common, but tiered tenured |
-| Olde Kennywood Railroad | grad | 6 | 7 | Thomas (6) | common, but tiered grad; mostly via the one-word alias "Thomas", check it means this |
 | Enterprise | tenured | 6 | 7 | Enterprise (6, cap) | common, but tiered tenured |
 | Monster | tenured | 6 | 11 | Monster (6) | common, but tiered tenured |
+| Phantom's Revenge | freshman | 4 | 5 | Phantom (4) |  |
+| Brownie Coaster | tenured | 4 | 8 | Brownie (4) |  |
 | Rock 'N Roll | tenured | 4 | 4 | Rock and Roll (3) |  |
-| Phantom's Revenge | freshman | 3 | 4 | Phantom (3) |  |
 | Sky Rocket | upper | 3 | 4 | Skyrocket (3) |  |
 | Turtle | grad | 3 | 3 | Turtle (3) |  |
 | Whip | grad | 3 | 3 | Whip (3) |  |
 | WipeOut | tenured | 3 | 4 | Wipe Out (3) |  |
 | Le Cachot | tenured | 3 | 5 | Safari (3) |  |
 | Hurricane | tenured | 3 | 3 | Hurricane (3) |  |
-| Brownie Coaster | tenured | 3 | 7 | Brownie (3) |  |
 | Thunderbolt | freshman | 2 | 2 | Thunderbolt (2) |  |
 | Racer | upper | 2 | 2 | Racer (2) |  |
 | Pirate | grad | 2 | 2 | Pirate (2) |  |
@@ -5923,10 +5944,10 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 |---|---|---|---|---|---|
 | VA Pittsburgh | upper | 8 | 10 | VA (8) |  |
 | UPMC Children's Hospital of Pittsburgh | freshman | 7 | 13 | Children's (6) |  |
+| Suburban General Hospital | tenured | 6 | 7 | Suburban (6) | common, but tiered tenured; mostly via the one-word alias "Suburban", check it means this |
 | UPMC Presbyterian | freshman | 5 | 7 | Presbyterian (5) |  |
-| Suburban General Hospital | tenured | 5 | 6 | Suburban (5) | common, but tiered tenured; mostly via the one-word alias "Suburban", check it means this |
+| UPMC Mercy | upper | 5 | 10 | Mercy (5) |  |
 | UPMC Shadyside | tryhard | 4 | 8 | UPMC Shadyside (4) |  |
-| UPMC Mercy | upper | 4 | 9 | Mercy (4) |  |
 | Western Psychiatric Hospital | upper | 2 | 2 | Western Psych (2) |  |
 | Jefferson Hospital | grad | 2 | 2 | Jefferson (2) |  |
 | Allegheny General Hospital | upper | 1 | 1 | AGH (1) |  |
@@ -5991,7 +6012,7 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Answer | Tier | Since 2023-12-10 | All time | Top alias | Flag |
 |---|---|---|---|---|---|
 | Long Run | tenured | 33 | 48 | Long Run (33) | common, but tiered tenured |
-| Ohio River | freshman | 26 | 37 | Ohio (25) |  |
+| Ohio River | freshman | 29 | 40 | Ohio (28) |  |
 | Allegheny River | freshman | 1 | 2 | Allegheny River (1) |  |
 | Monongahela River | freshman | 1 | 1 | Monongahela River (1) |  |
 | The fourth river | tryhard | 1 | 1 | Aquifer (1) |  |
@@ -6108,13 +6129,14 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | T. J. Watt | tryhard | 2 | 4 | TJ (2) |  |
 | Franco Harris | upper | 2 | 2 | Franco (2) |  |
 | James Conner | grad | 2 | 2 | Conner (2) |  |
+| Ben Roethlisberger | freshman | 1 | 1 | Big Ben (1) |  |
 | James Harrison | upper | 1 | 1 | James Harrison (1) |  |
 | Jack Ham | upper | 1 | 2 | Ham (1) |  |
 | Minkah Fitzpatrick | upper | 1 | 1 | Fitzpatrick (1) |  |
 | George Pickens | upper | 1 | 1 | George Pickens (1) |  |
+| Jalen Ramsey | grad | 1 | 3 | Ramsey (1) |  |
 | Gene Lipscomb | tenured | 1 | 1 | Big Daddy (1) |  |
 | Avery Williamson | tenured | 1 | 1 | Avery Williamson (1) |  |
-| Ben Roethlisberger | freshman | 0 | 0 |  |  |
 | Troy Polamalu | freshman | 0 | 0 |  |  |
 | Terry Bradshaw | freshman | 0 | 0 |  |  |
 | Joe Greene | upper | 0 | 0 |  |  |
@@ -6176,7 +6198,6 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Mason Rudolph | grad | 0 | 0 |  |  |
 | Ernie Holmes | grad | 0 | 0 |  |  |
 | Antwaan Randle El | grad | 0 | 0 |  |  |
-| Jalen Ramsey | grad | 0 | 2 |  |  |
 | Patrick Queen | grad | 0 | 0 |  |  |
 | Lawrence Timmons | grad | 0 | 0 |  |  |
 | Larry Foote | grad | 0 | 0 |  |  |
@@ -6657,13 +6678,15 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Stuart Skinner | grad | 3 | 8 | Skinner (3) |  |
 | Kevin Stevens | upper | 2 | 2 | Stevens (2) |  |
 | Ryan Graves | grad | 2 | 2 | Graves (2) |  |
+| Ryan Shea | grad | 2 | 2 | Shea (2) |  |
 | Eddie Shack | tenured | 2 | 2 | Shack (2) |  |
 | Ryan Whitney | grad | 1 | 1 | Whitney (1) |  |
+| Jason Zucker | grad | 1 | 1 | Zucker (1) |  |
 | Jared McCann | grad | 1 | 1 | McCann (1) |  |
-| Ryan Shea | grad | 1 | 1 | Shea (1) |  |
 | Mike Bullard | tenured | 1 | 1 | Bullard (1) |  |
 | Al Smith | tenured | 1 | 1 | Al Smith (1) |  |
 | Andrew Ference | tenured | 1 | 1 | Ference (1) |  |
+| Jansen Harkins | tenured | 1 | 1 | Harkins (1) |  |
 | Chris Tamer | tenured | 1 | 1 | Tamer (1) |  |
 | Sidney Crosby | freshman | 0 | 0 |  |  |
 | Evgeni Malkin | freshman | 0 | 0 |  |  |
@@ -6708,7 +6731,6 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Conor Sheary | grad | 0 | 0 |  |  |
 | Brian Dumoulin | grad | 0 | 0 |  |  |
 | Jeff Carter | grad | 0 | 0 |  |  |
-| Jason Zucker | grad | 0 | 0 |  |  |
 | Ryan Malone | grad | 0 | 0 |  |  |
 | Robert Lang | grad | 0 | 0 |  |  |
 | Ken Wregget | grad | 0 | 0 |  |  |
@@ -6919,7 +6941,6 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Filip Hallander | tenured | 0 | 0 |  |  |
 | David Hannan | tenured | 0 | 0 |  |  |
 | Nick Harbaruk | tenured | 0 | 0 |  |  |
-| Jansen Harkins | tenured | 0 | 0 |  |  |
 | Rafael Harvey-Pinard | tenured | 0 | 0 |  |  |
 | Avery Hayes | tenured | 0 | 0 |  |  |
 | Bryan Hextall Jr. | tenured | 0 | 0 |  |  |
@@ -7060,12 +7081,12 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 
 | Answer | Tier | Since 2023-12-10 | All time | Top alias | Flag |
 |---|---|---|---|---|---|
-| Barry Bonds | upper | 11 | 14 | Bonds (11) |  |
+| Barry Bonds | upper | 12 | 15 | Bonds (12) |  |
 | Dave Parker | upper | 4 | 5 | Parker (4) |  |
-| Willie Stargell | upper | 2 | 2 | Pops (2) |  |
+| Willie Stargell | upper | 3 | 3 | Pops (3) |  |
+| Jung Ho Kang | grad | 2 | 2 | Kang (2) |  |
 | Honus Wagner | tryhard | 1 | 1 | Wagner (1) |  |
-| Gerrit Cole | upper | 1 | 3 | Cole (1) |  |
-| Jung Ho Kang | grad | 1 | 1 | Kang (1) |  |
+| Gerrit Cole | upper | 1 | 6 | Cole (1) |  |
 | Roberto Clemente | freshman | 0 | 0 |  |  |
 | Andrew McCutchen | freshman | 0 | 0 |  |  |
 | Paul Skenes | freshman | 0 | 0 |  |  |
@@ -7451,7 +7472,7 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 
 | Answer | Tier | Since 2023-12-10 | All time | Top alias | Flag |
 |---|---|---|---|---|---|
-| The Pitt | upper | 806 | 964 | Pitt (798) |  |
+| The Pitt | upper | 813 | 971 | Pitt (805) |  |
 | The Road | grad | 45 | 67 | The Road (45) | common, but tiered grad |
 | Smart People | scotty | 27 | 34 | Smart People (27) | common, but tiered scotty |
 | Only You | tenured | 15 | 19 | Only You (15) | common, but tiered tenured |
@@ -7459,18 +7480,20 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Martin | tenured | 7 | 9 | Martin (7) | common, but tiered tenured |
 | Roommates | tenured | 7 | 11 | Roommates (7, cap) | common, but tiered tenured |
 | Warrior | grad | 6 | 6 | Warrior (6) | common, but tiered grad |
+| How to Rob a Bank | grad | 4 | 4 | How to Rob a Bank (4) |  |
 | Gung Ho | tenured | 4 | 4 | Gung Ho (4) |  |
 | The Perks of Being a Wallflower | freshman | 3 | 4 | Perks (3, cap) |  |
 | Outsiders | tenured | 3 | 5 | Outsiders (3) |  |
 | Concussion | upper | 2 | 2 | Concussion (2) |  |
 | The Chair | grad | 2 | 4 | The Chair (2) |  |
-| How to Rob a Bank | grad | 2 | 2 | How to Rob a Bank (2) |  |
 | The Amusement Park | tenured | 2 | 2 | The Amusement Park (2) |  |
 | Wonder Boys | upper | 1 | 1 | Wonder Boys (1) |  |
 | Southpaw | grad | 1 | 2 | Southpaw (1) |  |
 | Day of the Dead | grad | 1 | 1 | Day of the Dead (1) |  |
 | Sprung | tenured | 1 | 2 | Sprung (1) |  |
+| Boys on the Side | tenured | 1 | 1 | Boys on the Side (1) |  |
 | One Dollar | tenured | 1 | 1 | One Dollar (1) |  |
+| Hershey | tenured | 1 | 1 | Hershey (1) |  |
 | The Dark Knight Rises | freshman | 0 | 1 |  |  |
 | Flashdance | freshman | 0 | 0 |  |  |
 | Night of the Living Dead | tryhard | 0 | 0 |  |  |
@@ -7555,7 +7578,6 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Fathers and Daughters | tenured | 0 | 0 |  |  |
 | American Pastoral | tenured | 0 | 0 |  |  |
 | The Clearing | tenured | 0 | 0 |  |  |
-| Boys on the Side | tenured | 0 | 0 |  |  |
 | Milk Money | tenured | 0 | 0 |  |  |
 | Houseguest | tenured | 0 | 0 |  |  |
 | Desperate Measures | tenured | 0 | 0 |  |  |
@@ -7573,7 +7595,6 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Banshee | tenured | 0 | 0 |  |  |
 | Where in the World Is Carmen Sandiego? | tenured | 0 | 0 |  |  |
 | Those Who Kill | tenured | 0 | 0 |  |  |
-| Hershey | tenured | 0 | 0 |  |  |
 | Nocturne | tenured | 0 | 0 |  |  |
 | Season of the Witch | tenured | 0 | 0 |  |  |
 | There's Always Vanilla | tenured | 0 | 0 |  |  |
@@ -7584,7 +7605,7 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 
 | Answer | Tier | Since 2023-12-10 | All time | Top alias | Flag |
 |---|---|---|---|---|---|
-| America | tenured | 93 | 113 | America (93) | common, but tiered tenured |
+| America | tenured | 95 | 115 | America (95) | common, but tiered tenured |
 | Campbell's Soup Cans | freshman | 14 | 15 | Soup (13) |  |
 | Ads | tenured | 13 | 15 | Ads (13) | common, but tiered tenured |
 | Kiss | tenured | 11 | 14 | Kiss (11) | common, but tiered tenured |
@@ -7592,16 +7613,16 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Horse | tenured | 9 | 14 | Horse (9) | common, but tiered tenured |
 | Myths | tenured | 8 | 12 | The Star (6) | common, but tiered tenured |
 | Kitchen | tenured | 7 | 9 | Kitchen (7, cap) | common, but tiered tenured |
+| Sunset | tenured | 7 | 8 | Sunset (7) | common, but tiered tenured |
 | Advertisement | tenured | 7 | 8 | Advertisement (7) | common, but tiered tenured |
 | Liz | upper | 6 | 6 | Liz (6) |  |
 | Sleep | grad | 6 | 9 | Sleep (6, cap) | common, but tiered grad |
 | Eat | tenured | 6 | 6 | Eat (6, cap) | common, but tiered tenured |
 | Before and After | tenured | 6 | 6 | Before and After (6) | common, but tiered tenured |
 | Do It Yourself | tenured | 6 | 6 | Do It Yourself (4) | common, but tiered tenured |
-| Sunset | tenured | 6 | 7 | Sunset (6) | common, but tiered tenured |
-| Flash – November 22, 1963 | tenured | 5 | 10 | Flash (5) | common, but tiered tenured; mostly via the one-word alias "Flash", check it means this |
-| The Velvet Underground & Nico banana | tryhard | 4 | 6 | Banana (4) |  |
-| Gems | tenured | 4 | 9 | Gems (4) |  |
+| Flash – November 22, 1963 | tenured | 6 | 11 | Flash (6) | common, but tiered tenured; mostly via the one-word alias "Flash", check it means this |
+| Gems | tenured | 6 | 11 | Gems (6) | common, but tiered tenured |
+| The Velvet Underground & Nico banana | tryhard | 5 | 7 | Banana (5) |  |
 | Death and Disaster | upper | 3 | 4 | Disasters (3) |  |
 | Orange Prince | grad | 3 | 3 | Prince (3) |  |
 | Skulls | grad | 3 | 7 | Skull (2) |  |
@@ -7612,6 +7633,7 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Flesh | tenured | 3 | 7 | Flesh (3) |  |
 | Cow Wallpaper | upper | 2 | 3 | Cows (1, cap) |  |
 | Big Campbell's Soup Can 19c | tenured | 2 | 2 | Beef Noodle (2) |  |
+| Pork | tenured | 2 | 2 | Pork (2, cap) |  |
 | Grapes | tenured | 2 | 2 | Grapes (2) |  |
 | Heat | tenured | 2 | 6 | Heat (2, cap) |  |
 | Andy Warhol's Frankenstein | tenured | 2 | 2 | Frankenstein (2) |  |
@@ -7626,7 +7648,6 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Four Marlons | tenured | 1 | 1 | Marlon Brando (1) |  |
 | Vinyl | tenured | 1 | 4 | Vinyl (1) |  |
 | Exposures | tenured | 1 | 1 | Exposures (1) |  |
-| Pork | tenured | 1 | 1 | Pork (1, cap) |  |
 | Lenin | tenured | 1 | 1 | Lenin (1) |  |
 | Alexander the Great | tenured | 1 | 1 | Alexander the Great (1) |  |
 | Truck | tenured | 1 | 1 | Truck (1, cap) |  |
@@ -7752,16 +7773,18 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 
 | Answer | Tier | Since 2023-12-10 | All time | Top alias | Flag |
 |---|---|---|---|---|---|
-| Boss | freshman | 20 | 28 | Boss (20, cap) |  |
-| Andy | upper | 15 | 16 | Andy (15) |  |
+| Boss | freshman | 21 | 29 | Boss (21, cap) |  |
+| Andy | upper | 17 | 18 | Andy (17) |  |
 | Iris | upper | 8 | 13 | Iris (8) |  |
+| Pearl | tenured | 4 | 4 | Pearl (4) |  |
 | Spinner | tenured | 3 | 3 | Spinner (3) |  |
+| Nomad | upper | 2 | 2 | Nomad (2) |  |
 | Pioneer | grad | 2 | 3 | Pioneer (2) |  |
 | Raibert hopper | tenured | 2 | 5 | Hopper (2) |  |
 | Tank | scotty | 2 | 3 | Tank (2, cap) |  |
 | Zoe | upper | 1 | 1 | Zoe (1) |  |
-| Nomad | upper | 1 | 1 | Nomad (1) |  |
-| Pearl | tenured | 1 | 1 | Pearl (1) |  |
+| Xavier | grad | 1 | 1 | Xavier (1) |  |
+| Grace | tenured | 1 | 3 | Grace (1, cap) |  |
 | Workhorse | tenured | 1 | 1 | Workhorse (1) |  |
 | Navlab | freshman | 0 | 0 |  |  |
 | Snakebot | tryhard | 0 | 0 |  |  |
@@ -7778,14 +7801,12 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Hyperion | grad | 0 | 0 |  |  |
 | Scarab | grad | 0 | 0 |  |  |
 | Groundhog | grad | 0 | 0 |  |  |
-| Xavier | grad | 0 | 0 |  |  |
 | Minerva | grad | 0 | 0 |  |  |
 | Crusher | grad | 0 | 0 |  |  |
 | Snackbot | grad | 0 | 0 |  |  |
 | Valerie | grad | 0 | 0 |  |  |
 | Snake Monster | grad | 0 | 0 |  |  |
 | CMDragons | tenured | 0 | 0 |  |  |
-| Grace | tenured | 0 | 2 |  |  |
 | Remote Reconnaissance Vehicle | tenured | 0 | 0 |  |  |
 | CMU Rover | tenured | 0 | 0 |  |  |
 | Neptune | tenured | 0 | 0 |  |  |
@@ -7811,17 +7832,17 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | CMU Qatar | freshman | 131 | 178 | Qatar (98) |  |
 | China | tenured | 87 | 101 | China (86) | common, but tiered tenured |
 | CMU Silicon Valley | freshman | 83 | 111 | Silicon Valley (56) |  |
-| CMU Miami | upper | 83 | 94 | Miami (46) |  |
+| CMU Miami | upper | 83 | 94 | Miami (47) |  |
 | Los Angeles | upper | 70 | 91 | LA (62) |  |
-| Washington, D.C. | upper | 46 | 72 | Washington (38) |  |
+| Washington, D.C. | upper | 48 | 74 | Washington (39) |  |
 | CMU Africa | tryhard | 35 | 42 | CMU Africa (23) |  |
 | Frankfurt | tenured | 22 | 25 | Germany (22) |  |
 | Adelaide | grad | 19 | 29 | Australia (17) |  |
 | SEI Arlington | tenured | 12 | 21 | Virginia (12) |  |
 | Denver | tenured | 12 | 15 | Colorado (9) |  |
-| New York City | upper | 9 | 13 | New York City (7) |  |
+| New York City | upper | 10 | 14 | New York City (8) |  |
 | Thailand | tenured | 7 | 8 | Thailand (7) |  |
-| CMU Portugal | upper | 4 | 6 | Portugal (4) |  |
+| CMU Portugal | upper | 5 | 7 | Portugal (5) |  |
 | Athens | tenured | 4 | 5 | AIT (4) |  |
 | Huntsville | tenured | 0 | 2 |  |  |
 | Seoul/South Korea/Korea/CyLab Korea | tenured | 0 | 0 |  |  |
@@ -7832,32 +7853,34 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 
 | Answer | Tier | Since 2023-12-10 | All time | Top alias | Flag |
 |---|---|---|---|---|---|
-| SWE | tenured | 148 | 222 | SWE (148) | common, but tiered tenured |
-| ASA | tenured | 21 | 22 | ASA (21) | common, but tiered tenured |
+| SWE | tenured | 150 | 224 | SWE (150) | common, but tiered tenured |
+| ASA | tenured | 60 | 61 | ASA (60) | common, but tiered tenured |
+| AKPsi | tenured | 19 | 22 | AKPsi (19) | common, but tiered tenured |
+| Beta | grad | 15 | 20 | Beta (15) | common, but tiered grad |
+| KKG | grad | 15 | 16 | Kappa (14) | common, but tiered grad; mostly via the one-word alias "Kappa", check it means this |
 | Spirit | upper | 14 | 22 | Spirit (14, cap) |  |
 | CIA | tryhard | 11 | 15 | CIA (11) |  |
+| NROTC | tenured | 10 | 10 | Navy (6) | common, but tiered tenured |
 | Fringe | freshman | 9 | 9 | Fringe (8) |  |
-| Beta | grad | 9 | 14 | Beta (9) | common, but tiered grad |
-| NROTC | tenured | 9 | 9 | Navy (5) | common, but tiered tenured |
-| AKPsi | tenured | 7 | 10 | AKPsi (7) | common, but tiered tenured |
 | S&C | tenured | 5 | 7 | S&C (5) | common, but tiered tenured |
+| Alpha Pi | tenured | 5 | 5 | Alpha Pi (5) | common, but tiered tenured |
 | Apex | upper | 4 | 7 | Apex (4) |  |
 | SigEp | upper | 4 | 4 | SigEp (4) |  |
-| KKG | grad | 4 | 5 | Kappa (4) |  |
+| SAE | upper | 4 | 7 | SAE (4) |  |
 | AFROTC | tenured | 4 | 4 | AFROTC (2) |  |
 | SDC | freshman | 3 | 5 | SDC (3) |  |
-| SAE | upper | 3 | 6 | SAE (3) |  |
+| PiKA | upper | 3 | 3 | PiKA (3) |  |
 | Fishing Club | scotty | 3 | 7 | Fish (3, cap) |  |
 | MDC | tenured | 2 | 2 | MDC (2) |  |
+| DG | upper | 1 | 1 | DG (1) |  |
 | AEPi | grad | 1 | 2 | AEPi (1) |  |
 | Pioneers | grad | 1 | 1 | Pioneers (1) |  |
 | DU | grad | 1 | 1 | DU (1) |  |
+| PhiDelt | grad | 1 | 1 | PhiDelt (1) |  |
 | The Atlas Project | tenured | 1 | 3 | Atlas (1) |  |
 | CCCP | tenured | 1 | 1 | CCCP (1) |  |
 | ISD | tenured | 1 | 1 | ISD (1) |  |
-| PiKA | upper | 0 | 0 |  |  |
 | SigNu | upper | 0 | 0 |  |  |
-| DG | upper | 0 | 0 |  |  |
 | RoboBuggy | upper | 0 | 0 |  |  |
 | DTD | grad | 0 | 0 |  |  |
 | KapSig | grad | 0 | 0 |  |  |
@@ -7865,7 +7888,6 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | PhiKap | grad | 0 | 0 |  |  |
 | ZBT | grad | 0 | 0 |  |  |
 | ATO | grad | 0 | 1 |  |  |
-| PhiDelt | grad | 0 | 0 |  |  |
 | Thistle | tenured | 0 | 0 |  |  |
 | Woodlawn Club | tenured | 0 | 0 |  |  |
 | Acacia | tenured | 0 | 0 |  |  |
@@ -7875,7 +7897,6 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Alpha Sig | tenured | 0 | 0 |  |  |
 | Phi Psi | tenured | 0 | 0 |  |  |
 | Harry's Boys Club | tenured | 0 | 0 |  |  |
-| Alpha Pi | tenured | 0 | 0 |  |  |
 | BSR | tenured | 0 | 2 |  |  |
 | D Phi D | tenured | 0 | 0 |  |  |
 | Delta Mu | tenured | 0 | 0 |  |  |
@@ -7900,28 +7921,29 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 
 | Answer | Tier | Since 2023-12-10 | All time | Top alias | Flag |
 |---|---|---|---|---|---|
-| Alumni | upper | 25 | 35 | Alumni (21, cap) |  |
-| Buggy | freshman | 20 | 33 | Buggy (19, cap) |  |
-| Scotty | grad | 19 | 28 | Scotty (19) | common, but tiered grad |
+| Alumni | upper | 26 | 36 | Alumni (22, cap) |  |
+| Scotty | grad | 26 | 35 | Scotty (26) | common, but tiered grad |
+| Buggy | freshman | 24 | 37 | Buggy (23, cap) |  |
+| Carnival concert | upper | 17 | 18 | Concert (12, cap) |  |
+| Giveaways | tenured | 16 | 21 | Free stuff (9) | common, but tiered tenured |
 | Booth | freshman | 15 | 17 | Booth (14, cap) |  |
-| Giveaways | tenured | 15 | 20 | Free stuff (9) | common, but tiered tenured |
 | fence | tryhard | 14 | 17 | fence (14, cap) |  |
 | Midway | upper | 14 | 17 | Midway (14) |  |
 | No classes | upper | 14 | 17 | No classes (9) |  |
-| Carnival concert | upper | 13 | 14 | Concert (9, cap) |  |
 | Food trucks | grad | 12 | 15 | Food trucks (9) | common, but tiered grad |
 | Virtual reality | tenured | 11 | 23 | VR (10) | common, but tiered tenured; mostly via the one-word alias "VR", check it means this |
-| Comedy show | grad | 9 | 11 | Comedy (7) | common, but tiered grad; mostly via the one-word alias "Comedy", check it means this |
-| Morewood parking lot | tenured | 9 | 12 | Morewood lot (7) | common, but tiered tenured |
+| Comedy show | grad | 10 | 12 | Comedy (8) | common, but tiered grad; mostly via the one-word alias "Comedy", check it means this |
+| Morewood parking lot | tenured | 9 | 12 | Morewood lot (7) |  |
+| Kiltie Band | upper | 8 | 12 | Kiltie Band (8) |  |
 | Rain | grad | 8 | 10 | Bad weather (8) |  |
-| Kiltie Band | upper | 7 | 11 | Kiltie Band (7) |  |
 | Fireworks | grad | 7 | 7 | Fireworks (7) |  |
 | Rides | upper | 6 | 8 | Rides (4, cap) |  |
 | Mobot | tryhard | 4 | 4 | Mobot (4) |  |
-| Tartans Got Talent | tenured | 3 | 5 | Talent show (3) |  |
-| Activities tent | tenured | 3 | 4 | Midway Activities Tent (1) |  |
-| Opening ceremony | upper | 2 | 2 | Opening ceremony (1) |  |
+| Tartans Got Talent | tenured | 4 | 6 | Talent show (4) |  |
+| Activities tent | tenured | 4 | 5 | Midway Activities Tent (1) |  |
+| Opening ceremony | upper | 2 | 8 | Opening ceremony (1) |  |
 | Concessions | upper | 2 | 2 | Food stands (1) |  |
+| Caricature artists | tenured | 2 | 2 | Caricatures (1) |  |
 | Pushers | upper | 1 | 1 | Pushers (1) |  |
 | Carnival games | upper | 1 | 1 | Carnival games (1) |  |
 | Spring Carnival Committee | grad | 1 | 1 | Spring Carnival Committee (1) |  |
@@ -7930,8 +7952,8 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Douse-a-Dean | grad | 1 | 1 | Dunk tank (1) |  |
 | Holi | grad | 1 | 4 | Holi (1) |  |
 | Campus Community Lunch | grad | 1 | 1 | Community lunch (1) |  |
+| History of Buggy | tenured | 1 | 1 | Buggy history (1) |  |
 | Midway Stage | tenured | 1 | 1 | Stage (1, cap) |  |
-| Caricature artists | tenured | 1 | 1 | Caricature (1) |  |
 | Photo booth | tenured | 1 | 1 | Photo booth (1) |  |
 | Hard hats | tenured | 1 | 2 | Hard hat (1) |  |
 | Scotch'n'Soda show | upper | 0 | 0 |  |  |
@@ -7954,7 +7976,6 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Dog House booths | tenured | 0 | 0 |  |  |
 | Lawn games | tenured | 0 | 0 |  |  |
 | Buggy Showcase | tenured | 0 | 0 |  |  |
-| History of Buggy | tenured | 0 | 0 |  |  |
 | Balloon artists | tenured | 0 | 0 |  |  |
 | Face painting | tenured | 0 | 0 |  |  |
 | APO concession stand | tenured | 0 | 0 |  |  |
@@ -7968,17 +7989,17 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Answer | Tier | Since 2023-12-10 | All time | Top alias | Flag |
 |---|---|---|---|---|---|
 | Ed | tenured | 358 | 476 | Ed (358) | common, but tiered tenured |
-| Malloc | upper | 39 | 52 | Free (36, cap) |  |
+| Malloc | upper | 50 | 63 | Free (47, cap) |  |
 | Check-ins | tenured | 31 | 31 | Check-ins (22) | common, but tiered tenured |
 | Practice problems | grad | 26 | 35 | Practice problems (24) | common, but tiered grad |
 | Two's complement | upper | 18 | 25 | Shifts (14) |  |
 | Queues | upper | 15 | 19 | Queue (10) |  |
 | Stacks | upper | 13 | 17 | Stacks (13) |  |
 | Unbounded arrays | upper | 13 | 15 | Tokens (10) |  |
+| Gap buffers | grad | 13 | 13 | Editor (10) | common, but tiered grad; mostly via the one-word alias "Editor", check it means this |
 | Gradescope | grad | 13 | 26 | Gradescope (13) | common, but tiered grad |
 | Graphs | upper | 12 | 16 | DFS (8) |  |
 | Arrays | upper | 12 | 14 | Array (11) |  |
-| Gap buffers | grad | 12 | 12 | Editor (9) | common, but tiered grad; mostly via the one-word alias "Editor", check it means this |
 | VSCode | tenured | 11 | 15 | VSCode (10) | common, but tiered tenured |
 | Contracts | freshman | 9 | 11 | Assert (5) |  |
 | C0 | upper | 9 | 13 | C0 (9) |  |
@@ -7991,13 +8012,13 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Recursion | grad | 7 | 10 | Recursion (7) |  |
 | C0VM | tryhard | 6 | 10 | Virtual machine (4) |  |
 | Linux terminal | grad | 6 | 11 | Linux terminal (3) |  |
+| Ropes | tenured | 6 | 10 | Ropes (5) |  |
 | Generic data structures | grad | 5 | 7 | void* (5) |  |
 | Interfaces | grad | 5 | 9 | Interfaces (4) |  |
 | Linked lists | upper | 4 | 5 | Linked lists (4) |  |
 | Bloom filters | grad | 4 | 5 | Bloom (4) |  |
 | Types in C | grad | 4 | 7 | Casting (2) |  |
 | Testing | grad | 4 | 12 | Testing (3, cap) |  |
-| Ropes | tenured | 4 | 8 | Ropes (3) |  |
 | Vim | tenured | 4 | 6 | Vim (4) |  |
 | Header files | tenured | 4 | 5 | Macros (4) |  |
 | Lights Out | grad | 3 | 3 | Lights Out (3) |  |
@@ -8038,13 +8059,13 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 
 | Answer | Tier | Since 2023-12-10 | All time | Top alias | Flag |
 |---|---|---|---|---|---|
+| Options | upper | 34 | 48 | Options (15, cap) |  |
 | Lists | grad | 28 | 36 | List (28, cap) | common, but tiered grad; mostly via the one-word alias "List", check it means this |
-| Options | upper | 27 | 41 | Options (14, cap) |  |
 | Imperative programming | grad | 18 | 23 | ref (11) | common, but tiered grad; mostly via the one-word alias "ref", check it means this |
 | SML | upper | 16 | 24 | SML (16) |  |
-| Game trees | grad | 14 | 16 | Game (13, cap) | common, but tiered grad; mostly via the one-word alias "Game", check it means this |
-| Let expressions | grad | 12 | 24 | Binding (9) | common, but tiered grad; mostly via the one-word alias "Binding", check it means this |
-| Modules | upper | 10 | 20 | Structures (6, cap) |  |
+| Game trees | grad | 16 | 18 | Game (15, cap) | common, but tiered grad; mostly via the one-word alias "Game", check it means this |
+| Modules | upper | 13 | 23 | Structures (9, cap) |  |
+| Let expressions | grad | 13 | 25 | Binding (9) | common, but tiered grad; mostly via the one-word alias "Binding", check it means this |
 | Currying | tryhard | 9 | 11 | Curry (8) |  |
 | Fold | upper | 9 | 13 | Fold (7) |  |
 | Trees | grad | 9 | 11 | Tree (6, cap) | common, but tiered grad; mostly via the one-word alias "Tree", check it means this |
@@ -8068,17 +8089,17 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Evaluation | tenured | 3 | 4 | Evaluation (3, cap) |  |
 | PL theory | tenured | 3 | 7 | Programming language theory (2) |  |
 | Pattern matching | upper | 2 | 4 | Pattern matching (2) |  |
-| Closures | grad | 2 | 3 | Scoping (2) |  |
+| Closures | grad | 2 | 4 | Scoping (2) |  |
 | Records | tenured | 2 | 2 | Records (2, cap) |  |
 | Context-free grammars | tenured | 2 | 6 | Parsing (2) |  |
 | Induction | freshman | 1 | 2 | Mathematical induction (1) | tiered Freshman, but rarely mentioned |
+| Filter | upper | 1 | 1 | Filter (1, cap) |  |
 | Mergesort | upper | 1 | 1 | Merge sort (1) |  |
 | Regular expressions | grad | 1 | 1 | Regex (1) |  |
 | Recurrences | grad | 1 | 2 | Recurrences (1) |  |
 | Cost graphs | grad | 1 | 1 | Scheduling (1, cap) |  |
 | Abstract types | grad | 1 | 1 | ADTs (1) |  |
 | Partial application | tenured | 1 | 1 | Partial application (1) |  |
-| Filter | upper | 0 | 0 |  |  |
 | Datatypes | upper | 0 | 0 |  |  |
 | Polymorphism | upper | 0 | 0 |  |  |
 | Work and span | upper | 0 | 0 |  |  |
@@ -8103,33 +8124,33 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 
 | Answer | Tier | Since 2023-12-10 | All time | Top alias | Flag |
 |---|---|---|---|---|---|
-| Python | freshman | 137 | 209 | Python (136) |  |
+| Python | freshman | 137 | 211 | Python (136) |  |
 | Java | upper | 62 | 119 | Java (62) |  |
-| C++ | upper | 59 | 85 | C++ (56) |  |
+| C++ | upper | 58 | 84 | C++ (55) |  |
 | CSS | upper | 44 | 52 | CSS (44) |  |
 | JavaScript | upper | 26 | 37 | JS (17) |  |
 | Rust | grad | 17 | 17 | Rust (17) | common, but tiered grad |
+| Max | tenured | 17 | 20 | Max (17, cap) | common, but tiered tenured |
 | SML | tryhard | 16 | 25 | SML (16) |  |
 | x86 assembly | upper | 14 | 18 | x86 (9) |  |
 | OCaml | grad | 14 | 17 | OCaml (14) | common, but tiered grad |
-| Max | tenured | 14 | 17 | Max (14, cap) | common, but tiered tenured |
 | MATLAB | grad | 13 | 22 | MATLAB (13) |  |
 | SystemVerilog | upper | 12 | 14 | SystemVerilog (6) |  |
-| C# | grad | 12 | 13 | C# (12) |  |
+| C# | grad | 11 | 12 | C# (11) |  |
 | SQL | upper | 10 | 18 | SQL (10) |  |
 | Ruby | grad | 10 | 10 | Rails (8) |  |
 | C0 | upper | 9 | 13 | C0 (9) |  |
 | LaTeX | grad | 8 | 15 | LaTeX (8) |  |
 | Processing | grad | 6 | 14 | Processing (6, cap) |  |
 | CUDA | grad | 5 | 6 | CUDA (5) |  |
+| Swift | grad | 4 | 8 | Swift (4) |  |
 | Bash | grad | 3 | 8 | Bash (2) |  |
-| Swift | grad | 3 | 7 | Swift (3) |  |
+| Alice | tenured | 3 | 5 | Alice (3) |  |
 | Lisp | tenured | 3 | 3 | Scheme (2, cap) |  |
 | C | freshman | 2 | 2 | C language (2) | tiered Freshman, but rarely mentioned |
 | Go | upper | 2 | 2 | Golang (2) |  |
 | Lean | grad | 2 | 4 | Lean (2, cap) |  |
 | ARM assembly | grad | 2 | 8 | ARM (2) |  |
-| Alice | tenured | 2 | 4 | Alice (2) |  |
 | R | upper | 1 | 2 | R programming (1) |  |
 | HTML | upper | 1 | 3 | HTML (1) |  |
 | OpenMP | tenured | 1 | 2 | OpenMP (1) |  |
@@ -8155,95 +8176,103 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 
 | Answer | Tier | Since 2023-12-10 | All time | Top alias | Flag |
 |---|---|---|---|---|---|
-| The Tartan | freshman | 218 | 254 | Tartan (168) |  |
-| ScottyLabs | tryhard | 64 | 71 | ScottyLabs (59) |  |
-| Student Senate | upper | 51 | 69 | Undergraduate Student Senate (18) |  |
+| The Tartan | freshman | 201 | 238 | Tartan (145) |  |
+| ScottyLabs | tryhard | 80 | 87 | ScottyLabs (73) |  |
+| asa | freshman | 67 | 69 | asa (67) |  |
+| Student Senate | upper | 62 | 83 | Senate (35) |  |
+| The Cut | tenured | 51 | 69 | The Cut (51) | common, but tiered tenured |
 | Chinese Student Association | upper | 49 | 61 | CSA (48) |  |
-| Allied Scholars for Animal Protection | tenured | 45 | 57 | ASAP (45) | common, but tiered tenured; mostly via the one-word alias "ASAP", check it means this |
-| The Cut | tenured | 44 | 62 | The Cut (44) | common, but tiered tenured |
-| CMU Europe Club | tenured | 42 | 58 | Europe (41) | common, but tiered tenured; mostly via the one-word alias "Europe", check it means this |
+| Allied Scholars for Animal Protection | tenured | 47 | 59 | ASAP (47) | common, but tiered tenured; mostly via the one-word alias "ASAP", check it means this |
+| CMU Europe Club | tenured | 43 | 59 | Europe (42) | common, but tiered tenured; mostly via the one-word alias "Europe", check it means this |
 | Quant | tenured | 41 | 54 | Quant (41, cap) | common, but tiered tenured |
+| Carnegie Mellon Racing | upper | 31 | 39 | CMR (20) |  |
 | Carnegie Mellon Embedded Systems Club | tenured | 30 | 44 | Embedded Systems (30) | common, but tiered tenured |
-| asa | freshman | 27 | 29 | asa (27) |  |
+| Consulting Club | tenured | 27 | 31 | Consulting (26, cap) | common, but tiered tenured; mostly via the one-word alias "Consulting", check it means this |
+| Sigma Eta Pi | tenured | 27 | 27 | SEP (23) | common, but tiered tenured; mostly via the one-word alias "SEP", check it means this |
+| Undergraduate Entrepreneurship Association | tenured | 27 | 30 | UEA (24) | common, but tiered tenured; mostly via the one-word alias "UEA", check it means this |
+| Carnegie Mellon Business Association | grad | 25 | 26 | CMBA (24) | common, but tiered grad; mostly via the one-word alias "CMBA", check it means this |
 | KGB | grad | 25 | 27 | KGB (25) | common, but tiered grad |
 | Quantum Computing at Carnegie Mellon | tenured | 25 | 35 | Quantum Computing (25) | common, but tiered tenured |
-| Carnegie Mellon University Poker Club | tenured | 24 | 28 | Poker Club (24) | common, but tiered tenured |
-| Carnegie Mellon Racing | upper | 21 | 29 | CMR (12) |  |
-| Robotics Club | upper | 19 | 23 | Robotics Club (13) |  |
-| Out@CMU | grad | 19 | 21 | Out@CMU (19) | common, but tiered grad |
-| Pakistani Student Association | tenured | 18 | 34 | PSA (18) | common, but tiered tenured; mostly via the one-word alias "PSA", check it means this |
+| Carnegie Mellon University Poker Club | tenured | 23 | 27 | Poker Club (23) | common, but tiered tenured |
+| THE FAIR | tenured | 21 | 28 | THE FAIR (21) | common, but tiered tenured |
+| Robotics Club | upper | 20 | 24 | Robotics Club (13) |  |
+| Out@CMU | grad | 20 | 22 | Out@CMU (20) | common, but tiered grad |
+| Pakistani Student Association | tenured | 19 | 35 | PSA (19) | common, but tiered tenured; mostly via the one-word alias "PSA", check it means this |
+| Scottie Ventures | tenured | 19 | 19 | Scottie Ventures (19) | common, but tiered tenured |
+| Activities Board | upper | 17 | 17 | Activities Board (17) |  |
+| Game Creation Society | upper | 17 | 25 | Game Creation Society (11) |  |
 | Astronomy Club | tenured | 17 | 19 | Astronomy (13) | common, but tiered tenured; mostly via the one-word alias "Astronomy", check it means this |
 | CMU Global | tenured | 17 | 28 | Global (15, cap) | common, but tiered tenured; mostly via the one-word alias "Global", check it means this |
-| Game Creation Society | upper | 16 | 24 | Game Creation Society (11) |  |
+| Korean American Students' Association | tenured | 17 | 17 | KASA (17) | common, but tiered tenured; mostly via the one-word alias "KASA", check it means this |
+| Product @ CMU | tenured | 16 | 24 | Product (16, cap) | common, but tiered tenured; mostly via the one-word alias "Product", check it means this |
+| Scotch'n'Soda | upper | 15 | 16 | Scotch'n'Soda (14) |  |
 | CMU Data Structures and Algorithms Club | tenured | 15 | 22 | Data Structures and Algorithms (15) | common, but tiered tenured |
-| Scotch'n'Soda | upper | 14 | 15 | Scotch'n'Soda (13) |  |
 | Spirit | upper | 14 | 22 | Spirit (14, cap) |  |
-| Product @ CMU | tenured | 14 | 22 | Product (14, cap) | common, but tiered tenured; mostly via the one-word alias "Product", check it means this |
-| THE FAIR | tenured | 13 | 18 | THE FAIR (13) | common, but tiered tenured |
-| Activities Board | upper | 12 | 12 | Activities Board (12) |  |
-| Ice Hockey | grad | 12 | 14 | Hockey (9) | common, but tiered grad; mostly via the one-word alias "Hockey", check it means this |
-| ACM@CMU | tenured | 12 | 18 | ACM@CMU (12) | common, but tiered tenured |
-| Undergraduate Entrepreneurship Association | tenured | 12 | 14 | UEA (11) | common, but tiered tenured; mostly via the one-word alias "UEA", check it means this |
-| Consulting Club | tenured | 11 | 15 | Consulting (10, cap) | common, but tiered tenured; mostly via the one-word alias "Consulting", check it means this |
-| Sigma Eta Pi | tenured | 11 | 11 | SEP (10) | common, but tiered tenured; mostly via the one-word alias "SEP", check it means this |
-| CMU EMS | grad | 10 | 10 | EMS (7) | common, but tiered grad; mostly via the one-word alias "EMS", check it means this |
+| Ice Hockey | grad | 13 | 15 | Hockey (9) | common, but tiered grad; mostly via the one-word alias "Hockey", check it means this |
+| Tepper Finance Group | tenured | 13 | 14 | Tepper Finance Group (13) | common, but tiered tenured |
+| Moneythink CMU | tenured | 12 | 12 | Moneythink (11) | common, but tiered tenured; mostly via the one-word alias "Moneythink", check it means this |
+| CMU EMS | grad | 11 | 11 | EMS (7) | common, but tiered grad; mostly via the one-word alias "EMS", check it means this |
+| Greek Sing | grad | 10 | 12 | Greek Sing (10) | common, but tiered grad |
 | Plaid Parliament of Pwning | grad | 10 | 13 | PPP (9) | common, but tiered grad; mostly via the one-word alias "PPP", check it means this |
-| Tepper Finance Group | tenured | 10 | 11 | Tepper Finance Group (10) | common, but tiered tenured |
+| CMU Fishing Club | tenured | 10 | 12 | Fishing (10) | common, but tiered tenured; mostly via the one-word alias "Fishing", check it means this |
+| Kiltie Band | freshman | 8 | 12 | Kiltie Band (8) |  |
 | Counterpoint | upper | 8 | 10 | Counterpoint (8) |  |
 | Fringe | grad | 8 | 8 | Fringe (8) | common, but tiered grad |
 | Carnegie Mellon Data Science Club | grad | 8 | 9 | Data Science Club (8) | common, but tiered grad |
-| Greek Sing | grad | 8 | 10 | Greek Sing (8) | common, but tiered grad |
+| Chess Club | grad | 8 | 9 | Chess Club (6) | common, but tiered grad |
 | African Business Collective | tenured | 8 | 10 | ABC (8) | common, but tiered tenured; mostly via the one-word alias "ABC", check it means this |
-| CMU Fishing Club | tenured | 8 | 10 | Fishing (8) | common, but tiered tenured; mostly via the one-word alias "Fishing", check it means this |
-| Korean American Students' Association | tenured | 8 | 8 | KASA (8) | common, but tiered tenured; mostly via the one-word alias "KASA", check it means this |
+| Bridge Club | tenured | 8 | 13 | Bridge (8, cap) | common, but tiered tenured; mostly via the one-word alias "Bridge", check it means this |
 | PRISM | tenured | 8 | 11 | PRISM (8) | common, but tiered tenured |
 | Theta Xi | tenured | 8 | 10 | TX (8) | common, but tiered tenured; mostly via the one-word alias "TX", check it means this |
 | Sigma Alpha Iota | tenured | 8 | 8 | SAI (8) | common, but tiered tenured; mostly via the one-word alias "SAI", check it means this |
-| Kiltie Band | freshman | 7 | 11 | Kiltie Band (7) |  |
 | WRCT | upper | 7 | 11 | WRCT (7) |  |
-| Bridge Club | tenured | 7 | 12 | Bridge (7, cap) | common, but tiered tenured; mostly via the one-word alias "Bridge", check it means this |
+| AB Tech | grad | 7 | 8 | AB Tech (7) | common, but tiered grad |
 | Carnegie Mellon University Math Club | tenured | 7 | 9 | Math Club (7) | common, but tiered tenured |
 | ScottyCon | tenured | 7 | 9 | ScottyCon (7) | common, but tiered tenured |
-| AB Tech | grad | 6 | 7 | AB Tech (6) | common, but tiered grad |
 | CMU Bhangra | upper | 5 | 5 | CMU Bhangra (3) |  |
+| Korean Student Association | upper | 5 | 6 | KSA (5) |  |
 | Graduate Student Assembly | grad | 5 | 7 | Graduate Student Assembly (5) | common, but tiered grad |
-| Chess Club | grad | 5 | 6 | Chess Club (5) | common, but tiered grad |
+| CMU Board Game Club | grad | 5 | 7 | Board Game Club (4) | common, but tiered grad |
 | CMU Debate | grad | 5 | 5 | Debate (4, cap) | common, but tiered grad; mostly via the one-word alias "Debate", check it means this |
+| ACM@CMU | tenured | 5 | 21 | ACM@CMU (4) | common, but tiered tenured |
+| CMU Business Technology Group | tenured | 5 | 5 | CMU Business Technology Group (4) | common, but tiered tenured |
+| CMU Cubing Club | tenured | 5 | 5 | Cubing (5) | common, but tiered tenured; mostly via the one-word alias "Cubing", check it means this |
 | Cosplay@CMU | tenured | 5 | 5 | Cosplay (5) | common, but tiered tenured; mostly via the one-word alias "Cosplay", check it means this |
+| Lemon | tenured | 5 | 6 | Lemon (5) | common, but tiered tenured |
 | Origami Club | tenured | 5 | 5 | Origami (5) | common, but tiered tenured; mostly via the one-word alias "Origami", check it means this |
+| Traders at Carnegie Mellon | tenured | 5 | 6 | Traders (5) | common, but tiered tenured; mostly via the one-word alias "Traders", check it means this |
+| The Originals | upper | 4 | 4 | The Originals (4) |  |
 | Treblemakers | upper | 4 | 4 | Treblemakers (4) |  |
 | Ballroom Dance Club | upper | 4 | 5 | Ballroom Dance Club (3) |  |
-| Korean Student Association | upper | 4 | 5 | KSA (4) |  |
 | Apex | grad | 4 | 7 | Apex (4) |  |
 | Joyful Noise | grad | 4 | 4 | Joyful Noise (4) |  |
 | Saans | grad | 4 | 4 | Saans (4) |  |
-| CMU Board Game Club | grad | 4 | 6 | Board Game Club (3) |  |
 | National Society of Black Engineers | grad | 4 | 6 | NSBE (4) |  |
 | Taiwanese Students Association | grad | 4 | 5 | TSA (4) |  |
 | Alpha Epsilon Delta | tenured | 4 | 4 | AED (3) |  |
 | Carnegie Mellon College Republicans | tenured | 4 | 4 | College Republicans (4) |  |
-| CMU Business Technology Group | tenured | 4 | 4 | CMU Business Technology Group (3) |  |
-| CMU Cubing Club | tenured | 4 | 4 | Cubing (4) |  |
+| Club Baseball | tenured | 4 | 4 | Club Baseball (4) |  |
 | Culinary Club | tenured | 4 | 4 | Culinary (4) |  |
 | Furries@CMU | tenured | 4 | 4 | Furries@CMU (2) |  |
 | Healthcare Club | tenured | 4 | 8 | Healthcare (4, cap) |  |
-| Scottie Ventures | tenured | 4 | 4 | Scottie Ventures (4) |  |
+| Tartan Links Golf Club | tenured | 4 | 5 | Tartan Links Golf Club (4) |  |
 | The Frame | tenured | 4 | 6 | The Frame (4) |  |
-| Traders at Carnegie Mellon | tenured | 4 | 5 | Traders (4) |  |
 | Lunar Gala | upper | 3 | 8 | Lunar Gala (3) |  |
-| The Originals | upper | 3 | 3 | The Originals (3) |  |
 | Deewane | grad | 3 | 3 | Deewane (3) |  |
 | Muslim Student Association | grad | 3 | 4 | Muslim Student Association (3) |  |
 | Sweepstakes | grad | 3 | 6 | Sweepstakes (3) |  |
-| Pi Kappa Alpha | grad | 3 | 3 | Pi Kappa Alpha (3) |  |
 | All University Orchestra | tenured | 3 | 3 | All University Orchestra (3) |  |
 | Alpha Chi Omega | tenured | 3 | 3 | Alpha Chi Omega (2) |  |
+| Birding@CMU | tenured | 3 | 3 | Birding (3) |  |
 | BRICK | tenured | 3 | 3 | BRICK (3) |  |
 | Carnegie Mellon Sports Analytics Club | tenured | 3 | 3 | Sports Analytics (3) |  |
 | CMU Explorers Club | tenured | 3 | 8 | CMU Explorers Club (1) |  |
+| CMU Red Cross | tenured | 3 | 3 | Red Cross (3) |  |
 | Computational Biology Society | tenured | 3 | 3 | CBS (3) |  |
 | Computer Club | tenured | 3 | 4 | Computer Club (3) |  |
+| Emerging Leaders | tenured | 3 | 3 | Emerging Leaders (3) |  |
 | Here For You | tenured | 3 | 4 | Here For You (3) |  |
+| Phi Delta Theta | tenured | 3 | 3 | Phi Delta Theta (3) |  |
 | Pittsburgh Go Association | tenured | 3 | 3 | Pittsburgh Go Association (3) |  |
 | Student College | tenured | 3 | 3 | Student College (3) |  |
 | Dancers' Symposium | upper | 2 | 2 | Dancers' Symposium (2) |  |
@@ -8251,33 +8280,32 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Carnegie Mellon University Model United Nations | upper | 2 | 2 | Model UN (1) |  |
 | Mayur SASA | grad | 2 | 2 | Mayur SASA (1) |  |
 | Carnegie Mellon Rocket Command | grad | 2 | 2 | Rocket Command (2) |  |
+| Interfraternity Council | grad | 2 | 2 | IFC (2) |  |
 | Mock Trial | grad | 2 | 2 | Mock Trial (2) |  |
 | Panhellenic Council | grad | 2 | 2 | Panhel (2) |  |
 | Ski & Snowboard Club | grad | 2 | 2 | Ski & Snowboard Club (2) |  |
+| TEDxCMU | grad | 2 | 2 | TEDx (2) |  |
 | Build18 | grad | 2 | 2 | Build18 (2) |  |
-| Birding@CMU | tenured | 2 | 2 | Birding (2) |  |
 | Business & Technology Club | tenured | 2 | 2 | Business & Technology (2) |  |
 | Camp Kesem Carnegie Mellon | tenured | 2 | 2 | Camp Kesem (2) |  |
 | Carnegie Mellon Running Club | tenured | 2 | 2 | Running Club (2) |  |
 | Carnegie Mellon University Club Squash | tenured | 2 | 2 | Club Squash (2) |  |
 | Carnegie Mellon University Global Medical Brigades | tenured | 2 | 2 | Global Medical Brigades (2) |  |
+| CMU Filmmakers | tenured | 2 | 2 | CMU Filmmakers (2) |  |
 | CMU Global Buddies | tenured | 2 | 2 | Global Buddies (2) |  |
 | CMU Photography Club | tenured | 2 | 3 | CMU Photography Club (1) |  |
-| CMU Red Cross | tenured | 2 | 2 | Red Cross (2) |  |
 | CMU RPG Association | tenured | 2 | 2 | CMU RPG Association (1) |  |
 | CMU Science Olympiad | tenured | 2 | 2 | Science Olympiad (2) |  |
 | CMU Tennis Club | tenured | 2 | 3 | Tennis Club (2) |  |
 | Doctors of Carnegie Society | tenured | 2 | 2 | Doctors of Carnegie Society (2) |  |
-| Emerging Leaders | tenured | 2 | 2 | Emerging Leaders (2) |  |
 | Film Club | tenured | 2 | 5 | Film Club (2) |  |
 | Graduate Entrepreneurship Club | tenured | 2 | 2 | Graduate Entrepreneurship Club (2) |  |
 | Independent Musicians Organization | tenured | 2 | 2 | Independent Musicians Organization (2) |  |
-| Lemon | tenured | 2 | 3 | Lemon (2) |  |
 | Music Production Club | tenured | 2 | 4 | Music Production (2) |  |
 | ReFlexion | tenured | 2 | 2 | ReFlexion (2) |  |
 | Sigma Nu | tenured | 2 | 2 | Sigma Nu (2) |  |
 | Society of Physics Students | tenured | 2 | 3 | Society of Physics Students (1) |  |
-| Students Using Data for Social-Good | tenured | 2 | 2 | Students Using Data for Social-Good (2) |  |
+| Students Using Data for Social-Good | tenured | 2 | 3 | Students Using Data for Social-Good (2) |  |
 | Transfer Student Organization | tenured | 2 | 2 | Transfer Student Organization (2) |  |
 | User Experience Student Association | tenured | 2 | 2 | UXA (2) |  |
 | Kappa Sigma | tenured | 2 | 3 | Kappa Sigma (2) |  |
@@ -8294,12 +8322,14 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Scholars of Finance | grad | 1 | 1 | Scholars of Finance (1) |  |
 | Society of Asian Scientists and Engineers | grad | 1 | 1 | SASE (1) |  |
 | Spring Carnival Committee | grad | 1 | 1 | Spring Carnival Committee (1) |  |
-| TEDxCMU | grad | 1 | 1 | TEDx (1) |  |
+| Undergraduate Consulting Club | grad | 1 | 1 | Undergraduate Consulting Club (1) |  |
 | Vietnamese Student Association | grad | 1 | 2 | VSA (1) |  |
+| Pi Kappa Alpha | grad | 1 | 1 | Pi Kappa Alpha (1) |  |
 | Sigma Phi Epsilon | grad | 1 | 1 | Sigma Phi Epsilon (1) |  |
 | The Oakland Review | grad | 1 | 1 | The Oakland Review (1) |  |
 | Alpha Epsilon Pi | tenured | 1 | 1 | Alpha Epsilon Pi (1) |  |
 | Alpha Sigma Phi | tenured | 1 | 1 | Alpha Sigma Phi (1) |  |
+| American Society of Civil Engineers | tenured | 1 | 1 | American Society of Civil Engineers (1) |  |
 | American Society of Mechanical Engineers | tenured | 1 | 1 | ASME (1) |  |
 | Arm Wrestling Club | tenured | 1 | 1 | Arm Wrestling Club (1) |  |
 | Asian Students Association | tenured | 1 | 1 | Asian Students Association (1) |  |
@@ -8310,16 +8340,15 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Carnegie Mellon Tricking Club | tenured | 1 | 1 | Tricking Club (1) |  |
 | Carnegie Mellon University Cricket Club | tenured | 1 | 1 | Cricket Club (1) |  |
 | Carnegie Mellon Young Americans for Liberty | tenured | 1 | 1 | Young Americans for Liberty (1) |  |
-| Club Baseball | tenured | 1 | 1 | Club Baseball (1) |  |
 | Club Basketball | tenured | 1 | 1 | Club Basketball (1) |  |
-| CMU Filmmakers | tenured | 1 | 1 | CMU Filmmakers (1) |  |
+| CMU Raasta | tenured | 1 | 1 | Raasta (1) |  |
 | CMU Star Wars | tenured | 1 | 1 | Star Wars (1) |  |
 | CMU Transportation Club | tenured | 1 | 1 | CMU Transportation Club (1) |  |
 | College Democrats | tenured | 1 | 1 | CMU College Democrats (1) |  |
 | Delta Delta Delta | tenured | 1 | 1 | Delta Delta Delta (1) |  |
 | Delta Gamma | tenured | 1 | 1 | Delta Gamma (1) |  |
 | Delta Upsilon | tenured | 1 | 1 | Delta Upsilon (1) |  |
-| Design For America | tenured | 1 | 1 | Design For America (1) |  |
+| Design For America | tenured | 1 | 2 | Design For America (1) |  |
 | Economics Club | tenured | 1 | 1 | Economics Club (1) |  |
 | Emergency Medical Service | tenured | 1 | 1 | Emergency Medical Service (1) |  |
 | Fencing Club | tenured | 1 | 1 | Fencing Club (1) |  |
@@ -8327,9 +8356,8 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Indian Graduate Student Association | tenured | 1 | 2 | IGSA (1) |  |
 | Japanese Mahjong Club | tenured | 1 | 1 | Japanese Mahjong (1) |  |
 | Jazz Club | tenured | 1 | 1 | Jazz Club (1) |  |
-| Moneythink CMU | tenured | 1 | 1 | Moneythink CMU (1) |  |
+| Kappa Kappa Gamma | tenured | 1 | 1 | Kappa Kappa Gamma (1) |  |
 | Multicultural Greek Council | tenured | 1 | 2 | Multicultural Greek Council (1) |  |
-| Phi Delta Theta | tenured | 1 | 1 | Phi Delta Theta (1) |  |
 | Pre-Law Society | tenured | 1 | 1 | Pre-Law Society (1) |  |
 | Roosevelt at CMU | tenured | 1 | 1 | Roosevelt (1) |  |
 | Scotty Survivor | tenured | 1 | 2 | Scotty Survivor (1) |  |
@@ -8337,13 +8365,14 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Sigma Chi | tenured | 1 | 1 | Sigma Chi (1) |  |
 | Smart Woman Securities | tenured | 1 | 1 | Smart Woman Securities (1) |  |
 | Sustainable Earth | tenured | 1 | 1 | Sustainable Earth (1) |  |
-| Tartan Links Golf Club | tenured | 1 | 2 | Tartan Links Golf Club (1) |  |
 | Tartan Wind Ensemble | tenured | 1 | 1 | Tartan Wind Ensemble (1) |  |
 | Tea Appreciation Society | tenured | 1 | 1 | Tea Appreciation Society (1) |  |
+| Tepper Undergraduate Real Estate Club | tenured | 1 | 1 | Tepper Undergraduate Real Estate Club (1) |  |
 | The Flying Club | tenured | 1 | 1 | The Flying Club (1) |  |
 | Turkish Student Society | tenured | 1 | 1 | Turkish Student Society (1) |  |
 | University Rowing Club | tenured | 1 | 2 | CMU Crew (1) |  |
 | Witchcraft@CMU | tenured | 1 | 1 | Witchcraft (1) |  |
+| Women in Business | tenured | 1 | 1 | Women in Business (1) |  |
 | Women in Science | tenured | 1 | 1 | Women in Science (1) |  |
 | Women's Club Basketball | tenured | 1 | 1 | Women's Club Basketball (1) |  |
 | Women's Water Polo | tenured | 1 | 1 | Women's Water Polo (1) |  |
@@ -8353,7 +8382,6 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Society of Women Engineers | grad | 0 | 0 |  |  |
 | Asian Christian Fellowship | grad | 0 | 0 |  |  |
 | Carnegie Mellon Artificial Intelligence Club | grad | 0 | 0 |  |  |
-| Carnegie Mellon Business Association | grad | 0 | 0 |  |  |
 | Catholic Newman Club | grad | 0 | 0 |  |  |
 | Chabad of CMU | grad | 0 | 0 |  |  |
 | Circle K | grad | 0 | 1 |  |  |
@@ -8365,7 +8393,6 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Habitat for Humanity | grad | 0 | 0 |  |  |
 | Helix Dance Crew | grad | 0 | 0 |  |  |
 | Infra Dance Company | grad | 0 | 0 |  |  |
-| Interfraternity Council | grad | 0 | 0 |  |  |
 | Japanese Student Association | grad | 0 | 0 |  |  |
 | K-Pop Dance Club | grad | 0 | 0 |  |  |
 | Men's Ultimate Frisbee Club | grad | 0 | 0 |  |  |
@@ -8373,7 +8400,6 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Rugby Football Club | grad | 0 | 0 |  |  |
 | Spanish And Latin Student Association | grad | 0 | 0 |  |  |
 | Tartan Salsa | grad | 0 | 0 |  |  |
-| Undergraduate Consulting Club | grad | 0 | 0 |  |  |
 | Vermillion Anime Club | grad | 0 | 2 |  |  |
 | Women's Ultimate Frisbee Club | grad | 0 | 0 |  |  |
 | No Parking Players | grad | 0 | 0 |  |  |
@@ -8399,7 +8425,6 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | American Association for Aerosol Research | tenured | 0 | 0 |  |  |
 | American Indigenous Science and Engineering Society | tenured | 0 | 0 |  |  |
 | American Institute of Architecture Students | tenured | 0 | 0 |  |  |
-| American Society of Civil Engineers | tenured | 0 | 0 |  |  |
 | Architectural Crafts Collective | tenured | 0 | 0 |  |  |
 | Artist Alley Club | tenured | 0 | 1 |  |  |
 | Asian Business Association | tenured | 0 | 0 |  |  |
@@ -8464,7 +8489,6 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | CMU Pool Club | tenured | 0 | 0 |  |  |
 | CMU Powerlifting | tenured | 0 | 1 |  |  |
 | CMU Private Equity & Venture Capital Club | tenured | 0 | 0 |  |  |
-| CMU Raasta | tenured | 0 | 0 |  |  |
 | CMU Recreational Badminton Club | tenured | 0 | 1 |  |  |
 | CMU Sailing Club | tenured | 0 | 2 |  |  |
 | CMU Shopno | tenured | 0 | 0 |  |  |
@@ -8520,7 +8544,6 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Jewish Graduate Student Association | tenured | 0 | 0 |  |  |
 | Juntos | tenured | 0 | 0 |  |  |
 | Kappa Alpha Psi | tenured | 0 | 0 |  |  |
-| Kappa Kappa Gamma | tenured | 0 | 0 |  |  |
 | Kappa Phi Lambda | tenured | 0 | 0 |  |  |
 | Korean Graduate Student Association | tenured | 0 | 0 |  |  |
 | Lambda Phi Epsilon | tenured | 0 | 0 |  |  |
@@ -8617,7 +8640,6 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Tepper Racquet Club | tenured | 0 | 0 |  |  |
 | Tepper Real Estate Club | tenured | 0 | 0 |  |  |
 | Tepper Soccer Club | tenured | 0 | 0 |  |  |
-| Tepper Undergraduate Real Estate Club | tenured | 0 | 0 |  |  |
 | Tepper Ventures | tenured | 0 | 0 |  |  |
 | Tepper Veterans Association | tenured | 0 | 0 |  |  |
 | Tepper Volleyball Club | tenured | 0 | 0 |  |  |
@@ -8637,7 +8659,6 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Turning Point USA | tenured | 0 | 0 |  |  |
 | Underground Writer's Society | tenured | 0 | 0 |  |  |
 | Women in Biomedical Engineering | tenured | 0 | 0 |  |  |
-| Women in Business | tenured | 0 | 0 |  |  |
 | Women in CyberSecurity | tenured | 0 | 0 |  |  |
 | Women in International Security | tenured | 0 | 0 |  |  |
 | Women in MechE | tenured | 0 | 0 |  |  |
@@ -8669,9 +8690,9 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Heinz | upper | 144 | 210 | Heinz (144) |  |
 | Giant Eagle | freshman | 48 | 85 | Giant Eagle (48) |  |
 | Highmark | grad | 39 | 48 | Highmark (38) | common, but tiered grad |
-| UPMC | upper | 34 | 39 | UPMC (34) |  |
-| Duolingo | upper | 21 | 26 | Duolingo (21) |  |
-| PNC | upper | 21 | 31 | PNC (21) |  |
+| UPMC | upper | 36 | 41 | UPMC (36) |  |
+| PNC | upper | 25 | 35 | PNC (25) |  |
+| Duolingo | upper | 22 | 27 | Duolingo (22) |  |
 | GetGo | upper | 10 | 11 | Get Go (9) |  |
 | Market District | upper | 10 | 10 | Market District (8) |  |
 | Vocelli Pizza | grad | 4 | 6 | Vocelli (3) |  |
@@ -8687,6 +8708,7 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Uncle Sam's Subs | upper | 1 | 1 | Uncle Sam's (1) |  |
 | La Prima Espresso | grad | 1 | 2 | La Prima Espresso (1) |  |
 | Smiley Cookie | grad | 1 | 1 | Smiley Cookie (1) |  |
+| Clark Bar | grad | 1 | 2 | Clark (1) |  |
 | Aurora | tenured | 1 | 1 | Aurora (1) |  |
 | Astrobotic | tenured | 1 | 1 | Astrobotic (1) |  |
 | Federated Hermes | tenured | 1 | 3 | Federated (1) |  |
@@ -8708,7 +8730,6 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Wholey's | grad | 0 | 0 |  |  |
 | Penn Mac | grad | 0 | 0 |  |  |
 | Dollar Bank | grad | 0 | 0 |  |  |
-| Clark Bar | grad | 0 | 1 |  |  |
 | 84 Lumber | grad | 0 | 0 |  |  |
 | rue21 | grad | 0 | 0 |  |  |
 | Isaly's | grad | 0 | 0 |  |  |
@@ -8743,13 +8764,12 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Answer | Tier | Since 2023-12-10 | All time | Top alias | Flag |
 |---|---|---|---|---|---|
 | Starbucks | upper | 25 | 40 | Starbucks (25) |  |
-| Chipotle | upper | 24 | 26 | Chipotle (24) |  |
+| Chipotle | upper | 24 | 27 | Chipotle (24) |  |
 | Rose Tea Cafe | upper | 16 | 16 | Rose Tea Cafe (9) |  |
 | Stack'd | upper | 14 | 17 | Stackd (9) |  |
-| Subway | grad | 14 | 19 | Subway (14) | common, but tiered grad |
-| Redhawk Coffee | tenured | 11 | 11 | Redhawk (10) | common, but tiered tenured; mostly via the one-word alias "Redhawk", check it means this |
+| Redhawk Coffee | tenured | 12 | 12 | Redhawk (11) | common, but tiered tenured; mostly via the one-word alias "Redhawk", check it means this |
 | Bao | tenured | 9 | 10 | Bao (9) | common, but tiered tenured |
-| Fuel and Fuddle | upper | 7 | 8 | Fuel (6) |  |
+| Fuel and Fuddle | upper | 8 | 9 | Fuel (7) |  |
 | Berry Fresh | tenured | 7 | 7 | Berry Fresh (7) | common, but tiered tenured |
 | Union Grill | upper | 6 | 8 | Union Grill (6) |  |
 | Tamarind Flavor of India | grad | 6 | 6 | Tamarind (5) | common, but tiered grad; mostly via the one-word alias "Tamarind", check it means this |
@@ -8757,10 +8777,12 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Eat Unique | tenured | 6 | 6 | Eat Unique (6) | common, but tiered tenured |
 | Everyday Noodles | upper | 5 | 6 | Everyday Noodles (5) |  |
 | The Porch at Schenley | grad | 5 | 5 | The Porch (5) | common, but tiered grad |
+| Subway | grad | 5 | 5 | Subway (5, cap) | common, but tiered grad |
 | Las Palmas | grad | 4 | 8 | Las Palmas (4) |  |
 | Dave & Andy's Homemade Ice Cream | grad | 4 | 5 | Dave and Andy's (2) |  |
 | Silk Elephant | grad | 4 | 4 | Silk Elephant (4) |  |
 | Commonplace Coffee | grad | 4 | 4 | Commonplace (4) |  |
+| Dunkin' | grad | 4 | 5 | Dunkin' (2) |  |
 | Crepes Parisiennes | tenured | 4 | 5 | Crepes Parisiennes (4) |  |
 | Vocelli Pizza | tenured | 4 | 5 | Vocelli (3) |  |
 | Primanti Bros. | freshman | 3 | 3 | Primanti Bros. (3) |  |
@@ -8768,7 +8790,7 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Eat'n Park | upper | 3 | 4 | Eat'n Park (3) |  |
 | Lucca | grad | 3 | 3 | Lucca (3) |  |
 | Oishii Bento | grad | 3 | 3 | Oishii Bento (3) |  |
-| Dunkin' | grad | 3 | 4 | Dunkin Donuts (2) |  |
+| Ramen Bar | grad | 3 | 3 | Ramen Bar (3) |  |
 | Sushi Fuku | grad | 3 | 3 | Sushi Fuku (3) |  |
 | Butterjoint | tenured | 3 | 5 | Butterjoint (3) |  |
 | Coriander India Grill | tenured | 3 | 3 | Coriander India Grill (2) |  |
@@ -8778,7 +8800,6 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Five Guys | upper | 2 | 2 | Five Guys (2) |  |
 | Hunan Bar | grad | 2 | 2 | Hunan Bar (2) |  |
 | Pigeon Bagels | grad | 2 | 2 | Pigeon (2) |  |
-| Ramen Bar | grad | 2 | 2 | Ramen Bar (2) |  |
 | How Lee | grad | 2 | 2 | How Lee (2) |  |
 | Piada Italian Street Food | grad | 2 | 2 | Piada Italian Street Food (2) |  |
 | India on Wheels | tenured | 2 | 3 | India on Wheels (2) |  |
@@ -8789,12 +8810,13 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Five Points Artisan Bakeshop | tenured | 2 | 2 | Five Points (2) |  |
 | Uncle Sam's Subs | upper | 1 | 1 | Uncle Sam's (1) |  |
 | Lulu's Noodles | upper | 1 | 1 | Lulu's Noodles (1) |  |
-| Sichuan Gourmet | upper | 1 | 1 | Sichuan Gourmet (1) |  |
+| Sichuan Gourmet | upper | 1 | 2 | Sichuan Gourmet (1) |  |
 | Chick-fil-A | upper | 1 | 1 | Chick-fil-A (1) |  |
 | 61C Cafe | grad | 1 | 2 | 61C Cafe (1) |  |
 | Kiva Han | grad | 1 | 1 | Kiva Han (1) |  |
 | Dobra Tea | grad | 1 | 1 | Dobra Tea (1) |  |
 | Szechuan Express | grad | 1 | 1 | Szechuan Express (1) |  |
+| Shah's Halal Food | grad | 1 | 3 | Shah's Halal (1) |  |
 | Taiwanese Bistro Cafe 33 | grad | 1 | 1 | Cafe 33 (1) |  |
 | Squirrel Hill Cafe | grad | 1 | 1 | Squirrel Hill Cafe (1) |  |
 | Tan Lac Vien | grad | 1 | 1 | Tan Lac Vien (1) |  |
@@ -8832,7 +8854,6 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Hello Bistro | grad | 0 | 0 |  |  |
 | Red Oak Cafe | grad | 0 | 0 |  |  |
 | Peter's Pub | grad | 0 | 0 |  |  |
-| Shah's Halal Food | grad | 0 | 2 |  |  |
 | The Café Carnegie | grad | 0 | 0 |  |  |
 | Bangkok Balcony | grad | 0 | 0 |  |  |
 | Prantl's Bakery | grad | 0 | 0 |  |  |
@@ -8954,7 +8975,7 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | WYEP | upper | 1 | 1 | 91.3 (1) |  |
 | WDVE | upper | 1 | 1 | 102.5 (1) |  |
 | WPTS | grad | 1 | 1 | WPTS (1) |  |
-| WBZZ | grad | 1 | 1 | 100.7 (1) |  |
+| WBZZ | grad | 1 | 2 | 100.7 (1) |  |
 | WJAS | grad | 1 | 1 | 1320 (1) |  |
 | WORD-FM | tenured | 1 | 2 | 101.5 (1) |  |
 | WEDO | tenured | 1 | 1 | 810 (1) |  |
@@ -8984,23 +9005,23 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 
 | Answer | Tier | Since 2023-12-10 | All time | Top alias | Flag |
 |---|---|---|---|---|---|
-| The Tartan | tryhard | 218 | 254 | Tartan (168) |  |
-| NewPeople | tenured | 44 | 71 | New People (44) | common, but tiered tenured |
-| The Mystery | tenured | 11 | 22 | Mystery (9) | common, but tiered tenured |
+| The Tartan | tryhard | 201 | 238 | Tartan (145) |  |
+| NewPeople | tenured | 59 | 88 | New People (59) | common, but tiered tenured |
+| The Globe | grad | 11 | 11 | The Globe (8) | common, but tiered grad |
 | Pittsburgh Post-Gazette | freshman | 10 | 13 | PG (5) |  |
-| The Globe | grad | 10 | 10 | The Globe (7) | common, but tiered grad |
 | PublicSource | upper | 9 | 13 | PublicSource (7) |  |
 | The Incline | grad | 9 | 9 | The Incline (5) | common, but tiered grad |
 | Pittsburgh Tribune-Review | freshman | 7 | 7 | TribLive (6) |  |
 | The Bulletin | tenured | 5 | 5 | The Bulletin (5) | common, but tiered tenured |
 | The Pittsburgh Leader | tenured | 4 | 5 | Leader (4, cap) |  |
+| The Mystery | tenured | 4 | 6 | The Mystery (2) |  |
 | WESA | upper | 3 | 3 | WESA-FM (2) |  |
 | WQED | grad | 3 | 3 | WQED (3) |  |
 | Axios Pittsburgh | upper | 2 | 2 | Axios (2) |  |
+| The Pittsburgh Post | tenured | 2 | 2 | The Pittsburgh Post (2) |  |
 | Pittsburgh Mercury | tenured | 2 | 2 | Mercury (2) |  |
 | The Commonwealth | tenured | 2 | 4 | The Commonwealth (2) |  |
 | Pittsburgh Dispatch | grad | 1 | 1 | Dispatch (1) |  |
-| The Pittsburgh Post | tenured | 1 | 1 | The Pittsburgh Post (1) |  |
 | Pittsburgh City Paper | upper | 0 | 1 |  |  |
 | The Pitt News | upper | 0 | 0 |  |  |
 | Pittsburgh Courier | upper | 0 | 1 |  |  |
@@ -9070,7 +9091,7 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 |---|---|---|---|---|---|
 | Cinderlands | upper | 16 | 21 | Long Story Short (16) |  |
 | Mindful Brewing | grad | 13 | 15 | Mindful (13) | common, but tiered grad; mostly via the one-word alias "Mindful", check it means this |
-| East End Brewing | upper | 11 | 17 | East End (11) |  |
+| East End Brewing | upper | 12 | 18 | East End (11) |  |
 | Trace Brewing | grad | 9 | 16 | Trace (9) | common, but tiered grad; mostly via the one-word alias "Trace", check it means this |
 | Mondays Brewing/Mondays Brewing Company/Mondays | tenured | 7 | 8 | Mondays (7) | common, but tiered tenured; mostly via the one-word alias "Mondays", check it means this |
 | Insurrection Ale Works/Insurrection Brewing/Insurrection | tenured | 7 | 7 | Insurrection (7) | common, but tiered tenured; mostly via the one-word alias "Insurrection", check it means this |
@@ -9174,24 +9195,25 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 
 | Answer | Tier | Since 2023-12-10 | All time | Top alias | Flag |
 |---|---|---|---|---|---|
-| Spring Carnival | upper | 36 | 43 | Spring Carnival (34) |  |
-| Doors Open Pittsburgh | tenured | 6 | 8 | Doors Open (6) | common, but tiered tenured |
+| Spring Carnival | upper | 39 | 46 | Spring Carnival (36) |  |
+| Doors Open Pittsburgh | tenured | 10 | 12 | Doors Open (10) | common, but tiered tenured |
+| 2026 NFL Draft | grad | 3 | 3 | NFL Draft (2) |  |
+| Pittsburgh Pride | upper | 2 | 3 | Pride (1, cap) |  |
+| Pittsburgh Night Market | grad | 2 | 2 | Night Market (2) |  |
 | Juneteenth | grad | 2 | 2 | Juneteenth (2) |  |
-| 2026 NFL Draft | grad | 2 | 2 | NFL Draft (2) |  |
 | Picklesburgh | freshman | 1 | 1 | Picklesburgh (1) |  |
 | Anthrocon | tryhard | 1 | 1 | Anthrocon (1) |  |
 | Three Rivers Arts Festival | upper | 1 | 1 | Arts Festival (1) |  |
-| Pittsburgh Pride | upper | 1 | 2 | Pride Month (1) |  |
+| Pittsburgh Marathon | upper | 1 | 1 | Pittsburgh Marathon (1) |  |
 | Little Italy Days | upper | 1 | 1 | Little Italy Days (1) |  |
 | Fourth of July fireworks | upper | 1 | 1 | 4th of July fireworks (1) |  |
 | Great Race | upper | 1 | 1 | Great Race (1) |  |
-| Pittsburgh Night Market | grad | 1 | 1 | Night Market (1) |  |
 | Pirates Opening Day | grad | 1 | 1 | Home opener (1) |  |
 | Pittsburgh Fringe | grad | 1 | 1 | Fringe Festival (1) |  |
+| Nationality Rooms Holiday Open House | grad | 1 | 1 | Holiday Open House (1) |  |
 | Pittsburgh Vintage Grand Prix | scotty | 1 | 2 | PVGP (1) |  |
 | Light Up Night | freshman | 0 | 0 |  |  |
 | Three Rivers Regatta | upper | 0 | 0 |  |  |
-| Pittsburgh Marathon | upper | 0 | 0 |  |  |
 | St. Patrick's Day Parade | upper | 0 | 1 |  |  |
 | Lenten fish fry | upper | 0 | 0 |  |  |
 | Rink at PPG Place | upper | 0 | 0 |  |  |
@@ -9219,7 +9241,6 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Tekko | grad | 0 | 1 |  |  |
 | 3 Rivers Comicon | grad | 0 | 0 |  |  |
 | Pittsburgh Renaissance Festival | grad | 0 | 0 |  |  |
-| Nationality Rooms Holiday Open House | grad | 0 | 0 |  |  |
 | Northside Music Festival | grad | 0 | 0 |  |  |
 | Steel City Con | grad | 0 | 0 |  |  |
 | Great Pierogi Race | grad | 0 | 0 |  |  |
@@ -9299,8 +9320,8 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | 61A | upper | 8 | 12 | 61A (8) |  |
 | P3 | upper | 6 | 7 | P3 (6) |  |
 | The T | upper | 5 | 6 | The T (5) |  |
+| P1 | upper | 4 | 5 | P1 (4) |  |
 | University Line | grad | 4 | 4 | Bus rapid transit (2) |  |
-| P1 | upper | 3 | 4 | P1 (3) |  |
 | 61B | upper | 2 | 3 | 61B (2) |  |
 | Red Line | upper | 2 | 2 | Red Line (2) |  |
 | 81 | grad | 2 | 3 | Oak Hill (2) |  |
@@ -9308,6 +9329,7 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Blue Line | upper | 1 | 1 | Blue Line (1) |  |
 | 71 | grad | 1 | 1 | Edgewood Town Center (1) |  |
 | O1 | tenured | 1 | 1 | O1 (1) |  |
+| 43 | tenured | 1 | 1 | Bailey (1) |  |
 | 51L | tenured | 1 | 1 | 51L (1) |  |
 | 67 | upper | 0 | 0 |  |  |
 | 69 | upper | 0 | 0 |  |  |
@@ -9368,7 +9390,6 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | 39 | tenured | 0 | 0 |  |  |
 | 40 | tenured | 0 | 0 |  |  |
 | 41 | tenured | 0 | 0 |  |  |
-| 43 | tenured | 0 | 0 |  |  |
 | 44 | tenured | 0 | 0 |  |  |
 | 48 | tenured | 0 | 0 |  |  |
 | 51 | tenured | 0 | 0 |  |  |
@@ -9399,7 +9420,7 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 
 | Answer | Tier | Since 2023-12-10 | All time | Top alias | Flag |
 |---|---|---|---|---|---|
-| Andrew Carnegie | freshman | 20 | 23 | Andrew Carnegie (20) |  |
+| Andrew Carnegie | freshman | 21 | 24 | Andrew Carnegie (21) |  |
 | J. P. Morgan | grad | 14 | 14 | J. P. Morgan (10) | common, but tiered grad |
 | The Waterfront | grad | 11 | 18 | The Waterfront (6) | common, but tiered grad |
 | Steel mill | upper | 9 | 14 | Steel mill (4) |  |
@@ -9410,6 +9431,7 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Homestead Strike | tryhard | 3 | 3 | Homestead Strike (1) |  |
 | Mill 19 | grad | 3 | 3 | Mill 19 (3) |  |
 | U.S. Steel | freshman | 2 | 3 | US Steel (2) |  |
+| Bessemer process | upper | 1 | 1 | Bessemer (1) |  |
 | Edgar Thomson Works | upper | 1 | 1 | Edgar Thomson Plant (1) |  |
 | Pinkertons | upper | 1 | 1 | Pinkerton Detective Agency (1) |  |
 | Hot Metal Bridge | upper | 1 | 1 | Hot Metal Bridge (1) |  |
@@ -9423,7 +9445,6 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Nippon Steel | tenured | 1 | 1 | Nippon Steel (1) |  |
 | Carnegie Steel Company | upper | 0 | 0 |  |  |
 | Henry Clay Frick | upper | 0 | 0 |  |  |
-| Bessemer process | upper | 0 | 0 |  |  |
 | Homestead Works | upper | 0 | 0 |  |  |
 | Jones & Laughlin | upper | 0 | 0 |  |  |
 | Carrie Furnace | upper | 0 | 0 |  |  |
@@ -9492,9 +9513,9 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Heinz | freshman | 144 | 210 | Heinz (144) |  |
 | Giant Eagle | upper | 48 | 85 | Giant Eagle (48) |  |
 | Highmark | upper | 39 | 48 | Highmark (38) |  |
-| UPMC | upper | 34 | 39 | UPMC (34) |  |
-| PNC | freshman | 21 | 31 | PNC (21) |  |
-| Duolingo | upper | 21 | 26 | Duolingo (21) |  |
+| UPMC | upper | 36 | 41 | UPMC (36) |  |
+| PNC | freshman | 25 | 35 | PNC (25) |  |
+| Duolingo | upper | 22 | 27 | Duolingo (22) |  |
 | Ansys | tenured | 17 | 20 | Ansys (17) | common, but tiered tenured |
 | Coherent | tenured | 10 | 11 | Coherent (10) | common, but tiered tenured |
 | Black Box | tenured | 4 | 6 | Black Box (4) |  |
@@ -9505,13 +9526,14 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | PPG | upper | 2 | 2 | PPG (2) |  |
 | Westinghouse | upper | 2 | 2 | Westinghouse (2) |  |
 | Dick's Sporting Goods | upper | 2 | 2 | Dick's Sporting Goods (1) |  |
-| EQT | grad | 1 | 1 | EQT (1) |  |
+| Allegheny Health Network | grad | 2 | 3 | AHN (2) |  |
+| Bayer | tenured | 2 | 2 | Bayer (2) |  |
 | Aurora | grad | 1 | 1 | Aurora (1) |  |
 | Federated Hermes | grad | 1 | 3 | Federated (1) |  |
-| Allegheny Health Network | grad | 1 | 2 | Allegheny Health Network (1) |  |
 | FORE Systems | tenured | 1 | 1 | FORE Systems (1) |  |
 | Alcoa | upper | 0 | 0 |  |  |
 | American Eagle Outfitters | upper | 0 | 1 |  |  |
+| EQT | grad | 0 | 0 |  |  |
 | Mellon Bank | grad | 0 | 0 |  |  |
 | Wabtec | grad | 0 | 0 |  |  |
 | Kennametal | grad | 0 | 0 |  |  |
@@ -9558,7 +9580,6 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | rue21 | tenured | 0 | 0 |  |  |
 | Industrial Scientific | tenured | 0 | 0 |  |  |
 | Sunbeam | tenured | 0 | 0 |  |  |
-| Bayer | tenured | 0 | 0 |  |  |
 | Horne's | tenured | 0 | 0 |  |  |
 | G. C. Murphy | tenured | 0 | 0 |  |  |
 | Allegheny Energy | tenured | 0 | 0 |  |  |
@@ -9583,29 +9604,30 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 
 | Answer | Tier | Since 2023-12-10 | All time | Top alias | Flag |
 |---|---|---|---|---|---|
-| Carnegie | tryhard | 96 | 131 | Carnegie (96) |  |
+| Carnegie | tryhard | 97 | 132 | Carnegie (97) |  |
 | Boston | tenured | 44 | 60 | Boston (44) | common, but tiered tenured |
-| Ross Township | upper | 28 | 30 | Ross (28) |  |
+| Ross Township | upper | 29 | 31 | Ross (29) |  |
+| Wall | tenured | 21 | 26 | Wall (21, cap) | common, but tiered tenured |
 | Library | tenured | 21 | 30 | Library (21, cap) | common, but tiered tenured |
+| Duquesne | grad | 17 | 21 | Duquesne (17) | common, but tiered grad |
 | Findlay Township | tenured | 17 | 20 | Imperial (17) | common, but tiered tenured; mostly via the one-word alias "Imperial", check it means this |
-| Duquesne | grad | 16 | 20 | Duquesne (16) | common, but tiered grad |
-| Wall | tenured | 16 | 21 | Wall (16, cap) | common, but tiered tenured |
 | Clinton | tenured | 10 | 10 | Clinton (10) | common, but tiered tenured |
 | Homestead | upper | 8 | 8 | Homestead (8) |  |
-| Liberty | tenured | 7 | 9 | Liberty (7) | common, but tiered tenured |
+| Liberty | tenured | 8 | 10 | Liberty (8) | common, but tiered tenured |
 | Mt. Lebanon | freshman | 4 | 4 | Mt. Lebanon (3) |  |
 | Monroeville | freshman | 4 | 6 | Monroeville (4) |  |
 | Cranberry Township | upper | 4 | 6 | Cranberry Township (2) |  |
+| Marshall Township | grad | 4 | 4 | Marshall (4) |  |
 | McDonald | tenured | 4 | 6 | McDonald (4) |  |
 | Elizabeth | tenured | 4 | 8 | Elizabeth (4) |  |
 | Leet Township | tenured | 4 | 5 | Leet (4) |  |
 | Millvale | upper | 3 | 3 | Millvale (3) |  |
 | McKees Rocks | grad | 3 | 3 | McKees Rocks (3) |  |
-| Marshall Township | grad | 3 | 3 | Marshall (3) |  |
-| Mars | grad | 3 | 5 | Mars (3) |  |
+| Mars | grad | 3 | 6 | Mars (3) |  |
 | Braddock | upper | 2 | 3 | Braddock (2) |  |
 | West Mifflin | upper | 2 | 2 | West Mifflin (2) |  |
 | Swissvale | upper | 2 | 2 | Swissvale (2) |  |
+| Avalon | grad | 2 | 2 | Avalon (2) |  |
 | East Pittsburgh | grad | 2 | 2 | East Pittsburgh (2) |  |
 | Reserve Township | tenured | 2 | 2 | Reserve (2, cap) |  |
 | Irwin | tenured | 2 | 2 | Irwin (2) |  |
@@ -9615,7 +9637,6 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | McKeesport | upper | 1 | 1 | McKeesport (1) |  |
 | Edgewood | upper | 1 | 1 | Edgewood (1) |  |
 | Aspinwall | upper | 1 | 1 | Aspinwall (1) |  |
-| Avalon | grad | 1 | 1 | Avalon (1) |  |
 | Churchill | grad | 1 | 1 | Churchill (1) |  |
 | South Park | grad | 1 | 1 | South Park (1) |  |
 | Peters Township | grad | 1 | 1 | Peters (1) |  |
@@ -9772,18 +9793,18 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 
 | Answer | Tier | Since 2023-12-10 | All time | Top alias | Flag |
 |---|---|---|---|---|---|
-| Fifth Avenue | upper | 74 | 108 | Fifth (26, cap) |  |
+| Fifth Avenue | upper | 75 | 109 | Fifth (27, cap) |  |
 | Forbes Avenue | upper | 41 | 55 | Forbes Ave (24) |  |
 | Centre Avenue | grad | 16 | 26 | Centre Ave (14) | common, but tiered grad |
 | Walnut Street | grad | 16 | 21 | Walnut Street (13) | common, but tiered grad |
 | Grant Street | grad | 10 | 19 | Grant (10, cap) | common, but tiered grad; mostly via the one-word alias "Grant", check it means this |
 | Murray Avenue | grad | 9 | 20 | Murray Ave (8) | common, but tiered grad |
 | Ellsworth Avenue | grad | 6 | 7 | Ellsworth Ave (5) | common, but tiered grad |
-| Bigelow Boulevard | grad | 3 | 3 | Bigelow (2) |  |
+| Bigelow Boulevard | grad | 4 | 4 | Bigelow (3) |  |
+| Baum Boulevard | grad | 3 | 4 | Baum Blvd (2) |  |
 | Penn Avenue | grad | 3 | 4 | Penn Avenue (2) |  |
 | I-279 | upper | 2 | 2 | 279 (2) |  |
 | Boulevard of the Allies | grad | 2 | 3 | Boulevard of the Allies (1) |  |
-| Baum Boulevard | grad | 2 | 3 | Baum (1) |  |
 | Pennsylvania Turnpike | upper | 1 | 1 | I-76 (1) |  |
 | Butler Street | grad | 1 | 1 | Butler Street (1) |  |
 | East Carson Street | grad | 1 | 1 | Carson Street (1) |  |
@@ -9956,15 +9977,15 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 |---|---|---|---|---|---|
 | Harris Theater | grad | 44 | 44 | Harris (44) | common, but tiered grad; mostly via the one-word alias "Harris", check it means this |
 | Spirit | grad | 14 | 22 | Spirit (14, cap) | common, but tiered grad |
+| PNC Park | grad | 6 | 6 | PNC Park (6) | common, but tiered grad |
 | Mr. Roboto Project | tenured | 5 | 5 | Mr. Roboto Project (3) | common, but tiered tenured |
-| PNC Park | grad | 4 | 4 | PNC Park (4) |  |
 | Benedum Center | upper | 3 | 3 | Benedum (2) |  |
+| Three Rivers Stadium | tenured | 3 | 3 | Three Rivers (3) |  |
 | PPG Paints Arena | freshman | 2 | 3 | PPG Arena (2) |  |
 | Mr. Smalls | tryhard | 2 | 2 | Mr. Smalls (1) |  |
 | Stage AE | upper | 2 | 2 | Stage AE (2) |  |
 | Roxian Theatre | upper | 2 | 2 | Roxian Theatre (2) |  |
 | Thunderbird Cafe | upper | 2 | 2 | Thunderbird (2) |  |
-| Three Rivers Stadium | tenured | 2 | 2 | Three Rivers (2) |  |
 | Carnegie Music Hall | upper | 1 | 4 | Carnegie Music Hall (1) |  |
 | Arcade Comedy Theater | grad | 1 | 1 | Arcade Comedy Theater (1) |  |
 | Soldiers and Sailors Memorial Hall | tenured | 1 | 1 | Soldiers and Sailors Memorial Hall (1) |  |
@@ -10018,9 +10039,9 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Answer | Tier | Since 2023-12-10 | All time | Top alias | Flag |
 |---|---|---|---|---|---|
 | Highmark Center | grad | 10 | 13 | Highmark Center (10) | common, but tiered grad |
+| PNC Park | freshman | 6 | 6 | PNC Park (6) |  |
 | Schenley Oval | tenured | 6 | 9 | Oval (5) | common, but tiered tenured; mostly via the one-word alias "Oval", check it means this |
-| PNC Park | freshman | 4 | 4 | PNC Park (4) |  |
-| Three Rivers Stadium | tryhard | 2 | 2 | Three Rivers (2) |  |
+| Three Rivers Stadium | tryhard | 3 | 3 | Three Rivers (3) |  |
 | PPG Paints Arena | upper | 2 | 3 | PPG Arena (2) |  |
 | Gesling Stadium | grad | 2 | 3 | Gesling Stadium (2) |  |
 | Skibo Gymnasium | grad | 2 | 3 | Skibo Gym (2) |  |
@@ -10125,9 +10146,9 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 |---|---|---|---|---|---|
 | Duquesne Dukes | freshman | 45 | 51 | Duke (44) |  |
 | IUP Indians | tenured | 23 | 26 | Indians (23) | common, but tiered tenured; mostly via the one-word alias "Indians", check it means this |
-| Pitt Panthers | freshman | 3 | 5 | Panthers (2) |  |
+| Washington & Jefferson Presidents | upper | 7 | 8 | Presidents (7, cap) |  |
+| Pitt Panthers | freshman | 4 | 6 | Panthers (2) |  |
 | Slippery Rock The Rock | upper | 3 | 3 | Rocky (3) |  |
-| Washington & Jefferson Presidents | upper | 3 | 4 | Presidents (3, cap) |  |
 | Seton Hill Griffins | upper | 2 | 2 | Griffins (2) |  |
 | Carlow Celtics | upper | 1 | 1 | Celtics (1) |  |
 | Westminster Titans | grad | 1 | 2 | Titans (1) |  |
@@ -10234,18 +10255,18 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 |---|---|---|---|---|---|
 | r/cmu | grad | 2016 | 2506 | r/cmu (1831) | common, but tiered grad |
 | SIO | freshman | 111 | 181 | SIO (111) |  |
-| Andrew ID | upper | 98 | 129 | Andrew ID (65) |  |
-| ChatGPT Edu | grad | 89 | 106 | ChatGPT (89) | common, but tiered grad; mostly via the one-word alias "ChatGPT", check it means this |
+| Andrew ID | upper | 100 | 132 | Andrew ID (65) |  |
+| ChatGPT Edu | grad | 90 | 107 | ChatGPT (90) | common, but tiered grad; mostly via the one-word alias "ChatGPT", check it means this |
 | FCE | upper | 72 | 139 | FCE (72) |  |
 | Canvas | freshman | 54 | 91 | Canvas (54) |  |
 | Stellic | upper | 47 | 86 | Stellic (47) |  |
 | Handshake | upper | 47 | 73 | Handshake (47) |  |
 | CMU Courses | grad | 44 | 55 | CMU Courses (41) | common, but tiered grad |
+| TartanConnect | upper | 40 | 59 | TartanConnect (24) |  |
 | Piazza | upper | 27 | 59 | Piazza (27) |  |
 | GitHub Enterprise | tenured | 26 | 32 | GitHub (24, cap) | common, but tiered tenured; mostly via the one-word alias "GitHub", check it means this |
-| TartanConnect | upper | 25 | 35 | Tartan Connect (14) |  |
 | Google Gemini | grad | 17 | 17 | Gemini (17) | common, but tiered grad; mostly via the one-word alias "Gemini", check it means this |
-| Google Drive | grad | 14 | 27 | Drive (8, cap) | common, but tiered grad |
+| Google Drive | grad | 15 | 28 | Drive (8, cap) | common, but tiered grad |
 | Xfinity On Campus | tenured | 14 | 19 | Xfinity (14) | common, but tiered tenured; mostly via the one-word alias "Xfinity", check it means this |
 | Gradescope | upper | 13 | 26 | Gradescope (13) |  |
 | VPN | grad | 13 | 19 | VPN (10) | common, but tiered grad |
@@ -10253,17 +10274,17 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Undergraduate Catalog | grad | 12 | 31 | Course Catalog (9) |  |
 | Sidechat | grad | 12 | 17 | Sidechat (12) |  |
 | Virtual Andrew | tenured | 12 | 20 | Virtual Andrew (12) |  |
+| Zoom | upper | 11 | 36 | Zoom (11, cap) |  |
 | Gmail | upper | 10 | 13 | Gmail (6, cap) |  |
 | Housing Portal | upper | 10 | 16 | Housing Portal (10) |  |
+| Box | grad | 10 | 16 | Box (9, cap) |  |
+| Google Calendar | grad | 10 | 10 | Google Calendar (10) |  |
 | CS Academy | grad | 10 | 16 | CS Academy (10) |  |
-| Box | grad | 9 | 15 | Box (8, cap) |  |
+| GrubHub | grad | 9 | 10 | GrubHub (9, cap) |  |
 | AFS | grad | 9 | 10 | AFS (9) |  |
-| Google Calendar | grad | 9 | 9 | Google Calendar (9) |  |
-| Zoom | upper | 8 | 33 | Zoom (8, cap) |  |
 | CMU-SECURE | upper | 8 | 12 | CMU-SECURE (8) |  |
-| GrubHub | grad | 8 | 9 | GrubHub (8, cap) |  |
-| Library Search | grad | 8 | 12 | CMU Libraries (5) |  |
 | Computer clusters | grad | 8 | 9 | Computer clusters (8) |  |
+| Library Search | grad | 7 | 11 | CMU Libraries (4) |  |
 | 25Live | tenured | 7 | 9 | 25Live (7) |  |
 | CMU Maps | tenured | 7 | 7 | cmumaps (4) |  |
 | Shark machines | tenured | 7 | 7 | Shark machines (3) |  |
@@ -10284,6 +10305,7 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | eduroam | grad | 2 | 3 | eduroam (2) |  |
 | CMU-Alert | grad | 2 | 6 | CMU-Alert (2) |  |
 | LinkedIn Learning | tenured | 2 | 4 | LinkedIn Learning (2) |  |
+| Google Forms | tenured | 2 | 2 | Google Forms (2) |  |
 | CMU Login | grad | 1 | 1 | CMU Login (1) |  |
 | CMU Eats | grad | 1 | 2 | CMU Eats (1) |  |
 | DineXtra | grad | 1 | 2 | DineXtra (1) |  |
@@ -10291,7 +10313,6 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Google Meet | tenured | 1 | 1 | Google Meet (1) |  |
 | NotebookLM | tenured | 1 | 1 | NotebookLM (1) |  |
 | CMU Tech Store | tenured | 1 | 1 | Tech Store (1) |  |
-| Google Forms | tenured | 1 | 1 | Google Forms (1) |  |
 | Interlibrary Loan | tenured | 1 | 1 | ILL (1) |  |
 | Course Reserves | tenured | 1 | 1 | Course Reserves (1) |  |
 | Ed Discussion | upper | 0 | 0 |  |  |
@@ -10387,17 +10408,17 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Answer | Tier | Since 2023-12-10 | All time | Top alias | Flag |
 |---|---|---|---|---|---|
 | Ed | grad | 358 | 476 | Ed (358) | common, but tiered grad |
-| Office hours | upper | 168 | 239 | Office hours (154) |  |
-| Robotics | tenured | 165 | 242 | Robotics (165, cap) | common, but tiered tenured |
-| Python | upper | 137 | 209 | Python (136) |  |
-| Object-oriented programming | upper | 99 | 158 | Class (62, cap) |  |
+| Office hours | upper | 174 | 245 | Office hours (160) |  |
+| Robotics | tenured | 166 | 243 | Robotics (166, cap) | common, but tiered tenured |
+| Python | upper | 137 | 211 | Python (136) |  |
+| Object-oriented programming | upper | 109 | 168 | Class (72, cap) |  |
 | Homework | upper | 96 | 151 | HW (46) |  |
 | Comps | grad | 70 | 99 | Comp (65, cap) | common, but tiered grad; mostly via the one-word alias "Comp", check it means this |
-| Final exam | grad | 67 | 98 | Final exam (43) | common, but tiered grad |
-| CS Academy | upper | 49 | 68 | Academy (40) |  |
+| Final exam | grad | 69 | 100 | Final exam (43) | common, but tiered grad |
+| CS Academy | upper | 64 | 83 | Academy (55) |  |
+| Labs | upper | 41 | 56 | Lab (28, cap) |  |
 | Term project | freshman | 39 | 77 | Final project (28) |  |
-| Labs | upper | 38 | 53 | Lab (26, cap) |  |
-| Animations | upper | 24 | 32 | Events (17, cap) |  |
+| Animations | upper | 27 | 35 | Events (20, cap) |  |
 | Loops | upper | 13 | 14 | Loops (12) |  |
 | Gradescope | grad | 13 | 26 | Gradescope (13) | common, but tiered grad |
 | Code tracing | upper | 11 | 13 | Code tracing (4) |  |
@@ -10414,13 +10435,14 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Backtracking | grad | 5 | 7 | Backtracking (5) |  |
 | Checkpoints | grad | 5 | 15 | Checkpoints (3) |  |
 | Grace days | tenured | 5 | 9 | Grace days (4) |  |
+| Programming for Social Good | tenured | 5 | 8 | Social good (5) |  |
 | Tetris | freshman | 4 | 5 | Tetris (4) |  |
 | Efficiency | upper | 4 | 6 | Runtime (4) |  |
 | Midterms | upper | 4 | 7 | Midterm exam (2) |  |
 | Sound | tenured | 4 | 5 | Sound (3, cap) |  |
-| Programming for Social Good | tenured | 4 | 5 | Social good (4) |  |
 | Style | grad | 3 | 3 | Style (3, cap) |  |
 | VS Code | grad | 3 | 4 | VS Code (2) |  |
+| playPig | tenured | 3 | 5 | Pig (3) |  |
 | Images | tenured | 3 | 3 | Pillow (2) |  |
 | cmu_graphics | upper | 2 | 2 | cmu_graphics (2) |  |
 | Lists | upper | 2 | 2 | Slicing (2) |  |
@@ -10429,7 +10451,6 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Caesar cipher | grad | 2 | 2 | Caesar (2) |  |
 | Snake | grad | 2 | 3 | Snake (2) |  |
 | Monte Carlo methods | tenured | 2 | 2 | Monte Carlo (2) |  |
-| playPig | tenured | 2 | 4 | Pig (2) |  |
 | File IO | tenured | 2 | 3 | Files (2, cap) |  |
 | Hack112 | tryhard | 1 | 1 | Hack112 (1) |  |
 | 2D lists | upper | 1 | 1 | 2D arrays (1) |  |
@@ -10489,8 +10510,8 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 
 | Answer | Tier | Since 2023-12-10 | All time | Top alias | Flag |
 |---|---|---|---|---|---|
-| Swartz Center for Entrepreneurship | upper | 30 | 39 | Swartz Center (21) |  |
-| Next Manufacturing Center | tenured | 12 | 13 | NEXT (12) | common, but tiered tenured; mostly via the one-word alias "NEXT", check it means this |
+| Swartz Center for Entrepreneurship | upper | 43 | 52 | Swartz Center (30) |  |
+| Next Manufacturing Center | tenured | 13 | 14 | NEXT (13) | common, but tiered tenured; mostly via the one-word alias "NEXT", check it means this |
 | CyLab | freshman | 10 | 11 | CyLab (10) |  |
 | Robotics, Embodied AI and Learning | tenured | 9 | 10 | REAL (9) | common, but tiered tenured; mostly via the one-word alias "REAL", check it means this |
 | Entertainment Technology Center | upper | 7 | 12 | Entertainment Technology Center (7) |  |
@@ -10498,16 +10519,17 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Center for Collaboration Science/CoLab | tenured | 7 | 7 | CoLab (7) | common, but tiered tenured; mostly via the one-word alias "CoLab", check it means this |
 | Software Engineering Institute | freshman | 4 | 5 | Software Engineering Institute (4) |  |
 | Pittsburgh Supercomputing Center | upper | 4 | 4 | Pittsburgh Supercomputing Center (4) |  |
+| Carnegie Mellon Sports Analytics Center | tenured | 4 | 4 | CMSAC (3) |  |
 | Center for Informed Democracy and Social-cybersecurity | tenured | 4 | 11 | IDeaS (4, cap) |  |
 | Mobility Data and Analytics Center | tenured | 4 | 7 | MAC (4) |  |
+| Statistical Methods for the Physical Sciences Research Center | tenured | 4 | 4 | STAMPS (4) |  |
+| Robotics Innovation Center | upper | 3 | 4 | Robotics Innovation Center (3) |  |
 | STUDIO for Creative Inquiry | grad | 3 | 5 | STUDIO for Creative Inquiry (2) |  |
-| Carnegie Mellon Sports Analytics Center | tenured | 3 | 3 | CMSAC (3) |  |
-| Statistical Methods for the Physical Sciences Research Center | tenured | 3 | 3 | STAMPS (3) |  |
 | CERT | upper | 2 | 2 | CERT (2) |  |
-| Robotics Innovation Center | upper | 2 | 3 | Robotics Innovation Center (2) |  |
 | Center for the Neural Basis of Cognition | grad | 2 | 2 | CNBC (2) |  |
 | Center for Transformational Play | tenured | 2 | 2 | CTP (2) |  |
 | Center for Nonlinear Analysis | tenured | 2 | 2 | CNA (2) |  |
+| Hunt Institute for Botanical Documentation | scotty | 2 | 2 | Hunt Institute for Botanical Documentation (2) |  |
 | Neuroscience Institute | upper | 1 | 1 | NI (1) |  |
 | Eberly Center for Teaching Excellence | upper | 1 | 2 | Eberly Center (1) |  |
 | Steinbrenner Institute for Environmental Education and Research | grad | 1 | 1 | Steinbrenner Institute (1) |  |
@@ -10524,7 +10546,6 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | AirLab/Air Lab | tenured | 1 | 1 | Air Lab (1) |  |
 | CMU Safe AI Lab/Safe AI Lab | tenured | 1 | 1 | Safe AI Lab (1) |  |
 | JPMorgan Chase & Co. AI Maker Space/AI Maker Space/AI Makerspace | tenured | 1 | 1 | AI Maker Space (1) |  |
-| Hunt Institute for Botanical Documentation | scotty | 1 | 1 | Hunt Institute for Botanical Documentation (1) |  |
 | National Robotics Engineering Center | tryhard | 0 | 0 |  |  |
 | Scott Institute for Energy Innovation | upper | 0 | 0 |  |  |
 | Block Center for Technology and Society | upper | 0 | 0 |  |  |
@@ -10677,24 +10698,24 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 
 | Answer | Tier | Since 2023-12-10 | All time | Top alias | Flag |
 |---|---|---|---|---|---|
-| Software Engineering | freshman | 120 | 187 | Software Engineering (120) |  |
-| Machine Learning | freshman | 103 | 202 | Machine Learning (99) |  |
+| Software Engineering | freshman | 123 | 190 | Software Engineering (123) |  |
+| Machine Learning | freshman | 103 | 204 | Machine Learning (99) |  |
 | Music | upper | 42 | 58 | Music (39, cap) |  |
-| Product Management | upper | 34 | 58 | Product Management (34) |  |
-| Hispanic Studies | grad | 23 | 36 | Spanish (23) | common, but tiered grad; mostly via the one-word alias "Spanish", check it means this |
+| Product Management | upper | 38 | 62 | Product Management (38) |  |
+| Hispanic Studies | grad | 24 | 37 | Spanish (24) | common, but tiered grad; mostly via the one-word alias "Spanish", check it means this |
 | Game Design | freshman | 20 | 39 | Game Design (16) |  |
 | Discrete Mathematics and Logic | grad | 18 | 21 | Discrete Math and Logic (16) | common, but tiered grad |
 | Sociology | upper | 11 | 13 | Sociology (11) |  |
 | Music Theory | tenured | 8 | 13 | Music Theory (8) | common, but tiered tenured |
 | History of the Arts | tenured | 8 | 8 | Art History (8) | common, but tiered tenured |
 | Gender Studies | upper | 6 | 7 | Gender Studies (6) |  |
+| Ethics | upper | 5 | 9 | Ethics (5, cap) |  |
 | Arabic Studies | grad | 5 | 7 | Arabic (5) | common, but tiered grad; mostly via the one-word alias "Arabic", check it means this |
 | Language Technologies | tryhard | 4 | 11 | Language Technologies (4) |  |
+| Innovation and Entrepreneurship | upper | 4 | 7 | Innovation and Entrepreneurship (4) |  |
 | Photography | upper | 4 | 4 | Photography (4, cap) |  |
-| Ethics | upper | 4 | 8 | Ethics (4, cap) |  |
 | Audio Engineering | upper | 4 | 4 | Audio Engineering (4) |  |
 | Engineering Studies | grad | 4 | 4 | Engineering Studies (4) |  |
-| Innovation and Entrepreneurship | upper | 3 | 6 | Innovation and Entrepreneurship (3) |  |
 | Financial Management | upper | 3 | 3 | Financial Management (3) |  |
 | Anthropology | upper | 3 | 5 | Anthropology (3) |  |
 | Cognitive Neuroscience | grad | 3 | 6 | Cognitive Neuroscience (3) |  |
@@ -10702,18 +10723,18 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Societal Computing | grad | 3 | 4 | Societal Computing (3) |  |
 | Electronic Materials | tenured | 3 | 4 | Electronic Materials (3) |  |
 | Information Security, Privacy and Policy | grad | 2 | 3 | InfoSec (2) |  |
+| Religious Studies | grad | 2 | 2 | Religious Studies (2) |  |
 | Additive Manufacturing | tenured | 2 | 2 | Additive Manufacturing (2) |  |
 | Physical Computing | upper | 1 | 3 | Physical Computing (1) |  |
+| Media Design | upper | 1 | 3 | Media Design (1) |  |
 | Design for Learning | grad | 1 | 1 | Design for Learning (1) |  |
 | Intelligent Environments | grad | 1 | 2 | Intelligent Environments (1) |  |
 | Operations and Supply Chain Management | grad | 1 | 1 | Operations and Supply Chain Management (1) |  |
-| Religious Studies | grad | 1 | 1 | Religious Studies (1) |  |
 | Science, Technology and Society | grad | 1 | 1 | STS (1) |  |
 | Computational Design | grad | 1 | 2 | Computational Design (1) |  |
 | Chinese Studies | grad | 1 | 1 | Chinese Studies (1) |  |
 | Architectural History | tenured | 1 | 3 | Architectural History (1) |  |
 | Colloids, Polymers and Surfaces | tenured | 1 | 1 | Colloids, Polymers and Surfaces (1) |  |
-| Media Design | upper | 0 | 2 |  |  |
 | Animation and Special Effects | upper | 0 | 0 |  |  |
 | Sonic Arts | upper | 0 | 1 |  |  |
 | Business Analytics and Optimization | upper | 0 | 0 |  |  |
@@ -10753,33 +10774,33 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 
 | Answer | Tier | Since 2023-12-10 | All time | Top alias | Flag |
 |---|---|---|---|---|---|
-| Rebekah Apple | grad | 121 | 155 | Apple (121) | common, but tiered grad; mostly via the one-word alias "Apple", check it means this |
+| Rebekah Apple | grad | 122 | 156 | Apple (122) | common, but tiered grad; mostly via the one-word alias "Apple", check it means this |
 | David Kosbie | freshman | 50 | 58 | Kosbie (43) |  |
 | Clive Newstead | upper | 39 | 68 | Clive (19) |  |
+| Sarah Christian | grad | 29 | 36 | Christian (29) | common, but tiered grad; mostly via the one-word alias "Christian", check it means this |
 | Dylan Quintana | upper | 27 | 28 | Quintana (27) |  |
-| Sarah Christian | grad | 27 | 34 | Christian (27) | common, but tiered grad; mostly via the one-word alias "Christian", check it means this |
+| Pat Virtue | grad | 22 | 26 | Virtue (17) | common, but tiered grad; mostly via the one-word alias "Virtue", check it means this |
 | Jay Howell | upper | 21 | 24 | Howell (20) |  |
 | Bhiksha Raj | grad | 21 | 28 | Bhiksha Raj (12) | common, but tiered grad |
-| Pat Virtue | grad | 21 | 25 | Virtue (16) | common, but tiered grad; mostly via the one-word alias "Virtue", check it means this |
 | Barbara George | grad | 20 | 21 | George (19) | common, but tiered grad; mostly via the one-word alias "George", check it means this |
 | John Mackey | upper | 19 | 31 | Mackey (14) |  |
 | Noha Abdelghany | upper | 19 | 21 | Abdelghany (17, cap) |  |
 | David Handron | grad | 18 | 25 | Handron (16) | common, but tiered grad; mostly via the one-word alias "Handron", check it means this |
 | Jonathan Simone | grad | 18 | 18 | Simone (18) | common, but tiered grad; mostly via the one-word alias "Simone", check it means this |
+| Po-Shen Loh | upper | 16 | 24 | Po-Shen Loh (14) |  |
 | Agoston Pisztora | tenured | 16 | 22 | Pisztora (16) | common, but tiered tenured; mostly via the one-word alias "Pisztora", check it means this |
-| Po-Shen Loh | upper | 15 | 23 | Po-Shen Loh (13) |  |
 | Emma Fries | grad | 14 | 15 | Fries (14) | common, but tiered grad; mostly via the one-word alias "Fries", check it means this |
 | Anil Ada | freshman | 12 | 21 | Ada (11) |  |
+| Kelly Rivers | grad | 11 | 16 | Rivers (10) | common, but tiered grad; mostly via the one-word alias "Rivers", check it means this |
 | Andy Pavlo | tryhard | 10 | 16 | Andy Pavlo (5) |  |
-| Kelly Rivers | grad | 10 | 15 | Rivers (9) | common, but tiered grad; mostly via the one-word alias "Rivers", check it means this |
+| Jignesh Patel | grad | 10 | 10 | Patel (8) | common, but tiered grad; mostly via the one-word alias "Patel", check it means this |
 | Hael Collins | grad | 9 | 11 | Collins (9) | common, but tiered grad; mostly via the one-word alias "Collins", check it means this |
 | Emily Drill | grad | 9 | 9 | Drill (9) | common, but tiered grad; mostly via the one-word alias "Drill", check it means this |
 | Gianni Downs | grad | 9 | 10 | Downs (9) | common, but tiered grad; mostly via the one-word alias "Downs", check it means this |
-| Jignesh Patel | grad | 9 | 9 | Patel (7) | common, but tiered grad; mostly via the one-word alias "Patel", check it means this |
+| Daniel Oppenheimer | grad | 9 | 14 | Oppenheimer (8) | common, but tiered grad; mostly via the one-word alias "Oppenheimer", check it means this |
 | Irina Gheorghiciuc | grad | 8 | 10 | Gheorghiciuc (8) | common, but tiered grad; mostly via the one-word alias "Gheorghiciuc", check it means this |
 | Lauren Shapiro | grad | 8 | 9 | Shapiro (8) | common, but tiered grad; mostly via the one-word alias "Shapiro", check it means this |
 | Claudia Carroll | grad | 8 | 8 | Carroll (8) | common, but tiered grad; mostly via the one-word alias "Carroll", check it means this |
-| Daniel Oppenheimer | grad | 8 | 13 | Oppenheimer (8) | common, but tiered grad; mostly via the one-word alias "Oppenheimer", check it means this |
 | Josh Sunshine | grad | 7 | 8 | Sunshine (7) | common, but tiered grad; mostly via the one-word alias "Sunshine", check it means this |
 | Matt Gormley | grad | 6 | 11 | Matt Gormley (3) | common, but tiered grad |
 | Peter Freeman | grad | 6 | 12 | Peter Freeman (3) | common, but tiered grad |
@@ -10806,27 +10827,31 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Paul Salvador | grad | 4 | 4 | Salvador (4) |  |
 | Brett Tucker | grad | 4 | 4 | Tucker (4) |  |
 | Kenneth Mai | grad | 4 | 4 | Ken Mai (4) |  |
+| Gary Logan | grad | 4 | 4 | Logan (4) |  |
+| Ty Jones | grad | 4 | 4 | Jones (4) |  |
 | Graham Neubig | grad | 4 | 4 | Graham Neubig (2) |  |
 | Iliano Cervesato | upper | 3 | 3 | Iliano Cervesato (3) |  |
 | Zico Kolter | upper | 3 | 6 | Zico Kolter (2) |  |
 | Gordon Weinberg | upper | 3 | 5 | Weinberg (2) |  |
 | Mor Harchol-Balter | upper | 3 | 5 | Harchol-Balter (2) |  |
 | Serra Boranbay-Akan | upper | 3 | 3 | Serra Boranbay-Akan (2) |  |
+| Michael Hilton | upper | 3 | 5 | Hilton (2) |  |
 | Anh Nguyen | grad | 3 | 4 | Nguyen (3) |  |
 | Kyle Haden | grad | 3 | 3 | Haden (3) |  |
 | Eduardo Feo Flushing | grad | 3 | 3 | Flushing (3) |  |
 | Gregory Strom | grad | 3 | 3 | Strom (3) |  |
 | Max Risch | grad | 3 | 3 | Risch (3) |  |
 | Brendan Mullan | grad | 3 | 3 | Mullan (3) |  |
+| Ryan Riley | grad | 3 | 3 | Riley (3) |  |
 | Peter Zaragoza Mayshle | grad | 3 | 5 | Mayshle (3) |  |
 | Paul Michiels | grad | 3 | 3 | Michiels (3) |  |
+| Kristina Fisher | grad | 3 | 3 | Fisher (3) |  |
 | Phillip Compeau | grad | 3 | 4 | Compeau (2) |  |
 | Russell Golman | grad | 3 | 3 | Golman (3) |  |
 | Mark Sanders | grad | 3 | 4 | Sanders (3) |  |
 | Niharika Krishna Botcha | grad | 3 | 3 | Botcha (3) |  |
+| Gloria Chang | grad | 3 | 3 | Chang (3) |  |
 | Adam Linstedt | grad | 3 | 4 | Linstedt (3) |  |
-| Gary Logan | grad | 3 | 3 | Logan (3) |  |
-| Ty Jones | grad | 3 | 3 | Jones (3) |  |
 | Stephen Brookes | grad | 3 | 6 | Brookes (3) |  |
 | Matthew O'Toole | grad | 3 | 5 | O'Toole (3) |  |
 | Boris Bukh | grad | 3 | 3 | Bukh (3) |  |
@@ -10837,33 +10862,37 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Anne Kohlbrenner | upper | 2 | 2 | Anne Kohlbrenner (1) |  |
 | Zeliha Dilsun Kaynar | upper | 2 | 7 | Kaynar (2) |  |
 | Claire Le Goues | upper | 2 | 3 | Claire Le Goues (2) |  |
-| Michael Hilton | upper | 2 | 4 | Michael Hilton (1) |  |
 | Michael Erdmann | upper | 2 | 5 | Erdmann (2) |  |
+| Paul Johnston | grad | 2 | 4 | Johnston (2) |  |
 | Jonathan Aldrich | grad | 2 | 2 | Aldrich (2) |  |
 | Ricky Law | grad | 2 | 2 | Ricky Law (2) |  |
 | Deanna Matthews | grad | 2 | 6 | Deanna Matthews (2) |  |
 | Gregory Johnson | grad | 2 | 2 | Gregory Johnson (2) |  |
 | Robyn Rowley | grad | 2 | 2 | Rowley (2) |  |
+| Ron Yurko | grad | 2 | 2 | Ron Yurko (2) |  |
 | Nynke Niezink | grad | 2 | 2 | Niezink (2) |  |
 | Zach Branson | grad | 2 | 3 | Branson (2) |  |
+| Matthew Walker | grad | 2 | 5 | Walker (2) |  |
 | Rita Singh | grad | 2 | 2 | Rita Singh (2) |  |
 | Jimmy Zhu | grad | 2 | 2 | Jimmy Zhu (2) |  |
 | Janine Carlock | grad | 2 | 2 | Carlock (2) |  |
-| Ryan Riley | grad | 2 | 2 | Riley (2) |  |
 | Jon Holmes | grad | 2 | 2 | Holmes (2) |  |
 | David Varodayan | grad | 2 | 2 | David Varodayan (2) |  |
+| Mohamed Farag | grad | 2 | 2 | Mohamed Farag (1) |  |
 | Stephanie Wong-Noonan | grad | 2 | 2 | Wong-Noonan (2) |  |
+| Heidi Wright | grad | 2 | 4 | Wright (2) |  |
 | Seth Strickland | grad | 2 | 2 | Strickland (2) |  |
-| Kristina Fisher | grad | 2 | 2 | Fisher (2) |  |
 | Suzie Silver | grad | 2 | 4 | Suzie Silver (2) |  |
 | Ryan O'Donnell | grad | 2 | 6 | O'Donnell (2) |  |
 | Valentina Dutta | grad | 2 | 2 | Dutta (2) |  |
 | Danielle Zawodny Wetzel | grad | 2 | 4 | Wetzel (2) |  |
 | TJ Young | grad | 2 | 8 | Young (2, cap) |  |
+| Thomas Douglas | grad | 2 | 2 | Douglas (2) |  |
 | Chris Donahue | grad | 2 | 2 | Donahue (2) |  |
 | Tomasz Tkocz | grad | 2 | 5 | Tkocz (2) |  |
 | Kathy Newman | grad | 2 | 4 | Newman (2) |  |
 | Eric Nyberg | grad | 2 | 2 | Nyberg (2) |  |
+| Scott Hudson | grad | 2 | 4 | Hudson (2) |  |
 | Clinton Conley | grad | 2 | 2 | Clinton Conley (1) |  |
 | Konstantin Tikhomirov | grad | 2 | 2 | Tikhomirov (2) |  |
 | Sara Majetich | grad | 2 | 3 | Majetich (2) |  |
@@ -10872,6 +10901,7 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Juan Rivera Lebron | grad | 2 | 2 | Lebron (2) |  |
 | Alex Grelli | grad | 2 | 2 | Grelli (2) |  |
 | Tom Zajdel | tenured | 2 | 2 | Zajdel (2) |  |
+| Brandon Lucia | tenured | 2 | 3 | Brandon Lucia (1) |  |
 | Louis-Philippe Morency | tenured | 2 | 2 | Louis-Philippe Morency (1) |  |
 | Shinji Watanabe | tenured | 2 | 2 | Shinji Watanabe (1) |  |
 | Mark Stehlik | upper | 1 | 6 | Mark Stehlik (1) |  |
@@ -10882,8 +10912,8 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Dave Eckhardt | grad | 1 | 2 | Eckhardt (1) |  |
 | Keenan Crane | grad | 1 | 3 | Keenan Crane (1) |  |
 | Joseph Mertz | grad | 1 | 1 | Joe Mertz (1) |  |
+| Julia Poepping | grad | 1 | 1 | Poepping (1) |  |
 | Tim Flaherty | grad | 1 | 3 | Tim Flaherty (1) |  |
-| Paul Johnston | grad | 1 | 3 | Johnston (1) |  |
 | David Andersen | grad | 1 | 2 | Andersen (1) |  |
 | Gloria Silva | grad | 1 | 3 | Silva (1) |  |
 | Guy Blelloch | grad | 1 | 1 | Guy Blelloch (1) |  |
@@ -10895,12 +10925,11 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Courtney Novosat | grad | 1 | 1 | Novosat (1) |  |
 | Jeffrey Hinkelman | grad | 1 | 3 | Hinkelman (1) |  |
 | Austin Schick | grad | 1 | 1 | Schick (1) |  |
-| Ron Yurko | grad | 1 | 1 | Ron Yurko (1) |  |
 | Michael Skirpan | grad | 1 | 1 | Skirpan (1) |  |
 | Swarun Kumar | grad | 1 | 1 | Swarun Kumar (1) |  |
 | Noelia Grande Gutiérrez | grad | 1 | 1 | Gutiérrez (1) |  |
 | Christopher McComb | grad | 1 | 1 | McComb (1) |  |
-| Matthew Walker | grad | 1 | 4 | Walker (1) |  |
+| Shihong Huang | grad | 1 | 1 | Shihong Huang (1) |  |
 | Ausar Stewart | grad | 1 | 1 | Stewart (1) |  |
 | Andrea Comiskey | grad | 1 | 1 | Comiskey (1) |  |
 | Julie Pal-Agrawal | grad | 1 | 3 | Pal-Agrawal (1) |  |
@@ -10917,11 +10946,9 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | James McCann | grad | 1 | 1 | Jim McCann (1) |  |
 | Matt Fredrikson | grad | 1 | 1 | Fredrikson (1) |  |
 | Seth Goldstein | grad | 1 | 4 | Goldstein (1) |  |
-| Mohamed Farag | grad | 1 | 1 | Farag (1) |  |
 | Shawn Litster | grad | 1 | 1 | Litster (1) |  |
 | Giovanni Leoni | grad | 1 | 2 | Leoni (1) |  |
 | David Shumway | grad | 1 | 1 | David Shumway (1) |  |
-| Heidi Wright | grad | 1 | 3 | Wright (1) |  |
 | Vivian Loftness | grad | 1 | 1 | Loftness (1) |  |
 | Jamie Gruzska | grad | 1 | 1 | Jamie Gruzska (1) |  |
 | Maria Elena Versari | grad | 1 | 1 | Versari (1) |  |
@@ -10932,7 +10959,7 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Ian Tice | grad | 1 | 1 | Ian Tice (1) |  |
 | Rupert Croft | grad | 1 | 1 | Croft (1) |  |
 | Clayton Merrell | grad | 1 | 1 | Merrell (1) |  |
-| Thomas Douglas | grad | 1 | 1 | Douglas (1) |  |
+| Jim Jen | grad | 1 | 1 | Jim Jen (1) |  |
 | Bryan Parno | grad | 1 | 1 | Bryan Parno (1) |  |
 | Ioannis Gkioulekas | grad | 1 | 1 | Ioannis Gkioulekas (1) |  |
 | Ruben Martins | grad | 1 | 1 | Ruben Martins (1) |  |
@@ -10954,7 +10981,6 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Ari Lightman | grad | 1 | 1 | Ari Lightman (1) |  |
 | Aran Nayebi | grad | 1 | 1 | Nayebi (1) |  |
 | Riccardo Paccagnella | grad | 1 | 1 | Paccagnella (1) |  |
-| Scott Hudson | grad | 1 | 3 | Hudson (1) |  |
 | Antonella Palmese | grad | 1 | 1 | Palmese (1) |  |
 | Newell Washburn | grad | 1 | 1 | Washburn (1) |  |
 | Noel Walkington | grad | 1 | 1 | Walkington (1) |  |
@@ -10965,6 +10991,7 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Richard Scheines | grad | 1 | 1 | Scheines (1) |  |
 | Chris Genovese | grad | 1 | 2 | Genovese (1) |  |
 | Erica Cochran Hameen | grad | 1 | 1 | Erica Cochran Hameen (1) |  |
+| Jared Abraham | grad | 1 | 2 | Abraham (1) |  |
 | Matthew Huber | grad | 1 | 1 | Huber (1) |  |
 | Nathan Sawyer | grad | 1 | 1 | Sawyer (1) |  |
 | Frank Pfenning | grad | 1 | 1 | Frank Pfenning (1) |  |
@@ -10979,7 +11006,6 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Cosma Shalizi | tenured | 1 | 2 | Shalizi (1) |  |
 | Anupam Gupta | tenured | 1 | 2 | Anupam Gupta (1) |  |
 | Raj Reddy | tenured | 1 | 1 | Reddy (1) |  |
-| Brandon Lucia | tenured | 1 | 2 | Brandon Lucia (1) |  |
 | Chad Schafer | tenured | 1 | 2 | Chad Schafer (1) |  |
 | Will Townes | tenured | 1 | 1 | Will Townes (1) |  |
 | Dmitry Kramkov | tenured | 1 | 1 | Kramkov (1) |  |
@@ -10994,7 +11020,6 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Weina Wang | upper | 0 | 0 |  |  |
 | Mark Budnik | upper | 0 | 0 |  |  |
 | Ed Wojciechowski | grad | 0 | 0 |  |  |
-| Julia Poepping | grad | 0 | 0 |  |  |
 | Sara Gauntner | grad | 0 | 0 |  |  |
 | Justin Harvilla | grad | 0 | 0 |  |  |
 | Riccardo Schulz | grad | 0 | 1 |  |  |
@@ -11038,7 +11063,6 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Sarah Hae-In Idzik | grad | 0 | 0 |  |  |
 | Deepa Nair | grad | 0 | 0 |  |  |
 | Divakaran Liginlal | grad | 0 | 0 |  |  |
-| Shihong Huang | grad | 0 | 0 |  |  |
 | Jeremy Ficca | grad | 0 | 0 |  |  |
 | Tommy CheeMou Yang | grad | 0 | 0 |  |  |
 | Yoko Sekino-Bové | grad | 0 | 0 |  |  |
@@ -11221,7 +11245,6 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | James Whipple | grad | 0 | 0 |  |  |
 | Carla Bevins | grad | 0 | 0 |  |  |
 | Gaoqing Zhang | grad | 0 | 0 |  |  |
-| Jim Jen | grad | 0 | 0 |  |  |
 | Alicia Gorman | grad | 0 | 0 |  |  |
 | Anne Bock | grad | 0 | 0 |  |  |
 | Brandon Bowman | grad | 0 | 0 |  |  |
@@ -11286,7 +11309,6 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Hasan Demirkoparan | grad | 0 | 0 |  |  |
 | Diane Shaw | grad | 0 | 0 |  |  |
 | Francesca Torello | grad | 0 | 0 |  |  |
-| Gloria Chang | grad | 0 | 0 |  |  |
 | Jongwan Kwon | grad | 0 | 0 |  |  |
 | Joshua Bard | grad | 0 | 0 |  |  |
 | Lori Claus | grad | 0 | 0 |  |  |
@@ -11388,7 +11410,6 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Daragh Byrne | grad | 0 | 0 |  |  |
 | Garret Wood-Sternburgh | grad | 0 | 0 |  |  |
 | Heather Workinger | grad | 0 | 0 |  |  |
-| Jared Abraham | grad | 0 | 1 |  |  |
 | Jimmy Wei-Chun Cheng | grad | 0 | 0 |  |  |
 | Joel McCullough | grad | 0 | 0 |  |  |
 | Kristen Kurland | grad | 0 | 0 |  |  |
@@ -11564,36 +11585,36 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 
 | Answer | Tier | Since 2023-12-10 | All time | Top alias | Flag |
 |---|---|---|---|---|---|
-| College of Engineering | freshman | 369 | 506 | Engineering (191, cap) |  |
-| School of Computer Science | freshman | 292 | 401 | CMU SCS (170) |  |
-| Economics | grad | 206 | 282 | Econ (179) | common, but tiered grad; mostly via the one-word alias "Econ", check it means this |
-| Mechanical Engineering | upper | 119 | 185 | Mechanical Engineering (115) |  |
-| Tepper School of Business | freshman | 104 | 134 | Business School (60) |  |
-| Electrical and Computer Engineering | freshman | 100 | 152 | Electrical and Computer Engineering (38) |  |
+| College of Engineering | freshman | 372 | 509 | Engineering (193, cap) |  |
+| School of Computer Science | freshman | 293 | 402 | CMU SCS (170) |  |
+| Economics | grad | 207 | 283 | Econ (180) | common, but tiered grad; mostly via the one-word alias "Econ", check it means this |
+| Mechanical Engineering | upper | 122 | 188 | Mechanical Engineering (118) |  |
+| Tepper School of Business | freshman | 106 | 136 | Business School (60) |  |
+| Electrical and Computer Engineering | freshman | 103 | 155 | Electrical and Computer Engineering (41) |  |
 | School of Architecture | upper | 84 | 196 | School of Architecture (52) |  |
-| Mellon College of Science | tryhard | 75 | 102 | Mellon College of Science (56) |  |
+| Mellon College of Science | tryhard | 76 | 103 | Mellon College of Science (57) |  |
 | Department of Chemistry | grad | 69 | 89 | Chem (63, cap) | common, but tiered grad; mostly via the one-word alias "Chem", check it means this |
 | School of Design | upper | 66 | 103 | CMU Design (35) |  |
-| School of Art | grad | 64 | 83 | School of Art (45) | common, but tiered grad |
+| School of Art | grad | 65 | 84 | School of Art (46) | common, but tiered grad |
 | Department of Mathematical Sciences | upper | 62 | 78 | Math Department (47) |  |
 | Department of Statistics & Data Science | upper | 62 | 84 | Stat (43, cap) |  |
 | Civil and Environmental Engineering | upper | 57 | 77 | Civil Engineering (37) |  |
-| Robotics Institute | upper | 53 | 74 | Robotics Institute (34) |  |
-| Biomedical Engineering | upper | 48 | 75 | Biomedical Engineering (32) |  |
+| Robotics Institute | upper | 52 | 73 | Robotics Institute (33) |  |
+| Biomedical Engineering | upper | 49 | 76 | Biomedical Engineering (33) |  |
 | School of Drama | freshman | 46 | 55 | School of Drama (46) |  |
 | School of Music | grad | 44 | 58 | School of Music (30) |  |
+| Information Systems Program | tenured | 44 | 61 | IS Program (35) |  |
 | College of Fine Arts | tryhard | 41 | 51 | College of Fine Arts (35) |  |
 | Chemical Engineering | upper | 40 | 66 | Chemical Engineering (37) |  |
-| Information Systems Program | tenured | 39 | 56 | IS Program (33) |  |
-| Heinz College of Information Systems and Public Policy | tryhard | 38 | 70 | Heinz College (38) |  |
-| Materials Science and Engineering | upper | 31 | 58 | MatSci (16) |  |
+| Heinz College of Information Systems and Public Policy | tryhard | 37 | 69 | Heinz College (37) |  |
+| Materials Science and Engineering | upper | 32 | 59 | MatSci (16) |  |
 | BXA Intercollege Degree Programs | grad | 23 | 26 | BXA Program (23) |  |
-| School of Public Policy & Management | tenured | 23 | 46 | Public Policy (20) |  |
+| School of Public Policy & Management | tenured | 23 | 48 | Public Policy (20) |  |
 | Department of Physics | grad | 16 | 28 | Physics Department (14) |  |
 | Computer Science Department | freshman | 14 | 15 | Computer Science Department (14) |  |
 | Dietrich College of Humanities and Social Sciences | freshman | 11 | 15 | Dietrich School (11) |  |
+| Machine Learning Department | tryhard | 9 | 12 | Machine Learning Department (9) |  |
 | Department of Biological Sciences | grad | 9 | 9 | Bio Department (5) |  |
-| Machine Learning Department | tryhard | 8 | 11 | Machine Learning Department (8) |  |
 | Engineering and Public Policy | grad | 8 | 17 | Engineering and Public Policy (7) |  |
 | Language Technologies Institute | upper | 7 | 14 | Language Technologies Institute (7) |  |
 | Entertainment Technology Center | grad | 7 | 12 | Entertainment Technology Center (7) |  |
@@ -11603,14 +11624,14 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Information Networking Institute | grad | 5 | 7 | Information Networking Institute (5) |  |
 | Department of History | grad | 5 | 7 | History Department (5) |  |
 | Department of Philosophy | grad | 5 | 12 | Philosophy Department (5) |  |
+| Department of Social and Decision Sciences | grad | 4 | 9 | Decision Sciences (3) |  |
 | Department of Psychology | grad | 3 | 6 | Department of Psychology (1) |  |
-| Department of Social and Decision Sciences | grad | 3 | 8 | Decision Sciences (2) |  |
 | Human-Computer Interaction Institute | upper | 2 | 3 | Human-Computer Interaction Institute (2) |  |
 | School of Information Systems & Management | grad | 2 | 5 | ISM (1) |  |
 | Department of Languages, Cultures & Applied Linguistics | tenured | 2 | 2 | LCAL (1) |  |
+| Hunt Institute for Botanical Documentation | tenured | 2 | 2 | Hunt Institute for Botanical Documentation (2) |  |
 | Carnegie Mellon Institute for Strategy & Technology | tenured | 1 | 9 | IPS (1) |  |
 | Neuroscience Institute | tenured | 1 | 1 | NI (1) |  |
-| Hunt Institute for Botanical Documentation | tenured | 1 | 1 | Hunt Institute for Botanical Documentation (1) |  |
 | Steinbrenner Institute for Environmental Education and Research | tenured | 1 | 1 | Steinbrenner Institute (1) |  |
 | Software and Societal Systems Department | grad | 0 | 0 |  |  |
 | CyLab Security and Privacy Institute | grad | 0 | 0 |  |  |
@@ -11628,7 +11649,7 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Smart People | upper | 27 | 34 | Smart People (27) |  |
 | Anya | tenured | 12 | 16 | Anya (12) | common, but tiered tenured |
 | The Last Lecture | freshman | 4 | 5 | The Last Lecture (4) |  |
-| Jeopardy! | grad | 3 | 5 | Jeopardy! (3) |  |
+| Jeopardy! | grad | 4 | 6 | Jeopardy! (4) |  |
 | The Dark Knight Rises | freshman | 2 | 7 | Batman (2) |  |
 | This Is Us | upper | 2 | 2 | This Is Us (2) |  |
 | Lo and Behold, Reveries of the Connected World | tenured | 2 | 2 | Lo and Behold (2) |  |
@@ -11676,29 +11697,29 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 
 | Answer | Tier | Since 2023-12-10 | All time | Top alias | Flag |
 |---|---|---|---|---|---|
-| Quiet floor | freshman | 48 | 68 | 3rd floor (26) |  |
+| Quiet floor | freshman | 50 | 70 | 3rd floor (28) |  |
 | IDeATe | freshman | 40 | 67 | IDeATe (35) |  |
-| Hunt Institute for Botanical Documentation | grad | 17 | 17 | 5th floor (15) | common, but tiered grad |
+| Hunt Institute for Botanical Documentation | grad | 19 | 19 | 5th floor (15) | common, but tiered grad |
+| Hunt Library Gallery | upper | 16 | 20 | Exhibit (9) |  |
 | Technology lending | grad | 16 | 22 | Chargers (9) | common, but tiered grad |
 | Group study rooms | upper | 14 | 19 | Study rooms (14) |  |
-| Hunt Library Gallery | upper | 13 | 17 | Exhibit (7) |  |
 | Bloomberg Terminals | tenured | 13 | 15 | Bloomberg (13) | common, but tiered tenured; mostly via the one-word alias "Bloomberg", check it means this |
 | Books | upper | 12 | 14 | Book (11, cap) |  |
 | Fabrication Lab | grad | 10 | 13 | Makerspace (9) |  |
+| Maggie Murph Cafe | freshman | 9 | 11 | Coffee (8, cap) |  |
 | The Fridge | scotty | 9 | 10 | The Fridge (9) |  |
 | Computer clusters | upper | 8 | 9 | Computer clusters (8) |  |
 | Laser cutters | upper | 7 | 13 | Laser cutting (3) |  |
+| University Archives | tryhard | 5 | 5 | University Archives (4) |  |
 | 3D printers | upper | 5 | 14 | 3D printing (3) |  |
 | Whiteboard tables | upper | 5 | 19 | Whiteboard (4) |  |
 | Woodshop | grad | 5 | 11 | Wood shop (3) |  |
 | Sci Fi Station | tenured | 5 | 6 | Sci-fi (5) |  |
 | Course reserves | tenured | 5 | 8 | Reserves (5) |  |
-| Maggie Murph Cafe | freshman | 4 | 6 | Coffee (3, cap) | tiered Freshman, but rarely mentioned; mostly via the one-word alias "Coffee", check it means this |
-| University Archives | tryhard | 4 | 4 | University Archives (3) |  |
 | Physical Computing Lab | upper | 2 | 2 | Soldering (2) |  |
 | Elevator | upper | 2 | 4 | Elevator (1, cap) |  |
 | Video Collection | grad | 2 | 6 | Movies (1, cap) |  |
-| Ideation | tenured | 2 | 5 | Ideation (2) |  |
+| Ideation | tenured | 2 | 6 | Ideation (2) |  |
 | Soft Technologies Studio | tenured | 2 | 2 | Sewing Lab (1) |  |
 | Printers | upper | 1 | 6 | Scanners (1) |  |
 | Study carrels | upper | 1 | 2 | Carrels (1) |  |
@@ -11717,13 +11738,14 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 
 | Answer | Tier | Since 2023-12-10 | All time | Top alias | Flag |
 |---|---|---|---|---|---|
-| The Fence | tryhard | 240 | 298 | The Fence (240) |  |
+| The Fence | tryhard | 244 | 302 | The Fence (244) |  |
 | Walking to the Sky | freshman | 11 | 13 | Walking to the Sky (9) |  |
 | College of Fine Arts Niches | tenured | 4 | 4 | Niches (4) |  |
 | Riders No. 2 | tenured | 4 | 5 | Riders (4) |  |
 | Kraus Campo | upper | 3 | 3 | Kraus Campo (2) |  |
 | Untitled Core Sample (THE FENCE) | tenured | 2 | 2 | Core Sample (2) |  |
 | Snowmen | grad | 1 | 1 | Snowmen (1) |  |
+| Four Birds | tenured | 1 | 1 | Four Birds (1) |  |
 | Curtains | tenured | 1 | 1 | Curtains (1) |  |
 | Doherty Stairs | tenured | 1 | 1 | Doherty stairwell (1) |  |
 | Scotty statue | freshman | 0 | 0 |  |  |
@@ -11735,7 +11757,6 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | peace garden | grad | 0 | 0 |  |  |
 | University Center Mural | grad | 0 | 0 |  |  |
 | Inverted Dancer | tenured | 0 | 0 |  |  |
-| Four Birds | tenured | 0 | 0 |  |  |
 | Descansa Espíritus | tenured | 0 | 0 |  |  |
 | Cloud Window | tenured | 0 | 0 |  |  |
 | Good Thoughts, Good Words, Good Deeds | tenured | 0 | 0 |  |  |
@@ -11765,18 +11786,18 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 
 | Answer | Tier | Since 2023-12-10 | All time | Top alias | Flag |
 |---|---|---|---|---|---|
-| Tepper 2700 | tenured | 15 | 15 | Tepper 2700 (11) | common, but tiered tenured |
-| Rangos Ballroom | tryhard | 8 | 10 | Rangos 2 (4) |  |
-| Simmons Auditorium | upper | 7 | 9 | Simmons Auditorium (4) |  |
-| Wean Hall 7500 | freshman | 4 | 6 | Wean 7500 (3) |  |
-| Tepper 2611 | tenured | 4 | 4 | TEP 2611 (4) |  |
+| Tepper 2700 | tenured | 33 | 33 | Tepper 2700 (26) | common, but tiered tenured |
+| Rangos Ballroom | tryhard | 13 | 15 | Rangos 2 (6) |  |
+| Tepper 2611 | tenured | 12 | 12 | Tepper 2611 (8) | common, but tiered tenured |
+| Simmons Auditorium | upper | 11 | 13 | Simmons Auditorium (5) |  |
+| Wean Hall 7500 | freshman | 6 | 8 | Wean 7500 (4) |  |
+| McConomy Auditorium | freshman | 6 | 6 | McConomy Auditorium (6) |  |
 | Rashid Auditorium | upper | 3 | 3 | Gates 4401 (2) |  |
 | CIC 1201 | tenured | 3 | 3 | CIC 1201 (3) |  |
 | Porter Hall 100 | upper | 2 | 2 | Porter Hall 100 (1) |  |
+| Doherty Hall 2315 | upper | 2 | 3 | Doherty 2315 (1) |  |
 | Breed Hall | grad | 2 | 4 | Margaret Morrison 103 (1) |  |
 | Doherty Hall 2210 | freshman | 1 | 1 | DH 2210 (1) |  |
-| McConomy Auditorium | freshman | 1 | 1 | McConomy Auditorium (1) |  |
-| Doherty Hall 2315 | upper | 1 | 2 | DH 2315 (1) |  |
 | Doherty Hall A302 | upper | 1 | 1 | Doherty A302 (1) |  |
 | Mellon Auditorium (Posner A35) | grad | 1 | 1 | POS A35 (1) |  |
 | Doherty Hall 1212 | grad | 1 | 1 | Doherty 1212 (1) |  |
@@ -11814,24 +11835,24 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 |---|---|---|---|---|---|
 | CFA | upper | 160 | 231 | CFA (160) |  |
 | INI | tenured | 78 | 110 | INI (78) | common, but tiered tenured |
-| CUC | tryhard | 48 | 62 | CUC (48) |  |
+| CUC | tryhard | 58 | 72 | CUC (58) |  |
 | CA | tenured | 48 | 65 | CA (48) | common, but tiered tenured |
+| TEP | upper | 31 | 31 | TEP (31) |  |
 | NSH | upper | 21 | 27 | NSH (21) |  |
 | HL | grad | 16 | 17 | HL (16) | common, but tiered grad |
 | SEI | tenured | 16 | 19 | SEI (16) | common, but tiered tenured |
 | TCS | grad | 13 | 14 | TCS (13) | common, but tiered grad |
 | GHC | freshman | 12 | 13 | GHC (12) |  |
-| TEP | upper | 9 | 9 | TEP (9) |  |
-| WEH | freshman | 6 | 6 | WEH (6) |  |
 | PH | upper | 6 | 6 | PH (6) |  |
 | CIC | grad | 6 | 7 | CIC (6) |  |
 | III | tenured | 6 | 9 | III (6) |  |
 | DH | freshman | 5 | 5 | DH (5) |  |
 | MI | grad | 5 | 8 | MI (5) |  |
 | HOA | tenured | 5 | 5 | HOA (5) |  |
-| GYM | tenured | 5 | 7 | GYM (5) |  |
+| GYM | tenured | 5 | 6 | GYM (5) |  |
 | SH | grad | 4 | 4 | SH (4) |  |
 | PTC | tenured | 4 | 5 | PTC (4) |  |
+| WEH | freshman | 3 | 3 | WEH (3) | tiered Freshman, but rarely mentioned |
 | HBH | grad | 3 | 3 | HBH (3) |  |
 | SC | grad | 3 | 3 | SC (3) |  |
 | WH | tenured | 3 | 3 | WH (3) |  |
@@ -11862,16 +11883,16 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 
 | Answer | Tier | Since 2023-12-10 | All time | Top alias | Flag |
 |---|---|---|---|---|---|
-| The Cut | freshman | 44 | 62 | The Cut (44) |  |
-| The Mall | freshman | 13 | 15 | The Mall (13) |  |
+| The Cut | freshman | 51 | 69 | The Cut (51) |  |
+| The Mall | freshman | 15 | 17 | The Mall (15) |  |
 | Mudge pond | tenured | 4 | 4 | Koi pond (3) |  |
 | Kraus Campo | tryhard | 3 | 3 | Kraus Campo (2) |  |
 | CFA Lawn | upper | 3 | 3 | CFA Lawn (2) |  |
 | Gesling Stadium | upper | 3 | 5 | Gesling Stadium (2) |  |
+| Legacy Plaza | grad | 3 | 3 | Legacy Plaza (3) |  |
 | CUC colonnade | tenured | 3 | 5 | Colonnade (3) |  |
-| Legacy Plaza | grad | 2 | 2 | Legacy Plaza (2) |  |
+| Merson Courtyard | upper | 2 | 2 | Merson Courtyard (1) |  |
 | CMU tennis courts | tenured | 2 | 2 | Tennis court (2) |  |
-| Merson Courtyard | upper | 1 | 1 | Merson (1) |  |
 | Randy Pausch Bridge | upper | 0 | 0 |  |  |
 | Baker Hall lawn | upper | 0 | 0 |  |  |
 | Peace Garden | grad | 0 | 0 |  |  |
@@ -11901,26 +11922,27 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 
 | Answer | Tier | Since 2023-12-10 | All time | Top alias | Flag |
 |---|---|---|---|---|---|
-| ATMs | tenured | 95 | 296 | Bank (95) | common, but tiered tenured; mostly via the one-word alias "Bank", check it means this |
+| ATMs | tenured | 101 | 302 | Bank (101) | common, but tiered tenured; mostly via the one-word alias "Bank", check it means this |
 | Wiegand Gym | upper | 21 | 29 | CUC gym (11) |  |
 | Entropy+ | upper | 20 | 39 | Entropy (18) |  |
 | Postal Services | upper | 18 | 29 | Mailroom (8) |  |
 | CPDC study rooms | tenured | 18 | 23 | Career center (18) | common, but tiered tenured |
+| University Store | upper | 16 | 25 | University Store (9) |  |
 | Fitness Center | upper | 13 | 24 | Fitness Center (8) |  |
-| University Store | upper | 12 | 21 | University Store (5) |  |
-| Information Desk | grad | 8 | 11 | Info desk (4) | common, but tiered grad |
+| Rangos Ballroom | freshman | 11 | 13 | Rangos 2 (6) |  |
+| Danforth Lounge | grad | 9 | 9 | Danforth (4) | common, but tiered grad |
+| Information Desk | grad | 8 | 11 | Info desk (4) |  |
+| Center for Student Diversity & Inclusion | tenured | 8 | 9 | Center for Student Diversity & Inclusion (6) |  |
 | Swimming pool | upper | 7 | 8 | Swimming pool (7) |  |
-| Wright-Rogal Chapel | grad | 7 | 8 | Chapel (7) | common, but tiered grad; mostly via the one-word alias "Chapel", check it means this |
-| Rangos Ballroom | freshman | 6 | 8 | Rangos 2 (4) |  |
+| Connan Room | grad | 7 | 7 | Connan (5) |  |
+| Wright-Rogal Chapel | grad | 7 | 8 | Chapel (7) |  |
+| McConomy Auditorium | freshman | 6 | 6 | McConomy Auditorium (6) |  |
+| Black Chairs | tryhard | 6 | 7 | Black Chairs (6) |  |
 | Graduate Student Lounge | tenured | 6 | 9 | Graduate Student Lounge (2) |  |
 | Marketplace | tenured | 6 | 11 | Marketplace (6, cap) |  |
-| Center for Student Diversity & Inclusion | tenured | 6 | 7 | Center for Student Diversity & Inclusion (4) |  |
 | Schatz Dining Room | upper | 5 | 7 | Schatz Dining Hall (5) |  |
-| Black Chairs | tryhard | 4 | 5 | Black Chairs (4) |  |
 | Tartan Ink | grad | 4 | 9 | Tartan Ink (3) |  |
 | Group exercise studio | tenured | 4 | 12 | Dance studio (2) |  |
-| Connan Room | grad | 3 | 3 | Connan Room (2) |  |
-| Danforth Lounge | grad | 3 | 3 | Danforth (3) |  |
 | Scotland Yard | scotty | 3 | 7 | Scotland Yard (1) |  |
 | Skibo Café | upper | 2 | 2 | Skibo Café (2) |  |
 | Squash courts | grad | 2 | 3 | Squash courts (1) |  |
@@ -11928,9 +11950,8 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Tartan Collaborative Commons | tenured | 2 | 2 | Tartan Collaborative Commons (1) |  |
 | Studio B | tenured | 2 | 3 | Studio B (2) |  |
 | Art Store | tenured | 2 | 7 | Art Store (2) |  |
-| McConomy Auditorium | freshman | 1 | 1 | McConomy Auditorium (1) | tiered Freshman, but rarely mentioned |
 | Activities Room | tenured | 1 | 2 | Activities Room (1) |  |
-| General Motors Room | tenured | 1 | 1 | General Motors (1) |  |
+| General Motors Room | tenured | 1 | 2 | General Motors (1) |  |
 | Prayer Room | tenured | 1 | 3 | Prayer Room (1) |  |
 | Student organization offices | tenured | 1 | 1 | Tartan office (1) |  |
 | Kirr Commons | upper | 0 | 0 |  |  |
@@ -11953,11 +11974,11 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 
 | Answer | Tier | Since 2023-12-10 | All time | Top alias | Flag |
 |---|---|---|---|---|---|
-| Farnam Jahanian | freshman | 114 | 132 | Farnam (80) |  |
-| Jared Cohon | freshman | 15 | 16 | Jared L. Cohon (12) |  |
-| Angel Jordan | tenured | 11 | 17 | Jordan (11) | common, but tiered tenured; mostly via the one-word alias "Jordan", check it means this |
-| Jim Garrett | upper | 7 | 9 | Garrett (6) |  |
-| Nathan Urban | tenured | 6 | 7 | Urban (6, cap) |  |
+| Farnam Jahanian | freshman | 116 | 134 | Farnam (80) |  |
+| Angel Jordan | tenured | 12 | 18 | Jordan (12) | common, but tiered tenured; mostly via the one-word alias "Jordan", check it means this |
+| Jim Garrett | upper | 9 | 11 | Garrett (7) |  |
+| Nathan Urban | tenured | 6 | 7 | Urban (6, cap) | common, but tiered tenured; mostly via the one-word alias "Urban", check it means this |
+| Jared Cohon | freshman | 5 | 6 | Jared Cohon (3) |  |
 | Richard Cyert | upper | 2 | 2 | Dick Cyert (2) |  |
 | Subra Suresh | upper | 2 | 3 | Subra Suresh (1) |  |
 | Daniel Berg | tenured | 1 | 1 | Berg (1) |  |
@@ -11981,19 +12002,19 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Answer | Tier | Since 2023-12-10 | All time | Top alias | Flag |
 |---|---|---|---|---|---|
 | Georgia Tech | tenured | 106 | 144 | Georgia Tech (104) | common, but tiered tenured |
-| Johns Hopkins University | upper | 85 | 108 | JHU (55) |  |
+| Johns Hopkins University | upper | 89 | 112 | JHU (55) |  |
 | USC | tenured | 83 | 112 | USC (78) | common, but tiered tenured |
 | Purdue University | tenured | 81 | 90 | Purdue (81) | common, but tiered tenured; mostly via the one-word alias "Purdue", check it means this |
 | NYU | freshman | 51 | 66 | NYU (51) |  |
 | Yale University/Yale | tenured | 48 | 51 | Yale (48) | common, but tiered tenured; mostly via the one-word alias "Yale", check it means this |
+| Case Western Reserve University | freshman | 41 | 47 | Case (23, cap) |  |
 | University of Chicago | freshman | 40 | 42 | University of Chicago (22) |  |
-| Case Western Reserve University | freshman | 35 | 41 | Case (17, cap) |  |
-| University of Pittsburgh | tryhard | 33 | 42 | University of Pittsburgh (32) |  |
+| University of Pittsburgh | tryhard | 34 | 43 | University of Pittsburgh (33) |  |
 | Georgetown University | tenured | 27 | 28 | Georgetown (26) | common, but tiered tenured; mostly via the one-word alias "Georgetown", check it means this |
 | Illinois Tech | tenured | 20 | 21 | IIT (17) | common, but tiered tenured; mostly via the one-word alias "IIT", check it means this |
 | Washington University in St. Louis | upper | 18 | 23 | WashU (17) |  |
 | Emory University | upper | 13 | 17 | Emory (13) |  |
-| Penn State/Penn State University/Pennsylvania State University/PSU | grad | 13 | 16 | PSU (12) | common, but tiered grad; mostly via the one-word alias "PSU", check it means this |
+| Penn State/Penn State University/Pennsylvania State University/PSU | grad | 13 | 17 | PSU (12) | common, but tiered grad; mostly via the one-word alias "PSU", check it means this |
 | University at Buffalo | tenured | 8 | 10 | Buffalo (6) | common, but tiered tenured; mostly via the one-word alias "Buffalo", check it means this |
 | Lehigh University | tenured | 5 | 5 | Lehigh (5) |  |
 | Notre Dame | scotty | 5 | 12 | Notre Dame (5) |  |
@@ -12002,16 +12023,18 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Michigan State University | tenured | 4 | 4 | Michigan State University (2) |  |
 | Thiel College | grad | 3 | 3 | Thiel (3) |  |
 | Ithaca College | tenured | 3 | 8 | Ithaca (3) |  |
-| West Virginia University | tenured | 3 | 4 | West Virginia (2) |  |
 | University of Cincinnati | tenured | 3 | 3 | Cincinnati (2) |  |
+| Dickinson College | tenured | 2 | 2 | Dickinson College (1) |  |
+| Ursinus College | tenured | 2 | 2 | Ursinus College (1) |  |
+| West Virginia University | tenured | 2 | 4 | West Virginia (1) |  |
 | Drexel University | tenured | 2 | 3 | Drexel (2) |  |
 | Duquesne University | grad | 1 | 1 | Duquesne University (1) |  |
 | La Roche University | grad | 1 | 1 | La Roche (1) |  |
-| Dickinson College | tenured | 1 | 1 | Dickinson College (1) |  |
-| Ursinus College | tenured | 1 | 1 | Ursinus College (1) |  |
 | Mount Union | tenured | 1 | 1 | Mount Union (1) |  |
+| John Carroll University | tenured | 1 | 1 | John Carroll (1) |  |
 | North Central College | tenured | 1 | 3 | North Central (1) |  |
 | NC State | tenured | 1 | 4 | NC State (1) |  |
+| University of Akron | tenured | 1 | 1 | Akron (1) |  |
 | University of Detroit | tenured | 1 | 2 | Detroit (1) |  |
 | Adrian College | tenured | 1 | 2 | Adrian (1) |  |
 | University of Toledo/Toledo | tenured | 1 | 2 | Toledo (1) |  |
@@ -12022,7 +12045,7 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Washington & Jefferson College | grad | 0 | 0 |  |  |
 | Waynesburg University | grad | 0 | 0 |  |  |
 | Bethany College | grad | 0 | 0 |  |  |
-| Saint Vincent College | grad | 0 | 0 |  |  |
+| Saint Vincent College | grad | 0 | 1 |  |  |
 | Geneva College | grad | 0 | 3 |  |  |
 | Allegheny College | grad | 0 | 0 |  |  |
 | Penn State Behrend | grad | 0 | 0 |  |  |
@@ -12032,7 +12055,6 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | McDaniel College | tenured | 0 | 0 |  |  |
 | TCU | tenured | 0 | 2 |  |  |
 | Fordham University | tenured | 0 | 0 |  |  |
-| John Carroll University | tenured | 0 | 0 |  |  |
 | Hiram College | tenured | 0 | 0 |  |  |
 | Oberlin College | tenured | 0 | 0 |  |  |
 | University of Dayton | tenured | 0 | 0 |  |  |
@@ -12047,7 +12069,6 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | SUNY Brockport | tenured | 0 | 0 |  |  |
 | College of the Holy Cross | tenured | 0 | 0 |  |  |
 | Xavier University | tenured | 0 | 0 |  |  |
-| University of Akron | tenured | 0 | 0 |  |  |
 | Wittenberg University | tenured | 0 | 0 |  |  |
 | Davis & Elkins College | tenured | 0 | 0 |  |  |
 | Juniata College | tenured | 0 | 0 |  |  |
@@ -12061,14 +12082,17 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 
 | Answer | Tier | Since 2023-12-10 | All time | Top alias | Flag |
 |---|---|---|---|---|---|
-| School of Computer Science | upper | 81 | 104 | School of Computer Science (78) |  |
+| School of Computer Science | upper | 82 | 105 | School of Computer Science (79) |  |
 | University Center | tryhard | 11 | 19 | University Center (11) |  |
-| College of Humanities and Social Sciences | upper | 8 | 10 | College of Humanities and Social Sciences (8) |  |
+| College of Humanities and Social Sciences | upper | 9 | 11 | College of Humanities and Social Sciences (9) |  |
 | Carnegie Institute of Technology | freshman | 5 | 6 | Carnegie Institute of Technology (5) |  |
 | Department of Modern Languages | grad | 5 | 6 | Modern Languages Department (5) | common, but tiered grad |
 | New House | grad | 4 | 4 | New House (4) |  |
 | Mellon Institute of Industrial Research | upper | 1 | 1 | Mellon Institute of Industrial Research (1) |  |
 | Graduate School of Industrial Administration | upper | 1 | 1 | Graduate School of Industrial Administration (1) |  |
+| School of Science and Technology | tenured | 1 | 1 | School of Applied Science (1) |  |
+| School of Applied Design | tenured | 1 | 1 | School of Applied Design (1) |  |
+| School of Applied Industries | tenured | 1 | 1 | School of Applied Industries (1) |  |
 | College Club | tenured | 1 | 1 | College Club (1) |  |
 | Carnegie Technical Schools | upper | 0 | 0 |  |  |
 | School of Urban and Public Affairs | grad | 0 | 0 |  |  |
@@ -12083,8 +12107,6 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Institute for Software Research | grad | 0 | 2 |  |  |
 | Margaret Morrison Carnegie School for Women | grad | 0 | 0 |  |  |
 | College of Engineering and Science | tenured | 0 | 0 |  |  |
-| School of Science and Technology | tenured | 0 | 0 |  |  |
-| School of Applied Design | tenured | 0 | 0 |  |  |
 | School of Fine and Applied Arts | tenured | 0 | 0 |  |  |
 | Division of the Arts | tenured | 0 | 0 |  |  |
 | Department of Painting and Illustration | tenured | 0 | 0 |  |  |
@@ -12102,7 +12124,6 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Science Futures Building | tenured | 0 | 0 |  |  |
 | Department of Drama | tenured | 0 | 0 |  |  |
 | Department of Music | tenured | 0 | 0 |  |  |
-| School of Applied Industries | tenured | 0 | 0 |  |  |
 | Canterbury House | tenured | 0 | 0 |  |  |
 | Administration Building | tenured | 0 | 0 |  |  |
 | University Computer Center | tenured | 0 | 0 |  |  |
@@ -12119,11 +12140,11 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Answer | Tier | Since 2023-12-10 | All time | Top alias | Flag |
 |---|---|---|---|---|---|
 | Kenneth Griffin | upper | 24 | 24 | Ken Griffin (21) |  |
-| Andrew Carnegie | freshman | 20 | 23 | Andrew Carnegie (20) |  |
-| Jared Cohon | upper | 15 | 16 | Jared L. Cohon (12) |  |
+| Andrew Carnegie | freshman | 21 | 24 | Andrew Carnegie (21) |  |
 | Andrew Mellon | freshman | 6 | 6 | Andrew Mellon (5) |  |
 | David Tepper | freshman | 6 | 7 | David Tepper (6) |  |
-| Herbert Simon | upper | 5 | 7 | Simon (4) |  |
+| Herbert Simon | upper | 6 | 8 | Simon (5) |  |
+| Jared Cohon | upper | 5 | 6 | Jared Cohon (3) |  |
 | Henry Hillman | upper | 3 | 3 | Henry L. Hillman (3) |  |
 | Allen Newell | upper | 3 | 4 | Newell (2) |  |
 | Bill Gates | freshman | 2 | 2 | Bill Gates (2) |  |
@@ -12267,32 +12288,33 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 
 | Answer | Tier | Since 2023-12-10 | All time | Top alias | Flag |
 |---|---|---|---|---|---|
-| Sigma Eta Pi | tenured | 11 | 11 | SEP (10) | common, but tiered tenured; mostly via the one-word alias "SEP", check it means this |
+| Sigma Eta Pi | tenured | 27 | 27 | SEP (23) | common, but tiered tenured; mostly via the one-word alias "SEP", check it means this |
 | Theta Xi | tryhard | 8 | 10 | TX (8) |  |
 | Sigma Alpha Iota | tenured | 8 | 8 | SAI (8) | common, but tiered tenured; mostly via the one-word alias "SAI", check it means this |
 | Alpha Kappa Alpha | grad | 7 | 9 | AKA (7) | common, but tiered grad; mostly via the one-word alias "AKA", check it means this |
 | Kappa Sigma | upper | 5 | 6 | KS (3) |  |
+| Alpha Pi | tenured | 5 | 5 | Alpha Pi (5) | common, but tiered tenured |
 | Alpha Epsilon Delta | tenured | 4 | 4 | AED (3) |  |
-| Pi Kappa Alpha | freshman | 3 | 3 | Pi Kappa Alpha (3) |  |
+| Phi Delta Theta | upper | 3 | 3 | Phi Delta Theta (3) |  |
 | Alpha Chi Omega | upper | 3 | 3 | Alpha Chi Omega (2) |  |
 | Alpha Phi Omega | grad | 3 | 6 | APhiO (2) |  |
 | Kappa Alpha Theta | freshman | 2 | 3 | Theta (2) |  |
 | Sigma Nu | upper | 2 | 2 | Sigma Nu (2) |  |
+| Delta Gamma | upper | 2 | 2 | Delta Gamma (1) |  |
 | Triangle | tenured | 2 | 5 | Triangle (2) |  |
+| Pi Kappa Alpha | freshman | 1 | 1 | Pi Kappa Alpha (1) |  |
 | Sigma Phi Epsilon | freshman | 1 | 1 | Sigma Phi Epsilon (1) |  |
 | Alpha Epsilon Pi | upper | 1 | 1 | Alpha Epsilon Pi (1) |  |
 | Sigma Alpha Epsilon | upper | 1 | 1 | Sigma Alpha Epsilon (1) |  |
-| Phi Delta Theta | upper | 1 | 1 | Phi Delta Theta (1) |  |
 | Delta Upsilon | upper | 1 | 1 | Delta Upsilon (1) |  |
 | Alpha Sigma Phi | upper | 1 | 1 | Alpha Sigma Phi (1) |  |
-| Delta Gamma | upper | 1 | 1 | Delta Gamma (1) |  |
 | Delta Delta Delta | upper | 1 | 1 | Delta Delta Delta (1) |  |
+| Kappa Kappa Gamma | upper | 1 | 1 | Kappa Kappa Gamma (1) |  |
 | Alpha Phi | upper | 1 | 2 | A Phi (1) |  |
 | Sigma Chi | upper | 1 | 1 | Sigma Chi (1) |  |
 | Delta Sigma Theta | grad | 1 | 1 | DST (1) |  |
 | Omega Psi Phi | grad | 1 | 1 | Ques (1) |  |
 | Theta Sigma | tenured | 1 | 1 | Theta Sigma (1) |  |
-| Kappa Kappa Gamma | upper | 0 | 0 |  |  |
 | Delta Tau Delta | upper | 0 | 0 |  |  |
 | Beta Theta Pi | upper | 0 | 0 |  |  |
 | Kappa Delta Rho | grad | 0 | 0 |  |  |
@@ -12337,7 +12359,6 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Kappa Epsilon | tenured | 0 | 0 |  |  |
 | Sigma Tau | tenured | 0 | 0 |  |  |
 | Sigma Epsilon Phi | tenured | 0 | 0 |  |  |
-| Alpha Pi | tenured | 0 | 0 |  |  |
 | Alpha Theta Sigma | tenured | 0 | 0 |  |  |
 | Gamma Phi Sigma | tenured | 0 | 0 |  |  |
 | Kappa Phi Delta | tenured | 0 | 0 |  |  |
@@ -12359,19 +12380,19 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Answer | Tier | Since 2023-12-10 | All time | Top alias | Flag |
 |---|---|---|---|---|---|
 | Independent Musicians Organization | tenured | 149 | 185 | IMO (149) | common, but tiered tenured; mostly via the one-word alias "IMO", check it means this |
-| Scotch'n'Soda | freshman | 20 | 22 | Scotch'n'Soda (13) |  |
+| Scotch'n'Soda | freshman | 21 | 23 | Scotch'n'Soda (14) |  |
 | Carnegie Mellon Opera | tenured | 10 | 13 | Opera (10) | common, but tiered tenured; mostly via the one-word alias "Opera", check it means this |
-| Kiltie Band | freshman | 8 | 12 | Kiltie Band (7) |  |
+| Kiltie Band | freshman | 9 | 13 | Kiltie Band (8) |  |
 | Counterpoint | upper | 8 | 10 | Counterpoint (8) |  |
 | No Parking Players | grad | 6 | 8 | No Parking (6) | common, but tiered grad |
 | All University Orchestra | grad | 6 | 7 | AUO (4) | common, but tiered grad; mostly via the one-word alias "AUO", check it means this |
 | Carnegie Mellon Chorus | grad | 5 | 7 | Choir (5) |  |
 | Carnegie Mellon Jazz Orchestra | grad | 5 | 7 | Jazz Ensemble (3) |  |
+| The Originals | tryhard | 4 | 4 | The Originals (4) |  |
 | Soundbytes | upper | 4 | 4 | Soundbytes (2) |  |
 | Treblemakers | upper | 4 | 4 | Treblemakers (4) |  |
 | Saans | grad | 4 | 4 | Saans (4) |  |
 | Joyful Noise | scotty | 4 | 4 | Joyful Noise (4) |  |
-| The Originals | tryhard | 3 | 3 | The Originals (3) |  |
 | Deewane | upper | 3 | 3 | Deewane (3) |  |
 | Carnegie Mellon Wind Ensemble | grad | 3 | 4 | Wind Ensemble (3) |  |
 | Carnegie Mellon Philharmonic | upper | 2 | 3 | CMU Philharmonic (1) |  |
@@ -12402,23 +12423,24 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 
 | Answer | Tier | Since 2023-12-10 | All time | Top alias | Flag |
 |---|---|---|---|---|---|
-| Skiing | tenured | 25 | 27 | Ski (14) | common, but tiered tenured |
-| Baseball | grad | 20 | 30 | Baseball (20) | common, but tiered grad |
+| Skiing | tenured | 27 | 29 | Ski (14) | common, but tiered tenured |
 | Lacrosse | upper | 16 | 19 | Lax (13) |  |
+| Cheerleading | tenured | 13 | 17 | Cheer (13) | common, but tiered tenured; mostly via the one-word alias "Cheer", check it means this |
 | Ultimate Frisbee | tryhard | 12 | 16 | Frisbee (9) |  |
 | Ice hockey | upper | 12 | 13 | Hockey (9) |  |
+| Baseball | grad | 12 | 13 | Baseball (12, cap) | common, but tiered grad |
 | Soccer | freshman | 10 | 11 | Soccer (7, cap) |  |
+| Volleyball | upper | 10 | 12 | Volleyball (9, cap) |  |
 | Cycling | grad | 10 | 14 | Cycling (10) | common, but tiered grad |
 | Table tennis | tenured | 10 | 16 | Ping pong (8) | common, but tiered tenured |
-| Volleyball | upper | 9 | 11 | Volleyball (8, cap) |  |
-| Cheerleading | tenured | 9 | 13 | Cheer (9) | common, but tiered tenured; mostly via the one-word alias "Cheer", check it means this |
+| Football | freshman | 8 | 9 | Football (7, cap) |  |
+| Climbing | tenured | 8 | 11 | Rock climbing (8) |  |
 | Skateboarding | tenured | 8 | 19 | Skateboard (5) |  |
-| Football | freshman | 7 | 8 | Football (6, cap) |  |
 | Cross country | upper | 7 | 10 | Cross country (7) |  |
 | Tennis | upper | 7 | 11 | Tennis (7, cap) |  |
-| Softball | upper | 7 | 7 | Softball (7) |  |
-| Climbing | tenured | 7 | 10 | Rock climbing (7) |  |
+| Golf | upper | 6 | 8 | Golf (6, cap) |  |
 | Fencing | grad | 6 | 6 | Fencing (6) |  |
+| Softball | upper | 5 | 5 | Softball (5) |  |
 | Cricket | grad | 5 | 9 | Cricket (5) |  |
 | Esports | tenured | 5 | 9 | Esports (4) |  |
 | Basketball | freshman | 4 | 4 | Basketball (3, cap) |  |
@@ -12426,22 +12448,21 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Figure skating | grad | 4 | 4 | Skating (4) |  |
 | Powerlifting | tenured | 4 | 8 | Weightlifting (4) |  |
 | Track and field | upper | 3 | 8 | Track and field (3) |  |
-| Golf | upper | 3 | 5 | Golf (3, cap) |  |
+| Rowing | upper | 3 | 4 | Rowing (3) |  |
 | Sailing | tenured | 3 | 6 | Sailing (3) |  |
 | Racquetball | tenured | 3 | 3 | Racquetball (3) |  |
 | Tricking | tenured | 3 | 4 | Tricking (3) |  |
-| Rowing | upper | 2 | 3 | Rowing (2) |  |
+| Rugby | upper | 2 | 2 | Rugby (1) |  |
 | Badminton | grad | 2 | 4 | Badminton (2, cap) |  |
 | Karate | tenured | 2 | 2 | Karate (2) |  |
 | Taekwondo | tenured | 2 | 2 | Taekwondo (2) |  |
+| Wushu | tenured | 2 | 2 | Wushu (2) |  |
 | Historical European martial arts | tenured | 2 | 2 | Historical European martial arts (1) |  |
 | Running | tenured | 2 | 2 | Running (1, cap) |  |
-| Rugby | upper | 1 | 1 | Rugby (1) |  |
 | Squash | grad | 1 | 2 | Squash (1, cap) |  |
 | Triathlon | tenured | 1 | 2 | Triathlon (1) |  |
 | Pickleball | tenured | 1 | 1 | Pickleball (1, cap) |  |
 | Grappling | tenured | 1 | 1 | Grappling (1) |  |
-| Wushu | tenured | 1 | 1 | Wushu (1) |  |
 | Surfing | tenured | 1 | 3 | Surfing (1) |  |
 | Water polo | grad | 0 | 0 |  |  |
 | Roller hockey | tenured | 0 | 0 |  |  |
@@ -12458,13 +12479,13 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 
 | Answer | Tier | Since 2023-12-10 | All time | Top alias | Flag |
 |---|---|---|---|---|---|
-| The Tartan | freshman | 218 | 254 | Tartan (168) |  |
-| The Cut | grad | 44 | 62 | The Cut (44) | common, but tiered grad |
-| Dialog | tenured | 18 | 21 | Dialogue (11) | common, but tiered tenured; mostly via the one-word alias "Dialogue", check it means this |
+| The Tartan | freshman | 201 | 238 | Tartan (145) |  |
+| The Cut | grad | 51 | 69 | The Cut (51) | common, but tiered grad |
+| Dialog | tenured | 19 | 22 | Dialogue (12) | common, but tiered tenured; mostly via the one-word alias "Dialogue", check it means this |
 | readme | grad | 12 | 13 | readme (12) | common, but tiered grad |
 | WRCT | tryhard | 10 | 14 | WRCT (7) |  |
-| The Scottie | tenured | 3 | 3 | Scottie (3) |  |
-| Lemon | grad | 2 | 3 | Lemon (2) |  |
+| Lemon | grad | 5 | 6 | Lemon (5) |  |
+| The Scottie | tenured | 5 | 5 | Scottie (4) |  |
 | Natrat | tenured | 2 | 2 | Natrat (2) |  |
 | The Oakland Review | upper | 1 | 1 | The Oakland Review (1) |  |
 | The Carnegie Pulse | grad | 1 | 1 | The Pulse (1) |  |
@@ -12492,13 +12513,13 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | CMU Bhangra | upper | 5 | 5 | CMU Bhangra (3) |  |
 | KPDC | grad | 5 | 6 | K-Pop (3) | common, but tiered grad |
 | Infra Dance Company | upper | 3 | 5 | Infra (3) |  |
+| CMU Raasta | grad | 2 | 2 | Raasta (1) |  |
+| CMU Jiya | grad | 2 | 2 | Jiya (2) |  |
 | Carnegie Mellon Tricking Club | scotty | 2 | 2 | CMU Tricking (1) |  |
 | Street Styles | upper | 1 | 1 | Street Styles (1) |  |
-| CMU Raasta | grad | 1 | 1 | Raas (1) |  |
 | Tartan Salsa | grad | 0 | 0 |  |  |
 | CMU Sahara | grad | 0 | 0 |  |  |
 | CMU Abhinaya | grad | 0 | 1 |  |  |
-| CMU Jiya | grad | 0 | 0 |  |  |
 | Carnegie Mellon Dance Team | grad | 0 | 0 |  |  |
 | Helix Dance Crew | grad | 0 | 0 |  |  |
 | Soulstylz | grad | 0 | 2 |  |  |
@@ -12515,25 +12536,25 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 
 | Answer | Tier | Since 2023-12-10 | All time | Top alias | Flag |
 |---|---|---|---|---|---|
-| ScottyLabs | tryhard | 64 | 71 | ScottyLabs (59) |  |
-| Carnegie Mellon Racing | freshman | 25 | 32 | CMR (12) |  |
+| ScottyLabs | tryhard | 80 | 87 | ScottyLabs (73) |  |
+| Carnegie Mellon Racing | freshman | 35 | 42 | CMR (20) |  |
 | Quantum Computing at Carnegie Mellon | tenured | 25 | 35 | Quantum Computing (25) | common, but tiered tenured |
 | IEEE | grad | 21 | 23 | IEEE (21) | common, but tiered grad |
-| Robotics Club | freshman | 19 | 23 | Robotics Club (13) |  |
-| Game Creation Society | upper | 16 | 24 | Game Creation Society (11) |  |
+| Robotics Club | freshman | 20 | 24 | Robotics Club (13) |  |
+| Game Creation Society | upper | 17 | 25 | Game Creation Society (11) |  |
 | CMU Data Structures and Algorithms Club | tenured | 15 | 22 | Data Structures and Algorithms (15) | common, but tiered tenured |
-| ACM@CMU | grad | 12 | 18 | ACM@CMU (12) | common, but tiered grad |
-| TartanHacks | upper | 10 | 15 | TartanHacks (7, cap) |  |
+| TartanHacks | upper | 14 | 19 | TartanHacks (11, cap) |  |
 | Plaid Parliament of Pwning | scotty | 10 | 13 | PPP (9) | common, but tiered scotty; mostly via the one-word alias "PPP", check it means this |
 | Carnegie Mellon Artificial Intelligence Club | grad | 9 | 11 | CMU AI (5) | common, but tiered grad |
 | Carnegie Mellon Data Science Club | grad | 8 | 9 | Data Science Club (8) | common, but tiered grad |
 | Women@SCS | grad | 7 | 9 | Women in SCS (4) | common, but tiered grad |
-| AB Tech | tenured | 6 | 7 | AB Tech (6) | common, but tiered tenured |
+| AB Tech | tenured | 7 | 8 | AB Tech (7) | common, but tiered tenured |
+| ACM@CMU | grad | 5 | 21 | ACM@CMU (4) | common, but tiered grad |
 | National Society of Black Engineers | grad | 4 | 6 | NSBE (4) |  |
 | Carnegie Mellon Rocket Command | upper | 3 | 3 | Rocket Command (2) |  |
 | Computer Club | grad | 3 | 4 | Computer Club (3) |  |
 | Build18 | upper | 2 | 2 | Build18 (2) |  |
-| Carnegie Mellon Solar Racing | upper | 1 | 3 | Solar Racing (1) |  |
+| Carnegie Mellon Solar Racing | upper | 2 | 4 | Solar Racing (1) |  |
 | ChemE Car | grad | 1 | 1 | ChemE Car (1) |  |
 | American Society of Mechanical Engineers | grad | 1 | 1 | ASME (1) |  |
 | ColorStack at CMU | grad | 1 | 1 | ColorStack at CMU (1) |  |
@@ -12542,6 +12563,7 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Hack112 | grad | 1 | 1 | Hack112 (1) |  |
 | Embedded Systems Club | tenured | 1 | 1 | Embedded Systems Club (1) |  |
 | Theme Park Engineering Group | tenured | 1 | 1 | TPEG (1) |  |
+| American Society of Civil Engineers | tenured | 1 | 1 | American Society of Civil Engineers (1) |  |
 | Biomedical Engineering Society, Carnegie Mellon Chapter | tenured | 1 | 1 | Biomedical Engineering Society (1) |  |
 | Women in ECE | tenured | 1 | 1 | Women in ECE (1) |  |
 | ECE Outreach | tenured | 1 | 1 | ECE Outreach (1) |  |
@@ -12558,7 +12580,6 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Audio Engineering Society | tenured | 0 | 0 |  |  |
 | Automotive Mechanic Club | tenured | 0 | 0 |  |  |
 | American Indigenous Science and Engineering Society | tenured | 0 | 0 |  |  |
-| American Society of Civil Engineers | tenured | 0 | 0 |  |  |
 | Carnegie AI Safety Initiative | tenured | 0 | 2 |  |  |
 | CMU KSEA | tenured | 0 | 0 |  |  |
 | Computer Graphics & Animation Club | tenured | 0 | 1 |  |  |
@@ -12599,15 +12620,16 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 
 | Answer | Tier | Since 2023-12-10 | All time | Top alias | Flag |
 |---|---|---|---|---|---|
-| Stephen Schwartz | upper | 6 | 8 | Schwartz (6) |  |
+| Stephen Schwartz | upper | 7 | 9 | Schwartz (6) |  |
 | Josh Gad | grad | 2 | 3 | Josh Gad (1) |  |
 | René Auberjonois | tenured | 2 | 2 | René Auberjonois (2) |  |
+| Leslie Odom Jr. | freshman | 1 | 1 | Leslie Odom Jr. (1) |  |
 | Ted Danson | freshman | 1 | 1 | Ted Danson (1) |  |
 | Holly Hunter | tryhard | 1 | 1 | Hunter (1) |  |
 | Ann Roth | grad | 1 | 1 | Roth (1) |  |
 | Nancy Marchand | grad | 1 | 1 | Marchand (1) |  |
+| Tamara Tunie | grad | 1 | 1 | Tamara Tunie (1) |  |
 | Billy Porter | freshman | 0 | 1 |  |  |
-| Leslie Odom Jr. | freshman | 0 | 0 |  |  |
 | Judith Light | upper | 0 | 0 |  |  |
 | Cherry Jones | upper | 0 | 0 |  |  |
 | Renée Elise Goldsberry | upper | 0 | 0 |  |  |
@@ -12626,7 +12648,6 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Michael McKean | grad | 0 | 0 |  |  |
 | Rob Marshall | grad | 0 | 0 |  |  |
 | John Wells | grad | 0 | 0 |  |  |
-| Tamara Tunie | grad | 0 | 0 |  |  |
 | Sonia Manzano | tenured | 0 | 0 |  |  |
 | Henry Mancini | tenured | 0 | 0 |  |  |
 | Herb Gardner | tenured | 0 | 0 |  |  |
@@ -12659,16 +12680,16 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 
 | Answer | Tier | Since 2023-12-10 | All time | Top alias | Flag |
 |---|---|---|---|---|---|
+| Severin Hacker | grad | 8 | 8 | Hacker (8) | common, but tiered grad; mostly via the one-word alias "Hacker", check it means this |
 | Andrew Ng | tryhard | 7 | 7 | Ng (6) |  |
 | David Kelley | tenured | 7 | 8 | Kelley (7) | common, but tiered tenured; mostly via the one-word alias "Kelley", check it means this |
-| Severin Hacker | grad | 6 | 6 | Hacker (6) | common, but tiered grad; mostly via the one-word alias "Hacker", check it means this |
 | Yishan Wong | upper | 4 | 5 | Yishan Wong (4) |  |
 | Lucy Guo | upper | 4 | 4 | Lucy Guo (2) |  |
 | Astro Teller | grad | 3 | 5 | Teller (3) |  |
+| Jesse Schell | grad | 3 | 3 | Jesse Schell (3) |  |
 | Vinod Khosla | upper | 2 | 2 | Vinod Khosla (1) |  |
 | Blake Scholl | grad | 2 | 2 | Blake Scholl (1) |  |
 | Red Whittaker | grad | 2 | 4 | Red Whittaker (1) |  |
-| Jesse Schell | grad | 2 | 2 | Jesse Schell (2) |  |
 | Kai-Fu Lee | upper | 1 | 1 | Kai-Fu Lee (1) |  |
 | Ruchi Sanghvi | grad | 1 | 1 | Ruchi Sanghvi (1) |  |
 | Luis von Ahn | freshman | 0 | 2 |  |  |
@@ -12714,38 +12735,38 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 
 | Answer | Tier | Since 2023-12-10 | All time | Top alias | Flag |
 |---|---|---|---|---|---|
-| The Fence | freshman | 240 | 298 | The Fence (240) |  |
-| Tartan | upper | 168 | 194 | Tartan (168) |  |
-| Andrew ID | freshman | 98 | 121 | Andrew ID (65) |  |
-| Carnival | upper | 94 | 118 | Carnival (94) |  |
-| The HUB | grad | 64 | 79 | The HUB (64) | common, but tiered grad |
+| The Fence | freshman | 244 | 302 | The Fence (244) |  |
+| Tartan | upper | 145 | 172 | Tartan (145) |  |
+| Carnival | upper | 104 | 129 | Carnival (104) |  |
+| Andrew ID | freshman | 100 | 124 | Andrew ID (65) |  |
+| The HUB | grad | 65 | 80 | The HUB (65) | common, but tiered grad |
 | Maggie Mo | grad | 60 | 84 | Maggie Mo (60) | common, but tiered grad |
 | StuCo | grad | 59 | 79 | StuCo (52) | common, but tiered grad |
-| Move On | tenured | 52 | 66 | Move On (52) | common, but tiered tenured |
+| Move On | tenured | 53 | 67 | Move On (53) | common, but tiered tenured |
+| The Cut | freshman | 51 | 69 | The Cut (51) |  |
 | CA | upper | 49 | 66 | CA (48) |  |
-| The Cut | freshman | 44 | 62 | The Cut (44) |  |
+| O-Week | upper | 43 | 50 | O-Week (43) |  |
 | The Hill | grad | 43 | 54 | The Hill (41) |  |
-| O-Week | upper | 41 | 48 | O-Week (41) |  |
 | Units | upper | 36 | 70 | 12 units (20) |  |
 | Steam tunnels | tenured | 34 | 43 | Steam tunnels (28) |  |
-| The Center | tenured | 30 | 36 | The Center (30) |  |
-| My heart is in the work | grad | 26 | 32 | My heart is in the work (20) |  |
+| The Center | tenured | 32 | 38 | The Center (32) |  |
+| My heart is in the work | grad | 27 | 33 | My heart is in the work (21) |  |
+| Buggy | upper | 24 | 37 | Buggy (23, cap) |  |
 | Stress culture | grad | 21 | 38 | Stress culture (21) |  |
-| Buggy | upper | 20 | 33 | Buggy (19, cap) |  |
 | Scotty's | grad | 18 | 20 | Scotty's (18) |  |
 | Rez on Fifth | grad | 17 | 20 | Rez on Fifth (17) |  |
 | Booth | upper | 16 | 18 | Booth (14, cap) |  |
 | OC | upper | 16 | 17 | OC (9) |  |
 | Housefellow | grad | 16 | 17 | Housefellow (15) |  |
+| The Mall | upper | 15 | 17 | The Mall (15) |  |
 | Minis | upper | 14 | 27 | Mini courses (12) |  |
 | Midway | grad | 14 | 17 | Midway (14) |  |
-| The Mall | upper | 13 | 15 | The Mall (13) |  |
-| Rolls | grad | 13 | 19 | Rolls (13) |  |
 | Build Week | tenured | 13 | 13 | Build (9, cap) |  |
 | DineX | grad | 8 | 10 | DineX (8, cap) |  |
-| Playfair | tenured | 6 | 6 | Playfair (6) |  |
-| Tepper Quad | grad | 5 | 9 | Tepper Quad (5) |  |
-| Black Chairs | tryhard | 4 | 5 | Black Chairs (4) |  |
+| Playfair | tenured | 7 | 7 | Playfair (7) |  |
+| Black Chairs | tryhard | 6 | 7 | Black Chairs (6) |  |
+| Tepper Quad | grad | 6 | 10 | Tepper Quad (6) |  |
+| Rolls | grad | 4 | 4 | Rolls (4, cap) |  |
 | Mobot | grad | 4 | 4 | Mobot (4) |  |
 | Guarding the Fence | grad | 4 | 5 | Guarding the Fence (2) |  |
 | Kiltie | upper | 2 | 2 | Kiltie (2) |  |
@@ -12773,11 +12794,11 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Carnegie Mellon ID card | upper | 92 | 141 | Student ID (38) |  |
 | Meal blocks | freshman | 39 | 71 | Meal blocks (20) |  |
 | Red Plan | upper | 23 | 31 | Red Plan (23) |  |
-| Late Night | upper | 20 | 33 | Late Night (19) |  |
-| Green Plan | upper | 18 | 20 | Green (18, cap) |  |
-| Yellow Plan | grad | 15 | 30 | Yellow Plan (14) |  |
+| Late Night | upper | 22 | 35 | Late Night (21) |  |
+| Green Plan | upper | 19 | 21 | Green (19, cap) |  |
+| Yellow Plan | grad | 16 | 31 | Yellow Plan (14) |  |
 | FLEX | freshman | 12 | 23 | Flex dollars (10) |  |
-| Grubhub | upper | 8 | 9 | Grubhub (8, cap) |  |
+| Grubhub | upper | 9 | 10 | Grubhub (9, cap) |  |
 | GET | tenured | 8 | 13 | GET Food (7) |  |
 | Dining Portal | grad | 2 | 2 | Dining Portal (1) |  |
 | DineXtra | tryhard | 1 | 2 | DineXtra (1) |  |
@@ -12808,13 +12829,13 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Tahini | tryhard | 14 | 16 | Tahini (14) |  |
 | Tartan Express | freshman | 9 | 9 | Tartan Express (7) |  |
 | Sree's Foods | scotty | 5 | 5 | Srees (2) | common, but tiered scotty |
+| Mr. Bulgogi | upper | 2 | 2 | Mr. Bulgogi (1) |  |
 | Cilantro and Ajo | tenured | 2 | 2 | Cilantro y Ajo (2) |  |
 | India on Wheels | tenured | 2 | 3 | India on Wheels (2) |  |
-| Mr. Bulgogi | upper | 1 | 1 | Mr. Bulgogi food truck (1) |  |
 | Cousins Maine Lobster | grad | 1 | 1 | Cousins (1) |  |
+| PGH Crepes | grad | 1 | 1 | PGH Crepes (1) |  |
 | K-Station | upper | 0 | 0 |  |  |
 | Nakama | upper | 0 | 0 |  |  |
-| PGH Crepes | grad | 0 | 0 |  |  |
 | Flavor of Puerto Rico | tenured | 0 | 0 |  |  |
 | Hoshi | tenured | 0 | 0 |  |  |
 | Mommalicious | tenured | 0 | 0 |  |  |
@@ -12840,7 +12861,7 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 
 | Answer | Tier | Since 2023-12-10 | All time | Top alias | Flag |
 |---|---|---|---|---|---|
-| Off-Campus Housing | upper | 516 | 652 | Off-Campus Housing (285) |  |
+| Off-Campus Housing | upper | 519 | 655 | Off-Campus Housing (285) |  |
 | RA | freshman | 218 | 300 | RA (192) |  |
 | Move-In Day | upper | 84 | 115 | Move-in (70) |  |
 | CA | tryhard | 49 | 66 | CA (48) |  |
@@ -12850,8 +12871,8 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Move-Out | upper | 33 | 45 | Move-Out (33) |  |
 | Timeslot | freshman | 27 | 34 | Time slot (16) |  |
 | Room Tours | grad | 24 | 25 | Open House (21) | common, but tiered grad |
+| Neighborhood Commons | tenured | 20 | 26 | Commons (16) | common, but tiered tenured; mostly via the one-word alias "Commons", check it means this |
 | Community Bathroom | grad | 19 | 26 | Communal bathroom (11) | common, but tiered grad |
-| Neighborhood Commons | tenured | 19 | 25 | Commons (15) | common, but tiered tenured; mostly via the one-word alias "Commons", check it means this |
 | Housefellow | upper | 16 | 17 | Housefellow (15) |  |
 | First-Year Housing | grad | 16 | 25 | First-Year Housing (9) | common, but tiered grad |
 | Room Selection | freshman | 13 | 18 | Room Selection (8) |  |
@@ -12864,9 +12885,9 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Roommate group | upper | 8 | 15 | Roommate group (4) |  |
 | Semi-private bathroom | grad | 8 | 9 | Semi-private bathroom (6) |  |
 | Community Standards | tenured | 7 | 7 | Community Standards (7) |  |
+| Housing Contract | grad | 6 | 7 | Housing Contract (5) |  |
 | Maintenance Request | tenured | 6 | 9 | Maintenance Request (3) |  |
 | Pull-in | tenured | 6 | 6 | Pull-in (4) |  |
-| Housing Contract | grad | 5 | 6 | Housing Contract (5) |  |
 | Fall Only Waitlist | tenured | 5 | 12 | Fall Only (5) |  |
 | Suite | tenured | 5 | 10 | Suite (3, cap) |  |
 | Housing Waitlist | upper | 4 | 4 | Housing Waitlist application (2) |  |
@@ -12925,28 +12946,29 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Hills | upper | 35 | 45 | Hills (22) |  |
 | Mechanic | grad | 20 | 27 | Mechanics (14, cap) | common, but tiered grad; mostly via the one-word alias "Mechanics", check it means this |
 | Frew Street | grad | 15 | 18 | Frew Street (9) | common, but tiered grad |
-| Rolls | upper | 13 | 19 | Rolls (13) |  |
-| Flagstaff Hill | grad | 13 | 20 | Flagstaff Hill (9) | common, but tiered grad |
-| Head Judge | grad | 10 | 11 | Judges (10) | common, but tiered grad; mostly via the one-word alias "Judges", check it means this |
+| Flagstaff Hill | grad | 15 | 22 | Flagstaff Hill (11) | common, but tiered grad |
+| Head Judge | grad | 14 | 16 | Judges (14) | common, but tiered grad; mostly via the one-word alias "Judges", check it means this |
+| Wheels | grad | 10 | 16 | Wheel (10) | common, but tiered grad; mostly via the one-word alias "Wheel", check it means this |
 | Nose of the buggy | tenured | 10 | 14 | Nose (10) | common, but tiered tenured; mostly via the one-word alias "Nose", check it means this |
 | Starting line | upper | 9 | 10 | Start (8, cap) |  |
-| Wheels | grad | 9 | 15 | Wheel (9) | common, but tiered grad; mostly via the one-word alias "Wheel", check it means this |
 | Finish line | upper | 8 | 10 | Finish line (7) |  |
+| Finals | grad | 8 | 10 | Finals (8, cap) | common, but tiered grad |
 | Lanes | grad | 8 | 12 | Lanes (8) | common, but tiered grad |
-| Finals | grad | 7 | 9 | Finals (7, cap) | common, but tiered grad |
 | Penalty | grad | 7 | 9 | Interference (4) | common, but tiered grad |
+| Timer | tenured | 6 | 9 | Timer (4) | common, but tiered tenured |
 | Steering | tenured | 6 | 6 | Steering (6) | common, but tiered tenured |
 | Transition zone | grad | 5 | 7 | Transitions (4) | common, but tiered grad; mostly via the one-word alias "Transitions", check it means this |
 | All Gender division | grad | 5 | 5 | All Gender (5) | common, but tiered grad |
 | Spin | grad | 5 | 7 | Spin (2, cap) | common, but tiered grad |
 | Starter | tenured | 5 | 6 | Starters (5) | common, but tiered tenured; mostly via the one-word alias "Starters", check it means this |
-| Timer | tenured | 5 | 8 | Timer (3) | common, but tiered tenured |
+| Rolls | upper | 4 | 4 | Rolls (4, cap) |  |
 | Tech Street | upper | 4 | 5 | Tech Street (2) |  |
 | Helmet | grad | 4 | 9 | Helmet (3) |  |
 | Rollout | tenured | 4 | 7 | Roll out (3) |  |
 | Executive Committee | tenured | 4 | 5 | Executive Committee (4) |  |
 | Alternate team | tenured | 4 | 4 | Alternates (3) |  |
 | Sweepstakes | freshman | 3 | 6 | Sweepstakes (3) |  |
+| Driver | freshman | 3 | 6 | Driver (3, cap) |  |
 | Schenley Drive | upper | 3 | 6 | Schenley Drive (3) |  |
 | Harness | grad | 3 | 3 | Harness (2) |  |
 | Design Chairman | tenured | 3 | 3 | Design Chair (3) |  |
@@ -12957,19 +12979,20 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Brakes | grad | 2 | 4 | Brakes (1) |  |
 | Reroll | tenured | 2 | 2 | Rerun (1) |  |
 | Bigelow monument | tenured | 2 | 3 | Monument (2) |  |
-| Pusher | freshman | 1 | 1 | Pusher (1) |  |
-| Driver | freshman | 1 | 4 | Driver (1, cap) |  |
+| Pusher | freshman | 1 | 1 | Pusher (1) | tiered Freshman, but rarely mentioned |
+| Men's races | upper | 1 | 1 | Men's division (1) |  |
+| Women's races | upper | 1 | 1 | Women's division (1) |  |
+| DQ | grad | 1 | 3 | DQ (1) |  |
 | Push team | grad | 1 | 1 | Push team (1) |  |
 | False start | grad | 1 | 1 | False starts (1) |  |
 | Hall of Arts | tenured | 1 | 2 | Hall of Arts (1) |  |
 | Barricaders | tenured | 1 | 6 | Barricade (1) |  |
 | Windscreen | tenured | 1 | 2 | Windshield (1) |  |
 | Seeding | tenured | 1 | 1 | Seeding (1) |  |
+| People's Choice | tenured | 1 | 1 | People's Choice (1) |  |
 | Capes | scotty | 1 | 2 | Capes (1) |  |
 | Chute | tryhard | 0 | 0 |  |  |
 | Chute flagger | upper | 0 | 0 |  |  |
-| Men's races | upper | 0 | 0 |  |  |
-| Women's races | upper | 0 | 0 |  |  |
 | Prelims | grad | 0 | 0 |  |  |
 | Exhibition races | grad | 0 | 0 |  |  |
 | Pushbar | grad | 0 | 0 |  |  |
@@ -12977,7 +13000,6 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Design Competition | grad | 0 | 0 |  |  |
 | Course marshal | grad | 0 | 3 |  |  |
 | Follow truck | grad | 0 | 0 |  |  |
-| DQ | grad | 0 | 2 |  |  |
 | BAA | grad | 0 | 1 |  |  |
 | Back hills | grad | 0 | 0 |  |  |
 | Front hills | grad | 0 | 0 |  |  |
@@ -13014,22 +13036,21 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Bump and run | tenured | 0 | 0 |  |  |
 | Stiff arm | tenured | 0 | 0 |  |  |
 | Panther Hollow Bridge | tenured | 0 | 0 |  |  |
-| People's Choice | tenured | 0 | 0 |  |  |
 | Chair of the Year | tenured | 0 | 0 |  |  |
 
 ### Name a Spring Carnival theme (any year)
 
 | Answer | Tier | Since 2023-12-10 | All time | Top alias | Flag |
 |---|---|---|---|---|---|
-| Around the World | tenured | 21 | 24 | Around the World (20) | common, but tiered tenured |
-| Planet Earth | grad | 17 | 18 | Planet (16) | common, but tiered grad; mostly via the one-word alias "Planet", check it means this |
+| Around the World | tenured | 23 | 26 | Around the World (22) | common, but tiered tenured |
+| Planet Earth | grad | 19 | 20 | Planet (17) | common, but tiered grad; mostly via the one-word alias "Planet", check it means this |
+| Board Games | freshman | 13 | 18 | Board Games (13) |  |
 | The Best of the Best | tenured | 12 | 15 | The Best of the Best (12) | common, but tiered tenured |
-| Board Games | freshman | 11 | 16 | Board Games (11) |  |
 | How Things Work | tenured | 8 | 9 | How Things Work (8) | common, but tiered tenured |
 | Hollywood | upper | 5 | 5 | Hollywood (5) |  |
-| Scotty's Playlist | freshman | 1 | 2 | Scotty's Playlist (1) |  |
+| Game Night | tenured | 3 | 4 | Game Night (3) |  |
+| Scotty's Playlist | freshman | 2 | 3 | Scotty's Playlist (1) |  |
 | Myths and Legends | tenured | 1 | 1 | Myths and Legends (1) |  |
-| Game Night | tenured | 1 | 2 | Game Night (1) |  |
 | Ad Astra | tryhard | 0 | 0 |  |  |
 | Arcade | upper | 0 | 0 |  |  |
 | Scotty in Wonderland | grad | 0 | 2 |  |  |
@@ -13054,9 +13075,9 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 
 | Answer | Tier | Since 2023-12-10 | All time | Top alias | Flag |
 |---|---|---|---|---|---|
-| Live | tenured | 11 | 16 | Live (11, cap) | common, but tiered tenured |
-| The Roots | grad | 10 | 14 | Roots (10) | common, but tiered grad |
-| Fetty Wap | freshman | 5 | 5 | Fetty Wap (5) |  |
+| Live | tenured | 21 | 26 | Live (21, cap) | common, but tiered tenured |
+| Fetty Wap | freshman | 6 | 6 | Fetty Wap (6) |  |
+| The Roots | grad | 5 | 5 | Roots (5, cap) | common, but tiered grad |
 | Spoon | tenured | 5 | 6 | Spoon (5) | common, but tiered tenured |
 | MAX | grad | 4 | 6 | MAX (4) |  |
 | A Boogie wit da Hoodie | freshman | 3 | 3 | A Boogie (2) |  |
@@ -13147,28 +13168,28 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 
 | Answer | Tier | Since 2023-12-10 | All time | Top alias | Flag |
 |---|---|---|---|---|---|
-| Move On | grad | 52 | 66 | Move On (52) | common, but tiered grad |
-| Electrical Committee | tenured | 16 | 34 | Electrical (16, cap) | common, but tiered tenured; mostly via the one-word alias "Electrical", check it means this |
+| Move On | grad | 53 | 67 | Move On (53) | common, but tiered grad |
+| Electrical Committee | tenured | 17 | 35 | Electrical (17, cap) | common, but tiered tenured; mostly via the one-word alias "Electrical", check it means this |
 | Midway | freshman | 14 | 17 | Midway (14) |  |
 | Frames and flats | tenured | 14 | 19 | Frames (9) | common, but tiered tenured; mostly via the one-word alias "Frames", check it means this |
 | Build Week | tryhard | 13 | 13 | Build (9, cap) |  |
 | Environmental Award | tenured | 13 | 13 | Clean Energy (7) | common, but tiered tenured |
-| T-Shirt Competition | tenured | 11 | 17 | T-shirt (11) |  |
+| T-Shirt Competition | tenured | 12 | 18 | T-shirt (12) |  |
 | Independent | grad | 8 | 13 | Independent (8, cap) |  |
 | Downtime | tenured | 7 | 11 | Downtime (7) |  |
 | Final inspection | grad | 6 | 8 | Inspection (4) |  |
+| Fraternity | upper | 4 | 9 | Fraternity (3, cap) |  |
 | Plot | tenured | 4 | 7 | Plots (4) |  |
-| Fraternity | upper | 3 | 8 | Fraternity (2, cap) |  |
 | Teardown | upper | 3 | 3 | Tear down (3) |  |
 | Midway Coordinator | tenured | 3 | 3 | Coordinator (2, cap) |  |
 | Blitz | scotty | 3 | 3 | Blitz (3) |  |
 | Sorority | upper | 2 | 4 | Sorority (1, cap) |  |
+| Booth Chair | upper | 2 | 2 | Booth Chairs (1) |  |
 | Doghouse | grad | 2 | 2 | Doghouse (1) |  |
+| Overall Winner | grad | 2 | 2 | Overall (2, cap) |  |
 | Theme | freshman | 1 | 2 | Theme (1, cap) | tiered Freshman, but rarely mentioned |
 | Spring Carnival Committee | upper | 1 | 1 | Spring Carnival Committee (1) |  |
-| Booth Chair | upper | 1 | 1 | Booth co-chair (1) |  |
 | CFA parking lot | upper | 1 | 1 | CFA parking lot (1) |  |
-| Overall Winner | grad | 1 | 1 | Overall (1, cap) |  |
 | Head of Booth | grad | 1 | 1 | Head of Booth (1) |  |
 | Booth Director | tenured | 1 | 1 | Booth Directors (1) |  |
 | Hard hats | tenured | 1 | 2 | Hard hat (1) |  |
@@ -13188,17 +13209,17 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 |---|---|---|---|---|---|
 | SCS Help Center | tenured | 29 | 35 | Help Center (15) | common, but tiered tenured |
 | The Helix | freshman | 13 | 19 | Ramp (7) |  |
+| Rashid Auditorium | upper | 10 | 10 | Auditorium (7) |  |
 | Atrium | upper | 10 | 12 | Atrium (7) |  |
-| Rashid Auditorium | upper | 9 | 9 | Auditorium (6) |  |
 | SCS Dean's Office | grad | 9 | 10 | Dean's Office (7) | common, but tiered grad |
 | Gates Garage | tenured | 9 | 16 | Parking garage (9) | common, but tiered tenured |
 | Computer Science Department offices | upper | 5 | 7 | CS dept (5) |  |
 | Gates-Hillman connector bridges | grad | 3 | 3 | Connector (3) |  |
+| Third Dimensional Cellular Automaton | tenured | 2 | 2 | Mural (2) |  |
 | Randy Pausch Memorial Bridge | freshman | 1 | 1 | Randy Pausch Memorial Bridge (1) |  |
 | Gates-NSH Bridge | grad | 1 | 1 | Newell-Simon bridge (1) |  |
 | Computational Biology Department | tenured | 1 | 1 | Computational Biology Department (1) |  |
 | Green roofs | tenured | 1 | 1 | Roof garden (1) |  |
-| Third Dimensional Cellular Automaton | tenured | 1 | 1 | Mural (1) |  |
 | Tazza D'Oro | tenured | 1 | 1 | Tazza D'Oro (1) |  |
 | Gates elevators | tryhard | 0 | 0 |  |  |
 | La Prima (Rohr Café) | upper | 0 | 0 |  |  |
@@ -13288,27 +13309,27 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 
 | Answer | Tier | Since 2023-12-10 | All time | Top alias | Flag |
 |---|---|---|---|---|---|
-| Semester | upper | 721 | 1207 | Fall (347, cap) |  |
-| QPA | freshman | 691 | 883 | GPA (614) |  |
-| Units | freshman | 276 | 388 | Full-time (237) |  |
-| Summer session | tenured | 169 | 291 | Summer (113, cap) | common, but tiered tenured; mostly via the one-word alias "Summer", check it means this |
+| Semester | upper | 771 | 1262 | Fall (377, cap) |  |
+| QPA | freshman | 692 | 884 | GPA (615) |  |
+| Units | freshman | 277 | 389 | Full-time (238) |  |
+| Summer session | tenured | 172 | 294 | Summer (116, cap) | common, but tiered tenured; mostly via the one-word alias "Summer", check it means this |
 | AD grade | tenured | 142 | 192 | AP credit (88) | common, but tiered tenured |
 | Pass/No Pass | upper | 118 | 182 | Pass/fail (69) |  |
-| Fall Break | upper | 53 | 64 | Fall Break (53) |  |
+| Fall Break | upper | 57 | 68 | Fall Break (57) |  |
 | Waitlist | upper | 46 | 104 | Waitlist (29, cap) |  |
 | Plus/minus grades | tenured | 46 | 65 | B+ (20) | common, but tiered tenured |
 | Registration Week | upper | 45 | 68 | Registration time (39) |  |
 | Letter grades | upper | 42 | 59 | A grade (29) |  |
-| Final exams | upper | 31 | 51 | Finals week (15) |  |
+| Thanksgiving Break | grad | 36 | 52 | Thanksgiving (28) |  |
+| Final exams | upper | 34 | 54 | Finals week (18) |  |
+| Spring Break | grad | 33 | 61 | Spring Break (33) |  |
 | Drop deadline | freshman | 30 | 44 | Drop deadline (21) |  |
-| Spring Break | grad | 30 | 57 | Spring Break (30) |  |
-| Thanksgiving Break | grad | 29 | 44 | Thanksgiving (24) |  |
 | Schedule of Classes | grad | 27 | 45 | Course schedule (15) |  |
 | Add deadline | upper | 26 | 40 | Add deadline (17) |  |
-| Mini | tryhard | 24 | 38 | Mini-2 (11) |  |
-| Mid-semester grades | grad | 24 | 38 | Mid-semester (16) |  |
+| Mini | tryhard | 25 | 39 | Mini-2 (11) |  |
+| Mid-semester grades | grad | 25 | 39 | Mid-semester (17) |  |
+| First Day of Classes | upper | 23 | 30 | First Day of Classes (13) |  |
 | Cross-registration | tenured | 22 | 34 | Cross-registration (10) |  |
-| First Day of Classes | upper | 21 | 28 | First Day of Classes (12) |  |
 | Final grades | grad | 17 | 33 | Final grades (17) |  |
 | Leave of Absence | grad | 16 | 38 | Leave of Absence (12) |  |
 | First-Year Orientation | upper | 15 | 18 | First-Year Orientation (9) |  |
@@ -13316,14 +13337,14 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Dean's List | grad | 12 | 20 | Dean's List (12) |  |
 | Faculty Course Evaluations | upper | 9 | 10 | Faculty Course Evaluations (9) |  |
 | Course drop voucher | grad | 7 | 12 | Voucher deadline (5) |  |
+| Democracy Day | grad | 7 | 7 | Democracy Day (7) |  |
 | Transcript | grad | 7 | 9 | Official transcript (5) |  |
 | Martin Luther King Day | tenured | 7 | 7 | MLK Day (4) |  |
 | Last Day of Classes | upper | 6 | 7 | Last day of class (4) |  |
 | Withdrawal (W grade) | upper | 5 | 10 | Withdraw (3, cap) |  |
+| Reading Day | upper | 5 | 5 | Reading Day (5) |  |
 | Overload | grad | 4 | 5 | Overload (2, cap) |  |
-| Democracy Day | grad | 4 | 4 | Democracy Day (4) |  |
 | Tuition adjustment drop deadline | tenured | 4 | 8 | Tuition adjustment (3) |  |
-| Reading Day | upper | 3 | 3 | Reading Day (3) |  |
 | Course Time Conflict Request | tenured | 3 | 5 | Time conflict (3) |  |
 | S grade | tenured | 3 | 8 | Satisfactory (3) |  |
 | Convocation | grad | 2 | 2 | Convocation (2) |  |
@@ -13350,10 +13371,10 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 
 | Answer | Tier | Since 2023-12-10 | All time | Top alias | Flag |
 |---|---|---|---|---|---|
-| Robotics Institute | upper | 52 | 71 | Robotics Institute (34) |  |
+| Robotics Institute | upper | 51 | 70 | Robotics Institute (33) |  |
 | Freshman programming course | grad | 21 | 26 | Intro to programming (11) | common, but tiered grad |
-| Machine Learning Department | upper | 8 | 11 | Machine Learning Department (8) |  |
-| Master of Entertainment Technology | grad | 8 | 10 | MET (6) | common, but tiered grad; mostly via the one-word alias "MET", check it means this |
+| Machine Learning Department | upper | 9 | 12 | Machine Learning Department (9) |  |
+| Master of Entertainment Technology | grad | 9 | 11 | MET (7) | common, but tiered grad; mostly via the one-word alias "MET", check it means this |
 | Drama degree | freshman | 6 | 7 | Drama major (6) |  |
 | Bachelor of Science in Artificial Intelligence | freshman | 6 | 8 | BSAI (6) |  |
 | Robotics PhD | upper | 6 | 9 | Robotics PhD (5) |  |
@@ -13377,8 +13398,8 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 
 | Answer | Tier | Since 2023-12-10 | All time | Top alias | Flag |
 |---|---|---|---|---|---|
-| John L. Hall | tenured | 11 | 20 | Hall (10, cap) | common, but tiered tenured; mostly via the one-word alias "Hall", check it means this |
-| Herbert Simon | freshman | 5 | 7 | Simon (4) |  |
+| John L. Hall | tenured | 14 | 23 | Hall (13, cap) | common, but tiered tenured; mostly via the one-word alias "Hall", check it means this |
+| Herbert Simon | freshman | 6 | 8 | Simon (5) |  |
 | Merton Miller | grad | 5 | 12 | Miller (5) | common, but tiered grad; mostly via the one-word alias "Miller", check it means this |
 | Robert Floyd | tenured | 4 | 4 | Floyd (4) |  |
 | Allen Newell | upper | 3 | 4 | Newell (2) |  |
@@ -13415,7 +13436,7 @@ Flags: **common, but tiered Grad/Tenured/Scotty** means the answer is in the top
 | Answer | Tier | Since 2023-12-10 | All time | Top alias | Flag |
 |---|---|---|---|---|---|
 | Craig Street | upper | 89 | 116 | Craig (36) |  |
-| Fifth Avenue | freshman | 74 | 108 | Fifth (26, cap) |  |
+| Fifth Avenue | freshman | 75 | 109 | Fifth (27, cap) |  |
 | Forbes Avenue | freshman | 41 | 55 | Forbes Ave (24) |  |
 | Frew Street | upper | 23 | 27 | Frew Street (9) |  |
 | Beeler Street | upper | 17 | 23 | Beeler Street (13) |  |

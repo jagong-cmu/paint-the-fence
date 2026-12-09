@@ -81,14 +81,22 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === path.resolve(process.a
       const items = files.get(file);
       const old = items.get(item.id);
       if (old) {
-        if (item.text.length > old.text.length) { items.set(item.id, { ...item, postedAt: item.postedAt || old.postedAt }); updated++; }
-        else dupes++;
+        // Same post captured twice (e.g. a screenshot transcript and a caption-only read): keep
+        // the text that contains the other, or both when each has something the other lacks.
+        const squash = (s) => s.replace(/\s+/g, ' ').trim();
+        const a = squash(old.text), b = squash(item.text);
+        if (a.includes(b)) { dupes++; continue; }
+        const have = new Set(old.text.split(/\n\s*\n/).map(squash));
+        const extra = item.text.split(/\n\s*\n/).filter((p) => p.trim() && !have.has(squash(p)) && !a.includes(squash(p)));
+        const text = b.includes(a) ? item.text : [old.text, ...extra].join('\n\n');
+        items.set(item.id, { ...old, text, postedAt: old.postedAt || item.postedAt });
+        updated++;
         continue;
       }
       items.set(item.id, item);
       added[item.platform] = (added[item.platform] || 0) + 1;
     }
     for (const [file, items] of files) fs.writeFileSync(file, [...items.values()].map((o) => JSON.stringify(o)).join('\n') + '\n');
-    console.log(`added ${JSON.stringify(added)}; ${updated} updated with longer text; ${dupes} already captured`);
+    console.log(`added ${JSON.stringify(added)}; ${updated} merged with an earlier capture; ${dupes} already captured`);
   }
 }
