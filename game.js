@@ -934,7 +934,7 @@ function summary() {
     report.type = 'button';
     report.setAttribute('aria-label', `Suggest an answer or report a problem: ${prompts[n].q}`);
     report.addEventListener('click', () => openReport(n));
-    li.append(el('p', 'recap-q', prompts[n].q), line, el('p', 'muted', `One in a Mellion: ${r.gem}`), report);
+    li.append(el('p', 'recap-q', prompts[n].q), line, el('p', 'recap-gem', `One in a Mellion: ${r.gem}`), report);
     return li;
   }));
   buildClimb();

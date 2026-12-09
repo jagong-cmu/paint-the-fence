@@ -453,6 +453,7 @@ body.summing .rail { display: none; } /* the pole is in the panel now, large */
 .recap li { border-top: 2px dashed var(--hi); padding: 10px 0; }
 .recap p { margin: 4px 0; overflow-wrap: anywhere; }
 .recap-q { color: var(--gold); }
+.recap-gem { color: var(--red-hi); } /* the gem, in Mellion red: readable on the dark panel */
 .share-status { white-space: pre-wrap; }
 .share-row { display: flex; flex-wrap: wrap; gap: 14px; }
 
