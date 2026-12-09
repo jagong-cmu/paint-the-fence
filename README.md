@@ -80,6 +80,20 @@ Edit `prompts.js`. Each answer is `"Canonical|alias|alias"`, and `scotty` is a s
 
 Note: adding prompts reshuffles the whole daily schedule, past days included. Fine before launch; pin the schedule before people play archives.
 
+### What students actually say
+
+Answers and tiers are checked against what students write, not just official pages:
+
+```sh
+node scripts/reddit-download.js            # r/cmu posts and comments, via the Arctic Shift archive (resumable)
+node scripts/social-capture.js <file>      # posts read from Instagram, LinkedIn or Sidechat in a signed-in session
+node scripts/corpus.js count               # research/corpus-report.md: mentions per answer, tier mismatches flagged
+node scripts/corpus.js discover            # research/corpus-candidates.md: names students use that the bank lacks
+```
+
+The raw text stays local (`research/data/reddit/`, `research/data/social/`, both gitignored). How to read the
+signed-in platforms safely is in `.claude/skills/mellion-research/references/social-capture.md`.
+
 ## Research notes: the game this is modeled on
 
 Mechanics observed on krillion.io (Dec 2026):

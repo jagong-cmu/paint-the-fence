@@ -69,3 +69,8 @@ Port Authority / Pittsburgh Regional Transit (bus routes), city neighbourhood ma
 - The local Schedule of Classes dump (`research/data/soc-courses.json`) is the best commonness signal for course prompts: section counts track enrolment.
 - Wikipedia's API throttles bursts; slow down rather than giving up. athletics.cmu.edu, prestosports, d3football/d3hoops, pro-football-reference, City Paper and NEXTpittsburgh refused automated fetches (403/429).
 - the-tartan.org's own search works but started refusing mid-run; `site:the-tartan.org` web searches still returned nothing. Reddit was still unreachable, so Reddit counts in the x2 files are 0 and tiers lean on fame and enrolment.
+
+## Access notes from the Dec 8 2026 sourcing run
+
+- **Reddit works through the Arctic Shift archive** (arctic-shift.photon-reddit.com), not reddit.com. `node scripts/reddit-download.js [sub] [--since YYYY-MM-DD]` keeps a local copy of r/cmu posts and comments, and `node scripts/corpus.js` counts answers against it (SKILL.md section 3a). The archive's quirks: send one request at a time (parallel requests get "Timeout. Maybe slow down a bit"), always give `before` as well as `after`, and keep each query to about a month. Its full-text search times out, so count locally.
+- **Instagram, LinkedIn and Sidechat** are read through the user's signed-in session: see `social-capture.md`. Orca's isolated browser profiles exist only in its headless browser, so sign-ins go in the default profile.

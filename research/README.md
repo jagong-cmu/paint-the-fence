@@ -84,6 +84,11 @@ trap) and `scotty` (the one gem) are judgement calls the formula cannot make, so
 from the researcher or reviewer. The final tier is `humanTier`, else `suggestedTier`; the
 computed tier is a check, and big disagreements are flagged in `report` for a human to settle.
 
+`reddit` and `social` can come from the local corpus instead of by hand:
+`node scripts/corpus.js count --write-db` sets them to the number of r/cmu posts and comments (plus
+captured Instagram, LinkedIn and Sidechat posts) from the last 3 years that mention the answer or an alias,
+and adds an example link as evidence. See section 3a of the mellion-research skill.
+
 Mention counts are a proxy, not ground truth: a search engine shows only some pages, and
 official pages over-represent official names. Once people play, re-tier from real answer
 frequencies.
