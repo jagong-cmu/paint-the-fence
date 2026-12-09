@@ -3,7 +3,7 @@ import { createPainter } from './paint.js';
 import { BUCKETS, bucketLabel, bucketOf, standing } from './scores.js';
 import { resolveDay } from './schedule.js';
 import { mergeLearned } from './learned.js';
-import { roundCard, dayCard, shareImage } from './share-card.js';
+import { roundCard, dayCard, shareImage, canShareSheet } from './share-card.js';
 import { ROUNDS, SECONDS, TIERS, TIER_ORDER, MISS, judge, dayNumber, dailyPrompts, randomPrompts, shareText } from './logic.js';
 
 const $ = (id) => document.getElementById(id);
@@ -1002,6 +1002,10 @@ async function shareFrom(button, make, filename, text) {
   }
   button.disabled = false;
   setTimeout(() => { button.textContent = was; }, 2000);
+}
+if (!canShareSheet()) { // a computer: the buttons download the image
+  $('share-round').textContent = 'Download PNG';
+  $('share-image').textContent = 'Download PNG';
 }
 $('share-round').addEventListener('click', (e) => {
   const n = results.length - 1;

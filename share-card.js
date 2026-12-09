@@ -203,11 +203,15 @@ export async function dayCard({ results, label, score, top: topFt, heights, url 
   return c;
 }
 
+// Phones and tablets get the share sheet; a computer downloads the PNG (desktop browsers can share files too, but
+// people there expect a download).
+export const canShareSheet = () => matchMedia('(hover: none) and (pointer: coarse)').matches && 'share' in navigator;
+
 // Returns a short status for the button: 'shared', 'saved' or '' (the player closed the share sheet).
 export async function shareImage(c, filename, text) {
   const blob = await new Promise((r) => c.toBlob(r, 'image/png'));
   const file = new File([blob], filename, { type: 'image/png' });
-  if (navigator.canShare?.({ files: [file] })) {
+  if (canShareSheet() && navigator.canShare?.({ files: [file] })) {
     try {
       await navigator.share({ files: [file], text });
       return 'shared';

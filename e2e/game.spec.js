@@ -374,7 +374,12 @@ test('share falls back to showing the text when the clipboard is blocked', async
   await expect(page.locator('#share-status')).toContainText('Mellion #3 · climbed 100 ft of 700');
 });
 
-test('share images: a round card from the reveal and a stats card from the end screen (downloads where there is no share sheet)', async ({ page }) => {
+test('share images: a round card from the reveal and a stats card from the end screen; a computer always downloads the PNG', async ({ page }, info) => {
+  // Desktop browsers can share files too; on a computer the button should still just download.
+  await page.addInitScript(() => {
+    navigator.canShare = () => true;
+    navigator.share = () => Promise.reject(new Error('no share sheet here')); // a phone falls back to the download
+  });
   const isPng = async (d) => {
     const bytes = await (await import('node:fs/promises')).readFile(await d.path());
     expect(bytes.subarray(1, 4).toString()).toBe('PNG');
@@ -385,6 +390,8 @@ test('share images: a round card from the reveal and a stats card from the end s
   const p = await currentPrompt(page);
   await submit(page, pick(p, 'grad'));
   await finishReveal(page);
+  if (info.project.name === 'desktop') await expect(page.locator('#share-round')).toHaveText('Download PNG');
+  else await expect(page.locator('#share-round')).toHaveText('Share');
   const [round] = await Promise.all([page.waitForEvent('download'), page.locator('#share-round').click()]);
   expect(round.suggestedFilename()).toBe('mellion-3-prompt-1.png');
   await isPng(round);
