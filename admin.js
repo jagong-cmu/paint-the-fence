@@ -311,6 +311,7 @@ async function loadLearned() {
     added = data.answers ?? [];
     renderLearned(added);
     renderMissed();
+    renderRecent();
   } catch (e) {
     $('learned-status').textContent = `Couldn't load learned answers: ${e.message}`;
   }
@@ -339,14 +340,15 @@ function renderLearned(list) {
 
 // Missed answers: bounces, plus off-list answers left in the box when the clock ran out. Each gets a rarity picker
 // and an Add button. Answers the list (or an earlier Add) already takes are left out.
+// Whether an answer already counts: the list (or an earlier Add) takes it, or its prompt has left the bank.
+function taken(q, a) {
+  const p = byQ.get(q);
+  if (!p) return true;
+  if (judge(p, a).tier) return true;
+  return added.some((x) => x.q === q && norm(x.a) === norm(a));
+}
 function renderMissed() {
   if (!lastStats) return;
-  const taken = (q, a) => {
-    const p = byQ.get(q);
-    if (!p) return true; // a prompt that has left the bank
-    if (judge(p, a).tier) return true;
-    return added.some((x) => x.q === q && norm(x.a) === norm(a));
-  };
   const rows = new Map();
   const put = (q, a, n, how) => {
     if (!a || taken(q, a)) return;
@@ -542,7 +544,34 @@ function renderStats(d) {
   renderMissed();
   $('table-typed').replaceChildren(table(['Answer', 'Prompt', 'Result', 'Times'], d.typed.map((x) => [x.a, x.q, resChip(x.r), num(x.n)]), [3]));
   $('table-prompts').replaceChildren(table(['Prompt', 'Played', 'Missed'], d.prompts.map((x) => [x.q, num(x.plays), pct(x.miss || 0, x.plays)]), [1, 2]));
-  $('table-recent').replaceChildren(table(['When', 'Answer', 'Prompt', 'Result', 'Secs'], d.recent.map((x) => [ago(x.t), x.a || '(blank)', x.q, resChip(x.r), x.s ?? '']), [4]));
+  renderRecent();
+}
+
+// The latest answers. One that didn't count (bounced, or left in the box when time ran out) gets an Add… button that
+// opens the same editable answer, rarity picker and Add as the missed answers table.
+function renderRecent() {
+  if (!lastStats) return;
+  $('table-recent').replaceChildren(table(['When', 'Answer', 'Prompt', 'Result', 'Secs'], lastStats.recent.map((x) => {
+    const answer = el('span', 'add-row');
+    answer.append(el('span', '', x.a || '(blank)'));
+    if (x.a && (x.r === 'bounce' || x.r === 'miss') && !taken(x.q, x.a)) {
+      const open = el('button', 'btn ghost', 'Add…');
+      open.type = 'button';
+      open.setAttribute('aria-label', `Add ${x.a} to the answers for ${x.q}`);
+      open.addEventListener('click', () => { // the form gets a full-width row of its own, so it fits on a phone
+        const form = el('tr', 'add-under');
+        const cell = el('td');
+        cell.colSpan = 5;
+        cell.append(addRow(x.q, x.a, 'recent-status', () => loadLearned())); // which redraws the table: the answer then counts
+        form.append(cell);
+        open.closest('tr').after(form);
+        open.remove();
+        cell.querySelector('select').focus();
+      });
+      answer.append(open);
+    }
+    return [ago(x.t), answer, x.q, resChip(x.r), x.s ?? ''];
+  }), [4]));
 }
 
 if (key) unlock(key);

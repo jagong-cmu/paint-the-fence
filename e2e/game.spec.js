@@ -11,6 +11,7 @@ const PAINT_ENTER = 450; // PAINT_ENTER in game.js; the buckets then take about 
 const OTHERS = [1, 2, 4, 6, 8, 7, 5, 3, 2, 1, 1, 0, 0, 0, 0]; // players per 50-point bar
 const first = (answer) => answer.split('|')[0];
 const pick = (p, tier) => (tier === 'scotty' ? first(p.scotty) : first(p[tier][0]));
+const uniq = () => Math.random().toString(36).slice(2, 10).replace(/\d/g, (d) => 'qwxzjkvbfg'[d]); // random letters: two runs' markers mustn't be a typo apart
 
 // Every test: fixed clock, fonts stubbed (works offline), and zero console errors allowed.
 const test = base.extend({
@@ -596,7 +597,7 @@ test('admin: wrong password is refused; picks saved for today are what the game 
 
 test('admin stats: a game played shows up as a player, its answers, and what bounced', async ({ page }) => {
   await page.unroute('**/api/event');
-  const marker = `zz-${Date.now().toString(36)}`; // a bounced answer only this run could have typed
+  const marker = `zz-${uniq()}`; // a bounced answer only this run could have typed
   await page.goto('/?unlimited');
   await page.locator('#begin').click();
   const p = await currentPrompt(page);
@@ -622,7 +623,7 @@ test('admin stats: a game played shows up as a player, its answers, and what bou
 test('admin: player reports are listed by kind; a missing answer can be added from one, the rest dismissed', async ({ page, request }) => {
   await page.unroute('**/api/learned');
   const q = PROMPTS[1].q;
-  const tag = Date.now().toString(36);
+  const tag = uniq();
   const missing = `zzreport${tag}`;
   const note = `The wording is off ${tag}`;
   expect((await request.get('/api/reports')).status()).toBe(401); // reading them needs the password
@@ -661,7 +662,7 @@ test('learned answers: 6 different players typing an unlisted answer makes it Pl
   await page.goto('/');
   await page.locator('#begin').click();
   const p = await currentPrompt(page);
-  const marker = `zzlearn${Date.now().toString(36)}`;
+  const marker = `zzlearn${uniq()}`;
   const bounce = (pid) => page.request.post('/api/event', { data: { pid, type: 'answer', mode: 'daily', q: p.q, text: marker, result: 'bounce', secs: 2 } });
   for (let i = 0; i < 4; i++) expect((await bounce('sameplayer01')).status()).toBe(204); // one player, many tries: one vote
   for (let i = 2; i <= 5; i++) await bounce(`learnplayer0${i}`);
@@ -689,13 +690,38 @@ test('learned answers: 6 different players typing an unlisted answer makes it Pl
   expect((await (await page.request.get('/api/learned')).json()).answers.some((x) => x.a === marker)).toBe(false);
 });
 
+test('admin: a missed answer in the latest answers can be added from there', async ({ page }) => {
+  await page.unroute('**/api/learned');
+  await page.goto('/');
+  await page.locator('#begin').click();
+  const p = await currentPrompt(page);
+  const marker = `zzrecent${uniq()}`;
+  expect((await page.request.post('/api/event', { data: { pid: 'recentplayer1', type: 'answer', mode: 'daily', q: p.q, text: marker, result: 'bounce', secs: 9 } })).status()).toBe(204);
+
+  await page.goto('/admin.html');
+  await page.locator('#pw').fill('local');
+  await page.locator('#unlock button').click();
+  await page.getByRole('button', { name: 'Stats' }).click();
+  const row = page.locator('#table-recent tbody tr').filter({ hasText: marker }).first();
+  await expect(row).toContainText('Not on list');
+  await expect(page.locator('#table-recent tbody tr').filter({ hasText: pick(p, 'freshman') }).getByRole('button', { name: /^Add/ })).toHaveCount(0); // a hit has nothing to add
+  await row.getByRole('button', { name: `Add ${marker} to the answers for ${p.q}` }).click();
+  const form = page.locator('#table-recent tr.add-under'); // the form opens in a row of its own, under the answer
+  await expect(form.locator('input')).toHaveValue(marker);
+  await form.locator('select').selectOption('grad');
+  await form.getByRole('button', { name: `Add ${marker} to ${p.q}` }).click();
+  await expect(page.locator('#recent-status')).toContainText(`Added "${marker}" as`);
+  await expect(page.locator('#table-recent tbody tr').filter({ hasText: marker }).getByRole('button')).toHaveCount(0); // it counts now
+  await expect(page.locator('#table-learned tr').filter({ hasText: marker })).toHaveCount(1);
+});
+
 test('admin: missed answers (bounces and out-of-time) can be added with one click, at a chosen rarity, and then score', async ({ page }) => {
   await page.unroute('**/api/learned');
   await page.goto('/');
   await page.locator('#begin').click();
   const p = await currentPrompt(page);
-  const bounced = `zzbounce${Date.now().toString(36)}`;
-  const timedOut = `zzlate${Date.now().toString(36)}`;
+  const bounced = `zzbounce${uniq()}`;
+  const timedOut = `zzlate${uniq()}`;
   const send = (text, result) => page.request.post('/api/event', { data: { pid: 'missedplayer1', type: 'answer', mode: 'daily', q: p.q, text, result, secs: 25 } });
   expect((await send(bounced, 'bounce')).status()).toBe(204);
   expect((await send(timedOut, 'miss')).status()).toBe(204);
