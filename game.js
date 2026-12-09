@@ -34,8 +34,11 @@ function promptFor(n) {
 const finished = () => !unlimited && results.length === ROUNDS;
 const maxScore = () => (unlimited ? results.length : ROUNDS) * TIERS.scotty.points;
 
-// How far up Walking to the Sky each tier takes you (0 = the lawn, 1 = the top of the pole).
-const HEIGHT = { freshman: 0.16, tryhard: 0.3, upper: 0.46, grad: 0.63, tenured: 0.8, scotty: 1 };
+// One climb for the whole game: every answer adds its points and you keep going up. The top of Walking to the Sky
+// (1) is seven Mellions (700); each tier's line is where seven answers at that tier would put you (Fence-worthy: 420).
+const CLIMB = ROUNDS * TIERS.scotty.points;
+const heightOf = (score) => Math.min(1, score / CLIMB);
+const HEIGHT = Object.fromEntries(TIER_ORDER.map((tier) => [tier, heightOf(TIERS[tier].points * ROUNDS)]));
 // Where the camera keeps the climber, as a fraction down the screen: at the base, just above the
 // dock (rest, measured), rising toward the top (peak) so the result and the Fence fit underneath.
 let rest = 0.62;
@@ -67,7 +70,7 @@ function save() {
   try { localStorage.setItem(saveKey, JSON.stringify(results)); } catch { /* private mode: progress just isn't kept */ }
 }
 const total = () => results.reduce((s, r) => s + r.points, 0);
-const best = () => Math.max(0, ...results.map((r) => HEIGHT[r.tier] ?? 0));
+const best = () => heightOf(total()); // where the climb stands now
 function show(id) {
   document.querySelectorAll('.screen').forEach((s) => (s.hidden = s.id !== id));
   document.body.classList.toggle('revealing', id === 'reveal');
@@ -86,7 +89,9 @@ function fitCamera() {
 }
 // During a reveal, keep the climber above the grown Fence (small phones are tight).
 function fitReveal() {
-  cap = Math.max(0.2, (innerHeight - (G.fenceH + TAKEOVER_EXTRA + 12)) / innerHeight); // computed, not measured: the Fence is still collapsed
+  const q = $('takeover-q').offsetHeight + 12; // the question above the Fence: measured, it can wrap to two or three lines
+  const extra = TAKEOVER_EXTRA - 56 + q; // the rest is computed, not measured: the Fence is still collapsed
+  cap = Math.max(0.2, (innerHeight - (G.fenceH + extra + 12)) / innerHeight);
   peak = Math.min(0.35, cap);
 }
 
@@ -389,12 +394,12 @@ function buildWorld() {
     R(base.x - 12, base.y - 2, 25, 6, 'pole-edge'), R(base.x - 11, base.y - 1, 23, 4, 'plinth'), R(base.x - 11, base.y - 1, 23, 1, 'plinth-hi'), // and set in a concrete footing
   );
 
-  // A sign at each tier's height, so you can see how high a rarer answer would have taken you.
+  // A sign at each tier's line, with the score that reaches it.
   const signs = svgEl('g', { class: 'signs' });
   for (const tier of TIER_ORDER) {
     const m = along(HEIGHT[tier]);
     const [x, y] = [Math.round(m.x) + s + 2, Math.round(m.y)];
-    const name = TIERS[tier].name.toUpperCase() + (narrow ? '' : ` ${TIERS[tier].points}`);
+    const name = TIERS[tier].name.toUpperCase() + (narrow ? '' : ` ${TIERS[tier].points * ROUNDS}`);
     const w = name.length * fs + 4;
     signs.append(R(x, y - 1, 4, 2, 'tick'), svgEl('rect', { x: x + 4, y: y - fs / 2 - 2, width: w, height: fs + 4, class: `plate ${tier}` }));
     signs.append(svgEl('text', { x: x + 6, y: y + fs / 2, 'font-size': fs }, name));
@@ -744,7 +749,6 @@ function startRound() {
   show('play');
   renderPips();
   $('answer').focus();
-  jumpDown(); // leap off the sculpture and land back at the base
   deadline = performance.now() + SECONDS * 1000;
   tick();
   timer = setInterval(tick, 100);
@@ -810,7 +814,7 @@ function submit() {
   $('bark').textContent = r.tier ? '' : 'Grr..';
   if (r.tier) sfx.go();
   else sfx.miss();
-  climbTo(r.tier ? HEIGHT[r.tier] : 0, () => {
+  climbTo(best(), () => { // up by this answer's points, from wherever the last one left you (a miss stays put)
     if (r.tier) {
       sfx.land(r.tier);
       $('hud').dataset.mood = MOOD[r.tier];
@@ -824,7 +828,8 @@ function submit() {
   });
 }
 
-// The end screen's pole: the corner rail enlarged, with a numbered chip for each round at the height it reached.
+// The end screen's pole: the corner rail enlarged. Each tier's line shows the score that reaches it, and a numbered
+// chip marks how high you had climbed after each prompt.
 function buildClimb() {
   const track = el('div', 'climb-track');
   const level = (h, cls, name, points, rounds) => {
@@ -832,16 +837,34 @@ function buildClimb() {
     row.style.setProperty('--h', h);
     const chips = el('span', 'climb-chips');
     chips.append(...rounds.map((n) => el('b', 'climb-chip', n)));
-    row.append(chips, el('span', 'climb-tick'), el('span', 'climb-name', name), el('span', 'climb-points', points));
+    row.append(chips, el('span', 'climb-tick'));
+    if (name) row.append(el('span', 'climb-name', name), el('span', 'climb-points', points));
     return row;
   };
-  const at = (tier) => results.flatMap((r, n) => ((r.tier ?? null) === tier ? [n] : []));
-  const chipsAt = (tier) => (results.length > ROUNDS ? (at(tier).length ? [`×${at(tier).length}`] : []) : at(tier).map((n) => n + 1)); // a long unlimited run counts instead
+  // After each prompt: the running height, grouped when a miss left it where it was. A long unlimited run skips them.
+  const steps = new Map();
+  let run = 0;
+  if (results.length <= ROUNDS) results.forEach((r, n) => {
+    run += r.points;
+    const h = heightOf(run);
+    const at = steps.get(h) ?? steps.set(h, { tier: r.tier ?? 'miss', rounds: [] }).get(h);
+    at.rounds.push(n + 1);
+    if (r.tier) at.tier = r.tier;
+  });
   track.append(el('div', 'climb-fill'), el('div', 'climb-you'));
-  $('climb').replaceChildren(track, level(0, 'miss', MISS.name, '+0', chipsAt(null)), ...TIER_ORDER.map((tier) => level(HEIGHT[tier], tier, TIERS[tier].name, `+${TIERS[tier].points}`, chipsAt(tier))));
+  let shift = 0;
+  $('climb').replaceChildren(track,
+    level(0, 'miss', '', '', []), // the lawn: just the line
+    ...TIER_ORDER.map((tier) => level(HEIGHT[tier], tier, TIERS[tier].name, String(TIERS[tier].points * ROUNDS), [])),
+    ...[...steps].map(([h, s], i, all) => { // chips that would overlap the one below step sideways
+      const row = level(h, `step ${s.tier}`, '', '', s.rounds);
+      shift = i && h - all[i - 1][0] < 0.08 ? (shift + 1) % 3 : 0;
+      row.style.setProperty('--shift', shift);
+      return row;
+    }));
   $('climb').style.setProperty('--t', finalHeight()); // filled to the final score, where you stand on the sculpture
   $('climb').setAttribute('role', 'img');
-  $('climb').setAttribute('aria-label', `Your ${results.length} answers by tier, and your final score at ${Math.round(finalHeight() * 100)}% of the way up. ${results.map((r, n) => `Round ${n + 1}: ${r.tier ? TIERS[r.tier].name : MISS.name}`).join('. ')}.`);
+  $('climb').setAttribute('aria-label', `You finished ${Math.round(finalHeight() * 100)}% of the way up, with ${total()} points. ${results.map((r, n) => `Round ${n + 1}: ${r.tier ? TIERS[r.tier].name : MISS.name}`).join('. ')}.`);
 }
 
 // The day's finished games as a histogram, 50 points to a bar, with this player's bar marked.
@@ -901,8 +924,8 @@ function showDistribution(score) {
   });
 }
 
-// Where the final score puts you on the sculpture: 200 of 700 stands you 200/700 of the way up.
-const finalHeight = () => (maxScore() ? Math.min(1, total() / maxScore()) : 0);
+// Where the final score puts you on the sculpture: 200 of 700 stands you 200/700 of the way up (unlimited tops out at 700).
+const finalHeight = best;
 
 function summary() {
   clearInterval(timer);
@@ -1095,6 +1118,8 @@ buildRail();
 setSound(soundOn, false);
 layout();
 setFence(results.findLast((x) => x.tier));
+meT = best(); // a game in progress picks up where the climb left off
+placeMe(meT, false);
 $('score').textContent = total();
 $('score-max').textContent = unlimited ? '' : `/${maxScore()}`;
 if (finished()) summary();

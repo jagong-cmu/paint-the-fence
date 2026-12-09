@@ -5,7 +5,7 @@ import { dailyPrompts, judge, norm, shareText, TIERS } from '../logic.js';
 
 const NOW = new Date(2026, 11, 3, 12, 0, 0); // daily climb #3
 const TODAY = 3;
-const FEET = { freshman: 16, tryhard: 30, upper: 46, grad: 63, tenured: 80, scotty: 100 }; // HEIGHT in game.js
+const feetFor = (score) => Math.round(Math.min(1, score / 700) * 100); // heightOf in game.js: one climb all game, 700 is the top (100 ft)
 const climbMs = (feet) => 1200 + 26 * feet; // climbMs in game.js
 const PAINT_ENTER = 450; // PAINT_ENTER in game.js; the buckets then take about 3.5s
 const OTHERS = [1, 2, 4, 6, 8, 7, 5, 3, 2, 1, 1, 0, 0, 0, 0]; // players per 50-point bar
@@ -72,7 +72,7 @@ test('start screen: HUD, legend, pips, climber at the base with the top of the p
   expect(me.y + me.height).toBeLessThanOrEqual((await page.locator('main .card').boundingBox()).y);
 });
 
-test('full daily game: result is instant, the climb goes as high as the tier, the Fence takes over', async ({ page }) => {
+test('full daily game: result is instant, the climb adds up over the game, the Fence takes over', async ({ page }) => {
   await page.goto('/');
   const expected = dailyPrompts(PROMPTS, TODAY);
   const plan = ['freshman', 'tryhard', 'upper', 'grad', 'tenured', 'scotty', null];
@@ -104,7 +104,7 @@ test('full daily game: result is instant, the climb goes as high as the tier, th
     await expect(page.locator('#next')).not.toBeFocused();
 
     // Then the Fence slides up and buckets of paint land on it, in patches.
-    await page.clock.runFor((tier ? climbMs(FEET[tier]) : 0) + PAINT_ENTER + 700); // a few throws in
+    await page.clock.runFor((tier ? climbMs(points / 7) : 0) + PAINT_ENTER + 700); // a few throws in
     await expect(page.locator('#takeover')).toHaveClass(/up/);
     const mid = await painted(page);
     if (tier) expect(mid, 'partly painted').toBeGreaterThan(0), expect(mid).toBeLessThan(100);
@@ -118,7 +118,7 @@ test('full daily game: result is instant, the climb goes as high as the tier, th
       expect(await page.locator('#old-coat').evaluate((e) => e.style.fill)).toBe('var(--fence-base)');
       await expect(page.locator('#old-label text').first()).toHaveText((await page.locator('#reveal-tier').textContent()).toUpperCase());
     }
-    await expect(page.locator('#feet')).toHaveText(String(tier ? FEET[tier] : 0));
+    await expect(page.locator('#feet')).toHaveText(String(feetFor(score))); // as high as the running score
     await expect(page.locator('#rail .rail-mark')).toHaveCount(6);
     if (tier) {
       expect(await painted(page), 'fully painted').toBe(100);
@@ -130,29 +130,27 @@ test('full daily game: result is instant, the climb goes as high as the tier, th
       expect(written).toContain(`+${points}`);
       await expect(page.locator('#fence')).toHaveClass(tier === 'scotty' ? /gem/ : /thud/); // the jolt as the coat lands
       const y = await meY(page);
-      expect(y, 'rarer answers climb higher').toBeLessThan(lastY);
+      expect(y, 'every answer climbs on from the last').toBeLessThan(lastY);
       lastY = y;
     } else {
-      expect(await meY(page)).toBe(baseY);
+      expect(await meY(page), 'a miss stays put').toBe(lastY);
     }
     if (tier === 'scotty') {
       await expect(page.locator('#fence')).toHaveClass(/gem/);
-      expect(await camY(page)).toBeGreaterThan(baseCam * 0.05); // the camera flew (almost) all the way to the top
-      await expect(page.locator('.signs text').last()).toBeInViewport();
+      expect(await camY(page), 'the camera follows the climb up').toBeGreaterThan(baseCam);
     }
     await expect(page.locator('#next')).toHaveText(i === 6 ? 'See your climb' : 'Next prompt');
     await page.keyboard.press('Enter');
     if (i < 6) {
       await page.clock.runFor(1600);
-      expect(await meY(page), 'jumped off and landed at the base for the next prompt').toBe(baseY);
-      expect(Math.abs((await camY(page)) - baseCam), 'camera back at the base').toBeLessThan(40); // a two-line prompt makes the dock a little taller
+      expect(await meY(page), 'no falling back down: the next prompt starts where this one ended').toBe(lastY);
     }
   }
 
   await expect(page.locator('#summary')).toBeVisible();
   await expect(page.locator('#takeover')).not.toHaveClass(/up/);
   await expect(page.locator('#final-score')).toHaveText(String(score));
-  await expect(page.locator('#final-band')).toHaveText('Fence-worthy'); // 295 lands in 251–350
+  await expect(page.locator('#final-band')).toHaveText('Piping'); // 295 finishes between the Piping line (210) and the Fence-worthy line (420)
   await expect(page.locator('#recap li')).toHaveCount(7);
   await expect(page.locator('#recap li').first()).toContainText('One in a Mellion:');
   await page.clock.runFor(4500);
@@ -232,7 +230,7 @@ test('the reveal cannot be skipped: Enter, taps and the Next button do nothing u
   await page.clock.runFor(400);
   await expect(page.locator('#reveal')).toBeVisible();
   await expect(page.locator('#next')).toBeDisabled();
-  expect(Number(await page.locator('#feet').textContent()), 'still climbing').toBeLessThan(80);
+  expect(Number(await page.locator('#feet').textContent()), 'still climbing').toBeLessThan(11);
   expect(await painted(page), 'no paint yet').toBe(0);
   await page.locator('#next').click({ force: true }); // a locked button goes nowhere
   await expect(page.locator('#reveal')).toBeVisible();
@@ -240,7 +238,7 @@ test('the reveal cannot be skipped: Enter, taps and the Next button do nothing u
   await finishReveal(page);
   await expect(page.locator('#next')).toBeEnabled();
   expect(await painted(page), 'fully painted').toBe(100);
-  await expect(page.locator('#feet')).toHaveText('80');
+  await expect(page.locator('#feet')).toHaveText('11'); // 80 of 700
   await page.locator('#next').dblclick();
   await expect(page.locator('#prompt')).toHaveText(expected[1].q);
 
@@ -295,7 +293,7 @@ test('unlimited mode: keeps going past 7 with no repeats, stop shows the score, 
   await expect(page.locator('#final-max')).toHaveText('/900');
   await expect(page.locator('#recap li')).toHaveCount(9);
   await page.clock.runFor(4500);
-  await expect(page.locator('#feet')).toHaveText('10'); // 90 of 900 stands you 10% up
+  await expect(page.locator('#feet')).toHaveText('13'); // 90 points stands you 90/700 of the way up
   await expect(page.locator('#summary a')).toHaveText('Another round ∞');
   expect(await page.evaluate(() => Object.keys(localStorage).filter((k) => k.startsWith('ptf-')))).toEqual([]);
 });
@@ -323,8 +321,9 @@ test("end screen: the pole enlarged with a chip per round, and where you stand a
   await expect(page.locator('#summary')).toBeVisible();
   await expect(page.locator('#rail')).toBeHidden(); // the corner rail gives way to the big one
   await expect(page.locator('#climb .climb-chip')).toHaveCount(7);
-  await expect(page.locator('#climb .climb-level.scotty .climb-chip')).toHaveText(['1']);
-  await expect(page.locator('#climb .climb-level.miss .climb-chip')).toHaveCount(6);
+  // A Mellion, then six misses: the climb never moved again, so all seven chips sit together at 100 points.
+  await expect(page.locator('#climb .climb-level.step.scotty .climb-chip')).toHaveText(['1', '2', '3', '4', '5', '6', '7']);
+  await expect(page.locator('#climb .climb-level:not(.step) .climb-name')).toHaveText(['Plaid', 'Kilted', 'Piping', 'Fence-worthy', 'Deep In The Cut', 'One in a Mellion']);
   await expect(page.locator('#dist-bars .dist-col')).toHaveCount(15);
   await expect(page.locator('#dist-bars .dist-col.mine')).toHaveCount(1);
   await expect(page.locator('#dist-bars .dist-col').nth(2)).toHaveClass(/mine/); // 100 points sits in the 100-149 bar
@@ -404,7 +403,7 @@ test('reduced motion: no flight, but the Fence still paints', async ({ page }) =
   await page.locator('#begin').click();
   await submit(page, pick(await currentPrompt(page), 'tenured'));
   await page.clock.runFor(50);
-  await expect(page.locator('#feet')).toHaveText('80'); // jumped straight there
+  await expect(page.locator('#feet')).toHaveText('11'); // jumped straight there (80 of 700)
   await page.clock.runFor(250);
   expect(await painted(page)).toBeGreaterThan(0);
   await page.clock.runFor(400);
@@ -463,7 +462,7 @@ test('resize mid-game rebuilds the world and keeps the climber in view', async (
     return page.locator('#world').getAttribute('viewBox');
   }).not.toBe(before);
   await expect(page.locator('#me')).toBeInViewport();
-  await expect(page.locator('#feet')).toHaveText('100');
+  await expect(page.locator('#feet')).toHaveText('14'); // 100 of 700
   await expect(page.locator('#score')).toHaveText('100');
 });
 

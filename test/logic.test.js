@@ -103,7 +103,11 @@ test('dayNumber counts local days from 2026-12-01', () => {
 
 test('score bands and share text', () => {
   assert.equal(band(0).tier, 'freshman');
-  assert.equal(band(151).tier, 'upper');
+  assert.equal(band(69).tier, 'freshman');
+  assert.equal(band(105).tier, 'tryhard');
+  assert.equal(band(419).tier, 'upper');
+  assert.equal(band(420).tier, 'grad');
+  assert.equal(band(699).tier, 'tenured');
   assert.equal(band(700).tier, 'scotty');
   const text = shareText('#3', [{ tier: 'scotty', points: 100 }, { tier: null, points: 0 }], 'https://x');
   assert.equal(text, 'Mellion #3 · 100/700 coats\n🟥⬛\nhttps://x');
