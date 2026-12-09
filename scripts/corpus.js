@@ -349,6 +349,18 @@ function discover(docs, bank, since, top) {
     ...rows.map((r, i) => `| ${i + 1} | ${r.text} | ${r.n} | ${r.links.map((l) => `${l.p.q}${l.p.kind === 'live' ? ' (live)' : ''} (${l.answers.join(', ')})`).join('<br>')} | ${r.example} |`),
   ];
   fs.writeFileSync(path.join(ROOT, 'research', 'corpus-candidates.md'), lines.join('\n') + '\n');
+  // Machine-readable copy with short quotes, for research agents. Local only (raw text): gitignored.
+  const quote = (d, text) => {
+    const t = docs[d].text.replace(/\s+/g, ' ');
+    const i = t.toLowerCase().indexOf(text.toLowerCase());
+    return i < 0 ? null : t.slice(Math.max(0, i - 90), i + text.length + 90);
+  };
+  fs.writeFileSync(path.join(DATA, 'corpus-candidates.json'), JSON.stringify(rows.map((r) => {
+    const ds = [...r.docs].sort((a, b) => docs[b].t - docs[a].t);
+    const sources = [...new Set(ds.map((d) => docs[d].source))];
+    return { term: r.text, mentions: r.n, sources, links: r.links.map((l) => ({ prompt: l.p.q, kind: l.p.kind, seenWith: l.answers, docs: l.n, lift: Math.round(l.lift) })),
+      quotes: ds.slice(0, 4).map((d) => ({ url: docUrl(docs[d]), date: new Date(docs[d].t * 1000).toISOString().slice(0, 10), text: quote(d, r.text) })).filter((q) => q.text) };
+  }), null, 1));
   console.log(`wrote ${rows.length} candidates to research/corpus-candidates.md`);
 }
 

@@ -90,6 +90,7 @@ export function decideMode(spec, total, capMid) {
 
 export function docUrl(doc) {
   if (doc.url) return doc.url;
+  if (doc.kind === 'social') return `(${doc.source}, no link)`; // e.g. LinkedIn and Sidechat items
   if (doc.kind === 'post') return `https://www.reddit.com/r/${doc.sub}/comments/${doc.id}/`;
   return `https://www.reddit.com/r/${doc.sub}/comments/${String(doc.link_id).replace(/^t3_/, '')}/comment/${doc.id}/`;
 }

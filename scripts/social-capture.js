@@ -68,19 +68,27 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === path.resolve(process.a
   if (arg === '--stats') stats();
   else {
     fs.mkdirSync(DIR, { recursive: true });
+    // A later capture of the same post (e.g. a screenshot transcript after a caption-only
+    // read) replaces the stored one when it carries more text.
     const added = {};
-    let dupes = 0;
-    const seen = new Map();
+    let dupes = 0, updated = 0;
+    const files = new Map(); // file -> Map(id -> item)
     for (const raw of readInput(arg)) {
       const item = normalizeItem(raw);
       if (!item) continue;
       const file = path.join(DIR, `${item.platform}.jsonl`);
-      if (!seen.has(file)) seen.set(file, new Set(fs.existsSync(file) ? fs.readFileSync(file, 'utf8').split('\n').filter(Boolean).map((l) => JSON.parse(l).id) : []));
-      if (seen.get(file).has(item.id)) { dupes++; continue; }
-      seen.get(file).add(item.id);
-      fs.appendFileSync(file, JSON.stringify(item) + '\n');
+      if (!files.has(file)) files.set(file, new Map((fs.existsSync(file) ? fs.readFileSync(file, 'utf8').split('\n').filter(Boolean) : []).map((l) => { const o = JSON.parse(l); return [o.id, o]; })));
+      const items = files.get(file);
+      const old = items.get(item.id);
+      if (old) {
+        if (item.text.length > old.text.length) { items.set(item.id, { ...item, postedAt: item.postedAt || old.postedAt }); updated++; }
+        else dupes++;
+        continue;
+      }
+      items.set(item.id, item);
       added[item.platform] = (added[item.platform] || 0) + 1;
     }
-    console.log(`added ${JSON.stringify(added)}; ${dupes} already captured`);
+    for (const [file, items] of files) fs.writeFileSync(file, [...items.values()].map((o) => JSON.stringify(o)).join('\n') + '\n');
+    console.log(`added ${JSON.stringify(added)}; ${updated} updated with longer text; ${dupes} already captured`);
   }
 }
