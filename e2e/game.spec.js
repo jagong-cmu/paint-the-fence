@@ -614,7 +614,7 @@ test('admin stats: a game played shows up as a player, its answers, and what bou
   await expect(page.locator('#stats-status')).toContainText('Updated');
   await expect(page.locator('#kpis .kpi').first()).toContainText('Players');
   expect(Number((await page.locator('#kpis .kpi strong').first().textContent()).replace(/,/g, ''))).toBeGreaterThan(0);
-  await expect(page.locator('#table-bounced')).toContainText(marker);
+  await expect(page.locator(`#table-bounced input[value="${marker}"]`)).toHaveCount(1); // listed under missed answers, ready to add
   await expect(page.locator('#table-recent tbody tr').filter({ hasText: marker }).first()).toContainText('Not on list');
   await expect(page.locator('#table-recent')).toContainText(pick(p, 'freshman'));
 });
@@ -650,4 +650,38 @@ test('learned answers: 6 different players typing an unlisted answer makes it Pl
   await expect(page.locator('#table-learned')).not.toContainText(marker);
   await bounce('learnplayer07'); // blocked: more players don't bring it back
   expect((await (await page.request.get('/api/learned')).json()).answers.some((x) => x.a === marker)).toBe(false);
+});
+
+test('admin: missed answers (bounces and out-of-time) can be added with one click, at a chosen rarity, and then score', async ({ page }) => {
+  await page.unroute('**/api/learned');
+  await page.goto('/');
+  await page.locator('#begin').click();
+  const p = await currentPrompt(page);
+  const bounced = `zzbounce${Date.now().toString(36)}`;
+  const timedOut = `zzlate${Date.now().toString(36)}`;
+  const send = (text, result) => page.request.post('/api/event', { data: { pid: 'missedplayer1', type: 'answer', mode: 'daily', q: p.q, text, result, secs: 25 } });
+  expect((await send(bounced, 'bounce')).status()).toBe(204);
+  expect((await send(timedOut, 'miss')).status()).toBe(204);
+
+  await page.goto('/admin.html');
+  await page.locator('#pw').fill('local');
+  await page.locator('#unlock button').click();
+  await page.getByRole('button', { name: 'Stats' }).click();
+  const missedRow = (text) => page.locator('#table-bounced tr').filter({ has: page.locator(`input[value="${text}"]`) });
+  const row = missedRow(bounced);
+  await expect(row).toContainText('Not on list');
+  await expect(missedRow(timedOut)).toContainText('Out of time');
+  await expect(row.locator('input')).toHaveValue(bounced);
+  await row.locator('input').fill(bounced.toUpperCase()); // fix the spelling before adding
+  await row.locator('select').selectOption('upper');
+  await row.getByRole('button', { name: 'Add' }).click();
+  await expect(page.locator('#missed-status')).toContainText(`Added "${bounced.toUpperCase()}" as Piping`);
+  await expect(missedRow(bounced)).toHaveCount(0); // it moves to the added list
+  await expect(page.locator('#table-learned tr').filter({ hasText: bounced.toUpperCase() })).toContainText('Piping');
+
+  await page.goto('/');
+  await page.locator('#begin').click();
+  await submit(page, bounced);
+  await expect(page.locator('#reveal-tier')).toHaveText('Piping');
+  await expect(page.locator('#reveal-answer')).toHaveText(`“${bounced.toUpperCase()}”`); // as spelled on the admin page
 });

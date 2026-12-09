@@ -31,6 +31,9 @@
     .btn.ghost:hover { background: var(--hi); }
     .btn:disabled { opacity: 0.4; cursor: not-allowed; }
     .btn:focus-visible, .icon:focus-visible, .day:focus-visible, input:focus-visible, .seg button:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+    .add-row { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; }
+    .answer-edit { flex: 1 1 140px; min-width: 0; padding: 6px 8px; border: 0; background: var(--ink); color: #14140f; font: inherit; font-size: 1.05rem; }
+    select { padding: 6px 8px; border: 0; background: var(--ink); color: #14140f; font: inherit; font-size: 1.05rem; }
     input[type=password], input[type=search] { width: 100%; padding: 8px 10px; border: 0; background: var(--ink); color: #14140f; font-size: 1.3rem; }
     .lock { max-width: 420px; margin: 12vh auto 0; }
     .lock form { display: flex; gap: 10px; margin-top: 12px; }
@@ -209,8 +212,8 @@
       <section class="panel wide" aria-labelledby="t-days"><h2 id="t-days">Players per day</h2><div id="chart-days" class="bars"></div><p id="read-days" class="readout muted" aria-hidden="true"></p></section>
       <section class="panel" aria-labelledby="t-tiers"><h2 id="t-tiers">Where answers land</h2><div id="chart-tiers"></div></section>
       <section class="panel" aria-labelledby="t-secs"><h2 id="t-secs">Seconds to answer</h2><div id="chart-secs" class="bars short"></div><p id="read-secs" class="readout muted" aria-hidden="true"></p></section>
-      <section class="panel wide" aria-labelledby="t-learned"><h2 id="t-learned">Learned answers</h2><p class="muted fine">Answers that 6 different players typed and the list didn't have. They now score as Plaid for everyone. Remove one to take it out for good.</p><div id="table-learned"></div><p id="learned-status" class="muted fine" role="status"></p></section>
-      <section class="panel wide" aria-labelledby="t-bounced"><h2 id="t-bounced">Typed but not on the list</h2><p class="muted fine">The most common answers that bounced. Good candidates to add to the bank.</p><div id="table-bounced"></div></section>
+      <section class="panel wide" aria-labelledby="t-learned"><h2 id="t-learned">Added answers</h2><p class="muted fine">Answers you added below, and ones 6 different players typed that the list didn't have (those score as Plaid). They count for everyone. Remove one to take it out for good.</p><div id="table-learned"></div><p id="learned-status" class="muted fine" role="status"></p></section>
+      <section class="panel wide" aria-labelledby="t-bounced"><h2 id="t-bounced">Missed answers</h2><p class="muted fine">What players typed that didn't count: answers that bounced off the list, and ones left in the box when time ran out. Pick a rarity and press Add: it counts in the game within a minute, no deploy needed.</p><p id="missed-status" class="fine" role="status"></p><div id="table-bounced"></div></section>
       <section class="panel wide" aria-labelledby="t-typed"><h2 id="t-typed">Most typed answers</h2><div id="table-typed"></div></section>
       <section class="panel wide" aria-labelledby="t-prompts"><h2 id="t-prompts">Prompts</h2><p class="muted fine">How often each prompt was played and how often it was missed (the clock ran out).</p><div id="table-prompts"></div></section>
       <section class="panel wide" aria-labelledby="t-recent"><h2 id="t-recent">Latest answers</h2><p class="muted fine">The last 100 answers across all days, newest first.</p><div id="table-recent"></div></section>

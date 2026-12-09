@@ -1,6 +1,7 @@
 // Mellion admin: pick the 7 prompts for any day. Talks to /api/schedule with the admin password.
 import PROMPTS from './prompts.js';
-import { ROUNDS, TIER_ORDER, TIERS, dayNumber, dailyPrompts } from './logic.js';
+import { ROUNDS, TIER_ORDER, TIERS, dayNumber, dailyPrompts, judge, norm } from './logic.js';
+import { ADDABLE } from './learned.js';
 import { dateOfDay } from './schedule.js';
 
 const $ = (id) => document.getElementById(id);
@@ -263,6 +264,8 @@ const TIER_COLOR = { freshman: '#a8adb5', tryhard: '#ff9a3c', upper: '#47a3ff', 
 const RESULT_NAME = { ...Object.fromEntries(TIER_ORDER.map((t) => [t, TIERS[t].name])), miss: 'Miss', bounce: 'Not on list' };
 let span = 7;
 let statsLoaded = false;
+let lastStats = null; // for the missed-answers table, which also needs the added answers
+let added = []; // the learned store: answers already added
 const num = (n) => Number(n || 0).toLocaleString();
 const pct = (a, b) => (b ? `${Math.round((a / b) * 100)}%` : '–');
 const dur = (ms) => { if (!ms) return '–'; const s = Math.round(ms / 1000); return s < 60 ? `${s}s` : `${Math.floor(s / 60)}m ${String(s % 60).padStart(2, '0')}s`; };
@@ -303,7 +306,9 @@ async function loadLearned() {
     const res = await fetch('./api/learned', { headers: { 'x-admin-key': key } });
     const data = await res.json().catch(() => ({}));
     if (!res.ok) throw new Error(data.error || `error ${res.status}`);
-    renderLearned(data.answers ?? []);
+    added = data.answers ?? [];
+    renderLearned(added);
+    renderMissed();
   } catch (e) {
     $('learned-status').textContent = `Couldn't load learned answers: ${e.message}`;
   }
@@ -324,8 +329,66 @@ function renderLearned(list) {
         $('learned-status').textContent = `Couldn't remove it: ${e.message}`;
       }
     });
-    return [x.a, x.q, b];
+    const answer = el('span', 'add-row');
+    answer.append(el('span', '', x.a), resChip(x.tier ?? 'freshman'));
+    return [answer, x.q, b];
   })));
+}
+
+// Missed answers: bounces, plus off-list answers left in the box when the clock ran out. Each gets a rarity picker
+// and an Add button. Answers the list (or an earlier Add) already takes are left out.
+function renderMissed() {
+  if (!lastStats) return;
+  const taken = (q, a) => {
+    const p = byQ.get(q);
+    if (!p) return true; // a prompt that has left the bank
+    if (judge(p, a).tier) return true;
+    return added.some((x) => x.q === q && norm(x.a) === norm(a));
+  };
+  const rows = new Map();
+  const put = (q, a, n, how) => {
+    if (!a || taken(q, a)) return;
+    const k = `${q}\u0001${norm(a)}`;
+    const r = rows.get(k) ?? rows.set(k, { q, a, n: 0, how: new Set() }).get(k);
+    r.n += n;
+    r.how.add(how);
+  };
+  for (const x of lastStats.bounced) put(x.q, x.a, x.n, 'Not on list');
+  for (const x of lastStats.typed) if (x.r === 'miss') put(x.q, x.a, x.n, 'Out of time');
+  const list = [...rows.values()].sort((a, b) => b.n - a.n);
+  $('table-bounced').replaceChildren(table(['Answer (fix the spelling, pick a rarity, Add)', 'Prompt', 'Times'], list.map((x) => {
+    const text = Object.assign(el('input', 'answer-edit'), { type: 'text', defaultValue: x.a, maxLength: 60 }); // stats keep it lowercase: fix the spelling first
+    text.setAttribute('aria-label', `Answer to add for ${x.q}`);
+    const pick = el('select');
+    pick.setAttribute('aria-label', `Rarity for ${x.a}`);
+    for (const t of ADDABLE) pick.append(Object.assign(el('option', '', TIERS[t].name), { value: t }));
+    const b = el('button', 'btn', 'Add');
+    b.setAttribute('aria-label', `Add ${x.a} to ${x.q}`);
+    b.addEventListener('click', async () => {
+      b.disabled = true;
+      pick.disabled = true;
+      text.disabled = true;
+      try {
+        const res = await fetch('./api/learned', { method: 'POST', headers: { 'Content-Type': 'application/json', 'x-admin-key': key }, body: JSON.stringify({ q: x.q, a: text.value, tier: pick.value }) });
+        const data = await res.json().catch(() => ({}));
+        if (!res.ok) throw new Error(data.error || `error ${res.status}`);
+        $('missed-status').textContent = `Added "${data.a}" as ${TIERS[data.tier].name}. It counts in the game within a minute.`;
+        loadLearned(); // refreshes both tables: it moves from here to Added answers
+      } catch (e) {
+        b.disabled = false;
+        pick.disabled = false;
+        text.disabled = false;
+        $('missed-status').textContent = `Couldn't add it: ${e.message}`;
+      }
+    });
+    const prompt = el('span', '', x.q);
+    const how = el('span', 'muted fine', ` · ${[...x.how].join(', ')}`);
+    const cell = el('span');
+    cell.append(prompt, how);
+    const add = el('span', 'add-row'); // wraps on a phone
+    add.append(text, pick, b);
+    return [add, cell, num(x.n)];
+  }), [2]));
 }
 
 function table(head, rows, numeric = []) {
@@ -410,7 +473,8 @@ function renderStats(d) {
   const secs = Array.from({ length: 26 }, (_, s2) => ({ v: Number(d.secs?.[s2]) || 0, label: `${s2}s`, s: s2 }));
   bars('chart-secs', 'read-secs', secsCount ? secs : [], ({ s, v }) => `${s === 25 ? 'Out of time (25s)' : `${s}s`}: ${num(v)} answers`);
 
-  $('table-bounced').replaceChildren(table(['Answer typed', 'Prompt', 'Times'], d.bounced.map((x) => [x.a, x.q, num(x.n)]), [2]));
+  lastStats = d;
+  renderMissed();
   $('table-typed').replaceChildren(table(['Answer', 'Prompt', 'Result', 'Times'], d.typed.map((x) => [x.a, x.q, resChip(x.r), num(x.n)]), [3]));
   $('table-prompts').replaceChildren(table(['Prompt', 'Played', 'Missed'], d.prompts.map((x) => [x.q, num(x.plays), pct(x.miss || 0, x.plays)]), [1, 2]));
   $('table-recent').replaceChildren(table(['When', 'Answer', 'Prompt', 'Result', 'Secs'], d.recent.map((x) => [ago(x.t), x.a || '(blank)', x.q, resChip(x.r), x.s ?? '']), [4]));
