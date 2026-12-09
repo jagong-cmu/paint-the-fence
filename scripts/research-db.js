@@ -64,7 +64,9 @@ export function validate(dbs = loadDb()) {
       if (!p.q) errors.push(`${at}: missing q`);
       if (!PROMPT_STATUS.includes(p.status)) errors.push(`${at}: bad status ${p.status}`);
       if (!Array.isArray(p.answers) || !p.answers.length) {
-        errors.push(`${at}: no answers`);
+        // An expansion of a live prompt may carry only retier/alias fixes for scripts/apply-suggestions.js.
+        const fixesOnly = p.existingPrompt && Array.isArray(p.answers) && (p.retierSuggestions?.length || p.aliasSuggestions?.length);
+        if (!fixesOnly) errors.push(`${at}: no answers`);
         continue;
       }
       const names = new Set();

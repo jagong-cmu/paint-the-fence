@@ -4,7 +4,8 @@
 //   node scripts/apply-suggestions.js           dry run: prints what would change
 //   node scripts/apply-suggestions.js --apply   rewrites prompts.js
 //
-// Reads, from every research/db/*.json prompt that has `existingPrompt`:
+// Reads, from every research/db/*.json prompt that has `existingPrompt` and status ready or shipped
+// (proposed entries wait for the review board; fixes unticked there carry humanReject and are skipped):
 //   retierSuggestions: [{ answer, from, to, why, evidence }]   to = a tier key, or "remove"
 //   aliasSuggestions:  [{ answer, add?: [..], remove?: [..], evidence }]
 // A suggestion is skipped when its answer cannot be found, when it would empty a tier the prompt
@@ -45,12 +46,19 @@ function setAt(p, at, value) {
 for (const { data } of loadDb()) {
   for (const sp of data.prompts) {
     if (!sp.existingPrompt) continue;
+    // Only fixes a reviewer has approved: the prompt was kept on the board (ready) or already shipped.
+    if (!['ready', 'shipped'].includes(sp.status)) continue;
     const p = bank.find((x) => x.q === sp.existingPrompt);
     if (!p) continue;
     for (const s of sp.retierSuggestions ?? []) {
-      if (s.from === s.to) continue; // alias-only notes recorded as no-op re-tiers
+      if (s.from === s.to || s.humanReject) continue; // no-op notes, and fixes unticked on the board
       const at = locate(p, s.answer);
       if (!at) { log.push(`SKIP (not found) ${p.q} :: ${s.answer}`); continue; }
+      // Applied once: if the answer has since moved (by this script or by a reviewer), leave it.
+      if (s.to !== 'remove' && at.tier !== s.from) continue;
+      // A removed duplicate is usually re-added as an alias of the answer it duplicated; matching
+      // that alias must not delete the surviving answer, so removal needs the answer's own name.
+      if (s.to === 'remove' && norm(at.names[0]) !== norm(s.answer)) continue;
       if (at.tier === 'scotty' || (at.tier === 'freshman' && p.freshman.length === 1)) { log.push(`SKIP (protected tier) ${p.q} :: ${s.answer}`); continue; }
       if (s.to !== 'remove' && !TIER_ORDER.includes(s.to)) { log.push(`SKIP (bad tier ${s.to}) ${p.q} :: ${s.answer}`); continue; }
       if (s.to === 'scotty') { log.push(`SKIP (no new gems) ${p.q} :: ${s.answer}`); continue; }
@@ -60,6 +68,7 @@ for (const { data } of loadDb()) {
       else { (p[s.to] ??= []).push(str); log.push(`RETIER ${p.q} :: ${s.answer} ${at.tier} -> ${s.to}`); }
     }
     for (const s of sp.aliasSuggestions ?? []) {
+      if (s.humanReject) continue;
       const at = locate(p, s.answer);
       if (!at) { log.push(`SKIP (not found) ${p.q} :: alias for ${s.answer}`); continue; }
       if (at.tier === 'scotty' && s.add?.length) { log.push(`SKIP (gem aliases need a human) ${p.q} :: ${s.add.join(', ')}`); continue; }
@@ -71,6 +80,7 @@ for (const { data } of loadDb()) {
         names.push(a);
         taken.add(norm(a));
       }
+      if (names.join('|') === at.names.join('|')) continue; // already applied
       setAt(p, at, names.join('|'));
       log.push(`ALIAS ${p.q} :: ${names[0]} +[${(s.add ?? []).join(', ')}] -[${(s.remove ?? []).join(', ')}]`);
     }

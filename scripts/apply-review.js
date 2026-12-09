@@ -60,6 +60,10 @@ for (const { data } of dbs) {
     p.status = r.decision === 'keep' ? 'ready' : r.decision === 'cut' ? 'rejected' : p.status === 'shipped' ? 'shipped' : 'proposed';
     if (r.note) p.reviewNote = r.note;
     if (r.scope === 'pgh') p.scope = 'pgh'; else delete p.scope;
+    // Fixes the reviewer unticked on the board are kept but marked, so apply-suggestions skips them.
+    const off = new Set(r.fixesOff || []);
+    (p.retierSuggestions || []).forEach((s, i) => { if (off.has('r' + i)) s.humanReject = true; else delete s.humanReject; });
+    (p.aliasSuggestions || []).forEach((s, i) => { if (off.has('s' + i)) s.humanReject = true; else delete s.humanReject; });
     for (const ra of r.answers) {
       const i = /^a\d+$/.test(ra.id) ? +ra.id.slice(1) : -1;
       let a = p.answers[i];

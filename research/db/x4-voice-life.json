@@ -1,0 +1,992 @@
+{
+  "category": "x4-voice-life",
+  "researchedAt": "2026-12-09",
+  "prompts": [
+    {
+      "id": "x4-life-tradition",
+      "q": "Name a CMU tradition",
+      "status": "proposed",
+      "existingPrompt": "Name a CMU tradition",
+      "inclusionRule": "A recurring CMU-wide or long-running campus event, ritual or custom (annual or semesterly) that students or alumni recognise by name; one-off org events and generic org socials do not count.",
+      "edgeCases": [
+        "Admissions events (Turn Tartan) count, as Sleeping Bag Weekend and Orientation already do.",
+        "Single-org flagship events count only when open campus-wide and running for decades (KGB Capture the Flag with Stuff, SCS Pretty Good Race).",
+        "Org-internal events (ASA Fam Olympics, C# Harvest Concert, Tri Delta DHOP) rejected as one-org events."
+      ],
+      "gem": null,
+      "answers": [
+        {
+          "canonical": "Turn Tartan",
+          "aliases": [
+            "Turn Tartan Day",
+            "Turn Tartan Days",
+            "Turn Tartan Experience"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 34,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "34 r/cmu docs since 2023-12, more than Greek Sing (8) or Carnegie Cup (5), but it is an admitted-student event current students only meet once.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/admission/admitted/turn-tartan-daily-schedules",
+              "type": "official",
+              "date": "read 2026-12",
+              "note": "Official Turn Tartan event schedules for admitted students"
+            },
+            {
+              "url": "https://www.cmu.edu/admission/turn-tartan-experience",
+              "type": "official",
+              "date": "read 2026-12",
+              "note": "Turn Tartan Experience page"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/",
+              "type": "reddit",
+              "date": "2023-12/2026-12",
+              "note": "34 r/cmu docs since 2023-12 (corpus count); e.g. thread titles \"Turn Tartan Day\", \"Advice on Turn Tartan Day\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Giving CMU Day",
+          "aliases": [
+            "Giving Day",
+            "CMU Giving Day",
+            "GivingCMUDay"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 5,
+            "social": 12,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Annual 24-hour fundraising day where orgs beg for donations; heavy on Instagram (12 posts) but rarely discussed on r/cmu (5).",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/engage/give/giving-cmu-day",
+              "type": "official",
+              "date": "read 2026-12",
+              "note": "Official Giving CMU Day page"
+            },
+            {
+              "url": "https://www.givecampus.com/schools/CarnegieMellonUniversity/giving-cmu-day-2025/pages/student-organizations",
+              "type": "official",
+              "date": "2025-12",
+              "note": "Student-organization leaderboard, 2025"
+            },
+            {
+              "url": "https://www.instagram.com/cmufence/p/DgcZme3EV01/",
+              "type": "social",
+              "date": "2026",
+              "note": "\"Today is giving day, our biggest fundraising day of the year\""
+            },
+            {
+              "url": "https://www.instagram.com/carnegiemellonracing/p/DgiPcGepPoK/",
+              "type": "social",
+              "date": "2026",
+              "note": "CMR Giving Day appeal"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/",
+              "type": "reddit",
+              "date": "2023-12/2026-12",
+              "note": "5 r/cmu docs since 2023-12 (corpus count)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Capture the Flag with Stuff",
+          "aliases": [
+            "CTFWS",
+            "KGB Capture the Flag",
+            "Capture the Flag"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 2,
+            "reddit": 3,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "KGB flagship game, held each semester since the 1990s (created by alum Andrew Plotkin); known to KGB/game people only.",
+          "evidence": [
+            {
+              "url": "https://wiki.cmukgb.org/index.php/CTFWS",
+              "type": "studentPress",
+              "date": "read 2026-12",
+              "note": "KGB wiki: flagship semesterly event, 100+ players, created by Andrew Plotkin"
+            },
+            {
+              "url": "https://www.instagram.com/cmufence/p/Df9-0QbGxW-/",
+              "type": "social",
+              "date": "2026",
+              "note": "Fence: \"KGB presents its flagship event, Capture the Flag with Stuff!\""
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/",
+              "type": "reddit",
+              "date": "2023-12/2026-12",
+              "note": "3 r/cmu docs since 2023-12 (corpus count); e.g. \"Capture the Flag with Stuff (CTF game with video-game like props held in Wean/Doherty)\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Pretty Good Race",
+          "aliases": [
+            "SCS Pretty Good Race",
+            "PGR",
+            "Pretty Good Race 5K"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "SCS 5K in Schenley Park, 46th annual in 2026; CS grad-student tradition (advisor bets), unknown outside SCS.",
+          "evidence": [
+            {
+              "url": "https://www.cs.cmu.edu/PGR/",
+              "type": "official",
+              "date": "read 2026-12",
+              "note": "Official SCS Pretty Good Race page (46th annual)"
+            },
+            {
+              "url": "https://csd.cs.cmu.edu/calendar/2025-10-03/cs-45th-annual-pretty-good-race",
+              "type": "official",
+              "date": "2025-10",
+              "note": "45th annual, 2025-10-03"
+            },
+            {
+              "url": "https://www.instagram.com/carnegiemellon/reel/Dgsxp1TIew-/",
+              "type": "social",
+              "date": "2026",
+              "note": "\"It's not the Great Race, it's the SCS Pretty Good Race!\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "Fam Olympics / Fam Reveal / Boat Banquet",
+          "reason": "Single-org (ASA/KASA) internal events."
+        },
+        {
+          "candidate": "Harvest Concert",
+          "reason": "C# a cappella concert; one-org event."
+        },
+        {
+          "candidate": "DHOP (Delta House of Pancakes)",
+          "reason": "Tri Delta philanthropy; one-org event."
+        },
+        {
+          "candidate": "Painting the Fence the night after move-in",
+          "reason": "Already covered by Painting the Fence."
+        },
+        {
+          "candidate": "KGB Underground Tour",
+          "reason": "2 r/cmu mentions only; KGB event, not verified as recurring from an independent source. Revisit."
+        },
+        {
+          "candidate": "Yellow Pig Day",
+          "reason": "HCSSiM (Hampshire College) tradition, not CMU."
+        }
+      ],
+      "aliasSuggestions": [
+        {
+          "answer": "Orientation",
+          "add": [
+            "O-Week",
+            "Orientation Week"
+          ],
+          "evidence": "O-Week is the slang prompt's upper answer (41 r/cmu docs); students say \"O-Week\" for the orientation tradition (e.g. https://www.instagram.com/storiesofcmu/reel/DcWm5WIPDXR/)"
+        }
+      ]
+    },
+    {
+      "id": "x4-life-slang",
+      "q": "Name a piece of CMU slang or insider vocabulary",
+      "status": "proposed",
+      "existingPrompt": "Name a piece of CMU slang or insider vocabulary",
+      "inclusionRule": "An informal word, nickname or phrase with a CMU-specific meaning or that CMU students use as insider vocabulary, documented by two independent student sources or an official source; generic internet slang (lock in, sidequest, touch grass, dih hall) does not count.",
+      "edgeCases": [
+        "Generic college-org vocabulary (GBM, fams) is borderline: included at low tiers for a human call, flagged in the rationale.",
+        "Wean-is-a-turtle lore counts as insider vocabulary (two independent sources).",
+        "Gen-Z internet slang seen on CMU accounts is rejected as not CMU-specific."
+      ],
+      "gem": null,
+      "answers": [
+        {
+          "canonical": "Reci",
+          "aliases": [
+            "Recis",
+            "Recitation",
+            "Recitations"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 58,
+            "social": 3,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "58 r/cmu docs (reci/recitation) plus storiesofcmu posts (\"concepts reci\", \"241 reci\"); every first-year has recitations, comparable to Units (36) and Minis (14) at upper.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/",
+              "type": "reddit",
+              "date": "2023-12/2026-12",
+              "note": "58 r/cmu docs since 2023-12 (corpus count); e.g. \"When are the best times for reci?\""
+            },
+            {
+              "url": "https://www.instagram.com/storiesofcmu/p/Df8sz9_Eb3v/",
+              "type": "social",
+              "date": "2026",
+              "note": "\"say hi in concepts reci\""
+            },
+            {
+              "url": "https://www.instagram.com/storiesofcmu/p/DdryLFdksR4/",
+              "type": "social",
+              "date": "2026",
+              "note": "\"in my 241 reci\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "GBM",
+          "aliases": [
+            "General body meeting",
+            "GBMs"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 2,
+            "social": 24,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Most frequent slang term on org Instagram (24 posts across AB, TMA, Poker Club, IFS...), but generic US-college club vocabulary and rare on r/cmu.",
+          "evidence": [
+            {
+              "url": "https://www.instagram.com/activitiesboard/p/DgQJ3D1xYAO/",
+              "type": "social",
+              "date": "2026",
+              "note": "AB: \"Come to GBM this Monday!!\""
+            },
+            {
+              "url": "https://www.instagram.com/cmu_tma/p/DgYyipXAjIE/",
+              "type": "social",
+              "date": "2026",
+              "note": "TMA: \"CMU TMA GBM 6\""
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/",
+              "type": "reddit",
+              "date": "2023-12/2026-12",
+              "note": "2 r/cmu docs since 2023-12 (corpus count); e.g. \"Poker club runs a weekly GBM!\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Wean turtle",
+          "aliases": [
+            "Brutalist turtle",
+            "Turtle theory",
+            "Wean Hall turtle",
+            "Turtle",
+            "Wean turtlehead"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Lore that Wean Hall is a giant (brutalist) turtle that will one day transform; two independent mentions only, a true deep cut.",
+          "evidence": [
+            {
+              "url": "https://www.instagram.com/themellonlife/reel/DXUwREFkRy6/",
+              "type": "social",
+              "date": "2026",
+              "note": "Student podcast: Wean \"looks like a brutalist turtle\"; \"turtle theory\" that it will become a mech"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1m85nck/comment/n4x53qf/",
+              "type": "reddit",
+              "date": "2025-07",
+              "note": "\"under the giant Wean turtlehead sticking into the mall\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Newcie",
+          "aliases": [
+            "Newcies",
+            "Newbie"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 2,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Org word for new members; seen only on the C# a cappella account (two posts = one source). Needs a second org.",
+          "evidence": [
+            {
+              "url": "https://www.instagram.com/cmucsharp/p/DeusW1_Fv8O/",
+              "type": "social",
+              "date": "2026",
+              "note": "\"Show our newcies some love!!!\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Fams",
+          "aliases": [
+            "Fam",
+            "Fam heads",
+            "Fam head"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 5,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Big/little family groups in ASA and KASA (two accounts); generic to Asian-interest orgs nationally, so a human should decide if it is CMU enough.",
+          "evidence": [
+            {
+              "url": "https://www.instagram.com/cmu_asa/p/DePINFekSVq/",
+              "type": "social",
+              "date": "2026",
+              "note": "ASA: \"FAM HEADS, do YOU want your ASA FAM to be an official ASA FAM\""
+            },
+            {
+              "url": "https://www.instagram.com/cmu_kasa/",
+              "type": "social",
+              "date": "2026",
+              "note": "KASA: \"scout out who u want as ur fam head\" (corpus post)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "Lock in / locked in",
+          "reason": "Generic Gen-Z slang, not CMU-specific."
+        },
+        {
+          "candidate": "Sidequest",
+          "reason": "Generic slang (also a promoted app); not CMU-specific."
+        },
+        {
+          "candidate": "Dih hall",
+          "reason": "Generic meme slang for dining hall."
+        },
+        {
+          "candidate": "Fresh reps",
+          "reason": "Generic org-board title; one account (ASA)."
+        },
+        {
+          "candidate": "Catacombs of Wean",
+          "reason": "Single anonymous post; fold into Wean lore if a second source appears."
+        },
+        {
+          "candidate": "Touch grass / cracked / fried / lowk",
+          "reason": "Generic internet slang."
+        },
+        {
+          "candidate": "SoArch Tattler",
+          "reason": "A recurring r/cmu post series by one author, not shared vocabulary."
+        },
+        {
+          "candidate": "Missed connections / storiesofcmu",
+          "reason": "Names of anonymous Instagram accounts; ephemeral."
+        },
+        {
+          "candidate": "Kenny G",
+          "reason": "Nickname for Ken Griffin; proposed as an alias on the namesake prompt instead."
+        }
+      ],
+      "retierSuggestions": [
+        {
+          "answer": "Maggie Mo",
+          "from": "grad",
+          "to": "upper",
+          "why": "62 docs (58 r/cmu + 4 social) since 2023-12, more than upper answers Buggy (20), Booth (16) and The Mall (13).",
+          "evidence": "local corpus (mentions.mjs \"Maggie Mo\" \"MMo\")"
+        },
+        {
+          "answer": "StuCo",
+          "from": "grad",
+          "to": "upper",
+          "why": "32 r/cmu docs (case-sensitive StuCo/StuCos) since 2023-12; every student meets StuCo courses at registration.",
+          "evidence": "local corpus (mentions.mjs StuCo --cs)"
+        },
+        {
+          "answer": "Steam tunnels",
+          "from": "tenured",
+          "to": "grad",
+          "why": "34 r/cmu docs since 2023-12 (expulsion thread, recurring \"Regarding the Steam Tunnels\" posts); far above other tenured answers (mostly 0-6).",
+          "evidence": "local corpus (mentions.mjs \"steam tunnels\")"
+        }
+      ]
+    },
+    {
+      "id": "x4-life-complain",
+      "q": "Name something CMU students complain about",
+      "status": "proposed",
+      "existingPrompt": "Name something CMU students complain about",
+      "inclusionRule": "A recurring, widely shared CMU-student complaint (course, place, system, culture or condition) seen in more than one student thread.",
+      "edgeCases": [
+        "Generic college complaints count when CMU students voice them about CMU specifically (8 a.m. classes, the crowded UC gym)."
+      ],
+      "gem": null,
+      "answers": [
+        {
+          "canonical": "8 a.m. classes",
+          "aliases": [
+            "8am classes",
+            "8ams",
+            "8am",
+            "Early classes",
+            "Morning classes"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 6,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "A handful of r/cmu threads (\"don't take 8ams\", \"an 8am class in Pittsburgh in Nov-Feb is really tough\"); far fewer than the big complaints.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1e2pbyg/comment/ldgcl4y/",
+              "type": "reddit",
+              "date": "2024-07",
+              "note": "\"don't take 8ams\""
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1jbhaha/comment/mhu61b7/",
+              "type": "reddit",
+              "date": "2025-03",
+              "note": "\"having an 8am class in Pittsburgh in Nov-Feb is really tough\""
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/",
+              "type": "reddit",
+              "date": "2023-12/2026-12",
+              "note": "6 r/cmu docs since 2023-12 (corpus count) for 8ams / 8am class"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Crowded gym",
+          "aliases": [
+            "Gym",
+            "UC gym",
+            "Overcrowded gym"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 3,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Two or three r/cmu threads call the UC general-access gym \"super crowded\" / \"horribly overcrowded\"; a niche complaint.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1i6b6al/comment/m8axd1a/",
+              "type": "reddit",
+              "date": "2025-01",
+              "note": "\"UC gym is great, but just super crowded\""
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1uo3970/comment/ovq3afj/",
+              "type": "reddit",
+              "date": "2026-07",
+              "note": "\"The general access gym has always sucked, been horribly overcrowded\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [],
+      "retierSuggestions": [
+        {
+          "answer": "15-122",
+          "from": "grad",
+          "to": "upper",
+          "why": "372 docs since 2023-12 (and its twin answer \"122\" 383); as common as upper answers 15-112 (513) and 15-213 (291). Consider merging \"122\" into 15-122 as an alias.",
+          "evidence": "research/corpus-report.md (Name something CMU students complain about)"
+        },
+        {
+          "answer": "122",
+          "from": "grad",
+          "to": "upper",
+          "why": "383 docs since 2023-12; duplicate of 15-122 kept as a separate answer, should sit in the same tier (or be merged as an alias).",
+          "evidence": "research/corpus-report.md"
+        },
+        {
+          "answer": "Gen eds",
+          "from": "grad",
+          "to": "upper",
+          "why": "240 r/cmu docs for \"gen ed(s)\" alone (307 with all aliases); above most upper answers.",
+          "evidence": "local corpus (mentions.mjs \"Gen ed\" \"Gen eds\")"
+        },
+        {
+          "answer": "Mental health",
+          "from": "grad",
+          "to": "upper",
+          "why": "188 docs since 2023-12, 140 for the exact phrase; above upper answers Stress culture (27) and Hills (22).",
+          "evidence": "research/corpus-report.md"
+        },
+        {
+          "answer": "Internships",
+          "from": "grad",
+          "to": "upper",
+          "why": "127 docs since 2023-12 (getting a job, recruiting, career fair).",
+          "evidence": "research/corpus-report.md"
+        },
+        {
+          "answer": "Iliano",
+          "from": "freshman",
+          "to": "upper",
+          "why": "31 r/cmu docs; a single instructor's name is not a first-thing-out-of-everyone's-mouth answer next to Sleep and Workload (flagged \"tiered Freshman, but rarely mentioned\").",
+          "evidence": "local corpus (mentions.mjs Iliano Illiano)"
+        }
+      ]
+    },
+    {
+      "id": "x4-life-orgs",
+      "q": "Name a CMU student organization",
+      "status": "proposed",
+      "existingPrompt": "Name a CMU student organization",
+      "inclusionRule": "Registered CMU student organization (TartanConnect) or long-running student group, current or historical.",
+      "edgeCases": [
+        "Sub-programs of an org (IFS within TFG) are not separate answers."
+      ],
+      "gem": null,
+      "answers": [
+        {
+          "canonical": "Coffee at CMU",
+          "aliases": [],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 4,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "New student-led coffee/sustainability initiative with its own Instagram (coffee crawls); one source.",
+          "evidence": [
+            {
+              "url": "https://www.instagram.com/coffeeatcmu/p/Dem4PyqGkDu/",
+              "type": "social",
+              "date": "2026",
+              "note": "\"So...what is Coffee at CMU? ... a student-led initiative\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "Introductory Finance Society (IFS)",
+          "reason": "A program inside Tepper Finance Group, not a separate org."
+        },
+        {
+          "candidate": "Block Market",
+          "reason": "Student startup app, not a student organization (dining lane)."
+        },
+        {
+          "candidate": "storiesofcmu / cmufunny / CMU missed connections",
+          "reason": "Anonymous Instagram accounts, not registered orgs."
+        }
+      ],
+      "aliasSuggestions": [
+        {
+          "answer": "Tepper Finance Group",
+          "add": [
+            "TFG"
+          ],
+          "evidence": "6 r/cmu + 19 social docs use TFG (e.g. \"The TFG (Tepper Finance Group) club contains everything IB-related\"); https://www.instagram.com/cmu_ifs/p/DfnVSnsBcqK/"
+        },
+        {
+          "answer": "Undergraduate Consulting Club",
+          "add": [
+            "UCC"
+          ],
+          "evidence": "https://www.instagram.com/cmuucc/p/DgaYotrO0wa/ ; r/cmu: \"The big ones I've heard of are BTG, UCC, and 180\""
+        },
+        {
+          "answer": "CMU Business Technology Group",
+          "add": [
+            "BTG",
+            "CMUBTG"
+          ],
+          "evidence": "https://www.instagram.com/cmubtg/p/Dfm78UGSMs2/ ; r/cmu: \"BTG, UCC, and 180\""
+        },
+        {
+          "answer": "Tartan Marketing Association",
+          "add": [
+            "TMA",
+            "CMU TMA"
+          ],
+          "evidence": "https://www.instagram.com/cmu_tma/p/DgYyipXAjIE/ (7 posts use TMA)"
+        }
+      ],
+      "retierSuggestions": [
+        {
+          "answer": "Tepper Finance Group",
+          "from": "tenured",
+          "to": "grad",
+          "why": "25 docs (6 r/cmu + 19 Instagram, incl. its IFS sub-account), comparable to grad answer KGB (25).",
+          "evidence": "local corpus (mentions.mjs TFG \"Tepper Finance Group\" --cs)"
+        }
+      ]
+    },
+    {
+      "id": "x4-life-music",
+      "q": "Name a CMU music, a cappella, theater, or comedy group (not dance)",
+      "status": "proposed",
+      "existingPrompt": "Name a CMU music, a cappella, theater, or comedy group (not dance)",
+      "inclusionRule": "A CMU student or School of Music performing group (music, a cappella, theatre, comedy), current or historical.",
+      "edgeCases": [
+        "C# is an umbrella with three groups: C Sharp Singers (competitive a cappella, \"CSS\"), D Flat Singers (choir, \"DFS\") and C++ (open outreach branch)."
+      ],
+      "gem": null,
+      "answers": [
+        {
+          "canonical": "C++",
+          "aliases": [
+            "C Plus Plus",
+            "C# C++"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 2,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "C#'s open, outreach-focused third group; known only to a cappella people. (Corpus count for \"C++\" is dominated by the programming language.)",
+          "evidence": [
+            {
+              "url": "https://tartanconnect.cmu.edu/csharp/club_signup",
+              "type": "official",
+              "date": "read 2026-12",
+              "note": "C# TartanConnect: \"C Sharp Singers ... D Flat Singers ... and C++, our open branch focused on community outreach\""
+            },
+            {
+              "url": "https://www.instagram.com/cmucsharp/p/Df5VD-RtZvI/",
+              "type": "social",
+              "date": "2026",
+              "note": "\"SUPPORT our three groups (CSS, DFS, C++)\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [],
+      "aliasSuggestions": [
+        {
+          "answer": "C# Singers",
+          "add": [
+            "CSS"
+          ],
+          "evidence": "https://www.instagram.com/cmucsharp/p/Df5VD-RtZvI/ (\"our three groups (CSS, DFS, C++)\"); \"C#\" already matches via the C Sharp alias"
+        },
+        {
+          "answer": "D Flat Singers",
+          "add": [
+            "DFS"
+          ],
+          "evidence": "https://www.instagram.com/cmucsharp/p/Df5VD-RtZvI/ ; new-member posts list \"DFS Alto\""
+        }
+      ]
+    },
+    {
+      "id": "x4-life-media",
+      "q": "Name a CMU student-run publication or media outlet (past or present)",
+      "status": "proposed",
+      "existingPrompt": "Name a CMU student-run publication or media outlet (past or present)",
+      "inclusionRule": "A student-run CMU newspaper, magazine, yearbook, radio/TV station, podcast or video series, current or historical.",
+      "edgeCases": [
+        "Anonymous confession/meme Instagram accounts are rejected as ephemeral."
+      ],
+      "gem": null,
+      "answers": [
+        {
+          "canonical": "The Mellon Life",
+          "aliases": [
+            "Mellon Life",
+            "Mellon Life podcast"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 7,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Student podcast/video series interviewing students (Season 2 in 2026); one account only so far.",
+          "evidence": [
+            {
+              "url": "https://www.instagram.com/themellonlife/p/DfkZJdkkT1d/",
+              "type": "social",
+              "date": "2026",
+              "note": "\"The pilot for Season 2 of The Mellon Life\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "storiesofcmu / cmufunny / CMU missed connections",
+          "reason": "Anonymous Instagram accounts; ephemeral and not identifiable as a student-run outlet."
+        }
+      ]
+    },
+    {
+      "id": "x4-life-booth",
+      "q": "Name a Booth term, role, category, or award",
+      "status": "proposed",
+      "existingPrompt": "Name a Booth term, role, category, or award",
+      "inclusionRule": "A term, role, category, award or rule used in Spring Carnival Booth, per SCC documents or two student sources.",
+      "edgeCases": [],
+      "gem": null,
+      "answers": [
+        {
+          "canonical": "Structural Chair",
+          "aliases": [
+            "Structures Chair",
+            "Booth structural chair"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Org-level Booth role named by a former builder in an SCC exec spotlight; one source.",
+          "evidence": [
+            {
+              "url": "https://www.instagram.com/cmucarnival/p/DfHvz4FlbrH/",
+              "type": "social",
+              "date": "2026",
+              "note": "SCC exec profile: \"I was a structural chair for three Booths and build week has always been my favorite part\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "Rev order",
+          "reason": "Meaning unclear from one post."
+        },
+        {
+          "candidate": "The trailer (SCC trailer on Midway)",
+          "reason": "Single mention."
+        },
+        {
+          "candidate": "Sims",
+          "reason": "One-off joke about drone footage of builders."
+        }
+      ]
+    },
+    {
+      "id": "x4-life-buggy-term",
+      "q": "Name a Buggy (Sweepstakes) term, role, or course feature",
+      "status": "proposed",
+      "existingPrompt": "Name a Buggy (Sweepstakes) term, role, or course feature",
+      "inclusionRule": "A term, role, rule, event or course feature of CMU Sweepstakes as used by Sweepstakes/BAA documents or buggy teams.",
+      "edgeCases": [],
+      "gem": null,
+      "answers": [
+        {
+          "canonical": "Rolls Report",
+          "aliases": [
+            "Rolls Reports"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 10,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "cmubuggy.org's weekly write-up of practice rolls (a whole post category, 2010-2025); only buggy people read it.",
+          "evidence": [
+            {
+              "url": "https://cmubuggy.org/news/category/rolls-reports/page/3",
+              "type": "studentPress",
+              "date": "read 2026-12",
+              "note": "BAA site post category \"Rolls Reports\""
+            },
+            {
+              "url": "https://cmubuggy.org/news/2023/11/rolls-report-november-11-12-homecoming/",
+              "type": "studentPress",
+              "date": "2023-11",
+              "note": "\"Rolls Report November 11 & 12 (Homecoming)\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [],
+      "aliasSuggestions": [
+        {
+          "answer": "Rolls",
+          "add": [
+            "First rolls"
+          ],
+          "evidence": "https://www.instagram.com/cmufence/p/DdJ9JRdmjge/ (\"BUGGY FIRST ROLLS\"); CIA post \"CIA BUGGY FIRST ROLLS 9/11/26\""
+        },
+        {
+          "answer": "Rolling the plug",
+          "remove": [
+            "Windows"
+          ],
+          "evidence": "research/corpus-report.md: 57 \"mentions\" come almost entirely from the OS name \"Windows\"; too generic an alias (Window 0 and Porter windows remain)."
+        }
+      ]
+    }
+  ]
+}

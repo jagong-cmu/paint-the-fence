@@ -32,6 +32,12 @@ for (const { data } of loadDb()) {
     rows.push({
       id: p.id, src: 'research', q: p.q, scope: 'cmu', cat: data.category, status: p.status,
       expands: p.existingPrompt ? slug(p.existingPrompt) : null, rule: p.inclusionRule || '',
+      // Retier and alias fixes to the live prompt (scripts/apply-suggestions.js); ids r<i> / s<i>.
+      fixes: [
+        ...(p.retierSuggestions || []).map((s, i) => ({ id: 'r' + i, kind: 'retier', answer: s.answer, from: s.from, to: s.to, why: s.why || '' }))
+          .filter((x) => x.from !== x.to),
+        ...(p.aliasSuggestions || []).map((s, i) => ({ id: 's' + i, kind: 'alias', answer: s.answer, add: s.add || [], remove: s.remove || [], why: s.why || '' })),
+      ],
       answers: p.answers.map((a, i) => ({
         id: 'a' + i, c: a.canonical, a: a.aliases || [], t: finalTier(a), v: a.humanStatus || a.verification,
         s: prevalenceScore(a.prevalence), ct: ct[i], r: a.tierRationale || '',

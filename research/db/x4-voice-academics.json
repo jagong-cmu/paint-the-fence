@@ -1,0 +1,1031 @@
+{
+  "category": "x4-voice-academics",
+  "researchedAt": "2026-12-09",
+  "prompts": [
+    {
+      "id": "x4-acad-acronyms",
+      "q": "Name a CMU acronym or abbreviation",
+      "status": "proposed",
+      "existingPrompt": "Name a CMU acronym or abbreviation",
+      "inclusionRule": "Existing rule: an acronym or abbreviation with a CMU-specific meaning used on campus or in CMU sources.",
+      "edgeCases": [
+        "Graduate-program acronyms (MSML, BIDA) are frequent on r/cmu because admitted-student threads skew the corpus; tiered tenured despite the counts.",
+        "ED1/ED2 rejected: early-decision rounds are not CMU-specific."
+      ],
+      "gem": null,
+      "answers": [
+        {
+          "canonical": "AIV",
+          "aliases": [
+            "Academic Integrity Violation",
+            "Academic integrity violations"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 115,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "115 r/cmu docs since 2023-12 (as many as ChemE), but it only comes up when something goes wrong; not a first-month word.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/student-affairs/theword/academic-integrity-actions/definitions.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Student handbook: University Policy on Academic Integrity, reported violations"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/18tf11w",
+              "type": "reddit",
+              "date": "2023-12",
+              "note": "'what will happen after I got first-time AIV'"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1ce487b",
+              "type": "reddit",
+              "date": "2024-04",
+              "note": "'no grade penalty for first AIV'"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/",
+              "type": "reddit",
+              "date": "2026-12",
+              "note": "115 r/cmu docs since 2023-12 (corpus count)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "FYW",
+          "aliases": [
+            "First-Year Writing",
+            "First Year Writing"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 102,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Every first-year has to take it, and r/cmu uses the acronym often (102 docs), but students usually just say the course number.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/dietrich/english/academic-programs/writing-and-communication/fyw-course-options-and-topics.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "English dept: First-Year Writing (FYW) course options: 76-101 or two of 76-106/107/108"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/18y0mhm",
+              "type": "reddit",
+              "date": "2024-01",
+              "note": "thread title 'FYW Freshmen'"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1e125kn",
+              "type": "reddit",
+              "date": "2024-07",
+              "note": "'First Year Writing Consensus 76-101 or 2 minis'"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/",
+              "type": "reddit",
+              "date": "2026-12",
+              "note": "102 r/cmu docs since 2023-12 (corpus count)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "BSCF",
+          "aliases": [
+            "Bachelor of Science in Computational Finance"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 83,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Undergrad program acronym, 83 r/cmu docs; known to MCS, Tepper and Dietrich students, not to everyone.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/math/bscf/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Department of Mathematical Sciences BSCF program page"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/18ktojb",
+              "type": "reddit",
+              "date": "2023-12",
+              "note": "'Bachelor of Science in Computational Finance (BSCF) program'"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1bjdvqb",
+              "type": "reddit",
+              "date": "2024-03",
+              "note": "'BSCF as a math major'"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/",
+              "type": "reddit",
+              "date": "2026-12",
+              "note": "83 r/cmu docs since 2023-12 (corpus count)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "IMB",
+          "aliases": [
+            "Integrated Master's/Bachelor's",
+            "Integrated Masters Bachelors",
+            "Integrated Master's Bachelor's"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 62,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "ECE (and MSE) five-year BS/MS program; 62 r/cmu docs, almost all from ECE students and admits.",
+          "evidence": [
+            {
+              "url": "https://www.ece.cmu.edu/programs-admissions/integrated/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "ECE Integrated Master's/Bachelor's (IMB) program"
+            },
+            {
+              "url": "https://www.materials.cmu.edu/education/undergraduate/imb-degree-program.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "MSE IMB degree program"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/18paz28",
+              "type": "reddit",
+              "date": "2023-12",
+              "note": "'ECE IMB question'"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1cx92xg",
+              "type": "reddit",
+              "date": "2024-05",
+              "note": "'BS CMU vs IMB CMU ECE'"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "MSML",
+          "aliases": [
+            "MS in Machine Learning",
+            "Master of Science in Machine Learning"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 103,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Machine Learning Department master's; 103 r/cmu docs but nearly all from applicants and admits, few undergrads would name it.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1ays5bh",
+              "type": "reddit",
+              "date": "2024-02",
+              "note": "'I recently got admitted in the MSML program'"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1b1r1wv",
+              "type": "reddit",
+              "date": "2024-02",
+              "note": "'other top CMU ms programs like MSML MLT'"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1bovk1r",
+              "type": "reddit",
+              "date": "2024-03",
+              "note": "'incoming MSML, MSCV or MSR students'"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/",
+              "type": "reddit",
+              "date": "2026-12",
+              "note": "103 r/cmu docs since 2023-12 (corpus count)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "RISS",
+          "aliases": [
+            "Robotics Institute Summer Scholars"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 18,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Robotics Institute summer research program since 2006; 18 r/cmu docs, mostly applicants.",
+          "evidence": [
+            {
+              "url": "https://riss.ri.cmu.edu/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Robotics Institute Summer Scholars program site"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1b6rod4",
+              "type": "reddit",
+              "date": "2024-03",
+              "note": "'RISS 2024 thread'"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "BIDA",
+          "aliases": [
+            "MISM BIDA",
+            "MISM-BIDA",
+            "Business Intelligence and Data Analytics",
+            "Business Intelligence & Data Analytics"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 32,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Heinz MISM track; 32 r/cmu docs, nearly all admitted-student group-chat requests.",
+          "evidence": [
+            {
+              "url": "https://www.heinz.cmu.edu/programs/information-systems-management-master/bida.php",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Heinz: MISM Business Intelligence & Data Analytics (BIDA) pathway"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1bn0phs",
+              "type": "reddit",
+              "date": "2024-03",
+              "note": "'MISM BIDA - Group Chat Link?'"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1bof9tq",
+              "type": "reddit",
+              "date": "2024-03",
+              "note": "'is there a MISM BIDA whatsapp group?'"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "retierSuggestions": [
+        {
+          "answer": "MechE",
+          "from": "grad",
+          "to": "upper",
+          "why": "Corpus report: 333 mentions, 5th most-mentioned answer in this prompt and more than upper-tier MCS (269), CFA (160) and SIO (111).",
+          "evidence": "research/corpus-report.md"
+        },
+        {
+          "answer": "BXA",
+          "from": "grad",
+          "to": "upper",
+          "why": "Corpus report: 142 mentions, more than upper-tier SIO (111), FCE (73) and CUC (48); also in 3 social posts.",
+          "evidence": "research/corpus-report.md"
+        },
+        {
+          "answer": "ChemE",
+          "from": "grad",
+          "to": "upper",
+          "why": "Corpus report: 116 mentions, level with upper-tier SIO (111) and well above FCE (73) and CA (49).",
+          "evidence": "research/corpus-report.md"
+        },
+        {
+          "answer": "MISM",
+          "from": "tenured",
+          "to": "grad",
+          "why": "Corpus report: 197 mentions. Grad-admissions threads inflate this, so only one step up, not to upper.",
+          "evidence": "research/corpus-report.md"
+        },
+        {
+          "answer": "MSCS",
+          "from": "tenured",
+          "to": "grad",
+          "why": "Corpus report: 153 mentions. Grad-admissions skew, so one step only.",
+          "evidence": "research/corpus-report.md"
+        },
+        {
+          "answer": "MCDS",
+          "from": "tenured",
+          "to": "grad",
+          "why": "Corpus report: 124 mentions. Grad-admissions skew, so one step only.",
+          "evidence": "research/corpus-report.md"
+        },
+        {
+          "answer": "BME",
+          "from": "tenured",
+          "to": "grad",
+          "why": "Corpus report: 93 mentions; undergrad additional major that engineering students talk about.",
+          "evidence": "research/corpus-report.md"
+        },
+        {
+          "answer": "BCSA",
+          "from": "tenured",
+          "to": "grad",
+          "why": "Corpus report: 75 mentions, more than grad-tier LTI (68) and BHA (21), which is the same kind of program.",
+          "evidence": "research/corpus-report.md"
+        }
+      ],
+      "aliasSuggestions": [
+        {
+          "answer": "CIT",
+          "add": [
+            "CoE"
+          ],
+          "evidence": "https://www.reddit.com/r/cmu/comments/1braapd (19 r/cmu docs use CoE for the College of Engineering)"
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "ED1 / ED2",
+          "reason": "Early-decision rounds (67 r/cmu docs) are a general admissions term, not CMU-specific."
+        },
+        {
+          "candidate": "IDL",
+          "reason": "Course nickname for 11-785; already an alias in the course prompt."
+        },
+        {
+          "candidate": "SoArch",
+          "reason": "61 r/cmu docs, almost all from one recurring post series by one poster, so effectively one source."
+        },
+        {
+          "candidate": "LOCI, GRE, OPT, CPT, SOP, GBM",
+          "reason": "General admissions, visa or club vocabulary, not CMU-specific."
+        }
+      ]
+    },
+    {
+      "id": "x4-acad-majors",
+      "q": "Name a CMU major",
+      "status": "proposed",
+      "existingPrompt": "Name a CMU major",
+      "inclusionRule": "Existing rule: an undergraduate major (primary or additional) offered at CMU.",
+      "edgeCases": [],
+      "gem": null,
+      "answers": [],
+      "retierSuggestions": [
+        {
+          "answer": "Cognitive Science",
+          "from": "grad",
+          "to": "upper",
+          "why": "Corpus report: 55 mentions, the same as upper-tier Civil and Environmental Engineering (55) and above Drama (52), Chemistry (34) and Psychology (20).",
+          "evidence": "research/corpus-report.md"
+        }
+      ],
+      "aliasSuggestions": [
+        {
+          "answer": "Mechanical Engineering",
+          "add": [
+            "Mech"
+          ],
+          "evidence": "https://www.reddit.com/r/cmu/comments/1bhlako (Mech is 4 letters, too short for fuzzy matching; 56 corpus mentions per corpus-candidates.md)"
+        },
+        {
+          "answer": "Computational Finance",
+          "add": [
+            "BSCF",
+            "Comp Fi"
+          ],
+          "evidence": "https://www.cmu.edu/math/bscf/ (official program acronym; 83 r/cmu docs say BSCF)"
+        },
+        {
+          "answer": "Civil and Environmental Engineering",
+          "add": [
+            "CivE"
+          ],
+          "evidence": "https://www.reddit.com/r/cmu/comments/1gwtj6h (26 r/cmu docs)"
+        },
+        {
+          "answer": "Business Administration",
+          "add": [
+            "Business Admin",
+            "Bus Admin",
+            "BSBA"
+          ],
+          "evidence": "https://www.reddit.com/r/cmu/comments/1bqxw42 (33 r/cmu docs)"
+        },
+        {
+          "answer": "Information Systems",
+          "add": [
+            "Info Sys"
+          ],
+          "evidence": "https://www.reddit.com/r/cmu/comments/1s4f1ha (10 r/cmu docs, 2 social posts)"
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "English / Robotics / Art retier",
+          "reason": "Flagged as common, but the counts are inflated by ordinary uses of the words (English language, the Robotics Institute, art in general)."
+        },
+        {
+          "candidate": "Computational Biology, Biomedical Engineering retier",
+          "reason": "48-49 mentions, at the boundary; kept at grad (the lower tier when torn)."
+        }
+      ]
+    },
+    {
+      "id": "x4-acad-departments",
+      "q": "Name an academic department, school, or institute at CMU",
+      "status": "proposed",
+      "existingPrompt": "Name an academic department, school, or institute at CMU",
+      "inclusionRule": "Existing rule: an academic college, school, department or degree-granting institute at CMU.",
+      "edgeCases": [],
+      "gem": null,
+      "answers": [],
+      "retierSuggestions": [
+        {
+          "answer": "Economics",
+          "from": "grad",
+          "to": "upper",
+          "why": "Corpus report: 206 mentions (mostly 'Econ', which here does mean the department/major), the 3rd most-mentioned answer, above most upper-tier answers.",
+          "evidence": "research/corpus-report.md"
+        },
+        {
+          "answer": "School of Art",
+          "from": "grad",
+          "to": "upper",
+          "why": "Corpus report: 64 mentions, about the same as upper-tier School of Design (66) and Mathematical Sciences (62).",
+          "evidence": "research/corpus-report.md"
+        }
+      ],
+      "aliasSuggestions": [
+        {
+          "answer": "Dietrich College of Humanities and Social Sciences",
+          "add": [
+            "DC"
+          ],
+          "evidence": "https://www.reddit.com/r/cmu/comments/1xhzhe8 ('Looking for easy DC Gen Eds'); also https://www.instagram.com/cmu_2028/p/C9v-iz-tiQ8/ ('I'm a dc student'); DC is already an alias of H&SS in the acronym prompt"
+        },
+        {
+          "answer": "College of Engineering",
+          "add": [
+            "CoE"
+          ],
+          "evidence": "https://www.reddit.com/r/cmu/comments/1c1li42 ('Internal Transfer from Dietrich to CoE'; 19 r/cmu docs)"
+        },
+        {
+          "answer": "Civil and Environmental Engineering",
+          "add": [
+            "CivE"
+          ],
+          "evidence": "https://www.reddit.com/r/cmu/comments/1gwtj6h"
+        },
+        {
+          "answer": "Mechanical Engineering",
+          "add": [
+            "Mech"
+          ],
+          "evidence": "https://www.reddit.com/r/cmu/comments/1bhlako"
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "SoD",
+          "reason": "Ambiguous: used for both the School of Design and the School of Drama."
+        },
+        {
+          "candidate": "Kenneth C. Griffin School of Computer Science",
+          "reason": "Already an alias of School of Computer Science."
+        },
+        {
+          "candidate": "Department of Chemistry retier",
+          "reason": "The count comes from the one-word alias 'Chem', which mostly means chemistry courses."
+        }
+      ]
+    },
+    {
+      "id": "x4-acad-calendar",
+      "q": "Name a term from CMU's academic calendar, registration or grading",
+      "status": "proposed",
+      "existingPrompt": "Name a term from CMU's academic calendar, registration or grading",
+      "inclusionRule": "Existing rule: a term used in CMU academic policy, registration, the calendar or grading. Added: degree-progress terms students meet when registering (declaring an additional major, internal transfer, placement exams).",
+      "edgeCases": [
+        "'Additional major' is CMU's official term for a double major; 'double major' is accepted as an alias because students say both.",
+        "'Academic probation' was rejected: every university has it."
+      ],
+      "gem": null,
+      "answers": [
+        {
+          "canonical": "Additional major",
+          "aliases": [
+            "Additional majors",
+            "Double major",
+            "Second major"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 326,
+            "social": 3,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "326 r/cmu docs since 2023-12 use the CMU term (390 say double major), so this is everyday registration vocabulary. Many first-years would not know the official term, so it is upper, not freshman.",
+          "evidence": [
+            {
+              "url": "https://www.csd.cmu.edu/academics/undergraduate/minor-and-additional-major",
+              "type": "official",
+              "date": "2026-12",
+              "note": "CSD: minor and additional major"
+            },
+            {
+              "url": "https://www.cmu.edu/cbd/education/undergraduate/additional-major-computational-biology/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Additional Major in Computational Biology"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1bfp8x5",
+              "type": "reddit",
+              "date": "2024-03",
+              "note": "'Thoughts on getting an additional major in humanities?'"
+            },
+            {
+              "url": "https://www.instagram.com/cmu_2028/p/C9v4dSftacb/",
+              "type": "social",
+              "date": "2024-07",
+              "note": "class-page intro 'with an additional major in Computer Science'"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/",
+              "type": "reddit",
+              "date": "2026-12",
+              "note": "326 r/cmu docs since 2023-12 (corpus count); 3 captured social posts"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Internal transfer",
+          "aliases": [
+            "Internally transfer",
+            "Internal transfers",
+            "Internal transfer application",
+            "Transfer internally"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 85,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "85 r/cmu docs; every college has its own application and deadline. Students think about it, but it does not come to mind quickly.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/dietrich/undergraduate/transfer-policy.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Internal Transfers to the Dietrich College"
+            },
+            {
+              "url": "https://www.cmu.edu/interdisciplinary/apply/internal-transfer.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "BXA Internal Transfer Admission"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1bgkl5o",
+              "type": "reddit",
+              "date": "2024-03",
+              "note": "'CS Internal Transfer'"
+            },
+            {
+              "url": "https://www.instagram.com/cmu_2028/p/C89u2q7upPz/",
+              "type": "social",
+              "date": "2024-07",
+              "note": "'interested in later internally transferring into BxA'"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/",
+              "type": "reddit",
+              "date": "2026-12",
+              "note": "85 r/cmu docs since 2023-12 (corpus count); 1 captured social posts"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Placement exam",
+          "aliases": [
+            "Placement exams",
+            "Placement test",
+            "Placement tests",
+            "CS placement exam",
+            "CS Assessment",
+            "Math placement exam",
+            "Calculus assessment exam"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 129,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "129 r/cmu docs, almost all from incoming first-years in the summer (CS assessment, calculus and chemistry placement). Known to everyone, but nobody thinks of it as registration vocabulary.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/math/undergrad/exams/mathematics-placement-information.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Math placement information"
+            },
+            {
+              "url": "https://www.cmu.edu/hss/advisory-center/scheduling-classes/placement-exams.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Dietrich advisory center: placement exams incl. CS placement"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1ddm5zr",
+              "type": "reddit",
+              "date": "2024-06",
+              "note": "'CS Placement Test'"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1ckj5ce",
+              "type": "reddit",
+              "date": "2024-05",
+              "note": "'place out of 15-112 with the placement test'"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/",
+              "type": "reddit",
+              "date": "2026-12",
+              "note": "129 r/cmu docs since 2023-12 (corpus count)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "retierSuggestions": [
+        {
+          "answer": "AD grade",
+          "from": "tenured",
+          "to": "grad",
+          "why": "Corpus report: 142 mentions (mostly via the AP credit alias, which here means the same thing), the 5th most-mentioned answer; above every grad-tier answer.",
+          "evidence": "research/corpus-report.md"
+        },
+        {
+          "answer": "Plus/minus grades",
+          "from": "tenured",
+          "to": "grad",
+          "why": "Corpus report: 46 mentions, the same as upper-tier Waitlist (46) and above grad-tier Spring Break (30).",
+          "evidence": "research/corpus-report.md"
+        }
+      ],
+      "aliasSuggestions": [],
+      "rejected": [
+        {
+          "candidate": "Academic probation / academic action",
+          "reason": "Generic to every university; 52 r/cmu docs but nothing CMU-specific about it."
+        },
+        {
+          "candidate": "Priority waitlist",
+          "reason": "An admissions status (33 docs), not registration or grading."
+        },
+        {
+          "candidate": "Summer session retier",
+          "reason": "The count comes from the one-word alias 'Summer', which usually means something else."
+        }
+      ]
+    },
+    {
+      "id": "x4-acad-courses",
+      "q": "Name a CMU course (number or name)",
+      "status": "proposed",
+      "existingPrompt": "Name a CMU course (number or name)",
+      "inclusionRule": "Existing rule: a CMU course, by number or official/common name.",
+      "edgeCases": [],
+      "gem": null,
+      "answers": [],
+      "retierSuggestions": [
+        {
+          "answer": "11-785",
+          "from": "grad",
+          "to": "upper",
+          "why": "107 r/cmu docs since 2023-12 by number or name (corpus count); corpus report 187; Intro to Deep Learning ('IDL') is the most-mentioned grad-tier course, above many upper-tier ones.",
+          "evidence": "research/corpus-report.md"
+        },
+        {
+          "answer": "15-440",
+          "from": "grad",
+          "to": "upper",
+          "why": "59 r/cmu docs since 2023-12 by number or name (corpus count); corpus report 85, above upper-tier 18-100 (80).",
+          "evidence": "research/corpus-report.md"
+        },
+        {
+          "answer": "21-325 Probability",
+          "from": "grad",
+          "to": "upper",
+          "why": "56 r/cmu docs since 2023-12 by number or name (corpus count); corpus report 68; the probability course for CS, ECE and math students.",
+          "evidence": "research/corpus-report.md"
+        },
+        {
+          "answer": "36-225 Introduction to Probability Theory",
+          "from": "grad",
+          "to": "upper",
+          "why": "51 r/cmu docs since 2023-12 by number or name (corpus count); corpus report 52, about the same as upper-tier 36-200 (53).",
+          "evidence": "research/corpus-report.md"
+        },
+        {
+          "answer": "15-410",
+          "from": "grad",
+          "to": "upper",
+          "why": "47 r/cmu docs since 2023-12 by number or name (corpus count); corpus report 71; students also call it 'OS'.",
+          "evidence": "research/corpus-report.md"
+        },
+        {
+          "answer": "21-128 Mathematical Concepts and Proofs",
+          "from": "grad",
+          "to": "upper",
+          "why": "47 r/cmu docs since 2023-12 by number or name (corpus count); corpus report 48; the twin of upper-tier 21-127 and 15-151.",
+          "evidence": "research/corpus-report.md"
+        },
+        {
+          "answer": "18-447",
+          "from": "tenured",
+          "to": "grad",
+          "why": "38 r/cmu docs since 2023-12 by number or name (corpus count); corpus report 33.",
+          "evidence": "research/corpus-report.md"
+        },
+        {
+          "answer": "15-462",
+          "from": "tenured",
+          "to": "grad",
+          "why": "19 r/cmu docs since 2023-12 by number or name (corpus count); corpus report 19, the same as grad-tier 79-234.",
+          "evidence": "research/corpus-report.md"
+        },
+        {
+          "answer": "03-121",
+          "from": "tenured",
+          "to": "grad",
+          "why": "12 r/cmu docs since 2023-12 by number or name (corpus count); corpus report 15; Modern Biology is the first-year bio course.",
+          "evidence": "research/corpus-report.md"
+        }
+      ],
+      "aliasSuggestions": [
+        {
+          "answer": "21-259",
+          "add": [
+            "Calc 3D",
+            "Calc in 3D",
+            "Calc3D"
+          ],
+          "evidence": "https://www.reddit.com/r/cmu/comments/1sndx7i ('calc 3d krueger'); also https://www.reddit.com/r/cmu/comments/1gfsz0f; 25 r/cmu docs. Aliases with digits are never fuzzy-matched, so each form is listed"
+        },
+        {
+          "answer": "09-106 Modern Chemistry II",
+          "add": [
+            "Chem 2",
+            "Chem II",
+            "Modern Chem II",
+            "Modern Chem 2",
+            "Mod Chem 2",
+            "Mod Chem II"
+          ],
+          "evidence": "https://www.reddit.com/r/cmu/comments/1fyfoay ('Chem 2 (09106)'); also https://www.reddit.com/r/cmu/comments/1utrari ('Modern Chem II'); 16 r/cmu docs"
+        },
+        {
+          "answer": "15-410",
+          "add": [
+            "OS"
+          ],
+          "evidence": "https://www.reddit.com/r/cmu/comments/19argy7 ('15-410 OS'); also https://www.reddit.com/r/cmu/comments/191psjk; 76 r/cmu docs use OS, mostly for this course"
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "16-385, 15-445, 18-240, 15-780, 16-720 retier",
+          "reason": "Counting the number alone gives 10-38 docs (the corpus report count is inflated by 'Computer Vision', '240' and 'Database Systems'); left where they are."
+        },
+        {
+          "candidate": "'Concepts' for 15-151",
+          "reason": "Students also call 15-151 'Concepts', but the alias already belongs to 21-127 and would collide."
+        },
+        {
+          "candidate": "Greggo concepts",
+          "reason": "A section of 21-127, not a separate course; 'Greggo' is proposed as a professor alias instead."
+        }
+      ]
+    },
+    {
+      "id": "x4-acad-professors",
+      "q": "Name a CMU professor students know from class",
+      "status": "proposed",
+      "existingPrompt": "Name a CMU professor students know from class",
+      "inclusionRule": "Existing rule: a current or recent CMU instructor students know from a course.",
+      "edgeCases": [],
+      "gem": null,
+      "answers": [],
+      "retierSuggestions": [
+        {
+          "answer": "Gregory Johnson",
+          "from": "grad",
+          "to": "upper",
+          "why": "Known as 'Greggo', the 21-127 Concepts instructor: 73 r/cmu docs and 2 social posts, more than freshman-tier David Kosbie (50) and upper-tier Clive Newstead (39). Upper, not tryhard, because it is mostly math/CS first-years.",
+          "evidence": "https://www.reddit.com/r/cmu/comments/1m5u52t"
+        }
+      ],
+      "aliasSuggestions": [
+        {
+          "answer": "Gregory Johnson",
+          "add": [
+            "Greggo",
+            "Greg Johnson",
+            "Professor Greggo"
+          ],
+          "evidence": "https://www.reddit.com/r/cmu/comments/1m5u52t ('Gregory Johnson, more infamously known as Greggo'); also https://www.reddit.com/r/cmu/comments/1m2duy4 ('Greggo (Johnson) vs. Abdelghany'); https://www.instagram.com/cmufunny/reel/DIWvEF8yfyC/ ('sign up for Greggo concepts')"
+        },
+        {
+          "answer": "Gizelle Sherwood",
+          "add": [
+            "Gizelle",
+            "Dr. Gizelle"
+          ],
+          "evidence": "https://www.instagram.com/cmuscience/reel/DfIZGpIB91V/ (official MCS reel, 'Teaching Professor Gizelle Sherwood'); students' Instagram uses 'Dr Gizelle'"
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "Rebekah Apple retier",
+          "reason": "The 121-mention count is almost all the word 'Apple' (the company)."
+        }
+      ]
+    },
+    {
+      "id": "x4-acad-15-122",
+      "q": "Name a 15-122 topic, tool, or assignment",
+      "status": "proposed",
+      "existingPrompt": "Name a 15-122 topic, tool, or assignment",
+      "inclusionRule": "Existing rule: a topic, tool or assignment from 15-122.",
+      "edgeCases": [],
+      "gem": null,
+      "answers": [],
+      "retierSuggestions": [
+        {
+          "answer": "Check-ins",
+          "from": "tenured",
+          "to": "grad",
+          "why": "Since 2025 the course replaced midterms with weekly check-ins: 36 r/cmu docs on 122 check-ins (corpus report 31) plus 2 Instagram posts ('passing out the worst check in so far'). It is now one of the most-discussed parts of the course.",
+          "evidence": "https://www.reddit.com/r/cmu/comments/1huuwma"
+        }
+      ],
+      "aliasSuggestions": [
+        {
+          "answer": "Check-ins",
+          "add": [
+            "122 check-ins"
+          ],
+          "evidence": "https://www.instagram.com/cmufunny/reel/DHbYNxrx5uw/"
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "Ed retier",
+          "reason": "The 358 count mixes in 'ED' (early decision); not reliable."
+        }
+      ]
+    },
+    {
+      "id": "x4-acad-complaints",
+      "q": "Name something CMU students complain about",
+      "status": "proposed",
+      "existingPrompt": "Name something CMU students complain about",
+      "inclusionRule": "Existing rule: a recurring complaint CMU students voice.",
+      "edgeCases": [
+        "'122' and '15-122' are two separate answers for the same course, so a player could score twice. Remove '122' and add it as an alias of 15-122."
+      ],
+      "gem": null,
+      "answers": [],
+      "retierSuggestions": [
+        {
+          "answer": "122",
+          "from": "grad",
+          "to": "remove",
+          "why": "Duplicate of the separate answer '15-122' (same course); re-added below as an alias of 15-122.",
+          "evidence": "prompts.js"
+        },
+        {
+          "answer": "15-122",
+          "from": "grad",
+          "to": "upper",
+          "why": "Corpus report: 372 mentions (383 more as plain 122), the 3rd most-complained-about thing after 15-112 (upper, 513) and social life; above upper-tier 15-213 (291).",
+          "evidence": "research/corpus-report.md"
+        },
+        {
+          "answer": "Gen eds",
+          "from": "grad",
+          "to": "upper",
+          "why": "Corpus report: 307 mentions (337 in my count), more than upper-tier 15-213 (291) and Dining (110).",
+          "evidence": "research/corpus-report.md"
+        }
+      ],
+      "aliasSuggestions": [
+        {
+          "answer": "15-122",
+          "add": [
+            "122",
+            "Principles of Imperative Computation"
+          ],
+          "evidence": "research/corpus-report.md"
+        }
+      ],
+      "rejected": []
+    }
+  ]
+}

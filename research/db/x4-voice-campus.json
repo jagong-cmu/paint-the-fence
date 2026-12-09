@@ -1,0 +1,427 @@
+{
+  "category": "x4-voice-campus",
+  "researchedAt": "2026-12-09",
+  "prompts": [
+    {
+      "id": "x4-campus-dining-spot",
+      "q": "Name a CMU dining spot (past or present)",
+      "status": "proposed",
+      "existingPrompt": "Name a CMU dining spot (past or present)",
+      "inclusionRule": "A food or drink outlet run by or for CMU Dining on the Pittsburgh campus, current or past; student nicknames are aliases.",
+      "edgeCases": [
+        "\"Rev\" is added only to Revolution Noodle; \"Urban Rev\" (2 r/cmu docs) goes to Urban Revolution so the two noodle/protein spots stay apart.",
+        "\"Bruh Burgers\" (Block Market mock order, UC 2nd floor) and \"Spot of Matcha\" (\"coming to CMU\", one comment) were not added: looks like a placeholder / not yet open."
+      ],
+      "gem": null,
+      "answers": [
+        {
+          "canonical": "The Pit Stop",
+          "aliases": [],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Named as a drinks-and-snacks spot in one Block Market reel caption; not on any CMU Dining page found. Human check needed: may be a Highmark Center or event concession.",
+          "evidence": [
+            {
+              "url": "https://www.instagram.com/blockmarketapp/reel/DgHFEnypX_1/",
+              "type": "social",
+              "date": "2026",
+              "note": "Reel overlay: \"The Pit Stop  Drinks  Snacks\" during a campus food review"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "retierSuggestions": [
+        {
+          "answer": "Revolution Noodle",
+          "from": "grad",
+          "to": "upper",
+          "why": "17 r/cmu docs + 7 social posts (Revolution Noodle / Rev Noodle), level with upper-tier Hunan Express (30 r/cmu \"Hunan\") and Tahini (14); a finalist in several Block Market \"best restaurant at CMU\" bracket reels.",
+          "evidence": "https://www.instagram.com/blockmarketapp/reel/Df23uIeBXOF/"
+        },
+        {
+          "answer": "Schatz Dining Room",
+          "from": "upper",
+          "to": "freshman",
+          "why": "\"Schatz\" appears in 59 r/cmu docs since 2023-12, more than freshman-tier The Exchange (35); it is the first-year dining hall every incoming student is told about.",
+          "evidence": "https://www.reddit.com/r/cmu"
+        }
+      ],
+      "aliasSuggestions": [
+        {
+          "answer": "Revolution Noodle",
+          "add": [
+            "Rev"
+          ],
+          "evidence": "https://www.instagram.com/blockmarketapp/reel/Df23uIeBXOF/ ; https://www.instagram.com/blockmarketapp/reel/DfrkMGGxP9s/ — students in Block Market \"best restaurant\" reels say \"rev\" for Revolution Noodle (5 transcribed posts); \"rev noodle double chicken\" on r/cmu"
+        },
+        {
+          "answer": "El Gallo de Oro",
+          "add": [
+            "Gallo"
+          ],
+          "evidence": "https://www.instagram.com/blockmarketapp/reel/Df-2GvcOHWI/ (\"RIP El Gallo churro + brownie\"); r/cmu: \"UC stairs (that go up from Gallo to the swim balcony)\", \"Chicken Quesadilla from gallo\" — \"Gallo\" 24 r/cmu docs + 3 social since 2023-12"
+        },
+        {
+          "answer": "Urban Revolution",
+          "add": [
+            "Urban Rev"
+          ],
+          "evidence": "r/cmu (local corpus): \"Saw a rat over in the Urban Rev/Taste of India/etc. area\"; \"hit up Urban Rev for the protein\" (2 docs)"
+        }
+      ],
+      "rejected": []
+    },
+    {
+      "id": "x4-campus-cuc-rooms",
+      "q": "Name a room or space inside the Cohon University Center",
+      "status": "proposed",
+      "existingPrompt": "Name a room or space inside the Cohon University Center",
+      "inclusionRule": "A named room, facility or permanent service inside the Cohon University Center.",
+      "edgeCases": [
+        "\"UC gym\" / \"CUC gym\" in r/cmu almost always means the weight-room Fitness Center (\"machines barely function\"), not Wiegand Gym (basketball court), so the alias moves."
+      ],
+      "gem": null,
+      "answers": [
+        {
+          "canonical": "Career Closet",
+          "aliases": [
+            "CPDC Career Closet",
+            "CMU Career Closet"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 2,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Free professional-clothing closet in the CPDC Interview Center, CUC lower level; promoted on Instagram but no r/cmu mentions.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/career/students-and-alumni/resource-library/jobs-and-internships/career-closet.html",
+              "type": "official",
+              "date": "read 2026-12",
+              "note": "Career Closet in the CPDC Interview Center, lower level of the Cohon University Center; by appointment"
+            },
+            {
+              "url": "https://www.instagram.com/cmu_ifs/",
+              "type": "social",
+              "date": "2026",
+              "note": "Instagram post: \"Welcome to the CPDC CAREER CLOSET\" (one account; 2 captured posts)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "retierSuggestions": [],
+      "aliasSuggestions": [
+        {
+          "answer": "Wiegand Gym",
+          "remove": [
+            "CUC gym"
+          ],
+          "evidence": "r/cmu: \"The CUC gym is awful. Some machines barely function\" — students use it for the fitness center, not the basketball gym"
+        },
+        {
+          "answer": "Fitness Center",
+          "add": [
+            "UC gym",
+            "CUC gym",
+            "Cohon gym"
+          ],
+          "evidence": "\"UC gym\"/\"CUC gym\" 35 r/cmu docs + 6 social posts since 2023-12 (e.g. \"Best time to go to the UC gym\")"
+        },
+        {
+          "answer": "CPDC study rooms",
+          "add": [
+            "Interview Center",
+            "CPDC Interview Center"
+          ],
+          "evidence": "https://www.cmu.edu/career/students-and-alumni/resource-library/jobs-and-internships/career-closet.html (CPDC Interview Center, CUC lower level); r/cmu \"The interview center at Cohon center ... It's in the basement\""
+        }
+      ],
+      "rejected": []
+    },
+    {
+      "id": "x4-campus-lecture-halls",
+      "q": "Name a CMU lecture hall, auditorium or theater (by name or room number)",
+      "status": "proposed",
+      "existingPrompt": "Name a CMU lecture hall, auditorium or theater (by name or room number)",
+      "inclusionRule": "A named or numbered room on the Pittsburgh campus that holds lectures, large classes, performances or big student-org meetings.",
+      "edgeCases": [
+        "Tepper seminar rooms (TEP 3801, 3803, 3804, 3808, 2610) show up only as org meeting rooms in one or two posts each; not added."
+      ],
+      "gem": null,
+      "answers": [
+        {
+          "canonical": "Wean Hall 5403",
+          "aliases": [
+            "WEH 5403",
+            "Wean 5403"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 3,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Recurring general-body-meeting room on org flyers (3 posts, one account); classroom known mainly to people who have class or meetings there.",
+          "evidence": [
+            {
+              "url": "https://www.instagram.com/activitiesboard/",
+              "type": "social",
+              "date": "2026-11",
+              "note": "AB GBM flyers: \"WEH 5403\" (3 posts, same account)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "retierSuggestions": [
+        {
+          "answer": "Tepper 2700",
+          "from": "tenured",
+          "to": "grad",
+          "why": "\"Tepper 2700\"/\"TEP 2700\" in 15 captured social posts (TFG, UEA, other org GBMs), the most-cited room in the social corpus; still mostly a Tepper/club-meeting room, so grad, not upper.",
+          "evidence": "https://www.instagram.com/cmu_ifs/"
+        }
+      ],
+      "aliasSuggestions": [
+        {
+          "answer": "Simmons Auditorium",
+          "add": [
+            "Simmons A",
+            "Simmons B",
+            "Simmons Auditorium A",
+            "Simmons Auditorium B"
+          ],
+          "evidence": "Instagram event posts: \"LOC: TEPPER SIMMONS B\", \"Simmons Auditorium B\" (4 social posts); the auditorium is split into A and B"
+        }
+      ],
+      "rejected": []
+    },
+    {
+      "id": "x4-campus-residence",
+      "q": "Name a CMU residence hall or apartment",
+      "status": "proposed",
+      "existingPrompt": "Name a CMU residence hall or apartment",
+      "inclusionRule": "University housing on the Pittsburgh campus; student short forms are aliases.",
+      "edgeCases": [],
+      "gem": null,
+      "answers": [],
+      "retierSuggestions": [
+        {
+          "answer": "Residence on Fifth",
+          "from": "grad",
+          "to": "upper",
+          "why": "47 r/cmu docs since 2023-12 (Residence on Fifth / Rez on 5th / Res on 5th), above upper-tier West Wing (20) and Forbes Beeler (29).",
+          "evidence": "https://www.reddit.com/r/cmu"
+        }
+      ],
+      "aliasSuggestions": [
+        {
+          "answer": "Residence on Fifth",
+          "add": [
+            "Rez on 5",
+            "ROF"
+          ],
+          "evidence": "Instagram missed-connections post: \"rez on 5\" (1 post); ROF is the official building code (already an alias on the building prompt)"
+        }
+      ],
+      "rejected": []
+    },
+    {
+      "id": "x4-campus-buildings",
+      "q": "Name a building on CMU's campus",
+      "status": "proposed",
+      "existingPrompt": "Name a building on CMU's campus",
+      "inclusionRule": "A building on or owned by CMU's Pittsburgh campus.",
+      "edgeCases": [],
+      "gem": null,
+      "answers": [],
+      "retierSuggestions": [
+        {
+          "answer": "Morewood Gardens",
+          "from": "grad",
+          "to": "upper",
+          "why": "\"Morewood Gardens\" alone in 63 r/cmu docs since 2023-12 (top 20% for this prompt); the biggest first-year hall.",
+          "evidence": "https://www.reddit.com/r/cmu"
+        },
+        {
+          "answer": "Fairfax Apartments",
+          "from": "grad",
+          "to": "upper",
+          "why": "\"Fairfax\" in 44 r/cmu docs + 4 social posts, all about the CMU apartments; mentioned as often as upper-tier academic buildings.",
+          "evidence": "https://www.reddit.com/r/cmu"
+        }
+      ],
+      "aliasSuggestions": [],
+      "rejected": []
+    },
+    {
+      "id": "x4-campus-study",
+      "q": "Name a place to study at CMU",
+      "status": "proposed",
+      "existingPrompt": "Name a place to study at CMU",
+      "inclusionRule": "A place on or next to campus where CMU students study.",
+      "edgeCases": [],
+      "gem": null,
+      "answers": [],
+      "retierSuggestions": [],
+      "aliasSuggestions": [
+        {
+          "answer": "Gates Hillman Center",
+          "add": [
+            "Gates 5",
+            "Gates 4"
+          ],
+          "evidence": "r/cmu: \"computer rooms in Gates 5 near the commons\", \"entering Gates 4, exiting Gates 5\"; Instagram \"gates 5\", \"gates 4\" (digits need explicit aliases)"
+        }
+      ],
+      "rejected": []
+    },
+    {
+      "id": "x4-campus-housing",
+      "q": "Name a CMU housing or res-life term",
+      "status": "proposed",
+      "existingPrompt": "Name a CMU housing or res-life term",
+      "inclusionRule": "A CMU Housing / ResEd term or a widely used student name for a housing area.",
+      "edgeCases": [],
+      "gem": null,
+      "answers": [],
+      "retierSuggestions": [
+        {
+          "answer": "Semi-suite",
+          "from": "grad",
+          "to": "upper",
+          "why": "36 r/cmu docs since 2023-12 (\"semi-suite single\", room-selection questions); one of the most-discussed room types.",
+          "evidence": "https://www.reddit.com/r/cmu"
+        }
+      ],
+      "aliasSuggestions": [
+        {
+          "answer": "Neighborhood Commons",
+          "add": [
+            "Maggie Mo Commons",
+            "Maggie Mo Media Commons"
+          ],
+          "evidence": "Instagram: \"maggie mo commons\", \"Maggie Mo Media Commons\" (Margaret Morrison Commons media room) — 2 posts"
+        }
+      ],
+      "rejected": []
+    },
+    {
+      "id": "x4-campus-oakland-restaurants",
+      "q": "Name an Oakland or Squirrel Hill restaurant (past or present)",
+      "status": "proposed",
+      "existingPrompt": "Name an Oakland or Squirrel Hill restaurant (past or present)",
+      "inclusionRule": "A restaurant, cafe or food shop in Oakland or Squirrel Hill, current or past.",
+      "edgeCases": [],
+      "gem": null,
+      "answers": [
+        {
+          "canonical": "Wushiland Boba",
+          "aliases": [
+            "Wushiland",
+            "Wushiland Boba S. Craig"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 3,
+            "social": 1,
+            "news": 1,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Taiwanese boba chain on S. Craig St since Jan 2024 (former Fuku Tea space); used as a Craig St landmark on r/cmu (\"craig & winthrop by the wushiland\").",
+          "evidence": [
+            {
+              "url": "https://www.pennsylvasia.com/2024/01/taiwanese-chain-wushiland-bobas-first.html",
+              "type": "news",
+              "date": "2024-01",
+              "note": "First Pittsburgh Wushiland Boba opens at 300 S. Craig St"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu",
+              "type": "reddit",
+              "date": "2023-12..2026-12",
+              "note": "3 r/cmu docs since 2023-12 mention \"Wushiland\" (e.g. \"Wushiland Boba (if you want LA-style boba)\" in a Craig St food list) (local corpus count)"
+            },
+            {
+              "url": "https://www.instagram.com/cmu.missed.connections/",
+              "type": "social",
+              "date": "2026",
+              "note": "Mentions Wushiland (1 post)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "retierSuggestions": [
+        {
+          "answer": "Eat Unique",
+          "from": "tenured",
+          "to": "grad",
+          "why": "11 r/cmu docs since 2023-12 (Eat Unique / EatUnique, often \"accepts DineX/flex\"), more than grad-tier Las Palmas (4) or Lucca (3).",
+          "evidence": "https://www.reddit.com/r/cmu"
+        },
+        {
+          "answer": "Berry Fresh",
+          "from": "tenured",
+          "to": "grad",
+          "why": "7 r/cmu docs since 2023-12 (\"BERRY FRESH NOW ON CRAIG ST\"), above most grad-tier answers.",
+          "evidence": "https://www.reddit.com/r/cmu"
+        }
+      ],
+      "aliasSuggestions": [],
+      "rejected": [
+        {
+          "candidate": "Paris Baguette",
+          "reason": "One Pitt-student post; location relative to Oakland not confirmed."
+        },
+        {
+          "candidate": "Raising Cane's",
+          "reason": "3 r/cmu docs; Oakland location not verified in this pass."
+        },
+        {
+          "candidate": "Tsaocaa",
+          "reason": "1 r/cmu doc; only delivery-app listing as source."
+        }
+      ]
+    }
+  ]
+}

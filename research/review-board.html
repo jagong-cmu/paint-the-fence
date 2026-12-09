@@ -93,6 +93,11 @@ main{overflow:auto;padding:18px max(3vw,16px,env(safe-area-inset-right,0px)) 40p
 .detail label{display:grid;gap:4px;font-size:13px;color:var(--mute)}
 .detail .ev{font-size:13px;display:grid;gap:4px;overflow-wrap:anywhere}
 .detail .ev a{color:var(--ink)}
+.fixes{margin:12px 0 4px;display:grid;gap:6px;font-size:14px}
+.fixes h3{font-size:14px;margin:0}
+.fixes label{display:flex;gap:8px;align-items:flex-start;line-height:1.35}
+.fixes label.off span{text-decoration:line-through;color:var(--mute)}
+.fixes small{color:var(--mute)}
 .row{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
 .note{width:100%;min-height:60px;resize:vertical}
 .help{color:var(--mute);font-size:13px;margin-top:18px;max-width:90ch}
@@ -145,7 +150,7 @@ const TIERS = [
 ];
 const TKEYS = TIERS.map((t) => t[0]);
 const TNAME = Object.fromEntries(TIERS.map((t) => [t[0], t[1]]));
-const CATS = { pittsburgh: 'Live: Pittsburgh', 'live-cmu': 'Live: CMU', history: 'History', traditions: 'Traditions', campus: 'Campus', organizations: 'Clubs & orgs', academics: 'Academics', 'academics-research': 'Academics II', 'student-life': 'Student life', people: 'People', 'campus-culture': 'Campus culture', namesakes: 'Namesakes', courses: 'Courses', inventions: 'Inventions', expansions: 'Expansions of live prompts', 'x2-new-prompts': 'New (Dec 5 run)', 'x2-campus': 'Dec 5: campus adds', 'x2-cs': 'Dec 5: CS adds', 'x2-academics': 'Dec 5: academics adds', 'x2-traditions': 'Dec 5: traditions adds', 'x2-orgs': 'Dec 5: orgs adds', 'x2-history': 'Dec 5: history adds', 'x2-people': 'Dec 5: people adds', 'x2-pgh1': 'Dec 5: Pittsburgh adds I', 'x2-pgh2': 'Dec 5: Pittsburgh adds II', tartanconnect: 'TartanConnect' };
+const CATS = { pittsburgh: 'Live: Pittsburgh', 'live-cmu': 'Live: CMU', history: 'History', traditions: 'Traditions', campus: 'Campus', organizations: 'Clubs & orgs', academics: 'Academics', 'academics-research': 'Academics II', 'student-life': 'Student life', people: 'People', 'campus-culture': 'Campus culture', namesakes: 'Namesakes', courses: 'Courses', inventions: 'Inventions', expansions: 'Expansions of live prompts', 'x2-new-prompts': 'New (Dec 5 run)', 'x2-campus': 'Dec 5: campus adds', 'x2-cs': 'Dec 5: CS adds', 'x2-academics': 'Dec 5: academics adds', 'x2-traditions': 'Dec 5: traditions adds', 'x2-orgs': 'Dec 5: orgs adds', 'x2-history': 'Dec 5: history adds', 'x2-people': 'Dec 5: people adds', 'x2-pgh1': 'Dec 5: Pittsburgh adds I', 'x2-pgh2': 'Dec 5: Pittsburgh adds II', tartanconnect: 'TartanConnect', 'x4-voice-academics': 'Dec 9 student voice: academics', 'x4-voice-campus': 'Dec 9 student voice: campus & dining', 'x4-voice-life': 'Dec 9 student voice: student life' };
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
 const norm = (s) => String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/&/g, 'and').replace(/^\s*the\s+/, '').replace(/[^a-z0-9]/g, '');
@@ -175,12 +180,12 @@ function view(id) {
   const b = byId[id], r = reviews[id];
   const baseAns = Object.fromEntries(b.answers.map((a) => [a.id, a]));
   const answers = r ? r.answers.map((a) => ({ ...(baseAns[a.id] || {}), ...a })) : b.answers.map((a) => ({ ...a }));
-  return { ...b, q: r?.q ?? b.q, scope: r?.scope ?? b.scope, decision: r?.decision ?? null, note: r?.note ?? '', answers, touched: !!r };
+  return { ...b, q: r?.q ?? b.q, scope: r?.scope ?? b.scope, decision: r?.decision ?? null, note: r?.note ?? '', fixesOff: r?.fixesOff ?? [], answers, touched: !!r };
 }
 
 function toDoc(v) {
   return {
-    q: v.q, scope: v.scope, decision: v.decision, note: v.note, at: Date.now(), by: me || null,
+    q: v.q, scope: v.scope, decision: v.decision, note: v.note, fixesOff: v.fixesOff || [], at: Date.now(), by: me || null,
     answers: v.answers.map((a) => ({ id: a.id, c: a.c, a: a.a || [], t: a.t, x: !!a.x, add: !!a.add, n: a.n || '' })),
   };
 }
@@ -304,6 +309,7 @@ function renderMain() {
       ${v.suggest ? '<span class="tag rework">Generic Pittsburgh: candidate to retire</span>' : ''}
     </div>
     ${v.rule ? `<p class="rule"><b>Inclusion rule:</b> ${esc(v.rule)}</p>` : ''}
+    ${fixesHtml(v)}
     <div class="health">${TKEYS.map((k) => `<span>${TNAME[k]} ${c[k]}</span>`).join('')}
       ${iss.length ? iss.map((s) => `<span class="bad">${esc(s)}</span>`).join('') : '<span class="good">Tiers look healthy</span>'}</div>
     <div class="lanes">
@@ -322,6 +328,20 @@ function renderMain() {
     <p class="help">Drag chips between tiers, or click a chip and press <code>1</code>–<code>6</code> to move it, <code>Delete</code> to remove it. Voice or typed commands: <code>move Hunt Library to grad</code>, <code>Wean to tenured</code>, <code>add Skibo Gym to upper</code>, <code>remove CUC</code>, <code>restore CUC</code>, <code>make Mill 19 the gem</code>, <code>keep</code> / <code>cut</code> / <code>rework</code>, <code>next</code>, <code>previous</code>, <code>undo</code>, <code>note …</code>. Dots: green verified, amber single source, red unverified, grey already live.</p>`;
   $('dlBtn').hidden = !downloads;
   if (sel) renderDetail();
+}
+
+// Retier and alias fixes a researcher proposes for the live prompt this entry expands.
+function fixesHtml(v) {
+  if (!v.fixes?.length) return '';
+  const tn = (k) => (k === 'remove' ? 'removed' : TNAME[k] || k);
+  const rows = v.fixes.map((x) => {
+    const off = v.fixesOff.includes(x.id);
+    const what = x.kind === 'retier'
+      ? (x.to === 'remove' ? `Remove <b>${esc(x.answer)}</b> (now ${esc(tn(x.from))})` : `Move <b>${esc(x.answer)}</b> from ${esc(tn(x.from))} to ${esc(tn(x.to))}`)
+      : `<b>${esc(x.answer)}</b>: ${[x.add?.length ? 'also accept ' + esc(x.add.join(', ')) : '', x.remove?.length ? 'stop accepting ' + esc(x.remove.join(', ')) : ''].filter(Boolean).join('; ')}`;
+    return `<label class="${off ? 'off' : ''}"><input type="checkbox" data-fix="${esc(x.id)}" ${off ? '' : 'checked'}><span>${what}${x.why ? ` <small>${esc(x.why)}</small>` : ''}</span></label>`;
+  });
+  return `<div class="fixes"><h3>Changes to the live prompt: ${v.fixes.length - v.fixesOff.length} of ${v.fixes.length} accepted. Untick any you disagree with; ticked ones are applied when you Keep.</h3>${rows.join('')}</div>`;
 }
 
 function chip(a) {
@@ -478,6 +498,7 @@ document.addEventListener('change', (e) => {
   if (t.id === 'qtext') return edit((v) => { v.q = t.value.trim() || v.q; }, 'Prompt text updated');
   if (t.id === 'pnote') return edit((v) => { v.note = t.value; }, 'Note saved');
   if (t.id === 'mobileSel') return go(t.value);
+  if (t.dataset.fix) return edit((v) => { const off = new Set(v.fixesOff); if (t.checked) off.delete(t.dataset.fix); else off.add(t.dataset.fix); v.fixesOff = [...off]; }, t.checked ? 'Change accepted' : 'Change rejected');
   if (t.id === 'cat') return renderList();
   if (sel && ['dName', 'dAl', 'dNote', 'dTier'].includes(t.id)) {
     if (t.id === 'dTier') return moveAnswer(sel, t.value);
