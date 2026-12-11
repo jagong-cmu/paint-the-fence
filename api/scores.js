@@ -4,6 +4,7 @@
 // Needs KV_REST_API_URL + KV_REST_API_TOKEN (or UPSTASH_REDIS_REST_URL + UPSTASH_REDIS_REST_TOKEN).
 import { bucketOf, distribution, validSubmission } from '../scores.js';
 import { dayNumber } from '../logic.js';
+import { body } from './_lib.js';
 
 const URL_ = process.env.KV_REST_API_URL ?? process.env.UPSTASH_REDIS_REST_URL;
 const TOKEN = process.env.KV_REST_API_TOKEN ?? process.env.UPSTASH_REDIS_REST_TOKEN;
@@ -29,7 +30,7 @@ export default async function handler(req, res) {
       return res.status(200).json(distribution(counts));
     }
     if (req.method === 'POST') {
-      const { day, score } = typeof req.body === 'string' ? JSON.parse(req.body) : req.body ?? {};
+      const { day, score } = body(req) ?? {}; // a body that is not JSON is a bad submission (400), not a store outage (502)
       if (!validSubmission(day, score, dayNumber(new Date()))) return res.status(400).json({ error: 'bad submission' });
       const key = `mellion:day:${day}`;
       const [, counts] = await redis([['HINCRBY', key, String(bucketOf(score)), 1], ['HGETALL', key]]);

@@ -267,6 +267,7 @@ let span = 7;
 let statsLoaded = false;
 let lastStats = null; // for the missed-answers table, which also needs the added answers
 let added = []; // the learned store: answers already added
+let candidates = []; // answers LEARN_AT (2) players typed, waiting for approval
 let playersData = null; // ?view=players for the same range
 let hourMetric = 'start';
 let lengthMode = 'daily';
@@ -352,7 +353,9 @@ async function loadLearned() {
     const data = await res.json().catch(() => ({}));
     if (!res.ok) throw new Error(data.error || `error ${res.status}`);
     added = data.answers ?? [];
+    candidates = data.candidates ?? [];
     renderLearned(added);
+    renderCandidates();
     renderMissed();
     renderRecent();
   } catch (e) {
@@ -379,6 +382,28 @@ function renderLearned(list) {
     answer.append(el('span', '', x.a), resChip(x.tier ?? 'freshman'));
     return [answer, x.q, b];
   })));
+}
+
+// Answers enough players typed, waiting for approval: Add (at a rarity, spelling fixed if need be) or Dismiss.
+function renderCandidates() {
+  const list = candidates.filter((x) => !taken(x.q, x.a));
+  $('table-candidates').replaceChildren(list.length ? table(['Answer (fix the spelling, pick a rarity, Add)', 'Prompt', ''], list.map((x) => {
+    const dismiss = el('button', 'btn ghost', 'Dismiss');
+    dismiss.setAttribute('aria-label', `Dismiss ${x.a} for ${x.q}`);
+    dismiss.addEventListener('click', async () => {
+      dismiss.disabled = true;
+      try {
+        const res = await fetch(`./api/learned?key=${encodeURIComponent(x.key)}`, { method: 'DELETE', headers: { 'x-admin-key': key } });
+        if (!res.ok) throw new Error(`error ${res.status}`);
+        $('candidates-status').textContent = `Dismissed "${x.a}". It won't come back.`;
+        loadLearned();
+      } catch (e) {
+        dismiss.disabled = false;
+        $('candidates-status').textContent = `Couldn't dismiss it: ${e.message}`;
+      }
+    });
+    return [addRow(x.q, x.a, 'candidates-status', () => loadLearned(), x.key), x.q, dismiss];
+  })) : el('p', 'muted fine', 'Nothing waiting.'));
 }
 
 // Missed answers: bounces, plus off-list answers left in the box when the clock ran out. Each gets a rarity picker
@@ -414,7 +439,7 @@ function renderMissed() {
 }
 
 // An editable answer, a rarity picker and an Add button that teaches the game that answer (api/learned.js).
-function addRow(q, a, statusId, done) {
+function addRow(q, a, statusId, done, from) { // from: the key of the answer waiting for approval it came from
   const text = Object.assign(el('input', 'answer-edit'), { type: 'text', defaultValue: a, maxLength: 60 }); // stats keep it lowercase: fix the spelling first
   text.setAttribute('aria-label', `Answer to add for ${q}`);
   const pick = el('select');
@@ -426,7 +451,7 @@ function addRow(q, a, statusId, done) {
   b.addEventListener('click', async () => {
     lock(true);
     try {
-      const res = await fetch('./api/learned', { method: 'POST', headers: { 'Content-Type': 'application/json', 'x-admin-key': key }, body: JSON.stringify({ q, a: text.value, tier: pick.value }) });
+      const res = await fetch('./api/learned', { method: 'POST', headers: { 'Content-Type': 'application/json', 'x-admin-key': key }, body: JSON.stringify({ q, a: text.value, tier: pick.value, from }) });
       const data = await res.json().catch(() => ({}));
       if (!res.ok) throw new Error(data.error || `error ${res.status}`);
       $(statusId).textContent = `Added "${data.a}" as ${TIERS[data.tier].name}. It counts in the game within a minute.`;
@@ -781,7 +806,7 @@ function renderSuggestions() {
     let reply = el('span', 'muted', 'anonymous');
     if (s.contact) {
       reply = el('a', '', s.contact);
-      reply.href = `mailto:${s.contact}?subject=${encodeURIComponent(`Your Mellion ${(SUGGEST_KIND[s.kind] ?? 'suggestion').toLowerCase()}`)}`;
+      reply.href = `mailto:${encodeURIComponent(s.contact).replace(/%40/g, '@')}?subject=${encodeURIComponent(`Your Mellion ${(SUGGEST_KIND[s.kind] ?? 'suggestion').toLowerCase()}`)}`;
     }
     const b = el('button', 'btn ghost', 'Mark handled');
     b.setAttribute('aria-label', `Mark handled: ${s.message.slice(0, 60)}`);
