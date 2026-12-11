@@ -7,15 +7,16 @@ import { extname, join, normalize } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { bucketOf, distribution, validSubmission } from '../scores.js';
 import { dayNumber } from '../logic.js';
-import { cleanReport } from '../reports.js';
+import { cleanReport, cleanSuggestion, rateKey, SUGGEST_PER_HOUR } from '../reports.js';
+import { listed, SHOW, sender } from '../api/reports.js';
 import PROMPTS from '../prompts.js';
 import { cleanPicks, publicDay, MAX_RANGE } from '../schedule.js';
-import { cleanEvent, eventCommands, summaryCommands, summarize } from '../stats.js';
-import { LEARN_AT, LEARNED_KEY, learnable, learnCommands, promoteCheck, promoteCommands, learnedList, removeCommands } from '../learned.js';
+import { cleanEvent, eventCommands, statsQuery } from '../stats.js';
+import { LEARN_AT, LEARNED_KEY, learnable, learnCommands, promoteCheck, promoteCommands, learnedList, removeCommands, cleanAdd, addCommands } from '../learned.js';
 
 const root = fileURLToPath(new URL('..', import.meta.url));
 const port = Number(process.argv[2]) || 8080;
-const types = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.svg': 'image/svg+xml', '.png': 'image/png' };
+const types = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.svg': 'image/svg+xml', '.png': 'image/png', '.ico': 'image/x-icon', '.txt': 'text/plain', '.xml': 'application/xml', '.webmanifest': 'application/manifest+json' };
 const days = new Map(); // day -> { bucket: count }
 
 async function scores(req, res, url) {
@@ -36,20 +37,41 @@ async function scores(req, res, url) {
   return send(200, distribution(counts));
 }
 
-// Stand-in for api/reports.js: keeps reports in memory, and (local only) lists them on GET.
+// Stand-in for api/reports.js: keeps reports (and, with ?list=suggestions, the suggestion box) in memory as the
+// stored strings; GET and DELETE need the admin password. Suggestions are limited per sender per hour, as on Vercel.
 const reportList = [];
+const suggestionList = [];
+const suggestRate = new Map(); // rateKey -> count
 const QUESTIONS = new Set(PROMPTS.map((p) => p.q));
-async function reports(req, res) {
+async function reports(req, res, url) {
   const send = (status, body) => res.writeHead(status, { 'Content-Type': 'application/json', 'Cache-Control': 'no-store' }).end(JSON.stringify(body));
-  if (req.method === 'GET') return send(200, reportList);
-  if (req.method !== 'POST') return send(405, { error: 'method not allowed' });
+  if (!['GET', 'POST', 'DELETE'].includes(req.method)) return send(405, { error: 'method not allowed' });
+  if (req.method !== 'POST' && req.headers['x-admin-key'] !== ADMIN) return send(401, { error: 'wrong password' });
+  const suggestions = url.searchParams.get('list') === 'suggestions';
+  const list = suggestions ? suggestionList : reportList;
+  if (req.method === 'GET') return send(200, { [suggestions ? 'suggestions' : 'reports']: listed(list.slice(0, SHOW)), total: list.length });
   let body = '';
   for await (const chunk of req) body += chunk;
   let parsed;
   try { parsed = JSON.parse(body); } catch { parsed = null; }
+  if (req.method === 'DELETE') {
+    const i = typeof parsed?.raw === 'string' ? list.indexOf(parsed.raw) : -1;
+    if (i >= 0) list.splice(i, 1);
+    return send(200, { removed: i >= 0 ? 1 : 0 });
+  }
+  if (suggestions) {
+    const s = cleanSuggestion(parsed);
+    if (!s) return send(400, { error: 'bad suggestion' });
+    const rate = rateKey(sender(req));
+    suggestRate.set(rate, (suggestRate.get(rate) ?? 0) + 1);
+    if (suggestRate.get(rate) > SUGGEST_PER_HOUR) return send(429, { error: 'too many suggestions, try again later' });
+    suggestionList.unshift(JSON.stringify(s));
+    console.log(`suggestion: ${s.kind} · ${s.message.slice(0, 80)}`);
+    return send(200, { ok: true });
+  }
   const report = cleanReport(parsed, QUESTIONS);
   if (!report) return send(400, { error: 'bad report' });
-  reportList.unshift(report);
+  reportList.unshift(JSON.stringify(report));
   console.log(`report: ${report.kind} · ${report.q} · ${report.answer} ${report.note}`);
   return send(200, { ok: true });
 }
@@ -110,6 +132,8 @@ function memRedis([cmd, key, ...a]) {
     case 'SCARD': return (mem.get(key) ?? new Set()).size;
     case 'SISMEMBER': return (mem.get(key) ?? new Set()).has(a[0]) ? 1 : 0;
     case 'HSETNX': { const h = get(key, () => ({})); if (a[0] in h) return 0; h[a[0]] = a[1]; return 1; }
+    case 'HSET': { const h = get(key, () => ({})); h[a[0]] = a[1]; return 1; }
+    case 'SREM': { const st = get(key, () => new Set()); return st.delete(a[0]) ? 1 : 0; }
     case 'HDEL': { const h = get(key, () => ({})); const had = a[0] in h; delete h[a[0]]; return had ? 1 : 0; }
     default: throw new Error(`memRedis: ${cmd}`);
   }
@@ -126,29 +150,37 @@ async function event(req, res) {
   if (learnable(ev) && out[base.length + 1] >= LEARN_AT && !promoteCheck(ev).map(memRedis)[0]) promoteCommands(ev).forEach(memRedis);
   return res.writeHead(204).end();
 }
-function learned(req, res, url) {
+async function learned(req, res, url) {
   const send = (status, b) => res.writeHead(status, { 'Content-Type': 'application/json', 'Cache-Control': 'no-store' }).end(b === undefined ? undefined : JSON.stringify(b));
   const admin = req.headers['x-admin-key'] != null;
   if (admin && req.headers['x-admin-key'] !== ADMIN) return send(401, { error: 'wrong password' });
   const list = () => learnedList(memRedis(['HGETALL', LEARNED_KEY]));
-  if (req.method === 'GET') return send(200, { answers: admin ? list() : list().map(({ q, a }) => ({ q, a })) });
+  if (req.method === 'GET') return send(200, { answers: admin ? list() : list().map(({ q, a, tier }) => ({ q, a, tier })) });
+  if (req.method === 'POST' && admin) {
+    let raw = '';
+    for await (const chunk of req) raw += chunk;
+    let b;
+    try { b = JSON.parse(raw); } catch { b = null; }
+    const add = cleanAdd(b, QUESTIONS);
+    if (!add) return send(400, { error: 'bad answer' });
+    addCommands(add).forEach(memRedis);
+    return send(200, add);
+  }
   if (req.method === 'DELETE' && admin) { removeCommands(url.searchParams.get('key') ?? '').forEach(memRedis); return send(204); }
   return send(admin ? 405 : 401, { error: 'not allowed' });
 }
 function stats(req, res, url) {
   const send = (status, b) => res.writeHead(status, { 'Content-Type': 'application/json', 'Cache-Control': 'no-store' }).end(JSON.stringify(b));
   if (req.headers['x-admin-key'] !== ADMIN) return send(401, { error: 'wrong password' });
-  const span = Number(url.searchParams.get('days')); // the last N UTC days, ending today
-  if (!Number.isInteger(span) || span < 1 || span > 90) return send(400, { error: 'bad range' });
-  const today = dayNumber(new Date());
-  const days = Array.from({ length: span }, (_, i) => today - span + 1 + i).filter((d) => d >= 1);
-  return send(200, summarize(days, summaryCommands(days).map(memRedis)));
+  const query = statsQuery(Object.fromEntries(url.searchParams), dayNumber(new Date())); // the same query shapes as api/stats.js
+  if (query.error) return send(400, { error: query.error });
+  return send(200, query.build(query.commands.map(memRedis)));
 }
 
 createServer(async (req, res) => {
   const url = new URL(req.url, 'http://x');
   if (url.pathname === '/api/scores') return scores(req, res, url);
-  if (url.pathname === '/api/reports') return reports(req, res);
+  if (url.pathname === '/api/reports') return reports(req, res, url);
   if (url.pathname === '/api/schedule') return schedule(req, res, url);
   if (url.pathname === '/api/event') return event(req, res);
   if (url.pathname === '/api/stats') return stats(req, res, url);

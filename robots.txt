@@ -1,0 +1,12 @@
+# Mellion: the daily CMU trivia game. The game itself is open to every crawler.
+User-agent: *
+Allow: /
+# The admin page (also marked noindex) and the research/dev files behind the game.
+Disallow: /admin.html
+Disallow: /research/
+Disallow: /prototypes/
+Disallow: /scripts/
+Disallow: /test/
+Disallow: /e2e/
+
+Sitemap: https://mellion.fun/sitemap.xml

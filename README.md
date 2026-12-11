@@ -4,8 +4,8 @@
 
 A daily CMU & Pittsburgh trivia game. Seven prompts a day, 25 seconds each: name the **rarest** correct answer you can.
 
-- **The whole screen is the game world**: a zoomed-in pixel-art campus about three screens tall. The Cut's lawn, campus buildings and a Cathedral of Learning-style tower are at the bottom; above them the sky deepens to stars. The UI floats over it in Carnegie tartan trim: a height rail zoned in the six tier colors, with a tag that rides up as you climb and a line at the day's best; the score, with a pixel Scotty who reacts to each answer; and 7 paw prints for the rounds.
-- **Walking to the Sky** stands centre stage and shows each answer's rarity. You start at the base of the sculpture's steel pole with its top out of view. When an answer lands, you climb on from where you are, slowly, with footsteps that rise in pitch, while the camera follows: the climb adds up over the whole game, and the top (100 ft) is 700 points, seven Mellions. Each tier's sign sits where seven answers at that tier would take you (Fence-worthy 420), and your final rating is the zone you finish in.
+- **The whole screen is the game world**: a zoomed-in pixel-art campus with Walking to the Sky rising about nine screens above it: every 100 ft of the climb is 1¼ screen heights (a small tick marks every 10 ft), so a One in a Mellion carries you more than a screen up and even a Plaid visibly moves you. The Cut's lawn, campus buildings and a Cathedral of Learning-style tower are at the bottom; above them the sky deepens to stars. The UI floats over it in Carnegie tartan trim: a height rail zoned in the six tier colors, with a tag that rides up as you climb and a line at the day's best; the score, with a pixel Scotty who reacts to each answer; and 7 paw prints for the rounds.
+- **Walking to the Sky** stands centre stage and shows each answer's rarity. You start at the base of the sculpture's steel pole with its top out of view. When an answer lands, you climb on from where you are, slowly, with footsteps that rise in pitch, while the camera follows: the climb adds up over the whole game. Every point is a foot: each answer's rarity decides how far it takes you, the pole has a sign every 100 ft, and the top is 700 ft (seven Mellions). The end screen shows how many feet you climbed; there is no overall rating.
 - **The Fence** then grows up over the bottom of the screen, in place of the prompt panel, and gets painted in the tier's color over the previous coat: buckets of paint land on it in irregular splashes, with flecks, runs and drips, until it is covered. The result is written on the coat itself (the tier, your answer and the points) and appears as the paint lands. When the last patch is covered the Fence takes the weight with one short jolt (a longer shake and a fanfare for a One in a Mellion), and phones that support it vibrate. A miss paints nothing: a few flakes shake loose and a line under the Fence says so. A small model of the Fence on the lawn keeps your latest coat. The painter lives in `paint.js`.
 - **The typing stays out of the way**: the prompt and answer box are a small tartan-framed panel docked at the bottom, and Scotty walks its top edge as the clock. The score updates the instant you submit, and the panel steps aside for the climb and the paint, which always play in full: the Next button unlocks only when they finish. Sound effects are synthesized in the browser (no audio files) and the SFX toggle remembers your choice. With reduced motion on there's no climb animation, and the paint is one short pass without splashes.
 
@@ -56,10 +56,17 @@ The maximum is 700 per day. Final bands: 0–150 Plaid, 151–250 Piping, 251–
 Matching is generous:
 - case, punctuation, accents and a leading "the" are ignored;
 - every answer has aliases (`Gates|GHC|Gates Hillman`);
-- small typos are forgiven: 1 edit for 5+ characters, 2 edits for 9+;
-- an unfinished answer counts when at least 75% of it is typed and at most 3 letters (or 20% of it) are missing: "skateboard" scores Skateboarding, "Hunt Librar" scores Hunt Library, but "Carnegie Mellon University" is not the Carnegie Mellon University Math Club. A finished answer with a typo beats one the input merely starts;
+- typos are forgiven, more on longer answers: one slip for 4 characters, 1 edit for 5–8, 2 for 9–15, 3 for 16–23, 4 for 24+. Two swapped letters ("dohrety") or a neighbouring key ("a0ex") counts as less than a full edit;
+- spelling it the way it sounds counts: "jayson lee" scores Jason Li, "himark" the Highmark Building;
+- words are matched in any order, plurals and common abbreviations are evened out (Ave/Avenue, centre/center, tech/technology), and filler like "the", "CMU" or "best" is ignored: "k circle" is Circle K, "cmu grappling club" is Grappling Club, "best dog house" is Doghouse;
+- the last word can be swapped or left off when it is just the kind of thing many answers here end with: "wushu" is CMU Wushu Club, "beeler ave" is Beeler Street, "spirit hall" is Spirit House. A room number is ignored too ("gates 6721");
+- a part of an answer counts when it is most of it, spelled right, and no other answer has it: "tartan links" is Tartan Links Golf Club, "weapons of mass destruction" is the course 79-145 Genocide and Weapons of Mass Destruction, and a course counts by its title before the colon ("doomscroll");
+- an answer inside a longer phrase counts when it is most of what was typed and the extra words are not part of another answer: "seasonal depression" is Mental health, but "heinz chapel" is not Heinz Hall and "heat the wheel" (two Buggy terms) misses;
+- an unfinished answer counts when at least 75% of it is typed and at most 3 letters (or 20% of it) are missing: "skateboard" scores Skateboarding, "Hunt Librar" scores Hunt Library, but "Carnegie Mellon University" is not the Carnegie Mellon University Math Club. A finished answer with a typo beats one the input merely starts. The last word may also be cut short: "noah ka" is Noah Kahan;
 - typos are never forgiven on anything containing digits, since 15-112 and 15-122 are different courses;
-- a typo equally close to two different answers ("romer": Romero or Bomer?) is a miss, not a coin flip.
+- a guess that fits two different answers about equally ("romer": Romero or Bomer? "o'connor": Bob or Corey?) is a miss, not a coin flip. It bounces like any answer not on the list ("james" among Steelers fits several, so it bounces).
+
+`node scripts/autocorrect-report.js` replays every guess the live store logged through the matcher and lists the bounces it would now accept, so a change to matching can be checked against what players really typed.
 
 ## Adding prompts
 
@@ -101,6 +108,7 @@ Mechanics observed on krillion.io (Dec 2026):
 - **Tiered rarity scoring**: 10 / 15 / 30 / 60 / 80 / 100. The 15-point tier is deliberately the "too clever" trap. Each prompt has one designated gem answer. Answers not on the list score 0.
 - The **answer bank** is built from dictionaries and wiki lists, then cleaned. Rarity comes from frequency data plus manual review. Autocorrect is generous and matches aliases.
 - **Share grid**: one emoji square per prompt.
+- **Share image** (`share-card.js`): the end screen's PNG is a pixel postcard of the climb. Walking to the Sky at dusk over the Cathedral of Learning, painted stretch by stretch in each answer's rarity with you standing as high as you got; Scotty on the Cut barking his verdict on your best answer; a tally of the rarities you found; and the Fence, one board per prompt in that answer's coat, with sparkles on each One in a Mellion. It never shows the answers. Scotty and the climber come from `sprites.js`, shared with the game.
 - Other modes: **Unlimited**, **Archive**, **Themed packs**, and **Party**, a real-time multiplayer hot-potato mode. In Party, a hidden fuse lasts 10–30s, passing hands the remaining time to the next player (minimum 8s), lives are on, and the last player standing wins.
 
 This project borrows those mechanics. Its theme, art and copy are its own.
@@ -118,7 +126,8 @@ Content caveat: the answers and tiers were written from general knowledge. They 
 The logo is the Arcade wordmark: ONE IN A in gold over MELLION in Press Start 2P, Carnegie Red (`#c41230`) with a two-step extruded shadow (`#6b0a1b`, then `#050508`), underlined with a strip of Carnegie tartan, on the panel color `#15151f`.
 
 - `brand/icon.svg` is the favicon: the wordmark's pixel M over a red base bar, drawn on a 16px grid.
-- `brand/og.png` (share card), `brand/logo.png` (this README) and `brand/apple-touch-icon.png` are rendered from the wordmark by `node scripts/render-brand.js`, because an image can't load the web font. Re-run it after changing the lockup.
+- The icons (`brand/icon.svg`, `favicon.ico`, `brand/apple-touch-icon.png`, `brand/icon-192.png`, `brand/icon-512.png`, `brand/favicon-48.png`) are Scotty, drawn from the `SCOTTY` sprite in `sprites.js`. `brand/og.png` (share card) and `brand/logo.png` (this README) use the wordmark. All are rendered by `node scripts/render-brand.js`, because an image can't load the web font; re-run it after changing the sprite or the lockup.
+- SEO: the `<head>` of `index.html` has the title, description, canonical URL, Open Graph/Twitter tags and JSON-LD. `robots.txt`, `sitemap.xml` and `site.webmanifest` sit at the root. Keep them pointing at https://mellion.fun.
 - In the game the wordmark is the `.logo` heading in `style.css`. Phones drop the ONE IN A line.
 
 ## Roadmap

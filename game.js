@@ -3,8 +3,10 @@ import { createPainter } from './paint.js';
 import { BUCKETS, bucketLabel, bucketOf, standing } from './scores.js';
 import { resolveDay } from './schedule.js';
 import { mergeLearned } from './learned.js';
-import { roundCard, dayCard, shareImage } from './share-card.js';
-import { ROUNDS, SECONDS, TIERS, TIER_ORDER, MISS, band, judge, dayNumber, dailyPrompts, randomPrompts, shareText } from './logic.js';
+import { roundCard, dayCard, shareImage, canShareSheet } from './share-card.js';
+import { STUDENT, SCOTTY, outlined } from './sprites.js';
+import { CONTACT_EMAIL, MAX_MESSAGE, validContact } from './reports.js';
+import { ROUNDS, SECONDS, TIERS, TIER_ORDER, MISS, judge, dayNumber, dailyPrompts, randomPrompts, shareText } from './logic.js';
 
 const $ = (id) => document.getElementById(id);
 const NS = 'http://www.w3.org/2000/svg';
@@ -34,11 +36,16 @@ function promptFor(n) {
 const finished = () => !unlimited && results.length === ROUNDS;
 const maxScore = () => (unlimited ? results.length : ROUNDS) * TIERS.scotty.points;
 
-// One climb for the whole game: every answer adds its points and you keep going up. The top of Walking to the Sky
-// (1) is seven Mellions (700); each tier's line is where seven answers at that tier would put you (Fence-worthy: 420).
+// One climb for the whole game, measured in feet: every point is a foot. Each answer's rarity decides how far that
+// answer takes you; the top of Walking to the Sky is 700 ft (seven Mellions).
 const CLIMB = ROUNDS * TIERS.scotty.points;
 const heightOf = (score) => Math.min(1, score / CLIMB);
-const HEIGHT = Object.fromEntries(TIER_ORDER.map((tier) => [tier, heightOf(TIERS[tier].points * ROUNDS)]));
+const MARKS = Array.from({ length: CLIMB / 100 }, (_, i) => (i + 1) * 100); // a marker every 100 ft
+// How tall the climb is drawn: every 100 ft is this many screen heights, whatever the screen. A One in a
+// Mellion carries you more than a screen up and a Plaid an eighth of one, so every answer visibly moves you.
+// (Fitting all 700 ft into ~2 screens made a Mellion a third of a screen and a Plaid a few pixels.)
+const SCREENS_PER_100FT = 1.25;
+const TICK_FT = 10; // a small tick up the pole every 10 ft, so even a Plaid climbs past one
 // Where the camera keeps the climber, as a fraction down the screen: at the base, just above the
 // dock (rest, measured), rising toward the top (peak) so the result and the Fence fit underneath.
 let rest = 0.62;
@@ -47,7 +54,8 @@ const TAKEOVER_EXTRA = 160; // the takeover's padding, the question above the Fe
 let cap = 1; // during a reveal: the lowest the climber may sit, so the result and the Fence never hide them
 const cameraAt = (t) => Math.min(rest + (peak - rest) * t, cap);
 // Slow on purpose: the climb and the paint are the show, and they cannot be skipped.
-const climbMs = (dist) => 1200 + 2600 * dist; // a One in a Mellion takes ~4s to reach the top
+// By the feet climbed: a Plaid ~1.2s, a One in a Mellion ~2.5s, and never more than 4.5s (the end screen's climb).
+const climbMs = (dist) => Math.min(4500, 1100 + 14 * dist * CLIMB);
 const PAINT_ENTER = reduceMotion ? 0 : 450; // the Fence grows up from the bottom before the first bucket lands
 
 let results = (!unlimited && load()) || [];
@@ -75,6 +83,7 @@ function show(id) {
   document.querySelectorAll('.screen').forEach((s) => (s.hidden = s.id !== id));
   document.body.classList.toggle('revealing', id === 'reveal');
   document.body.classList.toggle('summing', id === 'summary'); // the end screen gets a big panel and its own pole
+  document.body.classList.toggle('playing', id === 'play'); // the footer's links step aside while the clock runs
   $('clock-dog').hidden = id !== 'play';
   fitCamera();
 }
@@ -130,50 +139,6 @@ const SPRITES = {
   child: ['.hh', 'hh.', '.#.', '###', '.#.', '#.#', '#.#'],
   tree: ['..###..', '.#####.', '#######', '#######', '.#####.', '...t...', '...t...', '...t...'],
 };
-// You: a student in profile, facing up the pole. H hair, s skin, E eye, r/R hoodie (CMU red, and its shade),
-// w drawstring, b/B backpack (gold, and its shade), p strap, j/J jeans, k sneakers. Drawn at one art pixel per
-// pixel, with a dark outline added around the shape (see student()) so it reads on sky and lawn alike.
-const STUDENT_HEAD = [
-  '...HHHH....',
-  '..HHHHHHH..',
-  '..HHHHHHHH.',
-  '..HHHsssss.',
-  '..HHssssEs.',
-  '...Hssssss.',
-  '....ssss...',
-];
-const STUDENT = {
-  stand: [...STUDENT_HEAD,
-    '...rrrrr...',
-    '.bbrrrrr...',
-    'bbbprRrrr..',
-    'bBbprRrwr..',
-    'bBbprRrrr..',
-    'bBbprRrrr..',
-    '.bbrrsrrr..',
-    '...jjjjj...',
-    '...jjjjj...',
-    '...jjJjj...',
-    '...jj.jj...',
-    '...jj.jj...',
-    '...kkk.kkk.',
-  ],
-  stride: [...STUDENT_HEAD,
-    '...rrrrr...',
-    '.bbrrrrr...',
-    'bbbprrrrr..',
-    'bBbprrrwRR.',
-    'bBbprrrrrRs',
-    'bBbprrrrr..',
-    '.bbrrrrrr..',
-    '...jjjjj...',
-    '...jj.jjj..',
-    '..jj...jj..',
-    '..jj....jj.',
-    '.jj.....jj.',
-    'kkk.....kkk',
-  ],
-};
 const STATUE_COLORS = ['#ffd24a', '#6fc3ff', '#ffffff', '#6fe08f', '#ffa45c', '#c9a3ff'];
 const PIXEL_CLASS = { '#': 'px-body', h: 'px-head', t: 'px-trunk', o: 'st-o', H: 'st-H', s: 'st-s', E: 'st-E', r: 'st-r', R: 'st-R', w: 'st-w', b: 'st-b', B: 'st-B', p: 'st-p', j: 'st-j', J: 'st-J', k: 'st-k' };
 
@@ -194,14 +159,6 @@ function walker(cls) {
   return g;
 }
 
-// Pads a sprite by one pixel and outlines it: every empty pixel next to (not diagonal to) a filled one.
-function outlined(rows) {
-  const w = rows[0].length + 2;
-  const grid = ['.'.repeat(w), ...rows.map((r) => `.${r}.`), '.'.repeat(w)];
-  const at = (x, y) => grid[y]?.[x] ?? '.';
-  return grid.map((row, y) => [...row].map((ch, x) => (ch !== '.' ? ch
-    : [at(x - 1, y), at(x + 1, y), at(x, y - 1), at(x, y + 1)].some((n) => n !== '.') ? 'o' : '.')).join(''));
-}
 const STUDENT_W = STUDENT.stand[0].length + 2;
 const STUDENT_H = STUDENT.stand.length + 2;
 function student() {
@@ -211,20 +168,6 @@ function student() {
   return g;
 }
 
-// Scotty, 18x11: k body, o eye, r/y scarf, T tail. The head and the tail are groups so they can move.
-const SCOTTY = [
-  '....k.k...........',
-  '....kkk.........T.',
-  '..kkkkkk........TT',
-  '.kokkkkk........TT',
-  'kkkkkkkkrrkkkkkkkT',
-  'kkkkkkkkyrkkkkkkkk',
-  'kkkkkkk.rrkkkkkkkk',
-  '.kkkk...kkkkkkkkkk',
-  '..kk....kkkkkkkkk.',
-  '........kk.kk.kk.k',
-  '........kk.kk.kk.k',
-];
 function scotty() {
   const svg = svgEl('svg', { viewBox: '0 0 18 11', 'shape-rendering': 'crispEdges' });
   const [tail, body, head] = ['tail', 'body', 'head'].map((cls) => svg.appendChild(svgEl('g', { class: cls })));
@@ -235,23 +178,16 @@ function scotty() {
   return svg;
 }
 
-// The altimeter: a mark per tier at its height on the pole, and the track zoned in the tier colors.
+// The altimeter: one colour, with a mark every 100 ft.
 function buildRail() {
-  const start = (tier, i) => (i === TIER_ORDER.length - 1 ? HEIGHT[tier] - 0.04 : HEIGHT[tier]); // the top tier still needs a visible zone
-  const stops = [`var(--miss) 0 ${HEIGHT[TIER_ORDER[0]] * 100}%`];
-  TIER_ORDER.forEach((tier, i) => {
-    const next = TIER_ORDER[i + 1];
-    stops.push(`var(--${tier}) ${start(tier, i) * 100}% ${(next ? start(next, i + 1) : 1) * 100}%`);
-  });
-  document.documentElement.style.setProperty('--zones', stops.join(', ')); // shared with the end screen's pole
-  $('rail-marks').replaceChildren(...TIER_ORDER.map((tier) => {
-    const mark = el('span', `rail-mark ${tier}`);
-    mark.style.setProperty('--h', HEIGHT[tier]);
-    mark.append(el('b', '', TIERS[tier].short));
+  document.documentElement.style.setProperty('--zones', 'var(--gold) 0 100%'); // shared with the end screen's pole
+  $('rail-marks').replaceChildren(...MARKS.map((ft) => {
+    const mark = el('span', 'rail-mark ft');
+    mark.style.setProperty('--h', heightOf(ft));
+    mark.append(el('b', '', String(ft)));
     return mark;
   }));
 }
-const tierAt = (t) => TIER_ORDER.findLast((tier) => HEIGHT[tier] <= t + 0.001);
 
 // --- The world: a zoomed-in campus about three screens tall. One art pixel is u screen pixels. ---
 
@@ -262,8 +198,9 @@ function layout() {
   const u = Math.max(3, Math.round(Math.min(vw / 256, vh / 160)));
   const W = Math.ceil(vw / u);
   const H = Math.ceil(vh / u);
-  const TH = H + Math.round(H * 2.2); // the top of the pole starts well out of view
   const lawn = Math.round(H * (narrow ? 0.8 : 0.62)); // deep enough that the camera can lift the climber above a tall dock, or a phone's result panel
+  const climb = Math.round((CLIMB / 100) * SCREENS_PER_100FT * H); // the pole's height: see SCREENS_PER_100FT
+  const TH = Math.round(H * 0.36) + climb + lawn - Math.round(lawn * 0.1); // the top of the pole starts many screens out of view
   const ground = TH - lawn;
   const lean = Math.round(W * 0.04);
   const pole = [ // centre stage, leaning gently into the sky
@@ -307,7 +244,8 @@ function buildWorld() {
     sky.append(svgEl('rect', { x: 0, y: Math.floor((ground * i) / bands), width: W, height: Math.ceil(ground / bands) + 1, fill: `rgb(${c})` }));
   }
   const stars = svgEl('g', { class: 'stars' });
-  for (let i = 0; i < W / 3; i++) stars.append(R(Math.floor(rand() * W), Math.floor(rand() * H * 0.9), 1, 1));
+  const night = Math.round(ground * 0.45); // stars come out over the upper sky, thinning as it lightens
+  for (let i = 0, n = Math.round((W / 3) * (night / H)); i < n; i++) stars.append(R(Math.floor(rand() * W), Math.floor(night * rand() ** 1.6), 1, 1));
 
   const sun = svgEl('g', { class: 'sun' });
   const r = Math.max(5, Math.round(H * (narrow ? 0.03 : 0.05)));
@@ -394,14 +332,19 @@ function buildWorld() {
     R(base.x - 12, base.y - 2, 25, 6, 'pole-edge'), R(base.x - 11, base.y - 1, 23, 4, 'plinth'), R(base.x - 11, base.y - 1, 23, 1, 'plinth-hi'), // and set in a concrete footing
   );
 
-  // A sign at each tier's line, with the score that reaches it.
+  // A sign every 100 ft up the pole.
   const signs = svgEl('g', { class: 'signs' });
-  for (const tier of TIER_ORDER) {
-    const m = along(HEIGHT[tier]);
+  for (let ft = TICK_FT; ft < CLIMB; ft += TICK_FT) {
+    if (ft % 100 === 0) continue; // the 100 ft signs below
+    const m = along(heightOf(ft));
+    signs.append(R(Math.round(m.x) + s + 2, Math.round(m.y), ft % 50 ? 4 : 6, 1, 'tick'));
+  }
+  for (const ft of MARKS) {
+    const m = along(heightOf(ft));
     const [x, y] = [Math.round(m.x) + s + 2, Math.round(m.y)];
-    const name = TIERS[tier].name.toUpperCase() + (narrow ? '' : ` ${TIERS[tier].points * ROUNDS}`);
+    const name = `${ft} FT`;
     const w = name.length * fs + 4;
-    signs.append(R(x, y - 1, 4, 2, 'tick'), svgEl('rect', { x: x + 4, y: y - fs / 2 - 2, width: w, height: fs + 4, class: `plate ${tier}` }));
+    signs.append(R(x, y - 1, 4, 2, 'tick'), svgEl('rect', { x: x + 4, y: y - fs / 2 - 2, width: w, height: fs + 4, class: 'plate ft' }));
     signs.append(svgEl('text', { x: x + 6, y: y + fs / 2, 'font-size': fs }, name));
   }
 
@@ -449,10 +392,8 @@ function placeAt(px, py, t, striding, pose = '') {
   $('me').classList.toggle('striding', striding);
   const cam = Math.min(Math.max(y - Math.round(G.H * cameraAt(t)), 0), G.TH - G.H);
   $('world').style.transform = `translate3d(0, ${-cam * G.u}px, 0)`;
-  $('feet').textContent = Math.round(t * 100); // the sculpture is 100 ft tall
-  const reached = tierAt(t);
+  $('feet').textContent = Math.round(t * CLIMB); // every point is a foot
   $('rail').style.setProperty('--t', Math.round(t * 100) / 100);
-  $('rail').style.setProperty('--band', reached ? `var(--${reached})` : 'var(--ink)');
 }
 
 function climbTo(target, done, dur = climbMs(Math.abs(target - meT))) {
@@ -496,7 +437,7 @@ function jumpDown() {
   const p0 = along(from);
   const base = along(0);
   const top = along(1);
-  const dur = 650 + 650 * from;
+  const dur = 700 + 1300 * from; // the pole is many screens tall now: a long fall gets a little longer
   const hop = 8 * s + 10 * s * from; // the spring off the pole
   const swing = W * (0.08 + 0.1 * from); // out over the lawn, away from the pole
   const spins = from > 0.55 ? 1 : 0; // a flip on the big drops
@@ -549,7 +490,7 @@ function fenceLines(r) {
   const room = Math.min(146, (innerWidth / G.fenceH) * 66 - 10); // phones crop the Fence's ends
   const fit = (text, most) => Math.min(most, Math.floor((room / text.length) * 10) / 10);
   const name = r.tier ? TIERS[r.tier].name : MISS.name;
-  const points = `+${r.points}`;
+  const points = `+${r.points} FT`;
   const answer = r.answer || 'No answer';
   let rows = [answer];
   if (fit(answer, 10) < 6 && answer.includes(' ')) { // a long answer wraps at the space nearest its middle
@@ -772,7 +713,7 @@ function tryAnswer() {
     sfx.nope();
     bounced = $('answer').value.trim();
     track({ type: 'answer', q: prompts[results.length].q, text: bounced, result: 'bounce', secs: elapsed() });
-    $('nope').textContent = "Not on the list. Try another answer.";
+    $('nope').textContent = 'Not on the list. Try another answer.';
     $('answer').classList.remove('shake');
     void $('answer').offsetWidth; // restart the shake
     $('answer').classList.add('shake');
@@ -828,8 +769,8 @@ function submit() {
   });
 }
 
-// The end screen's pole: the corner rail enlarged. Each tier's line shows the score that reaches it, and a numbered
-// chip marks how high you had climbed after each prompt.
+// The end screen's pole: the corner rail enlarged, with a line every 100 ft. A numbered chip, in that answer's
+// rarity colour, marks how high you had climbed after each prompt.
 function buildClimb() {
   const track = el('div', 'climb-track');
   const level = (h, cls, name, points, rounds) => {
@@ -855,7 +796,7 @@ function buildClimb() {
   let shift = 0;
   $('climb').replaceChildren(track,
     level(0, 'miss', '', '', []), // the lawn: just the line
-    ...TIER_ORDER.map((tier) => level(HEIGHT[tier], tier, TIERS[tier].name, String(TIERS[tier].points * ROUNDS), [])),
+    ...MARKS.map((ft) => level(heightOf(ft), 'ft', `${ft} ft`, '', [])),
     ...[...steps].map(([h, s], i, all) => { // chips that would overlap the one below step sideways
       const row = level(h, `step ${s.tier}`, '', '', s.rounds);
       shift = i && h - all[i - 1][0] < 0.08 ? (shift + 1) % 3 : 0;
@@ -864,7 +805,7 @@ function buildClimb() {
     }));
   $('climb').style.setProperty('--t', finalHeight()); // filled to the final score, where you stand on the sculpture
   $('climb').setAttribute('role', 'img');
-  $('climb').setAttribute('aria-label', `You finished ${Math.round(finalHeight() * 100)}% of the way up, with ${total()} points. ${results.map((r, n) => `Round ${n + 1}: ${r.tier ? TIERS[r.tier].name : MISS.name}`).join('. ')}.`);
+  $('climb').setAttribute('aria-label', `You climbed ${total()} feet. ${results.map((r, n) => `Round ${n + 1}: ${r.tier ? TIERS[r.tier].name : MISS.name}`).join('. ')}.`);
 }
 
 // The day's finished games as a histogram, 50 points to a bar, with this player's bar marked.
@@ -930,13 +871,10 @@ const finalHeight = best;
 function summary() {
   clearInterval(timer);
   const score = total();
-  const b = band(Math.round((score / (maxScore() || 1)) * ROUNDS * TIERS.scotty.points)); // unlimited is judged per prompt, like a daily
   $('takeover').classList.remove('up');
   $('final-score').textContent = score;
-  $('final-max').textContent = `/${maxScore()}`;
-  $('final-band').textContent = TIERS[b.tier].name;
-  $('final-band').className = `badge ${b.tier}`;
-  $('verdict').textContent = b.verdict;
+  $('final-max').textContent = ' ft';
+  $('final-sub').textContent = unlimited ? `up Walking to the Sky in ${results.length} prompts` : `up Walking to the Sky. The top is ${CLIMB} ft.`;
   $('recap').replaceChildren(...results.map((r, n) => {
     const li = el('li');
     const line = el('p');
@@ -945,7 +883,7 @@ function summary() {
     report.type = 'button';
     report.setAttribute('aria-label', `Suggest an answer or report a problem: ${prompts[n].q}`);
     report.addEventListener('click', () => openReport(n));
-    li.append(el('p', 'recap-q', prompts[n].q), line, el('p', 'muted', `One in a Mellion: ${r.gem}`), report);
+    li.append(el('p', 'recap-q', prompts[n].q), line, el('p', 'recap-gem', `One in a Mellion: ${r.gem}`), report);
     return li;
   }));
   buildClimb();
@@ -1014,6 +952,10 @@ async function shareFrom(button, make, filename, text) {
   button.disabled = false;
   setTimeout(() => { button.textContent = was; }, 2000);
 }
+if (!canShareSheet()) { // a computer: the buttons download the image
+  $('share-round').textContent = 'Download PNG';
+  $('share-image').textContent = 'Download PNG';
+}
 $('share-round').addEventListener('click', (e) => {
   const n = results.length - 1;
   const r = results[n];
@@ -1023,8 +965,7 @@ $('share-round').addEventListener('click', (e) => {
 });
 $('share-image').addEventListener('click', (e) => {
   const score = total();
-  const b = band(Math.round((score / (maxScore() || 1)) * ROUNDS * TIERS.scotty.points));
-  shareFrom(e.currentTarget, () => dayCard({ results, label, score, max: maxScore(), band: b, heights: HEIGHT, url: shareUrl() }),
+  shareFrom(e.currentTarget, () => dayCard({ results, label, score, top: CLIMB, url: shareUrl() }),
     `mellion-${unlimited ? 'unlimited' : day}.png`, shareText(label, results, location.origin + location.pathname + (unlimited ? '?unlimited' : ''), maxScore()));
 });
 
@@ -1086,6 +1027,70 @@ $('report-form').addEventListener('submit', async (e) => {
   }
 });
 $('report-round').addEventListener('click', () => openReport(results.length - 1));
+
+// ---- Suggestion box: a feature idea, a question idea, a bug, anything. Not tied to a prompt. ----
+// Opened from the start screen, the end screen and the footer. The contact address is CONTACT_EMAIL in reports.js.
+document.querySelectorAll('[data-contact]').forEach((a) => {
+  a.href = `mailto:${CONTACT_EMAIL}`;
+  if (!a.textContent) a.textContent = CONTACT_EMAIL;
+  if (a.textContent === 'Contact') a.setAttribute('aria-label', `Contact: email ${CONTACT_EMAIL}`);
+});
+const SUGGEST_FIELD = {
+  feature: { label: 'Your idea', hint: 'What should Mellion do?' },
+  prompt: { label: 'The question', hint: 'e.g. Name a building on the Cut', examples: true },
+  bug: { label: 'What went wrong?', hint: 'What happened, and on which phone or browser?' },
+  other: { label: 'Your message', hint: '' },
+};
+let suggestFrom = null; // what had focus before the box opened: it gets focus back when the box closes
+const suggestKind = () => $('suggest-form').elements.kind.value;
+function syncSuggestKind() {
+  const f = SUGGEST_FIELD[suggestKind()];
+  $('suggest-message-label').textContent = f.label;
+  $('suggest-message').placeholder = f.hint;
+  $('suggest-examples-label').hidden = !f.examples;
+  $('suggest-examples').hidden = !f.examples;
+}
+function openSuggest(e) {
+  suggestFrom = e?.currentTarget ?? document.activeElement;
+  $('suggest-status').textContent = '';
+  $('suggest-send').disabled = false;
+  syncSuggestKind(); // a draft from last time is kept until it is sent
+  $('suggest').showModal();
+  $('suggest-form').querySelector('input[name="kind"]:checked').focus();
+}
+document.querySelectorAll('.open-suggest').forEach((b) => b.addEventListener('click', openSuggest));
+$('suggest-form').addEventListener('change', syncSuggestKind);
+$('suggest-cancel').addEventListener('click', () => $('suggest').close());
+$('suggest').addEventListener('click', (e) => { if (e.target === $('suggest')) $('suggest').close(); }); // click outside closes
+$('suggest').addEventListener('close', () => { suggestFrom?.focus?.(); suggestFrom = null; });
+$('suggest-form').addEventListener('submit', async (e) => {
+  e.preventDefault();
+  const say = (text, field) => { $('suggest-status').textContent = text; field?.focus(); };
+  const kind = suggestKind();
+  const message = $('suggest-message').value.trim();
+  const examples = SUGGEST_FIELD[kind].examples ? $('suggest-examples').value.trim() : '';
+  const contact = $('suggest-contact').value.trim();
+  if (message.length < 3) return say(kind === 'prompt' ? 'Type the question you’d like to see.' : 'Write a few words first.', $('suggest-message'));
+  if (message.length > MAX_MESSAGE) return say(`Keep it under ${MAX_MESSAGE} characters.`, $('suggest-message'));
+  if (!validContact(contact)) return say('That email doesn’t look right. Leave it blank to stay anonymous.', $('suggest-contact'));
+  $('suggest-send').disabled = true;
+  say('Sending…');
+  try {
+    const res = await fetch('./api/reports?list=suggestions', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ kind, message, examples, contact }),
+    });
+    if (res.status === 429) throw Object.assign(new Error('busy'), { busy: true });
+    if (!res.ok) throw new Error(String(res.status));
+    say(contact ? 'Thanks! It’s in the box, and we’ll write back.' : 'Thanks! It’s in the box.');
+    $('suggest-form').reset();
+    setTimeout(() => $('suggest').close(), 1500);
+  } catch (err) {
+    $('suggest-send').disabled = false;
+    say(err.busy ? 'That’s a lot of suggestions for one hour. Try again later.' : `Couldn’t send that. Try again in a bit, or email ${CONTACT_EMAIL}.`);
+  }
+});
 
 let resizeTimer = 0;
 addEventListener('resize', () => {

@@ -2,15 +2,17 @@
 import { test as base, expect } from '@playwright/test';
 import PROMPTS from '../prompts.js';
 import { dailyPrompts, judge, norm, shareText, TIERS } from '../logic.js';
+import { CONTACT_EMAIL, SUGGEST_PER_HOUR } from '../reports.js';
 
 const NOW = new Date(2026, 11, 3, 12, 0, 0); // daily climb #3
 const TODAY = 3;
-const feetFor = (score) => Math.round(Math.min(1, score / 700) * 100); // heightOf in game.js: one climb all game, 700 is the top (100 ft)
-const climbMs = (feet) => 1200 + 26 * feet; // climbMs in game.js
+const feetFor = (score) => Math.min(score, 700); // every point is a foot; the top of the sculpture is 700 ft
+const climbMs = (feet) => Math.min(4500, 1100 + 14 * feet); // climbMs in game.js
 const PAINT_ENTER = 450; // PAINT_ENTER in game.js; the buckets then take about 3.5s
 const OTHERS = [1, 2, 4, 6, 8, 7, 5, 3, 2, 1, 1, 0, 0, 0, 0]; // players per 50-point bar
 const first = (answer) => answer.split('|')[0];
 const pick = (p, tier) => (tier === 'scotty' ? first(p.scotty) : first(p[tier][0]));
+const uniq = () => Math.random().toString(36).slice(2, 10).replace(/\d/g, (d) => 'qwxzjkvbfg'[d]); // random letters: two runs' markers mustn't be a typo apart
 
 // Every test: fixed clock, fonts stubbed (works offline), and zero console errors allowed.
 const test = base.extend({
@@ -55,14 +57,14 @@ test('start screen: HUD, legend, pips, climber at the base with the top of the p
   await page.goto('/');
   await expect(page.locator('h1')).toHaveText('Mellion');
   await expect(page.locator('#subtitle')).toContainText(`#${TODAY}`);
-  await expect(page.locator('.signs .plate')).toHaveCount(6);
+  await expect(page.locator('.signs .plate')).toHaveCount(7); // a sign every 100 ft
   await expect(page.locator('#pips li')).toHaveCount(7);
   await expect(page.locator('#score')).toHaveText('0');
   await expect(page.locator('#feet')).toHaveText('0');
   await expect(page.locator('#begin')).toHaveText('Start climbing');
   await expect(page.locator('#reveal')).toBeHidden();
   await expect(page.locator('#me')).toBeInViewport();
-  await expect(page.locator('.signs text').last()).toContainText('ONE IN A MELLION');
+  await expect(page.locator('.signs text').last()).toHaveText('700 FT');
   await expect(page.locator('.signs text').last()).not.toBeInViewport(); // the top is cropped off at the start
   expect(await camY(page)).toBeLessThan(0); // the camera starts at the bottom of a taller world
   // Walking to the Sky is centre stage, with the panel docked below it.
@@ -104,7 +106,7 @@ test('full daily game: result is instant, the climb adds up over the game, the F
     await expect(page.locator('#next')).not.toBeFocused();
 
     // Then the Fence slides up and buckets of paint land on it, in patches.
-    await page.clock.runFor((tier ? climbMs(points / 7) : 0) + PAINT_ENTER + 700); // a few throws in
+    await page.clock.runFor((tier ? climbMs(points) : 0) + PAINT_ENTER + 700); // a few throws in
     await expect(page.locator('#takeover')).toHaveClass(/up/);
     const mid = await painted(page);
     if (tier) expect(mid, 'partly painted').toBeGreaterThan(0), expect(mid).toBeLessThan(100);
@@ -119,7 +121,7 @@ test('full daily game: result is instant, the climb adds up over the game, the F
       await expect(page.locator('#old-label text').first()).toHaveText((await page.locator('#reveal-tier').textContent()).toUpperCase());
     }
     await expect(page.locator('#feet')).toHaveText(String(feetFor(score))); // as high as the running score
-    await expect(page.locator('#rail .rail-mark')).toHaveCount(6);
+    await expect(page.locator('#rail .rail-mark')).toHaveCount(7);
     if (tier) {
       expect(await painted(page), 'fully painted').toBe(100);
       expect(await page.locator('#new-coat').evaluate((e) => e.style.fill)).toBe(`var(--${tier})`);
@@ -150,11 +152,12 @@ test('full daily game: result is instant, the climb adds up over the game, the F
   await expect(page.locator('#summary')).toBeVisible();
   await expect(page.locator('#takeover')).not.toHaveClass(/up/);
   await expect(page.locator('#final-score')).toHaveText(String(score));
-  await expect(page.locator('#final-band')).toHaveText('Piping'); // 295 finishes between the Piping line (210) and the Fence-worthy line (420)
+  await expect(page.locator('#final-max')).toHaveText(' ft'); // no rating: just the height
+  await expect(page.locator('#final-sub')).toHaveText('up Walking to the Sky. The top is 700 ft.');
   await expect(page.locator('#recap li')).toHaveCount(7);
   await expect(page.locator('#recap li').first()).toContainText('One in a Mellion:');
   await page.clock.runFor(4500);
-  await expect(page.locator('#feet')).toHaveText(String(Math.round((score / 700) * 100))); // the summary stands you as high as your score: 295 of 700 is 42% up
+  await expect(page.locator('#feet')).toHaveText(String(score)); // the summary stands you as high as your score: 295 ft
 
   // One climb a day: a reload goes straight to the summary.
   await page.reload();
@@ -230,7 +233,7 @@ test('the reveal cannot be skipped: Enter, taps and the Next button do nothing u
   await page.clock.runFor(400);
   await expect(page.locator('#reveal')).toBeVisible();
   await expect(page.locator('#next')).toBeDisabled();
-  expect(Number(await page.locator('#feet').textContent()), 'still climbing').toBeLessThan(11);
+  expect(Number(await page.locator('#feet').textContent()), 'still climbing').toBeLessThan(80);
   expect(await painted(page), 'no paint yet').toBe(0);
   await page.locator('#next').click({ force: true }); // a locked button goes nowhere
   await expect(page.locator('#reveal')).toBeVisible();
@@ -238,7 +241,7 @@ test('the reveal cannot be skipped: Enter, taps and the Next button do nothing u
   await finishReveal(page);
   await expect(page.locator('#next')).toBeEnabled();
   expect(await painted(page), 'fully painted').toBe(100);
-  await expect(page.locator('#feet')).toHaveText('11'); // 80 of 700
+  await expect(page.locator('#feet')).toHaveText('80');
   await page.locator('#next').dblclick();
   await expect(page.locator('#prompt')).toHaveText(expected[1].q);
 
@@ -290,11 +293,11 @@ test('unlimited mode: keeps going past 7 with no repeats, stop shows the score, 
   await page.locator('#play .stop-run').click(); // stop mid-prompt: that one doesn't count
   await expect(page.locator('#summary')).toBeVisible();
   await expect(page.locator('#final-score')).toHaveText('90');
-  await expect(page.locator('#final-max')).toHaveText('/900');
+  await expect(page.locator('#final-max')).toHaveText(' ft');
   await expect(page.locator('#recap li')).toHaveCount(9);
   await page.clock.runFor(4500);
-  await expect(page.locator('#feet')).toHaveText('13'); // 90 points stands you 90/700 of the way up
-  await expect(page.locator('#summary a')).toHaveText('Another round ∞');
+  await expect(page.locator('#feet')).toHaveText('90'); // 90 points is 90 ft
+  await expect(page.locator('#summary .links a')).toHaveText('Another round ∞');
   expect(await page.evaluate(() => Object.keys(localStorage).filter((k) => k.startsWith('ptf-')))).toEqual([]);
 });
 
@@ -323,7 +326,7 @@ test("end screen: the pole enlarged with a chip per round, and where you stand a
   await expect(page.locator('#climb .climb-chip')).toHaveCount(7);
   // A Mellion, then six misses: the climb never moved again, so all seven chips sit together at 100 points.
   await expect(page.locator('#climb .climb-level.step.scotty .climb-chip')).toHaveText(['1', '2', '3', '4', '5', '6', '7']);
-  await expect(page.locator('#climb .climb-level:not(.step) .climb-name')).toHaveText(['Plaid', 'Kilted', 'Piping', 'Fence-worthy', 'Deep In The Cut', 'One in a Mellion']);
+  await expect(page.locator('#climb .climb-level:not(.step) .climb-name')).toHaveText(['100 ft', '200 ft', '300 ft', '400 ft', '500 ft', '600 ft', '700 ft']); // a line every 100 ft, no rarity zones
   await expect(page.locator('#dist-bars .dist-col')).toHaveCount(15);
   await expect(page.locator('#dist-bars .dist-col.mine')).toHaveCount(1);
   await expect(page.locator('#dist-bars .dist-col').nth(2)).toHaveClass(/mine/); // 100 points sits in the 100-149 bar
@@ -370,10 +373,15 @@ test('share falls back to showing the text when the clipboard is blocked', async
   });
   await page.goto('/');
   await page.locator('#share').click();
-  await expect(page.locator('#share-status')).toContainText('Mellion #3 · 100/700 coats');
+  await expect(page.locator('#share-status')).toContainText('Mellion #3 · climbed 100 ft of 700');
 });
 
-test('share images: a round card from the reveal and a stats card from the end screen (downloads where there is no share sheet)', async ({ page }) => {
+test('share images: a round card from the reveal and a stats card from the end screen; a computer always downloads the PNG', async ({ page }, info) => {
+  // Desktop browsers can share files too; on a computer the button should still just download.
+  await page.addInitScript(() => {
+    navigator.canShare = () => true;
+    navigator.share = () => Promise.reject(new Error('no share sheet here')); // a phone falls back to the download
+  });
   const isPng = async (d) => {
     const bytes = await (await import('node:fs/promises')).readFile(await d.path());
     expect(bytes.subarray(1, 4).toString()).toBe('PNG');
@@ -384,6 +392,8 @@ test('share images: a round card from the reveal and a stats card from the end s
   const p = await currentPrompt(page);
   await submit(page, pick(p, 'grad'));
   await finishReveal(page);
+  if (info.project.name === 'desktop') await expect(page.locator('#share-round')).toHaveText('Download PNG');
+  else await expect(page.locator('#share-round')).toHaveText('Share');
   const [round] = await Promise.all([page.waitForEvent('download'), page.locator('#share-round').click()]);
   expect(round.suggestedFilename()).toBe('mellion-3-prompt-1.png');
   await isPng(round);
@@ -403,7 +413,7 @@ test('reduced motion: no flight, but the Fence still paints', async ({ page }) =
   await page.locator('#begin').click();
   await submit(page, pick(await currentPrompt(page), 'tenured'));
   await page.clock.runFor(50);
-  await expect(page.locator('#feet')).toHaveText('11'); // jumped straight there (80 of 700)
+  await expect(page.locator('#feet')).toHaveText('80'); // jumped straight there
   await page.clock.runFor(250);
   expect(await painted(page)).toBeGreaterThan(0);
   await page.clock.runFor(400);
@@ -462,7 +472,7 @@ test('resize mid-game rebuilds the world and keeps the climber in view', async (
     return page.locator('#world').getAttribute('viewBox');
   }).not.toBe(before);
   await expect(page.locator('#me')).toBeInViewport();
-  await expect(page.locator('#feet')).toHaveText('14'); // 100 of 700
+  await expect(page.locator('#feet')).toHaveText('100');
   await expect(page.locator('#score')).toHaveText('100');
 });
 
@@ -588,7 +598,7 @@ test('admin: wrong password is refused; picks saved for today are what the game 
 
 test('admin stats: a game played shows up as a player, its answers, and what bounced', async ({ page }) => {
   await page.unroute('**/api/event');
-  const marker = `zz-${Date.now().toString(36)}`; // a bounced answer only this run could have typed
+  const marker = `zz-${uniq()}`; // a bounced answer only this run could have typed
   await page.goto('/?unlimited');
   await page.locator('#begin').click();
   const p = await currentPrompt(page);
@@ -606,9 +616,254 @@ test('admin stats: a game played shows up as a player, its answers, and what bou
   await expect(page.locator('#stats-status')).toContainText('Updated');
   await expect(page.locator('#kpis .kpi').first()).toContainText('Players');
   expect(Number((await page.locator('#kpis .kpi strong').first().textContent()).replace(/,/g, ''))).toBeGreaterThan(0);
-  await expect(page.locator('#table-bounced')).toContainText(marker);
+  await expect(page.locator(`#table-bounced input[value="${marker}"]`)).toHaveCount(1); // listed under missed answers, ready to add
   await expect(page.locator('#table-recent tbody tr').filter({ hasText: marker }).first()).toContainText('Not on list');
   await expect(page.locator('#table-recent')).toContainText(pick(p, 'freshman'));
+});
+
+test('admin stats: hourly charts, and a player, a prompt and a day in detail', async ({ page }) => {
+  const pid = `${uniq()}${uniq()}`; // a player only this run could be
+  const short = pid.slice(0, 8);
+  const p = PROMPTS[2];
+  const marker = `zzdrill${uniq()}`;
+  const send = (data) => page.request.post('/api/event', { data: { pid, mode: 'daily', ...data } });
+  for (const ev of [{ type: 'start' }, { type: 'answer', q: p.q, text: marker, result: 'bounce', secs: 4 }, { type: 'answer', q: p.q, text: pick(p, 'freshman'), result: 'freshman', secs: 7 }, { type: 'finish', score: 10, rounds: 7, ms: 125000 }]) {
+    expect((await send(ev)).status()).toBe(204);
+  }
+
+  await page.goto('/admin.html');
+  await page.locator('#pw').fill('local');
+  await page.locator('#unlock button').click();
+  await page.getByRole('button', { name: 'Stats' }).click();
+  await expect(page.locator('#stats-status')).toContainText('Updated');
+  await expect(page.locator('#chart-hod .bar')).toHaveCount(24); // hour of day, in the viewer's time
+  await expect(page.locator('#chart-hourly .bar')).toHaveCount(7 * 24); // hour by hour over the 7 days
+  await page.locator('#hour-metric').getByRole('button', { name: 'Players' }).click();
+  await expect(page.locator('#chart-hourly .bar')).toHaveCount(7 * 24);
+  await expect(page.locator('.tz-name').first()).toContainText('UTC');
+
+  // A player: their totals and every answer they typed.
+  await page.locator('#player-sort').getByRole('button', { name: 'Latest' }).click();
+  await page.locator('#table-players').getByRole('link', { name: `Player ${short} in detail` }).click();
+  await expect(page.locator('#detail-status')).toContainText('Updated');
+  await expect(page.locator('#detail h2').first()).toHaveText(`Player ${short}`);
+  const history = page.locator('#detail tr').filter({ hasText: marker });
+  await expect(history).toContainText('Not on list');
+  await expect(page.locator('#detail')).toContainText('Finished: 10 points in 7 prompts, 2m 05s');
+
+  // From there, the prompt: its answers, and the bounce ready to add.
+  await history.getByRole('link', { name: p.q }).click();
+  await expect(page.locator('#detail h2').first()).toHaveText(p.q);
+  await expect(page.locator(`#detail input[value="${marker}"]`)).toHaveCount(1);
+  await expect(page.locator('#detail table').filter({ hasText: 'Share' })).toContainText(pick(p, 'freshman').toLowerCase());
+
+  // Back to the player, back to the overview, then today in detail.
+  await page.locator('#detail-back').click();
+  await expect(page.locator('#detail h2').first()).toHaveText(`Player ${short}`);
+  await page.locator('#detail-back').click();
+  await expect(page.locator('#stats-overview')).toBeVisible();
+  await page.locator('#table-days a').first().click();
+  await expect(page.locator('#detail h2').first()).toContainText('Day #');
+  await expect(page.locator('#detail .bar')).not.toHaveCount(0);
+  await expect(page.locator('#detail').getByRole('link', { name: `Player ${short} in detail` })).toHaveCount(1);
+});
+
+test('admin: player reports are listed by kind; a missing answer can be added from one, the rest dismissed', async ({ page, request }) => {
+  await page.unroute('**/api/learned');
+  const q = PROMPTS[1].q;
+  const tag = uniq();
+  const missing = `zzreport${tag}`;
+  const note = `The wording is off ${tag}`;
+  expect((await request.get('/api/reports')).status()).toBe(401); // reading them needs the password
+  expect((await request.post('/api/reports', { data: { kind: 'missing', q, answer: missing, note: 'It is a real place', day: 3 } })).status()).toBe(200);
+  expect((await request.post('/api/reports', { data: { kind: 'question', q, answer: '', note } })).status()).toBe(200);
+
+  await page.goto('/admin.html');
+  await page.locator('#pw').fill('local');
+  await page.locator('#unlock button').click();
+  await page.getByRole('button', { name: 'Reports' }).click();
+  const noteRow = page.locator('#table-reports tbody tr').filter({ hasText: note });
+  await expect(noteRow).toContainText('Question problem');
+  await expect(noteRow).toContainText(q);
+  const missingRow = page.locator('#table-reports tbody tr').filter({ has: page.locator(`input[value="${missing}"]`) });
+  await expect(missingRow).toContainText('It is a real place');
+
+  await page.locator('#report-kinds').getByRole('button', { name: /Question problem/ }).click(); // filter by kind
+  await expect(missingRow).toHaveCount(0);
+  await noteRow.getByRole('button', { name: 'Dismiss' }).click();
+  await expect(noteRow).toHaveCount(0);
+  await page.locator('#report-kinds').getByRole('button', { name: /All/ }).click();
+
+  await missingRow.locator('select').selectOption('tenured');
+  await missingRow.getByRole('button', { name: 'Add' }).click();
+  await expect(page.locator('#reports-status')).toContainText(`Added "${missing}"`);
+  await expect(missingRow).toHaveCount(0); // adding it clears the report
+  await page.getByRole('button', { name: 'Refresh' }).click();
+  await expect(page.locator('#table-reports')).not.toContainText(note); // gone for good
+  await expect(page.locator('#table-reports')).not.toContainText('It is a real place');
+  const added = (await (await page.request.get('/api/learned')).json()).answers;
+  expect(added.some((x) => x.q === q && x.a === missing && x.tier === 'tenured')).toBe(true);
+});
+
+// The suggestion box is limited per sender per hour: each test sends as its own made-up address so they don't share a budget.
+const fakeIp = () => `10.${[0, 0, 0].map(() => Math.floor(Math.random() * 250) + 1).join('.')}`;
+
+test('suggestion box: opens from the start screen; each kind is sent; Esc and Cancel close it', async ({ page }) => {
+  const sent = [];
+  const ip = fakeIp();
+  await page.route(/\/api\/reports\?list=suggestions/, async (r) => {
+    sent.push(r.request().postDataJSON());
+    await r.continue({ headers: { ...r.request().headers(), 'x-forwarded-for': ip } }); // to the real (local) store
+  });
+  await page.goto('/');
+  const open = page.locator('#start .open-suggest');
+  await expect(open).toBeVisible();
+  await expect(open).toHaveText('Open the suggestion box');
+
+  // Esc closes it, and focus goes back to the button that opened it.
+  await open.click();
+  await expect(page.locator('#suggest')).toBeVisible();
+  await expect(page.locator('#suggest input[value="feature"]')).toBeFocused();
+  await expect(page.locator('#suggest .contact-email')).toHaveAttribute('href', `mailto:${CONTACT_EMAIL}`);
+  await expect(page.locator('#suggest .contact-email')).toHaveText(CONTACT_EMAIL);
+  await page.keyboard.press('Escape');
+  await expect(page.locator('#suggest')).toBeHidden();
+  await expect(open).toBeFocused();
+
+  // Nothing written: it asks for a message. A bad email: it asks again.
+  await open.click();
+  await page.locator('#suggest-send').click();
+  await expect(page.locator('#suggest-status')).toContainText('Write a few words');
+  await expect(page.locator('#suggest-message')).toBeFocused();
+  await page.locator('#suggest-message').fill('A dark mode please');
+  await page.locator('#suggest-contact').fill('not-an-email');
+  await page.locator('#suggest-send').click();
+  await expect(page.locator('#suggest-status')).toContainText('doesn’t look right');
+  expect(sent).toHaveLength(0);
+  await page.locator('#suggest-cancel').click();
+  await expect(page.locator('#suggest')).toBeHidden();
+
+  const tag = uniq();
+  const cases = [
+    { kind: 'feature', message: `A dark mode please ${tag}`, examples: '', contact: 'scotty@andrew.cmu.edu' },
+    { kind: 'prompt', message: `Name a building on the Cut ${tag}`, examples: 'Hunt, Doherty', contact: '' },
+    { kind: 'bug', message: `The timer froze on my phone ${tag}`, examples: '', contact: '' },
+    { kind: 'other', message: `Love the game ${tag}`, examples: '', contact: '' },
+  ];
+  for (const c of cases) {
+    await open.click();
+    await page.locator(`#suggest input[name="kind"][value="${c.kind}"]`).check();
+    await expect(page.locator('#suggest-examples')).toBeVisible({ visible: c.kind === 'prompt' }); // example answers: question ideas only
+    await page.locator('#suggest-message').fill(c.message);
+    if (c.examples) await page.locator('#suggest-examples').fill(c.examples);
+    await page.locator('#suggest-contact').fill(c.contact);
+    await page.locator('#suggest-send').click();
+    await expect(page.locator('#suggest-status')).toContainText('Thanks');
+    if (c.contact) await expect(page.locator('#suggest-status')).toContainText('write back');
+    await page.clock.runFor(1600);
+    await expect(page.locator('#suggest')).toBeHidden();
+    await expect(page.locator('#suggest-message')).toHaveValue(''); // a sent suggestion leaves an empty box for the next
+  }
+  expect(sent).toEqual(cases);
+
+  // They reached the store, ready for the admin page.
+  const stored = (await (await page.request.get('/api/reports?list=suggestions', { headers: { 'x-admin-key': 'local' } })).json()).suggestions;
+  for (const c of cases) expect(stored.some((x) => x.kind === c.kind && x.message === c.message && x.examples === c.examples && x.contact === c.contact)).toBe(true);
+});
+
+test('suggestion box and contact: in the footer anywhere but mid-prompt, and on the end screen', async ({ page }) => {
+  await page.route(/\/api\/reports\?list=suggestions/, (r) => r.fulfill({ json: { ok: true } }));
+  await page.goto('/');
+  const footerBox = page.locator('footer .open-suggest');
+  const footerContact = page.locator('footer .contact-link');
+  await expect(footerBox).toBeVisible();
+  await expect(footerContact).toBeVisible();
+  await expect(footerContact).toHaveText('Contact');
+  await expect(footerContact).toHaveAttribute('href', `mailto:${CONTACT_EMAIL}`);
+  await expect(footerContact).toBeInViewport();
+  await footerBox.click();
+  await expect(page.locator('#suggest')).toBeVisible();
+  await page.keyboard.press('Escape');
+
+  // The links step aside while a prompt's clock runs, and come back after.
+  await page.locator('#begin').click();
+  await expect(footerBox).toBeHidden();
+  await submit(page, pick(await currentPrompt(page), 'freshman'));
+  await finishReveal(page);
+  await expect(footerBox).toBeVisible();
+  for (let n = 1; n < 7; n++) {
+    await page.locator('#next').click();
+    await submit(page, pick(await currentPrompt(page), 'freshman'));
+    await finishReveal(page);
+  }
+  await page.locator('#next').click();
+  await expect(page.locator('#summary')).toBeVisible();
+  const endContact = page.locator('#summary .contact-link');
+  await endContact.scrollIntoViewIfNeeded();
+  await expect(endContact).toBeVisible();
+  await expect(endContact).toHaveAttribute('href', `mailto:${CONTACT_EMAIL}`);
+  await page.locator('#summary .open-suggest').click();
+  await expect(page.locator('#suggest')).toBeVisible();
+  await expect(page.locator('#suggest .contact-email')).toBeVisible();
+  // It fits the screen (phones too): the Send button is reachable.
+  await page.locator('#suggest-send').scrollIntoViewIfNeeded();
+  await expect(page.locator('#suggest-send')).toBeInViewport();
+  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(await page.evaluate(() => innerWidth));
+});
+
+test('suggestion endpoint: keeps real suggestions, refuses junk, and turns away a flood', async ({ request }) => {
+  const headers = { 'x-forwarded-for': fakeIp() };
+  const post = (data) => request.post('/api/reports?list=suggestions', { data, headers });
+  expect((await request.get('/api/reports?list=suggestions')).status()).toBe(401); // reading them needs the password
+  expect((await post({ kind: 'feature', message: 'Hints after a miss' })).status()).toBe(200);
+  expect((await post({ kind: 'missing', message: 'Not a suggestion kind' })).status()).toBe(400);
+  expect((await post({ kind: 'feature', message: '' })).status()).toBe(400);
+  expect((await post({ kind: 'feature', message: 'Hints', contact: 'nope' })).status()).toBe(400);
+  expect((await post('not json')).status()).toBe(400);
+  for (let n = 1; n < SUGGEST_PER_HOUR; n++) expect((await post({ kind: 'other', message: `Note number ${n}` })).status()).toBe(200);
+  expect((await post({ kind: 'other', message: 'One too many' })).status()).toBe(429);
+  // Someone else is not held up by it, and reports about prompts are a separate list.
+  expect((await request.post('/api/reports?list=suggestions', { data: { kind: 'bug', message: 'Still works' }, headers: { 'x-forwarded-for': fakeIp() } })).status()).toBe(200);
+  const reports = (await (await request.get('/api/reports', { headers: { 'x-admin-key': 'local' } })).json()).reports;
+  expect(reports.some((r) => r.message)).toBe(false);
+});
+
+test('admin: suggestions have their own tab, filter by kind, and can be marked handled', async ({ page, request }) => {
+  const tag = uniq();
+  const headers = { 'x-forwarded-for': fakeIp() };
+  const feature = `Show a streak counter ${tag}`;
+  const idea = `Name a Pittsburgh bridge ${tag}`;
+  expect((await request.post('/api/reports?list=suggestions', { data: { kind: 'feature', message: feature, contact: 'fan@cmu.edu' }, headers })).status()).toBe(200);
+  expect((await request.post('/api/reports?list=suggestions', { data: { kind: 'prompt', message: idea, examples: 'Hot Metal, Smithfield' }, headers })).status()).toBe(200);
+
+  await page.goto('/admin.html');
+  await page.locator('#pw').fill('local');
+  await page.locator('#unlock button').click();
+  await page.getByRole('button', { name: 'Suggestions' }).click();
+  await expect(page.locator('#view-picks')).toBeHidden();
+  const featureRow = page.locator('#table-suggestions tbody tr').filter({ hasText: feature });
+  const ideaRow = page.locator('#table-suggestions tbody tr').filter({ hasText: idea });
+  await expect(featureRow).toContainText('Feature idea');
+  await expect(featureRow.getByRole('link', { name: 'fan@cmu.edu' })).toHaveAttribute('href', /^mailto:fan@cmu\.edu/);
+  await expect(ideaRow).toContainText('Question idea');
+  await expect(ideaRow).toContainText('Hot Metal, Smithfield');
+  await expect(ideaRow).toContainText('anonymous');
+
+  await page.locator('#suggestion-kinds').getByRole('button', { name: /Question idea/ }).click(); // filter by kind
+  await expect(featureRow).toHaveCount(0);
+  await expect(ideaRow).toHaveCount(1);
+  await ideaRow.getByRole('button', { name: /Mark handled/ }).click();
+  await expect(ideaRow).toHaveCount(0);
+  await page.locator('#suggestion-kinds').getByRole('button', { name: /All/ }).click();
+  await expect(featureRow).toHaveCount(1);
+  await page.locator('#suggestions-refresh').click();
+  await expect(featureRow).toHaveCount(1);
+  await expect(page.locator('#table-suggestions')).not.toContainText(idea); // gone for good
+
+  // The other tabs still hide it.
+  await page.getByRole('button', { name: 'Reports' }).click();
+  await expect(page.locator('#view-suggestions')).toBeHidden();
+  await expect(page.locator('#view-reports')).toBeVisible();
 });
 
 test('learned answers: 6 different players typing an unlisted answer makes it Plaid; admin can remove it for good', async ({ page }) => {
@@ -616,7 +871,7 @@ test('learned answers: 6 different players typing an unlisted answer makes it Pl
   await page.goto('/');
   await page.locator('#begin').click();
   const p = await currentPrompt(page);
-  const marker = `zzlearn${Date.now().toString(36)}`;
+  const marker = `zzlearn${uniq()}`;
   const bounce = (pid) => page.request.post('/api/event', { data: { pid, type: 'answer', mode: 'daily', q: p.q, text: marker, result: 'bounce', secs: 2 } });
   for (let i = 0; i < 4; i++) expect((await bounce('sameplayer01')).status()).toBe(204); // one player, many tries: one vote
   for (let i = 2; i <= 5; i++) await bounce(`learnplayer0${i}`);
@@ -642,4 +897,63 @@ test('learned answers: 6 different players typing an unlisted answer makes it Pl
   await expect(page.locator('#table-learned')).not.toContainText(marker);
   await bounce('learnplayer07'); // blocked: more players don't bring it back
   expect((await (await page.request.get('/api/learned')).json()).answers.some((x) => x.a === marker)).toBe(false);
+});
+
+test('admin: a missed answer in the latest answers can be added from there', async ({ page }) => {
+  await page.unroute('**/api/learned');
+  await page.goto('/');
+  await page.locator('#begin').click();
+  const p = await currentPrompt(page);
+  const marker = `zzrecent${uniq()}`;
+  expect((await page.request.post('/api/event', { data: { pid: 'recentplayer1', type: 'answer', mode: 'daily', q: p.q, text: marker, result: 'bounce', secs: 9 } })).status()).toBe(204);
+
+  await page.goto('/admin.html');
+  await page.locator('#pw').fill('local');
+  await page.locator('#unlock button').click();
+  await page.getByRole('button', { name: 'Stats' }).click();
+  const row = page.locator('#table-recent tbody tr').filter({ hasText: marker }).first();
+  await expect(row).toContainText('Not on list');
+  await expect(page.locator('#table-recent tbody tr').filter({ hasText: pick(p, 'freshman') }).getByRole('button', { name: /^Add/ })).toHaveCount(0); // a hit has nothing to add
+  await row.getByRole('button', { name: `Add ${marker} to the answers for ${p.q}` }).click();
+  const form = page.locator('#table-recent tr.add-under'); // the form opens in a row of its own, under the answer
+  await expect(form.locator('input')).toHaveValue(marker);
+  await form.locator('select').selectOption('grad');
+  await form.getByRole('button', { name: `Add ${marker} to ${p.q}` }).click();
+  await expect(page.locator('#recent-status')).toContainText(`Added "${marker}" as`);
+  await expect(page.locator('#table-recent tbody tr').filter({ hasText: marker }).getByRole('button')).toHaveCount(0); // it counts now
+  await expect(page.locator('#table-learned tr').filter({ hasText: marker })).toHaveCount(1);
+});
+
+test('admin: missed answers (bounces and out-of-time) can be added with one click, at a chosen rarity, and then score', async ({ page }) => {
+  await page.unroute('**/api/learned');
+  await page.goto('/');
+  await page.locator('#begin').click();
+  const p = await currentPrompt(page);
+  const bounced = `zzbounce${uniq()}`;
+  const timedOut = `zzlate${uniq()}`;
+  const send = (text, result) => page.request.post('/api/event', { data: { pid: 'missedplayer1', type: 'answer', mode: 'daily', q: p.q, text, result, secs: 25 } });
+  expect((await send(bounced, 'bounce')).status()).toBe(204);
+  expect((await send(timedOut, 'miss')).status()).toBe(204);
+
+  await page.goto('/admin.html');
+  await page.locator('#pw').fill('local');
+  await page.locator('#unlock button').click();
+  await page.getByRole('button', { name: 'Stats' }).click();
+  const missedRow = (text) => page.locator('#table-bounced tr').filter({ has: page.locator(`input[value="${text}"]`) });
+  const row = missedRow(bounced);
+  await expect(row).toContainText('Not on list');
+  await expect(missedRow(timedOut)).toContainText('Out of time');
+  await expect(row.locator('input')).toHaveValue(bounced);
+  await row.locator('input').fill(bounced.toUpperCase()); // fix the spelling before adding
+  await row.locator('select').selectOption('upper');
+  await row.getByRole('button', { name: 'Add' }).click();
+  await expect(page.locator('#missed-status')).toContainText(`Added "${bounced.toUpperCase()}" as Piping`);
+  await expect(missedRow(bounced)).toHaveCount(0); // it moves to the added list
+  await expect(page.locator('#table-learned tr').filter({ hasText: bounced.toUpperCase() })).toContainText('Piping');
+
+  await page.goto('/');
+  await page.locator('#begin').click();
+  await submit(page, bounced);
+  await expect(page.locator('#reveal-tier')).toHaveText('Piping');
+  await expect(page.locator('#reveal-answer')).toHaveText(`“${bounced.toUpperCase()}”`); // as spelled on the admin page
 });

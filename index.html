@@ -3,17 +3,65 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Mellion</title>
-  <meta name="description" content="A daily CMU & Pittsburgh trivia game: name the rarest answer you can.">
+  <title>Mellion: The Daily CMU Trivia Game</title>
+  <meta name="description" content="A free daily Carnegie Mellon trivia game: 7 CMU and Pittsburgh prompts, 25 seconds each. Name the rarest answer you can and climb Walking to the Sky.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://mellion.fun/">
+  <meta name="application-name" content="Mellion">
+  <meta name="apple-mobile-web-app-title" content="Mellion">
   <meta name="theme-color" content="#15151f">
-  <link rel="icon" href="brand/icon.svg" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="brand/apple-touch-icon.png">
+
+  <!-- Icons: Scotty, drawn from sprites.js by scripts/render-brand.js. favicon.ico (48px) is what Google shows in results. -->
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/brand/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/brand/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+
+  <!-- Link previews (iMessage, Slack, Discord, GroupMe, LinkedIn, X...). Image URLs must be absolute. -->
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Mellion">
-  <meta property="og:description" content="A daily CMU & Pittsburgh trivia game: name the rarest answer you can.">
-  <meta property="og:image" content="brand/og.png">
+  <meta property="og:site_name" content="Mellion">
+  <meta property="og:url" content="https://mellion.fun/">
+  <meta property="og:title" content="Mellion: The Daily CMU Trivia Game">
+  <meta property="og:description" content="7 CMU and Pittsburgh prompts a day, 25 seconds each. Name the rarest answer you can. Can you climb to the top of Walking to the Sky?">
+  <meta property="og:image" content="https://mellion.fun/brand/og.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="One in a Mellion: the daily CMU trivia climb, with Scotty the dog">
+  <meta property="og:locale" content="en_US">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:image" content="brand/og.png">
+  <meta name="twitter:title" content="Mellion: The Daily CMU Trivia Game">
+  <meta name="twitter:description" content="7 CMU and Pittsburgh prompts a day, 25 seconds each. Name the rarest answer you can.">
+  <meta name="twitter:image" content="https://mellion.fun/brand/og.png">
+  <meta name="twitter:image:alt" content="One in a Mellion: the daily CMU trivia climb, with Scotty the dog">
+
+  <!-- Structured data: lets Google show "Mellion" as the site name and understand this is a free browser game. -->
+  <script type="application/ld+json">
+  [
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "Mellion",
+      "alternateName": ["One in a Mellion", "Mellion CMU Trivia"],
+      "url": "https://mellion.fun/"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "Mellion",
+      "alternateName": "One in a Mellion",
+      "url": "https://mellion.fun/",
+      "description": "A free daily Carnegie Mellon trivia game: 7 CMU and Pittsburgh prompts, 25 seconds each. Name the rarest answer you can and climb Walking to the Sky.",
+      "applicationCategory": "GameApplication",
+      "genre": "Trivia",
+      "operatingSystem": "Any (web browser)",
+      "inLanguage": "en",
+      "isAccessibleForFree": true,
+      "image": "https://mellion.fun/brand/og.png",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+    }
+  ]
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap">
@@ -63,10 +111,11 @@
         <h2>How to play</h2>
         <ul class="rules">
           <li id="rule-count">7 prompts, 25 seconds each. Same climb for everyone today.</li>
-          <li>Name an answer on the list. The rarer it is, the more it scores (up to 100) and the higher you climb. Your climb adds up over all 7 prompts: seven Mellions reach the very top.</li>
+          <li>Name an answer on the list. The rarer it is, the more it scores (up to 100) and the higher you climb. Every point is a foot, and your climb adds up over all 7 prompts: the top is 700 ft.</li>
           <li>Every answer paints the Fence in its tier's color.</li>
         </ul>
         <p class="links"><a class="alt-mode" href="./?unlimited"></a></p>
+        <p class="suggest-line">Got an idea, a question for the game, or found a bug? <button class="link-btn open-suggest" type="button">Open the suggestion box</button></p>
         <p class="privacy muted">Answers and play times are collected anonymously to improve the game.</p>
       </div>
 
@@ -92,8 +141,8 @@
           </section>
           <div class="summary-side">
             <p class="eyebrow">Final score</p>
-            <p class="final"><span id="final-score"></span><small id="final-max">/700</small></p>
-            <p><span id="final-band" class="badge"></span> <span id="verdict"></span></p>
+            <p class="final"><span id="final-score"></span><small id="final-max"> ft</small></p>
+            <p id="final-sub" class="muted"></p>
             <!-- How today's finished games are spread across the score range, with this player's bar marked. -->
             <section id="dist" class="dist" aria-labelledby="dist-title">
               <h2 id="dist-title">Today's players</h2>
@@ -112,6 +161,7 @@
         </div>
         <p id="share-status" class="muted share-status" role="status"></p>
         <p class="links"><a class="alt-mode" href="./?unlimited"></a></p>
+        <p class="suggest-line">Ideas for Mellion? <button class="link-btn open-suggest" type="button">Open the suggestion box</button> · Questions? <a class="contact-link" data-contact>Contact</a></p>
       </div>
     </section>
     <p class="motto" aria-hidden="true">My heart is in the work</p>
@@ -188,7 +238,38 @@
     </form>
   </dialog>
 
-  <footer>Fan-made. Not affiliated with Carnegie Mellon University.</footer>
+  <!-- The suggestion box: anything at all, not tied to a prompt. Sent to /api/reports?list=suggestions (reports.js). -->
+  <dialog id="suggest" class="report suggest card px" aria-labelledby="suggest-title" aria-describedby="suggest-intro">
+    <form id="suggest-form" method="dialog" novalidate>
+      <h2 id="suggest-title">Suggestion box</h2>
+      <p id="suggest-intro" class="muted">Tell us what would make Mellion better. Every note is read.</p>
+      <fieldset class="report-kinds">
+        <legend>What is it?</legend>
+        <label><input type="radio" name="kind" value="feature" checked> Feature idea</label>
+        <label><input type="radio" name="kind" value="prompt"> Question idea <span class="muted">(a new prompt)</span></label>
+        <label><input type="radio" name="kind" value="bug"> Bug</label>
+        <label><input type="radio" name="kind" value="other"> Other</label>
+      </fieldset>
+      <label id="suggest-message-label" for="suggest-message">Your idea</label>
+      <textarea id="suggest-message" class="px-sm" rows="4" maxlength="1000" required></textarea>
+      <label id="suggest-examples-label" for="suggest-examples" hidden>Example answers <span class="muted">(optional)</span></label>
+      <input id="suggest-examples" class="px-sm" autocomplete="off" maxlength="200" placeholder="e.g. Hunt, Sorrells, Gates" hidden>
+      <label for="suggest-contact">Your email, if you'd like a reply <span class="muted">(optional)</span></label>
+      <input id="suggest-contact" class="px-sm" type="email" autocomplete="email" maxlength="120" placeholder="you@example.com" aria-describedby="suggest-contact-hint">
+      <p id="suggest-contact-hint" class="muted fine-print">Only used to write back to you. Leave it blank to stay anonymous.</p>
+      <p class="suggest-mail">Questions? Email <a class="contact-email" data-contact></a></p>
+      <p id="suggest-status" class="muted" role="status"></p>
+      <div class="report-actions">
+        <button id="suggest-cancel" class="link-btn" type="button">Cancel</button>
+        <button id="suggest-send" class="btn" type="submit">Send</button>
+      </div>
+    </form>
+  </dialog>
+
+  <footer>
+    <span class="footer-links"><button class="link-btn open-suggest" type="button">Suggestions</button> · <a class="contact-link" data-contact>Contact</a></span>
+    <span class="footer-note">Fan-made. Not affiliated with Carnegie Mellon University.</span>
+  </footer>
 
 
 </body>
