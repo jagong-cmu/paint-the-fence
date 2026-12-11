@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { aliasSpecs, scanDocs, decideMode, tokensWithStarts } from '../scripts/corpus-lib.js';
+import { aliasSpecs, scanDocs, decideMode, tokensWithStarts, contextLinks, headWord } from '../scripts/corpus-lib.js';
 import { scrub, normalizeItem } from '../scripts/social-capture.js';
 
 function countIn(texts, alias) {
@@ -69,4 +69,38 @@ test('sidechat items keep no url and are de-duplicated by text', () => {
   assert.equal(a.url, undefined);
   assert.equal(a.id, b.id);
   assert.throws(() => normalizeItem({ platform: 'myspace', text: 'hi there' }));
+});
+
+test('a new term is linked to the prompt whose answers sit next to it, its accounts and its head word', () => {
+  // Prompt 0: dining (answers Underground, Schatz); prompt 1: buildings (answers Wean Hall, Doherty Hall).
+  // The term "Greggo" is used in docs 0-2 next to dining answers, and doc 2 is on a dining account.
+  const promptPos = [
+    new Map([[0, [{ pos: 3, answer: 'Underground' }]], [1, [{ pos: 40, answer: 'Schatz' }]], [2, [{ pos: 1, answer: 'Underground' }]]]),
+    new Map([[1, [{ pos: 200, answer: 'Wean Hall' }]], [5, [{ pos: 0, answer: 'Wean Hall' }]]]),
+  ];
+  const args = {
+    termPos: [[0, 5], [1, 44], [2, 2]], promptPos, nDocs: 10000, promptDocs: [3, 2],
+    accountOf: (d) => (d === 2 ? 'instagram:@dining' : null), affinity: new Map([['instagram:@dining', new Map([[0, 50]])]]),
+    heads: [new Map(), new Map([['hall', 2]])], termHead: headWord('Greggo'), answerDocs: new Map([['Underground', 2], ['Schatz', 1], ['Wean Hall', 2]]),
+  };
+  const links = contextLinks(args);
+  assert.equal(links[0].pi, 0);
+  assert.deepEqual(links[0].near, ['Underground', 'Schatz']);
+  assert.deepEqual(links[0].accounts, ['instagram:@dining']);
+  assert.ok(!links.some((l) => l.pi === 1 && l.nearDocs)); // Wean Hall is 156 words away in doc 1
+
+  // A term ending in "Hall" is a candidate building even with no answer nearby.
+  const hall = contextLinks({ ...args, termPos: [[7, 0], [8, 0]], termHead: headWord('Scaife Hall') });
+  assert.equal(hall[0].pi, 1);
+  assert.equal(hall[0].head, 'hall');
+
+  // An answer in a large share of the corpus ("CMU") does not link a term to its prompt.
+  const common = contextLinks({ ...args, answerDocs: new Map([['Underground', 5000], ['Schatz', 5000]]), accountOf: () => null });
+  assert.ok(!common.some((l) => l.pi === 0 && l.nearDocs));
+});
+
+test('head words', () => {
+  assert.equal(headWord('Scaife Hall'), 'hall');
+  assert.equal(headWord('15-445'), '#course');
+  assert.equal(headWord('Greggo'), null);
 });

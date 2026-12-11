@@ -1,0 +1,226 @@
+{
+ "category": "x5-instagram",
+ "researchedAt": "2026-12-11",
+ "prompts": [
+  {
+   "id": "x5-ig-buggy-terms",
+   "q": "Name a Buggy (Sweepstakes) term, role, or course feature",
+   "status": "proposed",
+   "existingPrompt": "Name a Buggy (Sweepstakes) term, role, or course feature",
+   "inclusionRule": "A named part of Buggy: a role, a race or practice stage, a course feature or piece of jargon used by teams or the Buggy Alumni Association.",
+   "edgeCases": [
+    "Team-internal nicknames are excluded unless the BAA or two teams use them.",
+    "Year-tagged shorthand (RD26) is covered by an alias RD on Raceday rather than per-year aliases."
+   ],
+   "gem": null,
+   "answers": [
+    {
+     "canonical": "Truck Weekend",
+     "aliases": [
+      "Truck weekend"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 1,
+      "reddit": 0,
+      "social": 1,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "grad",
+     "tierRationale": "The informal dress rehearsal the weekend before Carnival; known to buggy people, rarely to others.",
+     "evidence": [
+      {
+       "url": "https://www.cmu.edu/admission/stories/archives/2026/april/the-road-to-carnival-behind-the-scenes-of-buggy-and-booth",
+       "type": "official",
+       "date": "2026-04",
+       "note": "Admissions story: the week before Carnival buggy has Truck Weekend, an informal version of Raceday"
+      },
+      {
+       "url": "https://cmubuggy.org/news/2025/03/rolls-report-march-29-30-truck-weekend/",
+       "type": "studentPress",
+       "date": "2025-03",
+       "note": "BAA Rolls Report titled Truck Weekend"
+      },
+      {
+       "url": "https://www.instagram.com/cmubuggy/reel/DWt8KGRCWhz/",
+       "type": "social",
+       "date": "2026-04",
+       "note": "BAA: \"Truck Weekend is in full swing... LESS THAN A WEEK out from Raceday\""
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Ironman",
+     "aliases": [],
+     "verification": "single-source",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 1,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "BAA term for one pusher doing all three back hills; deep jargon.",
+     "evidence": [
+      {
+       "url": "https://www.instagram.com/cmubuggy/p/DgaJZhaoe_u/",
+       "type": "social",
+       "date": "2026-12",
+       "note": "BAA giving-day goal: \"A BAA officer will have to do all 3 back hills during rolls in the Spring Semester (an Ironman!)\""
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    }
+   ],
+   "rejected": [
+    {
+     "candidate": "Pencil test",
+     "reason": "Not confirmed as a buggy term."
+    }
+   ],
+   "aliasSuggestions": [
+    {
+     "answer": "Raceday",
+     "add": [
+      "RD"
+     ],
+     "evidence": "The BAA writes RD26 / RD27 for Raceday 2026/2027 (https://www.instagram.com/cmubuggy/p/DgImjaqmaXa/, https://www.instagram.com/cmubuggy/reel/Dfp631FpL9j/)"
+    }
+   ]
+  },
+  {
+   "id": "x5-ig-dining",
+   "q": "Name a CMU dining spot (past or present)",
+   "status": "proposed",
+   "existingPrompt": "Name a CMU dining spot (past or present)",
+   "inclusionRule": "A named on-campus CMU Dining location or concept, current or past.",
+   "edgeCases": [
+    "Concepts inside a venue (Manna in Resnik) count as their own spot, as Tahini and Sweet Plantain already do."
+   ],
+   "gem": null,
+   "answers": [
+    {
+     "canonical": "Manna",
+     "aliases": [
+      "Manna sushi",
+      "Manna at Resnik"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 2,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Small kosher sushi/poke concept in Resnik; student food-review accounts post it but it is rarely named.",
+     "evidence": [
+      {
+       "url": "https://www.cmu.edu/dining/our-food/index.html",
+       "type": "official",
+       "date": "read 2026-12",
+       "note": "CMU Dining: Manna, customizable poke bowls, sushi rolls and rice bowls, in Resnik House; Vaad-certified kosher"
+      },
+      {
+       "url": "https://www.instagram.com/cmufoodreviews_/p/Dckfcm9t-f3/",
+       "type": "social",
+       "date": "2026",
+       "note": "Student food-review account: \"Manna (Order from Sweet Plantain) - Resnik, Poke Bowl\""
+      },
+      {
+       "url": "https://www.instagram.com/eeatscmu/reel/Dga3bg-MvOL/",
+       "type": "social",
+       "date": "2026-12",
+       "note": "CMU dining food account tags #MannaCMU on a sushi post"
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    }
+   ],
+   "rejected": []
+  },
+  {
+   "id": "x5-ig-pgh-brand",
+   "q": "Name a Pittsburgh-based store, restaurant chain, or brand",
+   "status": "proposed",
+   "existingPrompt": "Name a Pittsburgh-based store, restaurant chain, or brand",
+   "inclusionRule": "A business founded and based in Pittsburgh, with a name locals recognise.",
+   "edgeCases": [
+    "Salem's also runs CMU's Scotty's Market; the dining prompt lists that venue, this prompt the business."
+   ],
+   "gem": null,
+   "answers": [
+    {
+     "canonical": "Salem's Market and Grill",
+     "aliases": [
+      "Salem's Market",
+      "Salem's Market & Grill",
+      "Salem's"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 1,
+      "news": 2,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "grad",
+     "tierRationale": "Strip District halal market and grill with Hill District and CMU locations; known to locals and to CMU students through Scotty's Market.",
+     "evidence": [
+      {
+       "url": "https://pittsburgh.tablemagazine.com/blog/salems-market-strip-district/",
+       "type": "news",
+       "date": "read 2026-12",
+       "note": "Strip District store, reopened; started in Oakland in 1983"
+      },
+      {
+       "url": "https://www.cbsnews.com/amp/pittsburgh/news/salems-market-pittsburgh-hill-district-grand-opening",
+       "type": "news",
+       "date": "read 2026-12",
+       "note": "Hill District grocery opening"
+      },
+      {
+       "url": "https://www.cmu.edu/dining/news/2023/scottys-market.html",
+       "type": "official",
+       "date": "2023",
+       "note": "CMU: Scotty's Market by Salem's"
+      },
+      {
+       "url": "https://www.instagram.com/cmu.dining/p/DgGImivCqNI/",
+       "type": "social",
+       "date": "2026-11",
+       "note": "CMU Dining: turkey \"from our neighbors at Salem's Market\""
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    }
+   ],
+   "rejected": []
+  }
+ ]
+}

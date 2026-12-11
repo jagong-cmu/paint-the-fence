@@ -10,13 +10,19 @@
 //          --write-db sets prevalence.reddit / prevalence.social on research-db answers (recent window)
 //          and adds one evidence link per answer, so `research-db.js report` and the pipeline use them.
 // discover writes research/corpus-candidates.md: capitalised names and course numbers students use
-//          that match no answer anywhere in the bank or research db.
+//          that match no answer anywhere in the bank or research db, each with the prompt its context
+//          points to.
+// packets  [--platform instagram] [--captured-since 2026-12-11] [--size 60]
+//          writes research/data/packets/: prompts.md (every prompt with its answers) and batch-NN.md, the
+//          captured social posts one by one with their account, date and the known answers each mentions,
+//          grouped by prompt. A reader (a person or a research agent) uses the account and the
+//          surrounding text to say which prompt each new name answers. Local only: gitignored.
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { TIER_ORDER, norm } from '../logic.js';
 import { loadDb, finalTier } from './research-db.js';
-import { aliasSpecs, scanDocs, decideMode, docUrl, tokensWithStarts } from './corpus-lib.js';
+import { aliasSpecs, scanDocs, decideMode, docUrl, tokensWithStarts, tokens, contextLinks, headWord } from './corpus-lib.js';
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DATA = path.join(ROOT, 'research', 'data');
@@ -48,7 +54,7 @@ function loadCorpus() {
   for (const f of fs.existsSync(socialDir) ? fs.readdirSync(socialDir).filter((x) => x.endsWith('.jsonl')) : []) {
     for (const s of readJsonl(path.join(socialDir, f))) {
       const t = s.postedAt ? Math.floor(Date.parse(s.postedAt) / 1000) : Math.floor(Date.parse(s.capturedAt) / 1000);
-      docs.push({ source: `${s.platform}:${s.source}`, kind: 'social', id: s.id, url: s.url, t, text: s.text });
+      docs.push({ source: `${s.platform}:${s.source}`, kind: 'social', id: s.id, url: s.url, t, text: s.text, capturedAt: s.capturedAt, postedAt: s.postedAt });
     }
   }
   return docs;
@@ -99,7 +105,7 @@ function count(docs, bank, since) {
       const id = `${s.key}\u0000${s.orig}\u0000${s.mode}`;
       let spec = specOf.get(id);
       if (!spec) {
-        spec = { ...s, docs: [], capDocs: [], total: 0, capMid: 0, lastDoc: -1, lastCap: -1 };
+        spec = { ...s, docs: [], capDocs: [], total: 0, capMid: 0, lastDoc: -1, lastCap: -1, pos: new Map(), capPos: new Map() };
         specOf.set(id, spec);
         if (!index.has(s.key)) index.set(s.key, []);
         index.get(s.key).push(spec);
@@ -107,8 +113,11 @@ function count(docs, bank, since) {
       a.specs.push({ name, spec });
     }
   }
-  scanDocs(docs, index, (spec, d, capMid) => {
+  const push = (m, d, i) => { if (!m.has(d)) m.set(d, []); m.get(d).push(i); };
+  scanDocs(docs, index, (spec, d, capMid, i) => {
     spec.total++;
+    push(spec.pos, d, i);
+    if (capMid) push(spec.capPos, d, i);
     if (capMid) spec.capMid++;
     if (spec.lastDoc !== d) { spec.docs.push(d); spec.lastDoc = d; }
     if (capMid && spec.lastCap !== d) { spec.capDocs.push(d); spec.lastCap = d; }
@@ -119,9 +128,11 @@ function count(docs, bank, since) {
   for (const p of bank) for (const a of p.answers) {
     const all = new Set();
     a.byAlias = {};
+    a.pos = new Map(); // doc -> token positions of this answer, for contextLinks
     for (const { name, spec } of a.specs) {
       const ds = spec.final === 'cap' ? spec.capDocs : spec.docs;
       for (const d of ds) all.add(d);
+      for (const [d, ps] of spec.final === 'cap' ? spec.capPos : spec.pos) a.pos.set(d, [...(a.pos.get(d) || []), ...ps]);
       const n = ds.filter(recent).length;
       if (!a.byAlias[name] || a.byAlias[name].recent < n) a.byAlias[name] = { recent: n, mode: spec.final };
     }
@@ -265,11 +276,13 @@ function discover(docs, bank, since, top) {
   };
   const grams = new Map(); // norm -> { shown: Map(text -> n), docs: Set, mid: n, total: n }
   const lowerUses = new Map(); // single word -> uses written in lower case ("science", "student")
-  const add = (text, d, mid) => {
+  const add = (text, d, mid, i) => {
     const k = norm(text);
     if (k.length < 3 || known.has(k) || SKIP.has(k)) return;
     let g = grams.get(k);
-    if (!g) grams.set(k, (g = { shown: new Map(), docs: new Set(), mid: 0, total: 0 }));
+    if (!g) grams.set(k, (g = { shown: new Map(), docs: new Set(), mid: 0, total: 0, pos: [], social: new Set() }));
+    g.pos.push([d, i]);
+    if (platformOf(docs[d]) === 'social') g.social.add(d);
     g.shown.set(text, (g.shown.get(text) || 0) + 1);
     g.docs.add(d);
     g.total++;
@@ -277,7 +290,7 @@ function discover(docs, bank, since, top) {
   };
   docs.forEach((doc, d) => {
     if (doc.t < since) return;
-    for (const m of doc.text.matchAll(/(?<![\d,.$])\b(\d{2})-(\d{3})\b(?![\d,])/g)) add(`${m[1]}-${m[2]}`, d, true); // course numbers, written with a dash
+    for (const m of doc.text.matchAll(/(?<![\d,.$])\b(\d{2})-(\d{3})\b(?![\d,])/g)) add(`${m[1]}-${m[2]}`, d, true, tokens(doc.text.slice(0, m.index)).length); // course numbers, written with a dash
     const { toks, starts } = tokensWithStarts(doc.text);
     const cap = toks.map((t) => /^[A-Z][A-Za-z0-9+#]*$/.test(t) && !/^[A-Z]$/.test(t));
     for (let i = 0; i < toks.length; i++) {
@@ -286,15 +299,16 @@ function discover(docs, bank, since, top) {
       let text = '';
       for (let n = 1; n <= 4 && i + n <= toks.length && cap[i + n - 1]; n++) {
         text = n === 1 ? toks[i] : `${text} ${toks[i + n - 1]}`;
-        add(text, d, !starts[i]);
+        add(text, d, !starts[i], i);
       }
     }
   });
   const rows = [...grams.entries()]
-    .filter(([, g]) => g.docs.size >= 5 && g.mid / g.total >= 0.5)
+    // Five posts or comments, or three when at least two are captured social posts (far fewer of those).
+    .filter(([, g]) => (g.docs.size >= 5 || (g.docs.size >= 3 && g.social.size >= 2)) && g.mid / g.total >= 0.5)
     // A single word students mostly write in lower case is ordinary vocabulary, not a name.
     .filter(([k, g]) => /\s/.test([...g.shown.keys()][0]) || (lowerUses.get(k) || 0) < g.total)
-    .map(([k, g]) => ({ k, text: [...g.shown.entries()].sort((a, b) => b[1] - a[1])[0][0], n: g.docs.size, docs: g.docs, example: docUrl(docs[[...g.docs].at(-1)]) }))
+    .map(([k, g]) => ({ k, text: [...g.shown.entries()].sort((a, b) => b[1] - a[1])[0][0], n: g.docs.size, docs: g.docs, pos: g.pos, example: docUrl(docs[[...g.docs].at(-1)]) }))
     .filter((r) => !partOfKnown(r.text) && !NOISE(r.text))
     // "CMU Hi", "Architecture As": a phrase that starts or ends on a function word is a sentence fragment.
     .filter((r) => !r.text.includes(' ') || !EDGE.has(r.text.split(' ')[0].toLowerCase()) && !EDGE.has(r.text.split(' ').at(-1).toLowerCase()))
@@ -309,44 +323,62 @@ function discover(docs, bank, since, top) {
   rows.length = 0;
   rows.push(...kept);
 
-  // Which prompt does each term belong with? In the posts that use it, which prompts' answers turn up far
-  // more often than they do across the whole corpus. "Greggo" next to Underground and Tartan Express -> dining.
+  // Which prompt is each term an answer to? Read it from context (corpus-lib contextLinks): the answers
+  // next to it in the same list or sentence, the answers elsewhere in the same post, the accounts that use it
+  // (a term on @cmubuggy is probably about Buggy), and its head word ("... Hall" like the building answers).
   count(docs, bank, 0);
   const seenQ = new Set();
   const prompts = bank.filter((p) => (p.kind === 'live' || !seenQ.has(p.q)) && seenQ.add(p.q));
-  const inDoc = new Map(); // doc -> [[promptIndex, answer]]
-  const promptDocs = prompts.map(() => new Set());
+  const promptPos = prompts.map(() => new Map()); // pi -> doc -> [{ pos, answer }]
+  const promptDocs = prompts.map(() => 0);
   prompts.forEach((p, pi) => {
-    for (const a of p.answers) for (const d of a.docIds) {
-      promptDocs[pi].add(d);
-      if (!inDoc.has(d)) inDoc.set(d, []);
-      inDoc.get(d).push([pi, a.answer]);
+    for (const a of p.answers) for (const [d, ps] of a.pos) {
+      if (!promptPos[pi].has(d)) promptPos[pi].set(d, []);
+      for (const pos of ps) promptPos[pi].get(d).push({ pos, answer: a.answer });
+    }
+    promptDocs[pi] = promptPos[pi].size;
+  });
+  // Account affinity: for each social account with 10+ captured posts, how much more often than the corpus
+  // its posts mention each prompt's answers.
+  const accountOf = (d) => (platformOf(docs[d]) === 'social' ? docs[d].source : null);
+  const acctDocs = new Map();
+  docs.forEach((_, d) => { const a = accountOf(d); if (a) acctDocs.set(a, (acctDocs.get(a) || 0) + 1); });
+  const affinity = new Map();
+  prompts.forEach((_, pi) => {
+    const per = new Map();
+    for (const d of promptPos[pi].keys()) { const a = accountOf(d); if (a) per.set(a, (per.get(a) || 0) + 1); }
+    for (const [a, n] of per) {
+      if (acctDocs.get(a) < 10 || n < 2) continue;
+      if (!affinity.has(a)) affinity.set(a, new Map());
+      affinity.get(a).set(pi, (n / acctDocs.get(a)) / (promptDocs[pi] / docs.length));
     }
   });
+  const heads = prompts.map((p) => {
+    const m = new Map();
+    for (const a of p.answers) { const h = headWord(a.answer); if (h) m.set(h, (m.get(h) || 0) + 1); }
+    return m;
+  });
+  const answerDocs = new Map();
+  for (const p of prompts) for (const a of p.answers) answerDocs.set(a.answer, Math.max(answerDocs.get(a.answer) || 0, a.pos.size));
   for (const r of rows) {
-    const per = new Map(); // promptIndex -> { docs: Set, answers: Map }
-    for (const d of r.docs) for (const [pi, ans] of inDoc.get(d) || []) {
-      if (!per.has(pi)) per.set(pi, { docs: new Set(), answers: new Map() });
-      const x = per.get(pi);
-      x.docs.add(d);
-      x.answers.set(ans, (x.answers.get(ans) || 0) + 1);
-    }
-    r.links = [...per.entries()]
-      .map(([pi, x]) => ({ p: prompts[pi], n: x.docs.size, lift: (x.docs.size / r.docs.size) / (promptDocs[pi].size / docs.length), answers: [...x.answers.entries()].sort((a, b) => b[1] - a[1]).slice(0, 3).map(([a]) => a) }))
-      .filter((l) => l.n >= 3 && l.lift >= 3)
-      .sort((a, b) => b.n * Math.log2(b.lift) - a.n * Math.log2(a.lift))
-      .slice(0, 2);
+    r.links = contextLinks({ answerDocs, termPos: r.pos, promptPos, nDocs: docs.length, promptDocs, accountOf, affinity, heads, termHead: headWord(r.text) })
+      .map((l) => ({ ...l, p: prompts[l.pi], answers: (l.near.length ? l.near : l.seenWith).slice(0, 3) }));
   }
+  const why = (l) => [
+    l.nearDocs ? `next to ${l.near.slice(0, 3).join(', ')} in ${l.nearDocs} post${l.nearDocs > 1 ? 's' : ''}` : l.coDocs ? `same post as ${l.seenWith.slice(0, 2).join(', ')} (${l.coDocs})` : '',
+    l.accounts.length ? `used by ${l.accounts.slice(0, 2).map((a) => a.replace(/^[a-z]+:/, '')).join(', ')}` : '',
+    l.head ? `ends in "${l.head}" like ${l.headN} answers` : '',
+  ].filter(Boolean).join('; ');
   const lines = [
     '# Corpus candidates: names students use that the bank does not have',
     '',
     `Generated ${today} by \`node scripts/corpus.js discover\`, from docs since ${new Date(since * 1000).toISOString().slice(0, 10)}. Capitalised phrases (mostly mid-sentence, so not just sentence starts) and course numbers that match no answer or alias in \`prompts.js\` or \`research/db\`, by number of posts and comments using them. Most rows are noise or general vocabulary; the useful ones are nicknames, places, events and courses to verify and add (see the mellion-research skill).`,
     '',
-    '"Likely prompt" is the prompt whose answers turn up most, relative to how common they are overall, in the same posts and comments as the term, with the answers it appears next to. (live) means a prompt in the game; otherwise a researched one. No link means nothing in the bank keeps it company: possibly a new prompt.',
+    '"Likely prompt" is the prompt the term most probably answers, read from its context: answers of that prompt within a few words of it (same list or sentence), answers elsewhere in the same post, the social accounts that use it (an account that mostly posts about Buggy), and a shared head word ("... Hall"). The reasons follow each prompt. (live) means a prompt in the game; otherwise a researched one. No link means nothing in the bank keeps it company: possibly a new prompt.',
     '',
-    '| # | Term | Mentions | Likely prompt (seen with) | Example |',
+    '| # | Term | Mentions | Likely prompt (why) | Example |',
     '|---|---|---|---|---|',
-    ...rows.map((r, i) => `| ${i + 1} | ${r.text} | ${r.n} | ${r.links.map((l) => `${l.p.q}${l.p.kind === 'live' ? ' (live)' : ''} (${l.answers.join(', ')})`).join('<br>')} | ${r.example} |`),
+    ...rows.map((r, i) => `| ${i + 1} | ${r.text} | ${r.n} | ${r.links.map((l) => `${l.p.q}${l.p.kind === 'live' ? ' (live)' : ''}: ${why(l)}`).join('<br>')} | ${r.example} |`),
   ];
   fs.writeFileSync(path.join(ROOT, 'research', 'corpus-candidates.md'), lines.join('\n') + '\n');
   // Machine-readable copy with short quotes, for research agents. Local only (raw text): gitignored.
@@ -358,15 +390,53 @@ function discover(docs, bank, since, top) {
   fs.writeFileSync(path.join(DATA, 'corpus-candidates.json'), JSON.stringify(rows.map((r) => {
     const ds = [...r.docs].sort((a, b) => docs[b].t - docs[a].t);
     const sources = [...new Set(ds.map((d) => docs[d].source))];
-    return { term: r.text, mentions: r.n, sources, links: r.links.map((l) => ({ prompt: l.p.q, kind: l.p.kind, seenWith: l.answers, docs: l.n, lift: Math.round(l.lift) })),
+    return { term: r.text, mentions: r.n, sources, links: r.links.map((l) => ({ prompt: l.p.q, kind: l.p.kind, score: Math.round(l.score * 10) / 10, why: why(l), near: l.near.slice(0, 5), seenWith: l.seenWith.slice(0, 5), accounts: l.accounts, head: l.head, lift: Math.round(l.lift) })),
       quotes: ds.slice(0, 4).map((d) => ({ url: docUrl(docs[d]), date: new Date(docs[d].t * 1000).toISOString().slice(0, 10), text: quote(d, r.text) })).filter((q) => q.text) };
   }), null, 1));
   console.log(`wrote ${rows.length} candidates to research/corpus-candidates.md`);
 }
 
+// ---------- packets ----------
+function packets(docs, bank) {
+  const platform = opt('--platform', null);
+  const capturedSince = opt('--captured-since', '');
+  const size = Number(opt('--size', 60));
+  count(docs, bank, 0);
+  const seenQ = new Set();
+  const prompts = bank.filter((p) => (p.kind === 'live' || !seenQ.has(p.q)) && seenQ.add(p.q));
+  const inDoc = new Map(); // doc -> Map(prompt q -> Set(answer))
+  for (const p of prompts) for (const a of p.answers) for (const d of a.pos.keys()) {
+    if (!inDoc.has(d)) inDoc.set(d, new Map());
+    const m = inDoc.get(d);
+    if (!m.has(p.q)) m.set(p.q, new Set());
+    m.get(p.q).add(a.answer);
+  }
+  const out = path.join(DATA, 'packets');
+  fs.rmSync(out, { recursive: true, force: true });
+  fs.mkdirSync(out, { recursive: true });
+  fs.writeFileSync(path.join(out, 'prompts.md'), ['# Prompts and their current answers', '',
+    'Canonical names only; each answer also has aliases. (live) prompts are in the game; the rest are researched.', '',
+    // At most 60 names a prompt keeps the file readable in one go; a reader checks a long list with grep.
+    ...prompts.map((p) => `- **${p.q}**${p.kind === 'live' ? ' (live)' : ''}: ${p.answers.slice(0, 60).map((a) => a.answer).join('; ')}${p.answers.length > 60 ? `; … (${p.answers.length} in all)` : ''}`)].join('\n') + '\n');
+  const pick = docs.map((d, i) => [d, i]).filter(([d]) => d.kind === 'social' && (!platform || d.source.startsWith(platform + ':'))
+    && (!capturedSince || (d.capturedAt || '') >= capturedSince) && d.text.trim().length >= 40);
+  pick.sort((a, b) => a[0].source.localeCompare(b[0].source) || a[0].t - b[0].t);
+  let n = 0;
+  for (let b = 0; b * size < pick.length; b++) {
+    const lines = [];
+    for (const [d, i] of pick.slice(b * size, (b + 1) * size)) {
+      const known = [...(inDoc.get(i) || new Map())].map(([q, as]) => `[${q}] ${[...as].join(', ')}`);
+      lines.push(`### P${++n} · ${d.source} · ${d.postedAt || new Date(d.t * 1000).toISOString().slice(0, 10)} · ${docUrl(d)}`,
+        `Known answers here: ${known.length ? known.join(' · ') : 'none'}`, '', d.text.trim(), '');
+    }
+    fs.writeFileSync(path.join(out, `batch-${String(b + 1).padStart(2, '0')}.md`), lines.join('\n'));
+  }
+  console.log(`wrote ${pick.length} posts in ${Math.ceil(pick.length / size)} batches to research/data/packets/`);
+}
+
 // ---------- main ----------
-if (!['count', 'discover'].includes(cmd)) {
-  console.log('usage: node scripts/corpus.js count [--since YYYY-MM-DD] [--write-db] | discover [--since YYYY-MM-DD] [--top N]');
+if (!['count', 'discover', 'packets'].includes(cmd)) {
+  console.log('usage: node scripts/corpus.js count [--since YYYY-MM-DD] [--write-db] | discover [--since YYYY-MM-DD] [--top N] | packets [--platform P] [--captured-since YYYY-MM-DD] [--size N]');
   process.exit(1);
 }
 const docs = loadCorpus();
@@ -380,4 +450,5 @@ const bank = await loadBank();
 if (cmd === 'count') {
   count(docs, bank, since);
   writeCount(docs, bank, since, args.includes('--write-db'));
-} else discover(docs, bank, since, Number(opt('--top', 400)));
+} else if (cmd === 'packets') packets(docs, bank);
+else discover(docs, bank, since, Number(opt('--top', 400)));
