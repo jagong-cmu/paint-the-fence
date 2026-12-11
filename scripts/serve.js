@@ -16,7 +16,7 @@ import { LEARN_AT, LEARNED_KEY, learnable, learnCommands, promoteCheck, promoteC
 
 const root = fileURLToPath(new URL('..', import.meta.url));
 const port = Number(process.argv[2]) || 8080;
-const types = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.svg': 'image/svg+xml', '.png': 'image/png' };
+const types = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.svg': 'image/svg+xml', '.png': 'image/png', '.ico': 'image/x-icon', '.txt': 'text/plain', '.xml': 'application/xml', '.webmanifest': 'application/manifest+json' };
 const days = new Map(); // day -> { bucket: count }
 
 async function scores(req, res, url) {

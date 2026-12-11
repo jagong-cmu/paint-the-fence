@@ -3,17 +3,65 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Mellion</title>
-  <meta name="description" content="A daily CMU & Pittsburgh trivia game: name the rarest answer you can.">
+  <title>Mellion: The Daily CMU Trivia Game</title>
+  <meta name="description" content="A free daily Carnegie Mellon trivia game: 7 CMU and Pittsburgh prompts, 25 seconds each. Name the rarest answer you can and climb Walking to the Sky.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://mellion.fun/">
+  <meta name="application-name" content="Mellion">
+  <meta name="apple-mobile-web-app-title" content="Mellion">
   <meta name="theme-color" content="#15151f">
-  <link rel="icon" href="brand/icon.svg" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="brand/apple-touch-icon.png">
+
+  <!-- Icons: Scotty, drawn from sprites.js by scripts/render-brand.js. favicon.ico (48px) is what Google shows in results. -->
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/brand/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/brand/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+
+  <!-- Link previews (iMessage, Slack, Discord, GroupMe, LinkedIn, X...). Image URLs must be absolute. -->
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Mellion">
-  <meta property="og:description" content="A daily CMU & Pittsburgh trivia game: name the rarest answer you can.">
-  <meta property="og:image" content="brand/og.png">
+  <meta property="og:site_name" content="Mellion">
+  <meta property="og:url" content="https://mellion.fun/">
+  <meta property="og:title" content="Mellion: The Daily CMU Trivia Game">
+  <meta property="og:description" content="7 CMU and Pittsburgh prompts a day, 25 seconds each. Name the rarest answer you can. Can you climb to the top of Walking to the Sky?">
+  <meta property="og:image" content="https://mellion.fun/brand/og.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="One in a Mellion: the daily CMU trivia climb, with Scotty the dog">
+  <meta property="og:locale" content="en_US">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:image" content="brand/og.png">
+  <meta name="twitter:title" content="Mellion: The Daily CMU Trivia Game">
+  <meta name="twitter:description" content="7 CMU and Pittsburgh prompts a day, 25 seconds each. Name the rarest answer you can.">
+  <meta name="twitter:image" content="https://mellion.fun/brand/og.png">
+  <meta name="twitter:image:alt" content="One in a Mellion: the daily CMU trivia climb, with Scotty the dog">
+
+  <!-- Structured data: lets Google show "Mellion" as the site name and understand this is a free browser game. -->
+  <script type="application/ld+json">
+  [
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "Mellion",
+      "alternateName": ["One in a Mellion", "Mellion CMU Trivia"],
+      "url": "https://mellion.fun/"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "Mellion",
+      "alternateName": "One in a Mellion",
+      "url": "https://mellion.fun/",
+      "description": "A free daily Carnegie Mellon trivia game: 7 CMU and Pittsburgh prompts, 25 seconds each. Name the rarest answer you can and climb Walking to the Sky.",
+      "applicationCategory": "GameApplication",
+      "genre": "Trivia",
+      "operatingSystem": "Any (web browser)",
+      "inLanguage": "en",
+      "isAccessibleForFree": true,
+      "image": "https://mellion.fun/brand/og.png",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+    }
+  ]
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap">

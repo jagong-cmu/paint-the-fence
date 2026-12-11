@@ -112,7 +112,8 @@ Content caveat: the answers and tiers were written from general knowledge. They 
 The logo is the Arcade wordmark: ONE IN A in gold over MELLION in Press Start 2P, Carnegie Red (`#c41230`) with a two-step extruded shadow (`#6b0a1b`, then `#050508`), underlined with a strip of Carnegie tartan, on the panel color `#15151f`.
 
 - `brand/icon.svg` is the favicon: the wordmark's pixel M over a red base bar, drawn on a 16px grid.
-- `brand/og.png` (share card), `brand/logo.png` (this README) and `brand/apple-touch-icon.png` are rendered from the wordmark by `node scripts/render-brand.js`, because an image can't load the web font. Re-run it after changing the lockup.
+- The icons (`brand/icon.svg`, `favicon.ico`, `brand/apple-touch-icon.png`, `brand/icon-192.png`, `brand/icon-512.png`, `brand/favicon-48.png`) are Scotty, drawn from the `SCOTTY` sprite in `sprites.js`. `brand/og.png` (share card) and `brand/logo.png` (this README) use the wordmark. All are rendered by `node scripts/render-brand.js`, because an image can't load the web font; re-run it after changing the sprite or the lockup.
+- SEO: the `<head>` of `index.html` has the title, description, canonical URL, Open Graph/Twitter tags and JSON-LD. `robots.txt`, `sitemap.xml` and `site.webmanifest` sit at the root. Keep them pointing at https://mellion.fun.
 - In the game the wordmark is the `.logo` heading in `style.css`. Phones drop the ONE IN A line.
 
 ## Roadmap

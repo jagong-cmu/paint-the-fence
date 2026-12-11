@@ -1,0 +1,15 @@
+{
+  "name": "Mellion: the daily CMU trivia game",
+  "short_name": "Mellion",
+  "description": "A free daily Carnegie Mellon trivia game. Name the rarest answer you can and climb Walking to the Sky.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#15151f",
+  "theme_color": "#15151f",
+  "icons": [
+    { "src": "/brand/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/brand/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/brand/icon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}
