@@ -574,5 +574,69 @@ function renderRecent() {
   }), [4]));
 }
 
+// ---- suggestions (the game's suggestion box: feature idea, question idea, bug, other) ----
+// Its own tab: this listener shows the view; the tab handler above hides it with the others (it only knows their ids).
+const SUGGEST_KIND = { feature: 'Feature idea', prompt: 'Question idea', bug: 'Bug', other: 'Other' };
+let suggestionsLoaded = false;
+let suggestionList = [];
+let suggestionKind = 'all';
+
+document.querySelectorAll('#tabs button').forEach((b) => b.addEventListener('click', () => {
+  $('view-suggestions').hidden = b.dataset.view !== 'suggestions';
+  if (b.dataset.view === 'suggestions' && !suggestionsLoaded) loadSuggestions();
+}));
+
+async function loadSuggestions() {
+  $('suggestions-status').textContent = 'Loading…';
+  try {
+    const res = await fetch('./api/reports?list=suggestions', { headers: { 'x-admin-key': key } });
+    const data = await res.json().catch(() => ({}));
+    if (!res.ok) throw new Error(data.error || `error ${res.status}`);
+    suggestionsLoaded = true;
+    suggestionList = data.suggestions ?? [];
+    renderSuggestions();
+    const more = data.total > suggestionList.length ? ` (the newest ${suggestionList.length} of ${data.total})` : '';
+    $('suggestions-status').textContent = `${suggestionList.length} open${more} · updated ${new Date().toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' })}`;
+  } catch (e) {
+    $('suggestions-status').textContent = `Couldn't load suggestions: ${e.message}`;
+  }
+}
+
+async function handleSuggestion(s) {
+  const res = await fetch('./api/reports?list=suggestions', { method: 'DELETE', headers: { 'Content-Type': 'application/json', 'x-admin-key': key }, body: JSON.stringify({ raw: s.raw }) });
+  if (!res.ok) throw new Error(`error ${res.status}`);
+  suggestionList = suggestionList.filter((x) => x !== s);
+  renderSuggestions();
+}
+
+function renderSuggestions() {
+  for (const b of document.querySelectorAll('#suggestion-kinds button')) {
+    const k = b.dataset.kind;
+    const n = k === 'all' ? suggestionList.length : suggestionList.filter((s) => s.kind === k).length;
+    b.textContent = `${k === 'all' ? 'All' : SUGGEST_KIND[k]} (${n})`;
+    b.setAttribute('aria-pressed', String(k === suggestionKind));
+  }
+  const shown = suggestionList.filter((s) => suggestionKind === 'all' || s.kind === suggestionKind);
+  $('table-suggestions').replaceChildren(table(['Suggestion', 'Reply to', 'When', ''], shown.map((s) => {
+    const what = el('div', 'suggestion');
+    what.append(el('span', `chip kind-${s.kind}`, SUGGEST_KIND[s.kind] ?? s.kind), el('p', 'suggestion-msg', s.message));
+    if (s.examples) what.append(el('p', 'suggestion-ex', `Example answers: ${s.examples}`));
+    let reply = el('span', 'muted', 'anonymous');
+    if (s.contact) {
+      reply = el('a', '', s.contact);
+      reply.href = `mailto:${s.contact}?subject=${encodeURIComponent(`Your Mellion ${(SUGGEST_KIND[s.kind] ?? 'suggestion').toLowerCase()}`)}`;
+    }
+    const b = el('button', 'btn ghost', 'Mark handled');
+    b.setAttribute('aria-label', `Mark handled: ${s.message.slice(0, 60)}`);
+    b.addEventListener('click', async () => {
+      b.disabled = true;
+      try { await handleSuggestion(s); } catch (e) { b.disabled = false; $('suggestions-status').textContent = `Couldn't clear it: ${e.message}`; }
+    });
+    return [what, reply, el('span', 'muted', s.at ? ago(Date.parse(s.at)) : ''), b];
+  })));
+}
+document.querySelectorAll('#suggestion-kinds button').forEach((b) => b.addEventListener('click', () => { suggestionKind = b.dataset.kind; renderSuggestions(); }));
+$('suggestions-refresh').addEventListener('click', () => loadSuggestions());
+
 if (key) unlock(key);
 else $('lock').hidden = false;

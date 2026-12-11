@@ -493,10 +493,18 @@ footer {
   z-index: 1;
   right: 10px;
   bottom: 4px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  align-items: baseline;
+  gap: 0 14px;
   font-size: 1rem;
   color: #fff;
   text-shadow: 2px 2px 0 #000;
 }
+footer .link-btn, footer a { font-size: 1rem; color: var(--gold); text-shadow: 2px 2px 0 #000; }
+footer .link-btn:hover, footer a:hover { color: #ffd35c; }
+body.playing .footer-links { visibility: hidden; } /* no detours while the clock runs */
 
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
@@ -532,7 +540,8 @@ footer {
   #subtitle { font-size: 1rem; }
   main { padding: 0 10px 24px; }
   .card { padding: 12px 14px; }
-  footer { left: 0; right: 0; text-align: center; }
+  footer { left: 0; right: 0; justify-content: center; }
+  .footer-note { display: none; } /* too long for a phone: the links stay */
 }
 @media (max-height: 700px) { /* short screens */
   .takeover.up { padding: 10px 0 14px; }
@@ -586,3 +595,12 @@ dialog.report {
 .report textarea:focus { outline: none; box-shadow: 0 -2px var(--gold), 0 2px var(--gold), -2px 0 var(--gold), 2px 0 var(--gold); }
 .report-actions { display: flex; justify-content: flex-end; align-items: center; gap: 16px; margin-top: 4px; }
 @media (max-width: 560px) { .takeover-row #report-round { font-size: 1rem; } }
+
+/* ---- Suggestion box: the same dialog as the report form, a little roomier ---- */
+.suggest-line { margin: 8px 0 0; font-size: 1.05rem; }
+.suggest-line .link-btn { color: var(--gold); font-size: 1.05rem; }
+.suggest-line .link-btn:hover { color: #ffd35c; }
+.suggest legend { padding: 0; margin-bottom: 4px; color: var(--muted); }
+.suggest .fine-print { font-size: 0.95rem; }
+.suggest-mail { font-size: 1.05rem; overflow-wrap: anywhere; }
+.report textarea[hidden] { display: none; }

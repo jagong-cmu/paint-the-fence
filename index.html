@@ -67,6 +67,7 @@
           <li>Every answer paints the Fence in its tier's color.</li>
         </ul>
         <p class="links"><a class="alt-mode" href="./?unlimited"></a></p>
+        <p class="suggest-line">Got an idea, a question for the game, or found a bug? <button class="link-btn open-suggest" type="button">Open the suggestion box</button></p>
         <p class="privacy muted">Answers and play times are collected anonymously to improve the game.</p>
       </div>
 
@@ -112,6 +113,7 @@
         </div>
         <p id="share-status" class="muted share-status" role="status"></p>
         <p class="links"><a class="alt-mode" href="./?unlimited"></a></p>
+        <p class="suggest-line">Ideas for Mellion? <button class="link-btn open-suggest" type="button">Open the suggestion box</button> · Questions? <a class="contact-link" data-contact>Contact</a></p>
       </div>
     </section>
     <p class="motto" aria-hidden="true">My heart is in the work</p>
@@ -188,7 +190,38 @@
     </form>
   </dialog>
 
-  <footer>Fan-made. Not affiliated with Carnegie Mellon University.</footer>
+  <!-- The suggestion box: anything at all, not tied to a prompt. Sent to /api/reports?list=suggestions (reports.js). -->
+  <dialog id="suggest" class="report suggest card px" aria-labelledby="suggest-title" aria-describedby="suggest-intro">
+    <form id="suggest-form" method="dialog" novalidate>
+      <h2 id="suggest-title">Suggestion box</h2>
+      <p id="suggest-intro" class="muted">Tell us what would make Mellion better. Every note is read.</p>
+      <fieldset class="report-kinds">
+        <legend>What is it?</legend>
+        <label><input type="radio" name="kind" value="feature" checked> Feature idea</label>
+        <label><input type="radio" name="kind" value="prompt"> Question idea <span class="muted">(a new prompt)</span></label>
+        <label><input type="radio" name="kind" value="bug"> Bug</label>
+        <label><input type="radio" name="kind" value="other"> Other</label>
+      </fieldset>
+      <label id="suggest-message-label" for="suggest-message">Your idea</label>
+      <textarea id="suggest-message" class="px-sm" rows="4" maxlength="1000" required></textarea>
+      <label id="suggest-examples-label" for="suggest-examples" hidden>Example answers <span class="muted">(optional)</span></label>
+      <input id="suggest-examples" class="px-sm" autocomplete="off" maxlength="200" placeholder="e.g. Hunt, Sorrells, Gates" hidden>
+      <label for="suggest-contact">Your email, if you'd like a reply <span class="muted">(optional)</span></label>
+      <input id="suggest-contact" class="px-sm" type="email" autocomplete="email" maxlength="120" placeholder="you@example.com" aria-describedby="suggest-contact-hint">
+      <p id="suggest-contact-hint" class="muted fine-print">Only used to write back to you. Leave it blank to stay anonymous.</p>
+      <p class="suggest-mail">Questions? Email <a class="contact-email" data-contact></a></p>
+      <p id="suggest-status" class="muted" role="status"></p>
+      <div class="report-actions">
+        <button id="suggest-cancel" class="link-btn" type="button">Cancel</button>
+        <button id="suggest-send" class="btn" type="submit">Send</button>
+      </div>
+    </form>
+  </dialog>
+
+  <footer>
+    <span class="footer-links"><button class="link-btn open-suggest" type="button">Suggestions</button> · <a class="contact-link" data-contact>Contact</a></span>
+    <span class="footer-note">Fan-made. Not affiliated with Carnegie Mellon University.</span>
+  </footer>
 
 
 </body>

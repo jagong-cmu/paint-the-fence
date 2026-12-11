@@ -5,6 +5,7 @@ import { resolveDay } from './schedule.js';
 import { mergeLearned } from './learned.js';
 import { roundCard, dayCard, shareImage, canShareSheet } from './share-card.js';
 import { STUDENT, SCOTTY, outlined } from './sprites.js';
+import { CONTACT_EMAIL, MAX_MESSAGE, validContact } from './reports.js';
 import { ROUNDS, SECONDS, TIERS, TIER_ORDER, MISS, judge, dayNumber, dailyPrompts, randomPrompts, shareText } from './logic.js';
 
 const $ = (id) => document.getElementById(id);
@@ -82,6 +83,7 @@ function show(id) {
   document.querySelectorAll('.screen').forEach((s) => (s.hidden = s.id !== id));
   document.body.classList.toggle('revealing', id === 'reveal');
   document.body.classList.toggle('summing', id === 'summary'); // the end screen gets a big panel and its own pole
+  document.body.classList.toggle('playing', id === 'play'); // the footer's links step aside while the clock runs
   $('clock-dog').hidden = id !== 'play';
   fitCamera();
 }
@@ -1025,6 +1027,70 @@ $('report-form').addEventListener('submit', async (e) => {
   }
 });
 $('report-round').addEventListener('click', () => openReport(results.length - 1));
+
+// ---- Suggestion box: a feature idea, a question idea, a bug, anything. Not tied to a prompt. ----
+// Opened from the start screen, the end screen and the footer. The contact address is CONTACT_EMAIL in reports.js.
+document.querySelectorAll('[data-contact]').forEach((a) => {
+  a.href = `mailto:${CONTACT_EMAIL}`;
+  if (!a.textContent) a.textContent = CONTACT_EMAIL;
+  if (a.textContent === 'Contact') a.setAttribute('aria-label', `Contact: email ${CONTACT_EMAIL}`);
+});
+const SUGGEST_FIELD = {
+  feature: { label: 'Your idea', hint: 'What should Mellion do?' },
+  prompt: { label: 'The question', hint: 'e.g. Name a building on the Cut', examples: true },
+  bug: { label: 'What went wrong?', hint: 'What happened, and on which phone or browser?' },
+  other: { label: 'Your message', hint: '' },
+};
+let suggestFrom = null; // what had focus before the box opened: it gets focus back when the box closes
+const suggestKind = () => $('suggest-form').elements.kind.value;
+function syncSuggestKind() {
+  const f = SUGGEST_FIELD[suggestKind()];
+  $('suggest-message-label').textContent = f.label;
+  $('suggest-message').placeholder = f.hint;
+  $('suggest-examples-label').hidden = !f.examples;
+  $('suggest-examples').hidden = !f.examples;
+}
+function openSuggest(e) {
+  suggestFrom = e?.currentTarget ?? document.activeElement;
+  $('suggest-status').textContent = '';
+  $('suggest-send').disabled = false;
+  syncSuggestKind(); // a draft from last time is kept until it is sent
+  $('suggest').showModal();
+  $('suggest-form').querySelector('input[name="kind"]:checked').focus();
+}
+document.querySelectorAll('.open-suggest').forEach((b) => b.addEventListener('click', openSuggest));
+$('suggest-form').addEventListener('change', syncSuggestKind);
+$('suggest-cancel').addEventListener('click', () => $('suggest').close());
+$('suggest').addEventListener('click', (e) => { if (e.target === $('suggest')) $('suggest').close(); }); // click outside closes
+$('suggest').addEventListener('close', () => { suggestFrom?.focus?.(); suggestFrom = null; });
+$('suggest-form').addEventListener('submit', async (e) => {
+  e.preventDefault();
+  const say = (text, field) => { $('suggest-status').textContent = text; field?.focus(); };
+  const kind = suggestKind();
+  const message = $('suggest-message').value.trim();
+  const examples = SUGGEST_FIELD[kind].examples ? $('suggest-examples').value.trim() : '';
+  const contact = $('suggest-contact').value.trim();
+  if (message.length < 3) return say(kind === 'prompt' ? 'Type the question you’d like to see.' : 'Write a few words first.', $('suggest-message'));
+  if (message.length > MAX_MESSAGE) return say(`Keep it under ${MAX_MESSAGE} characters.`, $('suggest-message'));
+  if (!validContact(contact)) return say('That email doesn’t look right. Leave it blank to stay anonymous.', $('suggest-contact'));
+  $('suggest-send').disabled = true;
+  say('Sending…');
+  try {
+    const res = await fetch('./api/reports?list=suggestions', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ kind, message, examples, contact }),
+    });
+    if (res.status === 429) throw Object.assign(new Error('busy'), { busy: true });
+    if (!res.ok) throw new Error(String(res.status));
+    say(contact ? 'Thanks! It’s in the box, and we’ll write back.' : 'Thanks! It’s in the box.');
+    $('suggest-form').reset();
+    setTimeout(() => $('suggest').close(), 1500);
+  } catch (err) {
+    $('suggest-send').disabled = false;
+    say(err.busy ? 'That’s a lot of suggestions for one hour. Try again later.' : `Couldn’t send that. Try again in a bit, or email ${CONTACT_EMAIL}.`);
+  }
+});
 
 let resizeTimer = 0;
 addEventListener('resize', () => {

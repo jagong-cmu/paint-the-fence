@@ -145,6 +145,25 @@
     .table-wrap { max-height: 420px; overflow: auto; }
     .res { display: inline-block; padding: 0 6px; color: var(--edge); white-space: nowrap; }
     .empty-note { color: var(--muted); margin: 0; }
+    /* Suggestions (the game's suggestion box) */
+    .filter { display: flex; flex-wrap: wrap; box-shadow: 0 0 0 2px var(--hi); }
+    .filter button { border: 0; background: transparent; padding: 8px 10px; cursor: pointer; color: var(--muted); }
+    .filter button[aria-pressed=true] { background: var(--hi); color: var(--ink); }
+    .filter button:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+    .suggestion { display: grid; gap: 6px; justify-items: start; }
+    .suggestion-msg { margin: 0; white-space: pre-wrap; }
+    .suggestion-ex { margin: 0; color: var(--muted); }
+    .chip.kind-feature { background: var(--gold); color: #14140f; }
+    .chip.kind-prompt { background: var(--pgh); color: var(--edge); }
+    .chip.kind-bug { background: var(--red); color: #fff; }
+    #table-suggestions .btn { white-space: nowrap; }
+    @media (max-width: 640px) {
+      #table-suggestions thead { display: none; }
+      #table-suggestions tr { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 8px 12px; }
+      #table-suggestions td { display: block; padding: 0; border: 0; }
+      #table-suggestions tbody tr { padding: 12px 0; border-bottom: 1px solid var(--hi); }
+      #table-suggestions td:nth-child(-n+2) { grid-column: 1 / -1; }
+    }
   </style>
   <script type="module" src="admin.js"></script>
 </head>
@@ -155,6 +174,7 @@
       <button type="button" data-view="picks" aria-pressed="true">Daily picks</button>
       <button type="button" data-view="stats" aria-pressed="false">Stats</button>
       <button type="button" data-view="reports" aria-pressed="false">Reports</button>
+      <button type="button" data-view="suggestions" aria-pressed="false">Suggestions</button>
     </nav>
     <div class="row">
       <a class="btn ghost" href="./" target="_blank" rel="noopener">Open game</a>
@@ -250,6 +270,22 @@
     <p class="muted fine">What players sent with "Report a problem" in the game, newest first. For a missing answer, fix the spelling, pick a rarity and press Add: it counts in the game within a minute and the report is cleared. Dismiss the rest once you've dealt with them.</p>
     <p id="reports-status" class="fine" role="status"></p>
     <section class="panel wide" aria-label="Reports"><div id="table-reports"></div></section>
+   </div>
+
+   <div id="view-suggestions" hidden>
+    <div class="stats-bar">
+      <div id="suggestion-kinds" class="filter" role="group" aria-label="Kind of suggestion">
+        <button type="button" data-kind="all" aria-pressed="true">All</button>
+        <button type="button" data-kind="feature" aria-pressed="false">Feature idea</button>
+        <button type="button" data-kind="prompt" aria-pressed="false">Question idea</button>
+        <button type="button" data-kind="bug" aria-pressed="false">Bug</button>
+        <button type="button" data-kind="other" aria-pressed="false">Other</button>
+      </div>
+      <button id="suggestions-refresh" class="btn ghost" type="button">Refresh</button>
+    </div>
+    <p class="muted fine">What players sent with the suggestion box (start screen, end screen and footer), newest first. Reply by email when they left an address, then mark it handled to clear it.</p>
+    <p id="suggestions-status" class="fine" role="status"></p>
+    <section class="panel wide" aria-label="Suggestions"><div id="table-suggestions"></div></section>
    </div>
   </main>
 </body>

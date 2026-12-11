@@ -2,6 +2,7 @@
 import { test as base, expect } from '@playwright/test';
 import PROMPTS from '../prompts.js';
 import { dailyPrompts, judge, norm, shareText, TIERS } from '../logic.js';
+import { CONTACT_EMAIL, SUGGEST_PER_HOUR } from '../reports.js';
 
 const NOW = new Date(2026, 11, 3, 12, 0, 0); // daily climb #3
 const TODAY = 3;
@@ -296,7 +297,7 @@ test('unlimited mode: keeps going past 7 with no repeats, stop shows the score, 
   await expect(page.locator('#recap li')).toHaveCount(9);
   await page.clock.runFor(4500);
   await expect(page.locator('#feet')).toHaveText('90'); // 90 points is 90 ft
-  await expect(page.locator('#summary a')).toHaveText('Another round ∞');
+  await expect(page.locator('#summary .links a')).toHaveText('Another round ∞');
   expect(await page.evaluate(() => Object.keys(localStorage).filter((k) => k.startsWith('ptf-')))).toEqual([]);
 });
 
@@ -655,6 +656,167 @@ test('admin: player reports are listed by kind; a missing answer can be added fr
   await expect(page.locator('#table-reports')).not.toContainText('It is a real place');
   const added = (await (await page.request.get('/api/learned')).json()).answers;
   expect(added.some((x) => x.q === q && x.a === missing && x.tier === 'tenured')).toBe(true);
+});
+
+// The suggestion box is limited per sender per hour: each test sends as its own made-up address so they don't share a budget.
+const fakeIp = () => `10.${[0, 0, 0].map(() => Math.floor(Math.random() * 250) + 1).join('.')}`;
+
+test('suggestion box: opens from the start screen; each kind is sent; Esc and Cancel close it', async ({ page }) => {
+  const sent = [];
+  const ip = fakeIp();
+  await page.route(/\/api\/reports\?list=suggestions/, async (r) => {
+    sent.push(r.request().postDataJSON());
+    await r.continue({ headers: { ...r.request().headers(), 'x-forwarded-for': ip } }); // to the real (local) store
+  });
+  await page.goto('/');
+  const open = page.locator('#start .open-suggest');
+  await expect(open).toBeVisible();
+  await expect(open).toHaveText('Open the suggestion box');
+
+  // Esc closes it, and focus goes back to the button that opened it.
+  await open.click();
+  await expect(page.locator('#suggest')).toBeVisible();
+  await expect(page.locator('#suggest input[value="feature"]')).toBeFocused();
+  await expect(page.locator('#suggest .contact-email')).toHaveAttribute('href', `mailto:${CONTACT_EMAIL}`);
+  await expect(page.locator('#suggest .contact-email')).toHaveText(CONTACT_EMAIL);
+  await page.keyboard.press('Escape');
+  await expect(page.locator('#suggest')).toBeHidden();
+  await expect(open).toBeFocused();
+
+  // Nothing written: it asks for a message. A bad email: it asks again.
+  await open.click();
+  await page.locator('#suggest-send').click();
+  await expect(page.locator('#suggest-status')).toContainText('Write a few words');
+  await expect(page.locator('#suggest-message')).toBeFocused();
+  await page.locator('#suggest-message').fill('A dark mode please');
+  await page.locator('#suggest-contact').fill('not-an-email');
+  await page.locator('#suggest-send').click();
+  await expect(page.locator('#suggest-status')).toContainText('doesn’t look right');
+  expect(sent).toHaveLength(0);
+  await page.locator('#suggest-cancel').click();
+  await expect(page.locator('#suggest')).toBeHidden();
+
+  const tag = uniq();
+  const cases = [
+    { kind: 'feature', message: `A dark mode please ${tag}`, examples: '', contact: 'scotty@andrew.cmu.edu' },
+    { kind: 'prompt', message: `Name a building on the Cut ${tag}`, examples: 'Hunt, Doherty', contact: '' },
+    { kind: 'bug', message: `The timer froze on my phone ${tag}`, examples: '', contact: '' },
+    { kind: 'other', message: `Love the game ${tag}`, examples: '', contact: '' },
+  ];
+  for (const c of cases) {
+    await open.click();
+    await page.locator(`#suggest input[name="kind"][value="${c.kind}"]`).check();
+    await expect(page.locator('#suggest-examples')).toBeVisible({ visible: c.kind === 'prompt' }); // example answers: question ideas only
+    await page.locator('#suggest-message').fill(c.message);
+    if (c.examples) await page.locator('#suggest-examples').fill(c.examples);
+    await page.locator('#suggest-contact').fill(c.contact);
+    await page.locator('#suggest-send').click();
+    await expect(page.locator('#suggest-status')).toContainText('Thanks');
+    if (c.contact) await expect(page.locator('#suggest-status')).toContainText('write back');
+    await page.clock.runFor(1600);
+    await expect(page.locator('#suggest')).toBeHidden();
+    await expect(page.locator('#suggest-message')).toHaveValue(''); // a sent suggestion leaves an empty box for the next
+  }
+  expect(sent).toEqual(cases);
+
+  // They reached the store, ready for the admin page.
+  const stored = (await (await page.request.get('/api/reports?list=suggestions', { headers: { 'x-admin-key': 'local' } })).json()).suggestions;
+  for (const c of cases) expect(stored.some((x) => x.kind === c.kind && x.message === c.message && x.examples === c.examples && x.contact === c.contact)).toBe(true);
+});
+
+test('suggestion box and contact: in the footer anywhere but mid-prompt, and on the end screen', async ({ page }) => {
+  await page.route(/\/api\/reports\?list=suggestions/, (r) => r.fulfill({ json: { ok: true } }));
+  await page.goto('/');
+  const footerBox = page.locator('footer .open-suggest');
+  const footerContact = page.locator('footer .contact-link');
+  await expect(footerBox).toBeVisible();
+  await expect(footerContact).toBeVisible();
+  await expect(footerContact).toHaveText('Contact');
+  await expect(footerContact).toHaveAttribute('href', `mailto:${CONTACT_EMAIL}`);
+  await expect(footerContact).toBeInViewport();
+  await footerBox.click();
+  await expect(page.locator('#suggest')).toBeVisible();
+  await page.keyboard.press('Escape');
+
+  // The links step aside while a prompt's clock runs, and come back after.
+  await page.locator('#begin').click();
+  await expect(footerBox).toBeHidden();
+  await submit(page, pick(await currentPrompt(page), 'freshman'));
+  await finishReveal(page);
+  await expect(footerBox).toBeVisible();
+  for (let n = 1; n < 7; n++) {
+    await page.locator('#next').click();
+    await submit(page, pick(await currentPrompt(page), 'freshman'));
+    await finishReveal(page);
+  }
+  await page.locator('#next').click();
+  await expect(page.locator('#summary')).toBeVisible();
+  const endContact = page.locator('#summary .contact-link');
+  await endContact.scrollIntoViewIfNeeded();
+  await expect(endContact).toBeVisible();
+  await expect(endContact).toHaveAttribute('href', `mailto:${CONTACT_EMAIL}`);
+  await page.locator('#summary .open-suggest').click();
+  await expect(page.locator('#suggest')).toBeVisible();
+  await expect(page.locator('#suggest .contact-email')).toBeVisible();
+  // It fits the screen (phones too): the Send button is reachable.
+  await page.locator('#suggest-send').scrollIntoViewIfNeeded();
+  await expect(page.locator('#suggest-send')).toBeInViewport();
+  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(await page.evaluate(() => innerWidth));
+});
+
+test('suggestion endpoint: keeps real suggestions, refuses junk, and turns away a flood', async ({ request }) => {
+  const headers = { 'x-forwarded-for': fakeIp() };
+  const post = (data) => request.post('/api/reports?list=suggestions', { data, headers });
+  expect((await request.get('/api/reports?list=suggestions')).status()).toBe(401); // reading them needs the password
+  expect((await post({ kind: 'feature', message: 'Hints after a miss' })).status()).toBe(200);
+  expect((await post({ kind: 'missing', message: 'Not a suggestion kind' })).status()).toBe(400);
+  expect((await post({ kind: 'feature', message: '' })).status()).toBe(400);
+  expect((await post({ kind: 'feature', message: 'Hints', contact: 'nope' })).status()).toBe(400);
+  expect((await post('not json')).status()).toBe(400);
+  for (let n = 1; n < SUGGEST_PER_HOUR; n++) expect((await post({ kind: 'other', message: `Note number ${n}` })).status()).toBe(200);
+  expect((await post({ kind: 'other', message: 'One too many' })).status()).toBe(429);
+  // Someone else is not held up by it, and reports about prompts are a separate list.
+  expect((await request.post('/api/reports?list=suggestions', { data: { kind: 'bug', message: 'Still works' }, headers: { 'x-forwarded-for': fakeIp() } })).status()).toBe(200);
+  const reports = (await (await request.get('/api/reports', { headers: { 'x-admin-key': 'local' } })).json()).reports;
+  expect(reports.some((r) => r.message)).toBe(false);
+});
+
+test('admin: suggestions have their own tab, filter by kind, and can be marked handled', async ({ page, request }) => {
+  const tag = uniq();
+  const headers = { 'x-forwarded-for': fakeIp() };
+  const feature = `Show a streak counter ${tag}`;
+  const idea = `Name a Pittsburgh bridge ${tag}`;
+  expect((await request.post('/api/reports?list=suggestions', { data: { kind: 'feature', message: feature, contact: 'fan@cmu.edu' }, headers })).status()).toBe(200);
+  expect((await request.post('/api/reports?list=suggestions', { data: { kind: 'prompt', message: idea, examples: 'Hot Metal, Smithfield' }, headers })).status()).toBe(200);
+
+  await page.goto('/admin.html');
+  await page.locator('#pw').fill('local');
+  await page.locator('#unlock button').click();
+  await page.getByRole('button', { name: 'Suggestions' }).click();
+  await expect(page.locator('#view-picks')).toBeHidden();
+  const featureRow = page.locator('#table-suggestions tbody tr').filter({ hasText: feature });
+  const ideaRow = page.locator('#table-suggestions tbody tr').filter({ hasText: idea });
+  await expect(featureRow).toContainText('Feature idea');
+  await expect(featureRow.getByRole('link', { name: 'fan@cmu.edu' })).toHaveAttribute('href', /^mailto:fan@cmu\.edu/);
+  await expect(ideaRow).toContainText('Question idea');
+  await expect(ideaRow).toContainText('Hot Metal, Smithfield');
+  await expect(ideaRow).toContainText('anonymous');
+
+  await page.locator('#suggestion-kinds').getByRole('button', { name: /Question idea/ }).click(); // filter by kind
+  await expect(featureRow).toHaveCount(0);
+  await expect(ideaRow).toHaveCount(1);
+  await ideaRow.getByRole('button', { name: /Mark handled/ }).click();
+  await expect(ideaRow).toHaveCount(0);
+  await page.locator('#suggestion-kinds').getByRole('button', { name: /All/ }).click();
+  await expect(featureRow).toHaveCount(1);
+  await page.locator('#suggestions-refresh').click();
+  await expect(featureRow).toHaveCount(1);
+  await expect(page.locator('#table-suggestions')).not.toContainText(idea); // gone for good
+
+  // The other tabs still hide it.
+  await page.getByRole('button', { name: 'Reports' }).click();
+  await expect(page.locator('#view-suggestions')).toBeHidden();
+  await expect(page.locator('#view-reports')).toBeVisible();
 });
 
 test('learned answers: 6 different players typing an unlisted answer makes it Plaid; admin can remove it for good', async ({ page }) => {
