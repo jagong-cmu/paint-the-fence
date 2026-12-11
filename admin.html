@@ -121,7 +121,8 @@
     .kpi span { display: block; margin-top: 4px; font-size: 1rem; color: var(--muted); }
     .stats-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
     .stats-grid .wide { grid-column: 1 / -1; }
-    @media (max-width: 800px) { .stats-grid { grid-template-columns: 1fr; } }
+    @media (max-width: 800px) { .stats-grid { grid-template-columns: minmax(0, 1fr); } }
+    .stats-grid > * { min-width: 0; }
     .bars { display: flex; align-items: flex-end; gap: 2px; height: 160px; padding-top: 18px; border-bottom: 1px solid var(--hi); }
     .bars.short { height: 120px; }
     .bar { flex: 1 1 0; min-width: 0; height: 100%; display: flex; align-items: flex-end; cursor: default; position: relative; }
@@ -145,6 +146,29 @@
     .table-wrap { max-height: 420px; overflow: auto; }
     .res { display: inline-block; padding: 0 6px; color: var(--edge); white-space: nowrap; }
     .empty-note { color: var(--muted); margin: 0; }
+    /* Detailed stats: hours, players, days, prompts */
+    h3 { margin: 16px 0 2px; font-family: var(--pixel); font-size: 0.48rem; line-height: 1.6; font-weight: 400; color: var(--muted); text-transform: uppercase; }
+    .panel-tools { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin-bottom: 6px; }
+    .panel-tools .seg { flex-wrap: wrap; min-height: 36px; max-width: 100%; }
+    .panel-tools .seg button { font-size: 1.05rem; padding: 6px 10px; }
+    .detail-head h2, .kpi strong { overflow-wrap: anywhere; }
+    button.bar { border: 0; padding: 0; background: none; font: inherit; color: inherit; cursor: pointer; }
+    .bars.dense { gap: 0; }
+    .bars.dense .bar i { border-radius: 1px 1px 0 0; }
+    .bars.dense .bar b { display: none; }
+    .axis.cells { justify-content: flex-start; gap: 2px; overflow: hidden; }
+    .bars.dense + .axis.cells { gap: 0; }
+    .axis.cells span { flex: 1 1 0; min-width: 0; overflow: visible; white-space: nowrap; }
+    a.link { color: var(--ink); text-decoration: underline dotted var(--muted); text-underline-offset: 3px; cursor: pointer; }
+    a.link:hover { color: var(--gold); }
+    a.link:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+    .pid { font-family: ui-monospace, monospace; font-size: 0.95rem; }
+    .stack.mini { height: 10px; margin: 6px 0 0; min-width: 90px; }
+    .detail-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-bottom: 14px; }
+    .detail-head { margin-bottom: 16px; }
+    .detail-head h2 { font-size: 0.7rem; color: var(--ink); text-transform: none; }
+    .detail-head p { margin: 4px 0 0; }
+    .detail-head .meta { margin-top: 6px; }
   </style>
   <script type="module" src="admin.js"></script>
 </head>
@@ -223,17 +247,51 @@
       <button id="refresh" class="btn ghost" type="button">Refresh</button>
       <span id="stats-status" class="muted" role="status"></span>
     </div>
-    <p class="muted fine">Days are UTC. Players are counted by an anonymous id kept in their browser, so one person on two devices counts twice.</p>
+    <p class="muted fine">Days are UTC days. Hours are shown in your time zone (<span class="tz-name"></span>). Players are counted by an anonymous id kept in their browser, so one person on two devices counts twice. Click a day, a player or a prompt for its detail.</p>
+    <div id="stats-overview">
     <div id="kpis" class="kpis"></div>
     <div class="stats-grid">
-      <section class="panel wide" aria-labelledby="t-days"><h2 id="t-days">Players per day</h2><div id="chart-days" class="bars"></div><p id="read-days" class="readout muted" aria-hidden="true"></p></section>
+      <section class="panel wide" aria-labelledby="t-days"><h2 id="t-days">Players per day</h2><div id="chart-days"></div></section>
+      <section class="panel wide" aria-labelledby="t-hourly"><h2 id="t-hourly">Activity by hour</h2>
+        <div class="panel-tools"><div id="hour-metric" class="seg" role="group" aria-label="What to count">
+          <button type="button" data-metric="start" aria-pressed="true">Games started</button>
+          <button type="button" data-metric="answer" aria-pressed="false">Answers</button>
+          <button type="button" data-metric="players" aria-pressed="false">Players</button>
+        </div><span class="muted fine">Your time · <span class="tz-name"></span></span></div>
+        <h3>Hour by hour</h3><div id="chart-hourly"></div>
+        <h3>Hour of day, all selected days together</h3><div id="chart-hod"></div>
+      </section>
       <section class="panel" aria-labelledby="t-tiers"><h2 id="t-tiers">Where answers land</h2><div id="chart-tiers"></div></section>
-      <section class="panel" aria-labelledby="t-secs"><h2 id="t-secs">Seconds to answer</h2><div id="chart-secs" class="bars short"></div><p id="read-secs" class="readout muted" aria-hidden="true"></p></section>
+      <section class="panel" aria-labelledby="t-secs"><h2 id="t-secs">Seconds to answer</h2><div id="chart-secs"></div></section>
+      <section class="panel" aria-labelledby="t-length"><h2 id="t-length">Game length</h2>
+        <div class="panel-tools"><div id="length-mode" class="seg" role="group" aria-label="Mode">
+          <button type="button" data-mode="daily" aria-pressed="true">Daily</button>
+          <button type="button" data-mode="unlimited" aria-pressed="false">Unlimited</button>
+        </div></div>
+        <div id="chart-length"></div><p id="length-note" class="muted fine"></p>
+      </section>
+      <section class="panel" aria-labelledby="t-scores"><h2 id="t-scores">Daily scores</h2><div id="chart-scores"></div><p class="muted fine">Finished daily games, in 50-point bands.</p></section>
+      <section class="panel wide" aria-labelledby="t-daytable"><h2 id="t-daytable">Days</h2><div id="table-days"></div></section>
+      <section class="panel wide" aria-labelledby="t-players"><h2 id="t-players">Players</h2>
+        <div class="panel-tools"><div id="player-sort" class="seg" role="group" aria-label="Sort players">
+          <button type="button" data-sort="active" aria-pressed="true">Most active</button>
+          <button type="button" data-sort="score" aria-pressed="false">Highest score</button>
+          <button type="button" data-sort="time" aria-pressed="false">Most time</button>
+          <button type="button" data-sort="last" aria-pressed="false">Latest</button>
+        </div><span id="players-count" class="muted fine"></span></div>
+        <p class="muted fine">Each row is one anonymous browser id, summed over the selected days. Time played counts finished games; answering time adds up the seconds spent on each prompt.</p>
+        <div id="table-players"></div>
+      </section>
       <section class="panel wide" aria-labelledby="t-learned"><h2 id="t-learned">Added answers</h2><p class="muted fine">Answers you added below, and ones 6 different players typed that the list didn't have (those score as Plaid). They count for everyone. Remove one to take it out for good.</p><div id="table-learned"></div><p id="learned-status" class="muted fine" role="status"></p></section>
       <section class="panel wide" aria-labelledby="t-bounced"><h2 id="t-bounced">Missed answers</h2><p class="muted fine">What players typed that didn't count: answers that bounced off the list, and ones left in the box when time ran out. Pick a rarity and press Add: it counts in the game within a minute, no deploy needed.</p><p id="missed-status" class="fine" role="status"></p><div id="table-bounced"></div></section>
       <section class="panel wide" aria-labelledby="t-typed"><h2 id="t-typed">Most typed answers</h2><div id="table-typed"></div></section>
-      <section class="panel wide" aria-labelledby="t-prompts"><h2 id="t-prompts">Prompts</h2><p class="muted fine">How often each prompt was played and how often it was missed (the clock ran out).</p><div id="table-prompts"></div></section>
+      <section class="panel wide" aria-labelledby="t-prompts"><h2 id="t-prompts">Prompts</h2><p class="muted fine">How often each prompt was played, how often it was answered from the list, missed (the clock ran out) or bounced, and how long players took. Click one for every answer typed.</p><div id="table-prompts"></div></section>
       <section class="panel wide" aria-labelledby="t-recent"><h2 id="t-recent">Latest answers</h2><p class="muted fine">The last 100 answers across all days, newest first. Press Add… on one that didn't count to add it to the list.</p><p id="recent-status" class="fine" role="status"></p><div id="table-recent"></div></section>
+    </div>
+    </div>
+    <div id="stats-detail" hidden>
+      <div class="detail-bar"><button id="detail-back" class="btn ghost" type="button">← Back</button><span id="detail-status" class="muted" role="status"></span></div>
+      <div id="detail"></div>
     </div>
    </div>
 
