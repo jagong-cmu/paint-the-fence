@@ -186,6 +186,7 @@ function exportPrompt(id) {
   }
   const q = (s) => `'${s.replace(/\\/g, '\\\\').replace(/'/g, "\\'")}'`;
   const out = [`  {`, `    q: ${q(p.q)},`];
+  if (p.pgh) out.push(`    pgh: true,`);
   for (const t of TIER_ORDER) {
     if (t === 'scotty') out.push(`    scotty: ${tiers.scotty[0] ? q(tiers.scotty[0]) : "'' /* TODO: no verified gem */"},`);
     else if (tiers[t].length) out.push(`    ${t}: [${tiers[t].map(q).join(', ')}],`);
