@@ -1,6 +1,6 @@
 // Vercel function for player reports about a prompt (missing answer, wrong answer, problem with the question),
 // and, with ?list=suggestions, the game's general suggestion box (feature idea, question idea, bug, other).
-//   POST /api/reports { kind, q, answer, note, day }              anyone: stores one report
+//   POST /api/reports { kind, q, answer, note, day }              anyone, REPORTS_PER_HOUR an hour per address: stores one report
 //   GET  /api/reports                                              admin: the latest SHOW reports, newest first
 //   DELETE /api/reports { raw }                                    admin: dismiss one report (raw is the stored string GET returned)
 //   POST /api/reports?list=suggestions { kind, message, examples, contact }   anyone, SUGGEST_PER_HOUR an hour per address
@@ -8,7 +8,7 @@
 // Each goes on its own Redis list, newest first, capped. `node scripts/pull-reports.js` downloads the reports.
 import { createHash } from 'node:crypto';
 import PROMPTS from '../prompts.js';
-import { cleanReport, cleanSuggestion, rateKey, SUGGEST_PER_HOUR } from '../reports.js';
+import { cleanReport, cleanSuggestion, rateKey, SUGGEST_PER_HOUR, limitKey, REPORTS_PER_HOUR } from '../reports.js';
 import { redis, storeReady, adminReady, isAdmin, body } from './_lib.js';
 
 const QUESTIONS = new Set(PROMPTS.map((p) => p.q));
@@ -62,6 +62,9 @@ export default async function handler(req, res) {
     }
     const report = cleanReport(body(req), QUESTIONS);
     if (!report) return res.status(400).json({ error: 'bad report' });
+    const rate = limitKey('report', sender(req));
+    const [sent] = await redis([['INCR', rate], ['EXPIRE', rate, 3600]]);
+    if (sent > REPORTS_PER_HOUR) return res.status(429).json({ error: 'too many reports, try again later' });
     await redis([['LPUSH', key, JSON.stringify(report)], ['LTRIM', key, 0, KEEP - 1]]);
     return res.status(200).json({ ok: true });
   } catch {

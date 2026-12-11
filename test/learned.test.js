@@ -21,8 +21,10 @@ test('learned: counted per different player, and spelled-alike answers count tog
   assert.equal(count(ev('same-player')), 1);
   for (let i = 2; i <= LEARN_AT; i++) assert.equal(count(ev(`player${i}`, i % 2 ? 'ILIANO!' : 'iliano')), i);
   assert.deepEqual(promoteCheck(ev('x', 'ILIANO!')), [['SISMEMBER', 'mellion:learned:blocked', field('Q', 'iliano')]]);
-  assert.deepEqual(promoteCommands(ev('x', ' Iliano ')), [['HSETNX', 'mellion:learned', field('Q', 'iliano'), 'Iliano']]);
-  assert.deepEqual(removeCommands('k'), [['HDEL', 'mellion:learned', 'k'], ['SADD', 'mellion:learned:blocked', 'k']]);
+  // Enough players: it waits for the admin's approval, and is not added to the game.
+  assert.deepEqual(promoteCommands(ev('x', ' Iliano ')), [['HSETNX', 'mellion:learned:candidates', field('Q', 'iliano'), 'Iliano']]);
+  // Removed or dismissed: out of both lists, and blocked.
+  assert.deepEqual(removeCommands('k'), [['HDEL', 'mellion:learned', 'k'], ['HDEL', 'mellion:learned:candidates', 'k'], ['SADD', 'mellion:learned:blocked', 'k']]);
 });
 
 test('learned: the game adds them as Plaid, but never over an answer the bank already has', () => {
@@ -41,7 +43,11 @@ test('learned: the admin adds a missed answer at a rarity; the game scores it th
   assert.equal(cleanAdd({ q: 'Q', a: 'x', tier: 'scotty' }, Qs), null); // the gem stays one per prompt
   const add = cleanAdd({ q: 'Q', a: ' Club|Hunt ', tier: 'grad' }, Qs);
   assert.deepEqual(add, { q: 'Q', a: 'Club Hunt', tier: 'grad' }); // no "|", which would split it into aliases
-  assert.deepEqual(addCommands(add), [['HSET', 'mellion:learned', field('Q', 'Club Hunt'), JSON.stringify({ a: 'Club Hunt', tier: 'grad' })], ['SREM', 'mellion:learned:blocked', field('Q', 'Club Hunt')]]);
+  assert.deepEqual(addCommands(add), [['HSET', 'mellion:learned', field('Q', 'Club Hunt'), JSON.stringify({ a: 'Club Hunt', tier: 'grad' })], ['SREM', 'mellion:learned:blocked', field('Q', 'Club Hunt')], ['HDEL', 'mellion:learned:candidates', field('Q', 'Club Hunt')]]);
+  // Approved from the waiting list with its spelling fixed: the waiting copy goes too. A key for another prompt is ignored.
+  const fixed = cleanAdd({ q: 'Q', a: 'Iliano', tier: 'freshman', from: field('Q', 'ilianno') }, Qs);
+  assert.deepEqual(addCommands(fixed).filter(([c]) => c === 'HDEL').map((c) => c[2]), [field('Q', 'iliano'), field('Q', 'ilianno')]);
+  assert.equal(cleanAdd({ q: 'Q', a: 'x', tier: 'upper', from: field('Other', 'x') }, Qs).from, undefined);
   const list = learnedList([field('Q', 'Club Hunt'), JSON.stringify({ a: 'Club Hunt', tier: 'grad' })]);
   assert.deepEqual(list[0], { q: 'Q', a: 'Club Hunt', tier: 'grad', key: field('Q', 'Club Hunt') });
   const p = { q: 'Q', freshman: ['Sleep'], scotty: 'Gem' };

@@ -1,24 +1,28 @@
 // Vercel function: answers the players taught the game (see learned.js).
 //   GET                -> { answers: [{ q, a }] } for the game (public, cached a minute)
-//   GET  (admin key)   -> { answers: [{ q, a, key }] } for the admin page
+//   GET  (admin key)   -> { answers: [{ q, a, key }], candidates: [{ q, a, key }] } for the admin page; candidates are
+//                         answers LEARN_AT (2) players typed, waiting for the admin to add (POST) or dismiss (DELETE) them
 //   POST { q, a, tier } -> (admin) add a missed answer at that rarity; it counts in the game within a minute
 //   DELETE ?key=...    -> (admin) remove one and block it from coming back
 import PROMPTS from '../prompts.js';
-import { LEARNED_KEY, learnedList, removeCommands, cleanAdd, addCommands } from '../learned.js';
+import { LEARNED_KEY, CANDIDATES_KEY, learnedList, removeCommands, cleanAdd, addCommands } from '../learned.js';
 import { redis, storeReady, adminReady, isAdmin, body } from './_lib.js';
 
 const QUESTIONS = new Set(PROMPTS.map((p) => p.q));
 
 export default async function handler(req, res) {
+  res.setHeader('Vary', 'x-admin-key'); // the public answer is cached at the CDN: the admin's (with keys) must never be served from it
   const admin = req.headers['x-admin-key'] != null;
   if (admin && !adminReady()) return res.status(503).json({ error: 'admin password is not set' });
   if (admin && !isAdmin(req)) return res.status(401).json({ error: 'wrong password' });
   if (req.method === 'GET') {
     if (!storeReady()) return res.status(200).json({ answers: [] });
     try {
-      const list = learnedList((await redis([['HGETALL', LEARNED_KEY]]))[0]);
+      const [all, waiting] = await redis(admin ? [['HGETALL', LEARNED_KEY], ['HGETALL', CANDIDATES_KEY]] : [['HGETALL', LEARNED_KEY]]);
+      const list = learnedList(all);
       res.setHeader('Cache-Control', admin ? 'no-store' : 'public, max-age=0, s-maxage=60, stale-while-revalidate=300');
-      return res.status(200).json({ answers: admin ? list : list.map(({ q, a, tier }) => ({ q, a, tier })) });
+      if (admin) return res.status(200).json({ answers: list, candidates: learnedList(waiting).map(({ q, a, key }) => ({ q, a, key })) });
+      return res.status(200).json({ answers: list.map(({ q, a, tier }) => ({ q, a, tier })) });
     } catch {
       return res.status(200).json({ answers: [] }); // the game plays fine without them
     }

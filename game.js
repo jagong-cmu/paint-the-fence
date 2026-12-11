@@ -14,7 +14,7 @@ const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const params = new URLSearchParams(location.search);
 const unlimited = params.has('unlimited');
 const today = dayNumber(new Date());
-const day = Math.min(Math.max(1, Number(params.get('day')) || today), today); // ?day=N replays an archive day
+const day = Math.min(Math.max(1, Math.floor(Number(params.get('day'))) || today), today); // ?day=N replays an archive day (whole days only: ?day=1.5 is day 1)
 const label = unlimited ? '∞' : `#${day}`;
 const saveKey = `ptf-day-${day}`;
 // The daily climb is the same seven prompts for everyone, changing at local midnight. Unlimited never ends:
@@ -70,12 +70,35 @@ let meT = 0; // climber's position along the pole, 0..1
 let coat = null; // the Fence's current coat (a tier), shown on the little Fence on the Cut
 let G = null; // current world geometry, rebuilt on resize
 
+// Saved progress is only trusted if it is a list of at most 7 results the game could have written: anything
+// else (an older format, a hand edit) would stop the page from loading, so it starts the day over instead.
+function validResult(r) { // a function, not a const: load() runs before this part of the file
+  return r !== null && typeof r === 'object' && Number.isFinite(r.points) && (r.tier === null || Object.hasOwn(TIERS, r.tier));
+}
 function load() {
-  try { return JSON.parse(localStorage.getItem(saveKey)); } catch { return null; }
+  try {
+    const saved = JSON.parse(localStorage.getItem(saveKey));
+    return Array.isArray(saved) && saved.length <= ROUNDS && saved.every(validResult) ? saved : null;
+  } catch { return null; }
 }
 function save() {
   if (unlimited) return;
   try { localStorage.setItem(saveKey, JSON.stringify(results)); } catch { /* private mode: progress just isn't kept */ }
+}
+// The prompt on screen and when its clock runs out, by the wall clock: a reload mid-prompt picks up the same prompt
+// with only the time that was left, not a fresh 25 seconds after reading the question. If the clock ran out while
+// the page was closed, that prompt is a miss. (Daily only: unlimited keeps nothing.)
+const liveKey = `ptf-live-${day}`;
+function loadLive() {
+  if (unlimited) return null;
+  try {
+    const live = JSON.parse(localStorage.getItem(liveKey));
+    return Number.isInteger(live?.n) && Number.isFinite(live?.ends) ? live : null;
+  } catch { return null; }
+}
+function saveLive(live) {
+  if (unlimited) return;
+  try { if (live) localStorage.setItem(liveKey, JSON.stringify(live)); else localStorage.removeItem(liveKey); } catch { /* private mode: a reload gives a fresh clock */ }
 }
 const total = () => results.reduce((s, r) => s + r.points, 0);
 const best = () => heightOf(total()); // where the climb stands now
@@ -675,10 +698,12 @@ function trackFinish() {
 
 function startRound() {
   if (!runStart) runStart = Date.now();
-  if (!results.length) track({ type: 'start' });
+  const n = results.length;
+  const live = loadLive();
+  const resumed = live?.n === n; // this prompt was already on screen before a reload: its clock kept running
+  if (!n && !resumed) track({ type: 'start' });
   painter.reset(); // stop a coat that is still going on
   $('takeover').classList.remove('up');
-  const n = results.length;
   $('round').textContent = roundLabel(n + 1);
   $('prompt').textContent = promptFor(n).q;
   $('answer').value = '';
@@ -690,7 +715,9 @@ function startRound() {
   show('play');
   renderPips();
   $('answer').focus();
-  deadline = performance.now() + SECONDS * 1000;
+  const ends = resumed ? live.ends : Date.now() + SECONDS * 1000;
+  if (!resumed) saveLive({ n, ends });
+  deadline = performance.now() + Math.min(SECONDS * 1000, Math.max(0, ends - Date.now()));
   tick();
   timer = setInterval(tick, 100);
 }
@@ -734,6 +761,8 @@ function submit() {
   results.push(r);
   track({ type: 'answer', q: p.q, text: $('answer').value.trim(), result: r.tier ?? 'miss', secs: elapsed() });
   save();
+  saveLive(null); // answered: a reload now goes on to the next prompt
+  if (finished()) trackFinish(); // counted now, not on "See your climb": a reload before that click would lose it
 
   // The score and the round's paw update at once; the tier, answer and points are painted onto the Fence.
   const tier = r.tier ? TIERS[r.tier] : MISS;
@@ -925,8 +954,11 @@ $('form').addEventListener('submit', (e) => {
   if ($('answer').value.trim()) tryAnswer();
 });
 $('begin').addEventListener('click', startRound);
-$('sound').addEventListener('click', () => setSound(!soundOn));
-$('next').addEventListener('click', () => (finished() ? (trackFinish(), summary()) : startRound()));
+$('sound').addEventListener('click', () => {
+  setSound(!soundOn);
+  if (!$('play').hidden) $('answer').focus(); // mid-prompt the clock is running: keep typing where you were
+});
+$('next').addEventListener('click', () => (finished() ? summary() : startRound()));
 $('share').addEventListener('click', async () => {
   const text = shareText(label, results, location.origin + location.pathname + (unlimited ? '?unlimited' : ''), maxScore());
   try {
@@ -969,6 +1001,22 @@ $('share-image').addEventListener('click', (e) => {
     `mellion-${unlimited ? 'unlimited' : day}.png`, shareText(label, results, location.origin + location.pathname + (unlimited ? '?unlimited' : ''), maxScore()));
 });
 
+// A click on the backdrop closes a dialog, but only one that also started there: selecting text in a field and
+// letting go outside the box must not throw away what was typed.
+// (The dialog's own padding is the dialog too, so the point must also be outside its box.)
+function closeOnBackdrop(dialog) {
+  const outside = (e) => {
+    const r = dialog.getBoundingClientRect();
+    return e.target === dialog && (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom);
+  };
+  let down = false;
+  dialog.addEventListener('pointerdown', (e) => { down = outside(e); });
+  dialog.addEventListener('click', (e) => {
+    if (down && outside(e)) dialog.close();
+    down = false;
+  });
+}
+
 // ---- Report form: suggest a missing answer, flag a wrong one, or flag the question ----
 const REPORT_FIELD = {
   missing: { label: 'Answer to add', answer: true },
@@ -1002,7 +1050,7 @@ function openReport(n) {
 }
 $('report-form').addEventListener('change', syncReportKind);
 $('report-cancel').addEventListener('click', () => $('report').close());
-$('report').addEventListener('click', (e) => { if (e.target === $('report')) $('report').close(); }); // click outside closes
+closeOnBackdrop($('report'));
 $('report-form').addEventListener('submit', async (e) => {
   e.preventDefault();
   const kind = reportKind();
@@ -1018,12 +1066,13 @@ $('report-form').addEventListener('submit', async (e) => {
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ kind, q: reportQ, answer, note, day: unlimited ? null : day }),
     });
+    if (res.status === 429) throw Object.assign(new Error('busy'), { busy: true });
     if (!res.ok) throw new Error(String(res.status));
     $('report-status').textContent = 'Thanks! Sent to the answer keepers.';
     setTimeout(() => $('report').close(), 1200);
-  } catch {
+  } catch (err) {
     $('report-send').disabled = false;
-    $('report-status').textContent = 'Couldn’t send that. Try again in a bit.';
+    $('report-status').textContent = err.busy ? 'That’s a lot of reports for one hour. Try again later.' : 'Couldn’t send that. Try again in a bit.';
   }
 });
 $('report-round').addEventListener('click', () => openReport(results.length - 1));
@@ -1061,7 +1110,7 @@ function openSuggest(e) {
 document.querySelectorAll('.open-suggest').forEach((b) => b.addEventListener('click', openSuggest));
 $('suggest-form').addEventListener('change', syncSuggestKind);
 $('suggest-cancel').addEventListener('click', () => $('suggest').close());
-$('suggest').addEventListener('click', (e) => { if (e.target === $('suggest')) $('suggest').close(); }); // click outside closes
+closeOnBackdrop($('suggest'));
 $('suggest').addEventListener('close', () => { suggestFrom?.focus?.(); suggestFrom = null; });
 $('suggest-form').addEventListener('submit', async (e) => {
   e.preventDefault();
@@ -1114,8 +1163,22 @@ async function fetchJson(url) {
 }
 {
   const [sched, learned] = await Promise.all([unlimited ? null : fetchJson(`./api/schedule?day=${day}`), fetchJson('./api/learned')]);
-  mergeLearned(PROMPTS, learned?.answers); // answers enough players typed become Plaid (learned.js)
+  mergeLearned(PROMPTS, learned?.answers); // answers the admin added, at their rarity (learned.js)
   if (sched?.picks) prompts.splice(0, prompts.length, ...resolveDay(PROMPTS, day, sched.picks));
+}
+let timedOut = 0; // the prompt number whose clock ran out while the page was closed
+{
+  const live = loadLive();
+  if (live && (live.n !== results.length || finished())) saveLive(null); // left over from an older save: nothing on screen
+  else if (live && live.ends <= Date.now()) {
+    const p = prompts[live.n];
+    results.push({ tier: null, answer: '', points: 0, gem: p.scotty.split('|')[0] });
+    save();
+    saveLive(null);
+    track({ type: 'answer', q: p.q, text: '', result: 'miss', secs: SECONDS });
+    if (finished()) trackFinish();
+    timedOut = live.n + 1;
+  }
 }
 
 document.querySelectorAll('[data-scotty]').forEach((e) => e.append(scotty()));
@@ -1129,7 +1192,8 @@ $('score').textContent = total();
 $('score-max').textContent = unlimited ? '' : `/${maxScore()}`;
 if (finished()) summary();
 else {
-  $('begin').textContent = results.length ? 'Keep climbing' : 'Start climbing';
+  $('begin').textContent = results.length || loadLive() ? 'Keep climbing' : 'Start climbing';
+  if (timedOut) $('cta-title').textContent = `Time ran out on prompt ${timedOut} while you were away.`;
   $('begin').disabled = false; // ready: the day's prompts are settled
   show('start');
   renderPips();

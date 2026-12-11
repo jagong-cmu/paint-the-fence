@@ -44,6 +44,12 @@ export const MAX_CONTACT = 120;
 // At most this many suggestions an hour from one address; the rest are turned away (429) without being stored.
 export const SUGGEST_PER_HOUR = 20;
 export const rateKey = (who, now = Date.now()) => `mellion:suggest-rate:${who}:${Math.floor(now / 3600000)}`;
+// The same hourly limit for the rest of what players send, so nobody can flood the reports list (pushing real
+// reports off the end) or the play stats. Counted per address, and everyone on campus wifi may share one, so the
+// limits are far above what a whole dorm would send: a game is about 30 events.
+export const REPORTS_PER_HOUR = 60;
+export const EVENTS_PER_HOUR = 3000;
+export const limitKey = (what, who, now = Date.now()) => `mellion:rate:${what}:${who}:${Math.floor(now / 3600000)}`;
 
 const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 export const validContact = (s) => s === '' || (s.length <= MAX_CONTACT && EMAIL.test(s));
