@@ -1,6 +1,8 @@
 // Builds the data file for the Mellion review board (the human-in-the-loop artifact):
 // every live prompt from prompts.js plus every researched prompt from research/db.
-// Usage: node scripts/review-data.js [out.json]
+// Usage: node scripts/review-data.js [out.json] [--only <category-prefix>]
+// --only keeps just the research prompts whose category starts with the prefix (no live prompts), so the
+// board shows one research run; research/<prefix>-banner.md, if present, is shown as a banner above it.
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -9,7 +11,11 @@ import { TIER_ORDER } from '../logic.js';
 import { loadDb, computedTiers, prevalenceScore, finalTier } from './research-db.js';
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
-const out = process.argv[2] || path.join(ROOT, 'research', 'review-data.json');
+const args = process.argv.slice(2);
+const oi = args.indexOf('--only');
+const only = oi >= 0 ? args.splice(oi, 2)[1] : null;
+const out = args[0] || path.join(ROOT, 'research', 'review-data.json');
+const pghOf = Object.fromEntries(PROMPTS.map((p) => [p.q, !!p.pgh]));
 
 export const slug = (q) => 'live-' + q.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 60);
 
@@ -17,7 +23,7 @@ export const slug = (q) => 'live-' + q.toLowerCase().replace(/[^a-z0-9]+/g, '-')
 const RETIRE = /Steelers|Penguins|Pirates|Mister Rogers|Warhol|Kennywood|suburb|highway|mall or shopping|day trip|mayor|college team nickname|hospital|TV or radio|headquartered|skyscraper|stadium or arena|sports team|sports moment|concert hall|Pittsburgher/;
 
 const rows = [];
-for (const p of PROMPTS) {
+for (const p of only ? [] : PROMPTS) {
   const answers = [];
   for (const t of TIER_ORDER) for (const s of [].concat(p[t] ?? [])) {
     const [c, ...a] = s.split('|');
@@ -26,11 +32,12 @@ for (const p of PROMPTS) {
   rows.push({ id: slug(p.q), src: 'live', q: p.q, scope: p.pgh ? 'pgh' : 'cmu', cat: p.pgh ? 'pittsburgh' : 'live-cmu', suggest: p.pgh && RETIRE.test(p.q) ? 'retire' : null, answers });
 }
 for (const { data } of loadDb()) {
+  if (only && !data.category.startsWith(only)) continue;
   for (const p of data.prompts) {
     if (p.status === 'shipped') continue; // already in prompts.js, shown as a live prompt
     const ct = computedTiers(p);
     rows.push({
-      id: p.id, src: 'research', q: p.q, scope: 'cmu', cat: data.category, status: p.status,
+      id: p.id, src: 'research', q: p.q, scope: pghOf[p.existingPrompt] ? 'pgh' : 'cmu', cat: data.category, flags: p.liveFlags || [], status: p.status,
       expands: p.existingPrompt ? slug(p.existingPrompt) : null, rule: p.inclusionRule || '',
       // Retier and alias fixes to the live prompt (scripts/apply-suggestions.js); ids r<i> / s<i>.
       fixes: [
@@ -47,5 +54,7 @@ for (const { data } of loadDb()) {
     });
   }
 }
-fs.writeFileSync(out, JSON.stringify(rows));
-console.log(`${rows.length} prompts, ${rows.reduce((n, r) => n + r.answers.length, 0)} answers → ${out} (${(fs.statSync(out).size / 1e6).toFixed(2)} MB)`);
+const bannerFile = only && path.join(ROOT, 'research', only + '-banner.md');
+const banner = bannerFile && fs.existsSync(bannerFile) ? fs.readFileSync(bannerFile, 'utf8') : null;
+fs.writeFileSync(out, JSON.stringify(banner ? { banner, rows } : rows));
+console.log(`${rows.length} prompts${only ? ' (only ' + only + ')' : ''}, ${rows.reduce((n, r) => n + r.answers.length, 0)} answers → ${out} (${(fs.statSync(out).size / 1e6).toFixed(2)} MB)`);

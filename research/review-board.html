@@ -63,6 +63,10 @@ main{overflow:auto;padding:18px max(3vw,16px,env(safe-area-inset-right,0px)) 40p
 .sub{display:flex;flex-wrap:wrap;gap:6px 14px;color:var(--mute);font-size:14px;margin:6px 0 4px}
 .sub a{color:inherit}
 .rule{font-size:14px;color:var(--mute);margin:4px 0 0;max-width:80ch}
+.flags{margin:10px 0 0;padding:8px 12px;border-left:4px solid var(--tenured);background:color-mix(in srgb,var(--tenured) 8%,transparent);font-size:14px;max-width:90ch}
+.flags ul{margin:4px 0 0;padding-left:18px}
+.banner{padding:10px 16px;border-bottom:1px solid var(--line);font-size:14px;line-height:1.45}
+.banner p{margin:2px 0;max-width:110ch}
 .health{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}
 .health span{font-size:13px;padding:3px 10px;border-radius:12px;background:var(--panel)}
 .health .bad{background:color-mix(in srgb,var(--warn) 18%,var(--bg));color:var(--warn)}
@@ -129,6 +133,7 @@ main{padding:14px 16px 60px}
     <div class="heard" id="heard" aria-live="polite"></div>
   </form>
 </header>
+<div class="banner" id="banner" hidden></div>
 <div class="app">
   <aside>
     <div class="filters">
@@ -150,7 +155,7 @@ const TIERS = [
 ];
 const TKEYS = TIERS.map((t) => t[0]);
 const TNAME = Object.fromEntries(TIERS.map((t) => [t[0], t[1]]));
-const CATS = { pittsburgh: 'Live: Pittsburgh', 'live-cmu': 'Live: CMU', history: 'History', traditions: 'Traditions', campus: 'Campus', organizations: 'Clubs & orgs', academics: 'Academics', 'academics-research': 'Academics II', 'student-life': 'Student life', people: 'People', 'campus-culture': 'Campus culture', namesakes: 'Namesakes', courses: 'Courses', inventions: 'Inventions', expansions: 'Expansions of live prompts', 'x2-new-prompts': 'New (Dec 5 run)', 'x2-campus': 'Dec 5: campus adds', 'x2-cs': 'Dec 5: CS adds', 'x2-academics': 'Dec 5: academics adds', 'x2-traditions': 'Dec 5: traditions adds', 'x2-orgs': 'Dec 5: orgs adds', 'x2-history': 'Dec 5: history adds', 'x2-people': 'Dec 5: people adds', 'x2-pgh1': 'Dec 5: Pittsburgh adds I', 'x2-pgh2': 'Dec 5: Pittsburgh adds II', tartanconnect: 'TartanConnect', 'x4-voice-academics': 'Dec 9 student voice: academics', 'x4-voice-campus': 'Dec 9 student voice: campus & dining', 'x4-voice-life': 'Dec 9 student voice: student life' };
+const CATS = { pittsburgh: 'Live: Pittsburgh', 'live-cmu': 'Live: CMU', history: 'History', traditions: 'Traditions', campus: 'Campus', organizations: 'Clubs & orgs', academics: 'Academics', 'academics-research': 'Academics II', 'student-life': 'Student life', people: 'People', 'campus-culture': 'Campus culture', namesakes: 'Namesakes', courses: 'Courses', inventions: 'Inventions', expansions: 'Expansions of live prompts', 'x2-new-prompts': 'New (Dec 5 run)', 'x2-campus': 'Dec 5: campus adds', 'x2-cs': 'Dec 5: CS adds', 'x2-academics': 'Dec 5: academics adds', 'x2-traditions': 'Dec 5: traditions adds', 'x2-orgs': 'Dec 5: orgs adds', 'x2-history': 'Dec 5: history adds', 'x2-people': 'Dec 5: people adds', 'x2-pgh1': 'Dec 5: Pittsburgh adds I', 'x2-pgh2': 'Dec 5: Pittsburgh adds II', tartanconnect: 'TartanConnect', 'x4-voice-academics': 'Dec 9 student voice: academics', 'x4-voice-campus': 'Dec 9 student voice: campus & dining', 'x4-voice-life': 'Dec 9 student voice: student life', 'x5-audit-1': 'Dec 11 audit: campus, Pittsburgh basics', 'x5-audit-2': 'Dec 11 audit: acronyms, dining, companies', 'x5-audit-3': 'Dec 11 audit: Pittsburgh people, sports, robots', 'x5-audit-4': 'Dec 11 audit: orgs, media, breweries', 'x5-audit-5': 'Dec 11 audit: transit, venues, websites', 'x5-audit-6': 'Dec 11 audit: academics, campus spaces', 'x5-audit-7': 'Dec 11 audit: alumni, groups, slang', 'x5-audit-8': 'Dec 11 audit: res life, Buggy, Gates' };
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
 const norm = (s) => String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/&/g, 'and').replace(/^\s*the\s+/, '').replace(/[^a-z0-9]/g, '');
@@ -236,7 +241,7 @@ function issues(v) {
   const exp = v.expands;
   if (!exp && n < 20) out.push(`${n} answers (aim for 20+)`);
   if (!exp) for (const k of TKEYS) if (!c[k]) out.push(`no ${TNAME[k]}`);
-  if (c.scotty !== 1) out.push(exp ? (c.scotty ? `${c.scotty} gem candidates` : 'no gem candidate') : `${c.scotty} gems (needs exactly 1)`);
+  if (exp ? c.scotty > 0 : c.scotty !== 1) out.push(exp ? `${c.scotty} gem candidates` : `${c.scotty} gems (needs exactly 1)`);
   return out;
 }
 function spark(c) {
@@ -283,7 +288,7 @@ function renderStats() {
   const pgh = bank.filter((v) => v.scope === 'pgh').length, cmuPct = Math.round(((bank.length - pgh) / (bank.length || 1)) * 100);
   const kept = all.filter((v) => v.decision === 'keep').length;
   $('stats').innerHTML = `<span><b>${reviewed}</b> of ${all.length} reviewed</span><span><b>${kept}</b> kept</span>
-    <span class="mix" title="Daily sets always serve 6 CMU + 1 Pittsburgh prompt"><span class="mixbar"><i style="width:${cmuPct}%"></i></span><span>bank <b>${cmuPct}%</b> CMU · <b>${pgh}</b> Pittsburgh of ${bank.length}</span></span>`;
+    ${bank.length ? `<span class="mix" title="Daily sets always serve 6 CMU + 1 Pittsburgh prompt"><span class="mixbar"><i style="width:${cmuPct}%"></i></span><span>bank <b>${cmuPct}%</b> CMU · <b>${pgh}</b> Pittsburgh of ${bank.length}</span></span>` : ''}`;
 }
 
 // ---------- board ----------
@@ -309,6 +314,7 @@ function renderMain() {
       ${v.suggest ? '<span class="tag rework">Generic Pittsburgh: candidate to retire</span>' : ''}
     </div>
     ${v.rule ? `<p class="rule"><b>Inclusion rule:</b> ${esc(v.rule)}</p>` : ''}
+    ${v.flags?.length ? `<div class="flags"><b>Flagged for you</b><ul>${v.flags.map((x) => `<li>${esc(x)}</li>`).join('')}</ul></div>` : ''}
     ${fixesHtml(v)}
     <div class="health">${TKEYS.map((k) => `<span>${TNAME[k]} ${c[k]}</span>`).join('')}
       ${iss.length ? iss.map((s) => `<span class="bad">${esc(s)}</span>`).join('') : '<span class="good">Tiers look healthy</span>'}</div>
@@ -582,11 +588,13 @@ async function connect() {
 }
 
 async function boot() {
-  const hh = () => document.documentElement.style.setProperty('--hh', $('hdr').offsetHeight + 'px');
-  new ResizeObserver(hh).observe($('hdr'));
+  const hh = () => document.documentElement.style.setProperty('--hh', $('hdr').offsetHeight + $('banner').offsetHeight + 'px');
+  const ro = new ResizeObserver(hh); ro.observe($('hdr')); ro.observe($('banner'));
   try {
     const res = await fetch('review-data.json');
-    BASE = await res.json();
+    const data = await res.json();
+    BASE = Array.isArray(data) ? data : data.rows;
+    if (data.banner) { $('banner').innerHTML = data.banner.trim().split('\n').map((l) => `<p>${esc(l)}</p>`).join(''); $('banner').hidden = false; }
   } catch {
     $('main').innerHTML = '<p class="empty">Could not load the prompt data. Reload the page.</p>'; return;
   }

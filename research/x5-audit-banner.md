@@ -1,0 +1,3 @@
+Dec 11 audit: 8 research agents checked all 104 live prompts for missing answers. Only prompts with something to review are listed. New answers appear as chips; nickname and tier fixes have tick boxes; "Flagged" notes are questions for you about the live list.
+Already fixed in the game (no action needed): 187 answers had several names joined by "/" and scored 0 (e.g. Yale University, Four Points Brewing, Hulton Bridge, Morewood Avenue, Gecko Robotics) across bridges, companies, breweries, highways and streets, research labs, varsity opponents, outside campuses and dining plans. They now split into separate accepted names.
+Already fixed: typing "fries" scored the 100-point Dirty O fries gem; the "O fries" alias was removed ("Dirty O" and "The O" still score it).
