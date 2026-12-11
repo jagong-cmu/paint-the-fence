@@ -4,6 +4,7 @@ import { BUCKETS, bucketLabel, bucketOf, standing } from './scores.js';
 import { resolveDay } from './schedule.js';
 import { mergeLearned } from './learned.js';
 import { roundCard, dayCard, shareImage, canShareSheet } from './share-card.js';
+import { STUDENT, SCOTTY, outlined } from './sprites.js';
 import { ROUNDS, SECONDS, TIERS, TIER_ORDER, MISS, judge, dayNumber, dailyPrompts, randomPrompts, shareText } from './logic.js';
 
 const $ = (id) => document.getElementById(id);
@@ -44,7 +45,6 @@ const MARKS = Array.from({ length: CLIMB / 100 }, (_, i) => (i + 1) * 100); // a
 // (Fitting all 700 ft into ~2 screens made a Mellion a third of a screen and a Plaid a few pixels.)
 const SCREENS_PER_100FT = 1.25;
 const TICK_FT = 10; // a small tick up the pole every 10 ft, so even a Plaid climbs past one
-const HEIGHT = Object.fromEntries(TIER_ORDER.map((tier) => [tier, TIERS[tier].points / TIERS.scotty.points])); // one answer's climb, for the share card's bars
 // Where the camera keeps the climber, as a fraction down the screen: at the base, just above the
 // dock (rest, measured), rising toward the top (peak) so the result and the Fence fit underneath.
 let rest = 0.62;
@@ -137,50 +137,6 @@ const SPRITES = {
   child: ['.hh', 'hh.', '.#.', '###', '.#.', '#.#', '#.#'],
   tree: ['..###..', '.#####.', '#######', '#######', '.#####.', '...t...', '...t...', '...t...'],
 };
-// You: a student in profile, facing up the pole. H hair, s skin, E eye, r/R hoodie (CMU red, and its shade),
-// w drawstring, b/B backpack (gold, and its shade), p strap, j/J jeans, k sneakers. Drawn at one art pixel per
-// pixel, with a dark outline added around the shape (see student()) so it reads on sky and lawn alike.
-const STUDENT_HEAD = [
-  '...HHHH....',
-  '..HHHHHHH..',
-  '..HHHHHHHH.',
-  '..HHHsssss.',
-  '..HHssssEs.',
-  '...Hssssss.',
-  '....ssss...',
-];
-const STUDENT = {
-  stand: [...STUDENT_HEAD,
-    '...rrrrr...',
-    '.bbrrrrr...',
-    'bbbprRrrr..',
-    'bBbprRrwr..',
-    'bBbprRrrr..',
-    'bBbprRrrr..',
-    '.bbrrsrrr..',
-    '...jjjjj...',
-    '...jjjjj...',
-    '...jjJjj...',
-    '...jj.jj...',
-    '...jj.jj...',
-    '...kkk.kkk.',
-  ],
-  stride: [...STUDENT_HEAD,
-    '...rrrrr...',
-    '.bbrrrrr...',
-    'bbbprrrrr..',
-    'bBbprrrwRR.',
-    'bBbprrrrrRs',
-    'bBbprrrrr..',
-    '.bbrrrrrr..',
-    '...jjjjj...',
-    '...jj.jjj..',
-    '..jj...jj..',
-    '..jj....jj.',
-    '.jj.....jj.',
-    'kkk.....kkk',
-  ],
-};
 const STATUE_COLORS = ['#ffd24a', '#6fc3ff', '#ffffff', '#6fe08f', '#ffa45c', '#c9a3ff'];
 const PIXEL_CLASS = { '#': 'px-body', h: 'px-head', t: 'px-trunk', o: 'st-o', H: 'st-H', s: 'st-s', E: 'st-E', r: 'st-r', R: 'st-R', w: 'st-w', b: 'st-b', B: 'st-B', p: 'st-p', j: 'st-j', J: 'st-J', k: 'st-k' };
 
@@ -201,14 +157,6 @@ function walker(cls) {
   return g;
 }
 
-// Pads a sprite by one pixel and outlines it: every empty pixel next to (not diagonal to) a filled one.
-function outlined(rows) {
-  const w = rows[0].length + 2;
-  const grid = ['.'.repeat(w), ...rows.map((r) => `.${r}.`), '.'.repeat(w)];
-  const at = (x, y) => grid[y]?.[x] ?? '.';
-  return grid.map((row, y) => [...row].map((ch, x) => (ch !== '.' ? ch
-    : [at(x - 1, y), at(x + 1, y), at(x, y - 1), at(x, y + 1)].some((n) => n !== '.') ? 'o' : '.')).join(''));
-}
 const STUDENT_W = STUDENT.stand[0].length + 2;
 const STUDENT_H = STUDENT.stand.length + 2;
 function student() {
@@ -218,20 +166,6 @@ function student() {
   return g;
 }
 
-// Scotty, 18x11: k body, o eye, r/y scarf, T tail. The head and the tail are groups so they can move.
-const SCOTTY = [
-  '....k.k...........',
-  '....kkk.........T.',
-  '..kkkkkk........TT',
-  '.kokkkkk........TT',
-  'kkkkkkkkrrkkkkkkkT',
-  'kkkkkkkkyrkkkkkkkk',
-  'kkkkkkk.rrkkkkkkkk',
-  '.kkkk...kkkkkkkkkk',
-  '..kk....kkkkkkkkk.',
-  '........kk.kk.kk.k',
-  '........kk.kk.kk.k',
-];
 function scotty() {
   const svg = svgEl('svg', { viewBox: '0 0 18 11', 'shape-rendering': 'crispEdges' });
   const [tail, body, head] = ['tail', 'body', 'head'].map((cls) => svg.appendChild(svgEl('g', { class: cls })));
@@ -1029,7 +963,7 @@ $('share-round').addEventListener('click', (e) => {
 });
 $('share-image').addEventListener('click', (e) => {
   const score = total();
-  shareFrom(e.currentTarget, () => dayCard({ results, label, score, top: CLIMB, heights: HEIGHT, url: shareUrl() }),
+  shareFrom(e.currentTarget, () => dayCard({ results, label, score, top: CLIMB, url: shareUrl() }),
     `mellion-${unlimited ? 'unlimited' : day}.png`, shareText(label, results, location.origin + location.pathname + (unlimited ? '?unlimited' : ''), maxScore()));
 });
 

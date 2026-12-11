@@ -94,6 +94,7 @@ Mechanics observed on krillion.io (Dec 2026):
 - **Tiered rarity scoring**: 10 / 15 / 30 / 60 / 80 / 100. The 15-point tier is deliberately the "too clever" trap. Each prompt has one designated gem answer. Answers not on the list score 0.
 - The **answer bank** is built from dictionaries and wiki lists, then cleaned. Rarity comes from frequency data plus manual review. Autocorrect is generous and matches aliases.
 - **Share grid**: one emoji square per prompt.
+- **Share image** (`share-card.js`): the end screen's PNG is a pixel postcard of the climb. Walking to the Sky at dusk over the Cathedral of Learning, painted stretch by stretch in each answer's rarity with you standing as high as you got; Scotty on the Cut barking his verdict on your best answer; a tally of the rarities you found; and the Fence, one board per prompt in that answer's coat, with sparkles on each One in a Mellion. It never shows the answers. Scotty and the climber come from `sprites.js`, shared with the game.
 - Other modes: **Unlimited**, **Archive**, **Themed packs**, and **Party**, a real-time multiplayer hot-potato mode. In Party, a hidden fuse lasts 10–30s, passing hands the remaining time to the next player (minimum 8s), lives are on, and the last player standing wins.
 
 This project borrows those mechanics. Its theme, art and copy are its own.
