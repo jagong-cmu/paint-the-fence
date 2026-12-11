@@ -42,6 +42,11 @@ These keep the user's accounts safe and the classmates whose posts are read out 
    command takes `--environment mac` to act on the Mac. Never pass `--restore-window` without asking:
    it brings the window forward and takes over the user's screen.
 
+   Or run it on the Mac itself, with no pairing: clone the repo there, open the clone in Orca, give
+   Orca the two permissions above, and in a terminal inside Orca run
+   `bash scripts/sidechat-read.sh local ~/sidechat-capture 40`. Transcribe there (step 3–4 below) into
+   one JSONL file and move that file to the main machine's `research/data/sidechat-inbox/` to ingest.
+
    No Mac session available? The user can screenshot or screen-record the feed on their phone and drop
    the files in a folder; transcribe those the same way as below.
 
