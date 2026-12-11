@@ -1,819 +1,819 @@
 {
- "category": "x5-audit-7",
- "researchedAt": "2026-12-11",
- "prompts": [
-  {
-   "id": "x5-former-names",
-   "q": "Name a former name of CMU or one of its colleges, schools or buildings",
-   "status": "proposed",
-   "existingPrompt": "Name a former name of CMU or one of its colleges, schools or buildings",
-   "inclusionRule": "A name that CMU, Carnegie Tech, one of its colleges, schools, departments, institutes, campuses or buildings officially used before being renamed, per an official CMU page or a cited reference.",
-   "edgeCases": [
-    "The School of Apprentices and Journeymen was one of the four original Carnegie Technical Schools (cmu.edu 125th-anniversary history; Wikipedia CMU history). Its head Clifford Connelley became Dean of the School of Applied Industries in 1909 (Wikipedia, Energy Innovation Center), the live tenured answer, so it reads as a rename rather than a closure. Kept at tenured; the owner may prefer to treat it as an alias of School of Applied Industries.",
-    "Spelling varies between sources (\"School for Apprentices and Journeyman\" on cmu.edu, \"School of Apprentices and Journeymen\" on Wikipedia), so both forms are aliases.",
-    "Ray and Stephanie Lane Computational Biology Department (2023 rename, Wikipedia) adds no new former name: \"Computational Biology Department\" is just the current name minus the donors, and Lane Center is already live."
-   ],
-   "gem": null,
-   "answers": [
+  "category": "x5-audit-7",
+  "researchedAt": "2026-12-11",
+  "prompts": [
     {
-     "canonical": "School of Apprentices and Journeymen",
-     "aliases": [
-      "School for Apprentices and Journeymen",
-      "School for Apprentices and Journeyman",
-      "Apprentices and Journeymen"
-     ],
-     "verification": "verified",
-     "prevalence": {
-      "official": 1,
-      "studentPress": 0,
-      "reddit": 0,
-      "social": 0,
-      "news": 0,
-      "archive": 1,
-      "reference": 2,
-      "firstMonth": false
-     },
-     "suggestedTier": "tenured",
-     "tierRationale": "Name used only between 1905 and about 1909; only archive readers would know it. A sibling of the tenured School of Applied Design and School of Applied Industries.",
-     "evidence": [
-      {
-       "url": "https://www.cmu.edu/125/stories/history-of-trade-school.html",
-       "type": "official",
-       "date": "2025",
-       "note": "CMU 125th history: 1900 entry lists the four schools, including \"the School for Apprentices and Journeyman\"."
-      },
-      {
-       "url": "https://en.wikipedia.org/wiki/Carnegie_Mellon_University",
-       "type": "reference",
-       "date": "2026",
-       "note": "\"CIT consisted of four constituent schools: the School of Fine and Applied Arts, the School of Apprentices and Journeymen, the School of Science and Technology, and the Margaret Morrison Carnegie School for Women.\""
-      },
-      {
-       "url": "https://en.wikipedia.org/wiki/Energy_Innovation_Center",
-       "type": "reference",
-       "date": "2026",
-       "note": "Connelley joined in 1906 as Head of the School of Apprentices and Journeymen and three years later became Dean of the School of Applied Industries."
-      }
-     ],
-     "humanTier": null,
-     "humanStatus": null,
-     "humanNotes": ""
+      "id": "x5-former-names",
+      "q": "Name a former name of CMU or one of its colleges, schools or buildings",
+      "status": "shipped",
+      "existingPrompt": "Name a former name of CMU or one of its colleges, schools or buildings",
+      "inclusionRule": "A name that CMU, Carnegie Tech, one of its colleges, schools, departments, institutes, campuses or buildings officially used before being renamed, per an official CMU page or a cited reference.",
+      "edgeCases": [
+        "The School of Apprentices and Journeymen was one of the four original Carnegie Technical Schools (cmu.edu 125th-anniversary history; Wikipedia CMU history). Its head Clifford Connelley became Dean of the School of Applied Industries in 1909 (Wikipedia, Energy Innovation Center), the live tenured answer, so it reads as a rename rather than a closure. Kept at tenured; the owner may prefer to treat it as an alias of School of Applied Industries.",
+        "Spelling varies between sources (\"School for Apprentices and Journeyman\" on cmu.edu, \"School of Apprentices and Journeymen\" on Wikipedia), so both forms are aliases.",
+        "Ray and Stephanie Lane Computational Biology Department (2023 rename, Wikipedia) adds no new former name: \"Computational Biology Department\" is just the current name minus the donors, and Lane Center is already live."
+      ],
+      "gem": null,
+      "answers": [
+        {
+          "canonical": "School of Apprentices and Journeymen",
+          "aliases": [
+            "School for Apprentices and Journeymen",
+            "School for Apprentices and Journeyman",
+            "Apprentices and Journeymen"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 1,
+            "reference": 2,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Name used only between 1905 and about 1909; only archive readers would know it. A sibling of the tenured School of Applied Design and School of Applied Industries.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/125/stories/history-of-trade-school.html",
+              "type": "official",
+              "date": "2025",
+              "note": "CMU 125th history: 1900 entry lists the four schools, including \"the School for Apprentices and Journeyman\"."
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Carnegie_Mellon_University",
+              "type": "reference",
+              "date": "2026",
+              "note": "\"CIT consisted of four constituent schools: the School of Fine and Applied Arts, the School of Apprentices and Journeymen, the School of Science and Technology, and the Margaret Morrison Carnegie School for Women.\""
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Energy_Innovation_Center",
+              "type": "reference",
+              "date": "2026",
+              "note": "Connelley joined in 1906 as Head of the School of Apprentices and Journeymen and three years later became Dean of the School of Applied Industries."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "retierSuggestions": [],
+      "aliasSuggestions": [],
+      "rejected": [
+        {
+          "candidate": "Computational Biology Department (before the Lane naming)",
+          "reason": "Current name minus the donors; Lane Center already live."
+        },
+        {
+          "candidate": "Department of Social Sciences (SDS), Engineering and Public Affairs (EPP), Division of Humanistic and Social Studies (H&SS)",
+          "reason": "Plausible earlier names, but none appeared on the Wikipedia college pages read this pass; unverified."
+        }
+      ]
+    },
+    {
+      "id": "x5-eng-clubs",
+      "q": "Name a CMU student engineering, robotics, or tech club, team, or hackathon",
+      "status": "shipped",
+      "existingPrompt": "Name a CMU student engineering, robotics, or tech club, team, or hackathon",
+      "inclusionRule": "A student-run engineering, robotics, computing or hacking club, society chapter or competition team at CMU (current, or within the last ten years), or a hackathon or coding competition run by CMU students.",
+      "edgeCases": [
+        "HackCMU was rejected twice before for \"no source\". The captured corpus now has it from ACM@CMU's own Instagram (2025) and several r/cmu posts (2023-24), so it is proposed. Note that ScottyLabs runs TartanHacks while ACM@CMU runs HackCMU.",
+        "AWAP (Algorithms With A Purpose) is a 6-hour team coding competition, not strictly a hackathon. It is included under the hackathon clause; drop it if the owner reads the prompt narrowly.",
+        "ProdHacks is run by the CMU Business Technology Group (a student org), with about 350 participants in 2026. It is a product hackathon with ML tracks, so it fits the hackathon clause.",
+        "HackNDesign appears only in ACM@CMU posts from spring 2021 (a single edition?), so it is single-source and possibly one-off."
+      ],
+      "gem": null,
+      "answers": [
+        {
+          "canonical": "HackCMU",
+          "aliases": [
+            "Hack CMU"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 8,
+            "social": 5,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "ACM@CMU's fall hackathon; 8 r/cmu docs + 5 captured posts. About half as common as TartanHacks (21+6), which sits at upper, so one step lower.",
+          "evidence": [
+            {
+              "url": "https://www.instagram.com/acmatcmu/p/DNCqoftsZa7/",
+              "type": "social",
+              "date": "2025-08-06",
+              "note": "ACM@CMU: \"We're excited to announce HackCMU, Carnegie Mellon's first Hackathon for the 2025-2026 school year!\""
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/16be6hj/",
+              "type": "reddit",
+              "date": "2023-09-06",
+              "note": "\"HackCMU is next week! ACM@CMU is once again announcing...\""
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/18pyrya/comment/kethvgu/",
+              "type": "reddit",
+              "date": "2023-12-25",
+              "note": "\"Hackathons like HackCMU and Build18 are good ways to meet industry sponsors\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Algorithms With A Purpose",
+          "aliases": [
+            "AWAP",
+            "Algorithms with a Purpose competition"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 2,
+            "social": 5,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Annual ACM@CMU coding competition; few mentions outside ACM's own posts.",
+          "evidence": [
+            {
+              "url": "https://www.instagram.com/acmatcmu/p/CoB0XLzuV0g/",
+              "type": "social",
+              "date": "2023-01-29",
+              "note": "\"Registration for ACM@CMU's annual Algorithms with a Purpose (AWAP) competition is now open\""
+            },
+            {
+              "url": "https://www.instagram.com/acmatcmu/p/DTnxNwGie2V/",
+              "type": "social",
+              "date": "2026-01-17",
+              "note": "Still running in 2026: \"Register for Algorithms with a Purpose\""
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/141kdad/comment/jn0g77x/",
+              "type": "reddit",
+              "date": "2023-06-05",
+              "note": "\"We also host Algorithms With A Purpose (AWAP) and Hackberry Pi.\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Hackberry Pi",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 2,
+            "social": 2,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "ACM@CMU's Pi Day Raspberry Pi build hackathon; deep cut.",
+          "evidence": [
+            {
+              "url": "https://www.instagram.com/acmatcmu/p/CMBp5LFgypl/",
+              "type": "social",
+              "date": "2021-03-04",
+              "note": "\"ACM@CMU is hosting a virtual Hackberry Pi event... build something cool with a Raspberry Pi\""
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/141kdad/comment/jn0g77x/",
+              "type": "reddit",
+              "date": "2023-06-05",
+              "note": "ACM organiser lists Hackberry Pi among its events."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "ProdHacks",
+          "aliases": [
+            "Prod Hacks",
+            "BTG ProdHacks"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Business Technology Group's week-long product hackathon (about 350 participants in 2026); recent and niche.",
+          "evidence": [
+            {
+              "url": "https://www.instagram.com/cmubtg/reel/DVrhKrVkVgE/",
+              "type": "social",
+              "date": "2026",
+              "note": "\"ProdHacks 2026... around 350 participants joined our BTG-hosted product hackathon with tracks in product, machine learning, and intelligence tools\""
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1r1gmd6/",
+              "type": "reddit",
+              "date": "2026-02-10",
+              "note": "\"Looking for ProdHacks teammate... CMU Business Technology Group's Hackathon, ProdHacks\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "HackNDesign",
+          "aliases": [
+            "Hack N Design",
+            "Hack and Design"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 10,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Design-focused hackathon run by ACM@CMU in April 2021; only ACM's own posts, possibly a one-off.",
+          "evidence": [
+            {
+              "url": "https://www.instagram.com/acmatcmu/p/CNGUBzmgctt/",
+              "type": "social",
+              "date": "2021-03-31",
+              "note": "\"Interested in participating in a design-based hackathon? Make sure to check out HackNDesign!\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": "verified",
+          "humanNotes": "Approved by owner 2026-12-11 (generous criteria)"
+        }
+      ],
+      "retierSuggestions": [],
+      "aliasSuggestions": [],
+      "rejected": [
+        {
+          "candidate": "HOPEful Engineering Collective",
+          "reason": "Department Sponsored Organization in the TartanConnect export with no categories or description, and no corpus hits; cannot tell what it does."
+        },
+        {
+          "candidate": "Product @ CMU, CMU Business Technology Group, Tepper A.I. Club, UXSA, Design For America",
+          "reason": "Product, business or design clubs with a technology tag; not engineering, robotics or computing clubs in the live list's sense."
+        },
+        {
+          "candidate": "NexHacks, HackPGH, HackHarvard, HackMIT",
+          "reason": "Corpus mentions are hackathons at other schools or in the city, not run by CMU students."
+        }
+      ],
+      "liveFlags": [
+        "Your call: AWAP is a coding competition rather than a hackathon."
+      ]
+    },
+    {
+      "id": "x5-award-alumni",
+      "q": "Name a CMU alum who won an Oscar, Emmy, Grammy or Tony",
+      "status": "shipped",
+      "existingPrompt": "Name a CMU alum who won an Oscar, Emmy, Grammy or Tony",
+      "inclusionRule": "A person who studied at Carnegie Tech/CMU (degree or enrolled at least a term) and personally won at least one Academy Award, Emmy (Primetime or Daytime), Grammy or Tony, including special Tonys and producer credits on a winning show; nominations, honorary CMU degrees and faculty-only ties do not count.",
+      "edgeCases": [
+        "The cmu.edu \"Past CMU Tony winners\" page (30 names, 67 Tonys) is now fully covered by the live list.",
+        "Dan Smyers (Dan + Shay) is the biggest gap: a 2010 Tepper finance BS with three Grammys (2019, 2020, 2021), per cmu.edu. \"Dan + Shay\" is an alias because players will type the band.",
+        "Michael Hissrich is credited by cmu.edu as a CMU graduate and executive producer of The Pitt, which won the 2025 Primetime Emmy for Outstanding Drama Series. It is a Pittsburgh show, so it is a good fit.",
+        "Wikipedia's CMU people list includes Carol Channing as a 1943 alumna, but her own article says she attended Bennington College, and no CMU source claims her. Not proposed.",
+        "For consistency with the earlier ruling that left out behind-the-scenes winners (Alana Billingsley and Ryan Tanker, whom the earlier file spelled \"Ryan Tanks\"), the same applies to Noah Mitz, Zachary Halley, John Zuiker, Hannah Kerman and William Gossett. They are listed under rejected, not proposed."
+      ],
+      "gem": null,
+      "answers": [
+        {
+          "canonical": "Dan Smyers",
+          "aliases": [
+            "Smyers",
+            "Dan + Shay",
+            "Dan and Shay"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Famous country duo, but few students know a member went to Tepper. Lower than the drama-alumni stars, higher than the technical winners.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2020/january/grammy-awards.html",
+              "type": "official",
+              "date": "2020-01",
+              "note": "\"Alumnus Dan Smyers, who graduated from the Tepper School of Business in 2010 with a bachelor's degree in finance, won his second GRAMMY...\""
+            },
+            {
+              "url": "https://cmu.edu/news/stories/archives/2021/march/63rd-grammys.html",
+              "type": "official",
+              "date": "2021-03",
+              "note": "\"Dan + Shay Take Home Third Grammy in Three Years\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Michael Hissrich",
+          "aliases": [
+            "Hissrich",
+            "Mike Hissrich"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Behind-the-camera producer; The Pitt is well known but the producer is not.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2025/september/cmu-alumni-emmy-winners-showcase-steady-results-of-arts-excellence",
+              "type": "official",
+              "date": "2025-09-17",
+              "note": "\"With CMU graduates John Wells and Michael Hissrich serving as executive producers, The Pitt... won Outstanding Drama Series\"; winners table lists \"Michael Hissrich, Executive Producer\"."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Tommy Oliver",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Documentary filmmaker (Dietrich alum, economics and digital media); 2024 Creative Arts Emmy. Little known on campus.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2024/september/alumni-take-home-emmy-awards",
+              "type": "official",
+              "date": "2024-09-17",
+              "note": "\"Alumnus Tommy Oliver won for Exceptional Merit in Documentary Filmmaking for Going to Mars: The Nikki Giovanni Project\"; a Dietrich College graduate."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "retierSuggestions": [],
+      "aliasSuggestions": [],
+      "rejected": [
+        {
+          "candidate": "Carol Channing",
+          "reason": "On Wikipedia's CMU people list (1943), but her own article says Bennington College and no CMU page claims her; the list entry looks wrong."
+        },
+        {
+          "candidate": "Noah Mitz, Zachary Halley, John Zuiker, Hannah Kerman, William Gossett, Brian Grego",
+          "reason": "Verified CMU-alumni Emmy winners (cmu.edu 2024-2025), but technical or production credits; left out like Billingsley and Tanker before. Add as tenured if the owner wants them."
+        },
+        {
+          "candidate": "Josh Groban, Denée Benton, Emily Skinner, Van Hansis, Anne Marie Cummings",
+          "reason": "Nominations only."
+        },
+        {
+          "candidate": "Paul Tazewell",
+          "reason": "Appears in a 2025 cmu.edu Tony story photo, but the story does not call him an alumnus (he trained at NCSA and NYU)."
+        }
+      ]
+    },
+    {
+      "id": "x5-tech-founders",
+      "q": "Name a CMU alum who founded or led a tech company",
+      "status": "shipped",
+      "existingPrompt": "Name a CMU alum who founded or led a tech company",
+      "inclusionRule": "A person who earned a CMU/Carnegie Tech degree (or enrolled in a degree program) and was a founder, co-founder, CEO, president or C-suite executive of a technology or internet company; pure researchers, engineers, investors, finance and non-tech CEOs do not count.",
+      "edgeCases": [
+        "The live list counts Qi Lu (a Microsoft EVP), so Harry Shum, Microsoft EVP for AI and Research and a CMU robotics PhD, meets the same bar.",
+        "Susan Gregg Koger and Eric Koger founded ModCloth as CMU students. ModCloth is an e-commerce company, a \"tech company\" only in the internet-retailer sense, while Gela Nash-Taylor (Juicy Couture) was rejected as fashion. The difference is that ModCloth was born online. Marked verified on the facts; the owner should rule on fit.",
+        "FORE Systems founders (Cooper, Bitz, Menzilcioglu, Sansom) were CMU researchers per Wikipedia; their CMU degrees were not confirmed, so they are not proposed."
+      ],
+      "gem": null,
+      "answers": [
+        {
+          "canonical": "Harry Shum",
+          "aliases": [
+            "Shum",
+            "Heung-Yeung Shum"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 2,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Microsoft EVP of AI and Research; CMU Robotics PhD 1996. Known to AI people, not to most students.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026",
+              "note": "\"Harry Shum (Ph.D. 1996), corporate vice president, Microsoft\""
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Harry_Shum",
+              "type": "reference",
+              "date": "2026",
+              "note": "Seattle Times quote: \"came to the U.S. in 1991 to study robotics at Carnegie Mellon University\"; later EVP of Microsoft AI and Research."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "John Thornton",
+          "aliases": [
+            "John P. Thornton",
+            "Thornton",
+            "Astrobotic CEO"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 2,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "CEO of Astrobotic (Peregrine lander), with a BS and MS in mechanical engineering from CMU. Astrobotic is a known CMU spin-off, but its CEO is not well known.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/John_P._Thornton",
+              "type": "reference",
+              "date": "2026",
+              "note": "Infobox: alma mater Carnegie Mellon (BS, MS); CEO of Astrobotic Technology."
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Astrobotic_Technology",
+              "type": "reference",
+              "date": "2026",
+              "note": "Astrobotic: a Carnegie Mellon spin-off founded by Red Whittaker; Thornton named Pittsburgh Tech50 CEO of the Year."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Norman Sadeh",
+          "aliases": [
+            "Sadeh"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 2,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "CMU CS PhD (1991) and professor; founding CEO of Wombat Security Technologies (acquired by Proofpoint).",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Norman_Sadeh",
+              "type": "reference",
+              "date": "2026",
+              "note": "\"He was the founding CEO and chairman of Wombat Security Technologies\"; admitted to the CMU CS PhD program in 1987."
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026",
+              "note": "\"Norman Sadeh (PhD 1991), professor, founding CEO and chairman, Wombat Security Technologies\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Susan Gregg Koger",
+          "aliases": [
+            "Susan Koger",
+            "Eric Koger",
+            "Susan and Eric Koger",
+            "ModCloth founder",
+            "ModCloth founders"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 1,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "ModCloth started in a CMU dorm in 2002; a fun fact, but rarely mentioned now (0 corpus hits). The owner should rule on whether an online retailer is a tech company.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/ModCloth",
+              "type": "reference",
+              "date": "2026",
+              "note": "\"ModCloth was founded in 2002 by Susan Gregg Koger and Eric Koger while they were students at Carnegie Mellon University.\""
+            },
+            {
+              "url": "https://mashable.com/archive/modcloth-scaling",
+              "type": "news",
+              "date": "2013-08-13",
+              "note": "Cited by Wikipedia: \"How ModCloth Went From a College Dorm to $100 Million a Year\"."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "retierSuggestions": [],
+      "aliasSuggestions": [],
+      "rejected": [
+        {
+          "candidate": "Cormac Kinney, Mark Canepa, Madhavi Vuppalapati, Sulajja Firodia Motwani",
+          "reason": "Listed on the Wikipedia CMU people list as entrepreneurs or execs, but very obscure (no corpus hits); left out to keep the list tight."
+        },
+        {
+          "candidate": "FORE Systems founders (Eric Cooper, Francois Bitz, Onat Menzilcioglu, Robert Sansom)",
+          "reason": "Wikipedia calls them CMU researchers; CMU degrees not confirmed in pages read."
+        },
+        {
+          "candidate": "Drew Bagnell (Aurora co-founder)",
+          "reason": "CMU PhD likely, but no Wikipedia article found to confirm it this pass; still unverified as before."
+        },
+        {
+          "candidate": "Lenny Beer",
+          "reason": "Co-founded HITS Magazine (music trade press); not a tech company."
+        }
+      ],
+      "liveFlags": [
+        "Your call: does ModCloth (online clothing retailer) count as tech? Juicy Couture was ruled out earlier as fashion."
+      ]
+    },
+    {
+      "id": "x5-slang",
+      "q": "Name a piece of CMU slang or insider vocabulary",
+      "status": "shipped",
+      "existingPrompt": "Name a piece of CMU slang or insider vocabulary",
+      "inclusionRule": "An informal word, nickname or phrase with a CMU-specific meaning or that CMU students use as insider vocabulary (unofficial place or unit names, tradition jargon, campus-life jargon), documented by two independent student sources or an official source; acronyms and course numbers go to other prompts.",
+      "edgeCases": [
+        "\"SoArch\" is students' clipped name for the School of Architecture: a nickname like \"Maggie Mo\", not an acronym, and it appears in no prompt in the bank. It is in about 175 r/cmu lines, but many come from one prolific alum who writes the \"SoArch Tattler\" series (rejected earlier as a series name). Independent voices include an admitted student (\"I got into SoArch last year\") and other commenters, so it is marked verified at grad, not upper."
+      ],
+      "gem": null,
+      "answers": [
+        {
+          "canonical": "SoArch",
+          "aliases": [
+            "So Arch"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 30,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Common among architecture students and in r/cmu threads about the School of Architecture; outside SoArch few would think of it under time pressure. Reddit count is deliberately conservative because one author dominates the raw count.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/107252d/comment/j5saapr/",
+              "type": "reddit",
+              "date": "2023-01-25",
+              "note": "\"I got into SoArch last year and found out many people in my class...\""
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/10h6iqm/comment/j56txds/",
+              "type": "reddit",
+              "date": "2023-01-20",
+              "note": "\"SoArch's Volker Hartkopf and Engineering's Jerry Mattern\""
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/10vjhmw/comment/j7pbee6/",
+              "type": "reddit",
+              "date": "2023-02-08",
+              "note": "\"I wonder if Soarch admissions decisions are still affected...\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "retierSuggestions": [],
+      "aliasSuggestions": [],
+      "rejected": [
+        {
+          "candidate": "SoArch Tattler / Tattler Veritas Ex Cinere",
+          "reason": "One author's post series; rejected before, unchanged."
+        },
+        {
+          "candidate": "IFS, TSF, GBM-adjacent org jargon (corpus discover)",
+          "reason": "Org-specific acronyms from Greek-life and finance-club posts; acronyms are excluded."
+        }
+      ]
     }
-   ],
-   "retierSuggestions": [],
-   "aliasSuggestions": [],
-   "rejected": [
+  ],
+  "auditedNoFinds": [
     {
-     "candidate": "Computational Biology Department (before the Lane naming)",
-     "reason": "Current name minus the donors; Lane Center already live."
+      "id": "x5-namesakes",
+      "q": "Name a person something at CMU is named after",
+      "result": "audited: no new answers, aliases or retiers",
+      "inclusionRule": "A real person for whom a CMU (Pittsburgh) building, hall, house, college, school, department, center, lab, library, auditorium, theater, gallery, field, bridge, mall or garden is named, per an official CMU page or a cited reference; spouses and families share one answer.",
+      "edgeCases": [
+        "Nothing new found. The live list already has 50+ namesakes, and three earlier passes left the remaining gaps (Purnell, Rangos, Wiegand, Kirr, Schatz, Gesling) unsourced.",
+        "Searched again for Rangos Ballroom: John G. Rangos Sr. funded named buildings at Duquesne and Johns Hopkins, but no page ties CMU's Rangos Ballroom to him. Still unverified."
+      ],
+      "rejected": [
+        {
+          "candidate": "John G. Rangos Sr. (Rangos Ballroom)",
+          "reason": "Plausible Pittsburgh philanthropist; no source links him to the CMU ballroom (search 2026-12-11). Unverified, not proposed."
+        }
+      ]
     },
     {
-     "candidate": "Department of Social Sciences (SDS), Engineering and Public Affairs (EPP), Division of Humanistic and Social Studies (H&SS)",
-     "reason": "Plausible earlier names, but none appeared on the Wikipedia college pages read this pass; unverified."
+      "id": "x5-alumni-politics",
+      "q": "Name a CMU alum who went into politics, government, the military or NASA",
+      "result": "audited: no new answers, aliases or retiers",
+      "inclusionRule": "A person who studied at CMU or Carnegie Tech (degree or at least one enrolled term) and later held elected office, a senior appointed government post, general/flag rank, or flew as a NASA astronaut or worked as a NASA official.",
+      "edgeCases": [
+        "Re-diffed the whole \"Government, law, public policy, and military\" section of Wikipedia's List of Carnegie Mellon University people against the live list: every entry is already present except Oopali Operajita, who was rejected earlier for being below the senior-post bar. No new answers.",
+        "Checked the 2021 and 2025 NASA astronaut classes from memory for CMU alumni and found none to verify."
+      ],
+      "rejected": [
+        {
+          "candidate": "Oopali Operajita",
+          "reason": "Only remaining unmatched name on the Wikipedia list; senior parliamentary adviser, below the senior-post bar (unchanged from the earlier ruling)."
+        }
+      ]
+    },
+    {
+      "id": "x5-greek-life",
+      "q": "Name a CMU fraternity or sorority (past or present)",
+      "result": "audited: no new answers, aliases or retiers",
+      "inclusionRule": "A Greek-letter fraternity or sorority (social, cultural, service or professional, matching the live list) that has had a chapter or recognized local at Carnegie Tech/CMU at any time.",
+      "edgeCases": [
+        "All Greek-lettered orgs in the TartanConnect export already match a live answer. The councils (IFC, Panhellenic, Multicultural Greek Council) are umbrella bodies, not chapters.",
+        "A corpus sweep of every two- or three-word Greek-letter name in r/cmu and captured social posts found only honor societies (Phi Beta Kappa, Omicron Delta Epsilon, Mu Alpha Theta, Eta Kappa Nu, Beta Gamma Sigma) and USC's Delta Kappa Alpha. No new answers."
+      ],
+      "rejected": [
+        {
+          "candidate": "Phi Beta Kappa, Omicron Delta Epsilon, Beta Gamma Sigma, Mu Alpha Theta",
+          "reason": "Honor societies (excluded by rule)."
+        },
+        {
+          "candidate": "Delta Kappa Alpha",
+          "reason": "Only corpus hit is a USC chapter post."
+        },
+        {
+          "candidate": "Interfraternity Council / Panhellenic Council / Multicultural Greek Council",
+          "reason": "Umbrella councils, not chapters."
+        }
+      ]
+    },
+    {
+      "id": "x5-music-groups",
+      "q": "Name a CMU music, a cappella, theater, or comedy group (not dance)",
+      "result": "audited: no new answers, aliases or retiers",
+      "inclusionRule": "A CMU student (or School of Music) performing group for music, singing, theater or comedy, current or past; one-off productions, events, councils and professional/faculty ensembles do not count.",
+      "edgeCases": [
+        "Every Music-focused or Performance/Artistic org in the TartanConnect export already matches a live answer, apart from councils and advisory boards. The corpus sweep found no new a cappella, improv or band names. No new answers."
+      ],
+      "rejected": [
+        {
+          "candidate": "Tepper MBA Robber Barons",
+          "reason": "TartanConnect org tagged Media/Publications + Social; could be a revue or a newsletter, but no page or post says what it is (web search 2026-12-11 found nothing). Unverified."
+        },
+        {
+          "candidate": "School of Music Student Advisory Board, PCMEA, MTNA chapter",
+          "reason": "Governance or professional-education bodies, not performing groups."
+        }
+      ]
+    },
+    {
+      "id": "x5-sports",
+      "q": "Name a sport CMU has a varsity or club team in",
+      "result": "audited: no new answers, aliases or retiers",
+      "inclusionRule": "A sport in which CMU currently fields an NCAA varsity team, a recognized club-sports team, or an athletics-department squad.",
+      "edgeCases": [
+        "Every Club Sports/Recreation org in the TartanConnect export maps to a sport already on the list (alpine, arm wrestling, badminton, cricket, cycling, futsal, HEMA, roller hockey, sailing, skate, slackline, surf, table tennis, taekwondo, triathlon, water polo, wushu and so on).",
+        "Corpus checks for equestrian, archery, bowling, disc golf, judo, boxing club, kendo and rifle found no CMU team, only park and recreation mentions. No new answers."
+      ],
+      "rejected": [
+        {
+          "candidate": "Disc golf",
+          "reason": "Two r/cmu mentions, both about Schenley/Frick park courses; no CMU team."
+        },
+        {
+          "candidate": "Masters of Flying Objects",
+          "reason": "Club Sports/Recreation + Performance org (juggling/flow, by its name); not a competitive sport team."
+        }
+      ]
+    },
+    {
+      "id": "x5-publications",
+      "q": "Name a CMU student-run publication or media outlet (past or present)",
+      "result": "audited: no new answers, aliases or retiers",
+      "inclusionRule": "A publication, broadcast, podcast or video series produced and run by CMU students, current or past; faculty/university publications and clubs that merely make media do not count.",
+      "edgeCases": [
+        "Every Media/Publications org in the TartanConnect export is either live (Tartan, WRCT, cmuTV, Lemon, Big Straw, Oakland Review) or ruled out before (Haute Glue, cmu filmmakers, Photography Club). A capitalised \"X Magazine/Journal/Review/Podcast\" sweep of the corpus found no CMU student outlet. No new answers."
+      ],
+      "rejected": [
+        {
+          "candidate": "Tepper MBA Robber Barons",
+          "reason": "Tagged Media/Publications on TartanConnect, but no description found; cannot tell whether it is a publication. Unverified."
+        },
+        {
+          "candidate": "TEDxCMU",
+          "reason": "Event series, not a publication or outlet."
+        }
+      ]
+    },
+    {
+      "id": "x5-dance-groups",
+      "q": "Name a CMU student dance group (past or present)",
+      "result": "audited: no new answers, aliases or retiers",
+      "inclusionRule": "A student-run CMU group whose main activity is dance (current or past); DS sub-companies count; cultural orgs that only perform occasionally and events/competitions do not.",
+      "edgeCases": [
+        "Every Dance-focused org in the TartanConnect export already matches a live answer (SPIRIT's dance team is live as SPIRIT Dance & Step). The corpus sweep found no new dance group names. No new answers."
+      ],
+      "rejected": []
+    },
+    {
+      "q": "Name a college CMU has faced in varsity sports (past or present)",
+      "note": "alias fixes made redundant by the slash fix"
     }
-   ]
-  },
-  {
-   "id": "x5-eng-clubs",
-   "q": "Name a CMU student engineering, robotics, or tech club, team, or hackathon",
-   "status": "proposed",
-   "existingPrompt": "Name a CMU student engineering, robotics, or tech club, team, or hackathon",
-   "inclusionRule": "A student-run engineering, robotics, computing or hacking club, society chapter or competition team at CMU (current, or within the last ten years), or a hackathon or coding competition run by CMU students.",
-   "edgeCases": [
-    "HackCMU was rejected twice before for \"no source\". The captured corpus now has it from ACM@CMU's own Instagram (2025) and several r/cmu posts (2023-24), so it is proposed. Note that ScottyLabs runs TartanHacks while ACM@CMU runs HackCMU.",
-    "AWAP (Algorithms With A Purpose) is a 6-hour team coding competition, not strictly a hackathon. It is included under the hackathon clause; drop it if the owner reads the prompt narrowly.",
-    "ProdHacks is run by the CMU Business Technology Group (a student org), with about 350 participants in 2026. It is a product hackathon with ML tracks, so it fits the hackathon clause.",
-    "HackNDesign appears only in ACM@CMU posts from spring 2021 (a single edition?), so it is single-source and possibly one-off."
-   ],
-   "gem": null,
-   "answers": [
-    {
-     "canonical": "HackCMU",
-     "aliases": [
-      "Hack CMU"
-     ],
-     "verification": "verified",
-     "prevalence": {
-      "official": 0,
-      "studentPress": 0,
-      "reddit": 8,
-      "social": 5,
-      "news": 0,
-      "archive": 0,
-      "reference": 0,
-      "firstMonth": false
-     },
-     "suggestedTier": "grad",
-     "tierRationale": "ACM@CMU's fall hackathon; 8 r/cmu docs + 5 captured posts. About half as common as TartanHacks (21+6), which sits at upper, so one step lower.",
-     "evidence": [
-      {
-       "url": "https://www.instagram.com/acmatcmu/p/DNCqoftsZa7/",
-       "type": "social",
-       "date": "2025-08-06",
-       "note": "ACM@CMU: \"We're excited to announce HackCMU, Carnegie Mellon's first Hackathon for the 2025-2026 school year!\""
-      },
-      {
-       "url": "https://www.reddit.com/r/cmu/comments/16be6hj/",
-       "type": "reddit",
-       "date": "2023-09-06",
-       "note": "\"HackCMU is next week! ACM@CMU is once again announcing...\""
-      },
-      {
-       "url": "https://www.reddit.com/r/cmu/comments/18pyrya/comment/kethvgu/",
-       "type": "reddit",
-       "date": "2023-12-25",
-       "note": "\"Hackathons like HackCMU and Build18 are good ways to meet industry sponsors\""
-      }
-     ],
-     "humanTier": null,
-     "humanStatus": null,
-     "humanNotes": ""
-    },
-    {
-     "canonical": "Algorithms With A Purpose",
-     "aliases": [
-      "AWAP",
-      "Algorithms with a Purpose competition"
-     ],
-     "verification": "verified",
-     "prevalence": {
-      "official": 0,
-      "studentPress": 0,
-      "reddit": 2,
-      "social": 5,
-      "news": 0,
-      "archive": 0,
-      "reference": 0,
-      "firstMonth": false
-     },
-     "suggestedTier": "tenured",
-     "tierRationale": "Annual ACM@CMU coding competition; few mentions outside ACM's own posts.",
-     "evidence": [
-      {
-       "url": "https://www.instagram.com/acmatcmu/p/CoB0XLzuV0g/",
-       "type": "social",
-       "date": "2023-01-29",
-       "note": "\"Registration for ACM@CMU's annual Algorithms with a Purpose (AWAP) competition is now open\""
-      },
-      {
-       "url": "https://www.instagram.com/acmatcmu/p/DTnxNwGie2V/",
-       "type": "social",
-       "date": "2026-01-17",
-       "note": "Still running in 2026: \"Register for Algorithms with a Purpose\""
-      },
-      {
-       "url": "https://www.reddit.com/r/cmu/comments/141kdad/comment/jn0g77x/",
-       "type": "reddit",
-       "date": "2023-06-05",
-       "note": "\"We also host Algorithms With A Purpose (AWAP) and Hackberry Pi.\""
-      }
-     ],
-     "humanTier": null,
-     "humanStatus": null,
-     "humanNotes": ""
-    },
-    {
-     "canonical": "Hackberry Pi",
-     "aliases": [],
-     "verification": "verified",
-     "prevalence": {
-      "official": 0,
-      "studentPress": 0,
-      "reddit": 2,
-      "social": 2,
-      "news": 0,
-      "archive": 0,
-      "reference": 0,
-      "firstMonth": false
-     },
-     "suggestedTier": "tenured",
-     "tierRationale": "ACM@CMU's Pi Day Raspberry Pi build hackathon; deep cut.",
-     "evidence": [
-      {
-       "url": "https://www.instagram.com/acmatcmu/p/CMBp5LFgypl/",
-       "type": "social",
-       "date": "2021-03-04",
-       "note": "\"ACM@CMU is hosting a virtual Hackberry Pi event... build something cool with a Raspberry Pi\""
-      },
-      {
-       "url": "https://www.reddit.com/r/cmu/comments/141kdad/comment/jn0g77x/",
-       "type": "reddit",
-       "date": "2023-06-05",
-       "note": "ACM organiser lists Hackberry Pi among its events."
-      }
-     ],
-     "humanTier": null,
-     "humanStatus": null,
-     "humanNotes": ""
-    },
-    {
-     "canonical": "ProdHacks",
-     "aliases": [
-      "Prod Hacks",
-      "BTG ProdHacks"
-     ],
-     "verification": "verified",
-     "prevalence": {
-      "official": 0,
-      "studentPress": 0,
-      "reddit": 1,
-      "social": 1,
-      "news": 0,
-      "archive": 0,
-      "reference": 0,
-      "firstMonth": false
-     },
-     "suggestedTier": "tenured",
-     "tierRationale": "Business Technology Group's week-long product hackathon (about 350 participants in 2026); recent and niche.",
-     "evidence": [
-      {
-       "url": "https://www.instagram.com/cmubtg/reel/DVrhKrVkVgE/",
-       "type": "social",
-       "date": "2026",
-       "note": "\"ProdHacks 2026... around 350 participants joined our BTG-hosted product hackathon with tracks in product, machine learning, and intelligence tools\""
-      },
-      {
-       "url": "https://www.reddit.com/r/cmu/comments/1r1gmd6/",
-       "type": "reddit",
-       "date": "2026-02-10",
-       "note": "\"Looking for ProdHacks teammate... CMU Business Technology Group's Hackathon, ProdHacks\""
-      }
-     ],
-     "humanTier": null,
-     "humanStatus": null,
-     "humanNotes": ""
-    },
-    {
-     "canonical": "HackNDesign",
-     "aliases": [
-      "Hack N Design",
-      "Hack and Design"
-     ],
-     "verification": "single-source",
-     "prevalence": {
-      "official": 0,
-      "studentPress": 0,
-      "reddit": 0,
-      "social": 10,
-      "news": 0,
-      "archive": 0,
-      "reference": 0,
-      "firstMonth": false
-     },
-     "suggestedTier": "tenured",
-     "tierRationale": "Design-focused hackathon run by ACM@CMU in April 2021; only ACM's own posts, possibly a one-off.",
-     "evidence": [
-      {
-       "url": "https://www.instagram.com/acmatcmu/p/CNGUBzmgctt/",
-       "type": "social",
-       "date": "2021-03-31",
-       "note": "\"Interested in participating in a design-based hackathon? Make sure to check out HackNDesign!\""
-      }
-     ],
-     "humanTier": null,
-     "humanStatus": null,
-     "humanNotes": ""
-    }
-   ],
-   "retierSuggestions": [],
-   "aliasSuggestions": [],
-   "rejected": [
-    {
-     "candidate": "HOPEful Engineering Collective",
-     "reason": "Department Sponsored Organization in the TartanConnect export with no categories or description, and no corpus hits; cannot tell what it does."
-    },
-    {
-     "candidate": "Product @ CMU, CMU Business Technology Group, Tepper A.I. Club, UXSA, Design For America",
-     "reason": "Product, business or design clubs with a technology tag; not engineering, robotics or computing clubs in the live list's sense."
-    },
-    {
-     "candidate": "NexHacks, HackPGH, HackHarvard, HackMIT",
-     "reason": "Corpus mentions are hackathons at other schools or in the city, not run by CMU students."
-    }
-   ],
-   "liveFlags": [
-    "Your call: AWAP is a coding competition rather than a hackathon."
-   ]
-  },
-  {
-   "id": "x5-award-alumni",
-   "q": "Name a CMU alum who won an Oscar, Emmy, Grammy or Tony",
-   "status": "proposed",
-   "existingPrompt": "Name a CMU alum who won an Oscar, Emmy, Grammy or Tony",
-   "inclusionRule": "A person who studied at Carnegie Tech/CMU (degree or enrolled at least a term) and personally won at least one Academy Award, Emmy (Primetime or Daytime), Grammy or Tony, including special Tonys and producer credits on a winning show; nominations, honorary CMU degrees and faculty-only ties do not count.",
-   "edgeCases": [
-    "The cmu.edu \"Past CMU Tony winners\" page (30 names, 67 Tonys) is now fully covered by the live list.",
-    "Dan Smyers (Dan + Shay) is the biggest gap: a 2010 Tepper finance BS with three Grammys (2019, 2020, 2021), per cmu.edu. \"Dan + Shay\" is an alias because players will type the band.",
-    "Michael Hissrich is credited by cmu.edu as a CMU graduate and executive producer of The Pitt, which won the 2025 Primetime Emmy for Outstanding Drama Series. It is a Pittsburgh show, so it is a good fit.",
-    "Wikipedia's CMU people list includes Carol Channing as a 1943 alumna, but her own article says she attended Bennington College, and no CMU source claims her. Not proposed.",
-    "For consistency with the earlier ruling that left out behind-the-scenes winners (Alana Billingsley and Ryan Tanker, whom the earlier file spelled \"Ryan Tanks\"), the same applies to Noah Mitz, Zachary Halley, John Zuiker, Hannah Kerman and William Gossett. They are listed under rejected, not proposed."
-   ],
-   "gem": null,
-   "answers": [
-    {
-     "canonical": "Dan Smyers",
-     "aliases": [
-      "Smyers",
-      "Dan + Shay",
-      "Dan and Shay"
-     ],
-     "verification": "verified",
-     "prevalence": {
-      "official": 3,
-      "studentPress": 0,
-      "reddit": 0,
-      "social": 0,
-      "news": 0,
-      "archive": 0,
-      "reference": 0,
-      "firstMonth": false
-     },
-     "suggestedTier": "grad",
-     "tierRationale": "Famous country duo, but few students know a member went to Tepper. Lower than the drama-alumni stars, higher than the technical winners.",
-     "evidence": [
-      {
-       "url": "https://www.cmu.edu/news/stories/archives/2020/january/grammy-awards.html",
-       "type": "official",
-       "date": "2020-01",
-       "note": "\"Alumnus Dan Smyers, who graduated from the Tepper School of Business in 2010 with a bachelor's degree in finance, won his second GRAMMY...\""
-      },
-      {
-       "url": "https://cmu.edu/news/stories/archives/2021/march/63rd-grammys.html",
-       "type": "official",
-       "date": "2021-03",
-       "note": "\"Dan + Shay Take Home Third Grammy in Three Years\""
-      }
-     ],
-     "humanTier": null,
-     "humanStatus": null,
-     "humanNotes": ""
-    },
-    {
-     "canonical": "Michael Hissrich",
-     "aliases": [
-      "Hissrich",
-      "Mike Hissrich"
-     ],
-     "verification": "verified",
-     "prevalence": {
-      "official": 1,
-      "studentPress": 0,
-      "reddit": 0,
-      "social": 0,
-      "news": 0,
-      "archive": 0,
-      "reference": 0,
-      "firstMonth": false
-     },
-     "suggestedTier": "tenured",
-     "tierRationale": "Behind-the-camera producer; The Pitt is well known but the producer is not.",
-     "evidence": [
-      {
-       "url": "https://www.cmu.edu/news/stories/archives/2025/september/cmu-alumni-emmy-winners-showcase-steady-results-of-arts-excellence",
-       "type": "official",
-       "date": "2025-09-17",
-       "note": "\"With CMU graduates John Wells and Michael Hissrich serving as executive producers, The Pitt... won Outstanding Drama Series\"; winners table lists \"Michael Hissrich, Executive Producer\"."
-      }
-     ],
-     "humanTier": null,
-     "humanStatus": null,
-     "humanNotes": ""
-    },
-    {
-     "canonical": "Tommy Oliver",
-     "aliases": [],
-     "verification": "verified",
-     "prevalence": {
-      "official": 1,
-      "studentPress": 0,
-      "reddit": 0,
-      "social": 0,
-      "news": 0,
-      "archive": 0,
-      "reference": 0,
-      "firstMonth": false
-     },
-     "suggestedTier": "tenured",
-     "tierRationale": "Documentary filmmaker (Dietrich alum, economics and digital media); 2024 Creative Arts Emmy. Little known on campus.",
-     "evidence": [
-      {
-       "url": "https://www.cmu.edu/news/stories/archives/2024/september/alumni-take-home-emmy-awards",
-       "type": "official",
-       "date": "2024-09-17",
-       "note": "\"Alumnus Tommy Oliver won for Exceptional Merit in Documentary Filmmaking for Going to Mars: The Nikki Giovanni Project\"; a Dietrich College graduate."
-      }
-     ],
-     "humanTier": null,
-     "humanStatus": null,
-     "humanNotes": ""
-    }
-   ],
-   "retierSuggestions": [],
-   "aliasSuggestions": [],
-   "rejected": [
-    {
-     "candidate": "Carol Channing",
-     "reason": "On Wikipedia's CMU people list (1943), but her own article says Bennington College and no CMU page claims her; the list entry looks wrong."
-    },
-    {
-     "candidate": "Noah Mitz, Zachary Halley, John Zuiker, Hannah Kerman, William Gossett, Brian Grego",
-     "reason": "Verified CMU-alumni Emmy winners (cmu.edu 2024-2025), but technical or production credits; left out like Billingsley and Tanker before. Add as tenured if the owner wants them."
-    },
-    {
-     "candidate": "Josh Groban, Denée Benton, Emily Skinner, Van Hansis, Anne Marie Cummings",
-     "reason": "Nominations only."
-    },
-    {
-     "candidate": "Paul Tazewell",
-     "reason": "Appears in a 2025 cmu.edu Tony story photo, but the story does not call him an alumnus (he trained at NCSA and NYU)."
-    }
-   ]
-  },
-  {
-   "id": "x5-tech-founders",
-   "q": "Name a CMU alum who founded or led a tech company",
-   "status": "proposed",
-   "existingPrompt": "Name a CMU alum who founded or led a tech company",
-   "inclusionRule": "A person who earned a CMU/Carnegie Tech degree (or enrolled in a degree program) and was a founder, co-founder, CEO, president or C-suite executive of a technology or internet company; pure researchers, engineers, investors, finance and non-tech CEOs do not count.",
-   "edgeCases": [
-    "The live list counts Qi Lu (a Microsoft EVP), so Harry Shum, Microsoft EVP for AI and Research and a CMU robotics PhD, meets the same bar.",
-    "Susan Gregg Koger and Eric Koger founded ModCloth as CMU students. ModCloth is an e-commerce company, a \"tech company\" only in the internet-retailer sense, while Gela Nash-Taylor (Juicy Couture) was rejected as fashion. The difference is that ModCloth was born online. Marked verified on the facts; the owner should rule on fit.",
-    "FORE Systems founders (Cooper, Bitz, Menzilcioglu, Sansom) were CMU researchers per Wikipedia; their CMU degrees were not confirmed, so they are not proposed."
-   ],
-   "gem": null,
-   "answers": [
-    {
-     "canonical": "Harry Shum",
-     "aliases": [
-      "Shum",
-      "Heung-Yeung Shum"
-     ],
-     "verification": "verified",
-     "prevalence": {
-      "official": 0,
-      "studentPress": 0,
-      "reddit": 0,
-      "social": 0,
-      "news": 0,
-      "archive": 0,
-      "reference": 2,
-      "firstMonth": false
-     },
-     "suggestedTier": "tenured",
-     "tierRationale": "Microsoft EVP of AI and Research; CMU Robotics PhD 1996. Known to AI people, not to most students.",
-     "evidence": [
-      {
-       "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
-       "type": "reference",
-       "date": "2026",
-       "note": "\"Harry Shum (Ph.D. 1996), corporate vice president, Microsoft\""
-      },
-      {
-       "url": "https://en.wikipedia.org/wiki/Harry_Shum",
-       "type": "reference",
-       "date": "2026",
-       "note": "Seattle Times quote: \"came to the U.S. in 1991 to study robotics at Carnegie Mellon University\"; later EVP of Microsoft AI and Research."
-      }
-     ],
-     "humanTier": null,
-     "humanStatus": null,
-     "humanNotes": ""
-    },
-    {
-     "canonical": "John Thornton",
-     "aliases": [
-      "John P. Thornton",
-      "Thornton",
-      "Astrobotic CEO"
-     ],
-     "verification": "verified",
-     "prevalence": {
-      "official": 0,
-      "studentPress": 0,
-      "reddit": 0,
-      "social": 0,
-      "news": 0,
-      "archive": 0,
-      "reference": 2,
-      "firstMonth": false
-     },
-     "suggestedTier": "tenured",
-     "tierRationale": "CEO of Astrobotic (Peregrine lander), with a BS and MS in mechanical engineering from CMU. Astrobotic is a known CMU spin-off, but its CEO is not well known.",
-     "evidence": [
-      {
-       "url": "https://en.wikipedia.org/wiki/John_P._Thornton",
-       "type": "reference",
-       "date": "2026",
-       "note": "Infobox: alma mater Carnegie Mellon (BS, MS); CEO of Astrobotic Technology."
-      },
-      {
-       "url": "https://en.wikipedia.org/wiki/Astrobotic_Technology",
-       "type": "reference",
-       "date": "2026",
-       "note": "Astrobotic: a Carnegie Mellon spin-off founded by Red Whittaker; Thornton named Pittsburgh Tech50 CEO of the Year."
-      }
-     ],
-     "humanTier": null,
-     "humanStatus": null,
-     "humanNotes": ""
-    },
-    {
-     "canonical": "Norman Sadeh",
-     "aliases": [
-      "Sadeh"
-     ],
-     "verification": "verified",
-     "prevalence": {
-      "official": 0,
-      "studentPress": 0,
-      "reddit": 0,
-      "social": 0,
-      "news": 0,
-      "archive": 0,
-      "reference": 2,
-      "firstMonth": false
-     },
-     "suggestedTier": "tenured",
-     "tierRationale": "CMU CS PhD (1991) and professor; founding CEO of Wombat Security Technologies (acquired by Proofpoint).",
-     "evidence": [
-      {
-       "url": "https://en.wikipedia.org/wiki/Norman_Sadeh",
-       "type": "reference",
-       "date": "2026",
-       "note": "\"He was the founding CEO and chairman of Wombat Security Technologies\"; admitted to the CMU CS PhD program in 1987."
-      },
-      {
-       "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
-       "type": "reference",
-       "date": "2026",
-       "note": "\"Norman Sadeh (PhD 1991), professor, founding CEO and chairman, Wombat Security Technologies\""
-      }
-     ],
-     "humanTier": null,
-     "humanStatus": null,
-     "humanNotes": ""
-    },
-    {
-     "canonical": "Susan Gregg Koger",
-     "aliases": [
-      "Susan Koger",
-      "Eric Koger",
-      "Susan and Eric Koger",
-      "ModCloth founder",
-      "ModCloth founders"
-     ],
-     "verification": "verified",
-     "prevalence": {
-      "official": 0,
-      "studentPress": 0,
-      "reddit": 0,
-      "social": 0,
-      "news": 1,
-      "archive": 0,
-      "reference": 1,
-      "firstMonth": false
-     },
-     "suggestedTier": "tenured",
-     "tierRationale": "ModCloth started in a CMU dorm in 2002; a fun fact, but rarely mentioned now (0 corpus hits). The owner should rule on whether an online retailer is a tech company.",
-     "evidence": [
-      {
-       "url": "https://en.wikipedia.org/wiki/ModCloth",
-       "type": "reference",
-       "date": "2026",
-       "note": "\"ModCloth was founded in 2002 by Susan Gregg Koger and Eric Koger while they were students at Carnegie Mellon University.\""
-      },
-      {
-       "url": "https://mashable.com/archive/modcloth-scaling",
-       "type": "news",
-       "date": "2013-08-13",
-       "note": "Cited by Wikipedia: \"How ModCloth Went From a College Dorm to $100 Million a Year\"."
-      }
-     ],
-     "humanTier": null,
-     "humanStatus": null,
-     "humanNotes": ""
-    }
-   ],
-   "retierSuggestions": [],
-   "aliasSuggestions": [],
-   "rejected": [
-    {
-     "candidate": "Cormac Kinney, Mark Canepa, Madhavi Vuppalapati, Sulajja Firodia Motwani",
-     "reason": "Listed on the Wikipedia CMU people list as entrepreneurs or execs, but very obscure (no corpus hits); left out to keep the list tight."
-    },
-    {
-     "candidate": "FORE Systems founders (Eric Cooper, Francois Bitz, Onat Menzilcioglu, Robert Sansom)",
-     "reason": "Wikipedia calls them CMU researchers; CMU degrees not confirmed in pages read."
-    },
-    {
-     "candidate": "Drew Bagnell (Aurora co-founder)",
-     "reason": "CMU PhD likely, but no Wikipedia article found to confirm it this pass; still unverified as before."
-    },
-    {
-     "candidate": "Lenny Beer",
-     "reason": "Co-founded HITS Magazine (music trade press); not a tech company."
-    }
-   ],
-   "liveFlags": [
-    "Your call: does ModCloth (online clothing retailer) count as tech? Juicy Couture was ruled out earlier as fashion."
-   ]
-  },
-  {
-   "id": "x5-slang",
-   "q": "Name a piece of CMU slang or insider vocabulary",
-   "status": "proposed",
-   "existingPrompt": "Name a piece of CMU slang or insider vocabulary",
-   "inclusionRule": "An informal word, nickname or phrase with a CMU-specific meaning or that CMU students use as insider vocabulary (unofficial place or unit names, tradition jargon, campus-life jargon), documented by two independent student sources or an official source; acronyms and course numbers go to other prompts.",
-   "edgeCases": [
-    "\"SoArch\" is students' clipped name for the School of Architecture: a nickname like \"Maggie Mo\", not an acronym, and it appears in no prompt in the bank. It is in about 175 r/cmu lines, but many come from one prolific alum who writes the \"SoArch Tattler\" series (rejected earlier as a series name). Independent voices include an admitted student (\"I got into SoArch last year\") and other commenters, so it is marked verified at grad, not upper."
-   ],
-   "gem": null,
-   "answers": [
-    {
-     "canonical": "SoArch",
-     "aliases": [
-      "So Arch"
-     ],
-     "verification": "verified",
-     "prevalence": {
-      "official": 0,
-      "studentPress": 0,
-      "reddit": 30,
-      "social": 0,
-      "news": 0,
-      "archive": 0,
-      "reference": 0,
-      "firstMonth": false
-     },
-     "suggestedTier": "grad",
-     "tierRationale": "Common among architecture students and in r/cmu threads about the School of Architecture; outside SoArch few would think of it under time pressure. Reddit count is deliberately conservative because one author dominates the raw count.",
-     "evidence": [
-      {
-       "url": "https://www.reddit.com/r/cmu/comments/107252d/comment/j5saapr/",
-       "type": "reddit",
-       "date": "2023-01-25",
-       "note": "\"I got into SoArch last year and found out many people in my class...\""
-      },
-      {
-       "url": "https://www.reddit.com/r/cmu/comments/10h6iqm/comment/j56txds/",
-       "type": "reddit",
-       "date": "2023-01-20",
-       "note": "\"SoArch's Volker Hartkopf and Engineering's Jerry Mattern\""
-      },
-      {
-       "url": "https://www.reddit.com/r/cmu/comments/10vjhmw/comment/j7pbee6/",
-       "type": "reddit",
-       "date": "2023-02-08",
-       "note": "\"I wonder if Soarch admissions decisions are still affected...\""
-      }
-     ],
-     "humanTier": null,
-     "humanStatus": null,
-     "humanNotes": ""
-    }
-   ],
-   "retierSuggestions": [],
-   "aliasSuggestions": [],
-   "rejected": [
-    {
-     "candidate": "SoArch Tattler / Tattler Veritas Ex Cinere",
-     "reason": "One author's post series; rejected before, unchanged."
-    },
-    {
-     "candidate": "IFS, TSF, GBM-adjacent org jargon (corpus discover)",
-     "reason": "Org-specific acronyms from Greek-life and finance-club posts; acronyms are excluded."
-    }
-   ]
-  }
- ],
- "auditedNoFinds": [
-  {
-   "id": "x5-namesakes",
-   "q": "Name a person something at CMU is named after",
-   "result": "audited: no new answers, aliases or retiers",
-   "inclusionRule": "A real person for whom a CMU (Pittsburgh) building, hall, house, college, school, department, center, lab, library, auditorium, theater, gallery, field, bridge, mall or garden is named, per an official CMU page or a cited reference; spouses and families share one answer.",
-   "edgeCases": [
-    "Nothing new found. The live list already has 50+ namesakes, and three earlier passes left the remaining gaps (Purnell, Rangos, Wiegand, Kirr, Schatz, Gesling) unsourced.",
-    "Searched again for Rangos Ballroom: John G. Rangos Sr. funded named buildings at Duquesne and Johns Hopkins, but no page ties CMU's Rangos Ballroom to him. Still unverified."
-   ],
-   "rejected": [
-    {
-     "candidate": "John G. Rangos Sr. (Rangos Ballroom)",
-     "reason": "Plausible Pittsburgh philanthropist; no source links him to the CMU ballroom (search 2026-12-11). Unverified, not proposed."
-    }
-   ]
-  },
-  {
-   "id": "x5-alumni-politics",
-   "q": "Name a CMU alum who went into politics, government, the military or NASA",
-   "result": "audited: no new answers, aliases or retiers",
-   "inclusionRule": "A person who studied at CMU or Carnegie Tech (degree or at least one enrolled term) and later held elected office, a senior appointed government post, general/flag rank, or flew as a NASA astronaut or worked as a NASA official.",
-   "edgeCases": [
-    "Re-diffed the whole \"Government, law, public policy, and military\" section of Wikipedia's List of Carnegie Mellon University people against the live list: every entry is already present except Oopali Operajita, who was rejected earlier for being below the senior-post bar. No new answers.",
-    "Checked the 2021 and 2025 NASA astronaut classes from memory for CMU alumni and found none to verify."
-   ],
-   "rejected": [
-    {
-     "candidate": "Oopali Operajita",
-     "reason": "Only remaining unmatched name on the Wikipedia list; senior parliamentary adviser, below the senior-post bar (unchanged from the earlier ruling)."
-    }
-   ]
-  },
-  {
-   "id": "x5-greek-life",
-   "q": "Name a CMU fraternity or sorority (past or present)",
-   "result": "audited: no new answers, aliases or retiers",
-   "inclusionRule": "A Greek-letter fraternity or sorority (social, cultural, service or professional, matching the live list) that has had a chapter or recognized local at Carnegie Tech/CMU at any time.",
-   "edgeCases": [
-    "All Greek-lettered orgs in the TartanConnect export already match a live answer. The councils (IFC, Panhellenic, Multicultural Greek Council) are umbrella bodies, not chapters.",
-    "A corpus sweep of every two- or three-word Greek-letter name in r/cmu and captured social posts found only honor societies (Phi Beta Kappa, Omicron Delta Epsilon, Mu Alpha Theta, Eta Kappa Nu, Beta Gamma Sigma) and USC's Delta Kappa Alpha. No new answers."
-   ],
-   "rejected": [
-    {
-     "candidate": "Phi Beta Kappa, Omicron Delta Epsilon, Beta Gamma Sigma, Mu Alpha Theta",
-     "reason": "Honor societies (excluded by rule)."
-    },
-    {
-     "candidate": "Delta Kappa Alpha",
-     "reason": "Only corpus hit is a USC chapter post."
-    },
-    {
-     "candidate": "Interfraternity Council / Panhellenic Council / Multicultural Greek Council",
-     "reason": "Umbrella councils, not chapters."
-    }
-   ]
-  },
-  {
-   "id": "x5-music-groups",
-   "q": "Name a CMU music, a cappella, theater, or comedy group (not dance)",
-   "result": "audited: no new answers, aliases or retiers",
-   "inclusionRule": "A CMU student (or School of Music) performing group for music, singing, theater or comedy, current or past; one-off productions, events, councils and professional/faculty ensembles do not count.",
-   "edgeCases": [
-    "Every Music-focused or Performance/Artistic org in the TartanConnect export already matches a live answer, apart from councils and advisory boards. The corpus sweep found no new a cappella, improv or band names. No new answers."
-   ],
-   "rejected": [
-    {
-     "candidate": "Tepper MBA Robber Barons",
-     "reason": "TartanConnect org tagged Media/Publications + Social; could be a revue or a newsletter, but no page or post says what it is (web search 2026-12-11 found nothing). Unverified."
-    },
-    {
-     "candidate": "School of Music Student Advisory Board, PCMEA, MTNA chapter",
-     "reason": "Governance or professional-education bodies, not performing groups."
-    }
-   ]
-  },
-  {
-   "id": "x5-sports",
-   "q": "Name a sport CMU has a varsity or club team in",
-   "result": "audited: no new answers, aliases or retiers",
-   "inclusionRule": "A sport in which CMU currently fields an NCAA varsity team, a recognized club-sports team, or an athletics-department squad.",
-   "edgeCases": [
-    "Every Club Sports/Recreation org in the TartanConnect export maps to a sport already on the list (alpine, arm wrestling, badminton, cricket, cycling, futsal, HEMA, roller hockey, sailing, skate, slackline, surf, table tennis, taekwondo, triathlon, water polo, wushu and so on).",
-    "Corpus checks for equestrian, archery, bowling, disc golf, judo, boxing club, kendo and rifle found no CMU team, only park and recreation mentions. No new answers."
-   ],
-   "rejected": [
-    {
-     "candidate": "Disc golf",
-     "reason": "Two r/cmu mentions, both about Schenley/Frick park courses; no CMU team."
-    },
-    {
-     "candidate": "Masters of Flying Objects",
-     "reason": "Club Sports/Recreation + Performance org (juggling/flow, by its name); not a competitive sport team."
-    }
-   ]
-  },
-  {
-   "id": "x5-publications",
-   "q": "Name a CMU student-run publication or media outlet (past or present)",
-   "result": "audited: no new answers, aliases or retiers",
-   "inclusionRule": "A publication, broadcast, podcast or video series produced and run by CMU students, current or past; faculty/university publications and clubs that merely make media do not count.",
-   "edgeCases": [
-    "Every Media/Publications org in the TartanConnect export is either live (Tartan, WRCT, cmuTV, Lemon, Big Straw, Oakland Review) or ruled out before (Haute Glue, cmu filmmakers, Photography Club). A capitalised \"X Magazine/Journal/Review/Podcast\" sweep of the corpus found no CMU student outlet. No new answers."
-   ],
-   "rejected": [
-    {
-     "candidate": "Tepper MBA Robber Barons",
-     "reason": "Tagged Media/Publications on TartanConnect, but no description found; cannot tell whether it is a publication. Unverified."
-    },
-    {
-     "candidate": "TEDxCMU",
-     "reason": "Event series, not a publication or outlet."
-    }
-   ]
-  },
-  {
-   "id": "x5-dance-groups",
-   "q": "Name a CMU student dance group (past or present)",
-   "result": "audited: no new answers, aliases or retiers",
-   "inclusionRule": "A student-run CMU group whose main activity is dance (current or past); DS sub-companies count; cultural orgs that only perform occasionally and events/competitions do not.",
-   "edgeCases": [
-    "Every Dance-focused org in the TartanConnect export already matches a live answer (SPIRIT's dance team is live as SPIRIT Dance & Step). The corpus sweep found no new dance group names. No new answers."
-   ],
-   "rejected": []
-  },
-  {
-   "q": "Name a college CMU has faced in varsity sports (past or present)",
-   "note": "alias fixes made redundant by the slash fix"
-  }
- ]
+  ]
 }

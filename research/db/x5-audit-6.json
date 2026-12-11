@@ -1,690 +1,690 @@
 {
- "category": "x5-audit-6",
- "researchedAt": "2026-12-11",
- "prompts": [
-  {
-   "id": "x5-112-topic",
-   "q": "Name a 15-112 topic, tool, or assignment",
-   "status": "proposed",
-   "existingPrompt": "Name a 15-112 topic, tool, or assignment",
-   "inclusionRule": "A topic, named example, tool, assignment or course event on an official 15-112 course site (cs.cmu.edu/~112*) from 2019 onward (same rule as acad2-112-topic).",
-   "edgeCases": [
-    "Fall 2026 schedule (cs.cmu.edu/~112/schedule.html) re-read: every lecture unit, Prep/Comp/Quiz/Lab/Hw label and event is already covered.",
-    "Pyzo predates nothing in the rule window by much: the Summer 2019 site still required it; flagged so the owner can drop it if 2019 is felt too old."
-   ],
-   "gem": null,
-   "answers": [
+  "category": "x5-audit-6",
+  "researchedAt": "2026-12-11",
+  "prompts": [
     {
-     "canonical": "Sudoku",
-     "aliases": [
-      "isLegalSudoku",
-      "Sudoku solver",
-      "playSudoku",
-      "Sudoku board",
-      "Legal Sudoku"
-     ],
-     "verification": "verified",
-     "prevalence": {
-      "official": 4,
-      "studentPress": 0,
-      "reddit": 0,
-      "social": 0,
-      "news": 0,
-      "archive": 0,
-      "reference": 0,
-      "firstMonth": false
-     },
-     "suggestedTier": "tenured",
-     "tierRationale": "A recurring 2D-list homework problem (isLegalSudoku) across semesters; a specific assignment name few will think of under time pressure.",
-     "evidence": [
-      {
-       "url": "https://www.cs.cmu.edu/~112-n19/homeworks/hw2-2.html",
-       "type": "official",
-       "date": "2019",
-       "note": "Hw2-2 problem 5: isLegalSudoku(board)"
-      },
-      {
-       "url": "https://www.cs.cmu.edu/~112-m20/notes/hw5.html",
-       "type": "official",
-       "date": "2020",
-       "note": "Hw5: isLegalSudoku, drawSudokuBoard, playSudoku (N^2 x N^2 boards)"
-      },
-      {
-       "url": "https://www.cs.cmu.edu/~15112q-s25/homework/06/hw6.py",
-       "type": "official",
-       "date": "2025",
-       "note": "Spring 2025 (Qatar section) hw6 starter: isLegalSudoku, areLegalValues, isLegalRow"
-      }
-     ],
-     "humanTier": null,
-     "humanStatus": null,
-     "humanNotes": ""
+      "id": "x5-112-topic",
+      "q": "Name a 15-112 topic, tool, or assignment",
+      "status": "shipped",
+      "existingPrompt": "Name a 15-112 topic, tool, or assignment",
+      "inclusionRule": "A topic, named example, tool, assignment or course event on an official 15-112 course site (cs.cmu.edu/~112*) from 2019 onward (same rule as acad2-112-topic).",
+      "edgeCases": [
+        "Fall 2026 schedule (cs.cmu.edu/~112/schedule.html) re-read: every lecture unit, Prep/Comp/Quiz/Lab/Hw label and event is already covered.",
+        "Pyzo predates nothing in the rule window by much: the Summer 2019 site still required it; flagged so the owner can drop it if 2019 is felt too old."
+      ],
+      "gem": null,
+      "answers": [
+        {
+          "canonical": "Sudoku",
+          "aliases": [
+            "isLegalSudoku",
+            "Sudoku solver",
+            "playSudoku",
+            "Sudoku board",
+            "Legal Sudoku"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 4,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "A recurring 2D-list homework problem (isLegalSudoku) across semesters; a specific assignment name few will think of under time pressure.",
+          "evidence": [
+            {
+              "url": "https://www.cs.cmu.edu/~112-n19/homeworks/hw2-2.html",
+              "type": "official",
+              "date": "2019",
+              "note": "Hw2-2 problem 5: isLegalSudoku(board)"
+            },
+            {
+              "url": "https://www.cs.cmu.edu/~112-m20/notes/hw5.html",
+              "type": "official",
+              "date": "2020",
+              "note": "Hw5: isLegalSudoku, drawSudokuBoard, playSudoku (N^2 x N^2 boards)"
+            },
+            {
+              "url": "https://www.cs.cmu.edu/~15112q-s25/homework/06/hw6.py",
+              "type": "official",
+              "date": "2025",
+              "note": "Spring 2025 (Qatar section) hw6 starter: isLegalSudoku, areLegalValues, isLegalRow"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Pyzo",
+          "aliases": [
+            "Pyzo IDE"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "The required 15-112 IDE for the first four weeks through about 2019, before CS Academy/VS Code; older students remember it.",
+          "evidence": [
+            {
+              "url": "https://www.cs.cmu.edu/~112-n19/notes/notes-getting-started.html",
+              "type": "official",
+              "date": "2019",
+              "note": "\"We require that everyone use Pyzo for the first 4 weeks of the course.\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "retierSuggestions": [],
+      "aliasSuggestions": [],
+      "rejected": [
+        {
+          "candidate": "Flood fill, N-Queens, Wordle, test functions",
+          "reason": "Not confirmed on a 2019+ 112 page in this pass, and 0 r/cmu mentions."
+        },
+        {
+          "candidate": "Kiro (IDE)",
+          "reason": "Already rejected (F26 Hw7 only); the 11 corpus hits for \"Kiro\" are unrelated."
+        }
+      ]
     },
     {
-     "canonical": "Pyzo",
-     "aliases": [
-      "Pyzo IDE"
-     ],
-     "verification": "verified",
-     "prevalence": {
-      "official": 1,
-      "studentPress": 0,
-      "reddit": 0,
-      "social": 0,
-      "news": 0,
-      "archive": 0,
-      "reference": 0,
-      "firstMonth": false
-     },
-     "suggestedTier": "tenured",
-     "tierRationale": "The required 15-112 IDE for the first four weeks through about 2019, before CS Academy/VS Code; older students remember it.",
-     "evidence": [
-      {
-       "url": "https://www.cs.cmu.edu/~112-n19/notes/notes-getting-started.html",
-       "type": "official",
-       "date": "2019",
-       "note": "\"We require that everyone use Pyzo for the first 4 weeks of the course.\""
-      }
-     ],
-     "humanTier": null,
-     "humanStatus": null,
-     "humanNotes": ""
-    }
-   ],
-   "retierSuggestions": [],
-   "aliasSuggestions": [],
-   "rejected": [
-    {
-     "candidate": "Flood fill, N-Queens, Wordle, test functions",
-     "reason": "Not confirmed on a 2019+ 112 page in this pass, and 0 r/cmu mentions."
+      "id": "x5-research-centers",
+      "q": "Name a CMU research center, lab, or institute (not an academic department)",
+      "status": "shipped",
+      "existingPrompt": "Name a CMU research center, lab, or institute (not an academic department)",
+      "inclusionRule": "A current CMU research center, institute, initiative or named lab (including joint centers CMU leads or co-runs) that is not a degree-granting academic department, as listed on an official CMU page; partner-led institutes where CMU is one member are excluded.",
+      "edgeCases": [
+        "The live list is already 180+ entries; only centres with their own official CMU page and a distinct name were added.",
+        "CMU Cloud Lab: existence is official (2021-2023 pages), but one r/cmu comment (2025-08) says it \"just went under\"; left single-source until its current status is checked."
+      ],
+      "gem": null,
+      "answers": [
+        {
+          "canonical": "Metro21: Smart Cities Institute",
+          "aliases": [
+            "Metro21",
+            "Metro 21",
+            "Metro21 Smart Cities Institute",
+            "Smart Cities Institute"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "University-wide smart-cities institute (founded 2010, institute since 2018); known to Heinz/CEE students, 0 r/cmu mentions.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/metro21/index.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Metro21: Smart Cities Institute home page"
+            },
+            {
+              "url": "https://engineering.cmu.edu/news-events/news/2018/03/02-metro21-launch.html",
+              "type": "official",
+              "date": "2018-03",
+              "note": "Launch of the Metro21 Smart Cities Institute"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "K&L Gates Initiative in Ethics and Computational Technologies",
+          "aliases": [
+            "K&L Gates Initiative",
+            "K and L Gates Initiative",
+            "K&L Gates Initiative in Ethics",
+            "Ethics and Computational Technologies"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Endowed AI-ethics initiative (2016 gift) that runs the K&L Gates Prize and an annual ethics-and-AI conference; deep cut.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/ethics-ai/",
+              "type": "official",
+              "date": "2026",
+              "note": "Home page of the K&L Gates Initiative in Ethics and Computational Technologies at CMU; 2026 events and prize"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Remaking Cities Institute",
+          "aliases": [
+            "RCI",
+            "Remaking Cities"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "School of Architecture urban-design research centre (2006); architecture students only.",
+          "evidence": [
+            {
+              "url": "https://www.architecture.cmu.edu/remaking-cities-institute",
+              "type": "official",
+              "date": "2026",
+              "note": "Current RCI page (cmu.edu/rci redirects here)"
+            },
+            {
+              "url": "https://www.cmu.edu/rci/about-the-institute/index.html",
+              "type": "official",
+              "date": "n.d.",
+              "note": "\"The Remaking Cities Institute was formed in 2006 ... research link between academic work and urban development\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Center for Building Performance and Diagnostics",
+          "aliases": [
+            "CBPD",
+            "Intelligent Workplace",
+            "Robert L. Preger Intelligent Workplace",
+            "Building Performance and Diagnostics"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Architecture research centre (NSF I/UCRC since 1992) that runs the Intelligent Workplace on Margaret Morrison; one r/cmu mention of the IW.",
+          "evidence": [
+            {
+              "url": "https://www.architecture.cmu.edu/cbpd",
+              "type": "official",
+              "date": "2026",
+              "note": "CBPD and the Robert L. Preger Intelligent Workplace"
+            },
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2013/february/feb1_architecturensfaward.html",
+              "type": "official",
+              "date": "2013-02",
+              "note": "CBPD wins NSF Alexander Schwarzkopf Prize"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1mrix5b/",
+              "type": "reddit",
+              "date": "2025-08",
+              "note": "\"the two brilliant minds at the Intelligent Workplace\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Carnegie Mellon University Cloud Lab",
+          "aliases": [
+            "CMU Cloud Lab",
+            "Cloud Lab",
+            "Carnegie Mellon Cloud Lab"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 3,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "First university cloud lab (with Emerald Cloud Lab, Bakery Square area); 3 r/cmu mentions. Current status unclear: one 2025 comment says it went under.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/mcs/research/cloud-lab/index.html",
+              "type": "official",
+              "date": "2023",
+              "note": "MCS Cloud Lab page"
+            },
+            {
+              "url": "https://www.cmu.edu/chemistry/news-events/2021/0830_cloud-lab-partnership.html",
+              "type": "official",
+              "date": "2021-08",
+              "note": "CMU and Emerald Cloud Lab to build the first university cloud lab"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1mjew5l/comment/n7cdvg6/",
+              "type": "reddit",
+              "date": "2025-08",
+              "note": "\"the huge CMU cloud lab that just went under?\" (needs checking)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": "verified",
+          "humanNotes": "Approved by owner 2026-12-11 (generous criteria)"
+        }
+      ],
+      "retierSuggestions": [],
+      "aliasSuggestions": [],
+      "rejected": [
+        {
+          "candidate": "Pittsburgh Quantum Institute",
+          "reason": "Pitt-led multi-university institute; excluded by the partner-led rule (one r/cmu mention)."
+        },
+        {
+          "candidate": "Disruptive Health Technology Institute",
+          "reason": "cmu.edu/dhti returns 404; current status not confirmed."
+        },
+        {
+          "candidate": "TechSpark",
+          "reason": "College of Engineering makerspace, not a research centre (37 r/cmu docs; fits a makerspace/study prompt instead)."
+        },
+        {
+          "candidate": "Greek Quad, Quality of Life Technology Center",
+          "reason": "QoLT centre ended (not current); no source found for a current page."
+        }
+      ]
     },
     {
-     "candidate": "Kiro (IDE)",
-     "reason": "Already rejected (F26 Hw7 only); the 11 corpus hits for \"Kiro\" are unrelated."
-    }
-   ]
-  },
-  {
-   "id": "x5-research-centers",
-   "q": "Name a CMU research center, lab, or institute (not an academic department)",
-   "status": "proposed",
-   "existingPrompt": "Name a CMU research center, lab, or institute (not an academic department)",
-   "inclusionRule": "A current CMU research center, institute, initiative or named lab (including joint centers CMU leads or co-runs) that is not a degree-granting academic department, as listed on an official CMU page; partner-led institutes where CMU is one member are excluded.",
-   "edgeCases": [
-    "The live list is already 180+ entries; only centres with their own official CMU page and a distinct name were added.",
-    "CMU Cloud Lab: existence is official (2021-2023 pages), but one r/cmu comment (2025-08) says it \"just went under\"; left single-source until its current status is checked."
-   ],
-   "gem": null,
-   "answers": [
-    {
-     "canonical": "Metro21: Smart Cities Institute",
-     "aliases": [
-      "Metro21",
-      "Metro 21",
-      "Metro21 Smart Cities Institute",
-      "Smart Cities Institute"
-     ],
-     "verification": "verified",
-     "prevalence": {
-      "official": 3,
-      "studentPress": 0,
-      "reddit": 0,
-      "social": 0,
-      "news": 0,
-      "archive": 0,
-      "reference": 0,
-      "firstMonth": false
-     },
-     "suggestedTier": "tenured",
-     "tierRationale": "University-wide smart-cities institute (founded 2010, institute since 2018); known to Heinz/CEE students, 0 r/cmu mentions.",
-     "evidence": [
-      {
-       "url": "https://www.cmu.edu/metro21/index.html",
-       "type": "official",
-       "date": "2026",
-       "note": "Metro21: Smart Cities Institute home page"
-      },
-      {
-       "url": "https://engineering.cmu.edu/news-events/news/2018/03/02-metro21-launch.html",
-       "type": "official",
-       "date": "2018-03",
-       "note": "Launch of the Metro21 Smart Cities Institute"
-      }
-     ],
-     "humanTier": null,
-     "humanStatus": null,
-     "humanNotes": ""
+      "id": "x5-professors",
+      "q": "Name a CMU professor students know from class",
+      "status": "shipped",
+      "existingPrompt": "Name a CMU professor students know from class",
+      "inclusionRule": "A CMU faculty member who has taught an undergraduate course at CMU since 2018 (including emeriti), by full name or surname; teaching staff only, no students.",
+      "edgeCases": [
+        "All 654 instructors in research/data/soc-instructors.json already match a live answer by full name or surname.",
+        "Famous robotics/ML faculty who mostly teach graduate courses (Choset, Kitani, Pathak, Talwalkar, Salakhutdinov) were not added: no 2018+ undergraduate (<600) offering confirmed."
+      ],
+      "gem": null,
+      "answers": [
+        {
+          "canonical": "Chris Atkeson",
+          "aliases": [
+            "Christopher Atkeson",
+            "Atkeson",
+            "Christopher G. Atkeson"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 2,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Teaches 16-299 Introduction to Feedback Control Systems (undergraduate); r/cmu discusses his 16-299 in 2025. Also the roboticist behind Baymax's inflatable-robot inspiration.",
+          "evidence": [
+            {
+              "url": "https://www.cs.cmu.edu/~cga/controls-intro-22/",
+              "type": "official",
+              "date": "2022",
+              "note": "16-299 Intro to Feedback Control Systems, Instructor: Chris Atkeson"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1kcn0dn/comment/mqjtl4e/",
+              "type": "reddit",
+              "date": "2025-05",
+              "note": "\"16299 seems hard, but does Atkeson just make it seem easy\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "retierSuggestions": [],
+      "aliasSuggestions": [],
+      "rejected": [
+        {
+          "candidate": "Howie Choset, Kris Kitani, Deepak Pathak, Ameet Talwalkar, Virginia Smith",
+          "reason": "Mentioned on r/cmu only as research advisers or for graduate courses; no 2018+ undergraduate course confirmed in this pass."
+        }
+      ]
     },
     {
-     "canonical": "K&L Gates Initiative in Ethics and Computational Technologies",
-     "aliases": [
-      "K&L Gates Initiative",
-      "K and L Gates Initiative",
-      "K&L Gates Initiative in Ethics",
-      "Ethics and Computational Technologies"
-     ],
-     "verification": "verified",
-     "prevalence": {
-      "official": 1,
-      "studentPress": 0,
-      "reddit": 0,
-      "social": 0,
-      "news": 0,
-      "archive": 0,
-      "reference": 0,
-      "firstMonth": false
-     },
-     "suggestedTier": "tenured",
-     "tierRationale": "Endowed AI-ethics initiative (2016 gift) that runs the K&L Gates Prize and an annual ethics-and-AI conference; deep cut.",
-     "evidence": [
-      {
-       "url": "https://www.cmu.edu/ethics-ai/",
-       "type": "official",
-       "date": "2026",
-       "note": "Home page of the K&L Gates Initiative in Ethics and Computational Technologies at CMU; 2026 events and prize"
-      }
-     ],
-     "humanTier": null,
-     "humanStatus": null,
-     "humanNotes": ""
+      "id": "x5-media",
+      "q": "Name a movie, TV show, book, musical or game that features CMU, was filmed there, or was born there",
+      "status": "shipped",
+      "existingPrompt": "Name a movie, TV show, book, musical or game that features CMU, was filmed there, or was born there",
+      "inclusionRule": "A published film, TV series, book, stage musical, comic or video game that (a) was filmed on CMU property, (b) names CMU or gives a character a CMU history, or (c) was created at CMU as student or faculty work and became widely known; merely employing CMU alumni does not count.",
+      "edgeCases": [
+        "Prior runs already searched film/TV exhaustively; the only gaps found are clause (c) works.",
+        "EteRNA is also an answer on another prompt (inventions); it is still a game and fits here like the ESP Game."
+      ],
+      "gem": null,
+      "answers": [
+        {
+          "canonical": "EteRNA",
+          "aliases": [
+            "Eterna",
+            "Eterna game"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "RNA-folding \"game with a purpose\" built by CMU and Stanford scientists (Adrien Treuille); same family as the live ESP Game.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/EteRNA",
+              "type": "reference",
+              "date": "2026",
+              "note": "\"developed by scientists at Carnegie Mellon University and Stanford University\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Unified Theories of Cognition",
+          "aliases": [
+            "Unified Theories of Cognition book"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Allen Newell's 1990 book (CMU faculty) setting out the Soar cognitive architecture; a classic in cognitive science, deep cut for students.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Unified_Theories_of_Cognition",
+              "type": "reference",
+              "date": "2026",
+              "note": "\"a 1990 book by Allen Newell\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "retierSuggestions": [],
+      "aliasSuggestions": [],
+      "rejected": [
+        {
+          "candidate": "Adventureland",
+          "reason": "Search summary claimed CMU filming; the Post-Gazette page it pointed to only covers Smart People. Still rejected (Kennywood)."
+        },
+        {
+          "candidate": "Unnamed 2011 Warner Bros. shoot at SEI and Mellon Institute",
+          "reason": "Piper names no film; it is The Dark Knight Rises (already freshman)."
+        }
+      ]
     },
     {
-     "canonical": "Remaking Cities Institute",
-     "aliases": [
-      "RCI",
-      "Remaking Cities"
-     ],
-     "verification": "verified",
-     "prevalence": {
-      "official": 2,
-      "studentPress": 0,
-      "reddit": 0,
-      "social": 0,
-      "news": 0,
-      "archive": 0,
-      "reference": 0,
-      "firstMonth": false
-     },
-     "suggestedTier": "tenured",
-     "tierRationale": "School of Architecture urban-design research centre (2006); architecture students only.",
-     "evidence": [
-      {
-       "url": "https://www.architecture.cmu.edu/remaking-cities-institute",
-       "type": "official",
-       "date": "2026",
-       "note": "Current RCI page (cmu.edu/rci redirects here)"
-      },
-      {
-       "url": "https://www.cmu.edu/rci/about-the-institute/index.html",
-       "type": "official",
-       "date": "n.d.",
-       "note": "\"The Remaking Cities Institute was formed in 2006 ... research link between academic work and urban development\""
-      }
-     ],
-     "humanTier": null,
-     "humanStatus": null,
-     "humanNotes": ""
+      "id": "x5-hunt",
+      "q": "Name something inside Hunt Library",
+      "status": "shipped",
+      "existingPrompt": "Name something inside Hunt Library",
+      "inclusionRule": "A named space, floor, facility, service desk, collection, cafe, artwork or lendable-equipment service physically inside Hunt Library (including the IDeATe basement), current per library and IDeATe pages.",
+      "edgeCases": [
+        "library.cmu.edu/visit/hunt re-read: every listed space is live.",
+        "Redhawk Coffee rejected: one r/cmu comment places it on Hunt's first floor, but other posts put it in Scaife Hall."
+      ],
+      "gem": null,
+      "answers": [
+        {
+          "canonical": "Massage chair",
+          "aliases": [
+            "Massage chairs",
+            "Hunt massage chair"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 2,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "One r/cmu comment says there is a massage chair on Hunt 3rd floor; another student says they could not find one. Needs a human check.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1fb7wef/comment/lmmaf0a/",
+              "type": "reddit",
+              "date": "2024-09",
+              "note": "\"There is a massage chair in hunt library 3rd floor\""
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1f70z9b/comment/ll685jt/",
+              "type": "reddit",
+              "date": "2024-09",
+              "note": "\"Someone mentioned there's a massage chair in the library I don't see that\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": "verified",
+          "humanNotes": "Approved by owner 2026-12-11 (generous criteria)"
+        }
+      ],
+      "retierSuggestions": [],
+      "aliasSuggestions": [],
+      "rejected": [
+        {
+          "candidate": "Redhawk Coffee",
+          "reason": "Located in Scaife Hall per r/cmu (\"No redhawk throughout summer in Scaife hall\"); a single comment's Hunt placement is wrong."
+        },
+        {
+          "candidate": "Global Communication Center",
+          "reason": "Location not confirmed (no room/building found)."
+        }
+      ]
     },
     {
-     "canonical": "Center for Building Performance and Diagnostics",
-     "aliases": [
-      "CBPD",
-      "Intelligent Workplace",
-      "Robert L. Preger Intelligent Workplace",
-      "Building Performance and Diagnostics"
-     ],
-     "verification": "verified",
-     "prevalence": {
-      "official": 2,
-      "studentPress": 0,
-      "reddit": 1,
-      "social": 0,
-      "news": 0,
-      "archive": 0,
-      "reference": 0,
-      "firstMonth": false
-     },
-     "suggestedTier": "tenured",
-     "tierRationale": "Architecture research centre (NSF I/UCRC since 1992) that runs the Intelligent Workplace on Margaret Morrison; one r/cmu mention of the IW.",
-     "evidence": [
-      {
-       "url": "https://www.architecture.cmu.edu/cbpd",
-       "type": "official",
-       "date": "2026",
-       "note": "CBPD and the Robert L. Preger Intelligent Workplace"
-      },
-      {
-       "url": "https://www.cmu.edu/news/stories/archives/2013/february/feb1_architecturensfaward.html",
-       "type": "official",
-       "date": "2013-02",
-       "note": "CBPD wins NSF Alexander Schwarzkopf Prize"
-      },
-      {
-       "url": "https://www.reddit.com/r/cmu/comments/1mrix5b/",
-       "type": "reddit",
-       "date": "2025-08",
-       "note": "\"the two brilliant minds at the Intelligent Workplace\""
-      }
-     ],
-     "humanTier": null,
-     "humanStatus": null,
-     "humanNotes": ""
+      "id": "x5-lecture-halls",
+      "q": "Name a CMU lecture hall, auditorium or theater (by name or room number)",
+      "status": "shipped",
+      "existingPrompt": "Name a CMU lecture hall, auditorium or theater (by name or room number)",
+      "inclusionRule": "A named or numbered room on the Pittsburgh campus that holds lectures, large classes, performances or big student-org meetings.",
+      "edgeCases": [
+        "Counted every \"<building> <room>\" mention in r/cmu and captured social since 2023-12: only Tepper 3801 (23 social posts) is missing; HH 1305 is a 60-seat classroom and TEP 2610/2701/3808 are flexible-seat rooms of 48-79.",
+        "Tepper 3801 capacity is blank in the Registrar list (classrooms.pdf), so it fits the x4 org-meeting rule but not the stricter 75-fixed-seat rule."
+      ],
+      "gem": null,
+      "answers": [
+        {
+          "canonical": "Tepper 3801",
+          "aliases": [
+            "TEP 3801",
+            "Tepper Quad 3801",
+            "Tepper Building 3801",
+            "Tepper Hall 3801"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 23,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "23 captured Instagram posts from at least four orgs (TMA, UEA/Scottie Ventures, UCC, CMBA/TUREC) hold GBMs, workshops and case finals there, more than any room but Tepper 2700; Registrar lists it as a Tepper classroom without a capacity.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/es/docs/classrooms.pdf",
+              "type": "official",
+              "date": "2026-01",
+              "note": "TEP 3801, TSB/BUS, CLASSROOM (capacity blank)"
+            },
+            {
+              "url": "https://www.instagram.com/cmu_tfg/",
+              "type": "social",
+              "date": "2026",
+              "note": "Org posts: \"TEP 3801 6-7 PM\", \"FINAL PRESENTATION: 11/23 Tepper 3801\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": "verified",
+          "humanNotes": "Approved by owner 2026-12-11 (generous criteria)"
+        }
+      ],
+      "retierSuggestions": [],
+      "aliasSuggestions": [],
+      "rejected": [
+        {
+          "candidate": "HH 1305, TEP 2610, TEP 2701, TEP 3808",
+          "reason": "Ordinary classrooms (60 fixed; 48-79 flexible per Registrar list), 4-5 social mentions each."
+        }
+      ]
     },
     {
-     "canonical": "Carnegie Mellon University Cloud Lab",
-     "aliases": [
-      "CMU Cloud Lab",
-      "Cloud Lab",
-      "Carnegie Mellon Cloud Lab"
-     ],
-     "verification": "single-source",
-     "prevalence": {
-      "official": 3,
-      "studentPress": 0,
-      "reddit": 3,
-      "social": 0,
-      "news": 0,
-      "archive": 0,
-      "reference": 0,
-      "firstMonth": false
-     },
-     "suggestedTier": "tenured",
-     "tierRationale": "First university cloud lab (with Emerald Cloud Lab, Bakery Square area); 3 r/cmu mentions. Current status unclear: one 2025 comment says it went under.",
-     "evidence": [
-      {
-       "url": "https://www.cmu.edu/mcs/research/cloud-lab/index.html",
-       "type": "official",
-       "date": "2023",
-       "note": "MCS Cloud Lab page"
-      },
-      {
-       "url": "https://www.cmu.edu/chemistry/news-events/2021/0830_cloud-lab-partnership.html",
-       "type": "official",
-       "date": "2021-08",
-       "note": "CMU and Emerald Cloud Lab to build the first university cloud lab"
-      },
-      {
-       "url": "https://www.reddit.com/r/cmu/comments/1mjew5l/comment/n7cdvg6/",
-       "type": "reddit",
-       "date": "2025-08",
-       "note": "\"the huge CMU cloud lab that just went under?\" (needs checking)"
-      }
-     ],
-     "humanTier": null,
-     "humanStatus": null,
-     "humanNotes": ""
+      "id": "x5-cuc-rooms",
+      "q": "Name a room or space inside the Cohon University Center",
+      "status": "shipped",
+      "existingPrompt": "Name a room or space inside the Cohon University Center",
+      "inclusionRule": "A named room, facility or permanent service inside the Cohon University Center.",
+      "edgeCases": [
+        "The two exercise studios have official names (Askwith Kenner, Keeler); proposed as aliases of the live \"Group exercise studio\" rather than new answers so one typed studio name cannot double-score.",
+        "\"Giving Wall\" is two edits from the live pool alias \"Diving well\" and currently fuzzy-scores as Swimming pool; once added, the exact match wins, but run npm test after shipping to make sure the near-collision check passes."
+      ],
+      "gem": null,
+      "answers": [
+        {
+          "canonical": "Giving Wall",
+          "aliases": [
+            "Free shelf",
+            "Free stuff shelf",
+            "CUC Giving Wall",
+            "UC Giving Wall"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 5,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Free-swap shelf in the CUC lower level beside the mail pickup / Tartan Ink; described by several independent r/cmu commenters (2023-2025).",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/18kclvd/comment/kdql3vt/",
+              "type": "reddit",
+              "date": "2023-12",
+              "note": "\"There's a giving wall underneath CUC (near Tartan Ink)\""
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/18kclvd/comment/kdtgiz6/",
+              "type": "reddit",
+              "date": "2023-12",
+              "note": "\"theres a giving wall beside the mail pickup in cuc basement\""
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1kw5yqn/comment/muezcbw/",
+              "type": "reddit",
+              "date": "2025-05",
+              "note": "\"the free shelf/giving wall in the basement of UC\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "retierSuggestions": [],
+      "aliasSuggestions": [
+        {
+          "answer": "Group exercise studio",
+          "add": [
+            "Askwith Kenner Exercise Studio",
+            "Kenner Exercise Studio",
+            "Kenner Studio",
+            "Kenner",
+            "Keeler Exercise Studio",
+            "Keeler Studio",
+            "Keeler"
+          ],
+          "evidence": "https://www.cmu.edu/cohon-university-center/wellness-facilities/studio-space/index.html : \"Askwith Kenner Exercise Studio\" and \"Keeler Exercise Studio\", both on the CUC second floor near the Fitness Center; r/cmu 2023-04 lists \"UC Kenner, UC Keeler\" as bookable dance-practice spaces"
+        }
+      ],
+      "rejected": [],
+      "liveFlags": [
+        "Giving Wall is two letters from the pool alias \"Diving well\"; exact match wins once added, but re-run npm test."
+      ]
     }
-   ],
-   "retierSuggestions": [],
-   "aliasSuggestions": [],
-   "rejected": [
-    {
-     "candidate": "Pittsburgh Quantum Institute",
-     "reason": "Pitt-led multi-university institute; excluded by the partner-led rule (one r/cmu mention)."
-    },
-    {
-     "candidate": "Disruptive Health Technology Institute",
-     "reason": "cmu.edu/dhti returns 404; current status not confirmed."
-    },
-    {
-     "candidate": "TechSpark",
-     "reason": "College of Engineering makerspace, not a research centre (37 r/cmu docs; fits a makerspace/study prompt instead)."
-    },
-    {
-     "candidate": "Greek Quad, Quality of Life Technology Center",
-     "reason": "QoLT centre ended (not current); no source found for a current page."
-    }
-   ]
-  },
-  {
-   "id": "x5-professors",
-   "q": "Name a CMU professor students know from class",
-   "status": "proposed",
-   "existingPrompt": "Name a CMU professor students know from class",
-   "inclusionRule": "A CMU faculty member who has taught an undergraduate course at CMU since 2018 (including emeriti), by full name or surname; teaching staff only, no students.",
-   "edgeCases": [
-    "All 654 instructors in research/data/soc-instructors.json already match a live answer by full name or surname.",
-    "Famous robotics/ML faculty who mostly teach graduate courses (Choset, Kitani, Pathak, Talwalkar, Salakhutdinov) were not added: no 2018+ undergraduate (<600) offering confirmed."
-   ],
-   "gem": null,
-   "answers": [
-    {
-     "canonical": "Chris Atkeson",
-     "aliases": [
-      "Christopher Atkeson",
-      "Atkeson",
-      "Christopher G. Atkeson"
-     ],
-     "verification": "verified",
-     "prevalence": {
-      "official": 1,
-      "studentPress": 0,
-      "reddit": 2,
-      "social": 0,
-      "news": 0,
-      "archive": 0,
-      "reference": 0,
-      "firstMonth": false
-     },
-     "suggestedTier": "tenured",
-     "tierRationale": "Teaches 16-299 Introduction to Feedback Control Systems (undergraduate); r/cmu discusses his 16-299 in 2025. Also the roboticist behind Baymax's inflatable-robot inspiration.",
-     "evidence": [
-      {
-       "url": "https://www.cs.cmu.edu/~cga/controls-intro-22/",
-       "type": "official",
-       "date": "2022",
-       "note": "16-299 Intro to Feedback Control Systems, Instructor: Chris Atkeson"
-      },
-      {
-       "url": "https://www.reddit.com/r/cmu/comments/1kcn0dn/comment/mqjtl4e/",
-       "type": "reddit",
-       "date": "2025-05",
-       "note": "\"16299 seems hard, but does Atkeson just make it seem easy\""
-      }
-     ],
-     "humanTier": null,
-     "humanStatus": null,
-     "humanNotes": ""
-    }
-   ],
-   "retierSuggestions": [],
-   "aliasSuggestions": [],
-   "rejected": [
-    {
-     "candidate": "Howie Choset, Kris Kitani, Deepak Pathak, Ameet Talwalkar, Virginia Smith",
-     "reason": "Mentioned on r/cmu only as research advisers or for graduate courses; no 2018+ undergraduate course confirmed in this pass."
-    }
-   ]
-  },
-  {
-   "id": "x5-media",
-   "q": "Name a movie, TV show, book, musical or game that features CMU, was filmed there, or was born there",
-   "status": "proposed",
-   "existingPrompt": "Name a movie, TV show, book, musical or game that features CMU, was filmed there, or was born there",
-   "inclusionRule": "A published film, TV series, book, stage musical, comic or video game that (a) was filmed on CMU property, (b) names CMU or gives a character a CMU history, or (c) was created at CMU as student or faculty work and became widely known; merely employing CMU alumni does not count.",
-   "edgeCases": [
-    "Prior runs already searched film/TV exhaustively; the only gaps found are clause (c) works.",
-    "EteRNA is also an answer on another prompt (inventions); it is still a game and fits here like the ESP Game."
-   ],
-   "gem": null,
-   "answers": [
-    {
-     "canonical": "EteRNA",
-     "aliases": [
-      "Eterna",
-      "Eterna game"
-     ],
-     "verification": "verified",
-     "prevalence": {
-      "official": 0,
-      "studentPress": 0,
-      "reddit": 0,
-      "social": 0,
-      "news": 0,
-      "archive": 0,
-      "reference": 1,
-      "firstMonth": false
-     },
-     "suggestedTier": "tenured",
-     "tierRationale": "RNA-folding \"game with a purpose\" built by CMU and Stanford scientists (Adrien Treuille); same family as the live ESP Game.",
-     "evidence": [
-      {
-       "url": "https://en.wikipedia.org/wiki/EteRNA",
-       "type": "reference",
-       "date": "2026",
-       "note": "\"developed by scientists at Carnegie Mellon University and Stanford University\""
-      }
-     ],
-     "humanTier": null,
-     "humanStatus": null,
-     "humanNotes": ""
-    },
-    {
-     "canonical": "Unified Theories of Cognition",
-     "aliases": [
-      "Unified Theories of Cognition book"
-     ],
-     "verification": "verified",
-     "prevalence": {
-      "official": 0,
-      "studentPress": 0,
-      "reddit": 0,
-      "social": 0,
-      "news": 0,
-      "archive": 0,
-      "reference": 1,
-      "firstMonth": false
-     },
-     "suggestedTier": "tenured",
-     "tierRationale": "Allen Newell's 1990 book (CMU faculty) setting out the Soar cognitive architecture; a classic in cognitive science, deep cut for students.",
-     "evidence": [
-      {
-       "url": "https://en.wikipedia.org/wiki/Unified_Theories_of_Cognition",
-       "type": "reference",
-       "date": "2026",
-       "note": "\"a 1990 book by Allen Newell\""
-      }
-     ],
-     "humanTier": null,
-     "humanStatus": null,
-     "humanNotes": ""
-    }
-   ],
-   "retierSuggestions": [],
-   "aliasSuggestions": [],
-   "rejected": [
-    {
-     "candidate": "Adventureland",
-     "reason": "Search summary claimed CMU filming; the Post-Gazette page it pointed to only covers Smart People. Still rejected (Kennywood)."
-    },
-    {
-     "candidate": "Unnamed 2011 Warner Bros. shoot at SEI and Mellon Institute",
-     "reason": "Piper names no film; it is The Dark Knight Rises (already freshman)."
-    }
-   ]
-  },
-  {
-   "id": "x5-hunt",
-   "q": "Name something inside Hunt Library",
-   "status": "proposed",
-   "existingPrompt": "Name something inside Hunt Library",
-   "inclusionRule": "A named space, floor, facility, service desk, collection, cafe, artwork or lendable-equipment service physically inside Hunt Library (including the IDeATe basement), current per library and IDeATe pages.",
-   "edgeCases": [
-    "library.cmu.edu/visit/hunt re-read: every listed space is live.",
-    "Redhawk Coffee rejected: one r/cmu comment places it on Hunt's first floor, but other posts put it in Scaife Hall."
-   ],
-   "gem": null,
-   "answers": [
-    {
-     "canonical": "Massage chair",
-     "aliases": [
-      "Massage chairs",
-      "Hunt massage chair"
-     ],
-     "verification": "unverified",
-     "prevalence": {
-      "official": 0,
-      "studentPress": 0,
-      "reddit": 2,
-      "social": 0,
-      "news": 0,
-      "archive": 0,
-      "reference": 0,
-      "firstMonth": false
-     },
-     "suggestedTier": "tenured",
-     "tierRationale": "One r/cmu comment says there is a massage chair on Hunt 3rd floor; another student says they could not find one. Needs a human check.",
-     "evidence": [
-      {
-       "url": "https://www.reddit.com/r/cmu/comments/1fb7wef/comment/lmmaf0a/",
-       "type": "reddit",
-       "date": "2024-09",
-       "note": "\"There is a massage chair in hunt library 3rd floor\""
-      },
-      {
-       "url": "https://www.reddit.com/r/cmu/comments/1f70z9b/comment/ll685jt/",
-       "type": "reddit",
-       "date": "2024-09",
-       "note": "\"Someone mentioned there's a massage chair in the library I don't see that\""
-      }
-     ],
-     "humanTier": null,
-     "humanStatus": null,
-     "humanNotes": ""
-    }
-   ],
-   "retierSuggestions": [],
-   "aliasSuggestions": [],
-   "rejected": [
-    {
-     "candidate": "Redhawk Coffee",
-     "reason": "Located in Scaife Hall per r/cmu (\"No redhawk throughout summer in Scaife hall\"); a single comment's Hunt placement is wrong."
-    },
-    {
-     "candidate": "Global Communication Center",
-     "reason": "Location not confirmed (no room/building found)."
-    }
-   ]
-  },
-  {
-   "id": "x5-lecture-halls",
-   "q": "Name a CMU lecture hall, auditorium or theater (by name or room number)",
-   "status": "proposed",
-   "existingPrompt": "Name a CMU lecture hall, auditorium or theater (by name or room number)",
-   "inclusionRule": "A named or numbered room on the Pittsburgh campus that holds lectures, large classes, performances or big student-org meetings.",
-   "edgeCases": [
-    "Counted every \"<building> <room>\" mention in r/cmu and captured social since 2023-12: only Tepper 3801 (23 social posts) is missing; HH 1305 is a 60-seat classroom and TEP 2610/2701/3808 are flexible-seat rooms of 48-79.",
-    "Tepper 3801 capacity is blank in the Registrar list (classrooms.pdf), so it fits the x4 org-meeting rule but not the stricter 75-fixed-seat rule."
-   ],
-   "gem": null,
-   "answers": [
-    {
-     "canonical": "Tepper 3801",
-     "aliases": [
-      "TEP 3801",
-      "Tepper Quad 3801",
-      "Tepper Building 3801",
-      "Tepper Hall 3801"
-     ],
-     "verification": "single-source",
-     "prevalence": {
-      "official": 1,
-      "studentPress": 0,
-      "reddit": 0,
-      "social": 23,
-      "news": 0,
-      "archive": 0,
-      "reference": 0,
-      "firstMonth": false
-     },
-     "suggestedTier": "tenured",
-     "tierRationale": "23 captured Instagram posts from at least four orgs (TMA, UEA/Scottie Ventures, UCC, CMBA/TUREC) hold GBMs, workshops and case finals there, more than any room but Tepper 2700; Registrar lists it as a Tepper classroom without a capacity.",
-     "evidence": [
-      {
-       "url": "https://www.cmu.edu/es/docs/classrooms.pdf",
-       "type": "official",
-       "date": "2026-01",
-       "note": "TEP 3801, TSB/BUS, CLASSROOM (capacity blank)"
-      },
-      {
-       "url": "https://www.instagram.com/cmu_tfg/",
-       "type": "social",
-       "date": "2026",
-       "note": "Org posts: \"TEP 3801 6-7 PM\", \"FINAL PRESENTATION: 11/23 Tepper 3801\""
-      }
-     ],
-     "humanTier": null,
-     "humanStatus": null,
-     "humanNotes": ""
-    }
-   ],
-   "retierSuggestions": [],
-   "aliasSuggestions": [],
-   "rejected": [
-    {
-     "candidate": "HH 1305, TEP 2610, TEP 2701, TEP 3808",
-     "reason": "Ordinary classrooms (60 fixed; 48-79 flexible per Registrar list), 4-5 social mentions each."
-    }
-   ]
-  },
-  {
-   "id": "x5-cuc-rooms",
-   "q": "Name a room or space inside the Cohon University Center",
-   "status": "proposed",
-   "existingPrompt": "Name a room or space inside the Cohon University Center",
-   "inclusionRule": "A named room, facility or permanent service inside the Cohon University Center.",
-   "edgeCases": [
-    "The two exercise studios have official names (Askwith Kenner, Keeler); proposed as aliases of the live \"Group exercise studio\" rather than new answers so one typed studio name cannot double-score.",
-    "\"Giving Wall\" is two edits from the live pool alias \"Diving well\" and currently fuzzy-scores as Swimming pool; once added, the exact match wins, but run npm test after shipping to make sure the near-collision check passes."
-   ],
-   "gem": null,
-   "answers": [
-    {
-     "canonical": "Giving Wall",
-     "aliases": [
-      "Free shelf",
-      "Free stuff shelf",
-      "CUC Giving Wall",
-      "UC Giving Wall"
-     ],
-     "verification": "verified",
-     "prevalence": {
-      "official": 0,
-      "studentPress": 0,
-      "reddit": 5,
-      "social": 0,
-      "news": 0,
-      "archive": 0,
-      "reference": 0,
-      "firstMonth": false
-     },
-     "suggestedTier": "tenured",
-     "tierRationale": "Free-swap shelf in the CUC lower level beside the mail pickup / Tartan Ink; described by several independent r/cmu commenters (2023-2025).",
-     "evidence": [
-      {
-       "url": "https://www.reddit.com/r/cmu/comments/18kclvd/comment/kdql3vt/",
-       "type": "reddit",
-       "date": "2023-12",
-       "note": "\"There's a giving wall underneath CUC (near Tartan Ink)\""
-      },
-      {
-       "url": "https://www.reddit.com/r/cmu/comments/18kclvd/comment/kdtgiz6/",
-       "type": "reddit",
-       "date": "2023-12",
-       "note": "\"theres a giving wall beside the mail pickup in cuc basement\""
-      },
-      {
-       "url": "https://www.reddit.com/r/cmu/comments/1kw5yqn/comment/muezcbw/",
-       "type": "reddit",
-       "date": "2025-05",
-       "note": "\"the free shelf/giving wall in the basement of UC\""
-      }
-     ],
-     "humanTier": null,
-     "humanStatus": null,
-     "humanNotes": ""
-    }
-   ],
-   "retierSuggestions": [],
-   "aliasSuggestions": [
-    {
-     "answer": "Group exercise studio",
-     "add": [
-      "Askwith Kenner Exercise Studio",
-      "Kenner Exercise Studio",
-      "Kenner Studio",
-      "Kenner",
-      "Keeler Exercise Studio",
-      "Keeler Studio",
-      "Keeler"
-     ],
-     "evidence": "https://www.cmu.edu/cohon-university-center/wellness-facilities/studio-space/index.html : \"Askwith Kenner Exercise Studio\" and \"Keeler Exercise Studio\", both on the CUC second floor near the Fitness Center; r/cmu 2023-04 lists \"UC Kenner, UC Keeler\" as bookable dance-practice spaces"
-    }
-   ],
-   "rejected": [],
-   "liveFlags": [
-    "Giving Wall is two letters from the pool alias \"Diving well\"; exact match wins once added, but re-run npm test."
-   ]
-  }
- ]
+  ]
 }

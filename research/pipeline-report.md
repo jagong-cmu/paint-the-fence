@@ -1,46 +1,89 @@
 # Pipeline report
 
-Run 2026-12-06 (applied). Gate: 16+ verified answers, a verified Freshman answer and exactly one verified gem; only verified answers ship.
+Run 2026-12-11 (applied). Gate: 16+ verified answers, a verified Freshman answer and exactly one verified gem; only verified answers ship.
 
-**Bank after the run:** 105 prompts (41 Pittsburgh), 12294 answers.
+**Bank after the run:** 104 prompts (41 Pittsburgh), 12626 answers.
 
-## New prompts that passed (3)
+## New prompts that passed (0)
 
-- `x3-firsts` Name a degree, department or course CMU was the first to offer: 22 answers (1 unverified left out)
-- `x3-turing-or-nobel` Name a Turing Award or Nobel Prize winner tied to CMU: 32 answers
-- `x3-streets` Name a street on or bordering CMU's Pittsburgh campus: 25 answers (3 unverified left out)
 
-## Merged into live prompts (29)
+## Merged into live prompts (75)
 
-- `x3-campus-residence` → Name a CMU residence hall or apartment: +1
-- `x3-campus-gates` → Name something inside (or attached to) the Gates Hillman Center: +4
-- `x3-campus-hunt` → Name something inside Hunt Library: +1
-- `x3-campus-cuc` → Name a room or space inside the Cohon University Center: +4 (1 unverified left out)
-- `x3-campus-outdoor` → Name an outdoor space on CMU's Pittsburgh campus: +3
-- `x3-campus-public-art` → Name a piece of public art or a monument on CMU's Pittsburgh campus: +1
-- `x3-campus-study` → Name a place to study at CMU: +1
-- `x3-campus-building` → Name a building on CMU's campus: +2
-- `x3-former-name` → Name a former name of CMU or one of its colleges, schools or buildings: +15
-- `x3-namesake` → Name a person something at CMU is named after: +4
-- `x3-campus-outside-pgh` → Name a CMU campus or location outside Pittsburgh: +1 (1 unverified left out)
-- `x3-andrew-carnegie` → Name something associated with Andrew Carnegie: +13
-- `x3-orgs-dance` → Name a CMU student dance group (past or present): +1
-- `x3-orgs-media` → Name a CMU student-run publication or media outlet (past or present): +1 (1 unverified left out)
-- `x3-orgs-performing` → Name a CMU music, a cappella, theater, or comedy group (not dance): +2
-- `x3-orgs-food-trucks` → Name a food truck that has served CMU's campus (past or present): +7
-- `x3-orgs-dining` → Name a CMU dining spot (past or present): +3 (1 unverified left out)
-- `x3-carnival-themes` → Name a Spring Carnival theme (any year): +9 (18 unverified left out)
-- `x3-carnival-concert-acts` → Name a musician or band that played a CMU Spring Carnival concert: +59 (5 unverified left out)
-- `x3-booth-terms` → Name a Booth term, role, category, or award: +4 (4 unverified left out)
-- `x3-carnival-sights` → Name something you see at Spring Carnival: +5 (5 unverified left out)
-- `x3-tradition` → Name a CMU tradition: +12 (1 unverified left out)
-- `x3-mascot-spirit` → Name a CMU mascot, symbol, or school-spirit thing: +0 (1 unverified left out)
-- `x3-voice-slang` → Name a piece of CMU slang or insider vocabulary: +14 (6 unverified left out)
-- `x3-voice-complaints` → Name something CMU students complain about: +8 (3 unverified left out)
-- `x3-voice-housing` → Name a CMU housing or res-life term: +5 (1 unverified left out)
-- `x3-voice-dining` → Name a CMU dining plan or a term from one: +1
-- `x3-voice-websites` → Name a website or system CMU students use: +10 (3 unverified left out)
-- `x3-voice-acronyms` → Name a CMU acronym or abbreviation: +23
+- `x5-a1-buildings` → Name a building on CMU's campus: +0
+- `x5-a1-residence` → Name a CMU residence hall or apartment: +0
+- `x5-a1-course` → Name a CMU course (number or name): +0
+- `x5-a1-invented` → Name something invented or pioneered at CMU: +3
+- `x5-a1-neighborhood` → Name a Pittsburgh neighborhood: +0
+- `x5-a1-bridge` → Name a Pittsburgh bridge: +1
+- `x5-a1-sports` → Name a Pittsburgh sports team (any sport, any era): +3
+- `x5-a1-pittsburghese` → Name a word or phrase of Pittsburghese: +4
+- `x5-a1-tradition` → Name a CMU tradition: +2
+- `x5-a1-carnegie` → Name something associated with Andrew Carnegie: +6
+- `x5-a1-alum` → Name a famous CMU alum or professor: +5
+- `x5-a1-food` → Name a Pittsburgh food (or one invented nearby): +1
+- `x5-a1-attraction` → Name a Pittsburgh museum or attraction: +4
+- `x5-mrn-characters` → Name a Mister Rogers' Neighborhood character: +13
+- `x5-acronyms` → Name a CMU acronym or abbreviation: +16
+- `x5-study-places` → Name a place to study at CMU: +2
+- `x5-dining` → Name a CMU dining spot (past or present): +13
+- `x5-pgh-streets` → Name a Pittsburgh street: +9
+- `x5-pgh-skyscrapers` → Name a Pittsburgh skyscraper or tower: +1
+- `x5-majors` → Name a CMU major: +0
+- `x5-complaints` → Name something CMU students complain about: +1
+- `x5-companies` → Name a company founded by CMU alumni or faculty: +13
+- `x5-15213-labs` → Name a 15-213 lab: +0
+- `x5-schenley` → Name something in or next to Schenley Park: +4
+- `x5-mascot-spirit` → Name a CMU mascot, symbol, or school-spirit thing: +2
+- `x5-pgh-invention` → Name something invented or first made in the Pittsburgh area: +6
+- `x5-pgh-famous` → Name a famous Pittsburgher: +7
+- `x5-kennywood-ride` → Name a Kennywood ride (past or present): +1
+- `x5-pgh-park` → Name a Pittsburgh-area park: +2
+- `x5-pgh-hospital` → Name a Pittsburgh-area hospital (past or present): +0
+- `x5-pgh-water` → Name a Pittsburgh-area river, creek, or island: +4
+- `x5-steelers` → Name a Pittsburgh Steelers player (any era): +8
+- `x5-penguins` → Name a Pittsburgh Penguins player (any era): +19
+- `x5-pirates` → Name a Pittsburgh Pirates player (any era): +20
+- `x5-pgh-film` → Name a movie or TV show filmed in Pittsburgh: +2
+- `x5-warhol` → Name an Andy Warhol work: +24
+- `x5-cmu-robot` → Name a robot built at CMU: +6
+- `x5-campus-outside` → Name a CMU campus or location outside Pittsburgh: +0
+- `x5-languages` → Name a programming language taught in a CMU course: +2
+- `x5-pgh-brands` → Name a Pittsburgh-based store, restaurant chain, or brand: +4
+- `x5-pgh-tv-radio` → Name a Pittsburgh TV or radio station: +14
+- `x5-pgh-news` → Name a Pittsburgh newspaper or news outlet (past or present): +6
+- `x5-pgh-breweries` → Name a Pittsburgh-area beer or brewery: +1
+- `x5-pgh-festivals` → Name a Pittsburgh festival, event, or seasonal tradition: +7
+- `x5-a5-bus-routes` → Name a Pittsburgh bus route or T line (number or name): +1
+- `x5-a5-steel-history` → Name something from Pittsburgh's steel-making history: +4
+- `x5-a5-companies` → Name a big company headquartered in the Pittsburgh area (past or present): +16
+- `x5-a5-suburbs` → Name a Pittsburgh suburb (outside city limits): +11
+- `x5-a5-highways` → Name a Pittsburgh-area highway or road: +6
+- `x5-a5-malls` → Name a Pittsburgh-area mall or shopping center (past or present): +3
+- `x5-a5-venues` → Name a Pittsburgh concert hall, theater, or music venue: +4
+- `x5-a5-stadiums` → Name a Pittsburgh stadium or arena (past or present): +2
+- `x5-a5-sports-moments` → Name a Pittsburgh sports moment, mascot, or symbol: +9
+- `x5-a5-college-nicknames` → Name a western Pennsylvania college team nickname (not CMU): +1
+- `x5-a5-mayors` → Name a Pittsburgh mayor (past or present): +0
+- `x5-a5-websites` → Name a website or system CMU students use: +7
+- `x5-a5-day-trips` → Name a Pennsylvania day trip from Pittsburgh: +3
+- `x5-112-topic` → Name a 15-112 topic, tool, or assignment: +2
+- `x5-research-centers` → Name a CMU research center, lab, or institute (not an academic department): +5
+- `x5-professors` → Name a CMU professor students know from class: +1
+- `x5-media` → Name a movie, TV show, book, musical or game that features CMU, was filmed there, or was born there: +2
+- `x5-hunt` → Name something inside Hunt Library: +1
+- `x5-lecture-halls` → Name a CMU lecture hall, auditorium or theater (by name or room number): +1
+- `x5-cuc-rooms` → Name a room or space inside the Cohon University Center: +1
+- `x5-former-names` → Name a former name of CMU or one of its colleges, schools or buildings: +1
+- `x5-eng-clubs` → Name a CMU student engineering, robotics, or tech club, team, or hackathon: +5
+- `x5-award-alumni` → Name a CMU alum who won an Oscar, Emmy, Grammy or Tony: +3
+- `x5-tech-founders` → Name a CMU alum who founded or led a tech company: +4
+- `x5-slang` → Name a piece of CMU slang or insider vocabulary: +1
+- `x5-food-trucks` → Name a food truck that has served CMU's campus (past or present): +1
+- `x5-housing-terms` → Name a CMU housing or res-life term: +0
+- `x5-buggy-terms` → Name a Buggy (Sweepstakes) term, role, or course feature: +0
+- `x5-gates-hillman` → Name something inside (or attached to) the Gates Hillman Center: +3
+- `x5-course-prefixes` → Name a CMU course-number prefix (the two digits before the dash, like 15 for CS): +0
+- `x5-academic-calendar` → Name a term from CMU's academic calendar, registration or grading: +1
 
 ## Did not pass (21)
 

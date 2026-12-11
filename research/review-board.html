@@ -293,7 +293,7 @@ function renderStats() {
 
 // ---------- board ----------
 function renderMain() {
-  if (!cur || !byId[cur]) { $('main').innerHTML = '<p class="empty">Pick a prompt on the left.</p>'; return; }
+  if (!cur || !byId[cur]) { $('main').innerHTML = `<p class="empty">${BASE.length ? 'Pick a prompt on the left.' : 'Nothing left to review.'}</p>`; return; }
   const v = view(cur), c = counts(v), iss = issues(v);
   const live = v.expands && byId[v.expands];
   const removed = v.answers.filter((a) => a.x);
@@ -601,7 +601,7 @@ async function boot() {
   byId = Object.fromEntries(BASE.map((b) => [b.id, b]));
   const cats = [...new Set(BASE.map((b) => b.cat))];
   $('cat').innerHTML += cats.map((c) => `<option value="${esc(c)}">${esc(CATS[c] || c)}</option>`).join('');
-  cur = byId[location.hash.slice(1)] ? location.hash.slice(1) : BASE.find((b) => b.src === 'research')?.id || BASE[0].id;
+  cur = byId[location.hash.slice(1)] ? location.hash.slice(1) : BASE.find((b) => b.src === 'research')?.id || BASE[0]?.id;
   renderFilters(); render();
   connect();
 }
