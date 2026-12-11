@@ -1,0 +1,1424 @@
+{
+ "category": "x5-audit-1",
+ "researchedAt": "2026-12-11",
+ "prompts": [
+  {
+   "id": "x5-a1-buildings",
+   "q": "Name a building on CMU's campus",
+   "status": "proposed",
+   "existingPrompt": "Name a building on CMU's campus",
+   "inclusionRule": "A named building (academic, administrative, athletic or residential) owned or operated by CMU on or next to its Pittsburgh campus, current or within living memory.",
+   "edgeCases": [
+    "No missing building found: the 2026 housing residence list and earlier campus-map passes (x2/x3) are fully covered. Only alias gaps found: dorm nicknames already accepted on the residence-hall prompt are missing here.",
+    "\"Maggie Mo\" not proposed here: on the residence prompt it means the Maggie Mo First-Year Houses, so here it would be ambiguous between Margaret Morrison Carnegie Hall and the apartments."
+   ],
+   "gem": null,
+   "answers": [],
+   "retierSuggestions": [
+    {
+     "answer": "East Campus Garage",
+     "from": "tenured",
+     "to": "grad",
+     "why": "38 r/cmu docs since 2020 mention \"East Campus Garage\"/\"ECG\" (parking, events), more than grad-tier Warner (17), Smith (16) or Scaife (15) in the Dec 9 corpus counts.",
+     "evidence": "https://www.reddit.com/r/cmu/comments/1kmq5cp/comment/msl1lhg/"
+    }
+   ],
+   "aliasSuggestions": [
+    {
+     "answer": "Residence on Fifth",
+     "add": [
+      "Rez",
+      "Rez on Fifth",
+      "Res on Fifth",
+      "Residence on 5th",
+      "Res on 5th"
+     ],
+     "evidence": "Same aliases already live on the residence-hall prompt; \"rez\" 60 r/cmu docs, \"res on fifth\" 26 (e.g. https://www.reddit.com/r/cmu/comments/1heyfr9/comment/m27caq6/). Typed \"Rez\" on this prompt currently scores 0."
+    },
+    {
+     "answer": "Fifth and Clyde",
+     "add": [
+      "Fifth Clyde",
+      "5th and Clyde",
+      "5th Clyde"
+     ],
+     "evidence": "Live aliases on the residence-hall prompt; https://www.cmu.edu/housing/our-communities/residences/index.html lists \"Fifth & Clyde Residence Hall\"; \"5th and Clyde\" currently misses here."
+    },
+    {
+     "answer": "Forbes Beeler Apartments",
+     "add": [
+      "Beeler"
+     ],
+     "evidence": "\"Beeler\" 105 r/cmu docs (e.g. https://www.reddit.com/r/cmu/comments/1llnwoq/comment/n0116sj/); already an alias on the residence prompt."
+    }
+   ],
+   "rejected": [
+    {
+     "candidate": "Webster Hall, Shirley Apartments, Shady Oak Apartments, Doherty Apartments",
+     "reason": "Leased/off-campus housing; kept on the residence-hall prompt only."
+    }
+   ]
+  },
+  {
+   "id": "x5-a1-residence",
+   "q": "Name a CMU residence hall or apartment",
+   "status": "proposed",
+   "existingPrompt": "Name a CMU residence hall or apartment",
+   "inclusionRule": "University-owned or university-leased undergraduate housing listed by CMU Housing, current or within the last ten years; official former names and student nicknames are aliases.",
+   "edgeCases": [
+    "Checked against https://www.cmu.edu/housing/our-communities/residences/index.html (fetched 2026-12-11): all 14 halls and 12 apartment buildings are already live. No new answers.",
+    "\"MoGa\" for Morewood Gardens: 0 corpus uses; not proposed."
+   ],
+   "gem": null,
+   "answers": [],
+   "retierSuggestions": [
+    {
+     "answer": "Welch House",
+     "from": "tenured",
+     "to": "grad",
+     "why": "\"Welch\" 20 r/cmu docs + 1 CMU Libraries post; above grad-tier Clyde House (11); students list it among the Hill dorms (\"Scobell, Boss, Welch\").",
+     "evidence": "https://www.reddit.com/r/cmu/comments/1k0pz5z/comment/mnfyct3/"
+    },
+    {
+     "answer": "Henderson House",
+     "from": "tenured",
+     "to": "grad",
+     "why": "\"Henderson\" 23 r/cmu docs; same Hill-house cluster as grad-tier Scobell (32).",
+     "evidence": "https://www.reddit.com/r/cmu/comments/1uhhdgp/comment/ovkzl0f/"
+    }
+   ],
+   "aliasSuggestions": [],
+   "rejected": []
+  },
+  {
+   "id": "x5-a1-course",
+   "q": "Name a CMU course (number or name)",
+   "status": "proposed",
+   "existingPrompt": "Name a CMU course (number or name)",
+   "inclusionRule": "An undergraduate-level (numbered below 600) CMU course that ran in the Schedule of Classes F25-S27, or a famous historical one; cross-listed and grad twins are aliases.",
+   "edgeCases": [
+    "Every sub-600 course in research/data/soc-courses.json not excluded by the courses.json rules (research, independent study, production prep, thesis...) is already live. Course numbers used 4+ times on r/cmu that miss (16-311, 85-211, 70-100, 85-241) are not in the F25-S27 SOC (psychology was renumbered to 85-1xx) and were rejected before.",
+    "Only nickname gaps found."
+   ],
+   "gem": null,
+   "answers": [],
+   "retierSuggestions": [],
+   "aliasSuggestions": [
+    {
+     "answer": "09-217 Organic Chemistry I",
+     "add": [
+      "Orgo",
+      "Orgo 1",
+      "Orgo I",
+      "Ochem",
+      "O-Chem"
+     ],
+     "evidence": "\"orgo\" 9 r/cmu docs (e.g. https://www.reddit.com/r/cmu/comments/11wc726/), \"ochem\"/\"o-chem\" 4. 09-219 Modern Organic Chemistry is the majors version; 09-217 is the common one."
+    },
+    {
+     "answer": "09-218 Organic Chemistry II",
+     "add": [
+      "Orgo 2",
+      "Orgo II"
+     ],
+     "evidence": "https://www.reddit.com/r/cmu/comments/15agmqb/comment/jtobrqo/ (\"try not to fall behind in orgo 2\")"
+    },
+    {
+     "answer": "18-447",
+     "add": [
+      "Comp Arch"
+     ],
+     "evidence": "\"comp arch\" 17 r/cmu docs (e.g. https://www.reddit.com/r/cmu/comments/jwgbrx/); currently misses while \"Computer Architecture\" hits."
+    }
+   ],
+   "rejected": [
+    {
+     "candidate": "16-311 Introduction to Robotics, 85-211 Cognitive Psychology, 85-241 Social Psychology, 70-100",
+     "reason": "Mentioned on r/cmu but not in the F25-S27 Schedule of Classes; would need a dated source that they still run."
+    },
+    {
+     "candidate": "\"Algos\" alias for 15-451",
+     "reason": "15 r/cmu uses but most mean algorithms in general."
+    }
+   ]
+  },
+  {
+   "id": "x5-a1-invented",
+   "q": "Name something invented or pioneered at CMU",
+   "status": "proposed",
+   "existingPrompt": "Name something invented or pioneered at CMU",
+   "inclusionRule": "A technology, system, algorithm, method, theory, product or first that an authoritative source says was created or first done by people working at CMU, Carnegie Tech or the Mellon Institute, as part of that work; not alumni inventions made elsewhere, not companies, not degrees or departments, and not ordinary robots.",
+   "edgeCases": [
+    "Hearsay-II / blackboard architecture: Wikipedia's Blackboard system page lists Hearsay-II as an early system but does not say it was first or tie it to CMU; left out again.",
+    "Beam search: Wikipedia credits the Harpy system (1976 CMU dissertation, Bruce Lowerre) as its first use; Harpy is an alias."
+   ],
+   "gem": null,
+   "answers": [
+    {
+     "canonical": "C0",
+     "aliases": [
+      "C0 language",
+      "C Naught",
+      "C-zero"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 16,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "grad",
+     "tierRationale": "Every 15-122 student writes C0 for half a semester, so CS students know it (16 r/cmu docs: \"15122 has its own coding language C0... designed by the professor\"); non-CS players will not think of it as an invention.",
+     "evidence": [
+      {
+       "url": "https://bitbucket.org/c0-lang/docs",
+       "type": "official",
+       "date": "2026",
+       "note": "C0 docs: a small safe subset of C augmented with contracts, developed for teaching 15-122 Principles of Imperative Computation at Carnegie Mellon University"
+      },
+      {
+       "url": "https://www.cs.cmu.edu/~15122-archive/n18/resources.html",
+       "type": "official",
+       "date": "2018",
+       "note": "15-122 course resources for C0"
+      },
+      {
+       "url": "https://www.reddit.com/r/cmu/comments/1bgectn/comment/kv6ub0x/",
+       "type": "reddit",
+       "date": "2024",
+       "note": "\"15122 has its own coding language C0 (closely related to C), designed by the professor\""
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Beam search",
+     "aliases": [
+      "Harpy",
+      "Harpy speech recognition system",
+      "Locus model of search"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "A standard algorithm in AI/NLP courses, but few students know it came from CMU speech research.",
+     "evidence": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Beam_search",
+       "type": "reference",
+       "date": "2026",
+       "note": "History: the Harpy Speech Recognition System, \"introduced in a 1976 dissertation\" (Carnegie Mellon, cited), was the first use of what was called beam search by 1977"
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Scribe",
+     "aliases": [
+      "Scribe markup language",
+      "Scribe document formatter"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Historical (1980) and obscure to students; a deep cut for people who know LaTeX history.",
+     "evidence": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Scribe_(markup_language)",
+       "type": "reference",
+       "date": "2026",
+       "note": "\"Scribe was designed and developed by Brian Reid of Carnegie Mellon University\"; his 1980 dissertation; \"LaTeX extends TeX with the descriptive markup ideas of Scribe\""
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    }
+   ],
+   "retierSuggestions": [],
+   "aliasSuggestions": [
+    {
+     "answer": "Self-driving car",
+     "add": [
+      "No Hands Across America"
+     ],
+     "evidence": "https://en.wikipedia.org/wiki/Navlab : \"In July 1995, the Navlab 5 team drove from Pittsburgh to San Diego in a proof-of-concept trip nicknamed \"No Hands Across America.\"\""
+    }
+   ],
+   "rejected": [
+    {
+     "candidate": "Hearsay-II / blackboard architecture",
+     "reason": "No source read says it was the first blackboard system or ties it to CMU."
+    },
+    {
+     "candidate": "Separation logic",
+     "reason": "Reynolds (CMU) with O'Hearn, Ishtiaq and Yang (London); multi-institution, like the rejected backpropagation."
+    },
+    {
+     "candidate": "Computational thinking",
+     "reason": "Popularised by Jeannette Wing at CMU in 2006, but the term is Papert's (1980); 'invented at CMU' overclaims."
+    },
+    {
+     "candidate": "HMM speech recognition (Bakers)",
+     "reason": "Wikipedia places it at CMU, but \"Speech recognition\" already scores as an alias of Sphinx."
+    }
+   ]
+  },
+  {
+   "id": "x5-a1-neighborhood",
+   "q": "Name a Pittsburgh neighborhood",
+   "status": "proposed",
+   "existingPrompt": "Name a Pittsburgh neighborhood",
+   "inclusionRule": "One of Pittsburgh's 90 official city neighborhoods, or a well-known named part of one; boroughs and townships outside the city do not count.",
+   "edgeCases": [
+    "All 90 official neighborhoods already score (checked one by one with judge()). No new answers.",
+    "Sugar Top / Schenley Heights for Upper Hill: the Wikipedia article read did not confirm them; not proposed."
+   ],
+   "gem": null,
+   "answers": [],
+   "retierSuggestions": [
+    {
+     "answer": "Shadyside",
+     "from": "upper",
+     "to": "freshman",
+     "why": "\"Shadyside\" 332 r/cmu docs, level with freshman Squirrel Hill (337) and above freshman Oakland (260); next-door neighborhood where most upper-class and grad students rent.",
+     "evidence": "https://www.reddit.com/r/cmu/comments/1y1c3bl/comment/19sxorrh4656q/"
+    }
+   ],
+   "aliasSuggestions": [],
+   "rejected": [
+    {
+     "candidate": "Sugar Top / Schenley Heights / Herron Hill (Upper Hill aliases)",
+     "reason": "Not confirmed in the source read."
+    },
+    {
+     "candidate": "S'liberty as an East Liberty alias",
+     "reason": "0 corpus uses; it is already an answer on the Pittsburghese prompt."
+    }
+   ]
+  },
+  {
+   "id": "x5-a1-bridge",
+   "q": "Name a Pittsburgh bridge",
+   "status": "proposed",
+   "existingPrompt": "Name a Pittsburgh bridge",
+   "inclusionRule": "A named bridge (road, rail or foot) in Pittsburgh or Allegheny County, current or demolished, listed on Wikipedia's List of bridges of Pittsburgh or with its own article.",
+   "edgeCases": [
+    "BUG: 8 live tenured answers are written as slash-joined names (\"Hulton Bridge/Jonathon Hulton Bridge\"). judge() normalises the whole slash string as one name, so typing \"Hulton Bridge\", \"Tarentum Bridge\", \"Neville Island Bridge\", \"Elizabeth Bridge\" or \"Monongahela City Bridge\" scores 0 today. The alias suggestions split them; better still, rewrite each with | separators.",
+    "Davis Avenue Bridge (Brighton Heights) and the Union Bridge (1875-1907): no Wikipedia article reachable (404); not proposed."
+   ],
+   "gem": null,
+   "answers": [
+    {
+     "canonical": "Brady Street Bridge",
+     "aliases": [
+      "Brady Street",
+      "Brady St Bridge"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Demolished in 1978 and replaced by the Birmingham Bridge; known to local history buffs only.",
+     "evidence": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Brady_Street_Bridge",
+       "type": "reference",
+       "date": "2026",
+       "note": "Monongahela River bridge, opened 1896, closed 1976, blasted into the river 1978; replaced by the Birmingham Bridge"
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    }
+   ],
+   "retierSuggestions": [],
+   "aliasSuggestions": [
+    {
+     "answer": "Hulton Bridge",
+     "add": [
+      "Hulton"
+     ],
+     "evidence": "Slash-joined live name never matches; judge(\"Hulton Bridge\") misses today."
+    }
+   ],
+   "rejected": [
+    {
+     "candidate": "Davis Avenue Bridge",
+     "reason": "No article found (Wikipedia 404); unverified."
+    },
+    {
+     "candidate": "Union Bridge (1875-1907)",
+     "reason": "No article found (Wikipedia 404); unverified."
+    }
+   ]
+  },
+  {
+   "id": "x5-a1-sports",
+   "q": "Name a Pittsburgh sports team (any sport, any era)",
+   "status": "proposed",
+   "existingPrompt": "Name a Pittsburgh sports team (any sport, any era)",
+   "inclusionRule": "A professional, semi-pro, amateur club or college varsity team based in Pittsburgh, current or defunct, named on Wikipedia's Sports in Pittsburgh article or with its own article.",
+   "edgeCases": [
+    "Compared with the team list on Wikipedia's Sports in Pittsburgh (first 100k characters): only the pre-1876 amateur baseball clubs and the two rugby clubs that merged into the Forge were missing.",
+    "\"Enterprise\" and \"Olympics\" (the other two pre-1876 baseball clubs) are too generic to be answers.",
+    "Corpus check: \"Tartans\" counts are inflated by students calling themselves Tartans, so no retier for Carnegie Mellon Tartans."
+   ],
+   "gem": null,
+   "answers": [
+    {
+     "canonical": "Pittsburgh Highlanders",
+     "aliases": [
+      "Highlanders"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Amateur rugby club, merged into the Forge in 2018; deep cut.",
+     "evidence": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Sports_in_Pittsburgh",
+       "type": "reference",
+       "date": "2026",
+       "note": "\"The club formed in 2018 when the Pittsburgh City RC and the Pittsburgh Highlanders combined to form the Forge.\""
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Pittsburgh City RC",
+     "aliases": [
+      "Pittsburgh City Rugby Club",
+      "Pittsburgh City Rugby"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Same as above.",
+     "evidence": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Sports_in_Pittsburgh",
+       "type": "reference",
+       "date": "2026",
+       "note": "Merged with the Highlanders into Pittsburgh Forge Rugby Club (2018)."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Pittsburgh Xanthas",
+     "aliases": [
+      "Xanthas"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "1870s amateur baseball club; almost nobody will know it.",
+     "evidence": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Sports_in_Pittsburgh",
+       "type": "reference",
+       "date": "2026",
+       "note": "\"Prior to 1876, there were three amateur Pittsburgh baseball teams - the Enterprise, the Xanthas, and the Olympics\""
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    }
+   ],
+   "retierSuggestions": [],
+   "aliasSuggestions": [],
+   "rejected": [
+    {
+     "candidate": "Pittsburgh Knights (esports)",
+     "reason": "Still no Wikipedia article (404)."
+    },
+    {
+     "candidate": "Enterprise / Olympics (pre-1876 baseball clubs)",
+     "reason": "Generic words; ambiguous as typed answers."
+    }
+   ]
+  },
+  {
+   "id": "x5-a1-pittsburghese",
+   "q": "Name a word or phrase of Pittsburghese",
+   "status": "proposed",
+   "existingPrompt": "Name a word or phrase of Pittsburghese",
+   "inclusionRule": "A word, phrase, pronunciation spelling or grammar feature given as Pittsburghese / Western Pennsylvania English in the Wikipedia article or a comparable dialect source.",
+   "edgeCases": [
+    "Compared with the full vocabulary and grammar lists of Wikipedia's Pittsburgh English (fetched 2026-12-11): all vocabulary is live; three grammar features were missing, plus the ret/rid/ridd variants of redd up.",
+    "\"Hoagie\" is live at tenured though x2-pgh1 rejected it as Philadelphia-origin; Wikipedia does list it, so it is left alone."
+   ],
+   "gem": null,
+   "answers": [
+    {
+     "canonical": "Leave him go",
+     "aliases": [
+      "Leave it go",
+      "Leave and let reversal",
+      "Let the book on the table"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Grammar feature; only dialect buffs would type it.",
+     "evidence": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Pittsburgh_English",
+       "type": "reference",
+       "date": "2026",
+       "note": "Grammar: reversed leave and let, \"Leave him go outside\" and \"Let the book on the table.\""
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Punctual whenever",
+     "aliases": [
+      "Whenever"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Grammar feature (whenever = at the time that); deep cut.",
+     "evidence": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Pittsburgh_English",
+       "type": "reference",
+       "date": "2026",
+       "note": "\"My mother, whenever she passed away, she had pneumonia.\""
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "The butter's all",
+     "aliases": [
+      "All gone all",
+      "It's all"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Grammar feature (all = all gone); deep cut.",
+     "evidence": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Pittsburgh_English",
+       "type": "reference",
+       "date": "2026",
+       "note": "\"the butter's all\" means the butter is gone"
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Jitney",
+     "aliases": [
+      "Jitneys",
+      "Jitney cab"
+     ],
+     "verification": "single-source",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 1,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Local word for an unlicensed Hill District cab (and August Wilson's play); not on the Wikipedia dialect list, and the word is used elsewhere in the US.",
+     "evidence": [
+      {
+       "url": "https://www.pghcitypaper.com/news/pittsburghs-jitneys-were-lyft-and-ubers-analog-ancestors-28614185",
+       "type": "news",
+       "date": "n.d.",
+       "note": "City Paper: Pittsburgh jitneys, unlicensed cabs serving the Hill District"
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    }
+   ],
+   "retierSuggestions": [],
+   "aliasSuggestions": [
+    {
+     "answer": "Redd up",
+     "add": [
+      "Ret"
+     ],
+     "evidence": "https://en.wikipedia.org/wiki/Pittsburgh_English : \"redd up (also ret, rid, ridd, redd out)\"; \"Rid up\" already fuzzy-matches."
+    }
+   ],
+   "rejected": [
+    {
+     "candidate": "Pittsburgh toilet",
+     "reason": "A Pittsburgh basement fixture, not a dialect word."
+    },
+    {
+     "candidate": "Pixburgh / Picksburgh",
+     "reason": "No dialect source read; 0 corpus uses."
+    }
+   ]
+  },
+  {
+   "id": "x5-a1-tradition",
+   "q": "Name a CMU tradition",
+   "status": "proposed",
+   "existingPrompt": "Name a CMU tradition",
+   "inclusionRule": "A recurring CMU-wide or long-running campus event, ritual or custom (annual or semesterly) that students or alumni recognise by name; one-off org events and generic org socials do not count.",
+   "edgeCases": [
+    "TartanHacks was a lead in traditions.json (search budget ran out); now supported by ScottyLabs' own posts and several r/cmu threads.",
+    "ECE Day is live; SCS Day, its older SCS counterpart, was missing."
+   ],
+   "gem": null,
+   "answers": [
+    {
+     "canonical": "SCS Day",
+     "aliases": [
+      "School of Computer Science Day",
+      "SCS Day talent show"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 2,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "grad",
+     "tierRationale": "Annual since about 2003 with a talent show and Faculty Feud; known to SCS students, less so to others.",
+     "evidence": [
+      {
+       "url": "https://www.cs.cmu.edu/~scsday/",
+       "type": "official",
+       "date": "2026",
+       "note": "Official SCS Day site: annual celebration with talent show, games, faculty battle, T-shirts"
+      },
+      {
+       "url": "https://www.cmu.edu/admission/stories/archives/2026/july/my-experience-at-scs-day",
+       "type": "official",
+       "date": "2026-07",
+       "note": "Admissions student blog: \"My experience at SCS Day\""
+      },
+      {
+       "url": "https://www.reddit.com/r/cmu/comments/16u6wa8/comment/k2jvvz5/",
+       "type": "reddit",
+       "date": "2023",
+       "note": "\"merch you can find at various SCS social events (like SCS day)\""
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "TartanHacks",
+     "aliases": [
+      "Tartan Hacks",
+      "TartanHacks hackathon"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 13,
+      "social": 9,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "grad",
+     "tierRationale": "Annual ScottyLabs hackathon each February; 13 r/cmu docs and 9 Instagram posts, mostly CS/engineering students.",
+     "evidence": [
+      {
+       "url": "https://www.instagram.com/cmu.scottylabs/p/DgqPBbgJaA2/",
+       "type": "social",
+       "date": "2026",
+       "note": "ScottyLabs: \"Registration for TartanHacks 2027 is officially OPEN!! Join us on February 5-6\""
+      },
+      {
+       "url": "https://www.reddit.com/r/cmu/comments/106rjb4/",
+       "type": "reddit",
+       "date": "2023-01",
+       "note": "\"Tartanhacks Registration is Open! ... Tartanhacks 2023\""
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    }
+   ],
+   "retierSuggestions": [],
+   "aliasSuggestions": [],
+   "rejected": [
+    {
+     "candidate": "HackCMU",
+     "reason": "No CMU source calls it a tradition."
+    },
+    {
+     "candidate": "Polar Plunge",
+     "reason": "0 corpus uses; still no source."
+    },
+    {
+     "candidate": "Faculty Feud",
+     "reason": "Part of SCS Day, not a separate tradition."
+    }
+   ]
+  },
+  {
+   "id": "x5-a1-carnegie",
+   "q": "Name something associated with Andrew Carnegie",
+   "status": "proposed",
+   "existingPrompt": "Name something associated with Andrew Carnegie",
+   "inclusionRule": "A person, place, company, institution, work, idea or thing that a reference source ties directly to Andrew Carnegie (his life, family, businesses, writing or philanthropy).",
+   "edgeCases": [
+    "\"The man who dies thus rich dies disgraced\" is the famous line from Wealth (1889), but the Gospel of Wealth article read does not quote it, so it is marked unverified."
+   ],
+   "gem": null,
+   "answers": [
+    {
+     "canonical": "Vertical integration",
+     "aliases": [
+      "Vertically integrated",
+      "Vertical integration of steel"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "grad",
+     "tierRationale": "The textbook business-class fact about Carnegie (Tepper/economics students meet it), but few will reach for it under time pressure.",
+     "evidence": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Andrew_Carnegie",
+       "type": "reference",
+       "date": "2026",
+       "note": "\"The second was in his vertical integration of all suppliers of raw materials.\""
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Carnegie International",
+     "aliases": [
+      "Carnegie International exhibition"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Art exhibition at the Carnegie Museum of Art; art students may know it.",
+     "evidence": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Carnegie_International",
+       "type": "reference",
+       "date": "2026",
+       "note": "\"first organized at the behest of industrialist and philanthropist Andrew Carnegie on November 5, 1896, in Pittsburgh\""
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Autobiography of Andrew Carnegie",
+     "aliases": [
+      "His autobiography",
+      "Carnegie autobiography",
+      "Autobiography"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Published 1920; rarely read by students.",
+     "evidence": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Andrew_Carnegie",
+       "type": "reference",
+       "date": "2026",
+       "note": "\"In his autobiography, Carnegie writes about the hardships he had to endure with this new job\""
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "George Lauder",
+     "aliases": [
+      "Lauder"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Cousin and business partner; deep cut.",
+     "evidence": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Andrew_Carnegie",
+       "type": "reference",
+       "date": "2026",
+       "note": "\"Lauder's son, also named George Lauder, grew up with Carnegie and later became his business partner in the United States.\""
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "William Carnegie",
+     "aliases": [],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "His father, a Dunfermline handloom weaver; deep cut. (\"His father\" not added: one edit from the live alias \"His mother\".)",
+     "evidence": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Andrew_Carnegie",
+       "type": "reference",
+       "date": "2026",
+       "note": "\"William Carnegie had a successful weaving business and owned multiple looms.\""
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "The man who dies rich dies disgraced",
+     "aliases": [
+      "The man who dies thus rich dies disgraced",
+      "Dies rich dies disgraced"
+     ],
+     "verification": "unverified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "His most-quoted line; needs a source that quotes it from Wealth (1889).",
+     "evidence": [
+      {
+       "url": "https://en.wikipedia.org/wiki/The_Gospel_of_Wealth",
+       "type": "reference",
+       "date": "2026",
+       "note": "Article read does not contain the line; closest passage: \"By taxing estates heavily at death the State marks its condemnation of the selfish millionaire's unworthy life.\""
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    }
+   ],
+   "retierSuggestions": [],
+   "aliasSuggestions": [],
+   "rejected": [
+    {
+     "candidate": "Duquesne Works",
+     "reason": "Not in the part of the Andrew Carnegie article read."
+    },
+    {
+     "candidate": "\"The International\" alias for Carnegie International",
+     "reason": "Too generic."
+    }
+   ]
+  },
+  {
+   "id": "x5-a1-alum",
+   "q": "Name a famous CMU alum or professor",
+   "status": "proposed",
+   "existingPrompt": "Name a famous CMU alum or professor",
+   "inclusionRule": "A person widely known outside CMU (or, for professors, known to most students) who studied at Carnegie Tech/CMU for at least a term or held a faculty post there, per Wikipedia or an official CMU page.",
+   "edgeCases": [
+    "Kathleen Marshall (Rob Marshall's sister) is NOT a CMU alum: Wikipedia says she graduated from Smith College in 1985. Not proposed.",
+    "Professor picks follow the precedent set by live Kosbie, Stehlik, Loh and Kolter; ranked by r/cmu mentions (Iliano 45, Pavlo 16-19, Harchol-Balter ~15 vs Kosbie 50, Loh 12, Stehlik 6)."
+   ],
+   "gem": null,
+   "answers": [
+    {
+     "canonical": "Iliano Cervesato",
+     "aliases": [
+      "Iliano",
+      "Cervesato"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 45,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "upper",
+     "tierRationale": "15-122 instructor; 45 r/cmu docs, almost as many as upper-tier Kosbie (50). Upper because the lower tier wins when torn, though non-CS players may not know him.",
+     "evidence": [
+      {
+       "url": "https://www.cs.cmu.edu/~15122/",
+       "type": "official",
+       "date": "2026-fall",
+       "note": "15-122 Principles of Imperative Computation course page lists Iliano Cervesato as instructor"
+      },
+      {
+       "url": "https://www.reddit.com/r/cmu/comments/1qc6kqg/comment/nzggbbo/",
+       "type": "reddit",
+       "date": "2026",
+       "note": "\"I had Iliano and enjoyed the course\""
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Andy Pavlo",
+     "aliases": [
+      "Pavlo",
+      "Andrew Pavlo"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 16,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "grad",
+     "tierRationale": "Database professor (15-445), famous online for his lecture videos; 16 r/cmu docs (\"holy cow its pavlo himself\"), above grad-tier Loh (12) and Stehlik (6).",
+     "evidence": [
+      {
+       "url": "https://www.cs.cmu.edu/~pavlo/",
+       "type": "official",
+       "date": "2026",
+       "note": "\"Associate Professor with Indefinite Tenure of Databaseology\", Computer Science Department"
+      },
+      {
+       "url": "https://www.reddit.com/r/cmu/comments/1exylou/comment/lja8sv6/",
+       "type": "reddit",
+       "date": "2024",
+       "note": "\"holy cow its pavlo himself\""
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Mor Harchol-Balter",
+     "aliases": [
+      "Harchol-Balter",
+      "Harchol"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 15,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "grad",
+     "tierRationale": "Teaches 15-259 Probability and Computing and wrote its textbook; about 15 r/cmu docs.",
+     "evidence": [
+      {
+       "url": "https://www.cs.cmu.edu/~harchol/",
+       "type": "official",
+       "date": "2026",
+       "note": "Bruce J. Nelson Professor of Computer Science; has taught 15-259 Probability and Computing most semesters since 2004"
+      },
+      {
+       "url": "https://www.reddit.com/r/cmu/comments/1h71xkg/comment/m1n3hws/",
+       "type": "reddit",
+       "date": "2024",
+       "note": "\"I chose 15-259 because I heard such great things about it (such as the teaching, Mor is amazing)\""
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Chris Messina",
+     "aliases": [
+      "Messina",
+      "Hashtag inventor"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Proposed the hashtag in 2007; a fun fact few students know (0 corpus mentions).",
+     "evidence": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Chris_Messina_(inventor)",
+       "type": "reference",
+       "date": "2026",
+       "note": "\"He graduated from Carnegie Mellon University in 2003 with a BA in Communication Design.\"; known for proposing the hashtag"
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Deborah Kass",
+     "aliases": [
+      "Kass"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Pop artist (OY/YO), BFA Painting at CMU; deep cut.",
+     "evidence": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Deborah_Kass",
+       "type": "reference",
+       "date": "2026",
+       "note": "Kass \"received her BFA in Painting at Carnegie Mellon University\""
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    }
+   ],
+   "retierSuggestions": [],
+   "aliasSuggestions": [],
+   "rejected": [
+    {
+     "candidate": "Kathleen Marshall",
+     "reason": "Smith College 1985, not CMU (Wikipedia)."
+    },
+    {
+     "candidate": "\"Mor\" alias for Harchol-Balter",
+     "reason": "Three letters, too generic."
+    },
+    {
+     "candidate": "Mike Taylor (15-112 co-instructor)",
+     "reason": "Name too generic; 1 corpus use."
+    },
+    {
+     "candidate": "Todd Mowry, Guy Blelloch, Steven Rudich, Frank Pfenning",
+     "reason": "0-4 r/cmu mentions each; not famous beyond their courses."
+    }
+   ]
+  },
+  {
+   "id": "x5-a1-food",
+   "q": "Name a Pittsburgh food (or one invented nearby)",
+   "status": "proposed",
+   "existingPrompt": "Name a Pittsburgh food (or one invented nearby)",
+   "inclusionRule": "A dish, drink or branded food strongly associated with Pittsburgh by a food guide or encyclopedia, or invented in the Pittsburgh area.",
+   "edgeCases": [
+    "SCORING BUG: typing \"fries\" scores the scotty answer (Dirty O fries) through its alias \"O fries\" (one edit away). Suggest dropping the \"O fries\" alias (keep \"Dirty O\", \"The O\", \"Dirty O fries\").",
+    "Compared with Wikipedia's Cuisine of Pittsburgh list: only the boilermaker was missing; Essie's is the Original Hot Dog Shop's name (alias)."
+   ],
+   "gem": null,
+   "answers": [
+    {
+     "canonical": "Boilermaker",
+     "aliases": [
+      "Beer and a shot",
+      "Shot and a beer"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Beer with a whiskey shot; drunk everywhere, but Wikipedia lists it under Pittsburgh with Iron City (the Imp-n-Arn is live already).",
+     "evidence": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Cuisine_of_Pittsburgh",
+       "type": "reference",
+       "date": "2026",
+       "note": "Iron City Beer entry: \"with a shot of whiskey, a boilermaker; with a shot of Imperial, an imp-n-arn.\""
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    }
+   ],
+   "retierSuggestions": [],
+   "aliasSuggestions": [
+    {
+     "answer": "Dirty O fries",
+     "add": [
+      "Essie's",
+      "Essie's Original Hot Dog Shop"
+     ],
+     "evidence": "https://en.wikipedia.org/wiki/Cuisine_of_Pittsburgh : \"Essie's Original Hot Dog shop: an Oakland staple since 1960. Closed permanently in 2020\""
+    }
+   ],
+   "rejected": [
+    {
+     "candidate": "Mineo's / Aiello's pizza",
+     "reason": "0 corpus uses; restaurants rather than a food."
+    },
+    {
+     "candidate": "Isaly's (alias)",
+     "reason": "Ambiguous between chipped chopped ham and the Klondike bar, both live."
+    },
+    {
+     "candidate": "Italian sausage",
+     "reason": "On the Wikipedia list but not distinctively Pittsburgh."
+    }
+   ]
+  },
+  {
+   "id": "x5-a1-attraction",
+   "q": "Name a Pittsburgh museum or attraction",
+   "status": "proposed",
+   "existingPrompt": "Name a Pittsburgh museum or attraction",
+   "inclusionRule": "A museum, landmark, park, venue or visitor attraction in Pittsburgh or its near suburbs that has its own encyclopedia article or is described in one.",
+   "edgeCases": [
+    "Concert halls and theatres (Byham, Stage AE, Pittsburgh Playhouse) were left to the separate venue prompt.",
+    "Flagstaff Hill has no Wikipedia article of its own; the Schenley Park article describes it."
+   ],
+   "gem": null,
+   "answers": [
+    {
+     "canonical": "Flagstaff Hill",
+     "aliases": [
+      "Flagstaff",
+      "Flagstaff Hill Schenley Park"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 20,
+      "social": 2,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "grad",
+     "tierRationale": "The hill across from Phipps where students go for summer movies and picnics; 20 r/cmu docs.",
+     "evidence": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Schenley_Park",
+       "type": "reference",
+       "date": "2026",
+       "note": "\"Across from the Phipps Conservatory is Flagstaff Hill, a popular place to watch outdoor movies in the summer.\""
+      },
+      {
+       "url": "https://www.reddit.com/r/cmu/comments/15k8hhz/comment/jv7wdb7/",
+       "type": "reddit",
+       "date": "2023",
+       "note": "\"If you hang out near Flagstaff Hill, you'll likely see a few of them\""
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Forbes Field wall",
+     "aliases": [
+      "Forbes Field",
+      "Forbes Field outfield wall",
+      "Mazeroski's wall",
+      "Maz wall"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Surviving outfield wall on Pitt's campus, a mile from CMU; mostly baseball fans know it.",
+     "evidence": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Forbes_Field",
+       "type": "reference",
+       "date": "2026",
+       "note": "The wall still stands beside Posvar Hall on Pitt's campus; fans gather there each October 13 to replay the 1960 World Series finale"
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Church Brew Works",
+     "aliases": [],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 1,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Brewpub in a former church in Lawrenceville; 21+ students only.",
+     "evidence": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Church_Brew_Works",
+       "type": "reference",
+       "date": "2026",
+       "note": "A brewpub in a renovated former Roman Catholic church at 3525 Liberty Avenue, Lawrenceville"
+      },
+      {
+       "url": "https://www.reddit.com/r/cmu/comments/1cn92fn/comment/li8airo/",
+       "type": "reddit",
+       "date": "2024",
+       "note": "\"Church Brew Works (located in an old church)\""
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Hartwood Acres",
+     "aliases": [
+      "Hartwood Acres Park",
+      "Hartwood",
+      "Hartwood Acres Mansion"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "County park and Tudor mansion 10 miles north of Downtown; known for summer concerts, rarely visited by students.",
+     "evidence": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Hartwood_Acres_Park",
+       "type": "reference",
+       "date": "2026",
+       "note": "\"a 629-acre county park in Allegheny County\"... \"sited 10 miles northeast of Downtown Pittsburgh\""
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    }
+   ],
+   "retierSuggestions": [],
+   "aliasSuggestions": [],
+   "rejected": [
+    {
+     "candidate": "Byham Theater, Stage AE, Pittsburgh Playhouse, Petersen Events Center",
+     "reason": "Venues; left to the concert hall and theater prompt."
+    },
+    {
+     "candidate": "Just Ducky Tours",
+     "reason": "Not checked in a source this run."
+    }
+   ]
+  }
+ ]
+}

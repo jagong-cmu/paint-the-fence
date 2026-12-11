@@ -1,0 +1,2851 @@
+{
+ "category": "x5-audit-2",
+ "researchedAt": "2026-12-11",
+ "prompts": [
+  {
+   "id": "x5-mrn-characters",
+   "q": "Name a Mister Rogers' Neighborhood character",
+   "status": "proposed",
+   "existingPrompt": "Name a Mister Rogers' Neighborhood character",
+   "inclusionRule": "A character who appeared on Mister Rogers' Neighborhood (1968-2001), in the Neighborhood of Make-Believe or the 'real' neighborhood, as listed on Wikipedia or the Neighborhood Archive.",
+   "edgeCases": [
+    "Wikipedia's character-list page now 404s; the cast list in the main article and the Neighborhood of Make-Believe article were diffed against the live list.",
+    "Crossover visitors from other shows (Big Bird, Arthur Read) are not proposed.",
+    "King Thursday, Grampy Hodie and the Platypus grandparents come only from the Neighborhood of Make-Believe article; Nana/Dada Platypus and Kevin Wendell Gorilla were left out for lack of context."
+   ],
+   "gem": null,
+   "answers": [
+    {
+     "canonical": "King Thursday",
+     "aliases": [],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Minor Make-Believe character (relative of King Friday named in the Make-Believe character list); as deep as the tenured puppets already listed.",
+     "evidence": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Neighborhood_of_Make-Believe",
+       "type": "reference",
+       "date": "read 2026-12",
+       "note": "relative of King Friday named in the Make-Believe character list"
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Grampy Hodie",
+     "aliases": [],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Minor Make-Believe character (Donkey Hodie's grandfather); as deep as the tenured puppets already listed.",
+     "evidence": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Neighborhood_of_Make-Believe",
+       "type": "reference",
+       "date": "read 2026-12",
+       "note": "Donkey Hodie's grandfather"
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Grandma Nell Platypus",
+     "aliases": [
+      "Grandma Platypus"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Minor Make-Believe character (Platypus family grandparent); as deep as the tenured puppets already listed.",
+     "evidence": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Neighborhood_of_Make-Believe",
+       "type": "reference",
+       "date": "read 2026-12",
+       "note": "Platypus family grandparent"
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Grandpa Tom Platypus",
+     "aliases": [
+      "Grandpa Platypus"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Minor Make-Believe character (Platypus family grandparent); as deep as the tenured puppets already listed.",
+     "evidence": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Neighborhood_of_Make-Believe",
+       "type": "reference",
+       "date": "read 2026-12",
+       "note": "Platypus family grandparent"
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Bob Brown",
+     "aliases": [],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Recurring human neighbor (marionette maker, co-proprietor of Bob's Marionette Theater next door to Mr. Rogers' house); only devoted viewers would name them, level with Elsie Neal and Mr. Appel at tenured.",
+     "evidence": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Mister_Rogers%27_Neighborhood",
+       "type": "reference",
+       "date": "read 2026-12",
+       "note": "Characters section: marionette maker, co-proprietor of Bob's Marionette Theater next door to Mr. Rogers' house"
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Tony Chiroldes",
+     "aliases": [],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Recurring human neighbor (proprietor of Tony's toy, book and costume shop); only devoted viewers would name them, level with Elsie Neal and Mr. Appel at tenured.",
+     "evidence": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Mister_Rogers%27_Neighborhood",
+       "type": "reference",
+       "date": "read 2026-12",
+       "note": "Characters section: proprietor of Tony's toy, book and costume shop"
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Joey Hollingsworth",
+     "aliases": [],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Recurring human neighbor (tap dancer in the real world and Make-Believe); only devoted viewers would name them, level with Elsie Neal and Mr. Appel at tenured.",
+     "evidence": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Mister_Rogers%27_Neighborhood",
+       "type": "reference",
+       "date": "read 2026-12",
+       "note": "Characters section: tap dancer in the real world and Make-Believe"
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Jewel Walker",
+     "aliases": [],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Recurring human neighbor (mime artist); only devoted viewers would name them, level with Elsie Neal and Mr. Appel at tenured.",
+     "evidence": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Mister_Rogers%27_Neighborhood",
+       "type": "reference",
+       "date": "read 2026-12",
+       "note": "Characters section: mime artist"
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Gladys Schenk",
+     "aliases": [],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Recurring human neighbor (employee at Brockett's Bakery); only devoted viewers would name them, level with Elsie Neal and Mr. Appel at tenured.",
+     "evidence": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Mister_Rogers%27_Neighborhood",
+       "type": "reference",
+       "date": "read 2026-12",
+       "note": "Characters section: employee at Brockett's Bakery"
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Jose Cisneros",
+     "aliases": [],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Recurring human neighbor (runs the counter at Brockett's Bakery); only devoted viewers would name them, level with Elsie Neal and Mr. Appel at tenured.",
+     "evidence": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Mister_Rogers%27_Neighborhood",
+       "type": "reference",
+       "date": "read 2026-12",
+       "note": "Characters section: runs the counter at Brockett's Bakery"
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Sergio Pinto",
+     "aliases": [],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Recurring human neighbor (Brockett's Bakery counter; taught Mr. Rogers Spanish words); only devoted viewers would name them, level with Elsie Neal and Mr. Appel at tenured.",
+     "evidence": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Mister_Rogers%27_Neighborhood",
+       "type": "reference",
+       "date": "read 2026-12",
+       "note": "Characters section: Brockett's Bakery counter; taught Mr. Rogers Spanish words"
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Chrissy Thompson",
+     "aliases": [],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Recurring human neighbor (the McFeelys' granddaughter); only devoted viewers would name them, level with Elsie Neal and Mr. Appel at tenured.",
+     "evidence": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Mister_Rogers%27_Neighborhood",
+       "type": "reference",
+       "date": "read 2026-12",
+       "note": "Characters section: the McFeelys' granddaughter"
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Marilyn Barnett",
+     "aliases": [],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Recurring human neighbor (gym teacher at the neighborhood school); only devoted viewers would name them, level with Elsie Neal and Mr. Appel at tenured.",
+     "evidence": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Mister_Rogers%27_Neighborhood",
+       "type": "reference",
+       "date": "read 2026-12",
+       "note": "Characters section: gym teacher at the neighborhood school"
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    }
+   ],
+   "retierSuggestions": [],
+   "aliasSuggestions": [],
+   "rejected": [
+    {
+     "candidate": "Big Bird, Arthur Read",
+     "reason": "Crossover guests from other PBS shows, not Neighborhood characters."
+    },
+    {
+     "candidate": "Neighborhood of Make-Believe",
+     "reason": "A place, not a character."
+    },
+    {
+     "candidate": "Natalie Baker, Debbie Neal, Mary Rawson, Susan Linn",
+     "reason": "On the Wikipedia cast list but minor or performer roles; held back to keep tenured from ballooning. Add if the owner wants the full cast."
+    }
+   ]
+  },
+  {
+   "id": "x5-acronyms",
+   "q": "Name a CMU acronym or abbreviation",
+   "status": "proposed",
+   "existingPrompt": "Name a CMU acronym or abbreviation",
+   "inclusionRule": "An acronym or abbreviation with a CMU-specific meaning (unit, program, degree, system, student body) used on campus and attested on an official CMU page or by several students.",
+   "edgeCases": [
+    "Found by listing every all-caps token in r/cmu since 2020 that matches no live alias, then checking the CMU-specific ones.",
+    "Several are short and close to live answers (MSIN/MSIS/MSIT, SMC vs SCC, CMR vs CMU, MSR vs MSE). judge() gives no typo allowance below 5 letters, so they do not collide, but the owner may keep only the commonest.",
+    "StatML is the big miss: 156 r/cmu docs, more than many upper-tier acronyms."
+   ],
+   "gem": null,
+   "answers": [
+    {
+     "canonical": "StatML",
+     "aliases": [
+      "Stat ML",
+      "Statistics and Machine Learning"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 156,
+      "social": 7,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "upper",
+     "tierRationale": "156 r/cmu docs + 7 social posts; the standard shorthand for the Statistics & Machine Learning major, more common than most grad-tier acronyms.",
+     "evidence": [
+      {
+       "url": "https://www.reddit.com/r/cmu/comments/121ma96/comment/jdnpnly/",
+       "type": "reddit",
+       "date": "2023-03-25",
+       "note": "\"Transferring to comp fi is very hard, but StatML is doable!!\""
+      },
+      {
+       "url": "https://www.reddit.com/r/cmu/comments/126rhwb/comment/jeb4lrs/",
+       "type": "reddit",
+       "date": "2023-03-30",
+       "note": "\"designed for stats and StatML students\""
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "SMC",
+     "aliases": [
+      "Student Mail Code",
+      "SMC box",
+      "SMC number"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 27,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": true
+     },
+     "suggestedTier": "grad",
+     "tierRationale": "Every first-year in campus housing gets an SMC mailbox number; official postal page; 27 r/cmu docs.",
+     "evidence": [
+      {
+       "url": "https://www.cmu.edu/postoffice/incoming/smc.html",
+       "type": "official",
+       "date": "read 2026-12",
+       "note": "\"Student Mail Code (SMC) Incoming Mail\""
+      },
+      {
+       "url": "https://www.reddit.com/r/cmu/comments/15612wh/comment/jsxamia/",
+       "type": "reddit",
+       "date": "2023-07-21",
+       "note": "\"your four-digit Student Mail Code or SMC\""
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "SoA",
+     "aliases": [
+      "School of Architecture",
+      "CMU SoA",
+      "SoArch"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 22,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "grad",
+     "tierRationale": "School of Architecture shorthand; official social handles are CMUSoA; 22 r/cmu docs across several threads (SoArch alone was rejected earlier as one poster).",
+     "evidence": [
+      {
+       "url": "https://www.architecture.cmu.edu/",
+       "type": "official",
+       "date": "read 2026-12",
+       "note": "Official links: facebook.com/CMUSoA, x.com/CMUSoA, instagram.com/cmusoa"
+      },
+      {
+       "url": "https://www.reddit.com/r/cmu/comments/1305ngk/comment/jhz925o/",
+       "type": "reddit",
+       "date": "2023-04-27",
+       "note": "\"Life at CMU SoA is very busy\""
+      },
+      {
+       "url": "https://www.reddit.com/r/cmu/comments/14ag7kx/comment/jod6pec/",
+       "type": "reddit",
+       "date": "2023-06-16",
+       "note": "\"the SoA grad lounge in Margaret Morrison\""
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "EDIE",
+     "aliases": [
+      "Engineering Design, Innovation, and Entrepreneurship",
+      "Engineering Design Innovation and Entrepreneurship"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 21,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "grad",
+     "tierRationale": "CIT additional major; the abbreviation is on the admissions majors page; 21 r/cmu docs.",
+     "evidence": [
+      {
+       "url": "https://www.cmu.edu/admission/majors-programs",
+       "type": "official",
+       "date": "read 2026-12",
+       "note": "\"Engineering Design, Innovation, and Entrepreneurship (EDIE)\""
+      },
+      {
+       "url": "https://www.reddit.com/r/cmu/comments/18c2r3k/comment/kcg157i/",
+       "type": "reddit",
+       "date": "2023-12-08",
+       "note": "\"Engineering Design, Innovation, and Entrepreneurship (EDIE)\""
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "BESA",
+     "aliases": [
+      "Bachelor of Engineering Studies and Arts"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 20,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Intercollege degree; 20 r/cmu docs, mostly applicants.",
+     "evidence": [
+      {
+       "url": "https://www.cmu.edu/interdisciplinary/programs/besa.html",
+       "type": "official",
+       "date": "linked 2025-01",
+       "note": "Official BESA page (linked from r/cmu)"
+      },
+      {
+       "url": "https://www.reddit.com/r/cmu/comments/1hth41i/comment/m5deks6/",
+       "type": "reddit",
+       "date": "2025-01-04",
+       "note": "\"BESA - stands for Bachelors of Engineering Studies and Arts\""
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "MSR",
+     "aliases": [
+      "Master of Science in Robotics",
+      "MS in Robotics"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 149,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Robotics Institute master's; 149 r/cmu docs (some other meanings) but known mostly to grad applicants.",
+     "evidence": [
+      {
+       "url": "https://www.ri.cmu.edu/education/academic-programs/master-of-science-robotics/",
+       "type": "official",
+       "date": "read 2026-12",
+       "note": "\"Master of Science in Robotics (MSR)\""
+      },
+      {
+       "url": "https://www.reddit.com/r/cmu/comments/11d4oqy/comment/jaeprcz/",
+       "type": "reddit",
+       "date": "2023-02-28",
+       "note": "\"I was an undergrad and did the integrated MSR\""
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "MSCF",
+     "aliases": [
+      "Master of Science in Computational Finance",
+      "MS in Computational Finance"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 39,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Tepper/MCS quant master's; 39 r/cmu docs.",
+     "evidence": [
+      {
+       "url": "https://www.cmu.edu/mscf/",
+       "type": "official",
+       "date": "read 2026-12",
+       "note": "\"MSCF - Master of Science in Computational Finance\""
+      },
+      {
+       "url": "https://www.reddit.com/r/cmu/comments/11eiwlq/comment/jaecgqi/",
+       "type": "reddit",
+       "date": "2023-02-28",
+       "note": "\"CMU's MSCF ... is ranked one of the best\""
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "MSAIE",
+     "aliases": [
+      "Master of Science in Artificial Intelligence Engineering",
+      "MS in AI Engineering",
+      "AIE"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 2,
+      "studentPress": 0,
+      "reddit": 44,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "CIT's AI Engineering master's; 44 r/cmu docs (+29 \"AIE\").",
+     "evidence": [
+      {
+       "url": "https://engineering.cmu.edu/etim/programs/msaie-etim.html",
+       "type": "official",
+       "date": "read 2026-12",
+       "note": "MSAIE-ETIM program page"
+      },
+      {
+       "url": "https://www.cmu.edu/ini/degrees/",
+       "type": "official",
+       "date": "read 2026-12",
+       "note": "\"Artificial Intelligence Engineering - Information Security (MSAIE-IS)\""
+      },
+      {
+       "url": "https://www.reddit.com/r/cmu/comments/11hga3t/comment/jax9q2n/",
+       "type": "reddit",
+       "date": "2023-03-04",
+       "note": "\"not the MSAIE\""
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "MSIN",
+     "aliases": [
+      "Master of Science in Information Networking",
+      "MS in Information Networking"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 24,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "INI master's; 24 r/cmu docs.",
+     "evidence": [
+      {
+       "url": "https://www.cmu.edu/ini/degrees/",
+       "type": "official",
+       "date": "read 2026-12",
+       "note": "\"M.S. in Information Networking (MSIN)\""
+      },
+      {
+       "url": "https://www.reddit.com/r/cmu/comments/12stih3/comment/jh0gppe/",
+       "type": "reddit",
+       "date": "2023-04-20",
+       "note": "\"I turned down CMU MSIN\""
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "MSIS",
+     "aliases": [
+      "Master of Science in Information Security",
+      "MS in Information Security"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 47,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "INI master's; 47 r/cmu docs.",
+     "evidence": [
+      {
+       "url": "https://www.cmu.edu/ini/degrees/",
+       "type": "official",
+       "date": "read 2026-12",
+       "note": "\"M.S. in Information Security (MSIS)\""
+      },
+      {
+       "url": "https://www.reddit.com/r/cmu/comments/bopf40/comment/l4to7ih/",
+       "type": "reddit",
+       "date": "2024-05-20",
+       "note": "\"I would prefer either the MSIS or MSIN program\""
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "MSIT",
+     "aliases": [
+      "Master of Science in Information Technology",
+      "MS in Information Technology"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 28,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Heinz/INI master's family (MSIT-PE, MSIT-IS); 28 r/cmu docs.",
+     "evidence": [
+      {
+       "url": "https://www.heinz.cmu.edu/heinz-shared/_files/img/student-handbooks/archived-student-handbooks/msit-2016-2017-student-handbook.pdf",
+       "type": "official",
+       "date": "2016",
+       "note": "Heinz MSIT student handbook"
+      },
+      {
+       "url": "https://www.reddit.com/r/cmu/comments/u85vn5/comment/jeek7yc/",
+       "type": "reddit",
+       "date": "2023-03-31",
+       "note": "\"The MSIT-PE has actually produced some really great candidates\""
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "ETIM",
+     "aliases": [
+      "Engineering and Technology Innovation Management",
+      "MS ETIM"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 31,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "CIT/EPP professional master's; 31 r/cmu docs.",
+     "evidence": [
+      {
+       "url": "https://engineering.cmu.edu/etim/",
+       "type": "official",
+       "date": "read 2026-12",
+       "note": "ETIM program site"
+      },
+      {
+       "url": "https://www.reddit.com/r/cmu/comments/16c5i8k/comment/jzlk03q/",
+       "type": "reddit",
+       "date": "2023-09-07",
+       "note": "\"I'm not from the ETIM program\""
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "SOC",
+     "aliases": [
+      "Schedule of Classes"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 20,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "The registrar's Schedule of Classes; the official app path is /open/SOC; 20 r/cmu docs (some unrelated).",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SOCServlet",
+       "type": "official",
+       "date": "read 2026-12",
+       "note": "Official Schedule of Classes app"
+      },
+      {
+       "url": "https://www.reddit.com/r/cmu/comments/12ijx6o/comment/jfv341l/",
+       "type": "reddit",
+       "date": "2023-04-11",
+       "note": "links enr-apps.as.cmu.edu/open/SOC/SOCServlet"
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "CMR",
+     "aliases": [
+      "Carnegie Mellon Racing"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 9,
+      "social": 15,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Formula SAE team; 9 r/cmu docs from separate threads + 15 social posts.",
+     "evidence": [
+      {
+       "url": "https://www.reddit.com/r/cmu/comments/12d72no/comment/jf763k6/",
+       "type": "reddit",
+       "date": "2023-04-06",
+       "note": "\"join a club like CMR, RoboClub, or RoboSub\""
+      },
+      {
+       "url": "https://www.reddit.com/r/cmu/comments/13kwmbw/comment/jkq3l70/",
+       "type": "reddit",
+       "date": "2023-05-19",
+       "note": "\"Someone else mentioned CMR which is also big\""
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "AFS",
+     "aliases": [
+      "Andrew File System"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 10,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "The Andrew File System, built at CMU in the Andrew Project and still where student web space lives; 10 r/cmu docs.",
+     "evidence": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Andrew_File_System",
+       "type": "reference",
+       "date": "2026-12",
+       "note": "Distributed file system developed at Carnegie Mellon as part of the Andrew Project"
+      },
+      {
+       "url": "https://www.reddit.com/r/cmu/comments/1oa5typ/comment/nkh7vhi/",
+       "type": "reddit",
+       "date": "2025-10-20",
+       "note": "\"you just need to modify files in AFS\""
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "SAMS",
+     "aliases": [
+      "Summer Academy for Math and Science",
+      "Summer Academy for Mathematics and Science"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 7,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "CMU Pre-College program; 7 r/cmu docs.",
+     "evidence": [
+      {
+       "url": "https://www.cmu.edu/pre-college/academic-programs/sams.html",
+       "type": "official",
+       "date": "read 2026-12",
+       "note": "\"Summer Academy for Math and Science\""
+      },
+      {
+       "url": "https://www.reddit.com/r/cmu/comments/14n4rib/comment/jq612kh/",
+       "type": "reddit",
+       "date": "2023-06-30",
+       "note": "\"SAMS and AI4ALL actually probably might help\""
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    }
+   ],
+   "retierSuggestions": [],
+   "aliasSuggestions": [
+    {
+     "answer": "MM",
+     "add": [
+      "MMCH"
+     ],
+     "evidence": "https://www.reddit.com/r/cmu/comments/1ry7sgv/comment/obcleg4/ (\"MMCH G1 level\"); https://www.reddit.com/r/cmu/comments/10h6iqm/comment/j56txds/ (\"the entire IW on top of MMCH\"); 19 r/cmu docs"
+    }
+   ],
+   "rejected": [
+    {
+     "candidate": "CS, AI, ML, PhD, GPA, MS, STEM",
+     "reason": "General vocabulary, not CMU-specific."
+    },
+    {
+     "candidate": "PnC (15-259 Probability and Computing)",
+     "reason": "Course nickname; belongs in a course prompt, as IDL was ruled before."
+    },
+    {
+     "candidate": "CDS, DWIC, WL, RD",
+     "reason": "Common Data Set and admissions terms used everywhere."
+    },
+    {
+     "candidate": "HUB",
+     "reason": "The HUB is a name, not an acronym."
+    },
+    {
+     "candidate": "MSSM, MSPM, MSBA",
+     "reason": "On r/cmu (22, 22, 61 docs) but no official CMU page checked this session (MSBA is also generic); left for a later pass."
+    },
+    {
+     "candidate": "SI (Supplemental Instruction), PGSS, DFAB",
+     "reason": "Few mentions (20, 2, 16); SI and PGSS are not CMU-only terms; dFAB not checked on an official page."
+    },
+    {
+     "candidate": "CMA / CM-A (Carnegie Mellon Architecture)",
+     "reason": "The school's new official name, but \"CMA\" is one letter from \"CMU\"."
+    }
+   ]
+  },
+  {
+   "id": "x5-study-places",
+   "q": "Name a place to study at CMU",
+   "status": "proposed",
+   "existingPrompt": "Name a place to study at CMU",
+   "inclusionRule": "A place on or next to campus where CMU students study.",
+   "edgeCases": [
+    "Scaife Hall was rejected in x2 on a single Tartan humour mention; two separate r/cmu comments (2025) now name it as a study spot, which meets the two-student-source bar.",
+    "No other gaps: the 47 r/cmu study-spot threads mention nothing else missing from the live list."
+   ],
+   "gem": null,
+   "answers": [
+    {
+     "canonical": "Scaife Hall",
+     "aliases": [
+      "Scaife"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 2,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Named as a study spot by two separate r/cmu commenters (2025); the rebuilt Scaife is not a known study hub yet.",
+     "evidence": [
+      {
+       "url": "https://www.reddit.com/r/cmu/comments/1j07hl1/comment/mfakqrv/",
+       "type": "reddit",
+       "date": "2025-02-28",
+       "note": "\"Gates and Scaife also have a bunch of places to study alone or with friends\""
+      },
+      {
+       "url": "https://www.reddit.com/r/cmu/comments/1j07hl1/comment/mfd88cy/",
+       "type": "reddit",
+       "date": "2025-03-01",
+       "note": "\"My go-tos are usually the upper floors of Scaife\""
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "ANSYS Hall",
+     "aliases": [
+      "ANSYS",
+      "Ansys Hall"
+     ],
+     "verification": "single-source",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 1,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "One r/cmu comment: \"floor B or 1 of Ansys\".",
+     "evidence": [
+      {
+       "url": "https://www.reddit.com/r/cmu/comments/1j07hl1/comment/mfd88cy/",
+       "type": "reddit",
+       "date": "2025-03-01",
+       "note": "\"or floor B or 1 of Ansys\""
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    }
+   ],
+   "retierSuggestions": [],
+   "aliasSuggestions": [],
+   "rejected": []
+  },
+  {
+   "id": "x5-dining",
+   "q": "Name a CMU dining spot (past or present)",
+   "status": "proposed",
+   "existingPrompt": "Name a CMU dining spot (past or present)",
+   "inclusionRule": "A food or drink outlet run by or for CMU Dining on the Pittsburgh campus, current or past.",
+   "edgeCases": [
+    "Every one of the 38 locations on the official CMU Dining concept list (apps.studentaffairs.cmu.edu/dining/conceptinfo, read 2026-12-11) is already live.",
+    "The gap is 2002-03: an r/cmu alum thread quoted the 2002 dining list, and the archived CMU Dining pages (Wayback, Oct 2002 and Feb 2003) confirm the names below. All closed long ago, so tenured.",
+    "Main Street Market (Newell-Simon atrium, 2002) may be the same outlet as the live Mitchell's Main Street Market; if so make it an alias instead.",
+    "Whole Body was a menu program inside other outlets, not a spot: rejected."
+   ],
+   "gem": null,
+   "answers": [
+    {
+     "canonical": "The Original Hot Dog Shop",
+     "aliases": [
+      "Original Hot Dog Shop",
+      "The O",
+      "Dirty O"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 1,
+      "social": 0,
+      "news": 0,
+      "archive": 2,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "The famous Oakland \"O\" ran an outlet inside the UC (open till 2 a.m. in 2002); a player who says \"the O\" would expect credit. Closed for 20+ years, so only alumni would know it.",
+     "evidence": [
+      {
+       "url": "http://web.archive.org/web/20030219175729/http://bizservweb.pc.cc.cmu.edu:80/dining/locations/index.aspx",
+       "type": "archive",
+       "date": "2003-02",
+       "note": "Archived CMU Dining \"Eating Locations\" list: \"The Original Hot Dog Shop\""
+      },
+      {
+       "url": "http://web.archive.org/web/20021003154331/http://www.cmu.edu:80/dining/",
+       "type": "archive",
+       "date": "2002-10",
+       "note": "Archived CMU Dining page restaurant list"
+      },
+      {
+       "url": "https://www.reddit.com/r/cmu/comments/16qilx8/comment/k1y82kr/",
+       "type": "reddit",
+       "date": "2023-09-24",
+       "note": "Alum thread quoting the 2002 CMU dining list"
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Pepperazzi",
+     "aliases": [],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 1,
+      "social": 0,
+      "news": 0,
+      "archive": 2,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "UC pizza and pasta concept, 2002. Closed for 20+ years, so only alumni would know it.",
+     "evidence": [
+      {
+       "url": "http://web.archive.org/web/20030219175729/http://bizservweb.pc.cc.cmu.edu:80/dining/locations/index.aspx",
+       "type": "archive",
+       "date": "2003-02",
+       "note": "Archived CMU Dining \"Eating Locations\" list: \"Pepperazzi\""
+      },
+      {
+       "url": "http://web.archive.org/web/20021003154331/http://www.cmu.edu:80/dining/",
+       "type": "archive",
+       "date": "2002-10",
+       "note": "Archived CMU Dining page restaurant list"
+      },
+      {
+       "url": "https://www.reddit.com/r/cmu/comments/16qilx8/comment/k1y82kr/",
+       "type": "reddit",
+       "date": "2023-09-24",
+       "note": "Alum thread quoting the 2002 CMU dining list"
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Penne's International Marketplace",
+     "aliases": [
+      "Penne's",
+      "Pennes Intl. Marketplace",
+      "Penne's Market"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 1,
+      "social": 0,
+      "news": 0,
+      "archive": 2,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "UC hot-entree concept, 2002. Closed for 20+ years, so only alumni would know it.",
+     "evidence": [
+      {
+       "url": "http://web.archive.org/web/20030219175729/http://bizservweb.pc.cc.cmu.edu:80/dining/locations/index.aspx",
+       "type": "archive",
+       "date": "2003-02",
+       "note": "Archived CMU Dining \"Eating Locations\" list: \"Pennes Intl. Marketplace\""
+      },
+      {
+       "url": "http://web.archive.org/web/20021003154331/http://www.cmu.edu:80/dining/",
+       "type": "archive",
+       "date": "2002-10",
+       "note": "Archived CMU Dining page restaurant list"
+      },
+      {
+       "url": "https://www.reddit.com/r/cmu/comments/16qilx8/comment/k1y82kr/",
+       "type": "reddit",
+       "date": "2023-09-24",
+       "note": "Alum thread quoting the 2002 CMU dining list"
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Barista Café",
+     "aliases": [
+      "Barista",
+      "Barista Coffee Shop"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 1,
+      "social": 0,
+      "news": 0,
+      "archive": 2,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "UC coffee shop, 2002. Closed for 20+ years, so only alumni would know it.",
+     "evidence": [
+      {
+       "url": "http://web.archive.org/web/20030219175729/http://bizservweb.pc.cc.cmu.edu:80/dining/locations/index.aspx",
+       "type": "archive",
+       "date": "2003-02",
+       "note": "Archived CMU Dining \"Eating Locations\" list: \"Barista Café\""
+      },
+      {
+       "url": "http://web.archive.org/web/20021003154331/http://www.cmu.edu:80/dining/",
+       "type": "archive",
+       "date": "2002-10",
+       "note": "Archived CMU Dining page restaurant list"
+      },
+      {
+       "url": "https://www.reddit.com/r/cmu/comments/16qilx8/comment/k1y82kr/",
+       "type": "reddit",
+       "date": "2023-09-24",
+       "note": "Alum thread quoting the 2002 CMU dining list"
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "CK Pretzels",
+     "aliases": [
+      "CK Pretzel"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 1,
+      "social": 0,
+      "news": 0,
+      "archive": 2,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "UC pretzel stand, 2002. Closed for 20+ years, so only alumni would know it.",
+     "evidence": [
+      {
+       "url": "http://web.archive.org/web/20030219175729/http://bizservweb.pc.cc.cmu.edu:80/dining/locations/index.aspx",
+       "type": "archive",
+       "date": "2003-02",
+       "note": "Archived CMU Dining \"Eating Locations\" list: \"CK Pretzels\""
+      },
+      {
+       "url": "http://web.archive.org/web/20021003154331/http://www.cmu.edu:80/dining/",
+       "type": "archive",
+       "date": "2002-10",
+       "note": "Archived CMU Dining page restaurant list"
+      },
+      {
+       "url": "https://www.reddit.com/r/cmu/comments/16qilx8/comment/k1y82kr/",
+       "type": "reddit",
+       "date": "2023-09-24",
+       "note": "Alum thread quoting the 2002 CMU dining list"
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Grab n' Go",
+     "aliases": [
+      "Grab and Go",
+      "Grab & Go"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 1,
+      "social": 0,
+      "news": 0,
+      "archive": 2,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "UC grab-and-go market, 2002. Closed for 20+ years, so only alumni would know it.",
+     "evidence": [
+      {
+       "url": "http://web.archive.org/web/20030219175729/http://bizservweb.pc.cc.cmu.edu:80/dining/locations/index.aspx",
+       "type": "archive",
+       "date": "2003-02",
+       "note": "Archived CMU Dining \"Eating Locations\" list: \"Grab n' Go\""
+      },
+      {
+       "url": "http://web.archive.org/web/20021003154331/http://www.cmu.edu:80/dining/",
+       "type": "archive",
+       "date": "2002-10",
+       "note": "Archived CMU Dining page restaurant list"
+      },
+      {
+       "url": "https://www.reddit.com/r/cmu/comments/16qilx8/comment/k1y82kr/",
+       "type": "reddit",
+       "date": "2023-09-24",
+       "note": "Alum thread quoting the 2002 CMU dining list"
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Main Street Market",
+     "aliases": [
+      "Mainstreet Market"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 1,
+      "social": 0,
+      "news": 0,
+      "archive": 2,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Newell-Simon atrium market, 2002 (possibly the later Mitchell's Main Street Market). Closed for 20+ years, so only alumni would know it.",
+     "evidence": [
+      {
+       "url": "http://web.archive.org/web/20030219175729/http://bizservweb.pc.cc.cmu.edu:80/dining/locations/index.aspx",
+       "type": "archive",
+       "date": "2003-02",
+       "note": "Archived CMU Dining \"Eating Locations\" list: \"Main Street Market\""
+      },
+      {
+       "url": "http://web.archive.org/web/20021003154331/http://www.cmu.edu:80/dining/",
+       "type": "archive",
+       "date": "2002-10",
+       "note": "Archived CMU Dining page restaurant list"
+      },
+      {
+       "url": "https://www.reddit.com/r/cmu/comments/16qilx8/comment/k1y82kr/",
+       "type": "reddit",
+       "date": "2023-09-24",
+       "note": "Alum thread quoting the 2002 CMU dining list"
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Freshens",
+     "aliases": [],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 1,
+      "social": 0,
+      "news": 0,
+      "archive": 2,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Smoothie, pretzel and frozen-yogurt counter in the UC, 2002. Closed for 20+ years, so only alumni would know it.",
+     "evidence": [
+      {
+       "url": "http://web.archive.org/web/20030219175729/http://bizservweb.pc.cc.cmu.edu:80/dining/locations/index.aspx",
+       "type": "archive",
+       "date": "2003-02",
+       "note": "Archived CMU Dining \"Eating Locations\" list: \"Freshens\""
+      },
+      {
+       "url": "http://web.archive.org/web/20021003154331/http://www.cmu.edu:80/dining/",
+       "type": "archive",
+       "date": "2002-10",
+       "note": "Archived CMU Dining page restaurant list"
+      },
+      {
+       "url": "https://www.reddit.com/r/cmu/comments/16qilx8/comment/k1y82kr/",
+       "type": "reddit",
+       "date": "2023-09-24",
+       "note": "Alum thread quoting the 2002 CMU dining list"
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Bravisimo",
+     "aliases": [],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 1,
+      "social": 0,
+      "news": 0,
+      "archive": 2,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Exhibition-cooking station (carved meats, made-to-order pasta), 2002. Closed for 20+ years, so only alumni would know it.",
+     "evidence": [
+      {
+       "url": "http://web.archive.org/web/20030219175729/http://bizservweb.pc.cc.cmu.edu:80/dining/locations/index.aspx",
+       "type": "archive",
+       "date": "2003-02",
+       "note": "Archived CMU Dining \"Eating Locations\" list: \"Bravisimo\""
+      },
+      {
+       "url": "http://web.archive.org/web/20021003154331/http://www.cmu.edu:80/dining/",
+       "type": "archive",
+       "date": "2002-10",
+       "note": "Archived CMU Dining page restaurant list"
+      },
+      {
+       "url": "https://www.reddit.com/r/cmu/comments/16qilx8/comment/k1y82kr/",
+       "type": "reddit",
+       "date": "2023-09-24",
+       "note": "Alum thread quoting the 2002 CMU dining list"
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Diner Classics",
+     "aliases": [],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 1,
+      "social": 0,
+      "news": 0,
+      "archive": 2,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Burger and grill station, 2002. Closed for 20+ years, so only alumni would know it.",
+     "evidence": [
+      {
+       "url": "http://web.archive.org/web/20030219175729/http://bizservweb.pc.cc.cmu.edu:80/dining/locations/index.aspx",
+       "type": "archive",
+       "date": "2003-02",
+       "note": "Archived CMU Dining \"Eating Locations\" list: \"Diner Classics\""
+      },
+      {
+       "url": "http://web.archive.org/web/20021003154331/http://www.cmu.edu:80/dining/",
+       "type": "archive",
+       "date": "2002-10",
+       "note": "Archived CMU Dining page restaurant list"
+      },
+      {
+       "url": "https://www.reddit.com/r/cmu/comments/16qilx8/comment/k1y82kr/",
+       "type": "reddit",
+       "date": "2023-09-24",
+       "note": "Alum thread quoting the 2002 CMU dining list"
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Showcase Salads",
+     "aliases": [],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 1,
+      "social": 0,
+      "news": 0,
+      "archive": 2,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Made-to-go salad station, 2002. Closed for 20+ years, so only alumni would know it.",
+     "evidence": [
+      {
+       "url": "http://web.archive.org/web/20030219175729/http://bizservweb.pc.cc.cmu.edu:80/dining/locations/index.aspx",
+       "type": "archive",
+       "date": "2003-02",
+       "note": "Archived CMU Dining \"Eating Locations\" list: \"Showcase Salads\""
+      },
+      {
+       "url": "http://web.archive.org/web/20021003154331/http://www.cmu.edu:80/dining/",
+       "type": "archive",
+       "date": "2002-10",
+       "note": "Archived CMU Dining page restaurant list"
+      },
+      {
+       "url": "https://www.reddit.com/r/cmu/comments/16qilx8/comment/k1y82kr/",
+       "type": "reddit",
+       "date": "2023-09-24",
+       "note": "Alum thread quoting the 2002 CMU dining list"
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Fluted Mushroom",
+     "aliases": [],
+     "verification": "single-source",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 1,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Listed (Posner and Mellon Institute) only in the start-of-2002 list an alum quoted on r/cmu; not on the archived pages read.",
+     "evidence": [
+      {
+       "url": "https://www.reddit.com/r/cmu/comments/16qilx8/comment/k1y82kr/",
+       "type": "reddit",
+       "date": "2023-09-24",
+       "note": "2002 list: \"Fluted Mushroom - Posner\", \"Fluted Mushroom - Mellon Institute\""
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Skibo Coffeehouse",
+     "aliases": [],
+     "verification": "single-source",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 1,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "On the quoted 2002 lists (open till 1 a.m.); not on the archived pages read. Distinct from the live Skibo Café (Au Bon Pain), a later space.",
+     "evidence": [
+      {
+       "url": "https://www.reddit.com/r/cmu/comments/16qilx8/comment/k1y82kr/",
+       "type": "reddit",
+       "date": "2023-09-24",
+       "note": "\"Skibo Coffeehouse Mon - Fri 8 a.m. - 1 a. m.\""
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    }
+   ],
+   "retierSuggestions": [],
+   "aliasSuggestions": [],
+   "rejected": [
+    {
+     "candidate": "Whole Body",
+     "reason": "A healthy-menu program spread across 2002 outlets, not its own spot."
+    },
+    {
+     "candidate": "Eat 'n Park, Pizza Outlet, Subway",
+     "reason": "Off-campus meal-plan partners in 2002, not CMU dining spots."
+    }
+   ]
+  },
+  {
+   "id": "x5-pgh-streets",
+   "q": "Name a Pittsburgh street",
+   "status": "proposed",
+   "existingPrompt": "Name a Pittsburgh street",
+   "inclusionRule": "A named street, avenue, road or boulevard inside the City of Pittsburgh, confirmed on OpenStreetMap or a Wikipedia neighborhood article.",
+   "edgeCases": [
+    "A scan of every \"<Name> Street/Avenue/Road/Boulevard\" in r/cmu and captured social posts found no missing street mentioned twice except \"Center Ave\" (9 docs), which judge() already accepts as a 2-edit typo of Centre Avenue, so no alias is proposed.",
+    "The additions are notable streets outside the student orbit, each checked on OpenStreetMap."
+   ],
+   "gem": null,
+   "answers": [
+    {
+     "canonical": "William Penn Place",
+     "aliases": [
+      "William Penn Pl"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Real City of Pittsburgh street (Downtown; address of 525 William Penn Place); not one a CMU student meets day to day.",
+     "evidence": [
+      {
+       "url": "https://nominatim.openstreetmap.org/search?street=William%20Penn%20Place&city=Pittsburgh&state=Pennsylvania&format=json",
+       "type": "reference",
+       "date": "read 2026-12-11",
+       "note": "OpenStreetMap highway in Pittsburgh (Downtown; address of 525 William Penn Place)"
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "California Avenue",
+     "aliases": [
+      "California Ave"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Real City of Pittsburgh street (North Side); not one a CMU student meets day to day.",
+     "evidence": [
+      {
+       "url": "https://nominatim.openstreetmap.org/search?street=California%20Avenue&city=Pittsburgh&state=Pennsylvania&format=json",
+       "type": "reference",
+       "date": "read 2026-12-11",
+       "note": "OpenStreetMap highway in Pittsburgh (North Side)"
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Irvine Street",
+     "aliases": [
+      "Irvine St"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Real City of Pittsburgh street (Greenfield/Hazelwood, Route 885); not one a CMU student meets day to day.",
+     "evidence": [
+      {
+       "url": "https://nominatim.openstreetmap.org/search?street=Irvine%20Street&city=Pittsburgh&state=Pennsylvania&format=json",
+       "type": "reference",
+       "date": "read 2026-12-11",
+       "note": "OpenStreetMap highway in Pittsburgh (Greenfield/Hazelwood, Route 885)"
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Chartiers Avenue",
+     "aliases": [
+      "Chartiers Ave"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Real City of Pittsburgh street (Sheraden, West End); not one a CMU student meets day to day.",
+     "evidence": [
+      {
+       "url": "https://nominatim.openstreetmap.org/search?street=Chartiers%20Avenue&city=Pittsburgh&state=Pennsylvania&format=json",
+       "type": "reference",
+       "date": "read 2026-12-11",
+       "note": "OpenStreetMap highway in Pittsburgh (Sheraden, West End)"
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Negley Run Boulevard",
+     "aliases": [
+      "Negley Run Blvd",
+      "Negley Run"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Real City of Pittsburgh street (East End); not one a CMU student meets day to day.",
+     "evidence": [
+      {
+       "url": "https://nominatim.openstreetmap.org/search?street=Negley%20Run%20Boulevard&city=Pittsburgh&state=Pennsylvania&format=json",
+       "type": "reference",
+       "date": "read 2026-12-11",
+       "note": "OpenStreetMap highway in Pittsburgh (East End)"
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Robinson Street",
+     "aliases": [
+      "Robinson St"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Real City of Pittsburgh street (Oakland, by Pitt upper campus); not one a CMU student meets day to day.",
+     "evidence": [
+      {
+       "url": "https://nominatim.openstreetmap.org/search?street=Robinson%20Street&city=Pittsburgh&state=Pennsylvania&format=json",
+       "type": "reference",
+       "date": "read 2026-12-11",
+       "note": "OpenStreetMap highway in Pittsburgh (Oakland, by Pitt upper campus)"
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Lincoln Avenue",
+     "aliases": [],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Real City of Pittsburgh street (Lincoln-Lemington); not one a CMU student meets day to day.",
+     "evidence": [
+      {
+       "url": "https://nominatim.openstreetmap.org/search?street=Lincoln%20Avenue&city=Pittsburgh&state=Pennsylvania&format=json",
+       "type": "reference",
+       "date": "read 2026-12-11",
+       "note": "OpenStreetMap highway in Pittsburgh (Lincoln-Lemington)"
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Hamilton Avenue",
+     "aliases": [],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Real City of Pittsburgh street (Homewood/Point Breeze); not one a CMU student meets day to day.",
+     "evidence": [
+      {
+       "url": "https://nominatim.openstreetmap.org/search?street=Hamilton%20Avenue&city=Pittsburgh&state=Pennsylvania&format=json",
+       "type": "reference",
+       "date": "read 2026-12-11",
+       "note": "OpenStreetMap highway in Pittsburgh (Homewood/Point Breeze)"
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Thomas Boulevard",
+     "aliases": [
+      "Thomas Blvd"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Real City of Pittsburgh street (Point Breeze); not one a CMU student meets day to day.",
+     "evidence": [
+      {
+       "url": "https://nominatim.openstreetmap.org/search?street=Thomas%20Boulevard&city=Pittsburgh&state=Pennsylvania&format=json",
+       "type": "reference",
+       "date": "read 2026-12-11",
+       "note": "OpenStreetMap highway in Pittsburgh (Point Breeze)"
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    }
+   ],
+   "retierSuggestions": [],
+   "aliasSuggestions": [],
+   "rejected": [
+    {
+     "candidate": "Hamlet Street (South Oakland)",
+     "reason": "Real (OpenStreetMap) and next to the live Romeo/Juliet/Ophelia streets, but judge() already scores \"Hamlet Street\" as a typo of Halket Street, so adding it would make the two collide."
+    },
+    {
+     "candidate": "Mount Royal Boulevard",
+     "reason": "Not found inside the City of Pittsburgh on OpenStreetMap (suburban)."
+    },
+    {
+     "candidate": "Wall Street, Google Drive",
+     "reason": "Corpus noise, not Pittsburgh streets."
+    }
+   ]
+  },
+  {
+   "id": "x5-pgh-skyscrapers",
+   "q": "Name a Pittsburgh skyscraper or tower",
+   "status": "proposed",
+   "existingPrompt": "Name a Pittsburgh skyscraper or tower",
+   "inclusionRule": "A high-rise building or tower in Pittsburgh on Wikipedia's List of tallest buildings in Pittsburgh (current or demolished).",
+   "edgeCases": [
+    "Every building in the ranked, demolished and timeline tables of the Wikipedia list is already live except Trinity Episcopal Cathedral, which is on the timeline of tallest buildings."
+   ],
+   "gem": null,
+   "answers": [
+    {
+     "canonical": "Trinity Episcopal Cathedral",
+     "aliases": [
+      "Trinity Cathedral"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "A downtown church on the list's timeline of tallest buildings; a deep cut for a skyscraper prompt.",
+     "evidence": [
+      {
+       "url": "https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_Pittsburgh",
+       "type": "reference",
+       "date": "read 2026-12",
+       "note": "Timeline of tallest buildings includes Trinity Episcopal Cathedral"
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    }
+   ],
+   "retierSuggestions": [],
+   "aliasSuggestions": [],
+   "rejected": []
+  },
+  {
+   "id": "x5-majors",
+   "q": "Name a CMU major",
+   "status": "proposed",
+   "existingPrompt": "Name a CMU major",
+   "inclusionRule": "An undergraduate major (primary or additional) offered at CMU.",
+   "edgeCases": [
+    "The admissions majors page and the Mathematical Sciences degree page list nothing missing from the live list (concentrations and tracks are already aliases).",
+    "Corpus checks for Rhetoric, Engineering Physics, Economics and Data Science, Costume Production and similar turned up course or grad-program names, not majors. No new majors.",
+    "Chemistry has no aliases, and judge() does not accept \"Chem\" (too short a prefix), though students say \"chem major\" constantly; \"Chem\" is under 5 letters so it cannot be typo-matched to ChemE."
+   ],
+   "gem": null,
+   "answers": [],
+   "retierSuggestions": [],
+   "aliasSuggestions": [
+    {
+     "answer": "Chemistry",
+     "add": [
+      "Chem"
+     ],
+     "evidence": "r/cmu: \"chem major/degree/department\" in 24 docs, \"majoring in chem\" in 4, e.g. https://www.reddit.com/r/cmu/comments/18s1vr9/comment/kf7omuu/ (\"As a chem major...\") and https://www.reddit.com/r/cmu/comments/nenrn2/comment/jj5fh8p/ (\"how's the chem major at CMU?\")"
+    }
+   ],
+   "rejected": []
+  },
+  {
+   "id": "x5-complaints",
+   "q": "Name something CMU students complain about",
+   "status": "proposed",
+   "existingPrompt": "Name something CMU students complain about",
+   "inclusionRule": "A recurring, widely shared CMU-student complaint (course, place, system, culture or condition) seen in more than one student thread.",
+   "edgeCases": [
+    "15-213, 15-112 and 15-122 are live, but 15-251 is not, though r/cmu calls it \"notorious\" alongside 213.",
+    "Checked and not proposed: Interp, C@CM, Workday, Stellic (mostly praised), rats."
+   ],
+   "gem": null,
+   "answers": [
+    {
+     "canonical": "15-251",
+     "aliases": [
+      "251",
+      "15251",
+      "Great Ideas in Theoretical Computer Science",
+      "Great Theoretical Ideas in Computer Science"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 28,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "grad",
+     "tierRationale": "28 r/cmu docs pair 251 with hard/brutal/pain; called \"notorious\" with 213. Fewer students take it than 112/122, so grad rather than upper.",
+     "evidence": [
+      {
+       "url": "https://www.reddit.com/r/cmu/comments/12z0ls8/comment/jhvqap5/",
+       "type": "reddit",
+       "date": "2023-04-27",
+       "note": "\"15-251 and 15-213 are notorious as some of the hardest courses in CMU\""
+      },
+      {
+       "url": "https://www.reddit.com/r/cmu/comments/1af6su1/comment/koan0r2/",
+       "type": "reddit",
+       "date": "2024-01-31",
+       "note": "\"251 is like 151 ++, it's IMO the hardest conceptually\""
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    }
+   ],
+   "retierSuggestions": [],
+   "aliasSuggestions": [],
+   "rejected": [
+    {
+     "candidate": "Interp (76-101), C@CM",
+     "reason": "No complaint-context hits in r/cmu since 2020."
+    },
+    {
+     "candidate": "Stellic",
+     "reason": "49 r/cmu docs, nearly all recommending it."
+    },
+    {
+     "candidate": "Rats",
+     "reason": "3 scattered mentions; one says nobody saw any."
+    }
+   ]
+  },
+  {
+   "id": "x5-companies",
+   "q": "Name a company founded by CMU alumni or faculty",
+   "status": "proposed",
+   "existingPrompt": "Name a company founded by CMU alumni or faculty",
+   "inclusionRule": "A company with at least one founder or founding CEO who was a CMU student, alum or faculty member at or before founding, per CMU or a reference source.",
+   "edgeCases": [
+    "Open set: only notable companies a player could plausibly type were added.",
+    "Databricks and Anyscale count through Ion Stoica (CMU PhD 2000); Databricks is the biggest miss, but few players know the CMU link, so grad.",
+    "Agility Robotics was checked; Wikipedia gives no CMU tie for its founders."
+   ],
+   "gem": null,
+   "answers": [
+    {
+     "canonical": "Databricks",
+     "aliases": [],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "grad",
+     "tierRationale": "Huge, famous company, but the CMU link (co-founder Ion Stoica, CMU PhD) is not common knowledge.",
+     "evidence": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Ion_Stoica",
+       "type": "reference",
+       "date": "read 2026-12",
+       "note": "PhD in ECE from Carnegie Mellon (2000); co-founded Databricks in 2013"
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Anyscale",
+     "aliases": [],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Ray company; co-founder Ion Stoica is a CMU PhD.",
+     "evidence": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Ion_Stoica",
+       "type": "reference",
+       "date": "read 2026-12",
+       "note": "Co-founded Anyscale with the original developers of Ray"
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Conviva",
+     "aliases": [
+      "Rinera Networks"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 2,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Founded 2006 by CMU professor Hui Zhang and CMU PhD Ion Stoica out of CMU's End System Multicast project.",
+     "evidence": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Conviva",
+       "type": "reference",
+       "date": "read 2026-12",
+       "note": "\"founded as Rinera Networks in 2006 by Hui Zhang and Ion Stoica\""
+      },
+      {
+       "url": "https://en.wikipedia.org/wiki/Ion_Stoica",
+       "type": "reference",
+       "date": "read 2026-12",
+       "note": "Conviva \"came out of the End System Multicast project at CMU\""
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Turi",
+     "aliases": [
+      "GraphLab",
+      "Dato"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "ML startup bought by Apple in 2016; co-founder Carlos Guestrin was a CMU professor 2004-2012.",
+     "evidence": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Carlos_Guestrin",
+       "type": "reference",
+       "date": "read 2026-12",
+       "note": "\"professor at Carnegie Mellon University (2004 to 2012)\"; \"co-founder of Turi (formerly GraphLab)\""
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Determined AI",
+     "aliases": [],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Co-founded 2017 by CMU professor Ameet Talwalkar; bought by HPE in 2021.",
+     "evidence": [
+      {
+       "url": "https://www.cs.cmu.edu/news/2021/hewlett-packard-acquires-ai-company-co-founded-machine-learning-professor",
+       "type": "official",
+       "date": "2021-06",
+       "note": "\"Hewlett Packard Acquires AI Company Co-founded by Machine Learning Professor\""
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Gray Swan AI",
+     "aliases": [
+      "Gray Swan"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 1,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "AI-security startup (2023) co-founded by CMU professors Matt Fredrikson and Zico Kolter and CMU PhD student Andy Zou.",
+     "evidence": [
+      {
+       "url": "https://technical.ly/entrepreneurship/gray-swan-ai-security-40m-series-a/",
+       "type": "news",
+       "date": "2026-05",
+       "note": "Series A coverage naming the CMU founders"
+      },
+      {
+       "url": "https://www.grayswan.ai/about",
+       "type": "official",
+       "date": "2026",
+       "note": "Company about page"
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "All Hands AI",
+     "aliases": [
+      "OpenHands",
+      "OpenDevin"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Company behind OpenHands, co-founded by CMU LTI professor Graham Neubig.",
+     "evidence": [
+      {
+       "url": "https://arxiv.org/abs/2407.16741",
+       "type": "reference",
+       "date": "2024-07",
+       "note": "OpenHands paper lists Neubig with CMU and All Hands AI affiliations"
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "01.AI",
+     "aliases": [
+      "01 AI",
+      "Zero One AI"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Chinese LLM company (2023) founded by Kai-Fu Lee, CMU PhD (his Sinovation Ventures is already live).",
+     "evidence": [
+      {
+       "url": "https://en.wikipedia.org/wiki/01.AI",
+       "type": "reference",
+       "date": "read 2026-12",
+       "note": "\"founded in March 2023 by ... Kai-Fu Lee\""
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Fungible",
+     "aliases": [
+      "Fungible Inc"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 2,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Data-center chip startup (2015) founded by Pradeep Sindhu, CMU PhD 1982 (his Juniper is already live).",
+     "evidence": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Pradeep_Sindhu",
+       "type": "reference",
+       "date": "read 2026-12",
+       "note": "PhD (1982) in CS from CMU; \"founder and CEO of ... Fungible\""
+      },
+      {
+       "url": "https://en.wikipedia.org/wiki/Fungible_Inc.",
+       "type": "reference",
+       "date": "read 2026-12",
+       "note": "\"founded in 2015 by Pradeep Sindhu\""
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Aquion Energy",
+     "aliases": [
+      "Aquion"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Saltwater-battery company founded 2008 by CMU professor Jay Whitacre.",
+     "evidence": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Aquion_Energy",
+       "type": "reference",
+       "date": "read 2026-12",
+       "note": "\"founded in 2008 by Jay F. Whitacre, a professor at Carnegie Mellon University\""
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "South Park Commons",
+     "aliases": [],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Founder community and fund started 2015-16 by Ruchi Sanghvi, CMU ECE BS/MS (Facebook's first female engineer).",
+     "evidence": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Ruchi_Sanghvi",
+       "type": "reference",
+       "date": "read 2026-12",
+       "note": "CMU bachelor's and master's; \"In 2015, Sanghvi founded South Park Commons\""
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Expii",
+     "aliases": [],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Math-learning site founded by CMU math professor Po-Shen Loh.",
+     "evidence": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Po-Shen_Loh",
+       "type": "reference",
+       "date": "read 2026-12",
+       "note": "\"professor at Carnegie Mellon University since 2010\"; \"founder of Expii\""
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Before the Door Pictures",
+     "aliases": [
+      "Before the Door"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Production company co-founded in 2008 by Zachary Quinto (CMU Drama 1999).",
+     "evidence": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Zachary_Quinto",
+       "type": "reference",
+       "date": "read 2026-12",
+       "note": "CMU School of Drama 1999; \"In 2008, Quinto joined with Corey Moosa and Neal Dodson to form Before the Door Pictures\""
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    }
+   ],
+   "retierSuggestions": [],
+   "aliasSuggestions": [],
+   "rejected": [
+    {
+     "candidate": "Agility Robotics",
+     "reason": "Wikipedia names founders from Oregon State; no CMU tie found."
+    },
+    {
+     "candidate": "Cove, FWD.us (Ruchi Sanghvi)",
+     "reason": "Cove was small and absorbed by Dropbox; FWD.us is an advocacy group."
+    }
+   ]
+  },
+  {
+   "id": "x5-15213-labs",
+   "q": "Name a 15-213 lab",
+   "status": "proposed",
+   "existingPrompt": "Name a 15-213 lab",
+   "inclusionRule": "A graded lab assignment handed out in 15-213 (or its 18-213/15-513 cross-lists) in any semester, per an official course page.",
+   "edgeCases": [
+    "The current labs page (L0 C Programming, Data, Bomb, Attack, Cache, Malloc, Shell, Proxy, SFS) matches the live list; no new labs.",
+    "Two alias fixes recommended in the Dec 4 round (research/evidence/expand-15213-labs.md) were never applied; repeated here."
+   ],
+   "gem": null,
+   "answers": [],
+   "retierSuggestions": [],
+   "aliasSuggestions": [
+    {
+     "answer": "Buffer Lab",
+     "add": [
+      "Bufbomb"
+     ],
+     "evidence": "research/evidence/expand-15213-labs.md: the CS:APP2e Buffer Lab binary is bufbomb (https://csapp.cs.cmu.edu/3e/labs.html)"
+    },
+    {
+     "answer": "Cache Lab",
+     "add": [
+      "Transpose",
+      "Matrix transpose"
+     ],
+     "evidence": "research/evidence/expand-15213-labs.md: the F98-F99 matrix-transpose labs are Cache Lab's precursor and Cache Lab part B is matrix transpose; https://www.cs.cmu.edu/~213/labs.html"
+    }
+   ],
+   "rejected": []
+  },
+  {
+   "id": "x5-schenley",
+   "q": "Name something in or next to Schenley Park",
+   "status": "proposed",
+   "existingPrompt": "Name something in or next to Schenley Park",
+   "inclusionRule": "A named feature, structure, monument, road, event or venue inside Schenley Park (including Schenley Plaza) or directly bordering it, current or within living memory.",
+   "edgeCases": [
+    "Buggy (the Sweepstakes race) runs on Tech Street, Schenley Drive and Frew Street inside the park, per Wikipedia; a CMU player will type it, and it is missing.",
+    "Conflict Kitchen counts through Schenley Plaza, which is live (like the PNC Carousel and The Porch)."
+   ],
+   "gem": null,
+   "answers": [
+    {
+     "canonical": "Buggy",
+     "aliases": [
+      "Buggy races",
+      "Buggy course",
+      "Sweepstakes",
+      "Buggy racing"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": true
+     },
+     "suggestedTier": "upper",
+     "tierRationale": "The CMU-specific answer many students would reach for after Phipps and Flagstaff; the course is in the park.",
+     "evidence": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Schenley_Park",
+       "type": "reference",
+       "date": "read 2026-12",
+       "note": "\"Carnegie Mellon University's annual Spring Carnival contests its Sweepstakes, a buggy race ... on Tech Avenue, Schenley Drive, and Frew Street\""
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Tech Street",
+     "aliases": [
+      "Tech St"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "The road between CMU and the park where the Buggy course starts; level with Frew Street (tenured).",
+     "evidence": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Schenley_Park",
+       "type": "reference",
+       "date": "read 2026-12",
+       "note": "Buggy race \"on Tech Avenue, Schenley Drive, and Frew Street\""
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Race for the Cure",
+     "aliases": [
+      "Komen Race for the Cure",
+      "Komen Pittsburgh Race for the Cure"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Annual race held in the park since 1993; few students would name it.",
+     "evidence": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Schenley_Park",
+       "type": "reference",
+       "date": "read 2026-12",
+       "note": "\"since 1993, the park has been home to the Komen Pittsburgh Race for the Cure\""
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Conflict Kitchen",
+     "aliases": [],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Takeout stand in Schenley Plaza 2013-2017; known to students of that era.",
+     "evidence": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Conflict_Kitchen",
+       "type": "reference",
+       "date": "read 2026-12",
+       "note": "\"relocated to Schenley Plaza\"; there from 2013 until May 31, 2017"
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    }
+   ],
+   "retierSuggestions": [],
+   "aliasSuggestions": [
+    {
+     "answer": "Neill Log House",
+     "add": [
+      "Robert Neal Cabin",
+      "Neill Cabin"
+     ],
+     "evidence": "https://en.wikipedia.org/wiki/Schenley_Park (HABS entry \"Robert Neal Cabin, Schenley Park\")"
+    }
+   ],
+   "rejected": [
+    {
+     "candidate": "Pebble Beach",
+     "reason": "A virtual round in the golf practice facility, not a place in the park."
+    },
+    {
+     "candidate": "Mt. Airy Tract",
+     "reason": "Historical land name; nobody would type it."
+    }
+   ]
+  },
+  {
+   "id": "x5-mascot-spirit",
+   "q": "Name a CMU mascot, symbol, or school-spirit thing",
+   "status": "proposed",
+   "existingPrompt": "Name a CMU mascot, symbol, or school-spirit thing",
+   "inclusionRule": "A mascot, emblem, color, song, motto or spirit custom that CMU or students use to represent the school.",
+   "edgeCases": [
+    "r/cmu thread \"What's the Most Iconic Landmark of CMU?\" (2025-03, 38 comments): Hamerschlag Hall's tower is the most-named symbol (8+ separate commenters), then the Fence (live) and Walking to the Sky.",
+    "Buildings are borderline for this prompt; Hamerschlag is proposed because students treat its tower as the emblem of CMU, but the owner may prefer to keep buildings out."
+   ],
+   "gem": null,
+   "answers": [
+    {
+     "canonical": "Hamerschlag Hall",
+     "aliases": [
+      "Hamerschlag",
+      "Hamerschlag tower",
+      "Hamerschlag Hall tower"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 8,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "grad",
+     "tierRationale": "Named by 8+ separate commenters as the symbol of CMU in one thread; a symbol rather than a spirit custom, so few players would think of it here.",
+     "evidence": [
+      {
+       "url": "https://www.reddit.com/r/cmu/comments/1j8zdn2/comment/mh9cncq/",
+       "type": "reddit",
+       "date": "2025-03-11",
+       "note": "\"The tower of Hamerschlag Hall\""
+      },
+      {
+       "url": "https://www.reddit.com/r/cmu/comments/1j8zdn2/comment/mha85ta/",
+       "type": "reddit",
+       "date": "2025-03-11",
+       "note": "\"It's either the top of Hamerschlag or the Fence\""
+      },
+      {
+       "url": "https://www.reddit.com/r/cmu/comments/1j8zdn2/comment/mhaqbeb/",
+       "type": "reddit",
+       "date": "2025-03-11",
+       "note": "\"Hamerschlag Tower to me!\""
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Walking to the Sky",
+     "aliases": [],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 5,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Put forward as CMU's symbol by several commenters (and opposed by others); 5 r/cmu docs.",
+     "evidence": [
+      {
+       "url": "https://www.reddit.com/r/cmu/comments/1j8zdn2/comment/mh9ad9e/",
+       "type": "reddit",
+       "date": "2025-03-11",
+       "note": "\"Probably the walking to the sky sculpture\""
+      },
+      {
+       "url": "https://www.reddit.com/r/cmu/comments/1j8zdn2/comment/mhagxjp/",
+       "type": "reddit",
+       "date": "2025-03-11",
+       "note": "\"the fence or walking to the sky\""
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    }
+   ],
+   "retierSuggestions": [],
+   "aliasSuggestions": [],
+   "rejected": [
+    {
+     "candidate": "Homecoming",
+     "reason": "r/cmu says Carnival plays that role; no CMU Homecoming tradition confirmed."
+    },
+    {
+     "candidate": "Tartan Tuesday",
+     "reason": "One mention (alumni swag points); not verified."
+    },
+    {
+     "candidate": "Hunt Library, Mellon Institute, Cathedral of Learning",
+     "reason": "Named once each in the landmark thread; buildings, not symbols (the Cathedral is Pitt's)."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1350 @@
+{
+ "category": "x5-audit-4",
+ "researchedAt": "2026-12-11",
+ "prompts": [
+  {
+   "id": "x5-languages",
+   "q": "Name a programming language taught in a CMU course",
+   "status": "proposed",
+   "existingPrompt": "Name a programming language taught in a CMU course",
+   "inclusionRule": "A programming, hardware-description, query or proof language that a CMU credit course (including StuCo) teaches or uses as its main language for assignments.",
+   "edgeCases": [
+    "SOC title scan found Rust (17-350, StuCo 98-008), Unity/C# (StuCo 98-127, IDeATe 99-358) and Arduino; all already live or not a language.",
+    "Julia: three independent r/cmu reports that 21-241 (Matrices and Linear Transformations) uses Julia; no official syllabus fetched (math.cmu.edu pages found did not mention it).",
+    "Haskell: 15-411 (Compiler Design) lets students write the compiler in OCaml, SML or Haskell per one r/cmu post; course page fetch did not show the language list. Previously rejected for lack of a course page; kept here as unverified for the owner."
+   ],
+   "gem": null,
+   "answers": [
+    {
+     "canonical": "Julia",
+     "aliases": [
+      "Julia language",
+      "Julia lang"
+     ],
+     "verification": "single-source",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 3,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "grad",
+     "tierRationale": "21-241 is taken by most first-year SCS students, but Julia is a small part (recitations/final project) and few would recall it under time pressure. Three student reports, no official page read.",
+     "evidence": [
+      {
+       "url": "https://www.reddit.com/r/cmu/comments/wtgtmj/",
+       "type": "reddit",
+       "date": "2022-08-20",
+       "note": "Post: \"Just read the 21-241 syllabus. Julia will be used to do matrix manipulations and calculations.\""
+      },
+      {
+       "url": "https://www.reddit.com/r/cmu/comments/1i0olu3/comment/m71dkz2/",
+       "type": "reddit",
+       "date": "2025-01-14",
+       "note": "\"I’m in 241 lecture 3 now (spring 25) and it says it’s specifically for CS and with Julia?\""
+      },
+      {
+       "url": "https://www.reddit.com/r/cmu/comments/1617pyp/comment/jxs338w/",
+       "type": "reddit",
+       "date": "2023-08-26",
+       "note": "\"21241 lecture 2 ... includes instruction on the Julia programming language, especially in the final project.\""
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Haskell",
+     "aliases": [],
+     "verification": "unverified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 1,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Only as an optional implementation language in 15-411; one r/cmu post.",
+     "evidence": [
+      {
+       "url": "https://www.reddit.com/r/cmu/comments/12t6ta0/",
+       "type": "reddit",
+       "date": "2023-04-20",
+       "note": "Post: \"reading the things for 15-411 ... they support OCaml, SML, and Haskell\""
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    }
+   ],
+   "retierSuggestions": [],
+   "aliasSuggestions": [],
+   "rejected": [
+    {
+     "candidate": "Scala",
+     "reason": "r/cmu mentions are 15-411 students choosing it, with the course discouraging it; not a course language."
+    },
+    {
+     "candidate": "Racket",
+     "reason": "r/cmu hits are tennis rackets; no CMU course found."
+    }
+   ]
+  },
+  {
+   "id": "x5-pgh-brands",
+   "q": "Name a Pittsburgh-based store, restaurant chain, or brand",
+   "status": "proposed",
+   "existingPrompt": "Name a Pittsburgh-based store, restaurant chain, or brand",
+   "inclusionRule": "A consumer store, restaurant chain or consumer brand founded or headquartered in the Pittsburgh area, current or historic.",
+   "edgeCases": [
+    "Fat Head's is now headquartered near Cleveland, but began as Fat Head's Saloon on Pittsburgh's South Side (1992); fits the \"founded in\" half of the rule.",
+    "Jenny Lee Bakery (McKees Rocks) closed in 2008; included as historic."
+   ],
+   "gem": null,
+   "answers": [
+    {
+     "canonical": "Wigle Whiskey",
+     "aliases": [
+      "Wigle",
+      "Wigle Whiskey Distillery"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Well-known craft distillery but rarely top of mind for a student.",
+     "evidence": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Wigle_Whiskey",
+       "type": "reference",
+       "date": "2026-12-11",
+       "note": "Based in the Strip District; opened to the public March 2012."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Mellon Bank",
+     "aliases": [
+      "Mellon",
+      "Mellon National Bank",
+      "Mellon Financial",
+      "T. Mellon & Sons",
+      "T. Mellon and Sons Bank"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "grad",
+     "tierRationale": "The Mellon name is everywhere at CMU, but the retail bank was sold off in 2001, before current students were born.",
+     "evidence": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Mellon_Financial",
+       "type": "reference",
+       "date": "2026-12-11",
+       "note": "Headquartered in Pittsburgh; T. Mellon & Sons' Bank 1870; sold retail banking to Citizens in 2001; merged into BNY Mellon 2007."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Jenny Lee Bakery",
+     "aliases": [
+      "Jenny Lee",
+      "Jenny Lee swirl bread"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Historic local bakery brand (closed 2008); known mainly to older Pittsburghers.",
+     "evidence": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Jenny_Lee_Bakery",
+       "type": "reference",
+       "date": "2026-12-11",
+       "note": "McKees Rocks bakery founded 1938, closed 2008."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Fat Head's",
+     "aliases": [
+      "Fat Head's Saloon",
+      "Fat Heads",
+      "Fat Head's Brewery"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Known for the South Side saloon and its headwiches; HQ is now in Ohio, so few would think of it as a Pittsburgh brand.",
+     "evidence": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Fat_Head%27s_Brewery",
+       "type": "reference",
+       "date": "2026-12-11",
+       "note": "Began as Fat Head's Saloon in 1992 in Pittsburgh's South Side."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    }
+   ],
+   "retierSuggestions": [],
+   "aliasSuggestions": [
+    {
+     "answer": "Heinz",
+     "add": [
+      "Heinz 57"
+     ],
+     "evidence": "Heinz 57 is already an alias of Heinz ketchup in other prompts in prompts.js; the brand's best-known slogan."
+    }
+   ],
+   "rejected": [
+    {
+     "candidate": "Shop 'n Save, Foodland, Boggs & Buhl",
+     "reason": "Plausible Pittsburgh-area chains/stores, but no source read this run."
+    },
+    {
+     "candidate": "Klondike bar",
+     "reason": "Created by Isaly's in Mansfield, Ohio, not Pittsburgh."
+    }
+   ]
+  },
+  {
+   "id": "x5-pgh-tv-radio",
+   "q": "Name a Pittsburgh TV or radio station",
+   "status": "proposed",
+   "existingPrompt": "Name a Pittsburgh TV or radio station",
+   "inclusionRule": "A broadcast TV or radio station licensed to or primarily serving the Pittsburgh market, current or historic; call sign, channel/frequency and brand are aliases.",
+   "edgeCases": [
+    "Compared every call sign in Wikipedia \"Media in Pittsburgh\" with the live list. All the big stations are present. The additions are suburban stations in the Pittsburgh market (Butler, Greensburg, Washington, Uniontown, Ambridge, Irwin) and two defunct ones. All are single-source: the station articles were not opened, so the reviewer may want to drop the outer-ring ones.",
+    "Skipped college and out-of-town stations that the page also lists (WIUP Indiana, WSRU Slippery Rock, WCAL California PA, WNPB Morgantown, WGPT Oakland MD), plus translators and LPTV/Class A stations."
+   ],
+   "gem": null,
+   "answers": [
+    {
+     "canonical": "WENS",
+     "aliases": [
+      "WENS-TV"
+     ],
+     "verification": "single-source",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Defunct 1950s UHF channel 16; a deep cut.",
+     "evidence": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Media_in_Pittsburgh",
+       "type": "reference",
+       "date": "2026-12-11",
+       "note": "Listed as defunct TV station WENS, channel 16."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "WASP",
+     "aliases": [],
+     "verification": "single-source",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Defunct AM 1130; a deep cut.",
+     "evidence": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Media_in_Pittsburgh",
+       "type": "reference",
+       "date": "2026-12-11",
+       "note": "Listed as defunct radio station WASP 1130 AM."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "WJPA",
+     "aliases": [
+      "WJPA-FM"
+     ],
+     "verification": "single-source",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Suburban station in the Pittsburgh radio market; few students would know it.",
+     "evidence": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Media_in_Pittsburgh",
+       "type": "reference",
+       "date": "2026-12-11",
+       "note": "Listed in the Pittsburgh radio market: Washington, PA AM 1450 / FM 95.3."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "WMBS",
+     "aliases": [],
+     "verification": "single-source",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Suburban station in the Pittsburgh radio market; few students would know it.",
+     "evidence": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Media_in_Pittsburgh",
+       "type": "reference",
+       "date": "2026-12-11",
+       "note": "Listed in the Pittsburgh radio market: Uniontown AM 590."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "WHJB",
+     "aliases": [],
+     "verification": "single-source",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Suburban station in the Pittsburgh radio market; few students would know it.",
+     "evidence": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Media_in_Pittsburgh",
+       "type": "reference",
+       "date": "2026-12-11",
+       "note": "Listed in the Pittsburgh radio market: Greensburg FM 107.1."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "WISR",
+     "aliases": [],
+     "verification": "single-source",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Suburban station in the Pittsburgh radio market; few students would know it.",
+     "evidence": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Media_in_Pittsburgh",
+       "type": "reference",
+       "date": "2026-12-11",
+       "note": "Listed in the Pittsburgh radio market: Butler AM 680."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "WBUT",
+     "aliases": [],
+     "verification": "single-source",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Suburban station in the Pittsburgh radio market; few students would know it.",
+     "evidence": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Media_in_Pittsburgh",
+       "type": "reference",
+       "date": "2026-12-11",
+       "note": "Listed in the Pittsburgh radio market: Butler AM 1050."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "WLER",
+     "aliases": [
+      "WLER-FM"
+     ],
+     "verification": "single-source",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Suburban station in the Pittsburgh radio market; few students would know it.",
+     "evidence": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Media_in_Pittsburgh",
+       "type": "reference",
+       "date": "2026-12-11",
+       "note": "Listed in the Pittsburgh radio market: Butler FM 97.7."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "WKHB",
+     "aliases": [],
+     "verification": "single-source",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Suburban station in the Pittsburgh radio market; few students would know it.",
+     "evidence": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Media_in_Pittsburgh",
+       "type": "reference",
+       "date": "2026-12-11",
+       "note": "Listed in the Pittsburgh radio market: Irwin AM 620."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "WMNY",
+     "aliases": [],
+     "verification": "single-source",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Suburban station in the Pittsburgh radio market; few students would know it.",
+     "evidence": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Media_in_Pittsburgh",
+       "type": "reference",
+       "date": "2026-12-11",
+       "note": "Listed in the Pittsburgh radio market: AM 1150."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "WMBA",
+     "aliases": [],
+     "verification": "single-source",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Suburban station in the Pittsburgh radio market; few students would know it.",
+     "evidence": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Media_in_Pittsburgh",
+       "type": "reference",
+       "date": "2026-12-11",
+       "note": "Listed in the Pittsburgh radio market: Ambridge AM 1460."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "WKVE",
+     "aliases": [],
+     "verification": "single-source",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Suburban station in the Pittsburgh radio market; few students would know it.",
+     "evidence": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Media_in_Pittsburgh",
+       "type": "reference",
+       "date": "2026-12-11",
+       "note": "Listed in the Pittsburgh radio market: FM 103.1."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "WMXY",
+     "aliases": [],
+     "verification": "single-source",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Suburban station in the Pittsburgh radio market; few students would know it.",
+     "evidence": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Media_in_Pittsburgh",
+       "type": "reference",
+       "date": "2026-12-11",
+       "note": "Listed in the Pittsburgh radio market: FM 98.9."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "WLSW",
+     "aliases": [],
+     "verification": "single-source",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Suburban station in the Pittsburgh radio market; few students would know it.",
+     "evidence": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Media_in_Pittsburgh",
+       "type": "reference",
+       "date": "2026-12-11",
+       "note": "Listed in the Pittsburgh radio market: FM 103.9."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    }
+   ],
+   "retierSuggestions": [],
+   "aliasSuggestions": [],
+   "rejected": []
+  },
+  {
+   "id": "x5-pgh-news",
+   "q": "Name a Pittsburgh newspaper or news outlet (past or present)",
+   "status": "proposed",
+   "existingPrompt": "Name a Pittsburgh newspaper or news outlet (past or present)",
+   "inclusionRule": "A newspaper, magazine, online newsroom, podcast or broadcast newsroom based in Pittsburgh, current or historic.",
+   "edgeCases": [
+    "The Piper and Carnegie Mellon Today are CMU publications. They fit the rule (based in Pittsburgh) on the same footing as the live The Tartan and University Times.",
+    "Hot Metal Bridge, Three Rivers Review and the Pitt law reviews (also in the Wikipedia list) are literary or law journals, not news outlets. Skipped."
+   ],
+   "gem": null,
+   "answers": [
+    {
+     "canonical": "The Allegheny Front",
+     "aliases": [
+      "Allegheny Front"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Environmental public-radio newsroom heard on WESA; niche.",
+     "evidence": [
+      {
+       "url": "https://www.alleghenyfront.org/about/",
+       "type": "official",
+       "date": "2026-12-11",
+       "note": "Public radio program on environmental issues in western PA; founded 1991 on WYEP; airs on WESA."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "In Pittsburgh",
+     "aliases": [
+      "In Pittsburgh Weekly",
+      "In Pittsburgh Newsweekly"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 2,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Alt-weekly that closed in 2001, before current students were born.",
+     "evidence": [
+      {
+       "url": "https://www.pghcitypaper.com/news/alternative-history-the-lessons-learned-by-the-demise-of-in-pittsburgh-newsweekly-1951358",
+       "type": "news",
+       "date": "2026-12-11",
+       "note": "City Paper retrospective on the demise of In Pittsburgh Newsweekly."
+      },
+      {
+       "url": "https://aan.org/aan/we-rocked-and-now-were-dead/",
+       "type": "news",
+       "date": "2001",
+       "note": "AAN: City Paper bought In Pittsburgh (1984-2001)."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Pop City",
+     "aliases": [
+      "Pop City Media"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Online magazine from 2006-2015, the forerunner of the NEXTpittsburgh era; deep cut.",
+     "evidence": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Pop_City",
+       "type": "reference",
+       "date": "2026-12-11",
+       "note": "Weekly online magazine about Pittsburgh, 2006-2015."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Carnegie Mellon Today",
+     "aliases": [
+      "CM Today",
+      "CMU Today",
+      "Carnegie Mellon Magazine"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "CMU's alumni magazine; students rarely read it, but it is a fun CMU answer to a Pittsburgh prompt.",
+     "evidence": [
+      {
+       "url": "https://www.cmu.edu/cmtoday/issues/may-2015-issue/index.html",
+       "type": "official",
+       "date": "2015",
+       "note": "cmu.edu Carnegie Mellon Today issue page; launched 2004 replacing Carnegie Mellon Magazine."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "The Piper",
+     "aliases": [
+      "CMU Piper",
+      "Piper"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "CMU's community news publication; staff and faculty read it more than students do.",
+     "evidence": [
+      {
+       "url": "https://www.cmu.edu/piper/",
+       "type": "official",
+       "date": "2026-12-11",
+       "note": "\"The Piper: Campus & Community News\", CMU Community News with newsletter archive."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Pitt Magazine",
+     "aliases": [
+      "Pitt Mag"
+     ],
+     "verification": "single-source",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "University of Pittsburgh alumni magazine; parallels the live University Times.",
+     "evidence": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Media_in_Pittsburgh",
+       "type": "reference",
+       "date": "2026-12-11",
+       "note": "Listed under magazines in Media in Pittsburgh."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    }
+   ],
+   "retierSuggestions": [],
+   "aliasSuggestions": [
+    {
+     "answer": "The Globe",
+     "add": [
+      "Point Park Globe"
+     ],
+     "evidence": "https://en.wikipedia.org/wiki/Media_in_Pittsburgh lists \"The Globe (PPU)\", the Point Park University student paper; students disambiguate it as the Point Park Globe."
+    }
+   ],
+   "rejected": []
+  },
+  {
+   "id": "x5-pgh-breweries",
+   "q": "Name a Pittsburgh-area beer or brewery",
+   "status": "proposed",
+   "existingPrompt": "Name a Pittsburgh-area beer or brewery",
+   "inclusionRule": "A brewery headquartered or founded in the Pittsburgh area (Allegheny and neighbouring counties), or a beer brand from one, current or historic; taprooms of out-of-region breweries do not count.",
+   "edgeCases": [
+    "DATA BUG: 53 live canonicals in this prompt (52 need a fix; The Bohemian already works) (e.g. \"Four Points Brewing/Four Points\", \"Southern Tier Brewing Pittsburgh/Southern Tier/Southern Tier Brewing\") use \"/\" as a separator, so the full brewery name a player types (\"Four Points Brewing\") does not match. See aliasSuggestions. \"Headleys Brewing\" normalises the same as \"Headley's Brewing\", so only one is proposed.",
+    "POSSIBLY WRONG LIVE ANSWERS: Southern Tier Brewing (Lakewood NY) and Aslin Beer Company (Virginia), Voodoo Brewery (Meadville) and North Country Brewing (Slippery Rock) were all rejected in x2-pgh2 as outside the Pittsburgh area, and Pittsburgh Bottleshop as not a brewery. All five are live anyway (grad/tenured). The owner should decide whether the rule or the list wins."
+   ],
+   "gem": null,
+   "answers": [
+    {
+     "canonical": "Eberhardt & Ober",
+     "aliases": [
+      "Eberhardt and Ober",
+      "E&O",
+      "E&O Brewery",
+      "Eberhardt & Ober Brewery",
+      "Eberhardt and Ober Brewing Company"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Historic North Side brewery (1848) whose Troy Hill buildings now house Penn Brewery; a deep cut.",
+     "evidence": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Penn_Brewery",
+       "type": "reference",
+       "date": "2026-12-11",
+       "note": "Penn Brewery occupies \"the former Eberhardt and Ober Brewery\" at 800 Vinial Street; E&O dated to 1848."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    }
+   ],
+   "retierSuggestions": [],
+   "aliasSuggestions": [],
+   "rejected": [
+    {
+     "candidate": "Fat Head's",
+     "reason": "Brewery and HQ are in Ohio; the Pittsburgh South Side location began as a saloon, not a brewery (proposed under Pittsburgh brands instead)."
+    },
+    {
+     "candidate": "Arsenal Cider House, Threadbare Cider",
+     "reason": "Cideries, not beer."
+    },
+    {
+     "candidate": "Ever Grain",
+     "reason": "Camp Hill, PA: not the Pittsburgh area."
+    }
+   ]
+  },
+  {
+   "id": "x5-pgh-festivals",
+   "q": "Name a Pittsburgh festival, event, or seasonal tradition",
+   "status": "proposed",
+   "existingPrompt": "Name a Pittsburgh festival, event, or seasonal tradition",
+   "inclusionRule": "A recurring public festival, parade, race, convention or seasonal tradition held in Pittsburgh or its near suburbs; one-off events only if famous.",
+   "edgeCases": [
+    "All events on Visit Pittsburgh's annual-events page are already live. The additions come from targeted checks.",
+    "Celebrate the Season Parade ended after 2019. It is included as a famous historic tradition, which the prompt allows."
+   ],
+   "gem": null,
+   "answers": [
+    {
+     "canonical": "Squirrel Hill Night Market",
+     "aliases": [
+      "Squirrel Hill Night Markets",
+      "Squirrel Hill night market"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 1,
+      "reddit": 0,
+      "social": 0,
+      "news": 3,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "grad",
+     "tierRationale": "Murray Avenue street festival a 10-minute walk from campus; CMU students go, but it is not first-month knowledge.",
+     "evidence": [
+      {
+       "url": "https://www.cbsnews.com/pittsburgh/news/the-squirrel-hill-night-market-has-returned",
+       "type": "news",
+       "date": "2026-12-11",
+       "note": "KDKA: the Squirrel Hill Night Market has returned."
+      },
+      {
+       "url": "https://shuc.org/events/night-markets/",
+       "type": "official",
+       "date": "2026",
+       "note": "Squirrel Hill Urban Coalition night markets page; Murray Ave between Forbes and Beacon, summer dates."
+      },
+      {
+       "url": "https://pittnews.com/article/108836/arts-and-entertainment/night-market/",
+       "type": "studentPress",
+       "date": "2026-12-11",
+       "note": "Pitt News coverage."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "YMCA Turkey Trot",
+     "aliases": [
+      "Turkey Trot",
+      "Pittsburgh Turkey Trot",
+      "YMCA of Greater Pittsburgh Turkey Trot",
+      "PNC YMCA Turkey Trot"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 3,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Thanksgiving-morning race. Most students are home for the break.",
+     "evidence": [
+      {
+       "url": "https://www.wpxi.com/news/local/ymca-pittsburgh-hosts-35th-annual-turkey-trot/JEUND6G2TRBHVBZBXUJWYY6UZ4/",
+       "type": "news",
+       "date": "2025",
+       "note": "WPXI: 35th annual YMCA Turkey Trot."
+      },
+      {
+       "url": "https://p3r.org/races/ymca-turkey-trot",
+       "type": "official",
+       "date": "2026",
+       "note": "P3R race page."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Handmade Arcade",
+     "aliases": [
+      "Handmade Arcade Holiday Market"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Long-running juried craft market (since 2004); known to the crafty few.",
+     "evidence": [
+      {
+       "url": "https://www.handmadearcade.org/",
+       "type": "official",
+       "date": "2026-12-11",
+       "note": "Pittsburgh organisation running three juried maker markets a year since 2004."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Hundred Acres Manor",
+     "aliases": [
+      "100 Acres Manor"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Big Halloween haunted house in Bethel Park (South Hills), a near suburb.",
+     "evidence": [
+      {
+       "url": "https://www.hundredacresmanor.com/",
+       "type": "official",
+       "date": "2026-12-11",
+       "note": "Halloween haunted attraction, Bethel Park PA, Sept-Nov season; \"Pittsburgh's Best Haunted House\"."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Pittsburgh Dragon Boat Festival",
+     "aliases": [
+      "Dragon Boat Festival",
+      "Dragon boat races"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 2,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Small charity race (since 2018) at North Park, moved to Creighton in 2026; a deep cut.",
+     "evidence": [
+      {
+       "url": "https://triblive.com/local/7th-annual-pittsburgh-dragon-boat-festival-draws-record-crowd-while-supporting-breast-cancer-survivors",
+       "type": "news",
+       "date": "2025",
+       "note": "TribLive: 7th annual Pittsburgh Dragon Boat Festival."
+      },
+      {
+       "url": "https://www.visitpittsburgh.com/events/2026-pittsburgh-dragon-boat-festival1/",
+       "type": "official",
+       "date": "2026",
+       "note": "Visit Pittsburgh listing, Oct 10 2026."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Celebrate the Season Parade",
+     "aliases": [
+      "WPXI Holiday Parade",
+      "My Macy's Holiday Parade",
+      "Pittsburgh Holiday Parade",
+      "Holiday Parade",
+      "Kaufmann's parade"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 1,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Downtown parade on the Saturday after Thanksgiving, 1980-2019; ended in 2021, so historic.",
+     "evidence": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Celebrate_the_Season_Parade",
+       "type": "reference",
+       "date": "2026-12-11",
+       "note": "First held 1980 (Kaufmann's); WPXI broadcast from 1985; WPXI ended it in 2021."
+      },
+      {
+       "url": "https://patch.com/pennsylvania/pittsburgh/wpxi-tv-cuts-ties-annual-pittsburgh-holiday-parade",
+       "type": "news",
+       "date": "2021",
+       "note": "WPXI cuts ties with the annual parade."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Gallery Crawl",
+     "aliases": [
+      "Gallery Crawl in the Cultural District",
+      "Cultural District Gallery Crawl"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 1,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Free quarterly Downtown art crawl run by the Pittsburgh Cultural Trust since 2004.",
+     "evidence": [
+      {
+       "url": "https://trustarts.org/event/31634/gallery-crawl",
+       "type": "official",
+       "date": "2026",
+       "note": "Pittsburgh Cultural Trust Gallery Crawl page."
+      },
+      {
+       "url": "https://www.visitpittsburgh.com/directory/gallery-crawl-in-the-cultural-district",
+       "type": "reference",
+       "date": "2026",
+       "note": "Visit Pittsburgh directory entry."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    }
+   ],
+   "retierSuggestions": [],
+   "aliasSuggestions": [
+    {
+     "answer": "Little Italy Days",
+     "add": [
+      "Bloomfield Little Italy Days"
+     ],
+     "evidence": "The festival is held in Bloomfield and is commonly called \"Bloomfield Little Italy Days\" (Visit Pittsburgh annual events list names it \"Little Italy Days\")."
+    }
+   ],
+   "rejected": []
+  }
+ ],
+ "auditedNoFinds": [
+  {
+   "id": "x5-buggy-orgs",
+   "q": "Name a buggy organization (past or present)",
+   "inclusionRule": "An organisation that has raced in Sweepstakes, per the Buggy Alumni Association organisation history (cmubuggy.org/history/org); support organisations that never raced are excluded.",
+   "edgeCases": [
+    "Fetched cmubuggy.org/history/org (2026-12-11): every racing organisation listed there is already live. Nothing new found.",
+    "Support orgs (EMS, Radio Club W3VC, WRCT, APhiO, cmuTV) remain excluded, as in the x2 ruling."
+   ],
+   "rejected": []
+  },
+  {
+   "id": "x5-carnival-sights",
+   "q": "Name something you see at Spring Carnival",
+   "inclusionRule": "A person, structure, event, food or thing that is a recurring, documented part of Spring Carnival weekend.",
+   "edgeCases": [
+    "Answer list already covers the Carnival vocabulary from prior x2/x3 passes; a local-corpus scan of 175 Carnival-mentioning r/cmu/Instagram docs found no recurring item that is missing (food words like cotton candy, kettle corn, turkey legs: 0 hits). Nothing new proposed."
+   ],
+   "rejected": [
+    {
+     "candidate": "Frat parties",
+     "reason": "Mentioned around Carnival in a few r/cmu comments, but not a documented part of the official Carnival weekend; too vague."
+    }
+   ]
+  },
+  {
+   "id": "x5-15122-topics",
+   "q": "Name a 15-122 topic, tool, or assignment",
+   "inclusionRule": "A lecture topic, programming assignment, tool or assessment format named on an official 15-122 course page (cs.cmu.edu/~15122 or its archive).",
+   "edgeCases": [
+    "Compared the Fall 2026 15-122 handouts page (lecture titles, programming assignments Pixels/Images/Speller/Dos Lingos/Clac/Exp/Editor/Text buffers/Bloom/Ropes/Peg/Generic Queues/String Buffers/Huffman/Lights Out/C0VM, guides) to the live list: every item is already an answer or alias. Nothing new."
+   ],
+   "rejected": [
+    {
+     "candidate": "Honk / Chonk",
+     "reason": "Course goose mascots (staff page, 3 r/cmu comments); still not a topic, tool or assignment, as ruled in x2."
+    },
+    {
+     "candidate": "Recitation titles (e.g. \"Hip Hip Array!\", \"Point me to Safety\")",
+     "reason": "Per-semester pun titles; no student would type them."
+    }
+   ]
+  },
+  {
+   "id": "x5-15150-concepts",
+   "q": "Name a 15-150 concept",
+   "inclusionRule": "A concept taught as a lecture, lab or homework topic in 15-150, per the official course pages or the course-staff SML Help reference site.",
+   "edgeCases": [
+    "Compared the Fall 2026 15-150 lecture and assignment pages (cs.cmu.edu/~15150/lect.html, assign.html) to the live list: all topics present. Nothing new."
+   ],
+   "rejected": [
+    {
+     "candidate": "Polysort",
+     "reason": "Homework name, not a concept (x2 ruling stands)."
+    }
+   ]
+  },
+  {
+   "id": "x5-student-orgs",
+   "q": "Name a CMU student organization",
+   "inclusionRule": "A student-run organization at CMU recognized by TartanConnect, a CMU office, or its own site; well-known historic orgs count when students still name them.",
+   "edgeCases": [
+    "Diffed all 530 rows of research/data/tartanconnect-clubs.csv against the live list with the game normaliser: every student org is present; the only 46 unmatched rows are university offices (OIE, SIT, Club Sports, Tepper program offices, etc.), which are not student organizations.",
+    "Corpus checks for other commonly named groups (Dance Marathon, Relay for Life, Smash club, Sigma Kappa, Phi Psi) returned 0 r/cmu hits; nothing to add."
+   ],
+   "rejected": [
+    {
+     "candidate": "Students for Justice in Palestine (SJP)",
+     "reason": "No CMU chapter found; the CMU-campus rally was organised by Pitt SJP (Pittsburgh Jewish Chronicle). CMU's group, Palestine Solidarity Club, is already live."
+    },
+    {
+     "candidate": "Tartan Scholars",
+     "reason": "A university first-generation student program, not a student organization."
+    },
+    {
+     "candidate": "Theta (alias for Kappa Alpha Theta)",
+     "reason": "Would collide with Theta Xi in the same prompt."
+    }
+   ]
+  },
+  {
+   "id": "x5-oakland-sqhill-restaurants",
+   "q": "Name an Oakland or Squirrel Hill restaurant (past or present)",
+   "inclusionRule": "A restaurant, cafe or food shop that operates or operated in Oakland or Squirrel Hill.",
+   "edgeCases": [
+    "Checked ~110 candidate names (national chains, boba shops, Oakland/Squirrel Hill spots) with the game normaliser: anything with real r/cmu presence is already live (Hunan Express and Tartan Express are CMU Dining, other prompt). Remaining misses (McDonald's, Domino's, Raising Cane's, Paris Baguette, Tsaocaa) have 0-3 incidental r/cmu hits and no verified Oakland/Squirrel Hill location read this run. Nothing new proposed.",
+    "\"Legume\" is already an alias of Butterjoint."
+   ],
+   "rejected": [
+    {
+     "candidate": "McDonald's",
+     "reason": "11 r/cmu hits are all generic (\"working at McDonald's\"), none about an Oakland location."
+    },
+    {
+     "candidate": "Kiva (alias for Kiva Han)",
+     "reason": "Only 1 r/cmu doc; not enough to add an alias."
+    }
+   ]
+  },
+  {
+   "id": "x5-nationality-rooms",
+   "q": "Name a Nationality Room in the Cathedral of Learning",
+   "inclusionRule": "One of the University of Pittsburgh Nationality (and Heritage) Rooms in the Cathedral of Learning, as listed by the Nationality Rooms program.",
+   "edgeCases": [
+    "The Nationality Rooms program lists 32 rooms (2026-12-11). All 32, Finnish included, are live, and every official \"X Room\" name is already an alias. No rooms in development were listed, so none were added. Closed set complete."
+   ],
+   "rejected": []
+  }
+ ]
+}

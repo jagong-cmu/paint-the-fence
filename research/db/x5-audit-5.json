@@ -1,0 +1,2385 @@
+{
+ "category": "x5-audit-5",
+ "researchedAt": "2026-12-11",
+ "prompts": [
+  {
+   "id": "x5-a5-bus-routes",
+   "q": "Name a Pittsburgh bus route or T line (number or name)",
+   "status": "proposed",
+   "existingPrompt": "Name a Pittsburgh bus route or T line (number or name)",
+   "inclusionRule": "A current or recently-current Pittsburgh Regional Transit bus route, busway, BRT or light-rail line (or named light-rail line segment); inclines count only as the live gem allows.",
+   "edgeCases": [
+    "Diffed the live list against every local and flyer route on Wikipedia \"List of bus routes in Pittsburgh\" (timetables dated Feb 2026): all current routes are already present. No missing route found.",
+    "Students say \"the 61s\" / \"the 71s\" for the route families; there is no route \"61\" (71 is a real route). Left as is."
+   ],
+   "gem": null,
+   "answers": [
+    {
+     "canonical": "Overbrook Line",
+     "aliases": [
+      "Overbrook"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Named light-rail line segment (South Hills Junction to Castle Shannon via Overbrook), shared by the Blue and Silver lines; rebuilt 2004. Only rail fans or South Hills riders would name it.",
+     "evidence": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Pittsburgh_Light_Rail",
+       "type": "reference",
+       "date": "2026-12-11",
+       "note": "\"the Overbrook Line, part of the Blue and Silver lines\"; reopened June 2004"
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    }
+   ],
+   "retierSuggestions": [],
+   "aliasSuggestions": [],
+   "rejected": [
+    {
+     "candidate": "Beechview line",
+     "reason": "Historic name for the Red Line corridor; rarely used now."
+    },
+    {
+     "candidate": "P2 East Busway Short, 500 Highland Park-Bellevue",
+     "reason": "Former routes no longer on the 2026 route list; no student mentions found."
+    }
+   ]
+  },
+  {
+   "id": "x5-a5-steel-history",
+   "q": "Name something from Pittsburgh's steel-making history",
+   "status": "proposed",
+   "existingPrompt": "Name something from Pittsburgh's steel-making history",
+   "inclusionRule": "A company, mill, furnace, person, labour event or organisation, study, process or term tied to iron and steel making in the Pittsburgh region.",
+   "edgeCases": [
+    "The live list is already deep; additions are labour and economic history deep cuts."
+   ],
+   "gem": null,
+   "answers": [
+    {
+     "canonical": "Pittsburgh Plus",
+     "aliases": [
+      "Pittsburgh Plus pricing",
+      "Pittsburgh-plus system",
+      "Pittsburgh basing point"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 1,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "U.S. Steel pricing system: every buyer paid the Pittsburgh price plus freight from Pittsburgh, wherever the steel was made; the FTC ordered it stopped in 1924. A real deep cut.",
+     "evidence": [
+      {
+       "url": "https://www.ftc.gov/sites/default/files/documents/reports_annual/annual-report-1924/ar1924_0.pdf",
+       "type": "official",
+       "date": "1924",
+       "note": "FTC 1924 annual report: cease-and-desist order requiring discontinuance of the Pittsburgh plus basing point"
+      },
+      {
+       "url": "https://content.time.com/time/magazine/article/0,9171,718811,00.html",
+       "type": "news",
+       "date": "1924",
+       "note": "Time, \"Cease and Desist\", on the Pittsburgh Plus ruling"
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Steel Workers Organizing Committee",
+     "aliases": [
+      "SWOC",
+      "Steelworkers Organizing Committee"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "CIO committee formed in Pittsburgh on 7 June 1936; signed the first contract with U.S. Steel (March 1937); became the United Steelworkers in 1942.",
+     "evidence": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Steel_Workers_Organizing_Committee",
+       "type": "reference",
+       "date": "2026-12-11",
+       "note": "\"formed in Pittsburgh on June 7, 1936\"; agreement with U.S. Steel March 2, 1937"
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Philip Murray",
+     "aliases": [
+      "Phil Murray"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Head of SWOC and first president of the United Steelworkers (Pittsburgh-based union).",
+     "evidence": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Steel_Workers_Organizing_Committee",
+       "type": "reference",
+       "date": "2026-12-11",
+       "note": "Murray was SWOC director and became president of the United Steel Workers of America in 1942"
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Pittsburgh Survey",
+     "aliases": [],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Russell Sage Foundation study (1907-08) whose volumes include John Fitch's \"The Steel Workers\" and Byington's \"Homestead: The Households of a Mill Town\".",
+     "evidence": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Pittsburgh_Survey",
+       "type": "reference",
+       "date": "2026-12-11",
+       "note": "Pioneering 1907-08 sociological study; vol. 3 The Steel Workers (1910), vol. 4 Homestead (1911)"
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    }
+   ],
+   "retierSuggestions": [],
+   "aliasSuggestions": [],
+   "rejected": [
+    {
+     "candidate": "Big Steel / Little Steel",
+     "reason": "National industry terms, not specific to Pittsburgh."
+    },
+    {
+     "candidate": "Basic oxygen furnace, electric arc furnace",
+     "reason": "Generic process terms; no Pittsburgh tie found this pass."
+    }
+   ]
+  },
+  {
+   "id": "x5-a5-companies",
+   "q": "Name a big company headquartered in the Pittsburgh area (past or present)",
+   "status": "proposed",
+   "existingPrompt": "Name a big company headquartered in the Pittsburgh area (past or present)",
+   "inclusionRule": "A large or nationally known company (Fortune 1000, major employer, unicorn startup or national brand) headquartered in the Pittsburgh area now or in the past; US HQs of foreign firms count.",
+   "edgeCases": [
+    "Checked against Wikipedia \"List of corporations in Pittsburgh\" and Category:Companies based in Pittsburgh; most entries there are already live.",
+    "Skild AI: Technical.ly notes it is not always counted in Pittsburgh totals, though it touts an East Liberty HQ.",
+    "ModCloth and Lycos: past Pittsburgh HQs (CMU-born), now elsewhere; the prompt allows past HQs."
+   ],
+   "gem": null,
+   "answers": [
+    {
+     "canonical": "Astrobotic",
+     "aliases": [
+      "Astrobotic Technology"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 2,
+      "firstMonth": false
+     },
+     "suggestedTier": "grad",
+     "tierRationale": "CMU spin-off (Red Whittaker) lunar-lander company based in Pittsburgh; Peregrine launched Jan 2024. CMU students know it.",
+     "evidence": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Astrobotic_Technology",
+       "type": "reference",
+       "date": "2026-12-11",
+       "note": "\"The company is based in Pittsburgh\""
+      },
+      {
+       "url": "https://en.wikipedia.org/wiki/List_of_corporations_in_Pittsburgh",
+       "type": "reference",
+       "date": "2026-12-11",
+       "note": "Listed under other major companies"
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Abridge",
+     "aliases": [
+      "Abridge AI"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 2,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "AI medical-documentation company valued at $5.3B (2025), based in Pittsburgh.",
+     "evidence": [
+      {
+       "url": "https://www.axios.com/local/pittsburgh/2025/06/24/pittsburgh-unicorn-tech-boom",
+       "type": "news",
+       "date": "2025-06",
+       "note": "Pittsburgh unicorn surge"
+      },
+      {
+       "url": "https://technical.ly/entrepreneurship/pittsburgh-venture-capital-investment-q4-2025-annual-total/",
+       "type": "news",
+       "date": "2026-01",
+       "note": "Abridge $5.3B valuation; spokesperson says always based in Pittsburgh"
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Skild AI",
+     "aliases": [
+      "Skild"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 2,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Robotics foundation-model company founded by CMU professors; East Liberty HQ; ~$14B valuation (2026 reports).",
+     "evidence": [
+      {
+       "url": "https://technical.ly/entrepreneurship/skild-ai-1-4-billion-raise/",
+       "type": "news",
+       "date": "2026",
+       "note": "Skild AI raise; HQ-counting caveat"
+      },
+      {
+       "url": "https://www.wpxi.com/news/local/tech-leaders-react-skild-ais-14-billion-fundraising-round/YX5RGBNPURBL3ESGXPE3WJY4KE/",
+       "type": "news",
+       "date": "2026",
+       "note": "Local tech leaders react to Skild AI round"
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Gecko Robotics",
+     "aliases": [],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 1,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "North Side industrial-inspection robotics unicorn ($1.25B, 2025), founded by CMU alumni.",
+     "evidence": [
+      {
+       "url": "https://technical.ly/startups/gecko-robotics-raises-125m-unicorn-valuation/",
+       "type": "news",
+       "date": "2025",
+       "note": "$125M Series D, $1.25B valuation; North Side HQ"
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "4moms",
+     "aliases": [
+      "Four Moms"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 2,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Pittsburgh baby-robotics company (mamaRoo, Origami stroller), founded 2005.",
+     "evidence": [
+      {
+       "url": "https://en.wikipedia.org/wiki/4moms",
+       "type": "reference",
+       "date": "2026-12-11",
+       "note": "Founded March 2005 in Pittsburgh"
+      },
+      {
+       "url": "https://en.wikipedia.org/wiki/List_of_corporations_in_Pittsburgh",
+       "type": "reference",
+       "date": "2026-12-11",
+       "note": "Large private companies"
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Niche",
+     "aliases": [
+      "Niche.com",
+      "College Prowler"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "School-rankings site HQ'd in Pittsburgh (began as College Prowler); many applicants used it.",
+     "evidence": [
+      {
+       "url": "https://en.wikipedia.org/wiki/List_of_corporations_in_Pittsburgh",
+       "type": "reference",
+       "date": "2026-12-11",
+       "note": "Niche.com among other corporation headquarters"
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Bruster's Ice Cream",
+     "aliases": [
+      "Bruster's",
+      "Bruster's Real Ice Cream"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "National ice-cream chain based in Bridgewater, Beaver County.",
+     "evidence": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Bruster's_Ice_Cream",
+       "type": "reference",
+       "date": "2026-12-11",
+       "note": "\"based in Bridgewater, Pennsylvania\""
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Sarris Candies",
+     "aliases": [
+      "Sarris"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Chocolate maker based in Canonsburg, 18 miles from Pittsburgh.",
+     "evidence": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Sarris_Candies",
+       "type": "reference",
+       "date": "2026-12-11",
+       "note": "Based in Canonsburg, ~18 mi SW of Pittsburgh"
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Vocelli Pizza",
+     "aliases": [
+      "Vocelli",
+      "Pizza Outlet"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Pizza chain HQ'd in the Pittsburgh area (listed among large private companies).",
+     "evidence": [
+      {
+       "url": "https://en.wikipedia.org/wiki/List_of_corporations_in_Pittsburgh",
+       "type": "reference",
+       "date": "2026-12-11",
+       "note": "Large private companies: Vocelli Pizza"
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Fisher's Big Wheel",
+     "aliases": [
+      "Big Wheel"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Defunct discount department-store chain, listed among historic Pittsburgh HQs.",
+     "evidence": [
+      {
+       "url": "https://en.wikipedia.org/wiki/List_of_corporations_in_Pittsburgh",
+       "type": "reference",
+       "date": "2026-12-11",
+       "note": "Historic: Fisher's Big Wheel"
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "ModCloth",
+     "aliases": [],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 2,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Online retailer founded by CMU students; HQ'd in Pittsburgh before moving west (Wikipedia lists it as split HQ).",
+     "evidence": [
+      {
+       "url": "https://en.wikipedia.org/wiki/List_of_corporations_in_Pittsburgh",
+       "type": "reference",
+       "date": "2026-12-11",
+       "note": "Companies with split headquarters: ModCloth"
+      },
+      {
+       "url": "https://en.wikipedia.org/wiki/ModCloth",
+       "type": "reference",
+       "date": "2026-12-11",
+       "note": "Now based in Los Angeles"
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Lycos",
+     "aliases": [],
+     "verification": "single-source",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Search engine spun out of CMU in 1994; HQ moved to Massachusetts soon after. Fits only as a past HQ, which is not sourced here.",
+     "evidence": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Lycos",
+       "type": "reference",
+       "date": "2026-12-11",
+       "note": "\"established in 1994 as a university spin-off from Carnegie Mellon University\""
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Isaly's",
+     "aliases": [],
+     "verification": "single-source",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 2,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Dairy and deli chain famous in Pittsburgh for chipped chopped ham and for creating the Klondike bar; founded in Mansfield, Ohio; in Category:Companies based in Pittsburgh.",
+     "evidence": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Isaly's",
+       "type": "reference",
+       "date": "2026-12-11",
+       "note": "Known for chipped chopped ham and creating the Klondike Bar"
+      },
+      {
+       "url": "https://en.wikipedia.org/wiki/Category:Companies_based_in_Pittsburgh",
+       "type": "reference",
+       "date": "2026-12-11",
+       "note": "Category membership"
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Michael Baker International",
+     "aliases": [
+      "Michael Baker"
+     ],
+     "verification": "unverified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Large engineering firm believed HQ'd in Pittsburgh; no source opened this pass.",
+     "evidence": [
+      {
+       "url": "https://www.google.com/search?q=Michael%20Baker%20International%20headquarters%20Pittsburgh",
+       "type": "reference",
+       "date": "2026-12-11",
+       "note": "Lead only; verify HQ"
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Peoples Natural Gas",
+     "aliases": [
+      "Peoples Gas"
+     ],
+     "verification": "unverified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Regional gas utility believed HQ'd in Pittsburgh; no source opened.",
+     "evidence": [
+      {
+       "url": "https://www.google.com/search?q=Peoples%20Natural%20Gas%20headquarters%20Pittsburgh",
+       "type": "reference",
+       "date": "2026-12-11",
+       "note": "Lead only; verify HQ"
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Joy Manufacturing",
+     "aliases": [
+      "Joy Manufacturing Company",
+      "Joy Global"
+     ],
+     "verification": "unverified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Mining-machinery maker believed HQ'd in Pittsburgh before becoming Joy Global (Milwaukee); the Wikipedia intro does not say so.",
+     "evidence": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Joy_Global",
+       "type": "reference",
+       "date": "2026-12-11",
+       "note": "Joy Global history; Pittsburgh HQ not stated in intro"
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    }
+   ],
+   "retierSuggestions": [],
+   "aliasSuggestions": [],
+   "rejected": [
+    {
+     "candidate": "IGATE",
+     "reason": "Wikipedia gives HQ as Bridgewater, New Jersey."
+    },
+    {
+     "candidate": "Oxford Development, Smith Micro, DDI",
+     "reason": "Real Pittsburgh HQs but not big or well known enough for a player to type."
+    },
+    {
+     "candidate": "Fiesta Tableware",
+     "reason": "Newell, West Virginia."
+    },
+    {
+     "candidate": "Ore-Ida, Miles Laboratories",
+     "reason": "HQ elsewhere (Heinz/Bayer subsidiaries)."
+    }
+   ]
+  },
+  {
+   "id": "x5-a5-suburbs",
+   "q": "Name a Pittsburgh suburb (outside city limits)",
+   "status": "proposed",
+   "existingPrompt": "Name a Pittsburgh suburb (outside city limits)",
+   "inclusionRule": "A municipality or census-designated place outside the city of Pittsburgh in Allegheny County, or a major commuter suburb in an adjacent county; city neighbourhoods do not count.",
+   "edgeCases": [
+    "Diffed against every city, borough and township in Allegheny County (Wikipedia county article, Communities section): all are already live.",
+    "Adjacent-county seats (Greensburg, Butler, Washington, Beaver) are separate small cities; left out pending an owner ruling."
+   ],
+   "gem": null,
+   "answers": [
+    {
+     "canonical": "Hempfield Township",
+     "aliases": [
+      "Hempfield",
+      "Hempfield Twp"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Westmoreland County township around Greensburg, described as the largest suburb in the Pittsburgh metro by population.",
+     "evidence": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Hempfield_Township,_Westmoreland_County,_Pennsylvania",
+       "type": "reference",
+       "date": "2026-12-11",
+       "note": "\"the largest suburb in the Pittsburgh Metropolitan Area by population\""
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Cecil Township",
+     "aliases": [
+      "Cecil",
+      "Cecil Twp",
+      "Southpointe"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Washington County township containing the Southpointe business park off I-79.",
+     "evidence": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Printscape_Arena_at_Southpointe",
+       "type": "reference",
+       "date": "2026-12-11",
+       "note": "\"the Pittsburgh business park of Southpointe in Cecil Township, Washington County\""
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Center Township",
+     "aliases": [
+      "Center Twp"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Beaver County township, \"a suburban community located approximately 25 miles northwest of Pittsburgh\".",
+     "evidence": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Center_Township,_Beaver_County,_Pennsylvania",
+       "type": "reference",
+       "date": "2026-12-11",
+       "note": "Suburban community ~25 mi NW of Pittsburgh"
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Aliquippa",
+     "aliases": [],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Beaver County city on the Ohio River, 18 miles NW, in the Pittsburgh metro (J&L steel town).",
+     "evidence": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Aliquippa,_Pennsylvania",
+       "type": "reference",
+       "date": "2026-12-11",
+       "note": "18 mi NW of Pittsburgh, part of the Pittsburgh metropolitan area"
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Monaca",
+     "aliases": [],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Beaver County borough 25 miles NW (Shell cracker plant).",
+     "evidence": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Monaca,_Pennsylvania",
+       "type": "reference",
+       "date": "2026-12-11",
+       "note": "25 mi NW of Pittsburgh, part of the Pittsburgh metropolitan area"
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Hopewell Township",
+     "aliases": [
+      "Hopewell",
+      "Hopewell Twp"
+     ],
+     "verification": "single-source",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Beaver County township in the Pittsburgh metro; whether it counts as a \"major commuter suburb\" is an owner call.",
+     "evidence": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Hopewell_Township,_Beaver_County,_Pennsylvania",
+       "type": "reference",
+       "date": "2026-12-11",
+       "note": "Part of the Pittsburgh metropolitan area"
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Jeannette",
+     "aliases": [],
+     "verification": "single-source",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Westmoreland County city (\"Glass City\") in the Pittsburgh metro; commuter-suburb status is an owner call.",
+     "evidence": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Jeannette,_Pennsylvania",
+       "type": "reference",
+       "date": "2026-12-11",
+       "note": "Part of the Pittsburgh metropolitan area"
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    }
+   ],
+   "retierSuggestions": [],
+   "aliasSuggestions": [],
+   "rejected": [
+    {
+     "candidate": "Greensburg, Butler, Washington, Beaver",
+     "reason": "County-seat cities in adjacent counties; usually seen as their own towns rather than Pittsburgh suburbs. Owner may choose to add."
+    }
+   ]
+  },
+  {
+   "id": "x5-a5-highways",
+   "q": "Name a Pittsburgh-area highway or road",
+   "status": "proposed",
+   "existingPrompt": "Name a Pittsburgh-area highway or road",
+   "inclusionRule": "A named or numbered highway, parkway, boulevard, avenue or road in the Pittsburgh area that has its own Wikipedia article or is a major arterial; minor residential streets need notability.",
+   "edgeCases": [
+    "Added numbered state routes with Wikipedia articles that run through Allegheny County or its commuter suburbs; only Route 228 (Cranberry) is likely to be typed by students.",
+    "Smallman Street, East Ohio Street and Mount Royal Boulevard are major arterials but have no article and were not sourced this pass."
+   ],
+   "gem": null,
+   "answers": [
+    {
+     "canonical": "PA 228",
+     "aliases": [
+      "Route 228",
+      "228",
+      "Rt 228",
+      "SR 228"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Butler County highway through Cranberry, Seven Fields and Adams; known for congestion.",
+     "evidence": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Pennsylvania_Route_228",
+       "type": "reference",
+       "date": "2026-12-11",
+       "note": "21.1 mi, US 19 in Cranberry Township to PA 356"
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "PA 366",
+     "aliases": [
+      "Route 366",
+      "366",
+      "Rt 366"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Allegheny/Westmoreland route from Tarentum to Murrysville; carries the end of the Red Belt.",
+     "evidence": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Pennsylvania_Route_366",
+       "type": "reference",
+       "date": "2026-12-11",
+       "note": "PA 28 in Tarentum to PA 66 in Murrysville"
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "PA 356",
+     "aliases": [
+      "Route 356",
+      "356",
+      "Rt 356"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Route through Westmoreland, Allegheny, Butler and Armstrong counties to Butler.",
+     "evidence": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Pennsylvania_Route_356",
+       "type": "reference",
+       "date": "2026-12-11",
+       "note": "Westmoreland, Allegheny, Butler and Armstrong counties"
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "PA 978",
+     "aliases": [
+      "Route 978",
+      "978",
+      "Rt 978"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Western Allegheny County route from PA 50 near Cecil to US 22.",
+     "evidence": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Pennsylvania_Route_978",
+       "type": "reference",
+       "date": "2026-12-11",
+       "note": "9.7 mi in western Allegheny County"
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "PA 980",
+     "aliases": [
+      "Route 980",
+      "980",
+      "Rt 980"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Washington/Allegheny route through Canonsburg and McDonald to US 22.",
+     "evidence": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Pennsylvania_Route_980",
+       "type": "reference",
+       "date": "2026-12-11",
+       "note": "Canonsburg to US 22 in North Fayette"
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "PA 136",
+     "aliases": [
+      "Route 136",
+      "136",
+      "Rt 136"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Washington-to-Greensburg route through southern Allegheny County.",
+     "evidence": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Pennsylvania_Route_136",
+       "type": "reference",
+       "date": "2026-12-11",
+       "note": "Washington, Allegheny and Westmoreland counties"
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    }
+   ],
+   "retierSuggestions": [],
+   "aliasSuggestions": [],
+   "rejected": [
+    {
+     "candidate": "PA 18, US 119",
+     "reason": "Run through Beaver/Washington and Greensburg/Connellsville; outside the Pittsburgh area proper."
+    },
+    {
+     "candidate": "Smallman Street, East Ohio Street, Mount Royal Boulevard",
+     "reason": "Plausible major arterials; no source read this pass."
+    }
+   ]
+  },
+  {
+   "id": "x5-a5-malls",
+   "q": "Name a Pittsburgh-area mall or shopping center (past or present)",
+   "status": "proposed",
+   "existingPrompt": "Name a Pittsburgh-area mall or shopping center (past or present)",
+   "inclusionRule": "An enclosed mall, outlet center or major named shopping center in the Pittsburgh metro, current or demolished.",
+   "edgeCases": [
+    "Every page in Wikipedia Category:Shopping malls in Metro Pittsburgh is already live."
+   ],
+   "gem": null,
+   "answers": [
+    {
+     "canonical": "Miracle Mile Shopping Center",
+     "aliases": [
+      "Miracle Mile",
+      "Miracle Mile Monroeville"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 2,
+      "archive": 1,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "grad",
+     "tierRationale": "Monroeville strip center opened 1 Nov 1954, billed as the biggest of its kind between New York and Chicago; still operating.",
+     "evidence": [
+      {
+       "url": "https://historicpittsburgh.org/islandora/object/pitt:20110202-hpicmonroeville-0201",
+       "type": "archive",
+       "date": "1954",
+       "note": "Historic Pittsburgh: Monroeville shopping center opening"
+      },
+      {
+       "url": "https://triblive.com/business/monroevilles-miracle-mile-shopping-center-up-for-sale",
+       "type": "news",
+       "date": "2025-07",
+       "note": "Miracle Mile Shopping Center in Monroeville for sale"
+      },
+      {
+       "url": "https://post-gazette.com/business/development/2017/11/21/Chicago-developer-buys-Miracle-Mile-shopping-center-in-Monroeville/stories/201711210046",
+       "type": "news",
+       "date": "2017-11",
+       "note": "Chicago developer buys Miracle Mile"
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Southland Shopping Center",
+     "aliases": [
+      "Southland"
+     ],
+     "verification": "unverified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Pleasant Hills shopping center on Route 51 (lead from the earlier x2 pass); no source read.",
+     "evidence": [
+      {
+       "url": "https://www.google.com/search?q=Southland%20Shopping%20Center%20Pleasant%20Hills",
+       "type": "reference",
+       "date": "2026-12-11",
+       "note": "Lead only"
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Great Southern Shopping Center",
+     "aliases": [
+      "Great Southern"
+     ],
+     "verification": "unverified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Bridgeville/South Fayette shopping center (lead from the earlier x2 pass); no source read.",
+     "evidence": [
+      {
+       "url": "https://www.google.com/search?q=Great%20Southern%20Shopping%20Center%20Bridgeville",
+       "type": "reference",
+       "date": "2026-12-11",
+       "note": "Lead only"
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    }
+   ],
+   "retierSuggestions": [],
+   "aliasSuggestions": [],
+   "rejected": [
+    {
+     "candidate": "The Johnstown Galleria",
+     "reason": "Johnstown, outside the Pittsburgh metro."
+    }
+   ]
+  },
+  {
+   "id": "x5-a5-venues",
+   "q": "Name a Pittsburgh concert hall, theater, or music venue",
+   "status": "proposed",
+   "existingPrompt": "Name a Pittsburgh concert hall, theater, or music venue",
+   "inclusionRule": "A building or room in the Pittsburgh area used for concerts, comedy or live theatre, current or historic; cinemas only if they also host live shows.",
+   "edgeCases": [
+    "The r/cmu corpus barely mentions Pittsburgh venues, so it gives little rarity signal here.",
+    "McConomy Auditorium is mostly films and lectures; included because CMU student groups perform there and Kresge/Chosky/Alumni Concert Hall are already live. Owner call."
+   ],
+   "gem": null,
+   "answers": [
+    {
+     "canonical": "The Decade",
+     "aliases": [],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 2,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Legendary Oakland rock club at Atwood and Sennott (\"Corner of Rock and Roll\"), 1973 to 1995; Springsteen and U2 played there; building condemned in 2021.",
+     "evidence": [
+      {
+       "url": "https://www.cbsnews.com/pittsburgh/news/the-decade-building-oakland-condemned",
+       "type": "news",
+       "date": "2021-09",
+       "note": "Building that once housed iconic rock club The Decade condemned"
+      },
+      {
+       "url": "https://patch.com/pennsylvania/pittsburgh/decade-remembered-historic-pittsburgh-music-venue-recalled",
+       "type": "news",
+       "date": "2026-12-11",
+       "note": "History of the club"
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "McConomy Auditorium",
+     "aliases": [
+      "McConomy"
+     ],
+     "verification": "single-source",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 3,
+      "social": 10,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "University Center auditorium used for films, lectures and some student shows; CMU students know it.",
+     "evidence": [
+      {
+       "url": "https://www.reddit.com/r/cmu",
+       "type": "reddit",
+       "date": "2023-2026",
+       "note": "3 r/cmu docs and 10 captured social posts mention McConomy (local corpus count)"
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Jergel's Rhythm Grille",
+     "aliases": [
+      "Jergel's"
+     ],
+     "verification": "unverified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Warrendale live-music venue; lead only.",
+     "evidence": [
+      {
+       "url": "https://www.google.com/search?q=Jergel's%20Rhythm%20Grille%20Warrendale",
+       "type": "reference",
+       "date": "2026-12-11",
+       "note": "Lead only"
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Cattivo",
+     "aliases": [],
+     "verification": "unverified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Lawrenceville bar and small music venue; lead only.",
+     "evidence": [
+      {
+       "url": "https://www.google.com/search?q=Cattivo%20Lawrenceville%20Pittsburgh",
+       "type": "reference",
+       "date": "2026-12-11",
+       "note": "Lead only"
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    }
+   ],
+   "retierSuggestions": [],
+   "aliasSuggestions": [],
+   "rejected": [
+    {
+     "candidate": "Rangos Ballroom, Wiegand Gym",
+     "reason": "CMU event spaces, not concert or theatre venues."
+    },
+    {
+     "candidate": "Andy Warhol Museum, Mattress Factory",
+     "reason": "Museums."
+    }
+   ]
+  },
+  {
+   "id": "x5-a5-stadiums",
+   "q": "Name a Pittsburgh stadium or arena (past or present)",
+   "status": "proposed",
+   "existingPrompt": "Name a Pittsburgh stadium or arena (past or present)",
+   "inclusionRule": "A stadium, ballpark, arena, rink or fieldhouse in the Pittsburgh area used for spectator or pro-team sport, current or historic.",
+   "edgeCases": [
+    "Rinks qualify only with a pro or college team tie (BladeRunners was rejected earlier as recreational)."
+   ],
+   "gem": null,
+   "answers": [
+    {
+     "canonical": "West Field",
+     "aliases": [
+      "West Field Munhall"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Munhall ballpark used as a home field by the Homestead Grays.",
+     "evidence": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Homestead_Grays",
+       "type": "reference",
+       "date": "2026-12-11",
+       "note": "Home ballparks include \"West Field in Munhall, PA\""
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Printscape Arena at Southpointe",
+     "aliases": [
+      "Iceoplex at Southpointe",
+      "Iceoplex",
+      "Southpointe Iceoplex",
+      "Printscape Arena"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Two-rink arena in Cecil Township that was the Penguins' practice facility from 1995 to 2015.",
+     "evidence": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Printscape_Arena_at_Southpointe",
+       "type": "reference",
+       "date": "2026-12-11",
+       "note": "Practice facility for the Pittsburgh Penguins 1995-2015; formerly the IceoPlex"
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    }
+   ],
+   "retierSuggestions": [],
+   "aliasSuggestions": [],
+   "rejected": [
+    {
+     "candidate": "Wiegand Gymnasium",
+     "reason": "CMU recreation gym; varsity games are in Skibo/Highmark Center."
+    }
+   ]
+  },
+  {
+   "id": "x5-a5-sports-moments",
+   "q": "Name a Pittsburgh sports moment, mascot, or symbol",
+   "status": "proposed",
+   "existingPrompt": "Name a Pittsburgh sports moment, mascot, or symbol",
+   "inclusionRule": "A famous Pittsburgh sports play, game, broadcast line, mascot, logo, chant, fan club, landmark or symbol (pro or college).",
+   "edgeCases": [
+    "The 1970s Steelers player fan clubs are one family; the four best known are proposed separately and the rest rejected for now.",
+    "Forbes Field wall is in Oakland next to Pitt; fans gather there every Oct 13 to replay the 1960 broadcast. Kept separate from the live Mazeroski home-run answer."
+   ],
+   "gem": null,
+   "answers": [
+    {
+     "canonical": "Forbes Field wall",
+     "aliases": [
+      "Forbes Field outfield wall",
+      "Forbes Field remnant"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "grad",
+     "tierRationale": "Surviving left-center outfield wall with the 457 ft marker, still standing on Pitt's campus; fans gather there every Oct 13 for Maz's home run. Students walk past it.",
+     "evidence": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Forbes_Field",
+       "type": "reference",
+       "date": "2026-12-11",
+       "note": "Wall still stands; fans gather annually on the anniversary of Mazeroski's home run"
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Penguin Pete",
+     "aliases": [
+      "Pete the Penguin",
+      "Re-Pete"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 1,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Live Humboldt penguin, the Penguins' first mascot (debuted Feb 1968, died Nov 1968, stuffed and later stolen).",
+     "evidence": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Penguin_Pete",
+       "type": "reference",
+       "date": "2026-12-11",
+       "note": "First live mascot; died Nov 1968"
+      },
+      {
+       "url": "https://newsinteractive.post-gazette.com/thedigs/2016/03/02/the-curious-case-the-pens-waddling-and-missing-mascot/",
+       "type": "news",
+       "date": "2016-03",
+       "note": "Post-Gazette: the Pens' waddling and missing mascot"
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Stargell Stars",
+     "aliases": [
+      "Willie Stargell stars"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 1,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Gold stars Willie Stargell gave teammates for their pillbox caps in the 1978-79 \"We Are Family\" era.",
+     "evidence": [
+      {
+       "url": "https://collection.baseballhall.org/objects/2609/kent-tekulve-world-series-cap",
+       "type": "official",
+       "date": "1979",
+       "note": "Hall of Fame: Tekulve 1979 World Series cap with stars"
+      },
+      {
+       "url": "https://africa.espn.com/mlb/story/_/id/15288766/uni-watch-friday-flashback-pirates-go-back-their-bumblebee-days",
+       "type": "news",
+       "date": "2026-12-11",
+       "note": "Uni Watch on Stargell Stars"
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Gerela's Gorillas",
+     "aliases": [],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "1970s Steelers fan club for kicker Roy Gerela.",
+     "evidence": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Steeler_Nation",
+       "type": "reference",
+       "date": "2026-12-11",
+       "note": "Lists 1970s fan clubs incl. Gerela's Gorillas"
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Dobre Shunka",
+     "aliases": [],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "1970s Polish-American fan club for Jack Ham (\"Good Ham\").",
+     "evidence": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Steeler_Nation",
+       "type": "reference",
+       "date": "2026-12-11",
+       "note": "Lists Dobre Shunka (Jack Ham)"
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Frenchy's Foreign Legion",
+     "aliases": [],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "1970s fan club for John \"Frenchy\" Fuqua.",
+     "evidence": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Steeler_Nation",
+       "type": "reference",
+       "date": "2026-12-11",
+       "note": "Lists Frenchy's Foreign Legion"
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Lambert's Lunatics",
+     "aliases": [],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "1970s fan club for Jack Lambert.",
+     "evidence": [
+      {
+       "url": "https://en.wikipedia.org/wiki/Steeler_Nation",
+       "type": "reference",
+       "date": "2026-12-11",
+       "note": "Lists Lambert's Lunatics"
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "One for the Thumb",
+     "aliases": [],
+     "verification": "unverified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "grad",
+     "tierRationale": "Steelers slogan for chasing a fifth Super Bowl ring (1980s to 2005). Very well known, but no source opened this pass.",
+     "evidence": [
+      {
+       "url": "https://www.google.com/search?q=%22one%20for%20the%20thumb%22%20Steelers",
+       "type": "reference",
+       "date": "2026-12-11",
+       "note": "Lead only"
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "1903 World Series",
+     "aliases": [
+      "First World Series"
+     ],
+     "verification": "unverified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "The Pirates played Boston in the first modern World Series. Well known, but no source opened.",
+     "evidence": [
+      {
+       "url": "https://www.google.com/search?q=1903%20World%20Series%20Pirates",
+       "type": "reference",
+       "date": "2026-12-11",
+       "note": "Lead only"
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    }
+   ],
+   "retierSuggestions": [],
+   "aliasSuggestions": [],
+   "rejected": [
+    {
+     "candidate": "Bradshaw's Brigade, Rocky and the Flying Squirrels, Shell's Bombers, Russell's Raiders",
+     "reason": "Also on the Steeler Nation fan-club list, but too obscure even for tenured; add if the owner wants the full family."
+    },
+    {
+     "candidate": "Honus Wagner T206 card",
+     "reason": "A collectible, not a Pittsburgh sports moment or symbol."
+    }
+   ]
+  },
+  {
+   "id": "x5-a5-college-nicknames",
+   "q": "Name a western Pennsylvania college team nickname (not CMU)",
+   "status": "proposed",
+   "existingPrompt": "Name a western Pennsylvania college team nickname (not CMU)",
+   "inclusionRule": "The athletics nickname of a college in western Pennsylvania (Erie to Johnstown and west), current or former.",
+   "edgeCases": [
+    "The closed set of current western PA programs is already live. The additions are former nicknames."
+   ],
+   "gem": null,
+   "answers": [
+    {
+     "canonical": "Geneva Covenanters",
+     "aliases": [
+      "Covenanters"
+     ],
+     "verification": "unverified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Believed to be a former Geneva College nickname (the college is Reformed Presbyterian, or \"Covenanter\"); no source opened.",
+     "evidence": [
+      {
+       "url": "https://www.google.com/search?q=Geneva%20College%20Covenanters%20nickname",
+       "type": "reference",
+       "date": "2026-12-11",
+       "note": "Lead only"
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    }
+   ],
+   "retierSuggestions": [],
+   "aliasSuggestions": [
+    {
+     "answer": "Slippery Rock The Rock",
+     "add": [
+      "Slippery Rock Rockets",
+      "Rockets",
+      "SRU Rockets"
+     ],
+     "evidence": "https://www.post-gazette.com/news/education/2022/10/01/slippery-rock-university-sru-mascot-rocky-rock-lion-bob-jones-michigan-ncaa/stories/202209300081 : SRU teams were \"known as the Rockets\" from the 1940s into the 1960s (athletics spokesman Jon Holt)."
+    }
+   ],
+   "rejected": [
+    {
+     "candidate": "Pitt-Titusville Panthers",
+     "reason": "The branch campus no longer has athletics; no source read."
+    },
+    {
+     "candidate": "Juniata Eagles, Lock Haven Bald Eagles",
+     "reason": "Central Pennsylvania."
+    }
+   ]
+  },
+  {
+   "id": "x5-a5-mayors",
+   "q": "Name a Pittsburgh mayor (past or present)",
+   "status": "proposed",
+   "existingPrompt": "Name a Pittsburgh mayor (past or present)",
+   "inclusionRule": "A person who served as mayor of Pittsburgh (1816 on); chief burgesses before 1816 do not count.",
+   "edgeCases": [
+    "Diffed against every numbered mayor row in Wikipedia \"List of mayors of Pittsburgh\" (through Corey O'Connor, Jan 2026): no mayor is missing.",
+    "Miles S. Humphreys, John K. Tabor, Mark DeSantis and Joshua Wander are losing candidates, not mayors. Allegheny City mayors are a separate list."
+   ],
+   "gem": null,
+   "answers": [],
+   "retierSuggestions": [],
+   "aliasSuggestions": [
+    {
+     "answer": "Ed Gainey",
+     "add": [
+      "Edward Gainey",
+      "Edward C. Gainey"
+     ],
+     "evidence": "https://en.wikipedia.org/wiki/Ed_Gainey : \"Edward C. Gainey (born February 19, 1970) ... 61st mayor of Pittsburgh\""
+    }
+   ],
+   "rejected": [
+    {
+     "candidate": "Mayors of Allegheny City",
+     "reason": "A separate city until the 1907 annexation; not mayors of Pittsburgh."
+    }
+   ]
+  },
+  {
+   "id": "x5-a5-websites",
+   "q": "Name a website or system CMU students use",
+   "status": "proposed",
+   "existingPrompt": "Name a website or system CMU students use",
+   "inclusionRule": "A website, app or computing system that CMU students use for CMU life, current or former, confirmed by an official page or student press; generic consumer apps need CMU-specific use (a CMU instance, licence or CMU-only community).",
+   "edgeCases": [
+    "Rate My Professors (32 r/cmu docs), Coursicle, Notion and Chegg are generic consumer sites with no CMU instance, so they are left out under the x3 rule."
+   ],
+   "gem": null,
+   "answers": [
+    {
+     "canonical": "Overleaf",
+     "aliases": [
+      "Overleaf Pro",
+      "Overleaf Professional",
+      "CMU Overleaf"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 2,
+      "studentPress": 0,
+      "reddit": 3,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "grad",
+     "tierRationale": "CMU gives all students free Overleaf Pro via SSO; r/cmu: \"CMU gives you a free Overleaf subscription\" and \"login w/ your CMU account on overleaf\".",
+     "evidence": [
+      {
+       "url": "https://www.overleaf.com/edu/cmu",
+       "type": "official",
+       "date": "2026-12-11",
+       "note": "CMU provides Overleaf premium features for all students, faculty and staff"
+      },
+      {
+       "url": "https://library.cmu.edu/node/2236",
+       "type": "official",
+       "date": "2026-12-11",
+       "note": "CMU Libraries: free Overleaf Pro accounts"
+      },
+      {
+       "url": "https://www.reddit.com/r/cmu/comments/1vjtx9x/comment/p2ojsmx/",
+       "type": "reddit",
+       "date": "2026-08",
+       "note": "\"CMU gives you a free Overleaf subscription\""
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Off-Campus Housing Marketplace",
+     "aliases": [
+      "offcampus.housing.cmu.edu",
+      "Off-Campus Housing portal",
+      "CMU Off-Campus Housing"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 17,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "grad",
+     "tierRationale": "CMU's official listings, roommate and sublet site; linked in 17 r/cmu comments since 2023 whenever housing comes up.",
+     "evidence": [
+      {
+       "url": "https://offcampus.housing.cmu.edu/",
+       "type": "official",
+       "date": "2026-12-11",
+       "note": "CMU off-campus housing listings site"
+      },
+      {
+       "url": "https://www.reddit.com/r/cmu/comments/1dz5dh7/comment/lcdpwdy/",
+       "type": "reddit",
+       "date": "2024-07",
+       "note": "\"CMU has a website to find apartments and roommates: https://offcampus.housing.cmu.edu/\""
+      },
+      {
+       "url": "https://www.reddit.com/r/cmu/comments/1kpugjr/comment/mt0sdvx/",
+       "type": "reddit",
+       "date": "2025-05",
+       "note": "\"Off-campus housing marketplace\""
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "TimelyCare",
+     "aliases": [
+      "TimelyCare app"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 7,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "grad",
+     "tierRationale": "Telehealth and mental-health app CaPS offers students; featured on the CaPS homepage; 7 r/cmu mentions.",
+     "evidence": [
+      {
+       "url": "https://www.cmu.edu/counseling/",
+       "type": "official",
+       "date": "2026-12-11",
+       "note": "Banner: \"This app expands mental health services for students with four different services\""
+      },
+      {
+       "url": "https://www.reddit.com/r/cmu/comments/1r23xg7/comment/o4wa2it/",
+       "type": "reddit",
+       "date": "2026-02",
+       "note": "\"tried TimelyCare, WAY better experience\""
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "IMLeagues",
+     "aliases": [
+      "imleagues.com"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 3,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Site used to register for CMU intramural sports; two independent r/cmu posts (2026).",
+     "evidence": [
+      {
+       "url": "https://www.reddit.com/r/cmu/comments/1v44zm6/",
+       "type": "reddit",
+       "date": "2026-07",
+       "note": "\"I registered through the imleagues website\" for intramural soccer"
+      },
+      {
+       "url": "https://www.reddit.com/r/cmu/comments/1wm337z/",
+       "type": "reddit",
+       "date": "2026-09",
+       "note": "\"you have to register on the IMLeagues website\" for intramural tennis"
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Adobe Creative Cloud",
+     "aliases": [
+      "Adobe",
+      "Adobe CC",
+      "Creative Cloud"
+     ],
+     "verification": "single-source",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 4,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "The official page lists Creative Cloud in campus labs and Virtual Andrew. A 2025 r/cmu post says students get it free, but the official page offers personal licences only to faculty and staff.",
+     "evidence": [
+      {
+       "url": "https://www.cmu.edu/computing/software/titles/adobe-creative-cloud/index.html",
+       "type": "official",
+       "date": "2026-12-11",
+       "note": "\"available free of charge in computer labs\""
+      },
+      {
+       "url": "https://www.reddit.com/r/cmu/comments/1ka36cu/",
+       "type": "reddit",
+       "date": "2025-04",
+       "note": "\"we get Adobe Creative Cloud for free!!\""
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "VMock",
+     "aliases": [],
+     "verification": "single-source",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 3,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "AI résumé reviewer offered through CPDC; the r/cmu mentions are one thread plus one 2022 post.",
+     "evidence": [
+      {
+       "url": "https://www.reddit.com/r/cmu/comments/1g3vegf/comment/lrzd5h2/",
+       "type": "reddit",
+       "date": "2024-10",
+       "note": "\"run your resume through vmock\""
+      },
+      {
+       "url": "https://www.reddit.com/r/cmu/comments/w3c0vn/",
+       "type": "reddit",
+       "date": "2022-07",
+       "note": "\"I know that there is the VMock platform\""
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "CBORD GET",
+     "aliases": [
+      "CBORD",
+      "GET app",
+      "GET Mobile",
+      "Mobile ID"
+     ],
+     "verification": "unverified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 3,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "App that acts as a mobile ID card for building access (\"download CBORD, should pretty much function the same as your id card\"); the IDplus page does not mention it.",
+     "evidence": [
+      {
+       "url": "https://www.reddit.com/r/cmu/comments/1nphd5g/comment/ng21qyu/",
+       "type": "reddit",
+       "date": "2025-09",
+       "note": "\"download CBORD, should pretty much function the same as your id card\""
+      },
+      {
+       "url": "https://www.reddit.com/r/cmu/comments/pfc0gg/",
+       "type": "reddit",
+       "date": "2021-08",
+       "note": "\"Will ordering on the GET app be an option this year?\""
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    }
+   ],
+   "retierSuggestions": [],
+   "aliasSuggestions": [],
+   "rejected": [
+    {
+     "candidate": "Rate My Professors, Coursicle",
+     "reason": "Generic consumer sites; no CMU instance."
+    },
+    {
+     "candidate": "Qualtrics",
+     "reason": "The r/cmu hits are research-study links; no CMU licence page found."
+    },
+    {
+     "candidate": "Night Safe Shuttle / Escort",
+     "reason": "Transport services, not websites or systems."
+    }
+   ]
+  },
+  {
+   "id": "x5-a5-day-trips",
+   "q": "Name a Pennsylvania day trip from Pittsburgh",
+   "status": "proposed",
+   "existingPrompt": "Name a Pennsylvania day trip from Pittsburgh",
+   "inclusionRule": "A Pennsylvania destination outside Allegheny County that is a common round-trip day trip from Pittsburgh (roughly 3 hours or less each way).",
+   "edgeCases": [
+    "The live list already covers almost every destination on the day-trip listicles read (Nomadasaurus 16, The Crazy Tourist 15).",
+    "Cherry Springs, Ricketts Glen, Knoebels, Lancaster and Philadelphia are over the 3-hour limit."
+   ],
+   "gem": null,
+   "answers": [
+    {
+     "canonical": "Pine Creek Gorge",
+     "aliases": [
+      "Grand Canyon of Pennsylvania",
+      "PA Grand Canyon",
+      "Pennsylvania Grand Canyon",
+      "Leonard Harrison State Park",
+      "Colton Point State Park"
+     ],
+     "verification": "single-source",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Listed as a 3-hour day trip; at the edge of the distance limit.",
+     "evidence": [
+      {
+       "url": "https://www.nomadasaurus.com/day-trips-from-pittsburgh/",
+       "type": "reference",
+       "date": "2026",
+       "note": "Pine Creek Gorge, Tioga State Forest, 3 hr"
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Gravity Hill",
+     "aliases": [
+      "Gravity Hill New Paris"
+     ],
+     "verification": "single-source",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Optical-illusion \"magnetic hill\" in Bedford County, on a day-trip listicle.",
+     "evidence": [
+      {
+       "url": "https://www.thecrazytourist.com/15-best-day-trips-pittsburgh/",
+       "type": "reference",
+       "date": "2026-12-11",
+       "note": "Gravity Hill, Bedford County"
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Meadville",
+     "aliases": [
+      "Meadville PA"
+     ],
+     "verification": "single-source",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 1,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Crawford County town (Allegheny College, French Creek) on a day-trip listicle.",
+     "evidence": [
+      {
+       "url": "https://www.thecrazytourist.com/15-best-day-trips-pittsburgh/",
+       "type": "reference",
+       "date": "2026-12-11",
+       "note": "Meadville, Pennsylvania"
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    }
+   ],
+   "retierSuggestions": [],
+   "aliasSuggestions": [],
+   "rejected": [
+    {
+     "candidate": "Philadelphia, Lancaster, Cherry Springs State Park, Ricketts Glen, Knoebels",
+     "reason": "More than about 3 hours each way."
+    },
+    {
+     "candidate": "Cleveland, Wheeling, Columbus, Chautauqua, Niagara Falls",
+     "reason": "Not in Pennsylvania."
+    },
+    {
+     "candidate": "Elk Country Visitor Center (Benezette), Evans City Cemetery, Pittsburgh Renaissance Festival",
+     "reason": "Plausible; no source read this pass."
+    }
+   ]
+  }
+ ]
+}

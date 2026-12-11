@@ -1,0 +1,390 @@
+{
+ "category": "x5-audit-8",
+ "researchedAt": "2026-12-11",
+ "prompts": [
+  {
+   "id": "x5-food-trucks",
+   "q": "Name a food truck that has served CMU's campus (past or present)",
+   "status": "proposed",
+   "existingPrompt": "Name a food truck that has served CMU's campus (past or present)",
+   "inclusionRule": "A named food truck (or truck concept) that sold food on CMU property: the Tech Street / Margaret Morrison vendor trucks, the Tartan Express rotation, or campus truck events.",
+   "edgeCases": [
+    "r/cmu and captured Instagram searched for \"food truck(s)\"; only one new campus truck name surfaced (Shah's Halal), on one post."
+   ],
+   "gem": null,
+   "answers": [
+    {
+     "canonical": "Shah's Halal food truck",
+     "aliases": [
+      "Shah's Halal",
+      "Shah's Halal truck",
+      "Shah's truck"
+     ],
+     "verification": "single-source",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 1,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "One r/cmu post (Sept 2022) places a Shah's Halal truck on Margaret Morrison St., \"in danger of leaving campus\"; no second source. Not the UC Davis truck of the same name; Shah's is otherwise a South Oakland halal spot.",
+     "evidence": [
+      {
+       "url": "https://www.reddit.com/r/cmu/comments/xe67oa/",
+       "type": "reddit",
+       "date": "2022-09-14",
+       "note": "Post title: \"Shah's Halal Food truck on Margaret Morrison St.\" \"they're in danger of leaving campus\""
+      },
+      {
+       "url": "https://www.reddit.com/r/cmu/comments/q61p7i/",
+       "type": "reddit",
+       "date": "2021-10-11",
+       "note": "\"India On Wheels and Shah's Express Food Trucks Closed by Allegheny County Health Department\" (does not say where Shah's Express parked)"
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    }
+   ],
+   "retierSuggestions": [],
+   "aliasSuggestions": [],
+   "rejected": [
+    {
+     "candidate": "Moonlite food truck",
+     "reason": "One r/cmu post asks \"Is the moonlite food truck still around?\" (2022-10); nothing places it on CMU property."
+    },
+    {
+     "candidate": "El Rincón Oaxaqueño",
+     "reason": "r/cmu (2026-05): \"usually a food truck on Craig street\"; Craig Street is a public street, not CMU property, and no campus truck event lists it."
+    },
+    {
+     "candidate": "Melt",
+     "reason": "Former Chartwells spot that was going to reopen \"in the food truck\" before COVID but never did (r/cmu, 2024-11); it would be a Tartan Express menu anyway."
+    }
+   ]
+  },
+  {
+   "id": "x5-housing-terms",
+   "q": "Name a CMU housing or res-life term",
+   "status": "proposed",
+   "existingPrompt": "Name a CMU housing or res-life term",
+   "inclusionRule": "A term from CMU Housing Services or Residential Education, current or used within living memory, or a widely used student name for a housing arrangement; hall names are excluded.",
+   "edgeCases": [
+    "Two alias suggestions from the r/cmu corpus; no new standalone terms.",
+    "Possible WRONG live answers: \"Room retention|Retention|Retaining your room|Retain|Room retainer\" (grad) and \"Pull-in\" (tenured). Earlier research (student-life.json) rejected both: the Room Selection FAQ says retention is not an option at CMU, and \"pull-in\" appears only as \"pulled into\" a chapter house. Owner should re-check."
+   ],
+   "gem": null,
+   "answers": [],
+   "retierSuggestions": [],
+   "aliasSuggestions": [
+    {
+     "answer": "Double-as-Triple",
+     "add": [
+      "Forced triple",
+      "Forced triples"
+     ],
+     "evidence": "https://www.reddit.com/r/cmu/comments/1dqw7d7/comment/latj1r3/ (\"This is called a \\\"forced triple\\\", it happens quite commonly for pretty much any freshman dorm\"); https://www.reddit.com/r/cmu/comments/1jqxe8n/comment/mlai7xz/ (\"a forced triple (3 people in a two person room) in Donner\"); https://www.reddit.com/r/cmu/comments/1ioz8cx/comment/mcqaj73/; 8 r/cmu docs 2024-2026, more than the official name"
+    },
+    {
+     "answer": "Suite",
+     "add": [
+      "Suitemate",
+      "Suitemates",
+      "Suite mate"
+     ],
+     "evidence": "r/cmu corpus: \"suitemate(s)\"/\"suite mate(s)\" in 52 matches; the everyday word for the people you share a suite with"
+    }
+   ],
+   "rejected": []
+  },
+  {
+   "id": "x5-buggy-terms",
+   "q": "Name a Buggy (Sweepstakes) term, role, or course feature",
+   "status": "proposed",
+   "existingPrompt": "Name a Buggy (Sweepstakes) term, role, or course feature",
+   "inclusionRule": "A word or phrase with a specific meaning in CMU Sweepstakes: a role, race-format term, safety test, piece of buggy equipment, award, or a named part of the course, as used in the Sweepstakes rules, by the BAA or in CMU coverage; organisation and buggy names are excluded.",
+   "edgeCases": [
+    "List is already very full (90+ answers); one alias found on a CMU page.",
+    "\"Grudge Match\" is an alumni race held after Finals (2014), so it goes on the live alumni/exhibition answer, not as its own term."
+   ],
+   "gem": null,
+   "answers": [],
+   "retierSuggestions": [],
+   "aliasSuggestions": [
+    {
+     "answer": "Exhibition races",
+     "add": [
+      "Grudge Match",
+      "Alumni Grudge Match"
+     ],
+     "evidence": "https://www.cmu.edu/homepage/society/2014/spring/100-years-of-carnival.shtml (2014): \"Following Final Races, a special alumni Grudge Match is new this year\" (single source)"
+    }
+   ],
+   "rejected": []
+  },
+  {
+   "id": "x5-gates-hillman",
+   "q": "Name something inside (or attached to) the Gates Hillman Center",
+   "status": "proposed",
+   "existingPrompt": "Name something inside (or attached to) the Gates Hillman Center",
+   "inclusionRule": "A named space, room, feature, facility, department office or piece of art inside the Gates and Hillman Centers or physically attached to them, current or within the last ten years; student names for well-known features count.",
+   "edgeCases": [
+    "Three features students name again and again on r/cmu that are not on the list: the phone booths, the showers and the nap couches. They are building features, not numbered rooms.",
+    "GHC room numbers in the corpus: only 4401 (live), 5417 (TA-only room) and 6205 (one mention each); not added."
+   ],
+   "gem": null,
+   "answers": [
+    {
+     "canonical": "Gates phone booths",
+     "aliases": [
+      "Phone booths",
+      "Phone booth",
+      "Quiet pods",
+      "Gates pods",
+      "Pods",
+      "Soundproof booths",
+      "Soundproof booth",
+      "Call booths"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 5,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "grad",
+     "tierRationale": "Five r/cmu comments (2023-2025) send people to the soundproof call pods/booths in Gates (one on the 4th floor, one on the 5th). Known to people who study there; few would name it under time pressure.",
+     "evidence": [
+      {
+       "url": "https://www.reddit.com/r/cmu/comments/14agzjl/comment/joajwe3/",
+       "type": "reddit",
+       "date": "2023-06-16",
+       "note": "\"gates-hillman has the little quiet pods to take calls and meetings. I think there's one on the 4th floor\""
+      },
+      {
+       "url": "https://www.reddit.com/r/cmu/comments/1agk3gr/comment/kok80xr/",
+       "type": "reddit",
+       "date": "2024-02-02",
+       "note": "\"Gates has a bunch of boxes that are mildly soundproof\""
+      },
+      {
+       "url": "https://www.reddit.com/r/cmu/comments/1fpdyei/comment/loxa6md/",
+       "type": "reddit",
+       "date": "2024-09-25",
+       "note": "\"Pods in Gates\""
+      },
+      {
+       "url": "https://www.reddit.com/r/cmu/comments/1mnl6hy/comment/n85pjkm/",
+       "type": "reddit",
+       "date": "2025-08-11",
+       "note": "\"gates has a soundproof booth on the 5th floor\""
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Gates couches",
+     "aliases": [
+      "Gates couch",
+      "Nap couches",
+      "Sixth-floor couches",
+      "6th floor couches",
+      "Gates 6th floor couches"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 5,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "grad",
+     "tierRationale": "Five r/cmu comments (2023-2025) name the long couches on Gates 6 and 7 as the campus nap and all-nighter spot. A well-worn student answer, but not the first thing anyone says.",
+     "evidence": [
+      {
+       "url": "https://www.reddit.com/r/cmu/comments/10fdoaf/comment/j4yeldd/",
+       "type": "reddit",
+       "date": "2023-01-19",
+       "note": "\"Gates couches\""
+      },
+      {
+       "url": "https://www.reddit.com/r/cmu/comments/1h6uf29/comment/m0gaxkt/",
+       "type": "reddit",
+       "date": "2024-12-04",
+       "note": "\"6th floor of gates has long couches people nap on\""
+      },
+      {
+       "url": "https://www.reddit.com/r/cmu/comments/1h6uf29/comment/m0gb5bk/",
+       "type": "reddit",
+       "date": "2024-12-04",
+       "note": "\"The 6th and 7th floors of Gates have comfortable couches where you might be able to sleep\""
+      },
+      {
+       "url": "https://www.reddit.com/r/cmu/comments/1pji34l/comment/ntdu1ul/",
+       "type": "reddit",
+       "date": "2025-12-11",
+       "note": "\"I actually slept on gates 6th one night for an all nighter ... Nice couches there too\""
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "Gates showers",
+     "aliases": [
+      "Gates shower",
+      "Gates shower room",
+      "Shower room",
+      "Showers",
+      "Shower"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 0,
+      "studentPress": 0,
+      "reddit": 2,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "Two independent r/cmu comments (2023, 2025) mention a shower room in Gates; most students do not know it exists. Real deep cut.",
+     "evidence": [
+      {
+       "url": "https://www.reddit.com/r/cmu/comments/7cy02j/comment/jm114lr/",
+       "type": "reddit",
+       "date": "2023-05-29",
+       "note": "\"my two friends and i used the gates shower room to get ready for a wedding downtown\""
+      },
+      {
+       "url": "https://www.reddit.com/r/cmu/comments/1mr4a6c/comment/n8y3hyg/",
+       "type": "reddit",
+       "date": "2025-08-16",
+       "note": "\"You can prob live in gates, theres a shower there too\""
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    }
+   ],
+   "retierSuggestions": [],
+   "aliasSuggestions": [],
+   "rejected": [
+    {
+     "candidate": "Whiteboards (\"a wall of whiteboards\")",
+     "reason": "Generic fixture, not a named feature."
+    },
+    {
+     "candidate": "GHC 5417 / GHC 6205",
+     "reason": "One mention each; 5417 is a TA-only room, not on an official teaching-room list."
+    }
+   ]
+  },
+  {
+   "id": "x5-course-prefixes",
+   "q": "Name a CMU course-number prefix (the two digits before the dash, like 15 for CS)",
+   "status": "proposed",
+   "existingPrompt": "Name a CMU course-number prefix (the two digits before the dash, like 15 for CS)",
+   "inclusionRule": "A two-digit department prefix used by Pittsburgh courses in the CMU Schedule of Classes 2024-2027 (the SOC department menu plus the Tepper graduate prefixes 45/46/47). Answer with the number.",
+   "edgeCases": [
+    "Checked against the live SOC department menu (enr-apps.as.cmu.edu, read 2026-12-11): all 58 department prefixes are already on the list. No new prefix.",
+    "Corpus count of \"NN-NNN\" course numbers on r/cmu found no other real prefix (50, 75, 25, 23 hits are dates/scores)."
+   ],
+   "gem": null,
+   "answers": [],
+   "retierSuggestions": [
+    {
+     "answer": "14 (Information Networking Institute)",
+     "from": "tenured",
+     "to": "grad",
+     "why": "\"14-xxx\" course numbers appear 30 times on r/cmu (14-736, 14-740, 14-741, 14-757...), more than grad-tier 19 (17), 27 (18), 12 (10) and 06 (1); INI courses are popular with ECE/security students.",
+     "evidence": "r/cmu local corpus (research/data/reddit/cmu), regex \\b14-[0-9]{3}\\b"
+    }
+   ],
+   "aliasSuggestions": [],
+   "rejected": []
+  },
+  {
+   "id": "x5-academic-calendar",
+   "q": "Name a term from CMU's academic calendar, registration or grading",
+   "status": "proposed",
+   "existingPrompt": "Name a term from CMU's academic calendar, registration or grading",
+   "inclusionRule": "A named deadline, break, grade, unit rule or registration step that appears in CMU's official academic calendar, grading policy, transcript legend or undergraduate academic regulations.",
+   "edgeCases": [
+    "Checked the 2026-27 official academic calendar PDF: every label is already live.",
+    "Checked the transcript legend: every grade symbol is live except X (Conditional Failure) and TR (Transfer Credit). TR is covered by the live \"Transfer credit\" alias on the AD answer; a bare \"TR\" alias would sit one letter from the scotty \"R\", so it is not suggested.",
+    "\"X grade\" is one letter from \"R grade\" (scotty), like the live \"S grade\" and \"W grade\"; no bare \"X\" alias is proposed."
+   ],
+   "gem": null,
+   "answers": [
+    {
+     "canonical": "X grade (Conditional Failure)",
+     "aliases": [
+      "X grade",
+      "Conditional Failure",
+      "Conditional failure grade"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 2,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "On the official transcript legend (X, 0.0, \"Conditional Failure\") and named in the grading policy (\"Incomplete Grades; X Grades\"). Almost no student has seen one; a deep cut next to the scotty R grade.",
+     "evidence": [
+      {
+       "url": "https://www.cmu.edu/hub/registrar/student-records/transcripts/legend.html",
+       "type": "official",
+       "date": "2026-12",
+       "note": "Grade table: \"X 0.0 Conditional Failure\""
+      },
+      {
+       "url": "https://www.cmu.edu/policies/student-and-student-life/grading.html",
+       "type": "official",
+       "date": "2026-12",
+       "note": "Policy covers \"Incompletes and Conditional Failures\"; section list \"Incomplete Grades; X Grades; Assigning Grades\""
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    }
+   ],
+   "retierSuggestions": [],
+   "aliasSuggestions": [],
+   "rejected": [
+    {
+     "candidate": "TR (Transfer Credit) as a separate grade",
+     "reason": "Already covered by the live \"Transfer credit\" alias of the AD answer; bare \"TR\" is one edit from \"R\"."
+    }
+   ]
+  }
+ ]
+}
