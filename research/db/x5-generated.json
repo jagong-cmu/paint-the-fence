@@ -5,7 +5,7 @@
     {
       "id": "x5-pe-course",
       "q": "Name a CMU P.E. (physical education, 69-xxx) course",
-      "status": "proposed",
+      "status": "rejected",
       "existingPrompt": null,
       "inclusionRule": "A Physical Education (69-xxx) course listed in CMU's Schedule of Classes for Pittsburgh in any fall or spring semester from Spring 2024 to Spring 2027.",
       "edgeCases": [
@@ -1465,7 +1465,7 @@
     {
       "id": "x5-stuco-subject",
       "q": "Name the subject of a StuCo (student-taught, 98-xxx) course",
-      "status": "proposed",
+      "status": "ready",
       "existingPrompt": null,
       "inclusionRule": "The main subject of a StuCo course (98-xxx) listed in CMU's Schedule of Classes for Pittsburgh in any fall or spring semester from Spring 2024 to Spring 2027.",
       "edgeCases": [
@@ -4226,7 +4226,7 @@
     {
       "id": "x5-cultural-orgs",
       "q": "Name a CMU cultural, national or heritage student organization",
-      "status": "proposed",
+      "status": "ready",
       "existingPrompt": null,
       "inclusionRule": "A student organization registered on TartanConnect (CMU's official directory, export of 2026-12) whose main purpose is a culture, nationality, region or heritage (undergraduate or graduate).",
       "edgeCases": [
@@ -5314,7 +5314,7 @@
     {
       "id": "x5-faith-groups",
       "q": "Name a CMU religious, faith or spiritual student group",
-      "status": "proposed",
+      "status": "ready",
       "existingPrompt": null,
       "inclusionRule": "A student organization registered on TartanConnect (CMU's official directory, export of 2026-12) whose main purpose is religious, faith-based or spiritual life (listed under Religious/Spiritual), plus the university's Council of Religious Advisors.",
       "edgeCases": [
@@ -6162,7 +6162,7 @@
     {
       "id": "x5-hobby-game-clubs",
       "q": "Name a CMU club for a game, hobby, craft or fandom",
-      "status": "proposed",
+      "status": "ready",
       "existingPrompt": null,
       "inclusionRule": "A student organization registered on TartanConnect (CMU's official directory, export of 2026-12) whose main purpose is playing games (board, card, tabletop, video, puzzle, trivia), a hobby or craft (origami, baking, photography, birding, astronomy), or a fandom (anime, Star Wars, speculative fiction, cosplay).",
       "edgeCases": [
@@ -7411,7 +7411,7 @@
     {
       "id": "x5-business-clubs",
       "q": "Name a CMU business, finance, consulting or startup club",
-      "status": "proposed",
+      "status": "ready",
       "existingPrompt": null,
       "inclusionRule": "A student organization registered on TartanConnect (CMU's official directory, export of 2026-12) whose main purpose is business, finance, investing, consulting, product management, marketing or entrepreneurship (undergraduate or Tepper graduate).",
       "edgeCases": [
@@ -8636,7 +8636,7 @@
     {
       "id": "x5-service-orgs",
       "q": "Name a CMU service, volunteering or sustainability student group",
-      "status": "proposed",
+      "status": "ready",
       "existingPrompt": null,
       "inclusionRule": "A student organization registered on TartanConnect (CMU's official directory, export of 2026-12) whose main purpose is community service, volunteering, health outreach, philanthropy or sustainability.",
       "edgeCases": [
@@ -9508,7 +9508,7 @@
     {
       "id": "x5-civic-debate",
       "q": "Name a CMU debate, law, politics or ideas club",
-      "status": "proposed",
+      "status": "ready",
       "existingPrompt": null,
       "inclusionRule": "A student organization registered on TartanConnect (CMU's official directory, export of 2026-12) whose main purpose is competitive debate or mock trial, Model UN, law, party politics, policy, advocacy or public ideas (philosophy, TEDx).",
       "edgeCases": [
@@ -10206,7 +10206,7 @@
     {
       "id": "x5-tartan-scotty-names",
       "q": "Name something at CMU with \"Tartan\" or \"Scotty\" in its name",
-      "status": "proposed",
+      "status": "ready",
       "existingPrompt": null,
       "inclusionRule": "A named CMU thing (team, publication, place, dining spot or plan, student org, system, robot, program, event, course or Carnival theme, current or past) whose official name contains Tartan(s), Scotty or Scottie, already verified elsewhere in the bank or research db, or registered on TartanConnect.",
       "edgeCases": [
@@ -11730,7 +11730,7 @@
     {
       "id": "x5-maker-courses",
       "q": "Name a CMU maker or shop course (TechSpark, IDeATe or a shop class)",
-      "status": "proposed",
+      "status": "ready",
       "existingPrompt": null,
       "inclusionRule": "A hands-on fabrication or making course in CMU's Pittsburgh Schedule of Classes, Spring 2024 to Spring 2027: TechSpark/Maker Series (24-xxx), IDeATe skills mini-courses (99-35x/36x) and IDeATe special topics, and the Architecture and Drama shop classes.",
       "edgeCases": [
@@ -12743,7 +12743,7 @@
     {
       "id": "x5-wellbeing-resources",
       "q": "Name a CMU health, wellness, safety or student-support resource",
-      "status": "proposed",
+      "status": "ready",
       "existingPrompt": null,
       "inclusionRule": "A resource, office, program, service or app listed for CMU students on the university's well-being resources page (cmu.edu/wellbeing/resources, read 2026-12).",
       "edgeCases": [
@@ -14133,7 +14133,7 @@
     {
       "id": "x5-student-government",
       "q": "Name a CMU student government body, council or Activities Board committee (past or present)",
-      "status": "proposed",
+      "status": "ready",
       "existingPrompt": null,
       "inclusionRule": "An elected or appointed student governing body, governing council or funding committee at CMU, or a committee of the Activities Board (AB), named on TartanConnect (2026-12), the AB TartanConnect page, the Student Government budget tracker (FY2014) or the c.2007 student funding-sources page.",
       "edgeCases": [
@@ -15054,7 +15054,7 @@
     {
       "id": "x5-clp-branches",
       "q": "Name a Carnegie Library of Pittsburgh branch (past or present)",
-      "status": "proposed",
+      "status": "ready",
       "existingPrompt": null,
       "pgh": true,
       "inclusionRule": "A location of the Carnegie Library of Pittsburgh system named on its Wikipedia article (read 2026-12), plus former branches it names.",
@@ -15675,7 +15675,7 @@
     {
       "id": "x5-carnegie-museums",
       "q": "Name a hall, exhibit or famous piece at the Carnegie Museums of Art and Natural History in Oakland",
-      "status": "proposed",
+      "status": "ready",
       "existingPrompt": null,
       "pgh": true,
       "inclusionRule": "A named hall, gallery, recurring exhibition, specimen or artwork of the Carnegie Museum of Natural History or Carnegie Museum of Art (the shared 4400 Forbes Ave building across from CMU), named on their Wikipedia articles or the Dippy article (read 2026-12), including the Dippy statue outside.",
