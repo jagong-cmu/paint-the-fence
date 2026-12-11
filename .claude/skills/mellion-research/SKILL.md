@@ -78,7 +78,7 @@ An answer goes in the bank only when it passes all three checks:
 - **Current, or knowingly historical**: check the date. Buildings get renamed, dining spots close, courses are renumbered. If it is historical, it must fit the inclusion rule.
 - **Unambiguous**: the name points at one thing. If two things share a name (Hamerschlag Hall the building, Hamerschlag House the dorm), make sure the prompt can only mean one of them, or list each under the right prompt.
 
-Mark each answer `verified`, `single-source` or `unverified`. Only `verified` answers ship. List the others for the user with what is missing; never quietly include them and never quietly drop them.
+Mark each answer `verified`, `single-source` or `unverified`. Be lenient: a plausible, on-topic answer goes in the db even when it is not fully verified, marked honestly. Every answer a reviewer has not rejected ships; `single-source` and `unverified` ones ship one tier rarer than suggested (`shipTier` in `scripts/research-db.js`), since fewer players will think of them. Reserve `rejected` for answers that are wrong, off-topic or about another school. List the non-verified ones for the user with what is missing.
 
 Be most suspicious of the answers you are most pleased with. A gem that turns out to be an urban legend is the worst outcome, so the gem needs the strongest sourcing on the list.
 

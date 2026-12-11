@@ -8,7 +8,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import PROMPTS from '../prompts.js';
 import { TIER_ORDER } from '../logic.js';
-import { loadDb, computedTiers, prevalenceScore, finalTier } from './research-db.js';
+import { loadDb, computedTiers, prevalenceScore, shipTier } from './research-db.js';
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 const args = process.argv.slice(2);
@@ -46,7 +46,7 @@ for (const { data } of loadDb()) {
         ...(p.aliasSuggestions || []).map((s, i) => ({ id: 's' + i, kind: 'alias', answer: s.answer, add: s.add || [], remove: s.remove || [], why: s.why || '' })),
       ],
       answers: p.answers.map((a, i) => ({
-        id: 'a' + i, c: a.canonical, a: a.aliases || [], t: finalTier(a), v: a.humanStatus || a.verification,
+        id: 'a' + i, c: a.canonical, a: a.aliases || [], t: shipTier(a), v: a.humanStatus || a.verification,
         s: prevalenceScore(a.prevalence), ct: ct[i], r: a.tierRationale || '',
         pv: Object.fromEntries(Object.entries(a.prevalence || {}).filter(([, n]) => n)),
         ev: (a.evidence || []).map((e) => ({ url: e.url, type: e.type, date: e.date, note: e.note })),

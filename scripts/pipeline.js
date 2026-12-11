@@ -4,10 +4,11 @@
 //   node scripts/pipeline.js --apply    also writes prompts.js, marks shipped prompts, records retired ones
 //
 // Gates
-//   answer  : only answers whose final status (reviewer's, else researcher's) is "verified"
-//   prompt  : a new prompt needs MIN_ANSWERS+ verified answers, at least one verified Freshman answer
-//             and exactly one verified One in a Mellion gem; rejected (cut) prompts never pass
-//   merge   : an expansion's verified answers merge into its live prompt; duplicates are skipped and
+//   answer  : every answer a reviewer has not rejected; single-source and unverified ones ship one tier
+//             rarer (research-db shippable / shipTier)
+//   prompt  : a new prompt needs MIN_ANSWERS+ shippable answers, at least one Freshman answer
+//             and exactly one One in a Mellion gem; rejected (cut) prompts never pass
+//   merge   : an expansion's shippable answers merge into its live prompt; duplicates are skipped and
 //             the live gem is kept (a second gem drops to Tenured)
 //   bank    : every prompt in the game, live ones included, needs MIN_ANSWERS+ answers or it is retired
 //             (saved to research/retired.json so it can be restored)
@@ -16,7 +17,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { TIER_ORDER, entries, judge, norm } from '../logic.js';
-import { loadDb, finalTier } from './research-db.js';
+import { loadDb, shippable, shipTier } from './research-db.js';
 
 export const MIN_ANSWERS = 16; // "more than 15"
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -101,14 +102,14 @@ for (const { data } of dbs) {
   for (const p of data.prompts) {
     if (p.status === 'rejected') { report.failed.push({ id: p.id, q: p.q, why: 'cut on review' }); continue; }
     if (p.status === 'shipped') continue;
-    const ok = p.answers.filter((a) => status(a) === 'verified');
-    const unverified = p.answers.length - ok.length;
+    const ok = p.answers.filter(shippable);
+    const unverified = ok.filter((a) => status(a) !== 'verified').length; // shipped, one tier rarer
     if (p.existingPrompt) {
       const target = bank.find((x) => x.q === p.existingPrompt);
       if (!target) { report.failed.push({ id: p.id, q: p.q, why: `live prompt "${p.existingPrompt}" not in the bank` }); continue; }
       let added = 0;
       for (const a of ok) {
-        let t = finalTier(a);
+        let t = shipTier(a);
         if (t === 'scotty' && target.scotty) t = 'tenured';
         if (addAnswer(target, t, a.canonical, a.aliases || [])) added++;
       }
@@ -116,11 +117,11 @@ for (const { data } of dbs) {
       shipped.push(p);
       continue;
     }
-    const tiers = Object.fromEntries(TIER_ORDER.map((t) => [t, ok.filter((a) => finalTier(a) === t)]));
+    const tiers = Object.fromEntries(TIER_ORDER.map((t) => [t, ok.filter((a) => shipTier(a) === t)]));
     const why = [];
-    if (ok.length < MIN_ANSWERS) why.push(`${ok.length} verified answers (needs ${MIN_ANSWERS})`);
-    if (!tiers.freshman.length) why.push('no verified Freshman answer');
-    if (tiers.scotty.length !== 1) why.push(`${tiers.scotty.length} verified gems (needs 1)`);
+    if (ok.length < MIN_ANSWERS) why.push(`${ok.length} answers (needs ${MIN_ANSWERS})`);
+    if (!tiers.freshman.length) why.push('no Freshman answer');
+    if (tiers.scotty.length !== 1) why.push(`${tiers.scotty.length} gems (needs 1)`);
     if (bank.some((x) => x.q === p.q)) why.push('a live prompt already has this text');
     if (why.length) { report.failed.push({ id: p.id, q: p.q, why: why.join('; '), verified: ok.length }); continue; }
     const np = { q: p.q, ...(p.scope === 'pgh' ? { pgh: true } : {}) };
@@ -141,10 +142,10 @@ for (const p of bank) {
 
 // ---- report ----
 const L = [];
-L.push(`# Pipeline report`, '', `Run ${new Date().toISOString().slice(0, 10)}${apply ? ' (applied)' : ' (dry run)'}. Gate: ${MIN_ANSWERS}+ verified answers, a verified Freshman answer and exactly one verified gem; only verified answers ship.`, '');
+L.push(`# Pipeline report`, '', `Run ${new Date().toISOString().slice(0, 10)}${apply ? ' (applied)' : ' (dry run)'}. Gate: ${MIN_ANSWERS}+ answers not rejected on review (single-source and unverified ones count and ship one tier rarer), a Freshman answer and exactly one gem; only verified answers ship.`, '');
 L.push(`**Bank after the run:** ${kept.length} prompts (${kept.filter((p) => p.pgh).length} Pittsburgh), ${kept.reduce((n, p) => n + countOf(p), 0)} answers.`, '');
-L.push(`## New prompts that passed (${report.passed.length})`, '', ...report.passed.map((r) => `- \`${r.id}\` ${r.q}: ${r.answers} answers${r.unverified ? ` (${r.unverified} unverified left out)` : ''}`), '');
-L.push(`## Merged into live prompts (${report.merged.length})`, '', ...report.merged.map((r) => `- \`${r.id}\` → ${r.q}: +${r.added}${r.unverified ? ` (${r.unverified} unverified left out)` : ''}`), '');
+L.push(`## New prompts that passed (${report.passed.length})`, '', ...report.passed.map((r) => `- \`${r.id}\` ${r.q}: ${r.answers} answers${r.unverified ? ` (${r.unverified} single-source/unverified, shipped one tier rarer)` : ''}`), '');
+L.push(`## Merged into live prompts (${report.merged.length})`, '', ...report.merged.map((r) => `- \`${r.id}\` → ${r.q}: +${r.added}${r.unverified ? ` (${r.unverified} single-source/unverified, shipped one tier rarer)` : ''}`), '');
 L.push(`## Did not pass (${report.failed.length})`, '', ...report.failed.map((r) => `- \`${r.id}\` ${r.q}: ${r.why}`), '');
 L.push(`## Live prompts retired by the bank gate (${report.retired.length})`, '', ...report.retired.map((r) => `- ${r.q}: ${r.answers} answers`), '');
 L.push(`## Matching fixes (${report.dropped.length})`, '', ...report.dropped.map((d) => `- ${d}`), '');

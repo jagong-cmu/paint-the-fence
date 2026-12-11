@@ -45,7 +45,18 @@ export function computedTiers(prompt) {
 }
 
 export const finalTier = (a) => a.humanTier || a.suggestedTier;
-const finalStatus = (a) => a.humanStatus || a.verification;
+export const finalStatus = (a) => a.humanStatus || a.verification;
+
+// What reaches the game. Every answer ships unless a reviewer rejected it: single-source and unverified
+// answers ship too (the user would rather have a plausible answer score than a correct one score 0).
+// They ship one tier rarer than suggested, since fewer players will think of them, unless a reviewer set
+// the tier. They never move into or out of the gem slot.
+export const shippable = (a) => finalStatus(a) !== 'reject';
+const RARER = { freshman: 'upper', tryhard: 'upper', upper: 'grad', grad: 'tenured', tenured: 'tenured', scotty: 'scotty' };
+export function shipTier(a) {
+  if (a.humanTier || finalStatus(a) === 'verified') return finalTier(a);
+  return RARER[a.suggestedTier] || a.suggestedTier;
+}
 
 export function validate(dbs = loadDb()) {
   const errors = [];
@@ -183,13 +194,13 @@ function exportPrompt(id) {
   if (!p) throw new Error(`no prompt ${id}`);
   const tiers = Object.fromEntries(TIER_ORDER.map((t) => [t, []]));
   for (const a of p.answers) {
-    if (finalStatus(a) !== 'verified') continue;
-    tiers[finalTier(a)].push([a.canonical, ...(a.aliases || [])].join('|'));
+    if (!shippable(a)) continue;
+    tiers[shipTier(a)].push([a.canonical, ...(a.aliases || [])].join('|'));
   }
   const q = (s) => `'${s.replace(/\\/g, '\\\\').replace(/'/g, "\\'")}'`;
   const out = [`  {`, `    q: ${q(p.q)},`];
   for (const t of TIER_ORDER) {
-    if (t === 'scotty') out.push(`    scotty: ${tiers.scotty[0] ? q(tiers.scotty[0]) : "'' /* TODO: no verified gem */"},`);
+    if (t === 'scotty') out.push(`    scotty: ${tiers.scotty[0] ? q(tiers.scotty[0]) : "'' /* TODO: no gem */"},`);
     else if (tiers[t].length) out.push(`    ${t}: [${tiers[t].map(q).join(', ')}],`);
   }
   out.push(`  },`);

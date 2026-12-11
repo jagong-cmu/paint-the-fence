@@ -9,7 +9,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { TIER_ORDER } from '../logic.js';
-import { loadDb, finalTier, validate } from './research-db.js';
+import { loadDb, finalTier, validate, shippable, shipTier } from './research-db.js';
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 const BOARD = 'https://claude.ai/artifact/3QsY2AHttFUqMAirj8j5o4';
@@ -83,12 +83,12 @@ for (const { data } of dbs) {
     log.push(`reviewed research: ${p.id} (${p.status})`);
 
     if (promote && p.status === 'ready') {
-      const keep = p.answers.filter((a) => (a.humanStatus || a.verification) !== 'reject' && (a.humanStatus === 'verified' || (!a.humanStatus && a.verification === 'verified')));
+      const keep = p.answers.filter(shippable);
       const target = p.existingPrompt && bank.find((x) => x.q === p.existingPrompt);
       if (p.existingPrompt && !target) { log.push(`SKIP ${p.id}: live prompt "${p.existingPrompt}" not found`); continue; }
       const dest = target || { q: p.q, ...(p.scope === 'pgh' ? { pgh: true } : {}) };
       for (const a of keep) {
-        let t = finalTier(a);
+        let t = shipTier(a);
         if (t === 'scotty' && dest.scotty) t = 'tenured'; // a merge never replaces the live gem; do that on the board
         const entry = [a.canonical, ...(a.aliases || [])].join('|');
         if (t === 'scotty') dest.scotty = entry; else (dest[t] ??= []).push(entry);

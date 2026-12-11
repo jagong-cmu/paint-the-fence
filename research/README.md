@@ -18,7 +18,7 @@ Tools (`node scripts/research-db.js <command>`):
 | `validate` | Checks every db file against the schema below. Also run by `npm test`. |
 | `report` | Recomputes prevalence scores and writes `research/review.csv`. Prints prompts where the computed tier and the researcher's tier disagree by 2+ steps. |
 | `import-review` | Reads `research/review.csv` back and copies the `humanTier`, `humanStatus` and `humanNotes` columns into the db files. |
-| `export <prompt-id>` | Prints the prompt in `prompts.js` format, using the final tiers (human tier if set, otherwise the researcher's). Only `verified` answers are exported. |
+| `export <prompt-id>` | Prints the prompt in `prompts.js` format, using the final tiers (human tier if set, otherwise the researcher's). Every answer not rejected on review is exported; `single-source` and `unverified` ones go one tier rarer than suggested (unless a reviewer set the tier). |
 
 ## Schema
 
