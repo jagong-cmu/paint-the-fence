@@ -621,6 +621,53 @@ test('admin stats: a game played shows up as a player, its answers, and what bou
   await expect(page.locator('#table-recent')).toContainText(pick(p, 'freshman'));
 });
 
+test('admin stats: hourly charts, and a player, a prompt and a day in detail', async ({ page }) => {
+  const pid = `${uniq()}${uniq()}`; // a player only this run could be
+  const short = pid.slice(0, 8);
+  const p = PROMPTS[2];
+  const marker = `zzdrill${uniq()}`;
+  const send = (data) => page.request.post('/api/event', { data: { pid, mode: 'daily', ...data } });
+  for (const ev of [{ type: 'start' }, { type: 'answer', q: p.q, text: marker, result: 'bounce', secs: 4 }, { type: 'answer', q: p.q, text: pick(p, 'freshman'), result: 'freshman', secs: 7 }, { type: 'finish', score: 10, rounds: 7, ms: 125000 }]) {
+    expect((await send(ev)).status()).toBe(204);
+  }
+
+  await page.goto('/admin.html');
+  await page.locator('#pw').fill('local');
+  await page.locator('#unlock button').click();
+  await page.getByRole('button', { name: 'Stats' }).click();
+  await expect(page.locator('#stats-status')).toContainText('Updated');
+  await expect(page.locator('#chart-hod .bar')).toHaveCount(24); // hour of day, in the viewer's time
+  await expect(page.locator('#chart-hourly .bar')).toHaveCount(7 * 24); // hour by hour over the 7 days
+  await page.locator('#hour-metric').getByRole('button', { name: 'Players' }).click();
+  await expect(page.locator('#chart-hourly .bar')).toHaveCount(7 * 24);
+  await expect(page.locator('.tz-name').first()).toContainText('UTC');
+
+  // A player: their totals and every answer they typed.
+  await page.locator('#player-sort').getByRole('button', { name: 'Latest' }).click();
+  await page.locator('#table-players').getByRole('link', { name: `Player ${short} in detail` }).click();
+  await expect(page.locator('#detail-status')).toContainText('Updated');
+  await expect(page.locator('#detail h2').first()).toHaveText(`Player ${short}`);
+  const history = page.locator('#detail tr').filter({ hasText: marker });
+  await expect(history).toContainText('Not on list');
+  await expect(page.locator('#detail')).toContainText('Finished: 10 points in 7 prompts, 2m 05s');
+
+  // From there, the prompt: its answers, and the bounce ready to add.
+  await history.getByRole('link', { name: p.q }).click();
+  await expect(page.locator('#detail h2').first()).toHaveText(p.q);
+  await expect(page.locator(`#detail input[value="${marker}"]`)).toHaveCount(1);
+  await expect(page.locator('#detail table').filter({ hasText: 'Share' })).toContainText(pick(p, 'freshman').toLowerCase());
+
+  // Back to the player, back to the overview, then today in detail.
+  await page.locator('#detail-back').click();
+  await expect(page.locator('#detail h2').first()).toHaveText(`Player ${short}`);
+  await page.locator('#detail-back').click();
+  await expect(page.locator('#stats-overview')).toBeVisible();
+  await page.locator('#table-days a').first().click();
+  await expect(page.locator('#detail h2').first()).toContainText('Day #');
+  await expect(page.locator('#detail .bar')).not.toHaveCount(0);
+  await expect(page.locator('#detail').getByRole('link', { name: `Player ${short} in detail` })).toHaveCount(1);
+});
+
 test('admin: player reports are listed by kind; a missing answer can be added from one, the rest dismissed', async ({ page, request }) => {
   await page.unroute('**/api/learned');
   const q = PROMPTS[1].q;

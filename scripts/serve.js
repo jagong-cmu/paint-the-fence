@@ -11,7 +11,7 @@ import { cleanReport, cleanSuggestion, rateKey, SUGGEST_PER_HOUR } from '../repo
 import { listed, SHOW, sender } from '../api/reports.js';
 import PROMPTS from '../prompts.js';
 import { cleanPicks, publicDay, MAX_RANGE } from '../schedule.js';
-import { cleanEvent, eventCommands, summaryCommands, summarize } from '../stats.js';
+import { cleanEvent, eventCommands, statsQuery } from '../stats.js';
 import { LEARN_AT, LEARNED_KEY, learnable, learnCommands, promoteCheck, promoteCommands, learnedList, removeCommands, cleanAdd, addCommands } from '../learned.js';
 
 const root = fileURLToPath(new URL('..', import.meta.url));
@@ -172,11 +172,9 @@ async function learned(req, res, url) {
 function stats(req, res, url) {
   const send = (status, b) => res.writeHead(status, { 'Content-Type': 'application/json', 'Cache-Control': 'no-store' }).end(JSON.stringify(b));
   if (req.headers['x-admin-key'] !== ADMIN) return send(401, { error: 'wrong password' });
-  const span = Number(url.searchParams.get('days')); // the last N UTC days, ending today
-  if (!Number.isInteger(span) || span < 1 || span > 90) return send(400, { error: 'bad range' });
-  const today = dayNumber(new Date());
-  const days = Array.from({ length: span }, (_, i) => today - span + 1 + i).filter((d) => d >= 1);
-  return send(200, summarize(days, summaryCommands(days).map(memRedis)));
+  const query = statsQuery(Object.fromEntries(url.searchParams), dayNumber(new Date())); // the same query shapes as api/stats.js
+  if (query.error) return send(400, { error: query.error });
+  return send(200, query.build(query.commands.map(memRedis)));
 }
 
 createServer(async (req, res) => {

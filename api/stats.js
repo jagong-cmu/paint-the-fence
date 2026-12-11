@@ -1,5 +1,6 @@
-// Vercel function: GET /api/stats?days=N (admin) — play analytics for the last N UTC days (see stats.js).
-import { summaryCommands, summarize } from '../stats.js';
+// Vercel function: GET /api/stats (admin) — play analytics (see stats.js, statsQuery, for every query shape):
+//   ?days=N  ·  ?view=players&days=N  ·  ?view=day&day=D  ·  ?view=player&pid=ID  ·  ?view=prompt&q=TEXT&days=N
+import { statsQuery } from '../stats.js';
 import { dayNumber } from '../logic.js';
 import { redis, storeReady, adminReady, isAdmin } from './_lib.js';
 
@@ -9,12 +10,10 @@ export default async function handler(req, res) {
   if (!adminReady()) return res.status(503).json({ error: 'admin password is not set' });
   if (!isAdmin(req)) return res.status(401).json({ error: 'wrong password' });
   if (!storeReady()) return res.status(503).json({ error: 'stats store is not configured' });
-  const span = Number(req.query?.days); // the last N UTC days, ending today
-  if (!Number.isInteger(span) || span < 1 || span > 90) return res.status(400).json({ error: 'bad range' });
-  const today = dayNumber(new Date());
-  const days = Array.from({ length: span }, (_, i) => today - span + 1 + i).filter((d) => d >= 1);
+  const query = statsQuery(req.query ?? {}, dayNumber(new Date()));
+  if (query.error) return res.status(400).json({ error: query.error });
   try {
-    return res.status(200).json(summarize(days, await redis(summaryCommands(days))));
+    return res.status(200).json(query.build(await redis(query.commands)));
   } catch {
     return res.status(502).json({ error: 'store unavailable' });
   }
