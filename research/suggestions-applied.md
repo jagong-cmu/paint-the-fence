@@ -1,4 +1,4 @@
-# Suggestions applied 2026-12-11
+# Suggestions applied 2026-12-12
 
 - SKIP (alias taken) Name a CMU course (number or name) :: 15-651
 - SKIP (alias taken) Name a CMU course (number or name) :: 15651
@@ -206,46 +206,102 @@
 - SKIP (alias taken) Name a CMU music, a cappella, theater, or comedy group (not dance) :: CSS
 - SKIP (alias taken) Name a CMU music, a cappella, theater, or comedy group (not dance) :: DFS
 - SKIP (alias taken) Name a Buggy (Sweepstakes) term, role, or course feature :: First rolls
-- RETIER Name a building on CMU's campus :: East Campus Garage tenured -> grad
-- ALIAS Name a building on CMU's campus :: Residence on Fifth +[Rez, Rez on Fifth, Res on Fifth, Residence on 5th, Res on 5th] -[]
-- ALIAS Name a building on CMU's campus :: Fifth and Clyde +[Fifth Clyde, 5th and Clyde, 5th Clyde] -[]
-- ALIAS Name a building on CMU's campus :: Forbes Beeler Apartments +[Beeler] -[]
-- RETIER Name a CMU residence hall or apartment :: Welch House tenured -> grad
-- RETIER Name a CMU residence hall or apartment :: Henderson House tenured -> grad
+- SKIP (alias taken) Name a building on CMU's campus :: Rez
+- SKIP (alias taken) Name a building on CMU's campus :: Rez on Fifth
+- SKIP (alias taken) Name a building on CMU's campus :: Res on Fifth
+- SKIP (alias taken) Name a building on CMU's campus :: Residence on 5th
+- SKIP (alias taken) Name a building on CMU's campus :: Res on 5th
+- SKIP (alias taken) Name a building on CMU's campus :: Fifth Clyde
+- SKIP (alias taken) Name a building on CMU's campus :: 5th and Clyde
+- SKIP (alias taken) Name a building on CMU's campus :: 5th Clyde
+- SKIP (alias taken) Name a building on CMU's campus :: Beeler
+- SKIP (alias taken) Name a CMU course (number or name) :: Orgo
+- SKIP (alias taken) Name a CMU course (number or name) :: Orgo 1
+- SKIP (alias taken) Name a CMU course (number or name) :: Orgo I
+- SKIP (alias taken) Name a CMU course (number or name) :: Ochem
 - SKIP (alias taken) Name a CMU course (number or name) :: O-Chem
-- ALIAS Name a CMU course (number or name) :: 09-217 Organic Chemistry I +[Orgo, Orgo 1, Orgo I, Ochem, O-Chem] -[]
-- ALIAS Name a CMU course (number or name) :: 09-218 Organic Chemistry II +[Orgo 2, Orgo II] -[]
-- ALIAS Name a CMU course (number or name) :: 18-447 +[Comp Arch] -[]
-- ALIAS Name something invented or pioneered at CMU :: Self-driving car +[No Hands Across America] -[]
-- RETIER Name a Pittsburgh neighborhood :: Shadyside upper -> freshman
-- ALIAS Name a Pittsburgh bridge :: Hulton Bridge +[Hulton] -[]
-- ALIAS Name a word or phrase of Pittsburghese :: Redd up +[Ret] -[]
+- SKIP (alias taken) Name a CMU course (number or name) :: Orgo 2
+- SKIP (alias taken) Name a CMU course (number or name) :: Orgo II
+- SKIP (alias taken) Name a CMU course (number or name) :: Comp Arch
+- SKIP (alias taken) Name something invented or pioneered at CMU :: No Hands Across America
+- SKIP (alias taken) Name a Pittsburgh bridge :: Hulton
+- SKIP (alias taken) Name a word or phrase of Pittsburghese :: Ret
 - SKIP (gem aliases need a human) Name a Pittsburgh food (or one invented nearby) :: Essie's, Essie's Original Hot Dog Shop
-- ALIAS Name a CMU acronym or abbreviation :: MM +[MMCH] -[]
-- ALIAS Name a CMU major :: Chemistry +[Chem] -[]
-- ALIAS Name a 15-213 lab :: Buffer Lab +[Bufbomb] -[]
-- ALIAS Name a 15-213 lab :: Cache Lab +[Transpose, Matrix transpose] -[]
+- SKIP (alias taken) Name a CMU acronym or abbreviation :: MMCH
+- SKIP (alias taken) Name a CMU major :: Chem
+- SKIP (alias taken) Name a 15-213 lab :: Bufbomb
+- SKIP (alias taken) Name a 15-213 lab :: Transpose
+- SKIP (alias taken) Name a 15-213 lab :: Matrix transpose
 - SKIP (gem aliases need a human) Name something in or next to Schenley Park :: Robert Neal Cabin, Neill Cabin
-- ALIAS Name a Pittsburgh-area park :: Schenley Park +[Flagstaff Hill, Flagstaff] -[]
+- SKIP (alias taken) Name a Pittsburgh-area park :: Flagstaff Hill
+- SKIP (alias taken) Name a Pittsburgh-area park :: Flagstaff
+- SKIP (alias taken) Name a Pittsburgh-area hospital (past or present) :: Presbyterian-University Hospital
 - SKIP (alias taken) Name a Pittsburgh-area hospital (past or present) :: Presbyterian University Hospital
-- ALIAS Name a Pittsburgh-area hospital (past or present) :: UPMC Presbyterian +[Presbyterian-University Hospital, Presbyterian University Hospital] -[]
-- ALIAS Name an Andy Warhol work :: Electric Chair +[Orange Disaster, Lavender Disaster] -[]
-- ALIAS Name an Andy Warhol work :: Oxidation Paintings +[Oxidations] -[]
-- ALIAS Name an Andy Warhol work :: Thirty Are Better Than One +[Colored Mona Lisa] -[]
-- ALIAS Name an Andy Warhol work :: Green Coca-Cola Bottles +[3 Coke Bottles, Three Coke Bottles] -[]
-- ALIAS Name an Andy Warhol work :: 200 One Dollar Bills +[Front and Back Dollar Bills] -[]
-- ALIAS Name an Andy Warhol work :: Campbell's Soup Cans +[Colored Campbell's Soup Cans] -[]
-- ALIAS Name an Andy Warhol work :: Big Campbell's Soup Can 19c +[Big Campbell's Soup Can with Can Opener] -[]
-- ALIAS Name an Andy Warhol work :: Do It Yourself +[Do It Yourself (Violin)] -[]
-- ALIAS Name a CMU campus or location outside Pittsburgh :: CMU Silicon Valley +[Carnegie Mellon West, CMU West, NASA Research Park] -[]
-- ALIAS Name a Pittsburgh-based store, restaurant chain, or brand :: Heinz +[Heinz 57] -[]
-- ALIAS Name a Pittsburgh newspaper or news outlet (past or present) :: The Globe +[Point Park Globe] -[]
-- ALIAS Name a Pittsburgh festival, event, or seasonal tradition :: Little Italy Days +[Bloomfield Little Italy Days] -[]
-- ALIAS Name a western Pennsylvania college team nickname (not CMU) :: Slippery Rock The Rock +[Slippery Rock Rockets, Rockets, SRU Rockets] -[]
-- ALIAS Name a Pittsburgh mayor (past or present) :: Ed Gainey +[Edward Gainey, Edward C. Gainey] -[]
-- ALIAS Name a room or space inside the Cohon University Center :: Group exercise studio +[Askwith Kenner Exercise Studio, Kenner Exercise Studio, Kenner Studio, Kenner, Keeler Exercise Studio, Keeler Studio, Keeler] -[]
-- ALIAS Name a CMU housing or res-life term :: Double-as-Triple +[Forced triple, Forced triples] -[]
+- SKIP (alias taken) Name an Andy Warhol work :: Orange Disaster
+- SKIP (alias taken) Name an Andy Warhol work :: Lavender Disaster
+- SKIP (alias taken) Name an Andy Warhol work :: Oxidations
+- SKIP (alias taken) Name an Andy Warhol work :: Colored Mona Lisa
+- SKIP (alias taken) Name an Andy Warhol work :: 3 Coke Bottles
+- SKIP (alias taken) Name an Andy Warhol work :: Three Coke Bottles
+- SKIP (alias taken) Name an Andy Warhol work :: Front and Back Dollar Bills
+- SKIP (alias taken) Name an Andy Warhol work :: Colored Campbell's Soup Cans
+- SKIP (alias taken) Name an Andy Warhol work :: Big Campbell's Soup Can with Can Opener
+- SKIP (alias taken) Name an Andy Warhol work :: Do It Yourself (Violin)
+- SKIP (alias taken) Name a CMU campus or location outside Pittsburgh :: Carnegie Mellon West
+- SKIP (alias taken) Name a CMU campus or location outside Pittsburgh :: CMU West
+- SKIP (alias taken) Name a CMU campus or location outside Pittsburgh :: NASA Research Park
+- SKIP (alias taken) Name a Pittsburgh-based store, restaurant chain, or brand :: Heinz 57
+- SKIP (alias taken) Name a Pittsburgh newspaper or news outlet (past or present) :: Point Park Globe
+- SKIP (alias taken) Name a Pittsburgh festival, event, or seasonal tradition :: Bloomfield Little Italy Days
+- SKIP (alias taken) Name a western Pennsylvania college team nickname (not CMU) :: Slippery Rock Rockets
+- SKIP (alias taken) Name a western Pennsylvania college team nickname (not CMU) :: Rockets
+- SKIP (alias taken) Name a western Pennsylvania college team nickname (not CMU) :: SRU Rockets
+- SKIP (alias taken) Name a Pittsburgh mayor (past or present) :: Edward Gainey
+- SKIP (alias taken) Name a Pittsburgh mayor (past or present) :: Edward C. Gainey
+- SKIP (alias taken) Name a room or space inside the Cohon University Center :: Askwith Kenner Exercise Studio
+- SKIP (alias taken) Name a room or space inside the Cohon University Center :: Kenner Exercise Studio
+- SKIP (alias taken) Name a room or space inside the Cohon University Center :: Kenner Studio
+- SKIP (alias taken) Name a room or space inside the Cohon University Center :: Kenner
+- SKIP (alias taken) Name a room or space inside the Cohon University Center :: Keeler Exercise Studio
+- SKIP (alias taken) Name a room or space inside the Cohon University Center :: Keeler Studio
+- SKIP (alias taken) Name a room or space inside the Cohon University Center :: Keeler
+- SKIP (alias taken) Name a CMU housing or res-life term :: Forced triple
+- SKIP (alias taken) Name a CMU housing or res-life term :: Forced triples
+- SKIP (alias taken) Name a CMU housing or res-life term :: Suitemate
+- SKIP (alias taken) Name a CMU housing or res-life term :: Suitemates
 - SKIP (alias taken) Name a CMU housing or res-life term :: Suite mate
-- ALIAS Name a CMU housing or res-life term :: Suite +[Suitemate, Suitemates, Suite mate] -[]
-- ALIAS Name a Buggy (Sweepstakes) term, role, or course feature :: Exhibition races +[Grudge Match, Alumni Grudge Match] -[]
-- RETIER Name a CMU course-number prefix (the two digits before the dash, like 15 for CS) :: 14 (Information Networking Institute) tenured -> grad
+- SKIP (alias taken) Name a Buggy (Sweepstakes) term, role, or course feature :: Grudge Match
+- SKIP (alias taken) Name a Buggy (Sweepstakes) term, role, or course feature :: Alumni Grudge Match
+- ALIAS Name a Buggy (Sweepstakes) term, role, or course feature :: Raceday +[RD] -[]
+- ALIAS Name a CMU course (number or name) :: StuCo +[98-081, 98-504, Introduction to Tennis Analytics, 98-067, We Are Not Alone] -[]
+- ALIAS Name a CMU tradition :: Giving CMU Day +[Day of Giving] -[]
+- ALIAS Name a CMU tradition :: Giving CMU Day +[Giving Tuesday] -[]
+- ALIAS Name a building on CMU's campus :: Highmark Center for Health, Wellness and Athletics +[Tepper Arena] -[]
+- ALIAS Name a CMU fraternity or sorority (past or present) :: Sigma Nu +[Delta Sigma] -[]
+- SKIP (gem aliases need a human) Name a CMU music, a cappella, theater, or comedy group (not dance) :: JN
+- ALIAS Name a CMU music, a cappella, theater, or comedy group (not dance) :: Soundbytes +[Bytes] -[]
+- ALIAS Name a CMU student dance group (past or present) :: Ballroom Dance Club +[CMUBDC] -[]
+- ALIAS Name a CMU student dance group (past or present) :: Soulstylz +[Soulstyle] -[]
+- ALIAS Name a CMU student engineering, robotics, or tech club, team, or hackathon :: Carnegie Mellon Data Science Club +[DSC] -[]
+- ALIAS Name a CMU tradition :: Activities Fair +[Club Fair, CMU Club Fair] -[]
+- ALIAS Name a Buggy (Sweepstakes) term, role, or course feature :: Rolls +[Spring rolls, Fall rolls] -[]
+- ALIAS Name a Booth term, role, category, or award :: Spring Carnival Committee +[SCC Exec, Carnival exec, SCC Co-Chair, SCC Chair, SCC Chairs] -[]
+- SKIP (alias taken) Name something you see at Spring Carnival :: Sizzler
+- ALIAS Name something you see at Spring Carnival :: Rides +[The Sizzler, Sizzler, Swings, Swing ride] -[]
+- ALIAS Name something you see at Spring Carnival :: Carnival games +[Ring toss] -[]
+- SKIP (alias taken) Name something you see at Spring Carnival :: Big Kahuna
+- ALIAS Name something you see at Spring Carnival :: Douse-a-Dean +[The Big Kahuna, Big Kahuna] -[]
+- SKIP (alias taken) Name a CMU music, a cappella, theater, or comedy group (not dance) :: O's
+- SKIP (alias taken) Name a CMU music, a cappella, theater, or comedy group (not dance) :: The Os
+- ALIAS Name a CMU music, a cappella, theater, or comedy group (not dance) :: The Originals +[The O's, O's, The Os] -[]
+- SKIP (alias taken) Name a Pittsburgh festival, event, or seasonal tradition :: The UPMC Rink
+- ALIAS Name a Pittsburgh festival, event, or seasonal tradition :: Rink at PPG Place +[UPMC Rink at PPG Place, UPMC Rink, The UPMC Rink] -[]
+- ALIAS Name a CMU research center, lab, or institute (not an academic department) :: Robotic Exploration Lab +[Robotics Exploration Lab, Robotics Exploration Laboratory] -[]
+- ALIAS Name a CMU research center, lab, or institute (not an academic department) :: Manufacturing Futures Institute +[Manufacturing Futures Initiative] -[]
+- ALIAS Name a building on CMU's campus :: Posner Center +[Posner Center for Special Collections, Posner Center Special Collections] -[]
+- ALIAS Name a CMU health, wellness, safety or student-support resource :: Office for Institutional Equity and Title IX +[IEX Office, IEX] -[]
+- ALIAS Name a CMU health, wellness, safety or student-support resource :: Office for Institutional Equity and Title IX +[Office of Title IX Initiatives, Title IX Initiatives] -[]
+- ALIAS Name a place to study at CMU :: Department lounge +[ECE lounge, Electrical and Computer Engineering lounge] -[]
+- ALIAS Name a CMU student engineering, robotics, or tech club, team, or hackathon :: ChemE Car +[Kiltie Kar] -[]
+- SKIP (gem aliases need a human) Name a sport CMU has a varsity or club team in :: CMU Marauders, Marauders
+- ALIAS Name an Oakland or Squirrel Hill restaurant (past or present) :: Little Asia +[Asia Minor] -[]

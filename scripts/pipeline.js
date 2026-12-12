@@ -1,6 +1,7 @@
 // Mellion quality pipeline: decides which researched prompts and answers go live.
 //
 //   node scripts/pipeline.js            dry run: writes research/pipeline-report.md, changes nothing else
+//   node scripts/pipeline.js --only x6,x7   consider only the runs with these category prefixes
 //   node scripts/pipeline.js --apply    also writes prompts.js, marks shipped prompts, records retired ones
 //
 // Gates
@@ -22,6 +23,8 @@ import { loadDb, shippable, shipTier } from './research-db.js';
 export const MIN_ANSWERS = 16; // "more than 15"
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 const apply = process.argv.includes('--apply');
+const oi = process.argv.indexOf('--only');
+const only = oi >= 0 ? process.argv[oi + 1].split(',') : null; // category prefixes: other runs stay as they are
 const status = (a) => a.humanStatus || a.verification;
 const countOf = (p) => TIER_ORDER.reduce((n, t) => n + [].concat(p[t] ?? []).length, 0);
 const quote = (s) => `'${s.replace(/\\/g, '\\\\').replace(/'/g, "\\'")}'`;
@@ -99,6 +102,7 @@ function deCollide(src) {
 
 const shipped = [];
 for (const { data } of dbs) {
+  if (only && !only.some((o) => data.category.startsWith(o))) continue;
   for (const p of data.prompts) {
     if (p.status === 'rejected') { report.failed.push({ id: p.id, q: p.q, why: 'cut on review' }); continue; }
     if (p.status === 'shipped') continue;
@@ -142,7 +146,7 @@ for (const p of bank) {
 
 // ---- report ----
 const L = [];
-L.push(`# Pipeline report`, '', `Run ${new Date().toISOString().slice(0, 10)}${apply ? ' (applied)' : ' (dry run)'}. Gate: ${MIN_ANSWERS}+ answers not rejected on review (single-source and unverified ones count and ship one tier rarer), a Freshman answer and exactly one gem; only verified answers ship.`, '');
+L.push(`# Pipeline report`, '', `Run ${new Date().toISOString().slice(0, 10)}${apply ? ' (applied)' : ' (dry run)'}. Gate: ${MIN_ANSWERS}+ answers not rejected on review (single-source and unverified ones count and ship one tier rarer), a Freshman answer and exactly one gem.`, '');
 L.push(`**Bank after the run:** ${kept.length} prompts (${kept.filter((p) => p.pgh).length} Pittsburgh), ${kept.reduce((n, p) => n + countOf(p), 0)} answers.`, '');
 L.push(`## New prompts that passed (${report.passed.length})`, '', ...report.passed.map((r) => `- \`${r.id}\` ${r.q}: ${r.answers} answers${r.unverified ? ` (${r.unverified} single-source/unverified, shipped one tier rarer)` : ''}`), '');
 L.push(`## Merged into live prompts (${report.merged.length})`, '', ...report.merged.map((r) => `- \`${r.id}\` → ${r.q}: +${r.added}${r.unverified ? ` (${r.unverified} single-source/unverified, shipped one tier rarer)` : ''}`), '');
