@@ -1,11 +1,12 @@
 // Vercel function: answers the players taught the game (see learned.js).
 //   GET                -> { answers: [{ q, a }] } for the game (public, cached a minute)
-//   GET  (admin key)   -> { answers: [{ q, a, key }], candidates: [{ q, a, key }] } for the admin page; candidates are
-//                         answers LEARN_AT (2) players typed, waiting for the admin to add (POST) or dismiss (DELETE) them
+//   GET  (admin key)   -> { answers: [{ q, a, key }], candidates: [{ q, a, key }], blocked: [key] } for the admin page;
+//                         candidates are answers LEARN_AT (2) players typed (reviewed under Missed answers), blocked
+//                         the ones the admin removed or dismissed
 //   POST { q, a, tier } -> (admin) add a missed answer at that rarity; it counts in the game within a minute
 //   DELETE ?key=...    -> (admin) remove one and block it from coming back
 import PROMPTS from '../prompts.js';
-import { LEARNED_KEY, CANDIDATES_KEY, learnedList, removeCommands, cleanAdd, addCommands } from '../learned.js';
+import { LEARNED_KEY, CANDIDATES_KEY, BLOCKED_KEY, learnedList, removeCommands, cleanAdd, addCommands } from '../learned.js';
 import { redis, storeReady, adminReady, isAdmin, body } from './_lib.js';
 
 const QUESTIONS = new Set(PROMPTS.map((p) => p.q));
@@ -18,10 +19,10 @@ export default async function handler(req, res) {
   if (req.method === 'GET') {
     if (!storeReady()) return res.status(200).json({ answers: [] });
     try {
-      const [all, waiting] = await redis(admin ? [['HGETALL', LEARNED_KEY], ['HGETALL', CANDIDATES_KEY]] : [['HGETALL', LEARNED_KEY]]);
+      const [all, waiting, blocked] = await redis(admin ? [['HGETALL', LEARNED_KEY], ['HGETALL', CANDIDATES_KEY], ['SMEMBERS', BLOCKED_KEY]] : [['HGETALL', LEARNED_KEY]]);
       const list = learnedList(all);
       res.setHeader('Cache-Control', admin ? 'no-store' : 'public, max-age=0, s-maxage=60, stale-while-revalidate=300');
-      if (admin) return res.status(200).json({ answers: list, candidates: learnedList(waiting).map(({ q, a, key }) => ({ q, a, key })) });
+      if (admin) return res.status(200).json({ answers: list, candidates: learnedList(waiting).map(({ q, a, key }) => ({ q, a, key })), blocked: Array.isArray(blocked) ? blocked.map(String) : [] });
       return res.status(200).json({ answers: list.map(({ q, a, tier }) => ({ q, a, tier })) });
     } catch {
       return res.status(200).json({ answers: [] }); // the game plays fine without them

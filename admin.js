@@ -1,7 +1,7 @@
 // Mellion admin: pick the 7 prompts for any day. Talks to /api/schedule with the admin password.
 import PROMPTS from './prompts.js';
 import { ROUNDS, TIER_ORDER, TIERS, dayNumber, dailyPrompts, judge, norm } from './logic.js';
-import { ADDABLE } from './learned.js';
+import { ADDABLE, LEARN_AT, field } from './learned.js';
 import { dateOfDay, EPOCH_UTC } from './schedule.js';
 import { secsStats, PLAYER_LOG } from './stats.js';
 
@@ -267,7 +267,8 @@ let span = 7;
 let statsLoaded = false;
 let lastStats = null; // for the missed-answers table, which also needs the added answers
 let added = []; // the learned store: answers already added
-let candidates = []; // answers LEARN_AT (2) players typed, waiting for approval
+let candidates = []; // answers LEARN_AT (2) players typed (counted over all days), reviewed under Missed answers
+let blocked = new Set(); // answers removed or dismissed: never listed again
 let playersData = null; // ?view=players for the same range
 let hourMetric = 'start';
 let lengthMode = 'daily';
@@ -354,8 +355,8 @@ async function loadLearned() {
     if (!res.ok) throw new Error(data.error || `error ${res.status}`);
     added = data.answers ?? [];
     candidates = data.candidates ?? [];
+    blocked = new Set(data.blocked ?? []);
     renderLearned(added);
-    renderCandidates();
     renderMissed();
     renderRecent();
   } catch (e) {
@@ -384,28 +385,6 @@ function renderLearned(list) {
   })));
 }
 
-// Answers enough players typed, waiting for approval: Add (at a rarity, spelling fixed if need be) or Dismiss.
-function renderCandidates() {
-  const list = candidates.filter((x) => !taken(x.q, x.a));
-  $('table-candidates').replaceChildren(list.length ? table(['Answer (fix the spelling, pick a rarity, Add)', 'Prompt', ''], list.map((x) => {
-    const dismiss = el('button', 'btn ghost', 'Dismiss');
-    dismiss.setAttribute('aria-label', `Dismiss ${x.a} for ${x.q}`);
-    dismiss.addEventListener('click', async () => {
-      dismiss.disabled = true;
-      try {
-        const res = await fetch(`./api/learned?key=${encodeURIComponent(x.key)}`, { method: 'DELETE', headers: { 'x-admin-key': key } });
-        if (!res.ok) throw new Error(`error ${res.status}`);
-        $('candidates-status').textContent = `Dismissed "${x.a}". It won't come back.`;
-        loadLearned();
-      } catch (e) {
-        dismiss.disabled = false;
-        $('candidates-status').textContent = `Couldn't dismiss it: ${e.message}`;
-      }
-    });
-    return [addRow(x.q, x.a, 'candidates-status', () => loadLearned(), x.key), x.q, dismiss];
-  })) : el('p', 'muted fine', 'Nothing waiting.'));
-}
-
 // Missed answers: bounces, plus off-list answers left in the box when the clock ran out. Each gets a rarity picker
 // and an Add button. Answers the list (or an earlier Add) already takes are left out.
 // Whether an answer already counts: the list (or an earlier Add) takes it, or its prompt has left the bank.
@@ -413,29 +392,55 @@ function taken(q, a) {
   const p = byQ.get(q);
   if (!p) return true;
   if (judge(p, a).tier) return true;
+  if (blocked.has(field(q, a))) return true; // dismissed
   return added.some((x) => x.q === q && norm(x.a) === norm(a));
 }
+const REST_MAX = 200; // rows in "Everything else missed"
 function renderMissed() {
   if (!lastStats) return;
   const rows = new Map();
-  const put = (q, a, n, how) => {
+  const HOW = { bounce: 'Not on list', miss: 'Out of time' };
+  // players: different people who missed it over the selected days (null: only seen on days before that was counted).
+  // plus: only known to be at least that many (an answer nominated by LEARN_AT players before players were counted).
+  const put = (q, a, how, players, plus = false) => {
     if (!a || taken(q, a)) return;
-    const k = `${q}\u0001${norm(a)}`;
-    const r = rows.get(k) ?? rows.set(k, { q, a, n: 0, how: new Set() }).get(k);
-    r.n += n;
-    r.how.add(how);
+    const key = field(q, a);
+    const r = rows.get(key) ?? rows.set(key, { q, a, key, players: null, plus: false, how: new Set() }).get(key);
+    if (players != null && players > (r.players ?? -1)) [r.players, r.plus] = [players, plus];
+    for (const h of how) r.how.add(HOW[h]);
   };
-  for (const x of lastStats.bounced) put(x.q, x.a, x.n, 'Not on list');
-  for (const x of lastStats.typed) if (x.r === 'miss') put(x.q, x.a, x.n, 'Out of time');
-  const list = [...rows.values()].sort((a, b) => b.n - a.n);
-  $('table-bounced').replaceChildren(table(['Answer (fix the spelling, pick a rarity, Add)', 'Prompt', 'Times'], list.map((x) => {
-    const add = addRow(x.q, x.a, 'missed-status', () => loadLearned()); // refreshes both tables: it moves from here to Added answers
-    const prompt = el('span', '', x.q);
-    const how = el('span', 'muted fine', ` · ${[...x.how].join(', ')}`);
+  for (const x of lastStats.missed ?? []) put(x.q, x.a, x.how, x.players);
+  for (const x of lastStats.bounced) put(x.q, x.a, ['bounce'], null);
+  for (const x of lastStats.typed) if (x.r === 'miss') put(x.q, x.a, ['miss'], null);
+  for (const x of candidates) put(x.q, x.a, ['bounce'], LEARN_AT, true);
+  const all = [...rows.values()].sort((x, y) => (y.players ?? -1) - (x.players ?? -1) || x.a.localeCompare(y.a));
+  const review = all.filter((x) => x.players >= LEARN_AT);
+  const rest = all.filter((x) => !(x.players >= LEARN_AT));
+  const draw = (list, empty) => (list.length ? table(['Answer (fix the spelling, pick a rarity, Add)', 'Prompt', 'Players', ''], list.map((x) => {
+    const add = addRow(x.q, x.a, 'missed-status', () => loadLearned(), x.key); // refreshes both tables: it moves from here to Added answers
     const cell = el('span');
-    cell.append(prompt, how);
-    return [add, cell, num(x.n)];
-  }), [2]));
+    cell.append(el('span', '', x.q), el('span', 'muted fine', ` · ${[...x.how].join(', ')}`));
+    const players = x.players == null ? el('span', 'muted', '–') : `${num(x.players)}${x.plus ? '+' : ''}`;
+    if (x.players == null) players.title = 'Missed on days before players were counted';
+    const dismiss = el('button', 'btn ghost', 'Dismiss');
+    dismiss.setAttribute('aria-label', `Dismiss ${x.a} for ${x.q}`);
+    dismiss.addEventListener('click', async () => {
+      dismiss.disabled = true;
+      try {
+        const res = await fetch(`./api/learned?key=${encodeURIComponent(x.key)}`, { method: 'DELETE', headers: { 'x-admin-key': key } });
+        if (!res.ok) throw new Error(`error ${res.status}`);
+        $('missed-status').textContent = `Dismissed "${x.a}". It won't be listed again.`;
+        loadLearned();
+      } catch (e) {
+        dismiss.disabled = false;
+        $('missed-status').textContent = `Couldn't dismiss it: ${e.message}`;
+      }
+    });
+    return [add, cell, players, dismiss];
+  }), [2]) : el('p', 'muted fine', empty));
+  $('table-review').replaceChildren(draw(review, `Nothing ${LEARN_AT} or more players missed.`));
+  $('table-bounced').replaceChildren(draw(rest.slice(0, REST_MAX), 'Nothing else missed.'));
+  if (rest.length > REST_MAX) $('table-bounced').append(el('p', 'muted fine', `And ${num(rest.length - REST_MAX)} more.`));
 }
 
 // An editable answer, a rarity picker and an Add button that teaches the game that answer (api/learned.js).

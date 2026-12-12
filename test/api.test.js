@@ -44,6 +44,7 @@ function fakeStore() {
     if (cmd === 'SADD') { const s = mem.get(key) ?? new Set(); mem.set(key, s); const had = s.has(a[0]); s.add(a[0]); return had ? 0 : 1; }
     if (cmd === 'SCARD') return (mem.get(key) ?? new Set()).size;
     if (cmd === 'SISMEMBER') return (mem.get(key) ?? new Set()).has(a[0]) ? 1 : 0;
+    if (cmd === 'SMEMBERS') return [...(mem.get(key) ?? new Set())];
     return 1; // EXPIRE, LPUSH, LTRIM, HINCRBY and the other counters: not looked at here
   };
   const real = globalThis.fetch;
@@ -86,4 +87,5 @@ test('api/event + api/learned: LEARN_AT players typing an answer only put it up 
   const admin = (await call(learned, { method: 'GET', headers: { 'x-admin-key': 'secret' } })).body;
   assert.deepEqual(admin.answers, []);
   assert.deepEqual(admin.candidates.map(({ q: cq, a }) => [cq, a]), [[q, 'zzbogus']]);
+  assert.deepEqual(admin.blocked, []);
 });

@@ -67,6 +67,9 @@ const isHit = (r) => TIER_ORDER.includes(r);
 //   psecs                    hash: <q>␁<secs> -> n (seconds to answer, per prompt)
 //   q:<qid(q)>               zset: <result>␁<text typed, lowercase> -> n (every answer to that prompt, bounces too)
 //   typed, bounced           zsets of answers across prompts (the summary's top lists)
+//   missby                   set: <pid>␁<q>␁<text typed, lowercase>␁<b|m> for each answer that didn't count (bounced, or
+//                            left in the box when time ran out), so the admin page can count the different players who
+//                            missed each one over any range of days
 //   pp                       hash: <pid>:<start|finish|score|rounds|ms|answer|hit|bounce|secs|last> (each player's day)
 //   scores, length           hashes: <mode>:<scoreBucket> -> n, <mode>:<lengthBucket> -> n (finished games)
 // Per player:
@@ -96,6 +99,10 @@ export function eventCommands(ev, day, now) {
     const perQ = `q:${qid(ev.q)}`;
     c.push(['ZINCRBY', k(day, perQ), 1, `${ev.result}${SEP}${typed}`]);
     touched.add(perQ).add('prompts');
+    if (ev.text && (ev.result === 'bounce' || ev.result === 'miss')) {
+      c.push(['SADD', k(day, 'missby'), [ev.pid, ev.q, typed, ev.result === 'bounce' ? 'b' : 'm'].join(SEP)]);
+      touched.add('missby');
+    }
     if (ev.result === 'bounce') {
       c.push(['HINCRBY', counts, 'bounce', 1], ['HINCRBY', hours, `bounce:${hour}`, 1], ['HINCRBY', prompts, `${ev.q}${SEP}bounce`, 1]);
       c.push(['HINCRBY', pp, mine('bounce'), 1], ['HINCRBY', P, 'bounce', 1]);
@@ -223,7 +230,25 @@ export function summaryCommands(days) {
     ...(days.length <= HOURLY_PLAYERS_DAYS ? days.flatMap((d) => HOURS.map((h) => ['PFCOUNT', k(d, `players:h${h}`)])) : []),
     ...days.map((d) => ['HGETALL', k(d, 'scores')]),
     ...days.map((d) => ['HGETALL', k(d, 'length')]),
+    ...days.map((d) => ['SMEMBERS', k(d, 'missby')]),
   ];
+}
+
+// Each answer that didn't count, with how many different players missed it over the days read and how
+// (bounced off the list, out of time), most players first. Days from before missby was kept add nothing.
+export function missedRows(sets) {
+  const rows = new Map();
+  for (const m of sets.flat()) {
+    const [pid, q, a, how] = String(m).split(SEP);
+    if (!pid || !q || !a) continue;
+    const key = `${q}${SEP}${a}`;
+    const r = rows.get(key) ?? rows.set(key, { q, a, pids: new Set(), how: new Set() }).get(key);
+    r.pids.add(pid);
+    r.how.add(how === 'b' ? 'bounce' : 'miss');
+  }
+  return [...rows.values()]
+    .map(({ q, a, pids, how }) => ({ q, a, players: pids.size, how: [...how].sort() }))
+    .sort((x, y) => y.players - x.players || x.a.localeCompare(y.a));
 }
 
 const hourRow = (hours, h, players) => ({ h, start: hours[`start:${h}`] ?? 0, answer: hours[`answer:${h}`] ?? 0, bounce: hours[`bounce:${h}`] ?? 0, finish: hours[`finish:${h}`] ?? 0, players });
@@ -260,6 +285,7 @@ export function summarize(days, results) {
   const dayHourPlayers = n <= HOURLY_PLAYERS_DAYS ? take(n * 24).map((x) => Number(x) || 0) : null;
   const scores = byMode(take(n));
   const lengths = byMode(take(n));
+  const missed = missedRows(take(n).map((x) => x ?? []));
 
   const total = counts.reduce((t, c) => add(t, c), {});
   const sumHours = hours.reduce((t, h) => add(t, h), {});
@@ -275,6 +301,7 @@ export function summarize(days, results) {
     prompts,
     typed,
     bounced,
+    missed,
     recent,
     hourly: days.flatMap((d, j) => HOURS.map((h) => ({ day: d, ...hourRow(hours[j], h, dayHourPlayers ? dayHourPlayers[j * 24 + h] : null) }))),
     hourOfDay: HOURS.map((h) => hourRow(sumHours, h, hourPlayers[h])),

@@ -12,7 +12,7 @@ import { listed, SHOW, sender } from '../api/reports.js';
 import PROMPTS from '../prompts.js';
 import { cleanPicks, publicDay, MAX_RANGE } from '../schedule.js';
 import { cleanEvent, eventCommands, statsQuery } from '../stats.js';
-import { LEARN_AT, LEARNED_KEY, CANDIDATES_KEY, learnable, learnCommands, promoteCheck, promoteCommands, learnedList, removeCommands, cleanAdd, addCommands } from '../learned.js';
+import { LEARN_AT, LEARNED_KEY, CANDIDATES_KEY, BLOCKED_KEY, learnable, learnCommands, promoteCheck, promoteCommands, learnedList, removeCommands, cleanAdd, addCommands } from '../learned.js';
 
 const root = fileURLToPath(new URL('..', import.meta.url));
 const port = Number(process.argv[2]) || 8080;
@@ -137,6 +137,7 @@ function memRedis([cmd, key, ...a]) {
     case 'EXPIRE': return 1;
     case 'SADD': { const st = get(key, () => new Set()); const had = st.has(a[0]); st.add(a[0]); return had ? 0 : 1; }
     case 'SCARD': return (mem.get(key) ?? new Set()).size;
+    case 'SMEMBERS': return [...(mem.get(key) ?? new Set())];
     case 'SISMEMBER': return (mem.get(key) ?? new Set()).has(a[0]) ? 1 : 0;
     case 'HSETNX': { const h = get(key, () => ({})); if (a[0] in h) return 0; h[a[0]] = a[1]; return 1; }
     case 'HSET': { const h = get(key, () => ({})); h[a[0]] = a[1]; return 1; }
@@ -165,7 +166,7 @@ async function learned(req, res, url) {
   const list = () => learnedList(memRedis(['HGETALL', LEARNED_KEY]));
   if (req.method === 'GET') {
     if (!admin) return send(200, { answers: list().map(({ q, a, tier }) => ({ q, a, tier })) });
-    return send(200, { answers: list(), candidates: learnedList(memRedis(['HGETALL', CANDIDATES_KEY])).map(({ q, a, key }) => ({ q, a, key })) });
+    return send(200, { answers: list(), candidates: learnedList(memRedis(['HGETALL', CANDIDATES_KEY])).map(({ q, a, key }) => ({ q, a, key })), blocked: memRedis(['SMEMBERS', BLOCKED_KEY]) });
   }
   if (req.method === 'POST' && admin) {
     let raw = '';
