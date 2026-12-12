@@ -42,6 +42,8 @@ function fakeRedis() {
     if (c === 'LTRIM') { m.set(k, range(m.get(k) ?? [], a[0], a[1])); return 'OK'; }
     if (c === 'LRANGE') return range(m.get(k) ?? [], a[0], a[1]);
     if (c === 'EXPIRE') return 1;
+    if (c === 'SADD') { const s = get(k, () => new Set()); const had = s.has(a[0]); s.add(a[0]); return had ? 0 : 1; }
+    if (c === 'SMEMBERS') return [...(m.get(k) ?? [])];
     throw new Error(`fakeRedis: ${c}`);
   };
   run.keys = () => [...m.keys()];
@@ -240,4 +242,23 @@ test('stats: averages and medians from a histogram; question ids are stable', ()
   assert.equal(qid(q), qid(`${q}`));
   assert.equal(new Set(PROMPTS.map((p) => qid(p.q))).size, PROMPTS.length, 'no two prompts share an id');
   assert.match(playerKey('player0001'), /^mellion:player:player0001$/);
+});
+
+test('stats: missed answers count the different players who missed them, over the days read', () => {
+  const run = fakeRedis();
+  const send = sender(run);
+  for (let i = 0; i < 3; i++) send({ pid: 'player0001', type: 'answer', q, text: 'Nope', result: 'bounce', secs: 3 }, 5); // one player, 3 tries
+  send({ pid: 'player0002', type: 'answer', q, text: 'NOPE', result: 'bounce', secs: 3 }, 5);
+  send({ pid: 'player0001', type: 'answer', q, text: 'nope', result: 'miss', secs: 25 }, 6); // the same player again, another day
+  send({ pid: 'player0003', type: 'answer', q, text: 'nope', result: 'miss', secs: 25 }, 6);
+  send({ pid: 'player0003', type: 'answer', q, text: 'Other', result: 'miss', secs: 25 }, 6);
+  send({ pid: 'player0003', type: 'answer', q, text: '', result: 'miss', secs: 25 }, 6); // nothing typed: nothing to add
+  send({ pid: 'player0004', type: 'answer', q, text: 'Hunt', result: 'freshman', secs: 4 }, 6); // counted: not missed
+  const read = (days) => summarize(days, summaryCommands(days).map(run)).missed;
+  assert.deepEqual(read([5, 6]), [
+    { q, a: 'nope', players: 3, how: ['bounce', 'miss'] },
+    { q, a: 'other', players: 1, how: ['miss'] },
+  ]);
+  assert.deepEqual(read([5]), [{ q, a: 'nope', players: 2, how: ['bounce'] }]);
+  assert.deepEqual(read([7]), []);
 });

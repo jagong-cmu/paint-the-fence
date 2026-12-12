@@ -899,15 +899,15 @@ test('learned answers: enough different players typing an unlisted answer puts i
   await page.locator('#pw').fill('local');
   await page.locator('#unlock button').click();
   await page.getByRole('button', { name: 'Stats' }).click();
-  const waiting = (text) => page.locator('#table-candidates tr').filter({ has: page.locator(`input[value="${text}"]`) });
+  const waiting = (text) => page.locator('#table-review tr').filter({ has: page.locator(`input[value="${text}"]`) });
   await expect(waiting(approve)).toContainText(p.q);
   await waiting(approve).locator('select').selectOption('upper');
   await waiting(approve).getByRole('button', { name: /^Add/ }).click();
-  await expect(page.locator('#candidates-status')).toContainText('Added');
+  await expect(page.locator('#missed-status')).toContainText('Added');
   await expect(waiting(approve)).toHaveCount(0);
   await expect(page.locator('#table-learned tr').filter({ hasText: approve })).toContainText(TIERS.upper.name);
   await waiting(dismiss).getByRole('button', { name: /^Dismiss / }).click();
-  await expect(page.locator('#candidates-status')).toContainText("won't come back");
+  await expect(page.locator('#missed-status')).toContainText("won't be listed again");
   await expect(waiting(dismiss)).toHaveCount(0);
   await bounce('learnplayer09', dismiss); // blocked: more players don't bring it back
   admin = await (await page.request.get('/api/learned', { headers: { 'x-admin-key': 'local' } })).json();
@@ -1136,4 +1136,35 @@ test('report form: a flood of reports is turned away politely', async ({ page, e
   await expect(page.locator('#report-status')).toHaveText('That’s a lot of reports for one hour. Try again later.');
   await expect(page.locator('#report-send')).toBeEnabled();
   errors.splice(0, errors.length, ...errors.filter((e) => !/status of 429/.test(e))); // the browser logs the refused request itself
+});
+
+test('admin: missed answers count different players; 2 or more go up for review; Dismiss hides one for good', async ({ page }) => {
+  await page.unroute('**/api/learned');
+  await page.goto('/');
+  await page.locator('#begin').click();
+  const p = await currentPrompt(page);
+  const [shared, single] = [`zzshared${uniq()}`, `zzsingle${uniq()}`];
+  const send = (pid, text, result) => page.request.post('/api/event', { data: { pid, type: 'answer', mode: 'daily', q: p.q, text, result, secs: 25 } });
+  for (let i = 0; i < 3; i++) await send('reviewplayer1', shared, 'bounce'); // one player, three tries
+  await send('reviewplayer2', shared, 'miss'); // a second player, out of time
+  for (let i = 0; i < 4; i++) await send('reviewplayer3', single, 'bounce'); // four tries, one player
+
+  await page.goto('/admin.html');
+  await page.locator('#pw').fill('local');
+  await page.locator('#unlock button').click();
+  await page.getByRole('button', { name: 'Stats' }).click();
+  const row = (where, text) => page.locator(`${where} tr`).filter({ has: page.locator(`input[value="${text}"]`) });
+  await expect(row('#table-review', shared).locator('td').nth(2)).toHaveText('2'); // players, not tries
+  await expect(row('#table-review', shared)).toContainText('Not on list, Out of time');
+  await expect(row('#table-bounced', single).locator('td').nth(2)).toHaveText('1');
+  await expect(row('#table-review', single)).toHaveCount(0);
+
+  await row('#table-bounced', single).getByRole('button', { name: /^Dismiss / }).click();
+  await expect(page.locator('#missed-status')).toContainText(`Dismissed "${single}"`);
+  await expect(row('#table-bounced', single)).toHaveCount(0);
+  await page.reload(); // still gone, and nothing was added to the game
+  await page.getByRole('button', { name: 'Stats' }).click();
+  await expect(row('#table-review', shared)).toHaveCount(1);
+  await expect(row('#table-bounced', single)).toHaveCount(0);
+  expect((await (await page.request.get('/api/learned')).json()).answers.some((x) => x.a === single || x.a === shared)).toBe(false);
 });
