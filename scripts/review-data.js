@@ -1,7 +1,7 @@
 // Builds the data file for the Mellion review board (the human-in-the-loop artifact):
 // every live prompt from prompts.js plus every researched prompt from research/db.
 // Usage: node scripts/review-data.js [out.json] [--only <category-prefix>]
-// --only keeps just the research prompts whose category starts with the prefix (no live prompts), so the
+// --only keeps just the research prompts whose category starts with the prefix (or one of several, x6,x7; no live prompts), so the
 // board shows one research run; research/<prefix>-banner.md, if present, is shown as a banner above it.
 import fs from 'node:fs';
 import path from 'node:path';
@@ -32,7 +32,7 @@ for (const p of only ? [] : PROMPTS) {
   rows.push({ id: slug(p.q), src: 'live', q: p.q, scope: p.pgh ? 'pgh' : 'cmu', cat: p.pgh ? 'pittsburgh' : 'live-cmu', suggest: p.pgh && RETIRE.test(p.q) ? 'retire' : null, answers });
 }
 for (const { data } of loadDb()) {
-  if (only && !data.category.startsWith(only)) continue;
+  if (only && !only.split(',').some((p) => data.category.startsWith(p))) continue;
   for (const p of data.prompts) {
     if (p.status === 'shipped') continue; // already in prompts.js, shown as a live prompt
     const ct = computedTiers(p);
@@ -54,7 +54,7 @@ for (const { data } of loadDb()) {
     });
   }
 }
-const bannerFile = only && path.join(ROOT, 'research', only + '-banner.md');
-const banner = bannerFile && fs.existsSync(bannerFile) ? fs.readFileSync(bannerFile, 'utf8') : null;
+const bannerFiles = only ? only.split(',').reverse().map((p) => path.join(ROOT, 'research', p + '-banner.md')).filter((f) => fs.existsSync(f)) : [];
+const banner = bannerFiles.length ? bannerFiles.map((f) => fs.readFileSync(f, 'utf8').trim()).join('\n\n') : null;
 fs.writeFileSync(out, JSON.stringify(banner ? { banner, rows } : rows));
 console.log(`${rows.length} prompts${only ? ' (only ' + only + ')' : ''}, ${rows.reduce((n, r) => n + r.answers.length, 0)} answers → ${out} (${(fs.statSync(out).size / 1e6).toFixed(2)} MB)`);
