@@ -605,3 +605,38 @@ dialog.report {
 .suggest .fine-print { font-size: 0.95rem; }
 .suggest-mail { font-size: 1.05rem; overflow-wrap: anywhere; }
 .report textarea[hidden] { display: none; }
+
+/* ---- Optional accounts (account.js): the HUD button and the account dialog ---- */
+.account-btn { display: block; max-width: 160px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.hud-score .account-btn { margin-top: 6px; }
+.account-btn.signed-in { color: var(--gold); text-transform: none; } /* a username keeps its own case */
+body.playing .account-btn, body.revealing .account-btn { visibility: hidden; } /* no detours while the clock runs */
+.account-line .link-btn { color: var(--gold); font-size: 1.05rem; }
+.account-line .link-btn:hover { color: #ffd35c; }
+dialog.account { width: min(500px, calc(100vw - 32px)); overflow-y: auto; }
+.account > div { display: flex; flex-direction: column; gap: 8px; }
+.account > div[hidden], .account [hidden] { display: none; }
+.account .acct-head { flex-direction: row; align-items: center; gap: 10px; margin-bottom: 6px; }
+.acct-head h2 { margin: 0; overflow-wrap: anywhere; }
+.acct-x { margin-left: auto; font-size: 1rem; }
+.acct-cmu { font-family: var(--pixel); font-size: 0.55rem; padding: 4px 6px 3px; background: var(--red); color: #fff; box-shadow: 2px 2px 0 var(--edge); }
+.acct-providers { display: flex; flex-direction: column; gap: 10px; margin: 4px 0; }
+.acct-provider { text-align: center; text-decoration: none; }
+.account .fine-print { font-size: 0.95rem; }
+.acct-or { display: flex; align-items: center; gap: 10px; color: var(--muted); }
+.acct-or::before, .acct-or::after { content: ""; flex: 1; height: 2px; background: var(--hi); }
+.acct-modes { grid-template-columns: 1fr 1fr; }
+.account input:not([type="radio"]) { flex: none; }
+.account label[hidden], .account p[hidden] { display: none; }
+.acct-h { margin: 8px 0 0; font-family: var(--pixel); font-weight: 400; font-size: 0.6rem; color: var(--muted); text-transform: uppercase; }
+.acct-stats { display: grid; grid-template-columns: repeat(auto-fill, minmax(84px, 1fr)); gap: 6px; }
+.acct-stat { display: flex; flex-direction: column; padding: 6px 8px 4px; background: var(--well); }
+.acct-stat b { font-family: var(--pixel); font-weight: 400; font-size: 0.8rem; color: var(--gold); line-height: 1.6; }
+.acct-stat span { font-size: 0.95rem; color: var(--muted); }
+.acct-tiers { display: flex; flex-wrap: wrap; gap: 6px 12px; margin: 4px 0 0; padding: 0; list-style: none; }
+.acct-actions { justify-content: space-between; }
+.acct-delete-row { display: flex; flex-direction: column; gap: 6px; padding-top: 8px; border-top: 2px solid var(--hi); }
+@media (max-width: 699px) {
+  .hud-score .account-btn { margin-top: 4px; font-size: 0.5rem; max-width: 110px; }
+  .acct-modes { grid-template-columns: 1fr; }
+}

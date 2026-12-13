@@ -37,6 +37,34 @@ The histogram needs somewhere to keep counts, which a static site does not have:
 
 Only bucket counts are stored: no names, no answers, no identifiers. Each browser submits once per day (a flag in localStorage), which keeps honest players from double counting but is not cheat-proof. Unlimited mode is not counted.
 
+## Accounts (optional)
+
+Nothing in the game needs an account. A player who signs in gets their stats (daily climbs, average, best, streak, answers by rarity, unlimited runs) and their progress saved across devices, and they will be able to appear on the leaderboards. The **Sign in** button in the HUD (also a link on the start and end screens) opens the account dialog. Without an account server (GitHub Pages, no store, an outage) the button is not shown and the game plays exactly as before.
+
+Three ways in:
+
+- **Username and password.** Usernames are 3–20 letters, digits or `_`, unique regardless of case, and some are reserved (`admin`, `scotty`, …). Names with slurs, sexual terms or hate references are refused (`names.js`). Leetspeak, underscores and stretched letters are seen through, and ordinary words that contain a blocked one, like "peacock" or "class", are let through. Passwords need at least 8 characters and are stored as salted scrypt hashes. These accounts have no email, so a lost password can't be reset.
+- **Continue with Google.** A new player picks a username after Google sends them back.
+- **Sign in with Andrew ID.** CMU's `@andrew.cmu.edu` accounts are Google Workspace accounts, and Google sends their sign-in through CMU's own login page (Andrew ID + Duo). This is Google sign-in with `hd=andrew.cmu.edu`. The server checks the `hd` claim in Google's token (only Workspace accounts carry one) and marks the account **CMU**. A personal Gmail is turned away. A password or Gmail account can add its Andrew account later to get the mark. (A direct CMU Login / Entra ID integration would need Computing Services to register the app. This route needs nothing from CMU.)
+
+How it fits together:
+
+- `accounts.js` holds the shared rules: usernames, the checks on saved answers (points must match the tier), `mergeDay`, `computeStats` and the store keys.
+- `api/auth.js` handles sessions, sign-up and sign-in, the Google round trip, sign-out and account deletion. `api/_auth.js` holds the password, session and Google helpers.
+- `api/account.js` serves `GET` for the player's days, stats and recent unlimited runs. `POST {daily: {day: results}}` saves days and `POST {unlimited: results}` records a run.
+- `account.js` is the browser side: the dialog, and keeping this device's saved days (`ptf-day-N`) in step with the account. The game calls it in three places: after every daily answer, when an unlimited run ends, and at startup, when another device may have got further today.
+- Syncing never rerolls: when two devices disagree about a day, the copy that got further wins only if it continues the other (`mergeDay`). An answer already given can't be replaced by playing again on another phone.
+- Sessions are a random token in an `HttpOnly; SameSite=Lax` cookie (`Secure` on https). Only its SHA-256 is stored, and it lasts 60 days. `POST`s from another origin are refused. Sign-ups and sign-ins are limited per address, and wrong passwords per account, each hour.
+- **Leaderboard data is collected now, but there is no board yet:** `mellion:board:day:N` (each player's first finish of that daily climb, counted only when finished within a day of it), `mellion:board:daily-total` and `mellion:board:unlimited` (best run). Scores are reported by the browser, so they are as cheatable as the score graph. Before the board goes public, have the server re-judge answers against the day's prompts.
+
+Setup on Vercel (accounts use the same Upstash store as the score graph):
+
+1. In Google Cloud Console → APIs & Services → Credentials, create an **OAuth client ID** (Web application). Add the authorized redirect URI `https://mellion.fun/api/auth` (and `http://localhost:8080/api/auth` for local testing). The consent screen only needs the `openid` and `email` scopes.
+2. Set `GOOGLE_CLIENT_ID` and `GOOGLE_CLIENT_SECRET` in the Vercel project. Optionally set `AUTH_ORIGIN=https://mellion.fun` to pin the redirect URI whatever host a request arrives on.
+3. Without the Google variables, the Google and Andrew buttons are hidden and username accounts still work.
+
+Locally, `npm start` runs the real account functions on an in-memory store: accounts work, and they vanish when the server stops. Set the two Google variables before `npm start` to try Google sign-in locally. `E2E_PORT=4180 npm run test:e2e` runs the browser tests on another port when 4173 is taken.
+
 ## How scoring works
 
 Each prompt has a hidden list of accepted answers, sorted into tiers:
@@ -134,7 +162,7 @@ The logo is the Arcade wordmark: ONE IN A in gold over MELLION in Press Start 2P
 1. **Content**: grow the bank to 100+ prompts. Get students to review the tiers.
 2. **Real rarity**: log submitted answers to a small backend and re-tier from actual frequencies. Also show "X% of players said this".
 3. **Pinned schedule**: right now, adding prompts reshuffles every day, past days included. Switch to a dated schedule file once people play the archive.
-4. **Stats and streaks**: localStorage first, accounts later.
+4. **Stats and streaks**: done, with optional accounts (see Accounts). Next: the public leaderboards, with answers re-judged on the server.
 5. **Party mode**: real-time multiplayer. Needs a WebSocket server (e.g. PartyKit, Cloudflare Durable Objects or Supabase Realtime).
 6. **Themed packs**: e.g. SCS-only, Drama, Buggy history.
 7. **Deploy**: deploy on Vercel so `api/scores.js` runs, and attach an Upstash Redis store. GitHub Pages still serves the game, but without the score distribution.

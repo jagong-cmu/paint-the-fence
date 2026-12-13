@@ -85,6 +85,7 @@
         <span class="hud-value"><span id="score">0</span><small id="score-max">/700</small></span>
       </div>
       <button id="sound" class="hud-btn px-sm" type="button" aria-pressed="true" aria-label="Sound effects">SFX on</button>
+      <button id="account-btn" class="hud-btn account-btn px-sm" type="button" hidden>Sign in</button>
     </div>
     <div class="hud-title">
       <h1 class="logo px">Mellion</h1>
@@ -121,7 +122,8 @@
         </ul>
         <p class="links"><a class="alt-mode" href="./?unlimited"></a></p>
         <p class="suggest-line">Got an idea, a question for the game, or found a bug? <button class="link-btn open-suggest" type="button">Open the suggestion box</button></p>
-        <p class="privacy muted">Answers and play times are collected anonymously to improve the game.</p>
+        <p class="account-line suggest-line" hidden></p>
+        <p class="privacy muted">Answers and play times are collected anonymously to improve the game. Accounts are optional: sign in only if you want your stats saved.</p>
       </div>
 
       <div id="play" class="screen" hidden>
@@ -165,6 +167,7 @@
           <button id="share-image" class="btn btn-share">Share image</button>
         </div>
         <p id="share-status" class="muted share-status" role="status"></p>
+        <p class="account-line suggest-line" hidden></p>
         <p class="links"><a class="alt-mode" href="./?unlimited"></a></p>
         <p class="suggest-line">Ideas for Mellion? <button class="link-btn open-suggest" type="button">Open the suggestion box</button> · Questions? <a class="contact-link" data-contact>Contact</a></p>
       </div>
@@ -269,6 +272,74 @@
         <button id="suggest-send" class="btn" type="submit">Send</button>
       </div>
     </form>
+  </dialog>
+
+  <!-- Optional accounts (account.js): sign in, pick a username after Google, and your stats. -->
+  <dialog id="account" class="report account card px" aria-labelledby="account-title">
+    <div class="acct-head">
+      <h2 id="account-title">Sign in</h2>
+      <span id="acct-cmu-badge" class="acct-cmu" hidden>CMU</span>
+      <button id="acct-close" class="link-btn acct-x" type="button" aria-label="Close">Close</button>
+    </div>
+
+    <div id="acct-signin">
+      <p class="muted">Optional. An account keeps your stats and streak across devices, and puts you on the leaderboards when they open. You can always play without one.</p>
+      <div id="acct-providers" class="acct-providers" hidden>
+        <a id="acct-andrew" class="btn acct-provider" href="./api/auth?start=cmu">Sign in with Andrew ID</a>
+        <a id="acct-google" class="btn btn-share acct-provider" href="./api/auth?start=google">Continue with Google</a>
+        <p class="muted fine-print">Andrew ID sign-in goes through CMU’s own login page and marks your account as CMU.</p>
+      </div>
+      <p id="acct-or" class="acct-or" hidden><span>or use a username</span></p>
+      <form id="acct-signin-form" novalidate>
+        <fieldset class="report-kinds acct-modes">
+          <legend class="sr-only">Sign in or create an account</legend>
+          <label><input id="acct-mode-login" type="radio" name="acct-mode" value="login" checked> I have an account</label>
+          <label><input id="acct-mode-signup" type="radio" name="acct-mode" value="signup"> I’m new: create one</label>
+        </fieldset>
+        <label for="acct-username">Username</label>
+        <input id="acct-username" class="px-sm" autocomplete="username" autocapitalize="off" spellcheck="false" maxlength="20">
+        <label for="acct-password">Password</label>
+        <input id="acct-password" class="px-sm" type="password" autocomplete="current-password" maxlength="200">
+        <p id="acct-password-hint" class="muted fine-print" hidden>At least 8 characters. There’s no email on a username account, so a lost password can’t be reset: keep it somewhere safe.</p>
+        <p id="acct-status" class="muted" role="status"></p>
+        <div class="report-actions">
+          <button id="acct-submit" class="btn" type="submit">Sign in</button>
+        </div>
+      </form>
+    </div>
+
+    <div id="acct-choose" hidden>
+      <form id="acct-choose-form" novalidate>
+        <p id="acct-choose-who" class="muted"></p>
+        <label for="acct-choose-name">Username <span class="muted">(3–20 letters, numbers or _)</span></label>
+        <input id="acct-choose-name" class="px-sm" autocomplete="username" autocapitalize="off" spellcheck="false" maxlength="20">
+        <p id="acct-choose-status" class="muted" role="status"></p>
+        <div class="report-actions">
+          <button id="acct-choose-cancel" class="link-btn" type="button">Cancel</button>
+          <button id="acct-choose-save" class="btn" type="submit">Create account</button>
+        </div>
+      </form>
+    </div>
+
+    <div id="acct-profile" hidden>
+      <p id="acct-how" class="muted"></p>
+      <h3 class="acct-h">Daily climbs</h3>
+      <div id="acct-daily" class="acct-stats"></div>
+      <ul id="acct-tiers" class="acct-tiers" aria-label="Answers by rarity"></ul>
+      <h3 class="acct-h">Unlimited</h3>
+      <div id="acct-unlimited" class="acct-stats"></div>
+      <p id="acct-profile-status" class="muted" role="status"></p>
+      <p><a id="acct-link-andrew" class="link-btn" href="./api/auth?start=cmu" hidden>Add your Andrew account to be marked as CMU</a></p>
+      <div class="report-actions acct-actions">
+        <button id="acct-delete" class="link-btn" type="button">Delete account</button>
+        <button id="acct-logout" class="btn" type="button">Sign out</button>
+      </div>
+      <div id="acct-delete-row" class="acct-delete-row" hidden>
+        <label for="acct-delete-confirm">Type your username to delete your account and its saved stats for good.</label>
+        <input id="acct-delete-confirm" class="px-sm" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="20">
+        <button id="acct-delete-go" class="btn" type="button">Delete forever</button>
+      </div>
+    </div>
   </dialog>
 
   <footer>
