@@ -36409,7 +36409,8 @@
         {
           "canonical": "CMU Krillion",
           "aliases": [
-            "Krillion"
+            "Krillion",
+            "Mellion"
           ],
           "verification": "verified",
           "prevalence": {
@@ -36423,7 +36424,7 @@
             "firstMonth": false
           },
           "suggestedTier": "grad",
-          "tierRationale": "Daily CMU guessing game students play in class; posts ask for the link and compare scores.",
+          "tierRationale": "Daily CMU guessing game students play in class; posts ask for the link and compare scores. The owner made this game (now called Mellion).",
           "evidence": [
             {
               "url": "https://sidechat.lol/",
@@ -124261,7 +124262,7 @@
     {
       "id": "x8-campus-animals",
       "q": "Name an animal you might run into on CMU's campus",
-      "status": "ready",
+      "status": "shipped",
       "inclusionRule": "A real animal seen on the Pittsburgh campus or in its dorms, wild or brought in for an event such as the petting zoo.",
       "edgeCases": [
         "Scotty counts under Dog.",
@@ -125781,7 +125782,7 @@
     {
       "id": "x8-student-perks",
       "q": "Name something CMU students get for free",
-      "status": "ready",
+      "status": "shipped",
       "inclusionRule": "Something an enrolled Pittsburgh student gets at no extra cost because they are a CMU student, confirmed by a CMU page.",
       "edgeCases": [
         "Free food at events does not count: the set would be open.",
@@ -131381,10 +131382,10 @@
     {
       "id": "x8-sidechat-lore",
       "q": "Name a running joke, gripe or hot topic on CMU Sidechat",
-      "status": "ready",
+      "status": "shipped",
       "inclusionRule": "Something that came up repeatedly on the CMU Sidechat feed between August 2025 and December 2026.",
       "edgeCases": [
-        "Nicknames for individual students count only when that student has agreed (told to the owner, 2026-12-13): Noticewala, Kurt, Aditya. Never with a surname.",
+        "Nicknames for individual students count only when that student has agreed (told to the owner, 2026-12-13): Noticewala, Kurt, Aditya, KT. Never with a surname.",
         "Professors and public figures count only where the posts are about a public event."
       ],
       "gem": "The red picnic tables",
@@ -147787,13 +147788,41 @@
           "humanTier": null,
           "humanStatus": null,
           "humanNotes": ""
+        },
+        {
+          "canonical": "KT",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 7,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "A recurring Sidechat name. Included with the student's permission.",
+          "evidence": [
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12-13",
+              "note": "CMU Sidechat feed, Aug 2025 to Dec 2026: the name appears in 7 posts. Included with the student's permission, given to the owner."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
         }
       ]
     },
     {
       "id": "x8-dining-orders",
       "q": "Name something you can order at a CMU dining spot",
-      "status": "ready",
+      "status": "shipped",
       "existingPrompt": null,
       "inclusionRule": "A food or drink sold at a CMU-run dining location on the Pittsburgh campus, past or present, including vending machines and food trucks on campus. Lenient (user, 2026-12-13): plausible answers are kept and marked.",
       "edgeCases": [
@@ -150108,7 +150137,7 @@
     {
       "id": "x8-wean-hall",
       "q": "Name something inside Wean Hall",
-      "status": "ready",
+      "status": "shipped",
       "existingPrompt": null,
       "inclusionRule": "A room, floor, fixture, shop or known feature inside Wean Hall, including its links to neighbouring buildings. Lenient (user, 2026-12-13): plausible answers are kept and marked.",
       "edgeCases": [
@@ -151656,7 +151685,7 @@
     {
       "id": "x8-tepper-quad",
       "q": "Name something inside the Tepper Quad",
-      "status": "ready",
+      "status": "shipped",
       "existingPrompt": null,
       "inclusionRule": "A room, shop, space or fixture inside the Tepper Quad building. Lenient (user, 2026-12-13): plausible answers are kept and marked.",
       "edgeCases": [
@@ -152621,7 +152650,7 @@
     {
       "id": "x8-lost-items",
       "q": "Name something people lose on CMU's campus",
-      "status": "ready",
+      "status": "shipped",
       "existingPrompt": null,
       "inclusionRule": "An item students post about losing or finding on the Pittsburgh campus. Lenient (user, 2026-12-13): plausible answers are kept and marked.",
       "edgeCases": [],
@@ -153864,7 +153893,7 @@
     {
       "id": "x8-recruiters",
       "q": "Name a company that recruits CMU students",
-      "status": "ready",
+      "status": "shipped",
       "existingPrompt": null,
       "inclusionRule": "A company or kind of employer that hires CMU students for internships or full-time jobs, as students describe on r/cmu or Sidechat. Lenient (user, 2026-12-13): plausible answers are kept and marked.",
       "edgeCases": [
@@ -156320,7 +156349,7 @@
     {
       "id": "x8-cut-and-mall",
       "q": "Name something you'd see on the Cut or the Mall",
-      "status": "ready",
+      "status": "shipped",
       "existingPrompt": null,
       "inclusionRule": "A thing, activity or kind of person students see on the Cut or the Mall. Lenient (user, 2026-12-13): plausible answers are kept and marked.",
       "edgeCases": [],
@@ -157207,7 +157236,7 @@
     {
       "id": "x8-getting-around",
       "q": "Name a way CMU students get around Pittsburgh or get home",
-      "status": "ready",
+      "status": "shipped",
       "existingPrompt": null,
       "inclusionRule": "A way of travelling that CMU students use around Pittsburgh or to get home, including named bus routes, shuttles and apps. Lenient (user, 2026-12-13): plausible answers are kept and marked.",
       "edgeCases": [
@@ -159187,7 +159216,7 @@
     {
       "id": "x8-top-fields",
       "q": "Name a field CMU is ranked at or near the top in",
-      "status": "ready",
+      "status": "shipped",
       "existingPrompt": null,
       "inclusionRule": "A field or program students or rankings place at or near the top nationally. Lenient (user, 2026-12-13): plausible answers are kept and marked.",
       "edgeCases": [],
@@ -160117,7 +160146,7 @@
     {
       "id": "x8-off-campus-rentals",
       "q": "Name a neighborhood, street, building or landlord where CMU students rent off campus",
-      "status": "ready",
+      "status": "shipped",
       "existingPrompt": null,
       "inclusionRule": "A Pittsburgh neighbourhood, street, apartment building or landlord that CMU students rent from, as they say on r/cmu or Sidechat. Lenient (user, 2026-12-13): plausible answers are kept and marked.",
       "edgeCases": [
@@ -164261,7 +164290,7 @@
     {
       "id": "x8-course-nicknames",
       "q": "Name a CMU course by its nickname",
-      "status": "ready",
+      "status": "shipped",
       "existingPrompt": null,
       "inclusionRule": "The short or informal name students use for a CMU course. Lenient (user, 2026-12-13): plausible answers are kept and marked.",
       "edgeCases": [
@@ -168498,7 +168527,7 @@
     {
       "id": "x8-finals-week",
       "q": "Name something CMU students do or dread during finals week",
-      "status": "ready",
+      "status": "shipped",
       "existingPrompt": null,
       "inclusionRule": "A thing students do, use or dread during CMU finals week. Lenient (user, 2026-12-13): plausible answers are kept and marked.",
       "edgeCases": [],
@@ -169977,7 +170006,7 @@
     {
       "id": "x8-student-marketplace",
       "q": "Name something CMU students buy or sell from each other",
-      "status": "ready",
+      "status": "shipped",
       "existingPrompt": null,
       "inclusionRule": "An item, ticket or service CMU students buy, sell or trade with each other. Lenient (user, 2026-12-13): plausible answers are kept and marked.",
       "edgeCases": [],
@@ -172028,7 +172057,7 @@
     {
       "id": "x8-first-weeks",
       "q": "Name something from CMU orientation or a first-year's first weeks",
-      "status": "ready",
+      "status": "shipped",
       "existingPrompt": null,
       "inclusionRule": "An event, task, course or experience from orientation or a first-year student's first weeks at CMU. Lenient (user, 2026-12-13): plausible answers are kept and marked.",
       "edgeCases": [],
