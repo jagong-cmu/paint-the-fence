@@ -581,11 +581,19 @@ test('admin: wrong password is refused; picks saved for today are what the game 
   await page.locator('#pw').fill('local'); // scripts/serve.js's password when ADMIN_PASSWORD is unset
   await page.locator('#unlock button').click();
   await expect(page.locator('#days .day[aria-pressed=true]')).toContainText('TODAY');
-  await expect(page.locator('#slots .slot.empty')).toHaveCount(7);
 
+  // Every day comes prefilled with the set it will play; the coming days are listed below.
   const auto = dailyPrompts(PROMPTS, TODAY);
-  await page.locator('#auto').click();
-  await expect(page.locator('#slots .slot:not(.empty)')).toHaveCount(7);
+  await expect(page.locator('#slots .slot .q')).toHaveText(auto.map((p) => p.q));
+  await expect(page.locator('#day-title')).toContainText('automatic');
+  await expect(page.locator('#save')).toHaveText('Lock this set');
+  await expect(page.locator('#upcoming .up-day')).toHaveCount(28);
+  const tomorrow = dailyPrompts(PROMPTS, TODAY + 1);
+  await expect(page.locator('#upcoming .up-day').nth(1).locator('.up-qs li')).toHaveText(tomorrow.map((p) => new RegExp(`${p.pgh ? 'PGH' : 'CMU'} ${p.q.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}$`)));
+  await page.locator('#upcoming .up-day').nth(1).locator('.up-head').click();
+  await expect(page.locator('#slots .slot .q')).toHaveText(tomorrow.map((p) => p.q));
+  await page.locator('#days .day.today').click();
+  await expect(page.locator('#slots .slot .q')).toHaveText(auto.map((p) => p.q));
   await page.locator('#slots .slot').first().getByRole('button', { name: /^Remove/ }).click();
   const swapIn = PROMPTS.find((p) => !auto.includes(p) && !p.pgh);
   await page.locator('#search').fill(swapIn.q);

@@ -1,7 +1,6 @@
 import PROMPTS from './prompts.js';
 import { createPainter } from './paint.js';
 import { BUCKETS, bucketLabel, bucketOf, standing } from './scores.js';
-import { resolveDay } from './schedule.js';
 import { mergeLearned } from './learned.js';
 import { roundCard, dayCard, shareImage, canShareSheet } from './share-card.js';
 import { STUDENT, SCOTTY, outlined } from './sprites.js';
@@ -1164,7 +1163,9 @@ async function fetchJson(url) {
 {
   const [sched, learned] = await Promise.all([unlimited ? null : fetchJson(`./api/schedule?day=${day}`), fetchJson('./api/learned')]);
   mergeLearned(PROMPTS, learned?.answers); // answers the admin added, at their rarity (learned.js)
-  if (sched?.picks) prompts.splice(0, prompts.length, ...resolveDay(PROMPTS, day, sched.picks));
+  // The server's set counts hand-picked days, which shift the automatic days after them (logic.js).
+  const set = (sched?.set ?? []).map((q) => PROMPTS.find((p) => p.q === q)).filter(Boolean);
+  if (set.length === ROUNDS && new Set(set).size === ROUNDS) prompts.splice(0, prompts.length, ...set);
 }
 let timedOut = 0; // the prompt number whose clock ran out while the page was closed
 {

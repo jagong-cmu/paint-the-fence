@@ -383,19 +383,70 @@ function mixSet(cmuAt, pghPick, slot) {
   return set;
 }
 
+// No repeats within this many days: a prompt played on day d comes back on day d + NO_REPEAT_DAYS + 1 at the
+// earliest. When the bank is too small for that (14 days of 6 CMU prompts needs 90 of them), the prompts
+// that have waited longest (see below) are used instead.
+export const NO_REPEAT_DAYS = 14;
+
+// From this day on, prompts with more answers come back sooner: how long a prompt has waited is scaled by
+// its weight, so a rich prompt returns after ~8-10 days and a thin one after ~15 (the no-repeat rule lets
+// it back in then). Earlier days keep the plain rotation they were played with.
+export const WEIGHTED_FROM = 14; // 2026-12-14
+export const answerCount = (p) => TIER_ORDER.reduce((n, t) => n + [].concat(p[t] ?? []).length, 0);
+// Coarse steps, so a few added answers rarely move a prompt (and with it every day after) to a new weight.
+export function answerWeight(p) {
+  const n = answerCount(p);
+  return n < 30 ? 0.6 : n < 50 ? 0.8 : n < 80 ? 1 : n < 150 ? 1.3 : 1.6;
+}
+
+// The daily climbs from day 1 through `upto`, as an array of sets (index 0 is day 1). `picked` maps day
+// numbers to an admin's hand-picked question texts (schedule.js): a day plays its picks first, in order,
+// and the rest of its slots, like every automatic day, go to the prompts that have waited longest: first
+// any not played in the last NO_REPEAT_DAYS days, then by days waited times answerWeight. Prompts not
+// played yet go in a fixed seeded order. A pick counts as played on its day, so the automatic days
+// around it steer clear of it.
 // shortcut: adding prompts reshuffles every day, past ones included; pin a schedule file once real players have archives.
-export function dailyPrompts(all, day) {
-  const cmu = all.filter((p) => !p.pgh);
-  const pgh = all.filter((p) => p.pgh);
-  if (!pgh.length || cmu.length < ROUNDS - PGH_PER_SET) {
-    const order = shuffle(all.map((_, i) => i), mulberry32(20261201));
-    return Array.from({ length: ROUNDS }, (_, i) => all[order[((day - 1) * ROUNDS + i) % all.length]]);
+export function dailySchedule(all, upto, picked = {}) {
+  const byQ = new Map(all.map((p) => [p.q, p]));
+  const split = all.some((p) => p.pgh) && all.filter((p) => !p.pgh).length >= ROUNDS - PGH_PER_SET;
+  // `played` is a running count of plays, so prompts played the same day keep the order they were played in.
+  const queue = (list, seed) => shuffle(list, mulberry32(seed))
+    .map((p, rank) => ({ p, rank, weight: answerWeight(p), played: -Infinity, day: -Infinity }));
+  const pools = split ? [queue(all.filter((p) => !p.pgh), 20261201), queue(all.filter((p) => p.pgh), 20261202)] : [queue(all, 20261201)];
+  const entry = new Map(pools.flat().map((e) => [e.p, e]));
+  const rotation = (a, b) => a.played - b.played || a.rank - b.rank;
+  const next = (pool, n, taken, day) => {
+    const free = pool.filter((e) => !taken.has(e.p));
+    if (day >= WEIGHTED_FROM) {
+      const rested = (e) => day - e.day > NO_REPEAT_DAYS;
+      const waited = (e) => (e.day === -Infinity ? Infinity : (day - e.day) * e.weight);
+      free.sort((a, b) => rested(b) - rested(a) || waited(b) - waited(a) || rotation(a, b));
+    } else free.sort(rotation);
+    return free.slice(0, n).map((e) => e.p);
+  };
+  const days = [];
+  let plays = 0;
+  for (let day = 1; day <= upto; day++) {
+    const set = [...new Set((picked[day] ?? []).map((q) => byQ.get(q)).filter(Boolean))].slice(0, ROUNDS);
+    const taken = new Set(set);
+    if (set.length < ROUNDS) {
+      const slot = Math.floor(mulberry32(day * 7919)() * ROUNDS);
+      if (!split) set.push(...next(pools[0], ROUNDS - set.length, taken, day));
+      else {
+        const needPgh = set.some((p) => p.pgh) ? 0 : PGH_PER_SET;
+        const fill = next(pools[0], ROUNDS - set.length - needPgh, taken, day);
+        set.push(...fill);
+        if (needPgh) set.splice(Math.max(slot, set.length - fill.length), 0, ...next(pools[1], needPgh, taken, day));
+      }
+    }
+    for (const p of set) Object.assign(entry.get(p), { played: plays++, day });
+    days.push(set);
   }
-  const oc = shuffle(cmu.map((_, i) => i), mulberry32(20261201));
-  const op = shuffle(pgh.map((_, i) => i), mulberry32(20261202));
-  const per = ROUNDS - PGH_PER_SET;
-  const slot = Math.floor(mulberry32(day * 7919)() * ROUNDS);
-  return mixSet((i) => cmu[oc[((day - 1) * per + i) % cmu.length]], pgh[op[(day - 1) % pgh.length]], slot);
+  return days;
+}
+
+export function dailyPrompts(all, day, picked = {}) {
+  return dailySchedule(all, day, picked)[day - 1];
 }
 
 export function randomPrompts(all) {
