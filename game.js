@@ -62,6 +62,7 @@ let timer = 0;
 let deadline = 0;
 let climbRun = 0;
 let bounced = ''; // this round's last answer that was not on the list: the report form offers it as a suggestion
+let fix = null; // { from, to }: the answer was corrected in the box (from what was typed, to the answer) and waits for a second Enter
 // Scotty reacts to each answer from the score panel.
 const MOOD = { freshman: 'idle', tryhard: 'idle', upper: 'wag', grad: 'wag', tenured: 'jump', scotty: 'jump' };
 const BARK = { freshman: 'Hm.', tryhard: 'Ok.', upper: 'Nice!', grad: 'Ooh!', tenured: 'Wow!', scotty: 'Woof!!' };
@@ -708,6 +709,8 @@ function startRound() {
   $('answer').value = '';
   $('nope').textContent = '';
   bounced = '';
+  fix = null;
+  $('nope').classList.remove('fix');
   $('paint').disabled = true;
   $('hud').dataset.mood = 'idle';
   $('bark').textContent = '';
@@ -734,8 +737,19 @@ function tick() {
 }
 
 // Only answers on the list can be painted; anything else is bounced back while the clock keeps running.
+// An answer that only counts once corrected (a typo, a missing word) is first shown corrected in the box; a second
+// Enter paints it, typing changes it, and Escape puts back what was typed.
 function tryAnswer() {
-  if (!judge(prompts[results.length], $('answer').value).tier) {
+  const r = judge(prompts[results.length], $('answer').value);
+  if (r.fixed && $('answer').value !== fix?.to) {
+    fix = { from: $('answer').value.trim(), to: r.answer };
+    $('answer').value = r.answer;
+    $('nope').textContent = `Did you mean “${r.answer}”? Press Enter to paint it, or keep typing.`;
+    $('nope').classList.add('fix');
+    $('answer').setSelectionRange(r.answer.length, r.answer.length);
+    return;
+  }
+  if (!r.tier) {
     sfx.nope();
     bounced = $('answer').value.trim();
     track({ type: 'answer', q: prompts[results.length].q, text: bounced, result: 'bounce', secs: elapsed() });
@@ -758,7 +772,10 @@ function submit() {
   const r = { ...judge(p, $('answer').value), gem: p.scotty.split('|')[0] };
   if (bounced) r.tried = bounced;
   results.push(r);
-  track({ type: 'answer', q: p.q, text: $('answer').value.trim(), result: r.tier ?? 'miss', secs: elapsed() });
+  // What the player typed, not the correction it became, so the stats show what autocorrect fixed.
+  const typed = fix && $('answer').value === fix.to ? fix.from : $('answer').value.trim();
+  delete r.fixed;
+  track({ type: 'answer', q: p.q, text: typed, result: r.tier ?? 'miss', secs: elapsed() });
   save();
   saveLive(null); // answered: a reload now goes on to the next prompt
   if (finished()) trackFinish(); // counted now, not on "See your climb": a reload before that click would lose it
@@ -947,6 +964,15 @@ if (unlimited) $('summary').querySelector('.alt-mode').replaceWith(Object.assign
 $('answer').addEventListener('input', () => {
   $('paint').disabled = !$('answer').value.trim();
   $('nope').textContent = '';
+  $('nope').classList.remove('fix');
+  fix = null; // changed: judged afresh on the next Enter
+});
+$('answer').addEventListener('keydown', (e) => {
+  if (e.key !== 'Escape' || !fix) return;
+  $('answer').value = fix.from; // not what they meant: back to what they typed
+  $('nope').textContent = '';
+  $('nope').classList.remove('fix');
+  fix = null;
 });
 $('form').addEventListener('submit', (e) => {
   e.preventDefault();

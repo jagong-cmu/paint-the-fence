@@ -196,12 +196,41 @@ test('answers not on the list are bounced back, and the clock keeps running', as
   await page.locator('#answer').pressSequentially('x');
   await expect(page.locator('#nope')).toHaveText(''); // typing clears the warning
 
-  // A one-letter typo of a long answer is still on the list.
+  // A one-letter typo of a long answer is still on the list: it is corrected in the box first, and a second Enter paints it.
   const p = await currentPrompt(page);
   const candidates = ['upper', 'grad', 'tenured'].flatMap((t) => p[t] ?? []).map(first).filter((a) => norm(a).length >= 9 && !/\d/.test(a));
   const target = candidates.find((a) => judge(p, a.slice(0, 3) + a.slice(4)).answer === a);
   test.skip(!target, 'no long answer on this prompt');
+  const typo = target.slice(0, 3) + target.slice(4);
+  await submit(page, typo);
+  await expect(page.locator('#play')).toBeVisible();
+  await expect(page.locator('#answer')).toHaveValue(target);
+  await expect(page.locator('#nope')).toHaveText(`Did you mean “${target}”? Press Enter to paint it, or keep typing.`);
+  await page.locator('#answer').press('Escape'); // not what they meant: back to what they typed
+  await expect(page.locator('#answer')).toHaveValue(typo);
+  await expect(page.locator('#nope')).toHaveText('');
+  await page.locator('#answer').press('Enter');
+  await expect(page.locator('#answer')).toHaveValue(target);
+  await page.locator('#answer').press('Enter');
+  await expect(page.locator('#reveal-answer')).toHaveText(`“${target}”`);
+});
+
+test('an answer typed as listed paints on the first Enter; a correction still waiting counts when time runs out', async ({ page }) => {
+  await page.goto('/');
+  await page.locator('#begin').click();
+  const p = await currentPrompt(page);
+  await submit(page, pick(p, 'upper'));
+  await expect(page.locator('#reveal-answer')).toHaveText(`“${pick(p, 'upper')}”`);
+  await finishReveal(page);
+
+  await page.locator('#next').click();
+  const q = await currentPrompt(page);
+  const names = ['freshman', 'upper', 'grad', 'tenured'].flatMap((t) => q[t] ?? []).map(first).filter((a) => norm(a).length >= 9 && !/\d/.test(a));
+  const target = names.find((a) => judge(q, a.slice(0, 3) + a.slice(4)).answer === a);
+  test.skip(!target, 'no long answer on this prompt');
   await submit(page, target.slice(0, 3) + target.slice(4));
+  await expect(page.locator('#answer')).toHaveValue(target);
+  await page.clock.runFor(25_100);
   await expect(page.locator('#reveal-answer')).toHaveText(`“${target}”`);
 });
 
