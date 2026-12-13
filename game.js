@@ -6,6 +6,7 @@ import { mergeLearned } from './learned.js';
 import { roundCard, dayCard, shareImage, canShareSheet } from './share-card.js';
 import { STUDENT, SCOTTY, outlined } from './sprites.js';
 import { CONTACT_EMAIL, MAX_MESSAGE, validContact } from './reports.js';
+import { initAccount, saveDay, recordRun } from './account.js';
 import { ROUNDS, SECONDS, TIERS, TIER_ORDER, MISS, judge, dayNumber, dailyPrompts, randomPrompts, shareText } from './logic.js';
 
 const $ = (id) => document.getElementById(id);
@@ -84,6 +85,7 @@ function load() {
 function save() {
   if (unlimited) return;
   try { localStorage.setItem(saveKey, JSON.stringify(results)); } catch { /* private mode: progress just isn't kept */ }
+  saveDay(day, results.slice()); // signed in: the account keeps the day too (account.js; nothing happens without one)
 }
 // The prompt on screen and when its clock runs out, by the wall clock: a reload mid-prompt picks up the same prompt
 // with only the time that was left, not a fresh 25 seconds after reading the question. If the clock ran out while
@@ -928,6 +930,7 @@ function stopRun() {
   if (!results.length) { jumpDown(); show('start'); renderPips(); return; }
   painter.reset();
   trackFinish();
+  recordRun(results.slice()); // signed in: the run counts toward the account's unlimited stats
   summary();
 }
 
@@ -1162,9 +1165,19 @@ async function fetchJson(url) {
   }
 }
 {
-  const [sched, learned] = await Promise.all([unlimited ? null : fetchJson(`./api/schedule?day=${day}`), fetchJson('./api/learned')]);
+  // Signed in: another device may have got further today. The account (account.js) says which days it moved on,
+  // within 2.5s at most; if it answers later and today changed while nobody is mid-climb, the page reloads into it.
+  const onDaysChanged = (days) => {
+    if (!unlimited && days.includes(day) && $('play').hidden && $('reveal').hidden) location.reload();
+  };
+  const [sched, learned, moved] = await Promise.all([
+    unlimited ? null : fetchJson(`./api/schedule?day=${day}`),
+    fetchJson('./api/learned'),
+    initAccount({ onDaysChanged }),
+  ]);
   mergeLearned(PROMPTS, learned?.answers); // answers the admin added, at their rarity (learned.js)
   if (sched?.picks) prompts.splice(0, prompts.length, ...resolveDay(PROMPTS, day, sched.picks));
+  if (!unlimited && moved.includes(day)) results = load() || results;
 }
 let timedOut = 0; // the prompt number whose clock ran out while the page was closed
 {

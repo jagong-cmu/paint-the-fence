@@ -12,6 +12,10 @@ import { listed, SHOW, sender } from '../api/reports.js';
 import PROMPTS from '../prompts.js';
 import { cleanPicks, publicDay, MAX_RANGE } from '../schedule.js';
 import { cleanEvent, eventCommands, statsQuery } from '../stats.js';
+import { createMemRedis } from './mem-redis.js';
+import { useLocalStore } from '../api/_lib.js';
+import auth from '../api/auth.js';
+import account from '../api/account.js';
 import { LEARN_AT, LEARNED_KEY, CANDIDATES_KEY, BLOCKED_KEY, learnable, learnCommands, promoteCheck, promoteCommands, learnedList, removeCommands, cleanAdd, addCommands } from '../learned.js';
 
 const root = fileURLToPath(new URL('..', import.meta.url));
@@ -120,31 +124,19 @@ async function schedule(req, res, url) {
   return send(405, { error: 'method not allowed' });
 }
 
-// A tiny in-memory Redis for the stats stand-ins: just the commands stats.js uses, answering like Upstash.
-const mem = new Map();
-const get = (key, make) => (mem.has(key) ? mem.get(key) : (mem.set(key, make()), mem.get(key)));
-function memRedis([cmd, key, ...a]) {
-  switch (cmd) {
-    case 'PFADD': get(key, () => new Set()).add(a[0]); return 1;
-    case 'PFCOUNT': return new Set([key, ...a].flatMap((x) => [...(mem.get(x) ?? [])])).size;
-    case 'HINCRBY': { const h = get(key, () => ({})); h[a[0]] = (h[a[0]] ?? 0) + Number(a[1]); return h[a[0]]; }
-    case 'HGETALL': return Object.entries(mem.get(key) ?? {}).flat().map(String);
-    case 'ZINCRBY': { const z = get(key, () => ({})); z[a[1]] = (z[a[1]] ?? 0) + Number(a[0]); return z[a[1]]; }
-    case 'ZREVRANGE': return Object.entries(mem.get(key) ?? {}).sort((x, y) => y[1] - x[1]).slice(Number(a[0]), Number(a[1]) + 1).flat().map(String);
-    case 'LPUSH': { const l = get(key, () => []); l.unshift(a[0]); return l.length; }
-    case 'LTRIM': { const l = get(key, () => []); l.splice(Number(a[1]) + 1); return 'OK'; }
-    case 'LRANGE': return (mem.get(key) ?? []).slice(Number(a[0]), Number(a[1]) + 1);
-    case 'EXPIRE': return 1;
-    case 'SADD': { const st = get(key, () => new Set()); const had = st.has(a[0]); st.add(a[0]); return had ? 0 : 1; }
-    case 'SCARD': return (mem.get(key) ?? new Set()).size;
-    case 'SMEMBERS': return [...(mem.get(key) ?? new Set())];
-    case 'SISMEMBER': return (mem.get(key) ?? new Set()).has(a[0]) ? 1 : 0;
-    case 'HSETNX': { const h = get(key, () => ({})); if (a[0] in h) return 0; h[a[0]] = a[1]; return 1; }
-    case 'HSET': { const h = get(key, () => ({})); h[a[0]] = a[1]; return 1; }
-    case 'SREM': { const st = get(key, () => new Set()); return st.delete(a[0]) ? 1 : 0; }
-    case 'HDEL': { const h = get(key, () => ({})); const had = a[0] in h; delete h[a[0]]; return had ? 1 : 0; }
-    default: throw new Error(`memRedis: ${cmd}`);
-  }
+// The in-memory Redis (mem-redis.js) behind the stats stand-ins, and handed to the real account functions
+// (api/auth.js, api/account.js), which run here unchanged. Accounts last until the server stops.
+const memRedis = createMemRedis();
+useLocalStore(memRedis);
+// Runs a Vercel function on a plain Node request: the query, a parsed JSON body, and res.status().json().
+async function vercel(handler, req, res, url) {
+  let raw = '';
+  for await (const chunk of req) raw += chunk;
+  req.query = Object.fromEntries(url.searchParams);
+  try { req.body = raw ? JSON.parse(raw) : undefined; } catch { req.body = raw; }
+  res.status = (c) => { res.statusCode = c; return res; };
+  res.json = (b) => { res.setHeader('Content-Type', 'application/json'); return res.end(JSON.stringify(b)); };
+  return handler(req, res);
 }
 async function event(req, res) {
   let body = '';
@@ -209,6 +201,8 @@ async function handle(req, res) {
   if (url.pathname === '/api/event') return event(req, res);
   if (url.pathname === '/api/stats') return stats(req, res, url);
   if (url.pathname === '/api/learned') return learned(req, res, url);
+  if (url.pathname === '/api/auth') return vercel(auth, req, res, url);
+  if (url.pathname === '/api/account') return vercel(account, req, res, url);
   let path;
   try { path = normalize(decodeURIComponent(url.pathname)).replace(/^[/\\]+/, ''); } catch { return res.writeHead(400).end('bad path'); }
   if (path.startsWith('..')) return res.writeHead(403).end();

@@ -6,10 +6,9 @@
 //   POST /api/reports?list=suggestions { kind, message, examples, contact }   anyone, SUGGEST_PER_HOUR an hour per address
 //   GET / DELETE /api/reports?list=suggestions                     admin: as for reports
 // Each goes on its own Redis list, newest first, capped. `node scripts/pull-reports.js` downloads the reports.
-import { createHash } from 'node:crypto';
 import PROMPTS from '../prompts.js';
 import { cleanReport, cleanSuggestion, rateKey, SUGGEST_PER_HOUR, limitKey, REPORTS_PER_HOUR } from '../reports.js';
-import { redis, storeReady, adminReady, isAdmin, body } from './_lib.js';
+import { redis, storeReady, adminReady, isAdmin, body, sender } from './_lib.js';
 
 const QUESTIONS = new Set(PROMPTS.map((p) => p.q));
 export const KEY = 'mellion:reports';
@@ -22,11 +21,8 @@ export const listed = (raws) => (raws ?? []).flatMap((raw) => { try { return [{ 
 
 // Which list a request is about: ?list=suggestions, or the reports.
 export const isSuggestions = (req) => (req.query?.list ?? new URL(req.url ?? '/', 'http://x').searchParams.get('list')) === 'suggestions';
-// Who is sending, for the hourly limit only: a hash of the address, never stored with the suggestion.
-export const sender = (req) => {
-  const ip = String(req.headers['x-forwarded-for'] ?? '').split(',')[0].trim() || req.socket?.remoteAddress || 'unknown';
-  return createHash('sha256').update(ip).digest('hex').slice(0, 16);
-};
+// Who is sending (a hash of the address, for the hourly limit only): it lives in _lib.js, shared with the account functions.
+export { sender };
 
 export default async function handler(req, res) {
   res.setHeader('Cache-Control', 'no-store');
