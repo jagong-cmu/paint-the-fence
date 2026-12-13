@@ -1,4 +1,4 @@
-// The blog page's pixel decorations: Scotty (from the shared sprite) and a buggy.
+// The blog page's pixel decorations: Scotty (from the shared sprite).
 import { SCOTTY } from './sprites.js';
 
 const NS = 'http://www.w3.org/2000/svg';
@@ -17,21 +17,7 @@ function pixels(rows, colors) {
   return svg;
 }
 
-// A Sweepstakes buggy: a red shell, a gold stripe, three wheels.
-const BUGGY = [
-  '..........rrrrrr......',
-  '.......rrrrrrrrrrrr...',
-  '....rrrrrrrrrrrrrrrrr.',
-  '..ryyyyyyyyyyyyyyyyyrr',
-  '.rrrrrrrrrrrrrrrrrrrr.',
-  '..rrrrrrrrrrrrrrrrrr..',
-  '...kk..........kk.....',
-  '..kwwk........kwwk....',
-  '...kk..........kk.....',
-];
-
 document.querySelectorAll('[data-scotty]').forEach((e) => e.append(pixels(SCOTTY, COLORS)));
-document.querySelectorAll('[data-buggy]').forEach((e) => e.append(pixels(BUGGY, { r: '#c41230', y: '#fdb515', k: '#14140f', w: '#a39fb3' })));
 document.querySelectorAll('[data-parade]').forEach((e) => {
   for (let i = 0; i < 12; i++) {
     const dog = document.createElement('span');
