@@ -92,10 +92,9 @@ test('judge: a part of an answer, or an answer inside a longer phrase, when noth
 });
 
 test('judge: a word only one answer has names it, from what players typed', () => {
-  assert.equal(judge(prompt('Name an outdoor space'), 'mudge').answer, 'Mudge pond');
-  assert.equal(judge(prompt('Name a building on CMU'), 'simon hall').answer, 'Newell-Simon Hall');
+  assert.equal(judge(prompt('Name an outdoor space'), 'baker').answer, 'Baker Hall lawn');
+  assert.equal(judge(prompt('Name something associated with Andrew Carnegie'), 'music hall').answer, 'Carnegie Music Hall');
   assert.equal(judge(prompt('Name something associated with Andrew Carnegie'), 'strike').answer, 'Homestead Strike');
-  assert.equal(judge(prompt('Name a building on CMU'), 'mehrabian collaborative commons').answer, 'Mehrabian Collaborative Innovation Center');
   assert.equal(judge(prompt('Name a Pittsburgh sports team'), 'pittsburgh roller derby').answer, 'Steel City Roller Derby', '"pittsburgh" says nothing here');
   assert.equal(judge(prompt('Name a CMU alum who went into politics'), 'wilson').answer, 'Charles Erwin Wilson', 'a surname');
   assert.equal(judge(prompt('Name a CMU alum who founded'), 'yang').answer, 'Zhilin Yang', 'four letters are enough for a surname');
@@ -114,7 +113,9 @@ test('judge: says when it corrected the answer, so the game can show it before p
 });
 
 test('judge: other endings and a silent e', () => {
-  assert.equal(judge(prompt('Name something invented'), 'self drive').answer, 'Self-driving car');
+  const p = { q: 't', freshman: ['Self-driving car', 'Flagger'], scotty: 'Gem' };
+  assert.equal(judge(p, 'self drive').answer, 'Self-driving car');
+  assert.equal(judge(p, 'flagging').answer, 'Flagger');
   assert.ok(judge(prompt('Name a Buggy (Sweep'), 'baracad').tier, 'sounds like Barricade');
 });
 

@@ -57,8 +57,9 @@ test('schedule: hand-picked days count, so the automatic days around them avoid 
 });
 
 test('schedule: before the weighting starts, the days walk one even rotation', () => {
-  const cmu = PROMPTS.filter((p) => !p.pgh).length;
-  assert.equal(gaps(dailySchedule(PROMPTS, WEIGHTED_FROM - 1), (p) => !p.pgh), Math.floor(cmu / (ROUNDS - 1)));
+  // A bank small enough to come round within those days; the real one (92 CMU prompts) does not.
+  const small = bank(40, 10);
+  assert.equal(gaps(dailySchedule(small, WEIGHTED_FROM - 1), (p) => !p.pgh), Math.floor(40 / (ROUNDS - 1)));
 });
 
 test('schedule: prompts with more answers come back sooner; none waits past the no-repeat window while others repeat', () => {
@@ -72,7 +73,19 @@ test('schedule: prompts with more answers come back sooner; none waits past the 
   const avg = (w) => byWeight.get(w).reduce((a, b) => a + b) / byWeight.get(w).length;
   const weights = [...byWeight.keys()].sort();
   for (let i = 1; i < weights.length; i++) assert.ok(avg(weights[i]) <= avg(weights[i - 1]), `weight ${weights[i]} waits longer than ${weights[i - 1]}`);
-  assert.ok(Math.max(...[...byWeight.values()].flat()) <= NO_REPEAT_DAYS + 1);
+  // A prompt comes back within the no-repeat window only when every other one has been played within it too.
+  // (With more prompts than the window has slots, some wait longer: that is the bank's size, not a skip.)
+  const cmu = PROMPTS.filter((p) => !p.pgh);
+  const lastDay = new Map();
+  const recent = (p, day) => lastDay.has(p) && day - lastDay.get(p) <= NO_REPEAT_DAYS;
+  days.forEach((set, i) => {
+    const day = i + 1;
+    if (day >= WEIGHTED_FROM && set.some((p) => !p.pgh && recent(p, day))) {
+      const skipped = cmu.filter((p) => !set.includes(p) && !recent(p, day));
+      assert.deepEqual(skipped.map((p) => p.q), [], `day ${day} repeats a prompt while others wait`);
+    }
+    set.forEach((p) => lastDay.set(p, day));
+  });
   assert.ok(days.every((s) => s.length === ROUNDS && new Set(s).size === ROUNDS && s.filter((p) => p.pgh).length === 1));
 });
 

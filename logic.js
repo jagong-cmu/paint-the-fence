@@ -178,9 +178,10 @@ export function entries(prompt) {
   out.owners = owners;
   // Answers listed twice under different spellings ("Asian Student Association" and "Asian Students
   // Association", "College Democrats" and "CMU College Democrats") are the same answer to a guess:
-  // fitting both is not "too close to call".
+  // fitting both is not "too close to call". Only the answers' own names: an alias can sit under the wrong answer
+  // ("Bad lectures" under Professors, "Lectures" under Bad lecturers) without making two answers one.
   const bySorted = new Map();
-  for (const e of out) if (e.allSorted) (bySorted.get(e.allSorted) ?? bySorted.set(e.allSorted, new Set()).get(e.allSorted)).add(e.answer);
+  for (const e of out) if (e.allSorted && e.name === e.answer) (bySorted.get(e.allSorted) ?? bySorted.set(e.allSorted, new Set()).get(e.allSorted)).add(e.answer);
   out.twins = new Map();
   for (const set of bySorted.values()) for (const a of set) for (const b of set) (out.twins.get(a) ?? out.twins.set(a, new Set([a])).get(a)).add(b);
   out.same = (a, b) => a === b || Boolean(out.twins.get(a)?.has(b));
