@@ -4,7 +4,7 @@
 // the game: one person could fake any number.) The admin page can also add any missed answer with a rarity of its
 // choosing, and remove one; a removed or dismissed answer is blocked from coming back (until the admin adds it).
 // Shared by api/event.js + api/learned.js (Redis commands), the local server, the game and the admin page.
-import { norm, judge, forgetEntries, TIER_ORDER } from './logic.js';
+import { norm, entries, forgetEntries, TIER_ORDER } from './logic.js';
 
 export const LEARN_AT = 2; // different players: enough to put an answer up for the admin's approval
 export const LEARNED_KEY = 'mellion:learned'; // hash: "<q>\u0001<normalized>" -> answer as first typed, or {"a","tier"} JSON from the admin
@@ -64,12 +64,13 @@ export const addCommands = ({ q, a, tier, from }) => [
 ];
 
 // The game: add each learned answer to its prompt at its rarity (Plaid unless the admin chose one), unless the
-// bank already takes it.
+// bank already has it under that spelling. Only that spelling: an added answer the matcher would take as
+// another one ("best design" among Booth awards, near Design and Planning) is the admin's call, so it stays.
 export function mergeLearned(prompts, list) {
   let added = 0;
   for (const { q, a, tier } of list ?? []) {
     const p = prompts.find((x) => x.q === q);
-    if (!p || typeof a !== 'string' || !norm(a) || judge(p, a).tier) continue;
+    if (!p || typeof a !== 'string' || !norm(a) || entries(p).some((e) => e.key === norm(a))) continue;
     (p[ADDABLE.includes(tier) ? tier : 'freshman'] ??= []).push(a.replace(/\|/g, '/'));
     forgetEntries(p); // judge caches each prompt's answers
     added++;

@@ -10,7 +10,7 @@ import { dayNumber } from '../logic.js';
 import { cleanReport, cleanSuggestion, rateKey, SUGGEST_PER_HOUR, limitKey, REPORTS_PER_HOUR, EVENTS_PER_HOUR } from '../reports.js';
 import { listed, SHOW, sender } from '../api/reports.js';
 import PROMPTS from '../prompts.js';
-import { cleanPicks, publicDay, MAX_RANGE } from '../schedule.js';
+import { cleanPicks, publicDay, daySet, MAX_RANGE } from '../schedule.js';
 import { cleanEvent, eventCommands, statsQuery } from '../stats.js';
 import { createMemRedis } from './mem-redis.js';
 import { useLocalStore } from '../api/_lib.js';
@@ -102,7 +102,7 @@ async function schedule(req, res, url) {
   }
   if (req.method === 'GET') {
     const day = Number(p.day);
-    return publicDay(day, dayNumber(new Date())) ? send(200, { day, picks: picked.get(day) ?? null }) : send(400, { error: 'bad day' });
+    return publicDay(day, dayNumber(new Date())) ? send(200, { day, picks: picked.get(day) ?? null, set: daySet(PROMPTS, day, Object.fromEntries(picked)) }) : send(400, { error: 'bad day' });
   }
   if (req.method === 'POST') {
     let body = '';

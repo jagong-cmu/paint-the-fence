@@ -91,6 +91,34 @@ test('judge: a part of an answer, or an answer inside a longer phrase, when noth
   assert.equal(judge(prompt('Name a robot'), 'mars rover').tier, null);
 });
 
+test('judge: a word only one answer has names it, from what players typed', () => {
+  assert.equal(judge(prompt('Name an outdoor space'), 'baker').answer, 'Baker Hall lawn');
+  assert.equal(judge(prompt('Name something associated with Andrew Carnegie'), 'music hall').answer, 'Carnegie Music Hall');
+  assert.equal(judge(prompt('Name something associated with Andrew Carnegie'), 'strike').answer, 'Homestead Strike');
+  assert.equal(judge(prompt('Name a Pittsburgh sports team'), 'pittsburgh roller derby').answer, 'Steel City Roller Derby', '"pittsburgh" says nothing here');
+  assert.equal(judge(prompt('Name a CMU alum who went into politics'), 'wilson').answer, 'Charles Erwin Wilson', 'a surname');
+  assert.equal(judge(prompt('Name a CMU alum who founded'), 'yang').answer, 'Zhilin Yang', 'four letters are enough for a surname');
+  assert.equal(judge(prompt('Name a Pittsburgh mayor'), 'corey').tier, null, 'a first name is not');
+  assert.equal(judge(prompt('Name something in or next to Schenley'), 'frick park').tier, null, 'not the Frick Fine Arts Building');
+  assert.equal(judge(prompt('Name a CMU cultural'), 'african american').tier, null, '"african" belongs to other answers');
+  assert.equal(judge(prompt('Name a Buggy (Sweep'), 'builder').tier, null, 'a builder is not the Build Book');
+  assert.equal(judge(prompt('Name a CMU debate'), 'cmu democrats').answer, 'College Democrats', 'not the start of Democratic');
+});
+
+test('judge: says when it corrected the answer, so the game can show it before painting', () => {
+  assert.equal(judge(bridges, 'fort pitt bridge').fixed, undefined, 'typed as listed');
+  assert.equal(judge(bridges, 'The Hot-Metal Bridge!').fixed, undefined, 'case and punctuation are not corrections');
+  assert.deepEqual(judge(prompt('Name a place to study'), 'dohrety'), { tier: judge(prompt('Name a place to study'), 'Doherty Hall').tier, answer: 'Doherty Hall', points: judge(prompt('Name a place to study'), 'Doherty Hall').points, fixed: true });
+  assert.equal(judge(prompt('Name a place to study'), 'Doherty Hall').fixed, undefined, 'the correction itself is exact');
+});
+
+test('judge: other endings and a silent e', () => {
+  const p = { q: 't', freshman: ['Self-driving car', 'Flagger'], scotty: 'Gem' };
+  assert.equal(judge(p, 'self drive').answer, 'Self-driving car');
+  assert.equal(judge(p, 'flagging').answer, 'Flagger');
+  assert.ok(judge(prompt('Name a Buggy (Sweep'), 'baracad').tier, 'sounds like Barricade');
+});
+
 test('judge: a guess that fits several answers misses, and says so', () => {
   const steelers = prompt('Name a Pittsburgh Steelers');
   for (const name of ['james', 'ryan', 'john']) assert.deepEqual(judge(steelers, name), { tier: null, answer: name, points: 0, vague: true });

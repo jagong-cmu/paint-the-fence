@@ -1,6 +1,6 @@
 // Mellion admin: pick the 7 prompts for any day. Talks to /api/schedule with the admin password.
 import PROMPTS from './prompts.js';
-import { ROUNDS, TIER_ORDER, TIERS, dayNumber, dailyPrompts, judge, norm } from './logic.js';
+import { ROUNDS, TIER_ORDER, TIERS, NO_REPEAT_DAYS, dayNumber, dailyPrompts, dailySchedule, judge, norm } from './logic.js';
 import { ADDABLE, LEARN_AT, field } from './learned.js';
 import { dateOfDay, EPOCH_UTC } from './schedule.js';
 import { secsStats, PLAYER_LOG } from './stats.js';
@@ -10,7 +10,7 @@ const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls)
 const KEY_STORE = 'mellion-admin-key';
 const BACK = 3; // days shown before today
 const AHEAD = 27; // and after
-const NEAR = 14; // "recently picked" window
+const NEAR = NO_REPEAT_DAYS; // "recently played" window
 
 const today = dayNumber(new Date());
 const first = Math.max(1, today - BACK);
@@ -77,7 +77,7 @@ $('signout').addEventListener('click', () => {
 
 async function loadRange() {
   try {
-    saved = (await api('GET', `?from=${first}&to=${last}`)).days ?? {};
+    saved = (await api('GET', `?from=1&to=${last}`)).days ?? {}; // from day 1: each day's automatic fill depends on every day before it
   } catch (e) {
     setStatus('status', `Couldn't load saved picks: ${e.message}`, true);
   }
@@ -99,19 +99,52 @@ function renderDays() {
 function selectDay(n) {
   if (dirty && n !== selected && !confirm(`Day #${selected} has unsaved picks. Discard them?`)) return;
   selected = n;
-  draft = [...(saved[n] ?? [])];
+  draft = baseline();
   dirty = false;
   setStatus('status', '');
   renderAll();
 }
 
 // ---- editor ----
-function usedNear(q) { // other days within the window that picked this question
-  return Object.entries(saved).map(([d, qs]) => Number(d)).filter((d) => d !== selected && Math.abs(d - selected) <= NEAR && saved[d].includes(q));
+// Saved picks, with the selected day's draft in place of what's saved for it once it has been edited.
+function plannedPicks() {
+  const picks = { ...saved };
+  if (dirty && draft.length) picks[selected] = draft;
+  else if (dirty) delete picks[selected];
+  return picks;
 }
 
+// The set day n plays when it has no picks of its own, given the picks on every other day.
+function autoFor(n) {
+  const others = plannedPicks();
+  delete others[n];
+  return dailyPrompts(PROMPTS, n, others).map((p) => p.q);
+}
+// What the selected day plays as things stand: its saved picks, or else its automatic set.
+const baseline = () => [...(saved[selected] ?? autoFor(selected))];
+const isAuto = () => !saved[selected] && !dirty;
+
+// Every day through the strip's last one, as the game would play them with the draft saved.
+let plan = [];
+function planDays() {
+  plan = dailySchedule(PROMPTS, Math.max(last, selected + NEAR), plannedPicks());
+}
+
+// question -> the other days within NEAR of the selected one that play it, picked or automatic. Automatic
+// days fill around the draft (logic.js), so a repeat here means a pick that sits close to another day.
+let near = new Map();
+function planNear() {
+  const days = plan;
+  near = new Map();
+  for (let d = Math.max(1, selected - NEAR); d <= selected + NEAR; d++) {
+    if (d === selected) continue;
+    for (const p of days[d - 1]) near.set(p.q, [...(near.get(p.q) ?? []), d]);
+  }
+}
+const usedNear = (q) => near.get(q) ?? [];
+
 function renderEditor() {
-  $('day-title').textContent = `Day #${selected} · ${fmt(selected, { weekday: 'long', month: 'long', day: 'numeric' })}${dirty ? ' · unsaved' : ''}`;
+  $('day-title').textContent = `Day #${selected} · ${fmt(selected, { weekday: 'long', month: 'long', day: 'numeric' })}${dirty ? ' · unsaved' : isAuto() ? ' · automatic' : ' · picked'}`;
   const note = selected < today ? 'This day has passed: changes only affect replays (?day=' + selected + ').'
     : selected === today ? "This is today's climb. Players who already started keep their saved rounds, so changes are safest on future days." : '';
   $('day-note').textContent = note;
@@ -124,6 +157,7 @@ function renderEditor() {
     const li = el('li', 'slot');
     const body = el('div');
     body.append(el('div', 'q', q), meta(p));
+    if (isAuto()) body.querySelector('.meta').append(el('span', 'chip when', 'auto'));
     const acts = el('div', 'acts');
     acts.append(
       icon('↑', `Move up: ${q}`, i === 0, () => move(i, -1)),
@@ -138,12 +172,15 @@ function renderEditor() {
   const pgh = picks.filter((p) => p.pgh).length;
   const repeats = draft.filter((q) => usedNear(q).length);
   const checks = [
-    [draft.length === ROUNDS, draft.length === ROUNDS ? `${ROUNDS} of ${ROUNDS} picked` : `${draft.length} of ${ROUNDS} picked; the rest come from the automatic set`],
+    isAuto() ? [true, 'Automatic set: it shifts if you change earlier days or the bank. Edit it, or press Lock this set to keep it as is.']
+      : [draft.length === ROUNDS, draft.length === ROUNDS ? `${ROUNDS} of ${ROUNDS} picked` : `${draft.length} of ${ROUNDS} picked; the rest come from the automatic set`],
     [pgh === 1, `${pgh} Pittsburgh prompt${pgh === 1 ? '' : 's'} (the automatic sets use 1, the rest CMU)`],
-    [!repeats.length, repeats.length ? `${repeats.length} also picked within ${NEAR} days: ${repeats.map((q) => `"${q}" (#${usedNear(q).join(', #')})`).join('; ')}` : `No repeats within ${NEAR} days`],
+    [!repeats.length, repeats.length ? `${repeats.length} also played within ${NEAR} days: ${repeats.map((q) => `"${q}" (#${usedNear(q).join(', #')})`).join('; ')}` : `No repeats within ${NEAR} days`],
   ];
   $('checks').replaceChildren(...checks.map(([ok, text]) => el('li', ok ? '' : 'warn', text)));
-  $('save').disabled = !dirty || !draft.length;
+  $('save').textContent = isAuto() ? 'Lock this set' : 'Save picks';
+  $('save').disabled = !draft.length || (!dirty && Boolean(saved[selected]));
+  $('auto').disabled = isAuto();
   $('revert').disabled = !saved[selected];
   $('empty').disabled = !draft.length;
 }
@@ -172,15 +209,15 @@ function move(i, by) {
   change();
 }
 function change() {
-  dirty = JSON.stringify(draft) !== JSON.stringify(saved[selected] ?? []);
+  dirty = JSON.stringify(draft) !== JSON.stringify(baseline());
   renderAll();
 }
 
 $('auto').addEventListener('click', () => {
-  if (draft.length && !confirm('Replace the current picks with the automatic set for this day?')) return;
-  draft = dailyPrompts(PROMPTS, selected).map((p) => p.q);
+  if (dirty && !confirm('Replace your changes with the automatic set for this day?')) return;
+  draft = autoFor(selected);
   change();
-  setStatus('status', 'Loaded the automatic set. Swap out what you don’t like, then save.');
+  setStatus('status', saved[selected] ? 'Loaded the automatic set. Save to use it, or press Use automatic to let it keep shifting.' : '');
 });
 $('empty').addEventListener('click', () => { draft = []; change(); });
 $('save').addEventListener('click', async () => {
@@ -201,8 +238,8 @@ $('revert').addEventListener('click', async () => {
   try {
     await api('DELETE', `?day=${selected}`);
     delete saved[selected];
-    draft = [];
     dirty = false;
+    draft = baseline();
     renderAll();
     setStatus('status', `Day #${selected} is back on the automatic set.`);
   } catch (e) {
@@ -255,9 +292,33 @@ document.querySelectorAll('#view-picks .seg button').forEach((b) => b.addEventLi
 }));
 
 function renderAll() {
+  planDays();
+  planNear();
   renderDays();
   renderEditor();
   renderBank();
+  renderUpcoming();
+}
+
+// ---- upcoming ----
+// Every day from today to the end of the strip, as it will play: picked days and automatic ones.
+function renderUpcoming() {
+  $('upcoming').replaceChildren(...Array.from({ length: last - today + 1 }, (_, i) => today + i).map((n) => {
+    const picked = n === selected ? !isAuto() : Boolean(saved[n]);
+    const li = el('li', `up-day${n === selected ? ' sel' : ''}`);
+    const head = el('button', 'up-head');
+    head.type = 'button';
+    head.append(el('b', '', n === today ? 'Today' : fmt(n, { weekday: 'short', month: 'short', day: 'numeric' })), ` #${n} `, el('span', `tag${picked ? ' picked' : ''}`, picked ? (n === selected && dirty ? 'unsaved' : 'picked') : 'auto'));
+    head.addEventListener('click', () => { selectDay(n); $('day-title').scrollIntoView({ block: 'nearest' }); });
+    const qs = el('ol', 'up-qs');
+    qs.append(...plan[n - 1].map((p) => {
+      const q = el('li', p.pgh ? 'pgh' : '');
+      q.append(el('span', `chip ${p.pgh ? 'pgh' : 'cmu'}`, p.pgh ? 'PGH' : 'CMU'), ` ${p.q}`);
+      return q;
+    }));
+    li.append(head, qs);
+    return li;
+  }));
 }
 
 // ---- stats ----

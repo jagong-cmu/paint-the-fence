@@ -89,7 +89,18 @@ function sound(s) {
 // Sounding alike only counts between words that start and end alike, since `sound` drops vowels:
 // "introt" (Intro t…) is not Intro to AI.
 const vowel = (c) => 'aeiouy'.includes(c);
-const alike = (a, b) => a[0] === b[0] && (a.at(-1) === b.at(-1) || (vowel(a.at(-1)) && vowel(b.at(-1))));
+// A silent last "e" is left off: "baracad" sounds like Barricade.
+const silent = (s) => (s.length > 3 && s.endsWith('e') && !vowel(s.at(-2)) ? s.slice(0, -1) : s);
+const alike = (a, b) => {
+  [a, b] = [silent(a), silent(b)];
+  return a[0] === b[0] && (a.at(-1) === b.at(-1) || (vowel(a.at(-1)) && vowel(b.at(-1))));
+};
+// The same word with another ending: "flagging" and Flagger, "drive" and Self-driving car. A doer
+// ("builder") is not the bare word (Build Book).
+const ENDING = /(ing|ers|er|ed)$/;
+const root = (w) => w.replace(ENDING, '').replace(/e$/, '').replace(/(.)\1$/, '$1');
+const sameRoot = (w, v) => w.length >= 5 && v.length >= 5 && root(w).length >= 4 && root(w) === root(v)
+  && !(/ers?$/.test(w) && !ENDING.test(v)) && !(/ers?$/.test(v) && !ENDING.test(w));
 
 // Words, for matching word by word. Spellings are made alike ("Ave" is Avenue, "centre" is center,
 // "Women's" is womens, plurals are singular), "Carnegie Mellon" is CMU, and words that never tell
@@ -103,6 +114,8 @@ const SPELLING = {
   intl: 'international', natl: 'national', prof: 'professor', lab: 'laboratory', info: 'information', pgh: 'pittsburgh',
 };
 const FILLER = new Set('the a an of and at in on for to with from by my our cmu best worst bad good great old new original official famous'.split(' '));
+// Words for a group of people, any one as good as another: "japanese club" is Japanese Student Association.
+const GROUP = new Set('club society association organization org group team council union alliance league'.split(' '));
 const stem = (w) => (w.length > 4 && w.endsWith('ies') ? `${w.slice(0, -3)}y` : w.length > 3 && /[^siu]s$/.test(w) ? w.slice(0, -1) : w);
 export function words(s) {
   return s
@@ -163,6 +176,24 @@ export function entries(prompt) {
   }
   out.common = common;
   out.owners = owners;
+  // Answers listed twice under different spellings ("Asian Student Association" and "Asian Students
+  // Association", "College Democrats" and "CMU College Democrats") are the same answer to a guess:
+  // fitting both is not "too close to call". Only the answers' own names: an alias can sit under the wrong answer
+  // ("Bad lectures" under Professors, "Lectures" under Bad lecturers) without making two answers one.
+  const bySorted = new Map();
+  for (const e of out) if (e.allSorted && e.name === e.answer) (bySorted.get(e.allSorted) ?? bySorted.set(e.allSorted, new Set()).get(e.allSorted)).add(e.answer);
+  out.twins = new Map();
+  for (const set of bySorted.values()) for (const a of set) for (const b of set) (out.twins.get(a) ?? out.twins.set(a, new Set([a])).get(a)).add(b);
+  out.same = (a, b) => a === b || Boolean(out.twins.get(a)?.has(b));
+  // A word that only one answer has names it: "pausch" is Randy Pausch, "mudge" is Mudge pond. When
+  // the answers are people, a surname does and a first name does not ("david" among mayors), and four
+  // letters are enough for a surname ("yang" for Zhilin Yang).
+  const people = /\b(who|alum|alumni|mayor|player|president|professor|founder|person|people)\b/i.test(prompt.q ?? '');
+  const surname = (v, e) => e.all.length > 1 && words(e.name.trim().split(/\s+/).at(-1)).includes(v); // Smith-Wade-El
+  out.only = (v, e) => (people ? surname(v, e) && v.length >= 4 : v.length >= 5)
+    && [...(owners.get(v) ?? [])].every((a) => out.same(a, e.answer));
+  // A word a quarter of the answers have says nothing about which one: "pittsburgh" among teams.
+  out.generic = (w) => owners.get(w)?.size >= Math.max(3, 0.25 * answers);
   out.index = new Map(); // word -> the entries that have it, so matching by word looks only at those
   for (const e of out) for (const w of new Set(e.all)) (out.index.get(w) ?? out.index.set(w, []).get(w)).push(e);
   out.byLength = new Map(); // and the words by length and by first letter, to find typos and starts fast
@@ -241,6 +272,7 @@ function wordDistance(w, v, last) {
   const allowed = w.length >= 9 ? 2 : w.length >= 6 ? 1 : w.length >= 4 ? SLIP : 0;
   const d = lev(w, v, allowed);
   if (d <= allowed) return d;
+  if (sameRoot(w, v)) return 1;
   if (w.length < 4 || !alike(w, v)) return Infinity;
   const s = sound(w);
   const most = 0.35 * Math.max(w.length, v.length);
@@ -255,8 +287,14 @@ function wordDistance(w, v, last) {
 // "heat the wheel" names two Buggy terms, so both miss.
 // `soft`: typed words that may go unmatched without counting as extra: a room or floor number
 // ("gates 6721", "wean 2nd") and a last word like "hall" or "club".
+// Looser still when a typed word is one only this answer has (`all.only`): "pausch" for Randy Pausch,
+// "simon hall" for Newell-Simon Hall, "japanese club" for Japanese Student Association. Extra words
+// then count only if they belong to no other answer and at least two words matched: "pittsburgh
+// roller derby" is Steel City Roller Derby, but "bug checking" is not Type checking.
 function wordCost(typed, soft, e, all) {
   const used = new Set();
+  let anchor = false;
+  let swapped = false;
   let typos = 0;
   let matchedTyped = 0;
   let matchedAnswer = 0;
@@ -272,16 +310,30 @@ function wordCost(typed, soft, e, all) {
     if (at >= 0) {
       used.add(at);
       typos += best;
+      if (best <= 1 && all.only(e.words[at], e)) anchor = true;
       // Words most answers here share say less about which answer it is: "booth" among Booth terms.
       matchedTyped += all.common(w) ? w.length / 2 : w.length;
       matchedAnswer += e.words[at].length;
     } else if (!soft.has(w) || /\d/.test(e.joined)) extra.push(w);
+    else if (!/\d/.test(w) && !e.all.includes(w) && !(GROUP.has(w) && GROUP.has(e.all.at(-1)))) swapped = true;
   });
+  // A kind-of-thing word the answer does not have: "simon hall" is Newell-Simon Hall, but "frick
+  // park" is not the Frick Fine Arts Building, and "mudge courtyard" is not Mudge pond.
+  if (swapped) anchor = false;
   if (!used.size || typos > 2) return Infinity;
   if (!extra.length && used.size === e.words.length) return 0.5 + typos;
   if (typos > 0 && (extra.length || typos > 1)) return Infinity;
   const missingShare = 1 - matchedAnswer / e.joined.length;
-  if (!extra.length) return typos === 0 && missingShare <= (typed.length > 1 ? 0.4 : 0.35) ? 1.5 + 2 * missingShare : Infinity;
+  if (!extra.length) {
+    if (typos === 0 && missingShare <= (typed.length > 1 ? 0.4 : 0.35)) return 1.5 + 2 * missingShare;
+    return anchor && typos <= 1 ? 2.6 + typos + missingShare : Infinity;
+  }
+  if (anchor && typos === 0) {
+    const real = extra.filter((w) => !all.generic(w));
+    const owned = real.some((w) => [...(all.owners.get(w) ?? [])].some((a) => !all.same(a, e.answer)));
+    const letters = real.join('').length;
+    if (!owned && used.size >= 2) return 3 + letters / (matchedTyped + letters);
+  }
   // Extra words only around a whole answer of some length: "rpg writing" is not the course
   // Writing with AI, and "mount washington" is not Washington Plaza.
   if (used.size < e.all.length || e.joined.length < 8) return Infinity;
@@ -301,7 +353,7 @@ export function judge(prompt, input) {
   if (!hit && q) {
     const typed = words(input);
     const soft = new Set(typed.filter((w) => /^\d+[a-z]{0,2}$/.test(w)));
-    if (typed.length > 1 && all.common(typed.at(-1))) soft.add(typed.at(-1)); // "spirit hall", "beeler ave"
+    if (typed.length > 1 && (all.common(typed.at(-1)) || GROUP.has(typed.at(-1)))) soft.add(typed.at(-1)); // "spirit hall", "beeler ave", "japanese club"
     const core = typed.filter((w) => !soft.has(w));
     const coreSorted = [...core].sort().join('');
     const typedSorted = [...typed].sort().join(' ');
@@ -317,7 +369,8 @@ export function judge(prompt, input) {
     if (byWord) {
       // The answer words each typed word could be: itself, a typo of it, or the start of it.
       const near = new Map(core.map((t) => {
-        const found = new Set((all.byFirst.get(t[0]) ?? []).filter((v) => v.startsWith(t)));
+        // A whole word of some answer is not the start of a longer one: "democrats" is not Democratic.
+        const found = new Set(all.index.has(t) ? [] : (all.byFirst.get(t[0]) ?? []).filter((v) => v.startsWith(t)));
         for (let n = t.length - 2; n <= t.length + 2; n++) for (const v of all.byLength.get(n) ?? []) if (wordDistance(t, v) < Infinity) found.add(v);
         return [t, found];
       }));
@@ -326,7 +379,9 @@ export function judge(prompt, input) {
       const seen = new Map();
       for (const t of core) for (const e of new Set([...near.get(t)].flatMap((v) => all.index.get(v)))) seen.set(e, (seen.get(e) ?? 0) + 1);
       for (const [e, n] of seen) {
-        if (!e.joined || (n < core.length && !e.words.every((v) => typedNear.has(v) || typed.includes(v)))) continue;
+        // ...or with a word only it has ("pittsburgh roller derby" for Steel City Roller Derby).
+        if (!e.joined || (n < core.length && !e.words.every((v) => typedNear.has(v) || typed.includes(v))
+          && !e.all.some((v) => typedNear.has(v) && all.only(v, e)))) continue;
         // Matching by word is loose unless the words are exactly the answer's, in any order.
         const same = typedSorted === e.allSorted || coreWords === e.allSorted;
         keep(e, same ? 0.1 : coreSorted === e.sorted ? 0.5 : wordCost(typed, soft, e, all), !same);
@@ -334,18 +389,26 @@ export function judge(prompt, input) {
         if (core.every((t) => e.all.some((v) => near.get(t).has(v)))) partial.add(e.answer);
       }
     }
-    const [first, second] = [...best.values()].filter(([d]) => d < Infinity).sort((a, b) => a[0] - b[0]);
+    const ranked = [...best.values()].filter(([d]) => d < Infinity).sort((a, b) => a[0] - b[0]);
+    const first = ranked[0];
+    const second = first && ranked.find(([, e]) => !all.same(e.answer, first[1].answer)); // twins are one answer
     // "romer" is one edit from Romero and from Bomer: too close to call, so it misses. It is also
     // too close to call when what was typed is part of another answer too: "o'connor" for
     // Pittsburgh mayors could be Bob or Corey, and "industrial", one typo from Industries Hall,
     // is a word of three other former names.
     const close = second && second[0] - first[0] < TOO_CLOSE;
-    const others = (set) => [...set].some((a) => a !== first[1].answer);
+    const others = (set) => [...set].some((a) => !all.same(a, first[1].answer));
     const shared = first && (first[2] ? others(partial) : first[0] > 0 && !exact.has(first[1].answer) && others(exact));
-    if (first && !close && !shared) hit = first[1];
+    if (first && !close && !shared) hit = { ...first[1], fixed: true };
     else vague = Boolean(first) || partial.size > 1;
   }
-  if (hit) return { tier: hit.tier, answer: hit.answer, points: TIERS[hit.tier].points };
+  // `fixed`: matched only after correcting it (a typo, a missing word), so the game shows the answer it
+  // became before painting it. An answer or alias typed as listed is never fixed.
+  if (hit) {
+    const out = { tier: hit.tier, answer: hit.answer, points: TIERS[hit.tier].points };
+    if (hit.fixed) out.fixed = true;
+    return out;
+  }
   const miss = { tier: null, answer: input.trim(), points: 0 };
   // Close to more than one answer: the game can ask for more ("which James?") instead of a plain no.
   if (vague) miss.vague = true;
@@ -383,19 +446,70 @@ function mixSet(cmuAt, pghPick, slot) {
   return set;
 }
 
+// No repeats within this many days: a prompt played on day d comes back on day d + NO_REPEAT_DAYS + 1 at the
+// earliest. When the bank is too small for that (14 days of 6 CMU prompts needs 90 of them), the prompts
+// that have waited longest (see below) are used instead.
+export const NO_REPEAT_DAYS = 14;
+
+// From this day on, prompts with more answers come back sooner: how long a prompt has waited is scaled by
+// its weight, so a rich prompt returns after ~8-10 days and a thin one after ~15 (the no-repeat rule lets
+// it back in then). Earlier days keep the plain rotation they were played with.
+export const WEIGHTED_FROM = 14; // 2026-12-14
+export const answerCount = (p) => TIER_ORDER.reduce((n, t) => n + [].concat(p[t] ?? []).length, 0);
+// Coarse steps, so a few added answers rarely move a prompt (and with it every day after) to a new weight.
+export function answerWeight(p) {
+  const n = answerCount(p);
+  return n < 30 ? 0.6 : n < 50 ? 0.8 : n < 80 ? 1 : n < 150 ? 1.3 : 1.6;
+}
+
+// The daily climbs from day 1 through `upto`, as an array of sets (index 0 is day 1). `picked` maps day
+// numbers to an admin's hand-picked question texts (schedule.js): a day plays its picks first, in order,
+// and the rest of its slots, like every automatic day, go to the prompts that have waited longest: first
+// any not played in the last NO_REPEAT_DAYS days, then by days waited times answerWeight. Prompts not
+// played yet go in a fixed seeded order. A pick counts as played on its day, so the automatic days
+// around it steer clear of it.
 // shortcut: adding prompts reshuffles every day, past ones included; pin a schedule file once real players have archives.
-export function dailyPrompts(all, day) {
-  const cmu = all.filter((p) => !p.pgh);
-  const pgh = all.filter((p) => p.pgh);
-  if (!pgh.length || cmu.length < ROUNDS - PGH_PER_SET) {
-    const order = shuffle(all.map((_, i) => i), mulberry32(20261201));
-    return Array.from({ length: ROUNDS }, (_, i) => all[order[((day - 1) * ROUNDS + i) % all.length]]);
+export function dailySchedule(all, upto, picked = {}) {
+  const byQ = new Map(all.map((p) => [p.q, p]));
+  const split = all.some((p) => p.pgh) && all.filter((p) => !p.pgh).length >= ROUNDS - PGH_PER_SET;
+  // `played` is a running count of plays, so prompts played the same day keep the order they were played in.
+  const queue = (list, seed) => shuffle(list, mulberry32(seed))
+    .map((p, rank) => ({ p, rank, weight: answerWeight(p), played: -Infinity, day: -Infinity }));
+  const pools = split ? [queue(all.filter((p) => !p.pgh), 20261201), queue(all.filter((p) => p.pgh), 20261202)] : [queue(all, 20261201)];
+  const entry = new Map(pools.flat().map((e) => [e.p, e]));
+  const rotation = (a, b) => a.played - b.played || a.rank - b.rank;
+  const next = (pool, n, taken, day) => {
+    const free = pool.filter((e) => !taken.has(e.p));
+    if (day >= WEIGHTED_FROM) {
+      const rested = (e) => day - e.day > NO_REPEAT_DAYS;
+      const waited = (e) => (e.day === -Infinity ? Infinity : (day - e.day) * e.weight);
+      free.sort((a, b) => rested(b) - rested(a) || waited(b) - waited(a) || rotation(a, b));
+    } else free.sort(rotation);
+    return free.slice(0, n).map((e) => e.p);
+  };
+  const days = [];
+  let plays = 0;
+  for (let day = 1; day <= upto; day++) {
+    const set = [...new Set((picked[day] ?? []).map((q) => byQ.get(q)).filter(Boolean))].slice(0, ROUNDS);
+    const taken = new Set(set);
+    if (set.length < ROUNDS) {
+      const slot = Math.floor(mulberry32(day * 7919)() * ROUNDS);
+      if (!split) set.push(...next(pools[0], ROUNDS - set.length, taken, day));
+      else {
+        const needPgh = set.some((p) => p.pgh) ? 0 : PGH_PER_SET;
+        const fill = next(pools[0], ROUNDS - set.length - needPgh, taken, day);
+        set.push(...fill);
+        if (needPgh) set.splice(Math.max(slot, set.length - fill.length), 0, ...next(pools[1], needPgh, taken, day));
+      }
+    }
+    for (const p of set) Object.assign(entry.get(p), { played: plays++, day });
+    days.push(set);
   }
-  const oc = shuffle(cmu.map((_, i) => i), mulberry32(20261201));
-  const op = shuffle(pgh.map((_, i) => i), mulberry32(20261202));
-  const per = ROUNDS - PGH_PER_SET;
-  const slot = Math.floor(mulberry32(day * 7919)() * ROUNDS);
-  return mixSet((i) => cmu[oc[((day - 1) * per + i) % cmu.length]], pgh[op[(day - 1) % pgh.length]], slot);
+  return days;
+}
+
+export function dailyPrompts(all, day, picked = {}) {
+  return dailySchedule(all, day, picked)[day - 1];
 }
 
 export function randomPrompts(all) {

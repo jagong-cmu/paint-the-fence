@@ -397,6 +397,7 @@ a { color: var(--gold); }
 .miss { --c: var(--miss); }
 
 .nope { min-height: 1.2em; margin: 6px 0 0; color: #ffb469; }
+.nope.fix { color: #9fe3a5; } /* a correction to confirm, not an error */
 #answer.shake { animation: shake 0.3s steps(3); }
 
 /* ---- Reveal: the dock gives way; the Fence grows up, takes over the bottom and carries the result ---- */

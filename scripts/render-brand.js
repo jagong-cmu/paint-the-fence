@@ -28,28 +28,15 @@ function scottyRects(x0, y0) {
 }
 const DOG_W = SCOTTY[0].length + 2, DOG_H = SCOTTY.length + 2; // 20 x 13 once outlined
 
-// The favicon: Scotty's solid black silhouette (no outline, so it holds up at 16px) on a gold tile, standing on a
-// Carnegie Red strip. Rounded corners clip everything, the strip included.
-const ICON_SIZE = 20, TILE = GOLD;
-function dogRects(x0, y0) {
-  const byFill = {};
-  SCOTTY.forEach((row, y) => [...row].forEach((ch, x) => {
-    if (ch === '.') return;
-    (byFill[FILL[ch]] ??= []).push(`M${x0 + x} ${y0 + y}h1v1h-1z`);
-  }));
-  return Object.entries(byFill).map(([fill, d]) => `<path fill="${fill}" d="${d.join('')}"/>`).join('');
-}
-const iconSvg = (rounded = true) => `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${ICON_SIZE} ${ICON_SIZE}" shape-rendering="crispEdges">
-  <!-- Mellion favicon: Scotty (the SCOTTY sprite in sprites.js) on a gold tile, on a Carnegie Red strip. Made by scripts/render-brand.js. -->
-  <clipPath id="tile"><rect width="${ICON_SIZE}" height="${ICON_SIZE}" rx="${rounded ? 3.5 : 0}"/></clipPath>
-  <g clip-path="url(#tile)">
-    <rect width="${ICON_SIZE}" height="${ICON_SIZE}" fill="${TILE}"/>
-    <rect y="${ICON_SIZE - 3}" width="${ICON_SIZE}" height="3" fill="${RED}"/>
-    ${dogRects(1, ICON_SIZE - 3 - SCOTTY.length)}
-  </g>
+// The favicon: just Scotty on a transparent background, no tile. The cream outline keeps the black dog readable on
+// dark browser tabs as well as light ones. The 20 x 13 outlined dog sits centred in a 20 x 20 square.
+const ICON_SIZE = DOG_W;
+const iconSvg = () => `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${ICON_SIZE} ${ICON_SIZE}" shape-rendering="crispEdges">
+  <!-- Mellion favicon: Scotty (the SCOTTY sprite in sprites.js), outlined in cream. Made by scripts/render-brand.js. -->
+  ${scottyRects(0, Math.ceil((ICON_SIZE - DOG_H) / 2))}
 </svg>
 `;
-writeFileSync(out('icon.svg'), iconSvg(true));
+writeFileSync(out('icon.svg'), iconSvg());
 console.log('brand/icon.svg');
 
 // The full lockup: ONE IN A / MELLION / tartan strip / tagline. `s` scales everything.
@@ -68,8 +55,8 @@ const page = (w, h, body, bg = PANEL) => `<!doctype html><html><head>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap">
   <style>html,body{margin:0}body{width:${w}px;height:${h}px;background:${bg};display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}</style>
   </head><body>${body}</body></html>`;
-// An icon at w x w: the favicon SVG filling the page (square corners: iOS and Android mask it themselves).
-const iconPage = (w, rounded = false) => page(w, w, `<div style="width:${w}px;height:${w}px">${iconSvg(rounded).replace('<svg ', `<svg width="${w}" height="${w}" `)}</div>`, 'transparent');
+// An icon at w x w: the favicon SVG filling the page, transparent around the dog.
+const iconPage = (w) => page(w, w, `<div style="width:${w}px;height:${w}px">${iconSvg().replace('<svg ', `<svg width="${w}" height="${w}" `)}</div>`, 'transparent');
 
 const shots = [
   // Social share card (Open Graph / Twitter): the lockup, with Scotty trotting along the bottom band.
@@ -79,12 +66,12 @@ const shots = [
       <div style="position:absolute;right:70px;bottom:24px;line-height:0">${dogImg(8)}</div>`) },
   // README header.
   { file: 'logo.png', w: 960, h: 400, font: true, html: page(960, 400, lockup(1.3)) },
-  // iOS home screen (iOS rounds the corners itself).
-  { file: 'apple-touch-icon.png', w: 180, h: 180, html: iconPage(180) },
+  // iOS home screen (iOS fills the transparent parts with black; the cream outline still reads against it).
+  { file: 'apple-touch-icon.png', w: 180, h: 180, html: iconPage(180), transparent: true },
   // Android / installed web app (site.webmanifest), and Google's search-result favicon (a multiple of 48px).
-  { file: 'icon-192.png', w: 192, h: 192, html: iconPage(192) },
-  { file: 'icon-512.png', w: 512, h: 512, html: iconPage(512) },
-  { file: 'favicon-48.png', w: 48, h: 48, html: iconPage(48, true), transparent: true },
+  { file: 'icon-192.png', w: 192, h: 192, html: iconPage(192), transparent: true },
+  { file: 'icon-512.png', w: 512, h: 512, html: iconPage(512), transparent: true },
+  { file: 'favicon-48.png', w: 48, h: 48, html: iconPage(48), transparent: true },
 ];
 
 const browser = await chromium.launch();
@@ -102,7 +89,7 @@ for (const { file, w, h, html, transparent, font } of shots) {
 const ico = [];
 for (const s of [16, 32, 48]) {
   await tab.setViewportSize({ width: s, height: s });
-  await tab.setContent(iconPage(s, true), { waitUntil: 'load' });
+  await tab.setContent(iconPage(s), { waitUntil: 'load' });
   ico.push([s, await tab.screenshot({ omitBackground: true })]);
 }
 await browser.close();
