@@ -18,7 +18,8 @@ export function cleanPicks(picks, questions) {
 }
 
 // The question texts day `day` plays, given every picked day up to it ({ N: [q...] }).
-export const daySet = (all, day, picked) => dailyPrompts(all, day, picked).map((p) => p.q);
+// `retired`: questions the admin took out of the bank, from the day they go (bank.js).
+export const daySet = (all, day, picked, retired = {}) => dailyPrompts(all, day, picked, retired).map((p) => p.q);
 
 // The calendar date of daily climb #n (local date parts, for display).
 export function dateOfDay(n) {

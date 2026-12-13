@@ -467,9 +467,10 @@ export function answerWeight(p) {
 // and the rest of its slots, like every automatic day, go to the prompts that have waited longest: first
 // any not played in the last NO_REPEAT_DAYS days, then by days waited times answerWeight. Prompts not
 // played yet go in a fixed seeded order. A pick counts as played on its day, so the automatic days
-// around it steer clear of it.
+// around it steer clear of it. `retired` ({ q: day }, bank.js) takes a question out of play from that day on:
+// days before it are left exactly as they were.
 // shortcut: adding prompts reshuffles every day, past ones included; pin a schedule file once real players have archives.
-export function dailySchedule(all, upto, picked = {}) {
+export function dailySchedule(all, upto, picked = {}, retired = {}) {
   const byQ = new Map(all.map((p) => [p.q, p]));
   const split = all.some((p) => p.pgh) && all.filter((p) => !p.pgh).length >= ROUNDS - PGH_PER_SET;
   // `played` is a running count of plays, so prompts played the same day keep the order they were played in.
@@ -479,7 +480,7 @@ export function dailySchedule(all, upto, picked = {}) {
   const entry = new Map(pools.flat().map((e) => [e.p, e]));
   const rotation = (a, b) => a.played - b.played || a.rank - b.rank;
   const next = (pool, n, taken, day) => {
-    const free = pool.filter((e) => !taken.has(e.p));
+    const free = pool.filter((e) => !taken.has(e.p) && !(retired[e.p.q] <= day));
     if (day >= WEIGHTED_FROM) {
       const rested = (e) => day - e.day > NO_REPEAT_DAYS;
       const waited = (e) => (e.day === -Infinity ? Infinity : (day - e.day) * e.weight);
@@ -490,7 +491,7 @@ export function dailySchedule(all, upto, picked = {}) {
   const days = [];
   let plays = 0;
   for (let day = 1; day <= upto; day++) {
-    const set = [...new Set((picked[day] ?? []).map((q) => byQ.get(q)).filter(Boolean))].slice(0, ROUNDS);
+    const set = [...new Set((picked[day] ?? []).filter((q) => !(retired[q] <= day)).map((q) => byQ.get(q)).filter(Boolean))].slice(0, ROUNDS);
     const taken = new Set(set);
     if (set.length < ROUNDS) {
       const slot = Math.floor(mulberry32(day * 7919)() * ROUNDS);
@@ -508,8 +509,8 @@ export function dailySchedule(all, upto, picked = {}) {
   return days;
 }
 
-export function dailyPrompts(all, day, picked = {}) {
-  return dailySchedule(all, day, picked)[day - 1];
+export function dailyPrompts(all, day, picked = {}, retired = {}) {
+  return dailySchedule(all, day, picked, retired)[day - 1];
 }
 
 export function randomPrompts(all) {

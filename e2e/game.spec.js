@@ -1,9 +1,10 @@
 // End-to-end flows. A fake clock drives the timer and the climb/paint animations so runs are fast and deterministic.
 import { test as base, expect } from '@playwright/test';
 import PROMPTS from '../prompts.js';
-import { dailyPrompts, judge, norm, shareText, TIERS } from '../logic.js';
+import { dailyPrompts, dayNumber, judge, norm, shareText, TIERS } from '../logic.js';
 import { CONTACT_EMAIL, SUGGEST_PER_HOUR } from '../reports.js';
 import { LEARN_AT } from '../learned.js';
+import { answersOf } from '../bank.js';
 
 const NOW = new Date(2026, 11, 3, 12, 0, 0); // daily climb #3
 const TODAY = 3;
@@ -29,6 +30,7 @@ const test = base.extend({
     await page.route('**/api/event', (r) => r.fulfill({ status: 204 })); // play stats: only the stats test sends them
     await page.route('**/_vercel/insights/**', (r) => r.fulfill({ contentType: 'text/javascript', body: '' })); // Vercel Analytics exists only on Vercel
     await page.route('**/api/learned', (r) => r.fulfill({ json: { answers: [] } })); // learned answers: only their test uses the server's
+    await page.route('**/api/bank', (r) => r.fulfill({ json: { edits: {} } })); // bank edits: only their test uses the server's
     await page.clock.install({ time: NOW.getTime() - 60_000 });
     await page.clock.pauseAt(NOW); // time moves only when a test says so
     await use(errors);
@@ -749,6 +751,45 @@ test('admin: player reports are listed by kind; a missing answer can be added fr
   await expect(page.locator('#table-reports')).not.toContainText('It is a real place');
   const added = (await (await page.request.get('/api/learned')).json()).answers;
   expect(added.some((x) => x.q === q && x.a === missing && x.tier === 'tenured')).toBe(true);
+});
+
+test('admin question bank: respell an answer and undo it; remove a question from tomorrow and put it back', async ({ page }, info) => {
+  await page.unroute('**/api/bank');
+  page.on('dialog', (d) => d.accept());
+  const p = PROMPTS[info.project.name === 'phone' ? 5 : 4]; // each project edits its own question: they share the server
+  const a = answersOf(p).find((x) => x.tier === 'freshman');
+  const alias = `zzalias${uniq()}`;
+  const edits = async () => (await (await page.request.get('/api/bank')).json()).edits[p.q] ?? {};
+  expect((await page.request.post('/api/bank', { data: { q: p.q, op: 'remove' } })).status()).toBe(401); // changes need the password
+
+  await page.goto('/admin.html');
+  await page.locator('#pw').fill('local');
+  await page.locator('#unlock button').click();
+  await page.getByRole('button', { name: 'Question bank' }).click();
+  await page.locator('#qb-search').fill(p.q);
+  await page.getByRole('button', { name: `Edit ${p.q}`, exact: true }).click();
+  await page.locator('#qb-find').fill(a.name); // the finder narrows a long list
+  const spell = page.getByLabel(`Spellings of ${a.name}`, { exact: true });
+  await spell.fill(`${a.s}|${alias}`);
+  await page.getByLabel(`Rarity of ${a.name}`, { exact: true }).selectOption('grad');
+  await page.getByRole('button', { name: `Save ${a.name}`, exact: true }).click();
+  await expect(page.locator('#qb-status')).toContainText('Saved');
+  expect(await edits()).toMatchObject({ text: { [a.name]: `${a.s}|${alias}` }, tier: { [a.name]: 'grad' } });
+
+  await page.getByRole('button', { name: `Undo edits to ${a.name}`, exact: true }).click();
+  await expect(page.locator('#qb-status')).toContainText('back as written');
+  expect(await edits()).toEqual({});
+
+  await page.getByRole('button', { name: `Remove ${p.q} from the game`, exact: true }).click();
+  await expect(page.locator('#qb-status')).toContainText(`day #${TODAY + 1}`);
+  expect(await edits()).toEqual({ off: dayNumber(new Date()) + 1 }); // the server goes by the real date, the page by its fake clock
+  await page.locator('#qb-back').click();
+  await page.locator('#qb-filter button', { hasText: 'Removed' }).click();
+  await expect(page.locator('#qb-list tbody tr').filter({ hasText: p.q })).toHaveCount(1);
+  await page.getByRole('button', { name: `Edit ${p.q}`, exact: true }).click();
+  await page.getByRole('button', { name: `Put ${p.q} back in the game`, exact: true }).click();
+  await expect(page.locator('#qb-status')).toContainText('Put back');
+  expect(await edits()).toEqual({});
 });
 
 // The suggestion box is limited per sender per hour: each test sends as its own made-up address so they don't share a budget.
