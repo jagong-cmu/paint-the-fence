@@ -321,6 +321,15 @@ h2 { margin: 0 0 6px; font-family: var(--pixel); font-weight: 400; font-size: 0.
 .btn-big { display: block; width: 100%; margin: 0 0 16px; padding: 18px 16px 16px; font-size: 1.05rem; letter-spacing: 0.04em; animation: beckon 1.6s ease-in-out infinite; }
 .btn-big::after { content: " ▶"; }
 @keyframes beckon { 50% { background: #e0193e; filter: drop-shadow(0 0 10px rgba(253, 181, 21, 0.75)); } }
+/* "What's new" banner: links to the blog (blog.html). */
+.news-banner { display: flex; align-items: center; gap: 10px; margin: 0 0 12px; padding: 6px 10px 6px 6px; border: 3px solid transparent; background: linear-gradient(#1f1420, #1f1420) padding-box, var(--tartan); color: var(--ink); text-decoration: none; font-size: 1.05rem; line-height: 1.15; }
+.news-banner:hover { background: linear-gradient(#2a1628, #2a1628) padding-box, var(--tartan); }
+.news-banner:hover .news-go { transform: translateX(3px); }
+.news-tag { flex: none; font-family: var(--pixel); font-size: 0.55rem; text-transform: uppercase; padding: 5px 6px 4px; background: var(--gold); color: var(--edge); animation: blink-new 1.4s steps(1) infinite; }
+@keyframes blink-new { 50% { background: var(--red); color: #fff; } }
+.news-text { flex: 1; }
+.news-go { flex: none; color: var(--gold); }
+@media (prefers-reduced-motion: reduce) { .news-tag { animation: none; } }
 #start h2 { font-size: 0.6rem; color: var(--muted); }
 #start .rules { font-size: 1rem; }
 .stop-run { display: block; margin: 8px 0 0; }
