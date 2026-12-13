@@ -242,7 +242,7 @@ function layout() {
   root.style.setProperty('--fence-w', `${Math.round(160 * p)}px`);
   G.fenceH = Math.round(66 * p);
   // The height rail hangs below the title on phones, and always stops above the dock, the result and the Fence.
-  root.style.setProperty('--rail-top', `${narrow ? Math.round(document.querySelector('.hud-title').getBoundingClientRect().bottom) + 12 : 16}px`);
+  root.style.setProperty('--rail-top', `${narrow ? Math.round(document.querySelector('.hud-title').getBoundingClientRect().bottom) + 12 : Math.round(document.querySelector('.hud').getBoundingClientRect().top) + 16}px`); // below the news strip, if it's showing
   root.style.setProperty('--rail-bottom', `${Math.round(Math.max(66 * p + TAKEOVER_EXTRA + 20, vh * 0.46 + 44))}px`);
 
   buildWorld();
@@ -1167,6 +1167,16 @@ $('suggest-form').addEventListener('submit', async (e) => {
     $('suggest-send').disabled = false;
     say(err.busy ? 'That’s a lot of suggestions for one hour. Try again later.' : `Couldn’t send that. Try again in a bit, or email ${CONTACT_EMAIL}.`);
   }
+});
+
+// The What's new strip (index.html): the x hides this announcement on this device, and the layout closes the gap.
+const NEWS_KEY = 'mellion-news-hidden';
+const NEWS_ID = 'dec13';
+try { if (localStorage.getItem(NEWS_KEY) === NEWS_ID) $('news').hidden = true; } catch { /* storage off: keep it */ }
+$('news-close').addEventListener('click', () => {
+  $('news').hidden = true;
+  try { localStorage.setItem(NEWS_KEY, NEWS_ID); } catch { /* storage off */ }
+  layout();
 });
 
 let resizeTimer = 0;

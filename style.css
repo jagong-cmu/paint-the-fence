@@ -65,7 +65,7 @@ body {
   height: 100dvh;
   overflow: hidden;
   display: grid;
-  grid-template-rows: auto minmax(0, 1fr);
+  grid-template-rows: auto auto minmax(0, 1fr); /* news strip, HUD, dock */
   grid-template-columns: minmax(0, 1fr); /* the cropped phone Fence must not widen the page */
   font-family: var(--body);
   font-size: 1.35rem;
@@ -140,6 +140,25 @@ body::after { /* CRT scanlines */
 #me text { fill: var(--red); }
 .float { fill: var(--c); stroke: var(--edge); stroke-width: 1px; paint-order: stroke; animation: float-up 1.6s steps(8) forwards; }
 @keyframes float-up { from { transform: translateY(4px); } 15% { opacity: 1; } to { opacity: 0; transform: translateY(-14px); } }
+
+/* ---- What's new: a strip across the top of the screen that opens blog.html ---- */
+.news-banner { position: relative; z-index: 2; display: flex; align-items: stretch; background: var(--red); box-shadow: 0 3px var(--edge); }
+.news-banner + .hud::before { display: none; } /* the strip's tartan hem stands in for the HUD's */
+.news-banner::after { content: ""; position: absolute; left: 0; right: 0; bottom: -9px; height: 6px; background: var(--tartan); box-shadow: 0 3px var(--edge); pointer-events: none; }
+.news-link { flex: 1; display: flex; align-items: center; justify-content: center; gap: 12px; padding: 7px 12px 6px; color: #fff; text-decoration: none; font-size: 1.15rem; line-height: 1.15; text-shadow: 2px 2px 0 #6b0a1b; }
+.news-link:hover { background: #d8173a; }
+.news-link:hover .news-go { color: #fff; }
+.news-tag { flex: none; font-family: var(--pixel); font-size: 0.55rem; text-transform: uppercase; text-shadow: none; padding: 5px 6px 4px; background: var(--gold); color: var(--edge); box-shadow: 0 0 0 2px var(--edge); animation: blink-new 1.4s steps(1) infinite; }
+@keyframes blink-new { 50% { background: #fff; } }
+.news-go { flex: none; font-family: var(--pixel); font-size: 0.55rem; text-transform: uppercase; color: var(--gold); }
+.news-close { flex: none; width: 40px; border: 0; border-left: 2px solid rgba(0, 0, 0, 0.35); background: transparent; color: #fff; font-family: var(--pixel); font-size: 0.8rem; cursor: pointer; }
+.news-close:hover { background: rgba(0, 0, 0, 0.25); }
+.news-link:focus-visible, .news-close:focus-visible { outline: 3px solid var(--gold); outline-offset: -4px; }
+@media (max-width: 700px) {
+  .news-link { justify-content: flex-start; gap: 8px; font-size: 1rem; }
+  .news-go { display: none; }
+}
+@media (prefers-reduced-motion: reduce) { .news-tag { animation: none; } }
 
 /* ---- HUD: tartan trim, Scotty on the score, and the height rail ---- */
 .hud {
@@ -287,7 +306,7 @@ main {
   justify-content: center;
   padding: 0 12px 26px;
 }
-main, .reveal { grid-row: 2; grid-column: 1; }
+main, .reveal { grid-row: 3; grid-column: 1; }
 body.revealing main { display: none; }
 .dock { position: relative; width: min(540px, 100%); }
 .dock .card { /* the Carnegie tartan as a thick woven frame, the motto stitched on the hem */
@@ -321,15 +340,6 @@ h2 { margin: 0 0 6px; font-family: var(--pixel); font-weight: 400; font-size: 0.
 .btn-big { display: block; width: 100%; margin: 0 0 16px; padding: 18px 16px 16px; font-size: 1.05rem; letter-spacing: 0.04em; animation: beckon 1.6s ease-in-out infinite; }
 .btn-big::after { content: " ▶"; }
 @keyframes beckon { 50% { background: #e0193e; filter: drop-shadow(0 0 10px rgba(253, 181, 21, 0.75)); } }
-/* "What's new" banner: links to the blog (blog.html). */
-.news-banner { display: flex; align-items: center; gap: 10px; margin: 0 0 12px; padding: 6px 10px 6px 6px; border: 3px solid transparent; background: linear-gradient(#1f1420, #1f1420) padding-box, var(--tartan); color: var(--ink); text-decoration: none; font-size: 1.05rem; line-height: 1.15; }
-.news-banner:hover { background: linear-gradient(#2a1628, #2a1628) padding-box, var(--tartan); }
-.news-banner:hover .news-go { transform: translateX(3px); }
-.news-tag { flex: none; font-family: var(--pixel); font-size: 0.55rem; text-transform: uppercase; padding: 5px 6px 4px; background: var(--gold); color: var(--edge); animation: blink-new 1.4s steps(1) infinite; }
-@keyframes blink-new { 50% { background: var(--red); color: #fff; } }
-.news-text { flex: 1; }
-.news-go { flex: none; color: var(--gold); }
-@media (prefers-reduced-motion: reduce) { .news-tag { animation: none; } }
 #start h2 { font-size: 0.6rem; color: var(--muted); }
 #start .rules { font-size: 1rem; }
 .stop-run { display: block; margin: 8px 0 0; }

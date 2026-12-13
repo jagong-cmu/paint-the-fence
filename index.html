@@ -77,6 +77,12 @@
   <!-- The whole screen is the game world: sky, campus, the Cut, and Walking to the Sky. Built in game.js. -->
   <svg id="world" class="world" shape-rendering="crispEdges" aria-hidden="true"></svg>
 
+  <!-- What's new: a strip across the top that opens the blog post (blog.html). The x hides it on this device (game.js). -->
+  <div id="news" class="news-banner">
+    <a class="news-link" href="blog.html"><span class="news-tag">New</span><span class="news-text">31 new questions &amp; 6,600+ new answers from Sidechat, Reddit, Instagram &amp; more</span><span class="news-go">Read the update ▸</span></a>
+    <button id="news-close" class="news-close" type="button" aria-label="Hide this announcement">×</button>
+  </div>
+
   <header id="hud" class="hud" data-mood="idle">
     <div class="hud-score">
       <div class="dog" aria-hidden="true"><span id="bark" class="bark"></span><span class="scotty" data-scotty></span></div>
@@ -112,7 +118,6 @@
     <div id="clock-dog" class="clock-dog scotty" data-scotty aria-hidden="true" hidden></div>
     <section class="card px">
       <div id="start" class="screen">
-        <a class="news-banner" href="blog.html"><span class="news-tag">New</span><span class="news-text">31 new questions &amp; 6,600+ answers from Sidechat, Reddit &amp; more</span><span class="news-go" aria-hidden="true">▸</span></a>
         <p id="cta-title" class="cta-title">Can you reach the top of Walking to the Sky?</p>
         <button id="begin" class="btn btn-big" disabled>Start climbing</button>
         <h2>How to play</h2>
