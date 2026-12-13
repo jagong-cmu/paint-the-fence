@@ -3,6 +3,7 @@
 //   node scripts/pipeline.js            dry run: writes research/pipeline-report.md, changes nothing else
 //   node scripts/pipeline.js --only x6,x7   consider only the runs with these category prefixes
 //   node scripts/pipeline.js --apply    also writes prompts.js, marks shipped prompts, records retired ones
+//   node scripts/pipeline.js --existing-only   ship answers to live prompts only; new prompts wait (they reshuffle the daily set)
 //
 // Gates
 //   answer  : every answer a reviewer has not rejected; single-source and unverified ones ship one tier
@@ -24,6 +25,7 @@ export const MIN_ANSWERS = 16; // "more than 15"
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 const apply = process.argv.includes('--apply');
 const oi = process.argv.indexOf('--only');
+const existingOnly = process.argv.includes('--existing-only');
 const only = oi >= 0 ? process.argv[oi + 1].split(',') : null; // category prefixes: other runs stay as they are
 const status = (a) => a.humanStatus || a.verification;
 const countOf = (p) => TIER_ORDER.reduce((n, t) => n + [].concat(p[t] ?? []).length, 0);
@@ -106,6 +108,7 @@ for (const { data } of dbs) {
   for (const p of data.prompts) {
     if (p.status === 'rejected') { report.failed.push({ id: p.id, q: p.q, why: 'cut on review' }); continue; }
     if (p.status === 'shipped') continue;
+    if (existingOnly && !p.existingPrompt) continue;
     const ok = p.answers.filter(shippable);
     const unverified = ok.filter((a) => status(a) !== 'verified').length; // shipped, one tier rarer
     if (p.existingPrompt) {
