@@ -12,6 +12,9 @@ missing from the bank, rather than typos.
 | same | Budaya (Malaysian students' organization) | tenured | single-source | "malaysian" ×6 | https://www.cmu.edu/stugov/budgettracker/organizations/92/budgets/1492.html; https://www.andrew.cmu.edu/user/budaya/karya/index_content.html (2004) |
 | Name something invented or pioneered at CMU | Learnvia | grad | verified | "learnvia" ×7 | https://www.cmu.edu/news/stories/archives/2026/january/introducing-learnvia (2026-01) |
 
+When this merged with main, NSBE and Budaya were already on the cultural prompt from the x8 Sidechat and Reddit set,
+both as tenured, so main's versions were kept. "Malaysian" still reaches Budaya through autocorrect.
+
 ## Edge-case rulings
 
 - **NSBE, SHPE**: identity-based professional societies; TartanConnect tags NSBE "Affinity-based, Diversity". They count as heritage organizations.

@@ -27,6 +27,7 @@ const test = base.extend({
     // No hand-picked days unless a test opts in (the admin test talks to the local server's store).
     await page.route('**/api/schedule**', (r) => r.fulfill({ json: { picks: null } }));
     await page.route('**/api/event', (r) => r.fulfill({ status: 204 })); // play stats: only the stats test sends them
+    await page.route('**/_vercel/insights/**', (r) => r.fulfill({ contentType: 'text/javascript', body: '' })); // Vercel Analytics exists only on Vercel
     await page.route('**/api/learned', (r) => r.fulfill({ json: { answers: [] } })); // learned answers: only their test uses the server's
     await page.clock.install({ time: NOW.getTime() - 60_000 });
     await page.clock.pauseAt(NOW); // time moves only when a test says so
