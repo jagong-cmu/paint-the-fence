@@ -11,6 +11,9 @@ Proposals are in `research/db/x8-sidechat.json`, waiting for the review board.
 - Pass 3 (lenient rerun, at the owner's request): all 17,584 posts again, plus 7,244 r/cmu comments from 3,167 threads chosen for names missing from the bank. 6,783 raw finds became 3,743 candidate answers and 2,201 candidate spellings. After vetting, 3,335 answers and about 1,990 spellings were added.
 - Pass 3 left out: private people's names and nicknames, sexual, hateful or accusatory items, answers built on insults about a professor or Greek house, off-campus apartments under "CMU residence hall", performers who were only rumoured for Carnival, generic abbreviations (HW, FAFSA), surnames that could be several people, and repeats of live answers.
 - Pass 3 tiers come from a text count across Reddit and Sidechat, so ordinary words can look more common than they are.
+- Pass 4 (new Sidechat pull, 2026-12-13): the private repo added comments on 167 posts (1,119 new comments). Eight readers went through those comments, 5,438 r/cmu posts and comments not read before, and keyword searches of the whole feed for 14 new question ideas. 2,794 raw finds became 1,827 candidates. After vetting, 1,426 answers and about 120 alias suggestions were added. 13 new questions had enough answers to become cards; "something inside the Highmark Center" had only 11 and was left out.
+- Pass 4 left out: vague items (a "new dorm", "chip companies", hackathon sponsors), surnames alone that could be several professors (Chan, Zhang, Guo, Si, Chu, Kang), a reader's wrong name for the Logics and Languages elective, Jordan Tax Service and SNAP as CMU resources, the Tepper condom machine, buying past finals, and student abbreviations nobody else uses. Repeats were merged into one answer (for example the 61 and 71 bus spellings, Wean's La Prima, the Tepper gym).
+- Off-campus rentals counts landlords too (Walnut Capital, Lobos, Mozart), so the question now says "neighborhood, street, building or landlord".
 - 38 finds first set aside (jokes, party slang, surnames with no match, things not clearly at CMU) were restored as unverified at the owner's request.
 - Left out of this public repo: nicknames of individual students. They remain in the local, private Sidechat data.
 - "Verified" means an official or news page, or at least three posts where a reader was confident. Posts are anonymous, so three posts may not be three people.
@@ -50,9 +53,10 @@ Famous speakers came up most, but `x7` already has a ready question for that. Na
 ## Weak points
 
 - Sidechat leans heavily towards Greek life, which lifts Touse, Bouse and Wine Wednesday.
-- Complaints (647 proposed), Sidechat lore (526) and slang (400) are the biggest cards and the ones most worth trimming.
-- 1,082 of 3,833 answers are unverified, and 2,272 rest on one or two sources or on less confident matches. Pass 3 answers were not checked one by one against official pages.
-- With everything applied, 228 of 43,019 partial guesses that score today would stop scoring because more answers share the words.
+- Complaints (703 proposed), Sidechat lore (529) and slang (410) are the biggest cards and the ones most worth trimming. Course nicknames (129) and off-campus rentals (128) are the biggest new ones.
+- 1,792 of 5,262 answers are unverified, and 2,859 rest on one or two sources or on less confident matches. Pass 3 and Pass 4 answers were not checked one by one against official pages.
+- George Hotz (and Comma.ai) is listed as a CMU dropout on one Reddit comment only; it is marked unverified.
+- With everything applied, 256 of 43,151 partial guesses that score today would stop scoring because more answers share the words.
 - Claude as a website: no CMU-wide licence was found, only student use.
 - NYT Games: a student-government code existed in 2023; posts in 2026 ask whether it lapsed.
 - Free menstrual products and the Giving Wall: no CMU page found, posts only.
