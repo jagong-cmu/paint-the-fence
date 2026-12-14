@@ -10,13 +10,12 @@
 import { createHash, timingSafeEqual } from 'node:crypto';
 import PROMPTS from '../prompts.js';
 import { dayNumber } from '../logic.js';
-import { cleanPicks, publicDay, daySet, MAX_RANGE } from '../schedule.js';
+import { cleanPicks, publicDay, daySet, MAX_RANGE, scheduleKey as key } from '../schedule.js';
 
 const URL_ = process.env.KV_REST_API_URL ?? process.env.UPSTASH_REDIS_REST_URL;
 const TOKEN = process.env.KV_REST_API_TOKEN ?? process.env.UPSTASH_REDIS_REST_TOKEN;
 const ADMIN = process.env.ADMIN_PASSWORD;
 const QUESTIONS = new Set(PROMPTS.map((p) => p.q));
-const key = (day) => `mellion:schedule:${day}`;
 
 async function redis(commands) {
   const res = await fetch(`${URL_}/pipeline`, {

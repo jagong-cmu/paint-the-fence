@@ -8,6 +8,7 @@ import { ROUNDS, dailyPrompts } from './logic.js';
 
 export const EPOCH_UTC = Date.UTC(2026, 11, 1); // day #1, as in logic.js
 export const MAX_RANGE = 2000; // days per admin listing: the admin page loads every day from #1
+export const scheduleKey = (day) => `mellion:schedule:${day}`; // the store's copy of a day's picks (JSON list of questions)
 
 // Picks as the store keeps them: up to ROUNDS distinct question texts that exist in the bank, or null.
 export function cleanPicks(picks, questions) {

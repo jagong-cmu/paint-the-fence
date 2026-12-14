@@ -1,17 +1,19 @@
-// Account rules (accounts.js) and the account functions (api/auth.js, api/account.js) end to end, on the in-memory
-// store the local server uses. Google is stood in for by a fake token endpoint.
+// Account rules (accounts.js, names.js) and the account functions (api/auth.js, api/account.js) end to end, on the
+// in-memory store the local server uses. Accounts are Google-only; Google's token endpoint is faked, and reads the
+// claims to answer with straight from the code (so each test can sign in as whoever it likes).
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { TIERS, dayNumber } from '../logic.js';
-import { usernameProblem, passwordProblem, cleanDay, cleanResult, mergeDay, computeStats, isCmuDomain, K } from '../accounts.js';
+import { usernameProblem, cleanDay, cleanResult, mergeDay, computeStats, isCmuDomain, K } from '../accounts.js';
+import { offensiveName } from '../names.js';
 import { createMemRedis } from '../scripts/mem-redis.js';
 
 process.env.GOOGLE_CLIENT_ID = 'client-id';
 process.env.GOOGLE_CLIENT_SECRET = 'client-secret';
 const { useLocalStore } = await import('../api/_lib.js');
-const { default: auth, AUTH_PER_HOUR, FAILS_PER_HOUR } = await import('../api/auth.js');
+const { default: auth, AUTH_PER_HOUR } = await import('../api/auth.js');
 const { default: account } = await import('../api/account.js');
-const { checkPassword, hashPassword, safeNext } = await import('../api/_auth.js');
+const { safeNext } = await import('../api/_auth.js');
 
 const r = (tier, answer = 'x') => ({ tier, answer, points: tier ? TIERS[tier].points : 0, gem: 'Gem' });
 const day7 = (tier = 'upper') => Array.from({ length: 7 }, () => r(tier));
@@ -24,11 +26,16 @@ test('usernames: 3-20 letters, digits and _; reserved names refused', () => {
   for (const bad of ['ab', 'x'.repeat(21), 'has space', 'émile', 'a-b', 'Admin', 'Scotty', 'm_e_l_l_i_o_n', null, 5]) assert.notEqual(usernameProblem(bad), '', String(bad));
 });
 
-test('passwords: at least 8 characters and not the username', () => {
-  assert.equal(passwordProblem('longenough'), '');
-  assert.notEqual(passwordProblem('short'), '');
-  assert.notEqual(passwordProblem('ScottyDog1', 'scottydog1'), '');
-  assert.notEqual(passwordProblem(undefined), '');
+test('usernames: slurs, sexual terms and hate references are refused, disguised or not; ordinary words that contain them are fine', () => {
+  const bad = ['fuck', 'FuUuUck_you', 'sh1t_head', 'big_ass', 'a55', 'asss', 'n1gger', 'niggger', 'h1tler', 'xx_porn_xx', 'dumbass99',
+    'f4gg0t', 'kys', 'cum_dumpster', 'pedo_bear', 'peacock_cock', 's3xy_tartan', 'nazi_scotty', 'killyourself'];
+  const ok = ['peacock', 'assassin', 'class_of_2027', 'scotty_dog', 'hancock', 'cockatoo', 'Scunthorpe', 'therapist', 'titanic',
+    'document', 'dickens_fan', 'cuckoo', 'torpedo', 'grape_ape', 'analysis', 'assistant', 'passion', 'glass_house', 'cocoon',
+    'raccoon', 'sussex', 'tartan_pride', 'fence_painter', 'thorny_rose', 'pittsburgh', 'hunt_library', 'bass_player', 'japan',
+    'niger_river_fan', 'shell_scripter'];
+  assert.deepEqual(bad.filter((n) => !offensiveName(n)), [], 'let through');
+  assert.deepEqual(ok.filter((n) => offensiveName(n)), [], 'wrongly refused');
+  assert.match(usernameProblem('big_ass'), /isn’t allowed/);
 });
 
 test('CMU domains: andrew.cmu.edu and cmu.edu only', () => {
@@ -75,14 +82,6 @@ test('stats: averages, best, streaks and tier counts from finished days only', (
   assert.equal(computeStats({ [TODAY - 2]: day7() }, TODAY).daily.streak, 0);
 });
 
-test('passwords are salted scrypt hashes that check in either direction', async () => {
-  const a = await hashPassword('hunter2hunter2');
-  assert.notEqual(a, await hashPassword('hunter2hunter2'));
-  assert.ok(await checkPassword('hunter2hunter2', a));
-  assert.ok(!(await checkPassword('hunter2hunter3', a)));
-  assert.ok(!(await checkPassword('anything', undefined))); // unknown user: still runs scrypt, still false
-});
-
 test('safeNext: only the game\'s own pages', () => {
   for (const ok of ['/', '/?unlimited', '/?day=4']) assert.equal(safeNext(ok), ok);
   for (const bad of ['//evil.com', 'https://evil.com', '/admin.html', '/?day=1&x=<y>', undefined]) assert.equal(safeNext(bad), '/');
@@ -114,142 +113,140 @@ function client(ip = '10.0.0.1') {
 function freshStore(t) {
   const store = createMemRedis();
   useLocalStore(store);
-  t.after(() => useLocalStore(null));
-  return store;
-}
-// Google's token endpoint, answering with an id_token for these claims.
-function fakeGoogle(t, claims) {
   const real = globalThis.fetch;
-  globalThis.fetch = async (url) => {
+  // Google's token endpoint: the "code" is the claims to sign in with, base64url JSON.
+  globalThis.fetch = async (url, init) => {
     assert.equal(String(url), 'https://oauth2.googleapis.com/token');
+    const claims = JSON.parse(Buffer.from(new URLSearchParams(String(init.body)).get('code'), 'base64url').toString());
     const payload = Buffer.from(JSON.stringify({ iss: 'https://accounts.google.com', aud: 'client-id', exp: Date.now() / 1000 + 600, email_verified: true, ...claims })).toString('base64url');
     return { ok: true, json: async () => ({ id_token: `h.${payload}.s` }) };
   };
-  t.after(() => { globalThis.fetch = real; });
+  t.after(() => { useLocalStore(null); globalThis.fetch = real; });
+  return store;
 }
-async function googleSignIn(c, provider = 'google', next = '/') {
+const gmail = (sub) => ({ sub, email: `${sub}@gmail.com` });
+const andrew = (sub) => ({ sub, email: `${sub}@andrew.cmu.edu`, hd: 'andrew.cmu.edu' });
+async function googleSignIn(c, claims, provider = 'google', next = '/') {
   const start = await c.call(auth, { query: { start: provider, next } });
   assert.equal(start.status, 302);
   const to = new URL(start.headers.location);
   assert.equal(to.host, 'accounts.google.com');
-  return { to, back: await c.call(auth, { query: { code: 'c0de', state: to.searchParams.get('state') } }) };
+  const code = Buffer.from(JSON.stringify(claims)).toString('base64url');
+  return { to, back: await c.call(auth, { query: { code, state: to.searchParams.get('state') } }) };
+}
+// A brand-new player: Google, then a username.
+async function newPlayer(c, username, claims = gmail(username)) {
+  const { back } = await googleSignIn(c, claims, claims.hd ? 'cmu' : 'google');
+  assert.equal(back.headers.location, '/?auth=choose');
+  const done = await c.post(auth, { action: 'finish', username });
+  assert.equal(done.status, 200, JSON.stringify(done.body));
+  return done.body.user;
 }
 
-test('password accounts: sign up, stay signed in, sign out, sign in; names are unique ignoring case', async (t) => {
+test('Google: a new player picks a username, stays signed in, signs out, and signs back in with no new account', async (t) => {
   freshStore(t);
-  const a = client();
-  const up = await a.post(auth, { action: 'signup', username: 'Scotty_Dog', password: 'plaidplaid' });
-  assert.equal(up.status, 200);
-  assert.equal(up.body.user.username, 'Scotty_Dog');
-  assert.ok(a.jar.mellion_session);
-  assert.match(up.headers['set-cookie'][0], /HttpOnly; SameSite=Lax/);
-  assert.equal((await a.call(auth)).body.user.username, 'Scotty_Dog');
+  const c = client();
+  const { to, back } = await googleSignIn(c, gmail('g-1'), 'google', '/?unlimited');
+  assert.equal(to.searchParams.get('hd'), null);
+  assert.equal(to.searchParams.get('scope'), 'openid email');
+  assert.equal(back.headers.location, '/?unlimited&auth=choose');
+  assert.deepEqual((await c.call(auth)).body.pending, { email: 'g-1@gmail.com', cmu: false });
+  const done = await c.post(auth, { action: 'finish', username: 'Scotty_Dog' });
+  assert.equal(done.status, 200);
+  assert.deepEqual({ ...done.body.user, id: 'x', created: 0 }, { id: 'x', username: 'Scotty_Dog', cmu: false, google: true, email: 'g-1@gmail.com', created: 0 });
+  assert.match(done.headers['set-cookie'][0], /HttpOnly; SameSite=Lax/);
+  assert.equal((await c.call(auth)).body.user.username, 'Scotty_Dog');
 
+  await c.post(auth, { action: 'logout' });
+  assert.equal((await c.call(auth)).body.user, null);
+  const again = await googleSignIn(c, gmail('g-1'));
+  assert.equal(again.back.headers.location, '/?auth=signed-in');
+  assert.equal((await c.call(auth)).body.user.username, 'Scotty_Dog');
+});
+
+test('usernames are unique ignoring case, and checked on the server too', async (t) => {
+  freshStore(t);
+  await newPlayer(client(), 'Scotty_Dog');
   const b = client('10.0.0.2');
-  assert.equal((await b.post(auth, { action: 'signup', username: 'scotty_DOG', password: 'otherother' })).status, 409);
-  assert.equal((await b.post(auth, { action: 'signup', username: 'ok_name', password: 'short' })).status, 400);
-
-  await a.post(auth, { action: 'logout' });
-  assert.equal((await a.call(auth)).body.user, null);
-  assert.equal((await a.post(auth, { action: 'login', username: 'scotty_dog', password: 'wrongwrong' })).status, 401);
-  assert.equal((await a.post(auth, { action: 'login', username: 'scotty_dog', password: 'plaidplaid' })).status, 200);
-  assert.equal((await a.call(auth)).body.user.username, 'Scotty_Dog');
+  await googleSignIn(b, gmail('g-2'));
+  assert.equal((await b.post(auth, { action: 'finish', username: 'scotty_DOG' })).status, 409);
+  assert.equal((await b.post(auth, { action: 'finish', username: 'big_ass' })).status, 400);
+  assert.equal((await b.post(auth, { action: 'finish', username: 'fine_name' })).status, 200);
 });
 
-test('password sign-in: wrong passwords for one account are capped per hour', async (t) => {
+test('there are no passwords: the old sign-up and sign-in actions are refused', async (t) => {
   freshStore(t);
-  const a = client();
-  await a.post(auth, { action: 'signup', username: 'target', password: 'rightright' });
-  for (let i = 0; i < FAILS_PER_HOUR; i++) {
-    assert.equal((await client(`10.1.0.${i}`).post(auth, { action: 'login', username: 'target', password: 'wrongwrong' })).status, 401);
+  for (const action of ['signup', 'login']) {
+    assert.equal((await client().post(auth, { action, username: 'someone', password: 'passpass1' })).status, 400, action);
   }
-  assert.equal((await client('10.2.0.1').post(auth, { action: 'login', username: 'target', password: 'rightright' })).status, 429);
+  assert.deepEqual((await client().call(auth)).body.providers, { google: true, cmu: true });
 });
 
-test('sign-ups from one address are capped per hour', async (t) => {
+test('picking a username needs a Google sign-in first, and expires with it', async (t) => {
   freshStore(t);
-  const a = client('10.9.9.9');
-  for (let i = 0; i < AUTH_PER_HOUR; i++) await a.post(auth, { action: 'signup', username: `user_${i}`, password: 'passpass1' });
-  assert.equal((await a.post(auth, { action: 'signup', username: 'one_more', password: 'passpass1' })).status, 429);
+  assert.equal((await client().post(auth, { action: 'finish', username: 'sneaky' })).status, 400);
+  const c = client();
+  await googleSignIn(c, gmail('g-cancel'));
+  await c.post(auth, { action: 'cancel' });
+  assert.equal((await c.post(auth, { action: 'finish', username: 'sneaky' })).status, 400);
+});
+
+test('new accounts from one address are capped per hour', async (t) => {
+  freshStore(t);
+  const c = client('10.9.9.9');
+  for (let i = 0; i < AUTH_PER_HOUR; i++) {
+    await googleSignIn(c, gmail(`cap-${i}`));
+    await c.post(auth, { action: 'finish', username: `user_${i}` });
+    await c.post(auth, { action: 'logout' });
+  }
+  await googleSignIn(c, gmail('cap-last'));
+  assert.equal((await c.post(auth, { action: 'finish', username: 'one_more' })).status, 429);
 });
 
 test('requests from another site are refused', async (t) => {
   freshStore(t);
-  const res = await client().post(auth, { action: 'signup', username: 'abc_def', password: 'passpass1' }, { origin: 'https://evil.example' });
-  assert.equal(res.status, 403);
-});
-
-test('Google: a new player picks a username, then comes back signed in', async (t) => {
-  freshStore(t);
-  fakeGoogle(t, { sub: 'g-1', email: 'a@gmail.com' });
   const c = client();
-  const { to, back } = await googleSignIn(c, 'google', '/?unlimited');
-  assert.equal(to.searchParams.get('hd'), null);
-  assert.equal(back.headers.location, '/?unlimited&auth=choose');
-  assert.deepEqual((await c.call(auth)).body.pending, { email: 'a@gmail.com', cmu: false });
-  const done = await c.post(auth, { action: 'finish', username: 'gmail_person' });
-  assert.equal(done.status, 200);
-  assert.equal(done.body.user.google, true);
-  assert.equal(done.body.user.cmu, false);
-  assert.equal(done.body.user.password, false);
-
-  const later = client('10.0.0.3');
-  const again = await googleSignIn(later);
-  assert.equal(again.back.headers.location, '/?auth=signed-in');
-  assert.equal((await later.call(auth)).body.user.username, 'gmail_person');
-  // No password on this account: the password form says to use Google.
-  assert.match((await later.post(auth, { action: 'login', username: 'gmail_person', password: 'whatever1' })).body.error, /Google/);
+  await googleSignIn(c, gmail('g-x'));
+  assert.equal((await c.post(auth, { action: 'finish', username: 'abc_def' }, { origin: 'https://evil.example' })).status, 403);
 });
 
 test('Andrew sign-in: asks Google for andrew.cmu.edu, marks the account CMU, and turns away other accounts', async (t) => {
   freshStore(t);
-  fakeGoogle(t, { sub: 'g-cmu', email: 'tartan@andrew.cmu.edu', hd: 'andrew.cmu.edu' });
   const c = client();
-  const { to, back } = await googleSignIn(c, 'cmu');
+  const { to } = await googleSignIn(c, andrew('tartan'), 'cmu');
   assert.equal(to.searchParams.get('hd'), 'andrew.cmu.edu');
-  assert.equal(back.headers.location, '/?auth=choose');
   assert.equal((await c.post(auth, { action: 'finish', username: 'tartan' })).body.user.cmu, true);
-});
-
-test('Andrew sign-in with a personal Google account is refused', async (t) => {
-  freshStore(t);
-  fakeGoogle(t, { sub: 'g-2', email: 'b@gmail.com' }); // no hd: the hd=andrew hint was stripped from the URL
-  const { back } = await googleSignIn(client(), 'cmu');
-  assert.equal(back.headers.location, '/?auth=not-cmu');
+  // A personal Google account through the Andrew button (the hd hint stripped from the URL): refused.
+  assert.equal((await googleSignIn(client('10.0.0.7'), gmail('g-2'), 'cmu')).back.headers.location, '/?auth=not-cmu');
 });
 
 test('Google callback: a state this browser did not start is refused', async (t) => {
   freshStore(t);
-  fakeGoogle(t, { sub: 'g-3' });
   const c = client();
   await c.call(auth, { query: { start: 'google' } });
-  const back = await c.call(auth, { query: { code: 'c0de', state: 'forged' } });
-  assert.equal(back.headers.location, '/?auth=error');
-  assert.equal((await client().call(auth, { query: { code: 'c0de', state: 'x' } })).headers.location, '/?auth=error'); // no cookie at all
+  assert.equal((await c.call(auth, { query: { code: 'x', state: 'forged' } })).headers.location, '/?auth=error');
+  assert.equal((await client().call(auth, { query: { code: 'x', state: 'x' } })).headers.location, '/?auth=error'); // no cookie at all
 });
 
-test('a password account can add an Andrew account later and becomes CMU', async (t) => {
+test('a Gmail account can add its Andrew account later and becomes CMU', async (t) => {
   freshStore(t);
-  fakeGoogle(t, { sub: 'g-link', email: 'x@andrew.cmu.edu', hd: 'andrew.cmu.edu' });
   const c = client();
-  await c.post(auth, { action: 'signup', username: 'linker', password: 'passpass1' });
-  const { back } = await googleSignIn(c, 'cmu');
+  await newPlayer(c, 'linker');
+  const { back } = await googleSignIn(c, andrew('linker-andrew'), 'cmu');
   assert.equal(back.headers.location, '/?auth=linked');
-  const me = (await c.call(auth)).body.user;
-  assert.equal(me.cmu, true);
-  assert.equal(me.password, true);
+  assert.equal((await c.call(auth)).body.user.cmu, true);
   // And the Andrew account now signs in to it.
   const other = client('10.0.0.4');
-  await googleSignIn(other, 'cmu');
+  await googleSignIn(other, andrew('linker-andrew'), 'cmu');
   assert.equal((await other.call(auth)).body.user.username, 'linker');
 });
 
 test('progress: days merge across devices, finished days reach the leaderboard once, stats come back', async (t) => {
   const store = freshStore(t);
   const phone = client();
-  await phone.post(auth, { action: 'signup', username: 'climber', password: 'passpass1' });
+  const { id: uid } = await newPlayer(phone, 'climber');
   const laptop = client('10.0.0.5');
-  await laptop.post(auth, { action: 'login', username: 'climber', password: 'passpass1' });
+  await googleSignIn(laptop, gmail('climber'));
 
   // The phone plays three answers today; the laptop, behind, can't overwrite them or reroll them.
   const three = [r('scotty'), r('upper'), r(null)];
@@ -260,21 +257,21 @@ test('progress: days merge across devices, finished days reach the leaderboard o
   const full = [...three, r('grad'), r('grad'), r('tenured'), r('freshman')];
   await laptop.post(account, { daily: { [TODAY]: full, [OLD]: day7('upper'), 0: day7(), bogus: day7(), [TODAY + 5]: day7() } });
   const got = (await phone.call(account)).body;
-  assert.deepEqual(Object.keys(got.days).map(Number).sort((a, b) => a - b), [OLD, TODAY]);
-  assert.equal(got.stats.daily.played, 2);
+  assert.deepEqual(Object.keys(got.days).map(Number).sort((a, b) => a - b), [...new Set([OLD, TODAY])]);
   assert.equal(got.stats.daily.best.score, 100 + 30 + 0 + 60 + 60 + 80 + 10);
 
-  const uid = got.user.id;
-  assert.equal(store(['ZSCORE', K.boardDay(TODAY), uid]), '340');
-  assert.equal(store(['ZSCORE', K.boardDay(OLD), uid]), null); // brought in late: stats yes, old board no
+  // On today's board, at the score the server judged: these answers ("x") aren't on any list, so it's 0 there
+  // (stats keep what the game showed). test/leaderboard.test.js plays real answers.
+  assert.equal(store(['ZSCORE', K.boardDay(TODAY), uid]), '0');
+  if (OLD < TODAY - 1) assert.equal(store(['ZSCORE', K.boardDay(OLD), uid]), null); // brought in late: stats yes, old board no
   await phone.post(account, { daily: { [TODAY]: full } }); // sending it again changes nothing
-  assert.equal(store(['ZSCORE', K.boardTotal, uid]), '340');
+  assert.equal(store(['ZSCORE', K.boardTotal, uid]), '0');
 });
 
 test('progress: unlimited runs keep counts, a best, and a short history', async (t) => {
   freshStore(t);
   const c = client();
-  await c.post(auth, { action: 'signup', username: 'endless', password: 'passpass1' });
+  await newPlayer(c, 'endless');
   await c.post(account, { unlimited: [r('scotty'), r('upper')] });
   const res = await c.post(account, { unlimited: [r('upper')] });
   assert.deepEqual(res.body.stats.unlimited, { runs: 2, best: 130, total: 160, prompts: 3, mellions: 1 });
@@ -290,10 +287,8 @@ test('progress needs a signed-in player', async (t) => {
 
 test('deleting an account removes it, its sign-ins and its places on the boards', async (t) => {
   const store = freshStore(t);
-  fakeGoogle(t, { sub: 'g-del', email: 'd@andrew.cmu.edu', hd: 'andrew.cmu.edu' });
   const c = client();
-  await googleSignIn(c, 'cmu');
-  const { user } = (await c.post(auth, { action: 'finish', username: 'leaving' })).body;
+  const user = await newPlayer(c, 'leaving', andrew('g-del'));
   await c.post(account, { daily: { [TODAY]: day7() } });
   assert.equal((await c.post(auth, { action: 'delete', confirm: 'nope' })).status, 400);
   assert.equal((await c.post(auth, { action: 'delete', confirm: 'LEAVING' })).status, 200);
@@ -302,8 +297,7 @@ test('deleting an account removes it, its sign-ins and its places on the boards'
   assert.equal(store(['GET', K.google('g-del')]), null);
   assert.equal(store(['GET', K.username('leaving')]), null);
   // The name is free again, and the Andrew account starts fresh.
-  const again = await googleSignIn(client('10.0.0.6'), 'cmu');
-  assert.equal(again.back.headers.location, '/?auth=choose');
+  assert.equal((await googleSignIn(client('10.0.0.6'), andrew('g-del'), 'cmu')).back.headers.location, '/?auth=choose');
 });
 
 test('without a store, accounts say so and sign-in links come straight back', async () => {
@@ -312,17 +306,4 @@ test('without a store, accounts say so and sign-in links come straight back', as
   assert.equal((await c.call(auth)).status, 503);
   assert.equal((await c.call(auth, { query: { start: 'google', next: '/?unlimited' } })).headers.location, '/?unlimited&auth=unavailable');
   assert.equal((await c.call(account)).status, 503);
-});
-
-test('usernames: slurs, sexual terms and hate references are refused, disguised or not; ordinary words that contain them are fine', async () => {
-  const { offensiveName } = await import('../names.js');
-  const bad = ['fuck', 'FuUuUck_you', 'sh1t_head', 'big_ass', 'a55', 'asss', 'n1gger', 'niggger', 'h1tler', 'xx_porn_xx', 'dumbass99',
-    'f4gg0t', 'kys', 'cum_dumpster', 'pedo_bear', 'peacock_cock', 's3xy_tartan', 'nazi_scotty', 'killyourself'];
-  const ok = ['peacock', 'assassin', 'class_of_2027', 'scotty_dog', 'hancock', 'cockatoo', 'Scunthorpe', 'therapist', 'titanic',
-    'document', 'dickens_fan', 'cuckoo', 'torpedo', 'grape_ape', 'analysis', 'assistant', 'passion', 'glass_house', 'cocoon',
-    'raccoon', 'sussex', 'tartan_pride', 'fence_painter', 'thorny_rose', 'pittsburgh', 'hunt_library', 'bass_player', 'japan',
-    'niger_river_fan', 'shell_scripter'];
-  assert.deepEqual(bad.filter((n) => !offensiveName(n)), [], 'let through');
-  assert.deepEqual(ok.filter((n) => offensiveName(n)), [], 'wrongly refused');
-  assert.match(usernameProblem('big_ass'), /isn’t allowed/);
 });

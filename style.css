@@ -623,9 +623,6 @@ dialog.account { width: min(500px, calc(100vw - 32px)); overflow-y: auto; }
 .acct-providers { display: flex; flex-direction: column; gap: 10px; margin: 4px 0; }
 .acct-provider { text-align: center; text-decoration: none; }
 .account .fine-print { font-size: 0.95rem; }
-.acct-or { display: flex; align-items: center; gap: 10px; color: var(--muted); }
-.acct-or::before, .acct-or::after { content: ""; flex: 1; height: 2px; background: var(--hi); }
-.acct-modes { grid-template-columns: 1fr 1fr; }
 .account input:not([type="radio"]) { flex: none; }
 .account label[hidden], .account p[hidden] { display: none; }
 .acct-h { margin: 8px 0 0; font-family: var(--pixel); font-weight: 400; font-size: 0.6rem; color: var(--muted); text-transform: uppercase; }
@@ -638,5 +635,51 @@ dialog.account { width: min(500px, calc(100vw - 32px)); overflow-y: auto; }
 .acct-delete-row { display: flex; flex-direction: column; gap: 6px; padding-top: 8px; border-top: 2px solid var(--hi); }
 @media (max-width: 699px) {
   .hud-score .account-btn { margin-top: 4px; font-size: 0.5rem; max-width: 110px; }
-  .acct-modes { grid-template-columns: 1fr; }
 }
+
+/* ---- Leaderboards (board.js): the account dialog's look, with two tabs and a ranked list ---- */
+.hud-score .open-board { color: var(--gold); }
+.board .board-tabs { flex-direction: row; gap: 6px; }
+.board-tab { flex: 1; font-family: var(--pixel); font-size: 0.6rem; text-transform: uppercase; padding: 9px 8px 7px; border: 0; background: var(--well); color: var(--muted); cursor: pointer; }
+.board-tab[aria-selected="true"] { background: var(--gold); color: var(--edge); }
+.board-tab:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+.board .board-day-nav { flex-direction: row; align-items: center; justify-content: center; gap: 14px; font-family: var(--pixel); font-size: 0.65rem; }
+.board-day-nav .link-btn { text-decoration: none; color: var(--gold); padding: 2px 6px; }
+.board-day-nav .link-btn:disabled { color: var(--hi); cursor: default; }
+.board-rows { display: flex; flex-direction: column; gap: 4px; margin: 0; padding: 0; list-style: none; min-height: 0; }
+.board-row { display: grid; grid-template-columns: 2.4em 1fr auto; align-items: center; gap: 8px; padding: 5px 8px 3px; background: var(--well); font-size: 1.15rem; }
+.board-row.me { box-shadow: inset 3px 0 var(--gold); background: #1d1a10; }
+.board-rank { font-family: var(--pixel); font-size: 0.6rem; color: var(--muted); }
+.board-row.top1 .board-rank { color: var(--gold); }
+.board-row.top2 .board-rank { color: #d4d8de; }
+.board-row.top3 .board-rank { color: #d08a4a; }
+.board-name { display: flex; align-items: center; gap: 6px; min-width: 0; }
+.board-user { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.board-name .acct-cmu { font-size: 0.45rem; padding: 3px 4px 2px; }
+.board-you { font-family: var(--pixel); font-size: 0.45rem; color: var(--gold); text-transform: uppercase; }
+.board-score { color: var(--gold); white-space: nowrap; text-align: right; }
+.board-score small { color: var(--muted); font-size: 0.95rem; }
+.board-gap { text-align: center; color: var(--muted); line-height: 1; }
+.board #board-join .link-btn, .board-join .link-btn { color: var(--gold); font-size: 1.05rem; }
+@media (max-width: 699px) {
+  .board-row { font-size: 1.05rem; grid-template-columns: 2.2em 1fr auto; }
+  .board-score small { display: block; }
+}
+
+/* ---- After a game, signed out: the invitation onto the leaderboards (account.js suggestJoin) ---- */
+dialog.join { width: min(420px, calc(100vw - 32px)); }
+.join .join-body { text-align: center; }
+.join-trophy { margin: 0; font-size: 2.4rem; line-height: 1; }
+.join h2 { font-family: var(--pixel); font-weight: 400; font-size: 0.85rem; color: var(--gold); line-height: 1.6; }
+.join #join-text { font-size: 1.2rem; }
+.join .join-actions { justify-content: space-between; flex-wrap: wrap; gap: 8px 14px; }
+.join .join-actions .btn { margin-left: auto; }
+
+/* ---- The leaderboard in the results card (board.js showInlineBoard) ---- */
+.summary-board { margin-top: 18px; padding-top: 14px; border-top: 2px dashed var(--hi); display: flex; flex-direction: column; gap: 8px; }
+.summary-board[hidden] { display: none; }
+.summary-board-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.summary-board h2 { margin: 0; }
+.summary-board h2:focus { outline: none; }
+.summary-board-head .link-btn { color: var(--gold); font-size: 1.05rem; }
+.summary-board p { margin: 0; }

@@ -1,27 +1,25 @@
 // Vercel function: optional player accounts. Nothing in the game needs one; an account keeps a player's stats and
-// progress across devices, and will put them on the leaderboards.
+// progress across devices, and will put them on the leaderboards. Accounts are Google-only: a Google account, or an
+// Andrew account (Google Workspace, signed in through CMU's login page). There are no passwords.
 //   GET  /api/auth                       -> { user | null, pending: { email, cmu } | null, providers: { google, cmu } }
 //   GET  /api/auth?start=google|cmu&next=/path   -> off to Google (cmu: Andrew accounts only, through CMU's login page)
 //   GET  /api/auth?code=…&state=…        -> Google's way back: signs in, links Google to the signed-in account, or asks
 //                                           a new player to pick a username (?auth=choose on the game page)
-//   POST /api/auth { action: 'signup', username, password }   -> new account with a password
-//   POST /api/auth { action: 'login', username, password }
 //   POST /api/auth { action: 'finish', username }             -> a new Google/Andrew player picks their username
 //   POST /api/auth { action: 'cancel' }                       -> drop a Google sign-in that was waiting for a username
 //   POST /api/auth { action: 'logout' }
 //   POST /api/auth { action: 'delete', confirm: <username> }  -> the account and everything saved with it
 // Sessions are a random token in an HttpOnly cookie; the store keeps only its hash. See accounts.js for the keys.
 import { randomBytes, timingSafeEqual } from 'node:crypto';
-import { K, usernameKey, usernameProblem, passwordProblem, isCmuDomain } from '../accounts.js';
+import { K, usernameKey, usernameProblem, isCmuDomain } from '../accounts.js';
 import { limitKey } from '../reports.js';
 import { redis, storeReady, body, cookies, cookie, sameOrigin, sender } from './_lib.js';
 import {
-  hashPassword, checkPassword, startSession, clearCookie, currentUser, publicUser, toObject, token, tokenHash, newId,
+  startSession, clearCookie, currentUser, publicUser, toObject, token, tokenHash, newId,
   googleReady, googleUrl, googleClaims, safeNext, SESSION_COOKIE, PENDING_COOKIE, OAUTH_COOKIE, PENDING_TTL,
 } from './_auth.js';
 
-export const AUTH_PER_HOUR = 30; // sign-ups, sign-ins and username picks per address an hour
-export const FAILS_PER_HOUR = 10; // wrong passwords per username an hour
+export const AUTH_PER_HOUR = 30; // username picks (new accounts) per address an hour
 
 const go = (res, location, setCookies = []) => {
   if (setCookies.length) res.setHeader('Set-Cookie', setCookies);
@@ -60,7 +58,7 @@ async function status(req, res) {
   return res.status(200).json({
     user: me ? publicUser(me.uid, me.user) : null,
     pending: pending ? { email: pending.email, cmu: pending.cmu } : null,
-    providers: { password: true, google: googleReady(), cmu: googleReady() },
+    providers: { google: googleReady(), cmu: googleReady() },
   });
 }
 
@@ -98,7 +96,7 @@ async function callback(req, res) {
     await redis([['HSET', K.user(linked), ...profile]]);
     return go(res, back(next, 'signed-in'), [done, ...(me ? [] : [await startSession(req, linked)])]);
   }
-  if (me) { // signed in with a password: add this Google (or Andrew) account to it, which also marks it CMU
+  if (me) { // signed in already (say with a Gmail): add this Google or Andrew account to it, which also marks it CMU
     const [ok] = await redis([['SET', K.google(claims.sub), me.uid, 'NX']]);
     if (!ok) return fail('linked-elsewhere');
     await redis([['HSET', K.user(me.uid), 'google', claims.sub, ...profile], ['SADD', K.googles(me.uid), claims.sub]]);
@@ -111,34 +109,6 @@ async function callback(req, res) {
 }
 
 const nameTaken = { error: 'That username is taken. Try another.', field: 'username' };
-
-async function signup(req, res, b) {
-  const problem = usernameProblem(b.username) || passwordProblem(b.password, b.username);
-  if (problem) return res.status(400).json({ error: problem, field: usernameProblem(b.username) ? 'username' : 'password' });
-  if (await limited(req)) return res.status(429).json({ error: 'Too many tries. Try again in an hour.' });
-  const uid = await createUser(b.username, { pw: await hashPassword(b.password) });
-  if (!uid) return res.status(409).json(nameTaken);
-  res.setHeader('Set-Cookie', [await startSession(req, uid)]);
-  const [flat] = await redis([['HGETALL', K.user(uid)]]);
-  return res.status(200).json({ user: publicUser(uid, toObject(flat)) });
-}
-
-async function login(req, res, b) {
-  const wrong = { error: 'Wrong username or password.' };
-  if (typeof b.username !== 'string' || typeof b.password !== 'string' || b.username.length > 40 || b.password.length > 1000) return res.status(400).json(wrong);
-  if (await limited(req)) return res.status(429).json({ error: 'Too many tries. Try again in an hour.' });
-  const fails = limitKey('login-fail', usernameKey(b.username));
-  const [uid, failed] = await redis([['GET', K.username(b.username)], ['GET', fails]]);
-  if (Number(failed) >= FAILS_PER_HOUR) return res.status(429).json({ error: 'Too many wrong passwords for this account. Try again in an hour.' });
-  const [flat] = uid ? await redis([['HGETALL', K.user(uid)]]) : [null];
-  const user = toObject(flat);
-  if (!(await checkPassword(b.password, user.pw))) {
-    if (uid) await redis([['INCR', fails], ['EXPIRE', fails, 3600]]);
-    return res.status(401).json(user.google && !user.pw ? { error: 'This account signs in with Google. Use the Google button.' } : wrong);
-  }
-  res.setHeader('Set-Cookie', [await startSession(req, uid)]);
-  return res.status(200).json({ user: publicUser(uid, user) });
-}
 
 async function finish(req, res, b) {
   const pending = await pendingSignIn(req);
@@ -185,7 +155,7 @@ async function remove(req, res, b) {
   return res.status(200).json({ user: null, deleted: true });
 }
 
-const ACTIONS = { signup, login, finish, logout, delete: remove, cancel: null };
+const ACTIONS = { finish, logout, delete: remove, cancel: null };
 
 export default async function handler(req, res) {
   res.setHeader('Cache-Control', 'no-store');

@@ -5,7 +5,8 @@ import { mergeLearned } from './learned.js';
 import { roundCard, dayCard, shareImage, canShareSheet } from './share-card.js';
 import { STUDENT, SCOTTY, outlined } from './sprites.js';
 import { CONTACT_EMAIL, MAX_MESSAGE, validContact } from './reports.js';
-import { initAccount, saveDay, recordRun } from './account.js';
+import { initAccount, saveDay, recordRun, suggestJoin } from './account.js';
+import { showInlineBoard } from './board.js';
 import { ROUNDS, SECONDS, TIERS, TIER_ORDER, MISS, judge, dayNumber, dailyPrompts, randomPrompts, shareText } from './logic.js';
 
 const $ = (id) => document.getElementById(id);
@@ -85,8 +86,11 @@ function load() {
 function save() {
   if (unlimited) return;
   try { localStorage.setItem(saveKey, JSON.stringify(results)); } catch { /* private mode: progress just isn't kept */ }
-  saveDay(day, results.slice()); // signed in: the account keeps the day too (account.js; nothing happens without one)
+  lastSave = saveDay(day, withQuestions()); // signed in: the account keeps the day too (account.js; nothing happens without one)
 }
+let lastSave = null; // the account's copy of the game being saved: the end screen's leaderboard waits for it
+// The answers with each one's question, so the server can judge them again before they go on a leaderboard.
+const withQuestions = () => results.map((r, i) => ({ ...r, q: prompts[i]?.q }));
 // The prompt on screen and when its clock runs out, by the wall clock: a reload mid-prompt picks up the same prompt
 // with only the time that was left, not a fresh 25 seconds after reading the question. If the clock ran out while
 // the page was closed, that prompt is a miss. (Daily only: unlimited keeps nothing.)
@@ -935,6 +939,7 @@ function summary() {
   }));
   buildClimb();
   showDistribution(score);
+  showInlineBoard(lastSave); // the leaderboard for this game, in the results card (board.js)
   show('summary');
   renderPips();
   climbTo(finalHeight()); // stand at your final score's height
@@ -946,8 +951,15 @@ function stopRun() {
   if (!results.length) { jumpDown(); show('start'); renderPips(); return; }
   painter.reset();
   trackFinish();
-  recordRun(results.slice()); // signed in: the run counts toward the account's unlimited stats
+  lastSave = recordRun(withQuestions()); // signed in: the run counts toward the account's unlimited stats and its leaderboard
   summary();
+  invite();
+}
+// Just finished, signed out: once the climb has played out, an invitation onto the leaderboard (account.js; nothing
+// happens when signed in or with no account server). Not for an archive day: it's too late for that day's board.
+function invite() {
+  if (!unlimited && day < today - 1) return;
+  setTimeout(() => suggestJoin({ unlimited, score: total(), prompts: results.length, results: withQuestions() }), reduceMotion ? 300 : 1600);
 }
 
 $('subtitle').textContent = unlimited
@@ -986,7 +998,11 @@ $('sound').addEventListener('click', () => {
   setSound(!soundOn);
   if (!$('play').hidden) $('answer').focus(); // mid-prompt the clock is running: keep typing where you were
 });
-$('next').addEventListener('click', () => (finished() ? summary() : startRound()));
+$('next').addEventListener('click', () => {
+  if (!finished()) return startRound();
+  summary();
+  invite();
+});
 $('share').addEventListener('click', async () => {
   const text = shareText(label, results, location.origin + location.pathname + (unlimited ? '?unlimited' : ''), maxScore());
   try {

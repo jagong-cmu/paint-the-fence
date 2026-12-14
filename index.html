@@ -86,6 +86,7 @@
       </div>
       <button id="sound" class="hud-btn px-sm" type="button" aria-pressed="true" aria-label="Sound effects">SFX on</button>
       <button id="account-btn" class="hud-btn account-btn px-sm" type="button" hidden>Sign in</button>
+      <button id="board-btn" class="hud-btn account-btn open-board px-sm" type="button" hidden>Leaderboard</button>
     </div>
     <div class="hud-title">
       <h1 class="logo px">Mellion</h1>
@@ -160,6 +161,17 @@
             </section>
           </div>
         </div>
+        <!-- The board for the game just played (board.js): the top 10 and your own place. Hidden with no account server. -->
+        <section id="summary-board" class="summary-board" aria-labelledby="summary-board-title" hidden>
+          <div class="summary-board-head">
+            <h2 id="summary-board-title" tabindex="-1">Leaderboard</h2>
+            <button id="summary-board-all" class="link-btn" type="button">All leaderboards</button>
+          </div>
+          <p id="summary-board-sub" class="muted"></p>
+          <ol id="summary-board-rows" class="board-rows"></ol>
+          <p id="summary-board-status" class="muted" role="status">Loading…</p>
+          <p id="summary-board-join" class="muted board-join" hidden></p>
+        </section>
         <h2 class="recap-title">Round by round</h2>
         <ol id="recap" class="recap"></ol>
         <div class="share-row">
@@ -274,7 +286,7 @@
     </form>
   </dialog>
 
-  <!-- Optional accounts (account.js): sign in, pick a username after Google, and your stats. -->
+  <!-- Optional accounts (account.js): sign in with Google or an Andrew account, pick a username the first time, your stats. -->
   <dialog id="account" class="report account card px" aria-labelledby="account-title">
     <div class="acct-head">
       <h2 id="account-title">Sign in</h2>
@@ -283,29 +295,13 @@
     </div>
 
     <div id="acct-signin">
-      <p class="muted">Optional. An account keeps your stats and streak across devices, and puts you on the leaderboards when they open. You can always play without one.</p>
-      <div id="acct-providers" class="acct-providers" hidden>
+      <p class="muted">Optional. An account keeps your stats and streak across devices, and puts you on the daily and unlimited leaderboards. You can always play without one.</p>
+      <div id="acct-providers" class="acct-providers">
         <a id="acct-andrew" class="btn acct-provider" href="./api/auth?start=cmu">Sign in with Andrew ID</a>
         <a id="acct-google" class="btn btn-share acct-provider" href="./api/auth?start=google">Continue with Google</a>
-        <p class="muted fine-print">Andrew ID sign-in goes through CMU’s own login page and marks your account as CMU.</p>
+        <p class="muted fine-print">Andrew ID sign-in goes through CMU’s own login page and marks your account as CMU. New here? Either button creates your account: you’ll pick a username next.</p>
       </div>
-      <p id="acct-or" class="acct-or" hidden><span>or use a username</span></p>
-      <form id="acct-signin-form" novalidate>
-        <fieldset class="report-kinds acct-modes">
-          <legend class="sr-only">Sign in or create an account</legend>
-          <label><input id="acct-mode-login" type="radio" name="acct-mode" value="login" checked> I have an account</label>
-          <label><input id="acct-mode-signup" type="radio" name="acct-mode" value="signup"> I’m new: create one</label>
-        </fieldset>
-        <label for="acct-username">Username</label>
-        <input id="acct-username" class="px-sm" autocomplete="username" autocapitalize="off" spellcheck="false" maxlength="20">
-        <label for="acct-password">Password</label>
-        <input id="acct-password" class="px-sm" type="password" autocomplete="current-password" maxlength="200">
-        <p id="acct-password-hint" class="muted fine-print" hidden>At least 8 characters. There’s no email on a username account, so a lost password can’t be reset: keep it somewhere safe.</p>
-        <p id="acct-status" class="muted" role="status"></p>
-        <div class="report-actions">
-          <button id="acct-submit" class="btn" type="submit">Sign in</button>
-        </div>
-      </form>
+      <p id="acct-status" class="muted" role="status"></p>
     </div>
 
     <div id="acct-choose" hidden>
@@ -339,6 +335,48 @@
         <input id="acct-delete-confirm" class="px-sm" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="20">
         <button id="acct-delete-go" class="btn" type="button">Delete forever</button>
       </div>
+    </div>
+  </dialog>
+
+  <!-- After a finished game, signed out (account.js suggestJoin): an invitation onto the leaderboards. -->
+  <dialog id="join" class="report account join card px" aria-labelledby="join-title" aria-describedby="join-text">
+    <div class="join-body">
+      <p class="join-trophy" aria-hidden="true">🏆</p>
+      <h2 id="join-title">Get on the leaderboard</h2>
+      <p id="join-text"></p>
+      <div class="acct-providers">
+        <a id="join-andrew" class="btn acct-provider" href="./api/auth?start=cmu">Sign in with Andrew ID</a>
+        <a id="join-google" class="btn btn-share acct-provider" href="./api/auth?start=google">Continue with Google</a>
+      </div>
+      <p class="muted fine-print">Takes a few seconds: you’ll pick a username next. Playing without an account is always fine.</p>
+      <div class="report-actions join-actions">
+        <button id="join-never" class="link-btn" type="button">Don’t ask again</button>
+        <button id="join-board" class="link-btn" type="button">See the leaderboard</button>
+        <button id="join-later" class="btn" type="button">Not now</button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Leaderboards (board.js): today's climb (or an earlier one) and the best unlimited runs. Anyone can look. -->
+  <dialog id="board" class="report account board card px" aria-labelledby="board-title">
+    <div class="acct-head">
+      <h2 id="board-title">Leaderboard</h2>
+      <button id="board-close" class="link-btn acct-x" type="button" aria-label="Close">Close</button>
+    </div>
+    <div id="board-tabs" class="board-tabs" role="tablist" aria-label="Which leaderboard">
+      <button id="board-tab-daily" class="board-tab" type="button" role="tab" aria-selected="true" aria-controls="board-panel">Daily</button>
+      <button id="board-tab-unlimited" class="board-tab" type="button" role="tab" aria-selected="false" aria-controls="board-panel">Unlimited ∞</button>
+    </div>
+    <div id="board-panel" class="board-panel" role="tabpanel">
+      <div id="board-day-nav" class="board-day-nav">
+        <button id="board-prev" class="link-btn" type="button" aria-label="Previous day">◀</button>
+        <span id="board-day" aria-live="polite"></span>
+        <button id="board-next" class="link-btn" type="button" aria-label="Next day">▶</button>
+      </div>
+      <p id="board-sub" class="muted fine-print"></p>
+      <ol id="board-rows" class="board-rows"></ol>
+      <p id="board-status" class="muted" role="status"></p>
+      <p id="board-join" class="muted" hidden></p>
     </div>
   </dialog>
 
