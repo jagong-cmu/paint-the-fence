@@ -8,6 +8,7 @@ import { K } from '../accounts.js';
 import { verifiedScore, promptsFor, rankRows, runRepeats, questionsOf, BOARD_SIZE } from '../leaderboard.js';
 import { LEARNED_KEY } from '../learned.js';
 import { scheduleKey } from '../schedule.js';
+import { BANK_KEY } from '../bank.js';
 import { createMemRedis } from '../scripts/mem-redis.js';
 
 process.env.GOOGLE_CLIENT_ID = 'client-id';
@@ -207,4 +208,15 @@ test('a player below the top rows sees their own place under them; a deleted acc
 test('without a store the boards say so', async () => {
   useLocalStore(null);
   assert.equal((await client().board({ board: 'daily' })).status, 503);
+});
+
+test('daily board: an answer the admin moved to another rarity on the admin page counts at its new rarity', async (t) => {
+  const store = freshStore(t);
+  const p = SET[0];
+  const name = [].concat(p.freshman ?? p.tryhard ?? p.upper)[0].split('|')[0].trim();
+  store(['HSET', BANK_KEY, p.q, JSON.stringify({ tier: { [name]: 'grad' } })]);
+  const ann = await player('ann');
+  const day = SET.map((x, i) => (i === 0 ? { tier: 'grad', answer: name, points: TIERS.grad.points, gem: gem(x), q: x.q } : real(x)));
+  await ann.post(account, { daily: { [TODAY]: day } });
+  assert.equal((await ann.board({ board: 'daily' })).body.me.score, sum(day));
 });

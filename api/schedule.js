@@ -1,6 +1,7 @@
 // Vercel function for hand-picked daily climbs (see schedule.js).
 //   GET  /api/schedule?day=N             public, for days that have started: { day, picks: [q...] | null, set: [q x7] }
-//                                        (set is the day's whole climb: its picks plus fills that avoid recent days)
+//                                        (set is the day's whole climb: its picks plus fills that avoid recent days and
+//                                        questions the admin took out of the bank, api/bank.js)
 //   GET  /api/schedule?from=A&to=B       admin: { days: { N: [q...] } } for picked days in the range
 //   GET  /api/schedule?check=1           admin: { ok: true } (the admin page's unlock)
 //   POST /api/schedule { day, picks }    admin: save a day's picks (question texts, up to 7)
@@ -11,6 +12,7 @@ import { createHash, timingSafeEqual } from 'node:crypto';
 import PROMPTS from '../prompts.js';
 import { dayNumber } from '../logic.js';
 import { cleanPicks, publicDay, daySet, MAX_RANGE, scheduleKey as key } from '../schedule.js';
+import { BANK_KEY, decodeEdits, retired } from '../bank.js';
 
 const URL_ = process.env.KV_REST_API_URL ?? process.env.UPSTASH_REDIS_REST_URL;
 const TOKEN = process.env.KV_REST_API_TOKEN ?? process.env.UPSTASH_REDIS_REST_TOKEN;
@@ -60,10 +62,10 @@ export default async function handler(req, res) {
       if (!publicDay(day, dayNumber(new Date()))) return res.status(400).json({ error: 'bad day' });
       // Every day up to this one, since each day's fills depend on what the days before it played.
       const span = Array.from({ length: day }, (_, i) => i + 1);
-      const [got] = await redis([['MGET', ...span.map(key)]]);
+      const [got, bank] = await redis([['MGET', ...span.map(key)], ['HGETALL', BANK_KEY]]);
       const picked = {};
       span.forEach((d, i) => { const picks = cleanPicks(parse(got[i]), QUESTIONS); if (picks) picked[d] = picks; });
-      return res.status(200).json({ day, picks: picked[day] ?? null, set: daySet(PROMPTS, day, picked) });
+      return res.status(200).json({ day, picks: picked[day] ?? null, set: daySet(PROMPTS, day, picked, retired(decodeEdits(bank))) });
     }
     if (req.method === 'POST') {
       const body = typeof req.body === 'string' ? parse(req.body) : req.body;

@@ -11,6 +11,7 @@ import { cleanReport, cleanSuggestion, rateKey, SUGGEST_PER_HOUR, limitKey, REPO
 import { listed, SHOW, sender } from '../api/reports.js';
 import PROMPTS from '../prompts.js';
 import { cleanPicks, publicDay, daySet, MAX_RANGE, scheduleKey } from '../schedule.js';
+import { BANK_KEY, decodeEdits, retired, nextEdit, saveCommands } from '../bank.js';
 import { cleanEvent, eventCommands, statsQuery } from '../stats.js';
 import { createMemRedis } from './mem-redis.js';
 import { useLocalStore } from '../api/_lib.js';
@@ -103,7 +104,7 @@ async function schedule(req, res, url) {
   }
   if (req.method === 'GET') {
     const day = Number(p.day);
-    return publicDay(day, dayNumber(new Date())) ? send(200, { day, picks: picked.get(day) ?? null, set: daySet(PROMPTS, day, Object.fromEntries(picked)) }) : send(400, { error: 'bad day' });
+    return publicDay(day, dayNumber(new Date())) ? send(200, { day, picks: picked.get(day) ?? null, set: daySet(PROMPTS, day, Object.fromEntries(picked), retired(bankEdits())) }) : send(400, { error: 'bad day' });
   }
   if (req.method === 'POST') {
     let body = '';
@@ -214,6 +215,23 @@ async function learned(req, res, url) {
   }
   return send(admin ? 405 : 401, { error: 'not allowed' });
 }
+// Stand-in for api/bank.js: the admin's edits to the question bank, in the in-memory store.
+const bankEdits = () => decodeEdits(memRedis(['HGETALL', BANK_KEY]));
+async function bank(req, res) {
+  const send = (status, b) => res.writeHead(status, { 'Content-Type': 'application/json', 'Cache-Control': 'no-store' }).end(JSON.stringify(b));
+  const admin = req.headers['x-admin-key'] != null;
+  if (admin && req.headers['x-admin-key'] !== ADMIN) return send(401, { error: 'wrong password' });
+  if (req.method === 'GET') return send(200, { edits: bankEdits() });
+  if (req.method !== 'POST' || !admin) return send(admin ? 405 : 401, { error: 'not allowed' });
+  let raw = '';
+  for await (const chunk of req) raw += chunk;
+  let b;
+  try { b = JSON.parse(raw); } catch { b = null; }
+  const next = nextEdit(b, PROMPTS.find((p) => p.q === b?.q), bankEdits()[b?.q], dayNumber(new Date()));
+  if (next.error) return send(400, { error: next.error });
+  saveCommands(next).forEach(memRedis);
+  return send(200, next);
+}
 function stats(req, res, url) {
   const send = (status, b) => res.writeHead(status, { 'Content-Type': 'application/json', 'Cache-Control': 'no-store' }).end(JSON.stringify(b));
   if (req.headers['x-admin-key'] !== ADMIN) return send(401, { error: 'wrong password' });
@@ -237,6 +255,7 @@ async function handle(req, res) {
   if (url.pathname === '/api/event') return event(req, res);
   if (url.pathname === '/api/stats') return stats(req, res, url);
   if (url.pathname === '/api/learned') return learned(req, res, url);
+  if (url.pathname === '/api/bank') return bank(req, res);
   if (url.pathname === '/api/auth') {
     if (FAKE_GOOGLE) { // send the browser to /fake-google instead of Google
       const setHeader = res.setHeader.bind(res);

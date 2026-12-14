@@ -2,6 +2,7 @@ import PROMPTS from './prompts.js';
 import { createPainter } from './paint.js';
 import { BUCKETS, bucketLabel, bucketOf, standing } from './scores.js';
 import { mergeLearned } from './learned.js';
+import { applyEdits, retired, inPlay } from './bank.js';
 import { roundCard, dayCard, shareImage, canShareSheet } from './share-card.js';
 import { STUDENT, SCOTTY, outlined } from './sprites.js';
 import { CONTACT_EMAIL, MAX_MESSAGE, validContact } from './reports.js';
@@ -22,13 +23,15 @@ const saveKey = `ptf-day-${day}`;
 // prompts keep coming, in sets that are mostly CMU, without repeats until the bank runs out, until the player stops.
 const prompts = unlimited ? [] : dailyPrompts(PROMPTS, day);
 const seen = new Set();
+let gone = {}; // questions the admin took out of the bank: { q: from day } (bank.js)
 function promptFor(n) {
   while (unlimited && n >= prompts.length) {
-    let pool = PROMPTS.filter((p) => !seen.has(p));
+    const bank = PROMPTS.filter((p) => inPlay(p, gone, today));
+    let pool = bank.filter((p) => !seen.has(p));
     if (pool.length < ROUNDS * 2) { // the whole bank has been played: start over, but not with the last few
       seen.clear();
       prompts.slice(-ROUNDS).forEach((p) => seen.add(p));
-      pool = PROMPTS.filter((p) => !seen.has(p));
+      pool = bank.filter((p) => !seen.has(p));
     }
     for (const p of randomPrompts(pool)) { prompts.push(p); seen.add(p); }
   }
@@ -1211,11 +1214,14 @@ async function fetchJson(url) {
   const onDaysChanged = (days) => {
     if (!unlimited && days.includes(day) && $('play').hidden && $('reveal').hidden) location.reload();
   };
-  const [sched, learned, moved] = await Promise.all([
+  const [sched, learned, moved, bank] = await Promise.all([
     unlimited ? null : fetchJson(`./api/schedule?day=${day}`),
     fetchJson('./api/learned'),
     initAccount({ onDaysChanged }),
+    fetchJson('./api/bank'),
   ]);
+  applyEdits(PROMPTS, bank?.edits); // the admin's edits to the bank: respelled, moved and removed answers (bank.js)
+  gone = retired(bank?.edits);
   mergeLearned(PROMPTS, learned?.answers); // answers the admin added, at their rarity (learned.js)
   // The server's set counts hand-picked days, which shift the automatic days after them (logic.js).
   const set = (sched?.set ?? []).map((q) => PROMPTS.find((p) => p.q === q)).filter(Boolean);
