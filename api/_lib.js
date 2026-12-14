@@ -11,6 +11,7 @@ export const useLocalStore = (run) => { local = run; };
 export const storeReady = () => Boolean(local || (URL_ && TOKEN));
 
 export async function redis(commands) {
+  if (!commands.length) return []; // Upstash refuses an empty pipeline (an empty leaderboard asks for no details)
   if (local) return commands.map((c) => local(c));
   const res = await fetch(`${URL_}/pipeline`, {
     method: 'POST',

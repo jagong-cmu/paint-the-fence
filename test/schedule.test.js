@@ -89,6 +89,14 @@ test('schedule: prompts with more answers come back sooner; none waits past the 
   assert.ok(days.every((s) => s.length === ROUNDS && new Set(s).size === ROUNDS && s.filter((p) => p.pgh).length === 1));
 });
 
+test('schedule: a question taken out of the bank leaves play from its day on; the days before stay as they were', () => {
+  const before = dailySchedule(PROMPTS, 40);
+  const gone = before[19][0].q; // played on day 20
+  const after = dailySchedule(PROMPTS, 40, { 30: [gone] }, { [gone]: 21 });
+  assert.deepEqual(after.slice(0, 20).map((s) => s.map((p) => p.q)), before.slice(0, 20).map((s) => s.map((p) => p.q)));
+  assert.ok(after.slice(20).every((s) => s.length === ROUNDS && s.every((p) => p.q !== gone)), 'not even when picked for a later day');
+});
+
 test('schedule: answer weights step up with the answer count', () => {
   const withN = (n) => ({ q: 'x', freshman: Array.from({ length: n }, (_, i) => `a${i}`) });
   assert.equal(answerCount({ q: 'x', freshman: ['a', 'b'], scotty: 'c' }), 3);

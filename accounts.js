@@ -4,11 +4,9 @@
 import { ROUNDS, TIERS } from './logic.js';
 import { offensiveName } from './names.js';
 
-// ---- Usernames and passwords ----
+// ---- Usernames (accounts sign in with Google only; the username is what other players see) ----
 export const USERNAME_MIN = 3;
 export const USERNAME_MAX = 20;
-export const PASSWORD_MIN = 8;
-export const PASSWORD_MAX = 200;
 const USERNAME = /^[A-Za-z0-9_]+$/;
 // Names a player could use to pass for the game itself (they will show on the leaderboard).
 const RESERVED = new Set(['admin', 'administrator', 'mellion', 'scotty', 'moderator', 'mod', 'staff', 'support', 'root', 'system', 'cmu', 'carnegiemellon', 'anonymous', 'guest', 'null', 'undefined', 'me', 'you']);
@@ -22,13 +20,6 @@ export function usernameProblem(name) {
   if (!USERNAME.test(name)) return 'Use letters, numbers and _ only.';
   if (RESERVED.has(usernameKey(name).replace(/_/g, ''))) return 'That username is reserved. Try another.';
   if (offensiveName(name)) return 'That username isn’t allowed. Pick something else.'; // names.js: it will be shown on public leaderboards
-  return '';
-}
-
-export function passwordProblem(password, username = '') {
-  if (typeof password !== 'string' || password.length < PASSWORD_MIN) return `Passwords need at least ${PASSWORD_MIN} characters.`;
-  if (password.length > PASSWORD_MAX) return `Passwords can be at most ${PASSWORD_MAX} characters.`;
-  if (username && password.toLowerCase() === String(username).toLowerCase()) return 'Your password can’t be your username.';
   return '';
 }
 
@@ -129,7 +120,7 @@ export function computeStats(days, today, unlimited = {}) {
 
 // ---- Store keys (Upstash Redis). The leaderboard sets are filled now so the board has history from day one. ----
 export const K = {
-  user: (uid) => `mellion:user:${uid}`, // hash: name, created, pw?, google?, email?, cmu?
+  user: (uid) => `mellion:user:${uid}`, // hash: name, created, google, email, cmu?
   username: (name) => `mellion:username:${usernameKey(name)}`, // -> uid
   google: (sub) => `mellion:google:${sub}`, // -> uid
   googles: (uid) => `mellion:googles:${uid}`, // set of the Google accounts (subs) that sign in to uid: a Gmail, then an Andrew one

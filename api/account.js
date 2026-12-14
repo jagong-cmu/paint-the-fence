@@ -4,13 +4,17 @@
 //        -> saves each day's answers so far (the game sends today's after every answer, and on sign-in every day this
 //           device has), keeping whichever copy got further (mergeDay); answers { days: { day: kept } }
 //   POST /api/account { unlimited: results }   -> one finished unlimited run; answers { stats }
+// Each answer the game sends may carry its prompt's question (q), which the server uses to judge it again.
 // Leaderboard sets are filled as games finish: a daily game counts on its day's board only when it finishes within a
-// day of that daily climb (so old games brought in from a device count for stats, not for past boards).
+// day of that daily climb (so old games brought in from a device count for stats, not for past boards). The boards
+// get the score the server works out by judging every answer again (leaderboard.js), not the one the game sent.
 import { dayNumber } from '../logic.js';
 import { K, KEEP_RUNS, cleanDay, cleanRun, complete, computeStats, dayScore, mergeDay, validDay } from '../accounts.js';
+import { verifiedScore, promptsFor, questionsOf, runRepeats } from '../leaderboard.js';
 import { limitKey } from '../reports.js';
 import { redis, storeReady, body, sameOrigin } from './_lib.js';
 import { currentUser, publicUser, toObject } from './_auth.js';
+import { liveBank, daySetQuestions } from './_bank.js';
 
 export const MAX_DAYS_PER_POST = 400;
 export const RUNS_PER_HOUR = 120;
@@ -33,41 +37,51 @@ async function snapshot(uid) {
 async function saveDays(uid, incoming) {
   const today = dayNumber(new Date());
   const entries = Object.entries(incoming).slice(0, MAX_DAYS_PER_POST)
-    .map(([d, r]) => [Number(d), cleanDay(r)])
+    .map(([d, r]) => [Number(d), cleanDay(r), questionsOf(r)])
     .filter(([d, r]) => validDay(d, today) && r);
   if (!entries.length) return {};
   const [flat] = await redis([['HGETALL', K.days(uid)]]);
   const stored = parseDays(flat);
   const kept = {};
   const writes = [];
-  for (const [d, r] of entries) {
+  let bank = null;
+  for (const [d, r, qs] of entries) {
     const before = stored[d];
     const after = mergeDay(before, r);
     kept[d] = after;
     if (after === before) continue;
     writes.push(['HSET', K.days(uid), String(d), JSON.stringify(after)]);
     if (complete(after) && !complete(before) && Math.abs(d - today) <= 1) {
-      writes.push(['ZADD', K.boardDay(d), 'NX', dayScore(after), uid], ['ZINCRBY', K.boardTotal, dayScore(after), uid]);
+      bank ??= await liveBank();
+      const score = verifiedScore(after, promptsFor(after, after === r ? qs : [], bank, await daySetQuestions(d)));
+      writes.push(['ZADD', K.boardDay(d), 'NX', score, uid], ['ZINCRBY', K.boardTotal, score, uid]);
     }
   }
   if (writes.length) await redis(writes);
   return kept;
 }
 
-async function saveRun(uid, results) {
+async function saveRun(uid, results, qs) {
   const score = dayScore(results);
   const run = { at: Date.now(), score, prompts: results.length, tiers: results.map((r) => r.tier ?? 'miss') };
-  await redis([
+  const bank = await liveBank();
+  const board = verifiedScore(results, promptsFor(results, qs, bank), runRepeats(results.length, bank.length));
+  const best = (await redis([
     ['LPUSH', K.runs(uid), JSON.stringify(run)],
     ['LTRIM', K.runs(uid), 0, KEEP_RUNS - 1],
     ['HINCRBY', K.unlimited(uid), 'runs', 1],
     ['HINCRBY', K.unlimited(uid), 'points', score],
     ['HINCRBY', K.unlimited(uid), 'prompts', results.length],
     ['HINCRBY', K.unlimited(uid), 'mellions', results.filter((r) => r.tier === 'scotty').length],
-    ['ZADD', K.boardUnlimited, 'GT', score, uid],
-  ]);
-  const [best] = await redis([['ZSCORE', K.boardUnlimited, uid]]);
-  await redis([['HSET', K.unlimited(uid), 'best', String(Number(best) || score)]]);
+    ['HGET', K.unlimited(uid), 'best'],
+  ])).at(-1);
+  const writes = [];
+  if (score > (Number(best) || 0)) writes.push(['HSET', K.unlimited(uid), 'best', String(score)]);
+  if (board > 0) { // the unlimited board keeps each player's best run, as the server scored it, and its length
+    const [better] = await redis([['ZADD', K.boardUnlimited, 'GT', 'CH', board, uid]]);
+    if (better) writes.push(['HSET', K.unlimited(uid), 'boardPrompts', String(results.length)]);
+  }
+  if (writes.length) await redis(writes);
 }
 
 export default async function handler(req, res) {
@@ -89,7 +103,7 @@ export default async function handler(req, res) {
       const rate = limitKey('runs', me.uid);
       const [n] = await redis([['INCR', rate], ['EXPIRE', rate, 3600]]);
       if (n > RUNS_PER_HOUR) return res.status(429).json({ error: 'too many runs, try again later' });
-      await saveRun(me.uid, results);
+      await saveRun(me.uid, results, questionsOf(b.unlimited));
       return res.status(200).json({ stats: (await snapshot(me.uid)).stats });
     }
     return res.status(400).json({ error: 'bad request' });

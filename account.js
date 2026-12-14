@@ -1,9 +1,10 @@
-// Optional accounts, in the browser: the Account button in the HUD, its dialog (sign in, create an account, pick a
-// username after Google, your stats), and keeping this device's saved days in step with the account.
+// Optional accounts, in the browser: the Account button in the HUD, its dialog (sign in with Google or an Andrew
+// account, pick a username the first time, your stats), and keeping this device's saved days in step with the account.
 // Nothing here is needed to play: with no account, or no account server (GitHub Pages, an outage), the button just
-// isn't shown and the game is exactly as before. The server side is api/auth.js and api/account.js.
+// isn't shown and the game is exactly as before. Google is the only way in, so no Google set-up means no button. The server side is api/auth.js and api/account.js.
 import { TIERS } from './logic.js';
-import { mergeDay, cleanDay, usernameProblem, passwordProblem } from './accounts.js';
+import { mergeDay, cleanDay, usernameProblem } from './accounts.js';
+import { initBoard, goToBoard, showInlineBoard } from './board.js';
 
 const $ = (id) => document.getElementById(id);
 const DAY_KEY = /^ptf-day-(\d+)$/; // how game.js saves each daily climb
@@ -76,12 +77,12 @@ async function sync() {
 }
 
 // The game saved a daily answer: keep the account up to date (silently; a failure is fixed by the next sync).
+// Resolves once it's saved, so the end screen's leaderboard can wait for the last answer.
 export async function saveDay(day, results) {
   await settled;
   if (!me || !results.length) return;
-  api('./api/account', { method: 'POST', body: { daily: { [day]: results } }, keepalive: true }).then((r) => {
-    if (r.ok && results.length === 7) refresh();
-  });
+  const r = await api('./api/account', { method: 'POST', body: { daily: { [day]: results } }, keepalive: true });
+  if (r.ok && results.length === 7) refresh();
 }
 // An unlimited run ended.
 export async function recordRun(results) {
@@ -95,6 +96,33 @@ async function refresh() {
   if (got.ok) { snapshot = got.data; render(); }
 }
 
+// ---- After a game, signed out: a popup inviting the player onto the leaderboards ----
+// A finished daily climb is saved on this device, so signing in afterwards brings it into the account and onto the
+// day's board (sync). An unlimited run isn't saved anywhere, so the popup keeps it here while the player goes off to
+// Google, and the account picks it up when they come back (sendHeldRun).
+const JOIN_OFF = 'mellion-join-off'; // "Don't ask again"
+const HELD_RUN = 'mellion-held-run';
+const HOLD_FOR = 30 * 60 * 1000; // long enough to sign in and pick a username
+let joinRun = null;
+export async function suggestJoin({ unlimited = false, score = 0, prompts = 0, results = [] } = {}) {
+  await settled;
+  if (!available || !providers.google || me || pending) return;
+  try { if (localStorage.getItem(JOIN_OFF) === '1') return; } catch { /* private mode: ask */ }
+  joinRun = unlimited ? results : null;
+  $('join-text').textContent = unlimited
+    ? `You climbed ${score} ft in ${prompts} prompt${prompts === 1 ? '' : 's'}. Create a free account and this run goes on the unlimited leaderboard.`
+    : `You climbed ${score} ft today. Create a free account and your score goes on today’s leaderboard, with your streak saved on every device.`;
+  $('join-andrew').href = signInUrl('cmu');
+  $('join-google').href = signInUrl('google');
+  if (!$('join').open) { from = document.activeElement; $('join').showModal(); }
+  $('join-andrew').focus();
+}
+async function sendHeldRun() {
+  let held = null;
+  try { held = JSON.parse(localStorage.getItem(HELD_RUN)); localStorage.removeItem(HELD_RUN); } catch { /* nothing held */ }
+  if (held?.results?.length && Date.now() - held.at < HOLD_FOR) await recordRun(held.results);
+}
+
 // ---- The HUD button, the end screen's line, and the dialog ----
 const nextPage = () => {
   const p = new URLSearchParams(location.search);
@@ -106,20 +134,21 @@ const signInUrl = (provider) => `./api/auth?start=${provider}&next=${encodeURICo
 
 function render() {
   const btn = $('account-btn');
-  btn.hidden = !available;
+  btn.hidden = !available || !providers.google;
   btn.textContent = me ? me.username : 'Sign in';
   btn.classList.toggle('signed-in', Boolean(me));
   btn.setAttribute('aria-label', me ? `Your account: ${me.username}${me.cmu ? ', CMU' : ''}` : 'Sign in or create an account (optional)');
   btn.title = me ? 'Your stats' : 'Optional: save your stats across devices';
   for (const line of document.querySelectorAll('.account-line')) {
-    line.hidden = !available;
+    line.hidden = !available || !providers.google;
     if (me) {
       line.textContent = `Saved to your account, ${me.username}. `;
-      line.append(link('See your stats', () => open('profile')));
+      line.append(link('See your stats', () => open('profile')), ' · ', link('Leaderboard', goToBoard));
     } else {
-      line.replaceChildren(link('Sign in', () => open('signin')), ' (optional) to keep your stats and streak, and to be on the leaderboards when they open.');
+      line.replaceChildren(link('Sign in', () => open('signin')), ' (optional) to keep your stats and streak and get on the ', link('leaderboards', goToBoard), '.');
     }
   }
+  for (const b of document.querySelectorAll('.open-board')) b.hidden = !available || !providers.google; // the boards live on the account server
   if ($('account').open) fill();
 }
 function link(text, onClick) {
@@ -132,11 +161,10 @@ function link(text, onClick) {
 }
 
 let view = 'signin';
-let mode = 'login'; // the password form: 'login' or 'signup'
 function show(v) {
   view = v;
   for (const id of ['acct-signin', 'acct-choose', 'acct-profile']) $(id).hidden = id !== `acct-${v}`;
-  $('account-title').textContent = { signin: mode === 'signup' ? 'Create an account' : 'Sign in', choose: 'Pick a username', profile: me?.username ?? 'Your account' }[v];
+  $('account-title').textContent = { signin: 'Sign in', choose: 'Pick a username', profile: me?.username ?? 'Your account' }[v];
   fill();
 }
 function say(id, text, field) {
@@ -146,15 +174,8 @@ function say(id, text, field) {
 
 function fill() {
   if (view === 'signin') {
-    $('acct-providers').hidden = !providers.google;
-    $('acct-or').hidden = !providers.google;
     $('acct-andrew').href = signInUrl('cmu');
     $('acct-google').href = signInUrl('google');
-    $('acct-mode-signup').checked = mode === 'signup';
-    $('acct-mode-login').checked = mode === 'login';
-    $('acct-password').autocomplete = mode === 'signup' ? 'new-password' : 'current-password';
-    $('acct-submit').textContent = mode === 'signup' ? 'Create account' : 'Sign in';
-    $('acct-password-hint').hidden = mode !== 'signup';
   }
   if (view === 'choose') $('acct-choose-who').textContent = pending ? `Signed in with ${pending.cmu ? 'your Andrew account' : 'Google'}${pending.email ? ` (${pending.email})` : ''}. One last step: the name other players will see.` : '';
   if (view === 'profile' && me) drawProfile();
@@ -172,8 +193,7 @@ function stat(label, value) {
 }
 function drawProfile() {
   $('acct-cmu-badge').hidden = !me.cmu;
-  const ways = [me.google ? (me.cmu ? 'your Andrew account' : 'Google') : null, me.password ? 'a password' : null].filter(Boolean);
-  $('acct-how').textContent = `Signs in with ${ways.join(' or ')}${me.email ? ` (${me.email})` : ''}.`;
+  $('acct-how').textContent = `Signs in with ${me.cmu ? 'your Andrew account' : 'Google'}${me.email ? ` (${me.email})` : ''}.`;
   $('acct-link-andrew').hidden = me.cmu || !providers.google;
   $('acct-link-andrew').href = signInUrl('cmu');
   const s = snapshot?.stats;
@@ -205,7 +225,7 @@ export function open(v = me ? 'profile' : pending ? 'choose' : 'signin', message
   if (!$('account').open) $('account').showModal();
   show(v);
   if (message) say(v === 'profile' ? 'acct-profile-status' : v === 'choose' ? 'acct-choose-status' : 'acct-status', message);
-  if (v === 'signin') $('acct-username').focus();
+  if (v === 'signin') $('acct-andrew').focus();
   if (v === 'choose') $('acct-choose-name').focus();
   if (v === 'profile') { $('acct-close').focus(); refresh(); }
 }
@@ -217,7 +237,11 @@ async function signedIn(user) {
   show('profile');
   const changed = await sync();
   if (changed.length) opts.onDaysChanged(changed);
+  await sendHeldRun();
+  redrawBoard();
 }
+// The end screen's leaderboard, drawn again when who is signed in changes (your row, the line under it).
+const redrawBoard = () => { if (!$('summary').hidden) showInlineBoard(); };
 
 function wire() {
   $('account-btn').addEventListener('click', () => open());
@@ -227,31 +251,6 @@ function wire() {
     const r = $('account').getBoundingClientRect();
     if (e.target === $('account') && (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom)) $('account').close();
   });
-  for (const radio of document.querySelectorAll('input[name="acct-mode"]')) {
-    radio.addEventListener('change', () => { mode = radio.value; $('acct-status').textContent = ''; show('signin'); });
-  }
-
-  $('acct-signin-form').addEventListener('submit', async (e) => {
-    e.preventDefault();
-    const username = $('acct-username').value.trim();
-    const password = $('acct-password').value;
-    if (mode === 'signup') {
-      const problem = usernameProblem(username);
-      if (problem) return say('acct-status', problem, $('acct-username'));
-      const weak = passwordProblem(password, username);
-      if (weak) return say('acct-status', weak, $('acct-password'));
-    } else if (!username || !password) {
-      return say('acct-status', 'Enter your username and password.', username ? $('acct-password') : $('acct-username'));
-    }
-    $('acct-submit').disabled = true;
-    say('acct-status', mode === 'signup' ? 'Creating your account…' : 'Signing in…');
-    const r = await api('./api/auth', { method: 'POST', body: { action: mode, username, password } });
-    $('acct-submit').disabled = false;
-    if (!r.ok) return say('acct-status', r.data.error || 'Couldn’t reach the server. Try again in a bit.', r.data.field === 'password' ? $('acct-password') : $('acct-username'));
-    $('acct-password').value = '';
-    await signedIn(r.data.user);
-  });
-
   $('acct-choose-form').addEventListener('submit', async (e) => {
     e.preventDefault();
     const username = $('acct-choose-name').value.trim();
@@ -277,6 +276,7 @@ function wire() {
     render();
     show('signin');
     say('acct-status', 'Signed out. Your games stay saved on this device and in your account.');
+    redrawBoard();
   });
   $('acct-delete').addEventListener('click', () => {
     $('acct-delete-row').hidden = false;
@@ -291,6 +291,25 @@ function wire() {
     render();
     show('signin');
     say('acct-status', 'Your account and everything saved with it are deleted. Games on this device stay here.');
+  });
+
+  // The popup after a game (suggestJoin).
+  $('join').addEventListener('close', () => { from?.focus?.(); from = null; });
+  $('join').addEventListener('click', (e) => { // a click on the backdrop closes it
+    const r = $('join').getBoundingClientRect();
+    if (e.target === $('join') && (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom)) $('join').close();
+  });
+  for (const id of ['join-andrew', 'join-google']) {
+    $(id).addEventListener('click', () => {
+      if (!joinRun) return;
+      try { localStorage.setItem(HELD_RUN, JSON.stringify({ at: Date.now(), results: joinRun })); } catch { /* not kept: the run just won't count */ }
+    });
+  }
+  $('join-later').addEventListener('click', () => $('join').close());
+  $('join-board').addEventListener('click', () => { $('join').close(); goToBoard(); });
+  $('join-never').addEventListener('click', () => {
+    try { localStorage.setItem(JOIN_OFF, '1'); } catch { /* private mode */ }
+    $('join').close();
   });
 }
 
@@ -308,6 +327,7 @@ const RETURNS = {
 export function initAccount(o = {}) {
   opts = { ...opts, ...o };
   wire();
+  initBoard({ signedIn: () => me, signIn: () => open('signin'), ready: () => settled.then(() => available && Boolean(providers.google)) });
   const params = new URLSearchParams(location.search);
   const came = params.get('auth');
   if (came) { // tidy the address bar: a reload shouldn't replay the message
@@ -324,6 +344,7 @@ export function initAccount(o = {}) {
     render();
     const changed = me ? await sync() : [];
     if (late && changed.length) opts.onDaysChanged(changed);
+    if (me) sendHeldRun(); // back from Google into an existing account with an unlimited run held for it
     const [v, msg] = RETURNS[came] ?? [];
     if (came && RETURNS[came] && available) {
       // Run after the game has drawn its first screen (initAccount is awaited before that).

@@ -1,28 +1,9 @@
-// Shared by api/auth.js and api/account.js (files starting with _ are not routes): passwords, sessions and Google.
-// No libraries: node:crypto's scrypt for passwords, random tokens for sessions (only their hash is stored),
-// and Google's OAuth code flow done by hand.
-import { createHash, randomBytes, scrypt as scryptCb, timingSafeEqual } from 'node:crypto';
-import { promisify } from 'node:util';
+// Shared by api/auth.js and api/account.js (files starting with _ are not routes): sessions and Google sign-in.
+// No libraries: random tokens for sessions (only their hash is stored), and Google's OAuth code flow done by hand.
+// Accounts are Google-only (Google, or an Andrew account through CMU's login page): there are no passwords.
+import { createHash, randomBytes } from 'node:crypto';
 import { K } from '../accounts.js';
 import { redis, cookies, cookie } from './_lib.js';
-
-const scrypt = promisify(scryptCb);
-
-// ---- Passwords: scrypt (N=16384, r=8, p=1), a fresh 16-byte salt each, stored as "s1$salt$hash" ----
-export async function hashPassword(password) {
-  const salt = randomBytes(16);
-  const hash = await scrypt(password.normalize('NFKC'), salt, 32);
-  return `s1$${salt.toString('base64url')}$${hash.toString('base64url')}`;
-}
-const DUMMY = 's1$AAAAAAAAAAAAAAAAAAAAAA$AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA';
-// Checks a password against what was stored, or against nothing (an unknown username) in the same time.
-export async function checkPassword(password, stored) {
-  const [v, salt, hash] = String(stored || DUMMY).split('$');
-  if (v !== 's1' || !salt || !hash) return false;
-  const want = Buffer.from(hash, 'base64url');
-  const got = await scrypt(String(password).normalize('NFKC'), Buffer.from(salt, 'base64url'), want.length || 32);
-  return Boolean(stored) && want.length === got.length && timingSafeEqual(want, got);
-}
 
 // ---- Sessions: a random token in an HttpOnly cookie; the store keeps only its SHA-256 ----
 export const SESSION_COOKIE = 'mellion_session';
@@ -68,15 +49,15 @@ export const publicUser = (uid, u) => ({
   username: u.name,
   cmu: u.cmu === '1',
   google: Boolean(u.google),
-  password: Boolean(u.pw),
   email: u.email || null,
   created: Number(u.created) || null,
 });
 
 // ---- Google (and Andrew accounts, which are Google Workspace accounts signed in through CMU's login page) ----
-const GOOGLE_ID = process.env.GOOGLE_CLIENT_ID;
-const GOOGLE_SECRET = process.env.GOOGLE_CLIENT_SECRET;
-export const googleReady = () => Boolean(GOOGLE_ID && GOOGLE_SECRET);
+// Read when used, not when loaded: the local server's test mode (scripts/serve.js) sets them after importing this.
+const googleId = () => process.env.GOOGLE_CLIENT_ID;
+const googleSecret = () => process.env.GOOGLE_CLIENT_SECRET;
+export const googleReady = () => Boolean(googleId() && googleSecret());
 
 // Where Google sends the player back: this function's own URL. AUTH_ORIGIN pins it (e.g. https://mellion.fun) when the
 // host a request arrived on isn't one registered with Google.
@@ -88,7 +69,7 @@ export function redirectUri(req) {
 
 export function googleUrl(req, { state, cmu }) {
   const p = new URLSearchParams({
-    client_id: GOOGLE_ID,
+    client_id: googleId(),
     redirect_uri: redirectUri(req),
     response_type: 'code',
     scope: 'openid email',
@@ -106,13 +87,13 @@ export async function googleClaims(req, code) {
   const res = await fetch('https://oauth2.googleapis.com/token', {
     method: 'POST',
     headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-    body: new URLSearchParams({ code, client_id: GOOGLE_ID, client_secret: GOOGLE_SECRET, redirect_uri: redirectUri(req), grant_type: 'authorization_code' }),
+    body: new URLSearchParams({ code, client_id: googleId(), client_secret: googleSecret(), redirect_uri: redirectUri(req), grant_type: 'authorization_code' }),
   });
   if (!res.ok) throw new Error(`google answered ${res.status}`);
   const { id_token: idToken } = await res.json();
   const claims = JSON.parse(Buffer.from(String(idToken).split('.')[1] ?? '', 'base64url').toString('utf8'));
   const issuer = ['https://accounts.google.com', 'accounts.google.com'].includes(claims.iss);
-  if (!issuer || claims.aud !== GOOGLE_ID || !(claims.exp * 1000 > Date.now()) || !claims.sub) throw new Error('bad id_token');
+  if (!issuer || claims.aud !== googleId() || !(claims.exp * 1000 > Date.now()) || !claims.sub) throw new Error('bad id_token');
   return claims;
 }
 

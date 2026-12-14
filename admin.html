@@ -201,6 +201,21 @@
     .detail-head h2 { font-size: 0.7rem; color: var(--ink); text-transform: none; }
     .detail-head p { margin: 4px 0 0; }
     .detail-head .meta { margin-top: 6px; }
+    .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+    .qb-bar { position: sticky; top: 0; z-index: 2; background: var(--bg); padding: 8px 0; }
+    #qb-find { flex: 0 1 260px; min-width: 0; padding: 6px 8px; border: 0; background: var(--ink); color: #14140f; font: inherit; font-size: 1.05rem; }
+    #qb-status { flex: 1 1 240px; }
+    #qb-status.err { color: var(--red); }
+    #qb-search { flex: 1 1 260px; min-width: 0; padding: 6px 8px; border: 0; background: var(--ink); color: #14140f; font: inherit; font-size: 1.05rem; }
+    .qb-tier { margin-top: 18px; }
+    .qb-tier h3 { margin: 0 0 8px; font-size: 1rem; color: var(--ink); }
+    .qb-tier h3 .muted { font-weight: normal; }
+    .qb-row { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; padding: 6px 0; border-top: 1px solid var(--hi); }
+    .qb-row .answer-edit { flex: 1 1 260px; }
+    .qb-row .fixed-answer { flex: 1 1 260px; overflow-wrap: anywhere; }
+    .chip.edited { background: var(--gold); color: var(--edge); }
+    .chip.gone { background: var(--red); color: #fff; }
+    .qb-head { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; justify-content: space-between; }
   </style>
   <script type="module" src="admin.js"></script>
 </head>
@@ -209,6 +224,7 @@
     <h1>Mellion <span>admin</span></h1>
     <nav id="tabs" class="tabs" aria-label="Admin sections" hidden>
       <button type="button" data-view="picks" aria-pressed="true">Daily picks</button>
+      <button type="button" data-view="bank" aria-pressed="false">Question bank</button>
       <button type="button" data-view="stats" aria-pressed="false">Stats</button>
       <button type="button" data-view="reports" aria-pressed="false">Reports</button>
       <button type="button" data-view="suggestions" aria-pressed="false">Suggestions</button>
@@ -332,6 +348,28 @@
     <div id="stats-detail" hidden>
       <div class="detail-bar"><button id="detail-back" class="btn ghost" type="button">← Back</button><span id="detail-status" class="muted" role="status"></span></div>
       <div id="detail"></div>
+    </div>
+   </div>
+
+   <div id="view-bank" hidden>
+    <div id="qb-browse">
+      <div class="stats-bar">
+        <label for="qb-search" class="sr-only">Search questions and answers</label>
+        <input id="qb-search" type="search" placeholder="Search questions and answers" autocomplete="off">
+        <div id="qb-filter" class="seg" role="group" aria-label="Which questions">
+          <button type="button" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" data-filter="live" aria-pressed="false">In play</button>
+          <button type="button" data-filter="edited" aria-pressed="false">Edited</button>
+          <button type="button" data-filter="removed" aria-pressed="false">Removed</button>
+        </div>
+      </div>
+      <p class="muted fine">Every question in the game. Open one to change its answers: respell one or add other spellings (separate them with |), move it to another rarity or make it the gem, remove it, or add a new one. Changes count in the game within a minute, no deploy needed. Removing a whole question takes it out from tomorrow, so nobody loses today's climb.</p>
+      <p id="qb-count" class="muted fine"></p>
+      <section class="panel wide" aria-label="Questions"><div id="qb-list"></div></section>
+    </div>
+    <div id="qb-detail" hidden>
+      <div class="detail-bar qb-bar"><button id="qb-back" class="btn ghost" type="button">← All questions</button><label for="qb-find" class="sr-only">Find an answer</label><input id="qb-find" type="search" placeholder="Find an answer" autocomplete="off"><span id="qb-status" class="fine" role="status"></span></div>
+      <section class="panel wide" aria-labelledby="qb-title"><div id="qb-editor"></div></section>
     </div>
    </div>
 

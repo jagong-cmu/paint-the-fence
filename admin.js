@@ -3,6 +3,7 @@ import PROMPTS from './prompts.js';
 import { ROUNDS, TIER_ORDER, TIERS, NO_REPEAT_DAYS, dayNumber, dailyPrompts, dailySchedule, judge, norm } from './logic.js';
 import { ADDABLE, LEARN_AT, field } from './learned.js';
 import { dateOfDay, EPOCH_UTC } from './schedule.js';
+import { answersOf, edited, retired, inPlay } from './bank.js';
 import { secsStats, PLAYER_LOG } from './stats.js';
 
 const $ = (id) => document.getElementById(id);
@@ -26,6 +27,8 @@ let selected = today;
 let draft = []; // the selected day's picks being edited
 let dirty = false;
 let scope = 'all';
+let bankEdits = {}; // the admin's edits to the question bank, q -> edit (bank.js)
+const gone = () => retired(bankEdits); // questions taken out of play, from the day they go
 
 try { key = localStorage.getItem(KEY_STORE) || ''; } catch { /* not kept */ }
 
@@ -58,6 +61,7 @@ async function unlock(candidate) {
     $('signout').hidden = false;
     $('tabs').hidden = false;
     if (store) await loadRange();
+    await loadBankEdits(); // which questions are in play shapes every day's set
     selectDay(today);
     if (!store) setStatus('status', "Saving is off: the site's Redis store isn't connected yet (Vercel → Storage → Upstash for Redis).", true);
   } catch (e) {
@@ -118,7 +122,7 @@ function plannedPicks() {
 function autoFor(n) {
   const others = plannedPicks();
   delete others[n];
-  return dailyPrompts(PROMPTS, n, others).map((p) => p.q);
+  return dailyPrompts(PROMPTS, n, others, gone()).map((p) => p.q);
 }
 // What the selected day plays as things stand: its saved picks, or else its automatic set.
 const baseline = () => [...(saved[selected] ?? autoFor(selected))];
@@ -127,7 +131,7 @@ const isAuto = () => !saved[selected] && !dirty;
 // Every day through the strip's last one, as the game would play them with the draft saved.
 let plan = [];
 function planDays() {
-  plan = dailySchedule(PROMPTS, Math.max(last, selected + NEAR), plannedPicks());
+  plan = dailySchedule(PROMPTS, Math.max(last, selected + NEAR), plannedPicks(), gone());
 }
 
 // question -> the other days within NEAR of the selected one that play it, picked or automatic. Automatic
@@ -253,7 +257,7 @@ const haystack = new Map(PROMPTS.map((p) => [p, `${p.q} ${TIER_ORDER.map((t) => 
 function renderBank() {
   const term = $('search').value.trim().toLowerCase();
   const hideUsed = $('hide-used').checked;
-  const list = PROMPTS.filter((p) => (scope === 'all' || (scope === 'pgh') === Boolean(p.pgh))
+  const list = PROMPTS.filter((p) => inPlay(p, gone(), selected) && (scope === 'all' || (scope === 'pgh') === Boolean(p.pgh))
     && (!term || haystack.get(p).includes(term))
     && (!hideUsed || !usedNear(p.q).length));
   $('count').textContent = `${list.length} of ${PROMPTS.length} questions`;
@@ -452,7 +456,7 @@ function renderLearned(list) {
 function taken(q, a) {
   const p = byQ.get(q);
   if (!p) return true;
-  if (judge(p, a).tier) return true;
+  if (judge(liveOf(p), a).tier) return true; // as the bank plays now, with the admin's edits
   if (blocked.has(field(q, a))) return true; // dismissed
   return added.some((x) => x.q === q && norm(x.a) === norm(a));
 }
@@ -1046,6 +1050,248 @@ function promptDetail(p) {
     ),
   ];
 }
+
+// ---- the question bank: every question, its answers, and the admin's edits to them (bank.js, api/bank.js) ----
+// Its own tab: this listener shows the view; the tab handler above hides the others.
+let bankFilter = 'all';
+let bankLearned = []; // answers the admin added (learned.js): [{ q, a, tier, key }]
+let openQ = null; // the question open in the editor
+
+document.querySelectorAll('#tabs button').forEach((b) => b.addEventListener('click', () => {
+  $('view-bank').hidden = b.dataset.view !== 'bank';
+  if (b.dataset.view === 'bank') loadBank();
+}));
+
+async function loadBankEdits() {
+  try {
+    const res = await fetch('./api/bank', { headers: { 'x-admin-key': key } });
+    const data = await res.json().catch(() => ({}));
+    if (!res.ok) throw new Error(data.error || `error ${res.status}`);
+    bankEdits = data.edits ?? {};
+  } catch (e) {
+    setStatus('qb-status', `Couldn't load the bank's edits: ${e.message}`, true);
+  }
+}
+async function loadBank() {
+  setStatus('qb-status', 'Loading…');
+  await loadBankEdits();
+  try {
+    const res = await fetch('./api/learned', { headers: { 'x-admin-key': key } });
+    const data = await res.json().catch(() => ({}));
+    if (!res.ok) throw new Error(data.error || `error ${res.status}`);
+    bankLearned = data.answers ?? [];
+    setStatus('qb-status', '');
+  } catch (e) {
+    setStatus('qb-status', `Couldn't load added answers: ${e.message}`, true);
+  }
+  renderBankView();
+}
+
+// A question as it plays now: prompts.js with the edits, plus the answers the admin added.
+// Kept until its edit changes: judge caches each prompt object's answers, and the course prompt has 11,000.
+const liveCache = new Map();
+function liveOf(p) {
+  const e = bankEdits[p.q];
+  const k = JSON.stringify(e ?? null);
+  if (liveCache.get(p.q)?.k !== k) liveCache.set(p.q, { k, p: edited(p, e) });
+  return liveCache.get(p.q).p;
+}
+const addedTo = (q) => bankLearned.filter((x) => x.q === q);
+const isEdited = (p) => Boolean(bankEdits[p.q] && (bankEdits[p.q].drop || bankEdits[p.q].tier || bankEdits[p.q].text)) || addedTo(p.q).length > 0;
+const goneFrom = (p) => bankEdits[p.q]?.off;
+const statusOf = (p) => {
+  const off = goneFrom(p);
+  if (!off) return null;
+  return off <= today ? `Removed since #${off}` : `Removed from #${off} (${fmt(off, { weekday: 'short', month: 'short', day: 'numeric' })})`;
+};
+
+function renderBankView() {
+  $('qb-browse').hidden = Boolean(openQ);
+  $('qb-detail').hidden = !openQ;
+  if (openQ) return renderBankEditor(byQ.get(openQ));
+  const term = $('qb-search').value.trim().toLowerCase();
+  const list = PROMPTS.filter((p) => {
+    if (bankFilter === 'live' && goneFrom(p)) return false;
+    if (bankFilter === 'removed' && !goneFrom(p)) return false;
+    if (bankFilter === 'edited' && !isEdited(p)) return false;
+    if (!term) return true;
+    const live = liveOf(p);
+    const text = [p.q, ...answersOf(live).map((a) => a.s), ...addedTo(p.q).map((x) => x.a)].join(' ').toLowerCase();
+    return text.includes(term);
+  });
+  $('qb-count').textContent = `${list.length} of ${PROMPTS.length} questions · ${PROMPTS.filter((p) => goneFrom(p)).length} removed · ${PROMPTS.filter(isEdited).length} edited`;
+  $('qb-list').replaceChildren(table(['Question', 'Answers', 'Status', ''], list.map((p) => {
+    const q = el('span');
+    q.append(el('span', `chip ${p.pgh ? 'pgh' : 'cmu'}`, p.pgh ? 'PGH' : 'CMU'), ' ', link(p.q, `Edit ${p.q}`, () => openBank(p.q)));
+    const status = el('span');
+    if (statusOf(p)) status.append(el('span', 'chip gone', statusOf(p)));
+    else if (isEdited(p)) status.append(el('span', 'chip edited', 'Edited'));
+    else status.append(el('span', 'muted', 'As written'));
+    const open = el('button', 'btn ghost', 'Edit');
+    open.type = 'button';
+    open.setAttribute('aria-label', `Edit ${p.q}`);
+    open.addEventListener('click', () => openBank(p.q));
+    return [q, num(answersOf(liveOf(p)).length + addedTo(p.q).length), status, open];
+  }), [1]));
+}
+function openBank(q) {
+  openQ = q;
+  $('qb-find').value = '';
+  setStatus('qb-status', '');
+  renderBankView();
+  window.scrollTo(0, 0);
+}
+$('qb-back').addEventListener('click', () => { openQ = null; setStatus('qb-status', ''); renderBankView(); });
+$('qb-search').addEventListener('input', renderBankView);
+$('qb-find').addEventListener('input', renderBankView);
+document.querySelectorAll('#qb-filter button').forEach((b) => b.addEventListener('click', () => {
+  bankFilter = b.dataset.filter;
+  document.querySelectorAll('#qb-filter button').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+  renderBankView();
+}));
+
+async function bankApi(body) {
+  const res = await fetch('./api/bank', { method: 'POST', headers: { 'Content-Type': 'application/json', 'x-admin-key': key }, body: JSON.stringify(body) });
+  const data = await res.json().catch(() => ({}));
+  if (!res.ok) throw new Error(data.error || `error ${res.status}`);
+  if (data.edit) bankEdits[data.q] = data.edit;
+  else delete bankEdits[data.q];
+  return data;
+}
+// Run a change, say how it went, and redraw (and the daily picks, which depend on which questions are in play).
+async function bankChange(buttons, work, done) {
+  buttons.forEach((b) => { b.disabled = true; });
+  try {
+    await work();
+    setStatus('qb-status', `${done} It counts in the game within a minute.`);
+    renderBankView();
+    renderAll();
+  } catch (e) {
+    buttons.forEach((b) => { b.disabled = false; });
+    setStatus('qb-status', `Couldn't save it: ${e.message}`, true);
+  }
+}
+async function learnedChange(method, query, body) {
+  const res = await fetch(`./api/learned${query}`, { method, headers: { 'x-admin-key': key, ...(body ? { 'Content-Type': 'application/json' } : {}) }, body: body ? JSON.stringify(body) : undefined });
+  const data = await res.json().catch(() => ({}));
+  if (!res.ok) throw new Error(data.error || `error ${res.status}`);
+  const fresh = await fetch('./api/learned', { headers: { 'x-admin-key': key } }).then((r) => r.json()).catch(() => null);
+  if (fresh?.answers) bankLearned = fresh.answers;
+  return data;
+}
+
+const tierPicker = (value, tiers, label) => {
+  const pick = el('select');
+  pick.setAttribute('aria-label', label);
+  for (const t of tiers) pick.append(Object.assign(el('option', '', `${TIERS[t].name} · ${TIERS[t].points}`), { value: t, selected: t === value }));
+  return pick;
+};
+const button = (text, label, cls = 'btn ghost') => { const b = el('button', cls, text); b.type = 'button'; b.setAttribute('aria-label', label); return b; };
+
+function renderBankEditor(p) {
+  const e = bankEdits[p.q] ?? {};
+  const live = liveOf(p);
+  const tierOf = new Map(answersOf(live).map((a) => [a.s, a.tier]));
+  const find = $('qb-find').value.trim().toLowerCase();
+  const hit = (s) => !find || s.toLowerCase().includes(find);
+  const all = answersOf(p).filter((a) => !(e.drop ?? []).includes(a.name)).map((a) => {
+    const s = e.text?.[a.name] ?? a.s;
+    return { name: a.name, s, tier: tierOf.get(s), was: a, changed: s !== a.s || tierOf.get(s) !== a.tier };
+  });
+  const rows = all.filter((r) => hit(r.s));
+  const out = [];
+
+  const head = el('div', 'qb-head');
+  const title = el('div', 'detail-head');
+  const h = el('h2', '', p.q);
+  h.id = 'qb-title';
+  const m = el('p', 'meta');
+  m.append(el('span', `chip ${p.pgh ? 'pgh' : 'cmu'}`, p.pgh ? 'PGH' : 'CMU'), ` ${num(all.length + addedTo(p.q).length)} answers${find ? ` · ${num(rows.length + addedTo(p.q).filter((x) => hit(x.a)).length)} match "${find}"` : ''} `);
+  if (statusOf(p)) m.append(el('span', 'chip gone', statusOf(p)));
+  title.append(h, m);
+  const off = goneFrom(p);
+  const toggle = off
+    ? button('Put back in the game', `Put ${p.q} back in the game`, 'btn')
+    : button('Remove from the game', `Remove ${p.q} from the game`);
+  toggle.addEventListener('click', () => {
+    if (!off && !confirm(`Remove "${p.q}" from the game? It stops appearing from tomorrow (day #${today + 1}); today's climb keeps it. You can put it back.`)) return;
+    bankChange([toggle], () => bankApi({ q: p.q, op: off ? 'restore' : 'remove' }), off ? 'Put back.' : `Removed from day #${today + 1}.`);
+  });
+  head.append(title, toggle);
+  out.push(head);
+
+  for (const t of TIER_ORDER) {
+    const mine = rows.filter((r) => r.tier === t);
+    const theirs = addedTo(p.q).filter((x) => (x.tier ?? 'freshman') === t && hit(x.a));
+    if (!mine.length && !theirs.length) continue;
+    const sec = el('section', 'qb-tier');
+    const h3 = el('h3', '', `${TIERS[t].name} `);
+    h3.append(el('span', 'muted', `${TIERS[t].points} pts · ${mine.length + theirs.length}`));
+    sec.append(h3);
+    for (const r of mine) {
+      const row = el('div', 'qb-row');
+      const text = Object.assign(el('input', 'answer-edit'), { type: 'text', value: r.s, maxLength: 300 });
+      text.setAttribute('aria-label', `Spellings of ${r.name}`);
+      const pick = tierPicker(r.tier, TIER_ORDER, `Rarity of ${r.name}`);
+      const save = button('Save', `Save ${r.name}`, 'btn');
+      save.disabled = true;
+      const dirty = () => { save.disabled = text.value.trim() === r.s && pick.value === r.tier; };
+      text.addEventListener('input', dirty);
+      pick.addEventListener('change', dirty);
+      const drop = button('Remove', `Remove ${r.name}`);
+      const parts = [text, pick, save, drop];
+      save.addEventListener('click', () => bankChange(parts, async () => {
+        // The rarity first: a new gem may need the old one moved before a respelling is checked.
+        if (pick.value !== r.tier) await bankApi({ q: p.q, op: 'answer', name: r.name, tier: pick.value });
+        if (text.value.trim() !== r.s) await bankApi({ q: p.q, op: 'answer', name: r.name, text: text.value });
+      }, `Saved "${nameOfText(text.value) || r.name}".`));
+      drop.addEventListener('click', () => bankChange(parts, () => bankApi({ q: p.q, op: 'answer', name: r.name, drop: true }), `Removed "${r.name}".`));
+      row.append(text, pick, save, drop);
+      if (r.changed) {
+        const reset = button('Undo edits', `Undo edits to ${r.name}`);
+        reset.title = `As written: ${r.was.s} (${TIERS[r.was.tier].name})`;
+        reset.addEventListener('click', () => bankChange([...parts, reset], () => bankApi({ q: p.q, op: 'answer', name: r.name, reset: true }), `"${r.name}" is back as written.`));
+        row.append(el('span', 'chip edited', 'Edited'), reset);
+      }
+      sec.append(row);
+    }
+    for (const x of theirs) {
+      const row = el('div', 'qb-row');
+      const pick = tierPicker(x.tier ?? 'freshman', ADDABLE, `Rarity of ${x.a}`);
+      const drop = button('Remove', `Remove ${x.a}`);
+      pick.addEventListener('change', () => bankChange([pick, drop], () => learnedChange('POST', '', { q: p.q, a: x.a, tier: pick.value }), `Moved "${x.a}".`));
+      drop.addEventListener('click', () => bankChange([pick, drop], () => learnedChange('DELETE', `?key=${encodeURIComponent(x.key)}`), `Removed "${x.a}". It won't be learned again.`));
+      row.append(el('span', 'fixed-answer', x.a), pick, drop, el('span', 'chip', 'Added'));
+      sec.append(row);
+    }
+    out.push(sec);
+  }
+
+  const dropped = answersOf(p).filter((a) => (e.drop ?? []).includes(a.name));
+  if (dropped.length) {
+    const sec = el('section', 'qb-tier');
+    sec.append(el('h3', '', 'Removed answers'));
+    for (const a of dropped) {
+      const row = el('div', 'qb-row');
+      const back = button('Put back', `Put back ${a.name}`);
+      back.addEventListener('click', () => bankChange([back], () => bankApi({ q: p.q, op: 'answer', name: a.name, reset: true }), `"${a.name}" is back.`));
+      row.append(el('span', 'fixed-answer', a.s), el('span', 'muted', TIERS[a.tier].name), back);
+      sec.append(row);
+    }
+    out.push(sec);
+  }
+
+  const add = el('section', 'qb-tier');
+  add.append(el('h3', '', 'Add an answer'));
+  add.append(addRow(p.q, '', 'qb-status', async () => {
+    const fresh = await fetch('./api/learned', { headers: { 'x-admin-key': key } }).then((r) => r.json()).catch(() => null);
+    if (fresh?.answers) bankLearned = fresh.answers;
+    renderBankView();
+  }));
+  out.push(add);
+  $('qb-editor').replaceChildren(...out);
+}
+const nameOfText = (s) => String(s).split('|')[0].trim();
 
 if (key) unlock(key);
 else $('lock').hidden = false;
