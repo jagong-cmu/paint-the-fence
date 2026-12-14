@@ -1056,6 +1056,7 @@ function promptDetail(p) {
 let bankFilter = 'all';
 let bankLearned = []; // answers the admin added (learned.js): [{ q, a, tier, key }]
 let openQ = null; // the question open in the editor
+const bankPicked = new Set(); // questions ticked in the list, for removing or restoring many at once
 
 document.querySelectorAll('#tabs button').forEach((b) => b.addEventListener('click', () => {
   $('view-bank').hidden = b.dataset.view !== 'bank';
@@ -1120,7 +1121,12 @@ function renderBankView() {
     return text.includes(term);
   });
   $('qb-count').textContent = `${list.length} of ${PROMPTS.length} questions · ${PROMPTS.filter((p) => goneFrom(p)).length} removed · ${PROMPTS.filter(isEdited).length} edited`;
-  $('qb-list').replaceChildren(table(['Question', 'Answers', 'Status', ''], list.map((p) => {
+  const t = table(['', 'Question', 'Answers', 'Status', ''], list.map((p) => {
+    const tick = el('input');
+    tick.type = 'checkbox';
+    tick.checked = bankPicked.has(p.q);
+    tick.setAttribute('aria-label', `Select ${p.q}`);
+    tick.addEventListener('change', () => { if (tick.checked) bankPicked.add(p.q); else bankPicked.delete(p.q); renderBulk(list); });
     const q = el('span');
     q.append(el('span', `chip ${p.pgh ? 'pgh' : 'cmu'}`, p.pgh ? 'PGH' : 'CMU'), ' ', link(p.q, `Edit ${p.q}`, () => openBank(p.q)));
     const status = el('span');
@@ -1131,9 +1137,63 @@ function renderBankView() {
     open.type = 'button';
     open.setAttribute('aria-label', `Edit ${p.q}`);
     open.addEventListener('click', () => openBank(p.q));
-    return [q, num(answersOf(liveOf(p)).length + addedTo(p.q).length), status, open];
-  }), [1]));
+    return [tick, q, num(answersOf(liveOf(p)).length + addedTo(p.q).length), status, open];
+  }), [2]);
+  // The header's box ticks (or clears) every question shown: with the search and the filter, a quick way to pick a set.
+  const all = t.querySelector?.('th');
+  if (all) {
+    const box = el('input');
+    box.type = 'checkbox';
+    box.id = 'qb-all';
+    box.setAttribute('aria-label', 'Select every question shown');
+    box.addEventListener('change', () => {
+      for (const p of list) { if (box.checked) bankPicked.add(p.q); else bankPicked.delete(p.q); }
+      renderBankView();
+    });
+    all.append(box);
+    all.className = 'qb-tick';
+  }
+  $('qb-list').replaceChildren(t);
+  renderBulk(list);
 }
+// The bar over the list: how many are ticked, and what to do with them.
+function renderBulk(shown) {
+  for (const q of bankPicked) if (!byQ.has(q)) bankPicked.delete(q);
+  const picked = [...bankPicked].map((q) => byQ.get(q));
+  const out = picked.filter((p) => goneFrom(p)).length;
+  const hidden = picked.filter((p) => !shown.includes(p)).length;
+  $('qb-bulk').hidden = !picked.length;
+  $('qb-picked').textContent = `${picked.length} selected${hidden ? ` (${hidden} not shown by this search or filter)` : ''}`;
+  $('qb-bulk-remove').textContent = `Remove ${picked.length - out || ''}`.trim();
+  $('qb-bulk-remove').disabled = picked.length === out;
+  $('qb-bulk-restore').textContent = `Put back ${out || ''}`.trim();
+  $('qb-bulk-restore').disabled = !out;
+  const box = $('qb-all');
+  if (box) {
+    const on = shown.filter((p) => bankPicked.has(p.q)).length;
+    box.checked = on > 0 && on === shown.length;
+    box.indeterminate = on > 0 && on < shown.length;
+  }
+}
+async function bulkBank(op) {
+  const picked = [...bankPicked].map((q) => byQ.get(q)).filter((p) => (op === 'remove' ? !goneFrom(p) : goneFrom(p)));
+  if (!picked.length) return;
+  const n = `${picked.length} question${picked.length === 1 ? '' : 's'}`;
+  if (op === 'remove' && !confirm(`Remove ${n} from the game? They stop appearing from tomorrow (day #${today + 1}); today's climb keeps them. You can put them back.`)) return;
+  const buttons = [$('qb-bulk-remove'), $('qb-bulk-restore')];
+  await bankChange(buttons, async () => {
+    const res = await fetch('./api/bank', { method: 'POST', headers: { 'Content-Type': 'application/json', 'x-admin-key': key }, body: JSON.stringify({ qs: picked.map((p) => p.q), op }) });
+    const data = await res.json().catch(() => ({}));
+    if (!res.ok) throw new Error(data.error || `error ${res.status}`);
+    for (const { q, edit } of data.changes ?? []) { if (edit) bankEdits[q] = edit; else delete bankEdits[q]; }
+    bankPicked.clear();
+  }, op === 'remove' ? `Removed ${n} from day #${today + 1}.` : `Put back ${n}.`);
+  buttons.forEach((b) => { b.disabled = false; });
+  renderBankView();
+}
+$('qb-bulk-remove').addEventListener('click', () => bulkBank('remove'));
+$('qb-bulk-restore').addEventListener('click', () => bulkBank('restore'));
+$('qb-bulk-clear').addEventListener('click', () => { bankPicked.clear(); renderBankView(); });
 function openBank(q) {
   openQ = q;
   $('qb-find').value = '';

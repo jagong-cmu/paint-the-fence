@@ -11,7 +11,7 @@ import { cleanReport, cleanSuggestion, rateKey, SUGGEST_PER_HOUR, limitKey, REPO
 import { listed, SHOW, sender } from '../api/reports.js';
 import PROMPTS from '../prompts.js';
 import { cleanPicks, publicDay, daySet, MAX_RANGE, scheduleKey } from '../schedule.js';
-import { BANK_KEY, decodeEdits, retired, nextEdit, saveCommands } from '../bank.js';
+import { BANK_KEY, decodeEdits, retired, nextEdit, saveCommands, bulkEdits } from '../bank.js';
 import { cleanEvent, eventCommands, statsQuery } from '../stats.js';
 import { createMemRedis } from './mem-redis.js';
 import { useLocalStore } from '../api/_lib.js';
@@ -227,6 +227,12 @@ async function bank(req, res) {
   for await (const chunk of req) raw += chunk;
   let b;
   try { b = JSON.parse(raw); } catch { b = null; }
+  if (Array.isArray(b?.qs)) { // many at once, as api/bank.js
+    const bulk = bulkEdits(b, new Map(PROMPTS.map((p) => [p.q, p])), bankEdits(), dayNumber(new Date()));
+    if (bulk.error) return send(400, { error: bulk.error });
+    bulk.changes.flatMap(saveCommands).forEach(memRedis);
+    return send(200, bulk);
+  }
   const next = nextEdit(b, PROMPTS.find((p) => p.q === b?.q), bankEdits()[b?.q], dayNumber(new Date()));
   if (next.error) return send(400, { error: next.error });
   saveCommands(next).forEach(memRedis);

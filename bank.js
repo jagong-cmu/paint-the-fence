@@ -149,3 +149,26 @@ export function nextEdit(body, base, current, today) {
 
 // Redis commands to store it (one hash field per question; none left means the question is as prompts.js has it).
 export const saveCommands = ({ q, edit }) => (edit ? [['HSET', BANK_KEY, q, JSON.stringify(edit)]] : [['HDEL', BANK_KEY, q]]);
+
+// Many questions at once, from the admin page's checkboxes: { qs: [q...], op: 'remove' | 'restore' }. `byQ` maps a
+// question to its prompts.js entry, `current` holds the stored edits ({ q: edit }). Returns { changes: [{ q, edit }] }
+// for the questions it changes, or { error } (and changes nothing) if any question is unknown. A question already
+// out is left as it is when removing (removing it again would move its day and put it back in play until then),
+// and one in play is left as it is when restoring.
+export const BULK_MAX = 200;
+export function bulkEdits(body, byQ, current, today) {
+  const op = body?.op;
+  if (!['remove', 'restore'].includes(op) || !Array.isArray(body.qs) || !body.qs.length || body.qs.length > BULK_MAX) return { error: 'bad request' };
+  const changes = [];
+  for (const q of new Set(body.qs.map(String))) {
+    const out = Number.isInteger(current?.[q]?.off);
+    if (op === 'remove' ? out : !out) {
+      if (!byQ.get(q)) return { error: `no such question: ${q}` };
+      continue;
+    }
+    const next = nextEdit({ q, op }, byQ.get(q), current?.[q], today);
+    if (next.error) return { error: `${next.error}: ${q}` };
+    changes.push(next);
+  }
+  return { changes };
+}
