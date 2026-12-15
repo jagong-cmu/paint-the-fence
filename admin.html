@@ -101,6 +101,12 @@
     .checks li.warn::before { content: "! "; color: var(--gold); }
     .row { display: flex; flex-wrap: wrap; gap: 10px; }
     /* Bank */
+    .qb-bulk { position: sticky; top: 0; z-index: 2; display: flex; flex-wrap: wrap; align-items: center; gap: 10px; padding: 10px 12px; margin-bottom: 10px; background: var(--panel); box-shadow: 0 0 0 3px var(--edge), 0 0 0 5px var(--gold); }
+    .qb-bulk[hidden] { display: none; }
+    .qb-bulk span { margin-right: auto; color: var(--ink); }
+    #qb-list input[type=checkbox] { width: 18px; height: 18px; accent-color: var(--gold); cursor: pointer; }
+    #qb-list th:first-child, #qb-list td:first-child { width: 28px; }
+    #qb-list td:nth-child(4), #qb-list td:last-child { white-space: nowrap; overflow-wrap: normal; }
     .tools { display: grid; grid-template-columns: 1fr auto; gap: 10px; margin-bottom: 10px; }
     .seg { display: flex; box-shadow: 0 0 0 2px var(--hi); }
     .seg button { border: 0; background: transparent; padding: 0 10px; cursor: pointer; color: var(--muted); }
@@ -365,6 +371,13 @@
       </div>
       <p class="muted fine">Every question in the game. Open one to change its answers: respell one or add other spellings (separate them with |), move it to another rarity or make it the gem, remove it, or add a new one. Changes count in the game within a minute, no deploy needed. Removing a whole question takes it out from tomorrow, so nobody loses today's climb.</p>
       <p id="qb-count" class="muted fine"></p>
+      <!-- Shown once a question is ticked: remove or put back every ticked question at once. -->
+      <div id="qb-bulk" class="qb-bulk" hidden>
+        <span id="qb-picked" role="status"></span>
+        <button id="qb-bulk-remove" class="btn" type="button">Remove</button>
+        <button id="qb-bulk-restore" class="btn ghost" type="button">Put back</button>
+        <button id="qb-bulk-clear" class="btn ghost" type="button">Clear</button>
+      </div>
       <section class="panel wide" aria-label="Questions"><div id="qb-list"></div></section>
     </div>
     <div id="qb-detail" hidden>

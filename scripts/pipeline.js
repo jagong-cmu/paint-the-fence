@@ -108,6 +108,8 @@ for (const { data } of dbs) {
   for (const p of data.prompts) {
     if (p.status === 'rejected') { report.failed.push({ id: p.id, q: p.q, why: 'cut on review' }); continue; }
     if (p.status === 'shipped') continue;
+    // Group-specific prompts (one major or course) wait until the game can show them only to that group.
+    if (p.audience) { report.failed.push({ id: p.id, q: p.q, why: `group-specific (${(p.audience.groups || []).join('/')}): waits for a major filter` }); continue; }
     if (existingOnly && !p.existingPrompt) continue;
     const ok = p.answers.filter(shippable);
     const unverified = ok.filter((a) => status(a) !== 'verified').length; // shipped, one tier rarer
@@ -131,7 +133,7 @@ for (const { data } of dbs) {
     if (tiers.scotty.length !== 1) why.push(`${tiers.scotty.length} gems (needs 1)`);
     if (bank.some((x) => x.q === p.q)) why.push('a live prompt already has this text');
     if (why.length) { report.failed.push({ id: p.id, q: p.q, why: why.join('; '), verified: ok.length }); continue; }
-    const np = { q: p.q, ...(p.scope === 'pgh' ? { pgh: true } : {}) };
+    const np = { q: p.q, ...(p.scope === 'pgh' || p.pgh ? { pgh: true } : {}) };
     for (const t of TIER_ORDER) for (const a of tiers[t]) addAnswer(np, t, a.canonical, a.aliases || []);
     bank.push(np);
     report.passed.push({ id: p.id, q: p.q, answers: ok.length, unverified });

@@ -1,0 +1,3999 @@
+{
+  "category": "x9e-rdread2",
+  "researchedAt": "2026-12-14",
+  "prompts": [
+    {
+      "id": "x9e-rdread2-staff-roles",
+      "q": "Name a job title of CMU staff a student might go see outside class (like academic advisor or housefellow)",
+      "status": "shipped",
+      "existingPrompt": null,
+      "inclusionRule": "A professional (non-student) staff job title at CMU Pittsburgh that students deal with outside the classroom: advising, housing, health, money, safety, campus services. Teaching staff belong to the x9-academics teaching-staff prompt; student jobs (RA, CA, OC, desk attendant) to the x9-careers on-campus-job prompt.",
+      "edgeCases": [
+        "Student-staff jobs (RA, CA, Orientation Counselor, desk attendant, lifeguard) are left to the on-campus-job prompt.",
+        "Named individuals are out; the role is the answer.",
+        "Pitt or PRT staff (city bus drivers) are out; CMU shuttle and escort drivers are in."
+      ],
+      "gem": "Pipe band director",
+      "answers": [
+        {
+          "canonical": "Academic advisor",
+          "aliases": [
+            "Advisor",
+            "Academic adviser",
+            "Adviser",
+            "Academic counselor"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 758,
+            "social": 15,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "freshman: r/cmu (since Oct 2023) 758, Sidechat 15; met in the first month",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/17pbues/",
+              "type": "reddit",
+              "date": "2023-2026",
+              "note": "r/cmu posts asking advisors about schedules and transfers (17pbues, 1din5er)"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026",
+              "note": "CMU Sidechat: 15 posts mention Academic advisor"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Housefellow",
+          "aliases": [
+            "Housefellows",
+            "House fellow"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 16,
+            "social": 2,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "tryhard",
+          "tierRationale": "tryhard: r/cmu (since Oct 2023) 16, Sidechat 2; met in the first month",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1iwtyn7/",
+              "type": "reddit",
+              "date": "2023-2026",
+              "note": "r/cmu: housefellow meeting after a conduct incident (1iwtyn7); CMU-specific res-life title"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026",
+              "note": "CMU Sidechat: 2 posts mention Housefellow"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "CaPS counselor",
+          "aliases": [
+            "CaPS therapist",
+            "Therapist",
+            "Counselor",
+            "Counsellor"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 94,
+            "social": 9,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "upper: r/cmu (since Oct 2023) 94, Sidechat 9; needs time on campus",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/17zwx54/",
+              "type": "reddit",
+              "date": "2023-2026",
+              "note": "r/cmu CaPS threads (17zwx54, 1cavwgc, 1io9dv5)"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026",
+              "note": "CMU Sidechat: 9 posts mention CaPS counselor"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Dean of Students",
+          "aliases": [
+            "Dean of Student Affairs",
+            "Dean",
+            "Associate Dean of Students",
+            "Assistant dean"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 58,
+            "social": 4,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "upper: r/cmu (since Oct 2023) 58, Sidechat 4; needs time on campus",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/student-affairs/dean/",
+              "type": "official",
+              "date": "2026",
+              "note": "Office of the Dean of Students"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026",
+              "note": "CMU Sidechat: 4 posts mention Dean of Students"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "University Police officer",
+          "aliases": [
+            "Campus police",
+            "CMU police officer",
+            "CMUPD officer",
+            "Police officer",
+            "Cop",
+            "CMU police"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 31,
+            "social": 5,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "freshman: r/cmu (since Oct 2023) 31, Sidechat 5; needs time on campus",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/police/",
+              "type": "official",
+              "date": "2026",
+              "note": "University Police"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026",
+              "note": "CMU Sidechat: 5 posts mention University Police officer"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Financial aid counselor",
+          "aliases": [
+            "Financial aid officer",
+            "Financial aid advisor",
+            "Financial aid liaison"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 9,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "upper: r/cmu (since Oct 2023) 9, Sidechat 0; needs time on campus",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1e1389t/",
+              "type": "reddit",
+              "date": "2023-2026",
+              "note": "r/cmu aid appeal posts (1e1389t, 1c44kki)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Career consultant",
+          "aliases": [
+            "Career counselor",
+            "Career advisor",
+            "Career coach",
+            "CPDC advisor",
+            "CPDC consultant"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 5,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "upper: r/cmu (since Oct 2023) 5, Sidechat 0; needs time on campus",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/career/",
+              "type": "official",
+              "date": "2026",
+              "note": "Career and Professional Development Center consultants"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Librarian",
+          "aliases": [
+            "Librarians",
+            "Library staff",
+            "Subject librarian"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 8,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "upper: r/cmu (since Oct 2023) 8, Sidechat 1; needs time on campus",
+          "evidence": [
+            {
+              "url": "https://www.library.cmu.edu/",
+              "type": "official",
+              "date": "2026",
+              "note": "CMU Libraries"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026",
+              "note": "CMU Sidechat: 1 posts mention Librarian"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "HUB liaison",
+          "aliases": [
+            "HUB counselor",
+            "HUB staff",
+            "Enrollment Services liaison",
+            "HUB advisor"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 19,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "grad: r/cmu (since Oct 2023) 19, Sidechat 0; needs time on campus",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/sio/about.html",
+              "type": "official",
+              "date": "2026",
+              "note": "SIO lists \"HUB liaisons\" among a student's campus contacts"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Shuttle driver",
+          "aliases": [
+            "Escort driver",
+            "Shuttle and escort driver",
+            "Shuttle bus driver",
+            "NightSafe driver"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 2,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "grad: r/cmu (since Oct 2023) 2, Sidechat 0; needs time on campus",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1esgm9u/",
+              "type": "reddit",
+              "date": "2023-2026",
+              "note": "r/cmu shuttle posts (1esgm9u, 1b00dft)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Mailroom worker",
+          "aliases": [
+            "Mailroom staff",
+            "Postal worker",
+            "SMC staff",
+            "Mail clerk",
+            "Post office worker"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "grad: r/cmu (since Oct 2023) 0, Sidechat 0; met in the first month",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1sydyhp/",
+              "type": "reddit",
+              "date": "2023-2026",
+              "note": "r/cmu Post Office AMA and mailroom threads (1sydyhp, 18d0fxd)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "UHS nurse",
+          "aliases": [
+            "Nurse",
+            "Nurse practitioner",
+            "UHS doctor",
+            "Doctor",
+            "Physician"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 62,
+            "social": 12,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "grad: r/cmu (since Oct 2023) 62, Sidechat 12; needs time on campus",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/health-services/",
+              "type": "official",
+              "date": "2026",
+              "note": "University Health Services clinicians"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026",
+              "note": "CMU Sidechat: 12 posts mention UHS nurse"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "International student advisor",
+          "aliases": [
+            "OIE advisor",
+            "DSO",
+            "Designated School Official",
+            "International advisor"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 5,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "grad: r/cmu (since Oct 2023) 5, Sidechat 0; needs time on campus",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/oie/",
+              "type": "official",
+              "date": "2026",
+              "note": "Office of International Education advisors sign I-20s"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Custodian",
+          "aliases": [
+            "Housekeeper",
+            "Housekeeping",
+            "Janitor",
+            "Cleaning staff"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 9,
+            "social": 2,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "grad: r/cmu (since Oct 2023) 9, Sidechat 2; met in the first month",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/fms/",
+              "type": "official",
+              "date": "2026",
+              "note": "Facilities Management Services housekeeping"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026",
+              "note": "CMU Sidechat: 2 posts mention Custodian"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Department administrator",
+          "aliases": [
+            "Department admin",
+            "Academic coordinator",
+            "Program coordinator"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 6,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "grad: r/cmu (since Oct 2023) 6, Sidechat 0; needs time on campus",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/17vzl9x/",
+              "type": "reddit",
+              "date": "2023-2026",
+              "note": "r/cmu: emailing the department admin (17vzl9x)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Coach",
+          "aliases": [
+            "Coaches",
+            "Head coach"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 51,
+            "social": 2,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "grad: r/cmu (since Oct 2023) 51, Sidechat 2; needs time on campus",
+          "evidence": [
+            {
+              "url": "https://athletics.cmu.edu/",
+              "type": "official",
+              "date": "2026",
+              "note": "Varsity coaches"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026",
+              "note": "CMU Sidechat: 2 posts mention Coach"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Athletic trainer",
+          "aliases": [
+            "Trainer",
+            "Sports trainer"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 3,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "tenured: r/cmu (since Oct 2023) 3, Sidechat 0; needs time on campus",
+          "evidence": [
+            {
+              "url": "https://athletics.cmu.edu/",
+              "type": "official",
+              "date": "2026",
+              "note": "Athletics sports medicine staff"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Title IX coordinator",
+          "aliases": [
+            "Title IX"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 21,
+            "social": 2,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "tenured: r/cmu (since Oct 2023) 21, Sidechat 2; needs time on campus",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/title-ix/",
+              "type": "official",
+              "date": "2026",
+              "note": "Office for Institutional Equity and Title IX"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026",
+              "note": "CMU Sidechat: 2 posts mention Title IX coordinator"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Disability resources coordinator",
+          "aliases": [
+            "Accommodations coordinator",
+            "Disability resources manager",
+            "Disability Resources",
+            "ODR coordinator"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 11,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "tenured: r/cmu (since Oct 2023) 11, Sidechat 1; needs time on campus",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/disability-resources/",
+              "type": "official",
+              "date": "2026",
+              "note": "Office of Disability Resources sets accommodations"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026",
+              "note": "CMU Sidechat: 1 posts mention Disability resources coordinator"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Ombudsperson",
+          "aliases": [
+            "Ombudsman",
+            "Ombuds",
+            "Student and Faculty Ombudsperson"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 5,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "tenured: r/cmu (since Oct 2023) 5, Sidechat 0; needs time on campus",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/ombudsperson/",
+              "type": "official",
+              "date": "2026",
+              "note": "Inaugural student and faculty ombudsperson appointed 2024"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Religious advisor",
+          "aliases": [
+            "Chaplain",
+            "Council of Religious Advisors",
+            "Campus minister"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "tenured: r/cmu (since Oct 2023) 0, Sidechat 0; needs time on campus",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/wellness-meaning/",
+              "type": "official",
+              "date": "2026",
+              "note": "Council of Religious Advisors"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Registrar",
+          "aliases": [
+            "University Registrar",
+            "Registrar's office"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 43,
+            "social": 2,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "tenured: r/cmu (since Oct 2023) 43, Sidechat 2; needs time on campus",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/registrar/",
+              "type": "official",
+              "date": "2026",
+              "note": "University Registrar within Enrollment Services"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026",
+              "note": "CMU Sidechat: 2 posts mention Registrar"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Pipe band director",
+          "aliases": [
+            "Pipes and Drums director",
+            "Bagpipe instructor",
+            "Bagpipe teacher",
+            "Pipe Major",
+            "Director of Pipes and Drums",
+            "Bagpipe director"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "scotty",
+          "tierRationale": "scotty: r/cmu (since Oct 2023) 0, Sidechat 0; needs time on campus",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/student-affairs/dean/pipes/",
+              "type": "official",
+              "date": "2026",
+              "note": "CMU employs a director of the Pipes and Drums who teaches students, non-majors included, to play the bagpipes"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1btgkwf/",
+              "type": "reddit",
+              "date": "2024-04",
+              "note": "Small-perks thread: bagpipe lessons, email the pipe director"
+            },
+            {
+              "url": "https://www.cmu.edu/cfa/music/programs/non-majors/index.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Music Extension Division private lessons for non-majors include bagpipes"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "Professor / TA",
+          "reason": "Teaching staff: covered by the x9-academics teaching-staff prompt"
+        },
+        {
+          "candidate": "PRT bus driver",
+          "reason": "Not CMU staff"
+        }
+      ]
+    },
+    {
+      "id": "x9e-rdread2-sio",
+      "q": "Name something you can do or look up in SIO (Student Information Online)",
+      "status": "shipped",
+      "existingPrompt": null,
+      "inclusionRule": "A task, page or record available in CMU's Student Information Online (SIO), as described by the HUB's SIO page or used by students on r/cmu.",
+      "edgeCases": [
+        "Stellic (degree planner) and Canvas are separate systems and out; the long-standing academic audit is kept, marked unverified.",
+        "Anything done only in person at the HUB is out."
+      ],
+      "gem": "NameCoach",
+      "answers": [
+        {
+          "canonical": "Register for classes",
+          "aliases": [
+            "Registration",
+            "Course registration",
+            "Register",
+            "Add a class",
+            "Drop a class",
+            "Add/drop",
+            "Add or drop"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 381,
+            "social": 20,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "freshman: r/cmu (since Oct 2023) 381, Sidechat 20; met in the first month",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/sio/about.html",
+              "type": "official",
+              "date": "2026",
+              "note": "SIO: register, drop, switch and manage your waitlist"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026",
+              "note": "CMU Sidechat: 20 posts mention Register for classes"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Check grades",
+          "aliases": [
+            "Grades",
+            "View grades",
+            "Final grades",
+            "See grades"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 587,
+            "social": 70,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "freshman: r/cmu (since Oct 2023) 587, Sidechat 70; met in the first month",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/sio/about.html",
+              "type": "official",
+              "date": "2026",
+              "note": "SIO: view grades, QPA and enrollment status"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026",
+              "note": "CMU Sidechat: 70 posts mention Check grades"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Waitlist",
+          "aliases": [
+            "Join a waitlist",
+            "Waitlist position",
+            "Check waitlist",
+            "Waitlist history"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 519,
+            "social": 12,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "tryhard",
+          "tierRationale": "tryhard: r/cmu (since Oct 2023) 519, Sidechat 12; met in the first month",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/17ihkrj/",
+              "type": "reddit",
+              "date": "2023-2026",
+              "note": "r/cmu waitlist questions every registration week (17ihkrj, 1fzrzu4)"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026",
+              "note": "CMU Sidechat: 12 posts mention Waitlist"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "QPA",
+          "aliases": [
+            "Check QPA",
+            "GPA",
+            "Cumulative QPA"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 701,
+            "social": 23,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "upper: r/cmu (since Oct 2023) 701, Sidechat 23; needs time on campus",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/sio/about.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Grades and QPA page"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026",
+              "note": "CMU Sidechat: 23 posts mention QPA"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Plan your schedule",
+          "aliases": [
+            "Plan Course Schedule",
+            "Planned schedule",
+            "Schedule planner",
+            "Schedule",
+            "View schedule",
+            "Class schedule"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 738,
+            "social": 41,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "upper: r/cmu (since Oct 2023) 738, Sidechat 41; met in the first month",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/sio/about.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Plan Course Schedule feature"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026",
+              "note": "CMU Sidechat: 41 posts mention Plan your schedule"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Registration time slot",
+          "aliases": [
+            "Registration start time",
+            "Registration time",
+            "Time slot",
+            "Registration timeslot"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 55,
+            "social": 7,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "upper: r/cmu (since Oct 2023) 55, Sidechat 7; met in the first month",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1v341jv/",
+              "type": "reddit",
+              "date": "2023-2026",
+              "note": "r/cmu registration-time posts (1v341jv, 1v3lecs)"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026",
+              "note": "CMU Sidechat: 7 posts mention Registration time slot"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Mid-semester grades",
+          "aliases": [
+            "Midsemester grades",
+            "Mid-sem grades",
+            "Midterm grades"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 10,
+            "social": 4,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "upper: r/cmu (since Oct 2023) 10, Sidechat 4; needs time on campus",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1iqa73k/",
+              "type": "reddit",
+              "date": "2023-2026",
+              "note": "r/cmu: spring mid-semester grades needed for a SURF application (1iqa73k)"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026",
+              "note": "CMU Sidechat: 4 posts mention Mid-semester grades"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Pay tuition",
+          "aliases": [
+            "Make a payment",
+            "Pay bill",
+            "Pay invoice",
+            "Online Banking",
+            "Pay"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 33,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "upper: r/cmu (since Oct 2023) 33, Sidechat 1; needs time on campus",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/sio/about.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Make payments via Online Banking"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026",
+              "note": "CMU Sidechat: 1 posts mention Pay tuition"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Student account invoice",
+          "aliases": [
+            "Invoice",
+            "Bill",
+            "Tuition bill",
+            "Student account",
+            "Account activity"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 37,
+            "social": 4,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "upper: r/cmu (since Oct 2023) 37, Sidechat 4; needs time on campus",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/sio/about.html",
+              "type": "official",
+              "date": "2026",
+              "note": "View student account invoices and activity"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026",
+              "note": "CMU Sidechat: 4 posts mention Student account invoice"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Financial aid award",
+          "aliases": [
+            "Financial aid",
+            "Aid package",
+            "Award letter",
+            "Loans",
+            "Loan information"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 655,
+            "social": 9,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "upper: r/cmu (since Oct 2023) 655, Sidechat 9; needs time on campus",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/sio/about.html",
+              "type": "official",
+              "date": "2026",
+              "note": "View financial aid award letters and loan information"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026",
+              "note": "CMU Sidechat: 9 posts mention Financial aid award"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Order a transcript",
+          "aliases": [
+            "Transcript",
+            "Unofficial transcript",
+            "Official transcript",
+            "Transcripts"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 160,
+            "social": 6,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "upper: r/cmu (since Oct 2023) 160, Sidechat 6; needs time on campus",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/sio/about.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Order transcripts and verifications"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026",
+              "note": "CMU Sidechat: 6 posts mention Order a transcript"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Enrollment verification",
+          "aliases": [
+            "Verification letter",
+            "Enrollment status",
+            "Order verifications",
+            "Verification"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 17,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "grad: r/cmu (since Oct 2023) 17, Sidechat 0; needs time on campus",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/sio/about.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Registration Status option when requesting a verification letter"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Housing assignment",
+          "aliases": [
+            "Dorm assignment",
+            "Room assignment",
+            "Housing"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 1067,
+            "social": 25,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "grad: r/cmu (since Oct 2023) 1067, Sidechat 25; met in the first month",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/sio/about.html",
+              "type": "official",
+              "date": "2026",
+              "note": "View housing and meal plan assignments"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026",
+              "note": "CMU Sidechat: 25 posts mention Housing assignment"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Meal plan",
+          "aliases": [
+            "Meal plan assignment",
+            "Dining plan"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 67,
+            "social": 13,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "grad: r/cmu (since Oct 2023) 67, Sidechat 13; met in the first month",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/sio/about.html",
+              "type": "official",
+              "date": "2026",
+              "note": "View housing and meal plan assignments"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026",
+              "note": "CMU Sidechat: 13 posts mention Meal plan"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Health insurance waiver",
+          "aliases": [
+            "Insurance waiver",
+            "SHIP waiver",
+            "Enroll in health insurance",
+            "Student health insurance",
+            "SHIP"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 62,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "grad: r/cmu (since Oct 2023) 62, Sidechat 0; met in the first month",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/sio/about.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Enroll in a health insurance plan or complete a waiver"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Holds",
+          "aliases": [
+            "Registration hold",
+            "Hold",
+            "Account hold"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 52,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "grad: r/cmu (since Oct 2023) 52, Sidechat 1; needs time on campus",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/registrar/registration/index.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Start time does not appear until a hold is lifted"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026",
+              "note": "CMU Sidechat: 1 posts mention Holds"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Refund bank account",
+          "aliases": [
+            "Direct deposit",
+            "Electronic refund",
+            "eRefund",
+            "Refund"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 38,
+            "social": 2,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "grad: r/cmu (since Oct 2023) 38, Sidechat 2; needs time on campus",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/sio/about.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Set up a bank account for electronic refunds"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026",
+              "note": "CMU Sidechat: 2 posts mention Refund bank account"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Plaid Cash",
+          "aliases": [
+            "Add Plaid Cash",
+            "Plaid Cash balance",
+            "Deposit Plaid Cash"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "grad: r/cmu (since Oct 2023) 0, Sidechat 0; needs time on campus",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/sio/about.html",
+              "type": "official",
+              "date": "2026",
+              "note": "View or deposit Plaid Cash balance"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "My Plaid Student",
+          "aliases": [
+            "Proxy access",
+            "Family access",
+            "Parent access",
+            "Invite parents",
+            "Invite family"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "tenured: r/cmu (since Oct 2023) 0, Sidechat 0; needs time on campus",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/MyPlaidStudent/",
+              "type": "official",
+              "date": "2026",
+              "note": "Invite family to view invoices, pay, see grades"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Report a lost ID card",
+          "aliases": [
+            "Lost ID",
+            "Lost ID card",
+            "Lost Tartan card",
+            "Deactivate ID"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 2,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "tenured: r/cmu (since Oct 2023) 2, Sidechat 0; needs time on campus",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/sio/about.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Report a lost ID Card"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Course time conflict request",
+          "aliases": [
+            "Time conflict",
+            "Time conflict request",
+            "Conflict request"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 3,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "tenured: r/cmu (since Oct 2023) 3, Sidechat 0; needs time on campus",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/registrar/registration/index.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Overlapping sections need a Course Time Conflict Request in SIO"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Find your advisor",
+          "aliases": [
+            "Contacts",
+            "Advisor contact info",
+            "Campus contacts",
+            "My contacts"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 25,
+            "social": 2,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "tenured: r/cmu (since Oct 2023) 25, Sidechat 2; needs time on campus",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/sio/about.html",
+              "type": "official",
+              "date": "2026",
+              "note": "View important campus contacts: advisors, Student Affairs, HUB liaisons"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026",
+              "note": "CMU Sidechat: 2 posts mention Find your advisor"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Academic audit",
+          "aliases": [
+            "Audit",
+            "Degree audit"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 14,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "tenured: r/cmu (since Oct 2023) 14, Sidechat 0; needs time on campus",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/sio/about.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Long-standing SIO academic audit; much of it moved to Stellic (not on the current SIO page)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Update your address",
+          "aliases": [
+            "Address",
+            "Emergency contact",
+            "Contact information",
+            "Phone number"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 150,
+            "social": 5,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "tenured: r/cmu (since Oct 2023) 150, Sidechat 5; needs time on campus",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/sio/about.html",
+              "type": "official",
+              "date": "2026",
+              "note": "SIO manages contact information (personal address update assumed)"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026",
+              "note": "CMU Sidechat: 5 posts mention Update your address"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "NameCoach",
+          "aliases": [
+            "Name pronunciation",
+            "Record your name",
+            "Pronouns",
+            "Phonetic spelling"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 5,
+            "social": 4,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "scotty",
+          "tierRationale": "scotty: r/cmu (since Oct 2023) 5, Sidechat 4; needs time on campus",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/sio/about.html",
+              "type": "official",
+              "date": "2026",
+              "note": "SIO hosts NameCoach: record your name pronunciation, phonetic spelling and pronouns"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026",
+              "note": "CMU Sidechat: 4 posts mention NameCoach"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "Canvas assignments",
+          "reason": "Canvas, not SIO"
+        }
+      ]
+    },
+    {
+      "id": "x9e-rdread2-cry-spots",
+      "q": "Name a spot on CMU's campus students say is a good place to cry",
+      "status": "rejected",
+      "existingPrompt": null,
+      "inclusionRule": "A place on or next to CMU's Pittsburgh campus that students named on the r/cmu \"best place to cry\" threads (1fpdyei, 19eqxh5). A dark-humour twin of the live nap-spot prompt.",
+      "edgeCases": [
+        "Architect's Leap and the old Wean stairwell body outline are deliberately left out (suicide history).",
+        "Generic \"bathroom\" and \"stairwell\" are kept as catch-alls; named buildings are separate answers."
+      ],
+      "gem": "Westinghouse Memorial",
+      "answers": [
+        {
+          "canonical": "Bathroom",
+          "aliases": [
+            "Bathrooms",
+            "Single-stall bathroom",
+            "Bathroom stall",
+            "Men's bathroom",
+            "Restroom"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 269,
+            "social": 102,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "freshman: r/cmu (since Oct 2023) 269, Sidechat 102; met in the first month",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/19eqxh5/",
+              "type": "reddit",
+              "date": "2023-2026",
+              "note": "Most common answer in both threads (single-stall bathrooms, Scaife top floor, music building)"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026",
+              "note": "CMU Sidechat: 102 posts mention Bathroom"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Stairwell",
+          "aliases": [
+            "Stairwells",
+            "Stairs",
+            "Doherty stairwell",
+            "Hunt stairwell"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 43,
+            "social": 16,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "freshman: r/cmu (since Oct 2023) 43, Sidechat 16; met in the first month",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/19eqxh5/",
+              "type": "reddit",
+              "date": "2023-2026",
+              "note": "Doherty stairwells (19eqxh5)"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026",
+              "note": "CMU Sidechat: 16 posts mention Stairwell"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Gates Hillman Center",
+          "aliases": [
+            "Gates",
+            "GHC",
+            "Gates 6th floor"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 121,
+            "social": 49,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "freshman: r/cmu (since Oct 2023) 121, Sidechat 49; met in the first month",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1fpdyei/",
+              "type": "reddit",
+              "date": "2023-2026",
+              "note": "\"Gates 6th floor at night\"; \"Anywhere in gates\" (1fpdyei)"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026",
+              "note": "CMU Sidechat: 49 posts mention Gates Hillman Center"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Empty classroom",
+          "aliases": [
+            "Classroom",
+            "Empty Wean classroom",
+            "Empty room"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 69,
+            "social": 8,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "tryhard",
+          "tierRationale": "tryhard: r/cmu (since Oct 2023) 69, Sidechat 8; met in the first month",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1fpdyei/",
+              "type": "reddit",
+              "date": "2023-2026",
+              "note": "\"Empty classroom in wean\" (1fpdyei)"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026",
+              "note": "CMU Sidechat: 8 posts mention Empty classroom"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Schenley Park",
+          "aliases": [
+            "Schenley",
+            "The park"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 92,
+            "social": 8,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "upper: r/cmu (since Oct 2023) 92, Sidechat 8; met in the first month",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1fpdyei/",
+              "type": "reddit",
+              "date": "2023-2026",
+              "note": "Schenley Park benches (1fpdyei)"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026",
+              "note": "CMU Sidechat: 8 posts mention Schenley Park"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Flagstaff Hill",
+          "aliases": [
+            "Flagstaff"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 13,
+            "social": 3,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "upper: r/cmu (since Oct 2023) 13, Sidechat 3; met in the first month",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/19eqxh5/",
+              "type": "reddit",
+              "date": "2023-2026",
+              "note": "\"personal fav is flagstaff hill\" (19eqxh5)"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026",
+              "note": "CMU Sidechat: 3 posts mention Flagstaff Hill"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Gates pods",
+          "aliases": [
+            "Pods",
+            "Study pods",
+            "Soundproof pods"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 2,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "upper: r/cmu (since Oct 2023) 2, Sidechat 1; needs time on campus",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1fpdyei/",
+              "type": "reddit",
+              "date": "2023-2026",
+              "note": "\"Pods in Gates\" (1fpdyei)"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026",
+              "note": "CMU Sidechat: 1 posts mention Gates pods"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Wean Hall",
+          "aliases": [
+            "Wean",
+            "Wean 1st floor"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 119,
+            "social": 27,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "upper: r/cmu (since Oct 2023) 119, Sidechat 27; met in the first month",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1fpdyei/",
+              "type": "reddit",
+              "date": "2023-2026",
+              "note": "\"1st floor of Wean\"; empty Wean classrooms (1fpdyei)"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026",
+              "note": "CMU Sidechat: 27 posts mention Wean Hall"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Meditation room",
+          "aliases": [
+            "Mindfulness Room",
+            "Prayer room",
+            "Meditation and prayer room"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 5,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "upper: r/cmu (since Oct 2023) 5, Sidechat 0; needs time on campus",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1fpdyei/",
+              "type": "reddit",
+              "date": "2023-2026",
+              "note": "\"Meditation room... Top tear location\" (1fpdyei)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Scaife Hall",
+          "aliases": [
+            "Scaife",
+            "Scaife 4th floor"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 47,
+            "social": 12,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "upper: r/cmu (since Oct 2023) 47, Sidechat 12; needs time on campus",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/19eqxh5/",
+              "type": "reddit",
+              "date": "2023-2026",
+              "note": "Scaife top-floor bathrooms and 4th floor at night (19eqxh5)"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026",
+              "note": "CMU Sidechat: 12 posts mention Scaife Hall"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "UC study room",
+          "aliases": [
+            "Cohon Center",
+            "CUC",
+            "Study room",
+            "University Center"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 81,
+            "social": 12,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "upper: r/cmu (since Oct 2023) 81, Sidechat 12; met in the first month",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1fpdyei/",
+              "type": "reddit",
+              "date": "2023-2026",
+              "note": "\"uc study room\" (1fpdyei)"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026",
+              "note": "CMU Sidechat: 12 posts mention UC study room"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Number Garden",
+          "aliases": [
+            "Numbers garden"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "grad: r/cmu (since Oct 2023) 1, Sidechat 1; needs time on campus",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1fpdyei/",
+              "type": "reddit",
+              "date": "2023-2026",
+              "note": "\"numbers garden late at night\" (1fpdyei)"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026",
+              "note": "CMU Sidechat: 1 posts mention Number Garden"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Garden between Hunt and Posner",
+          "aliases": [
+            "Hunt garden",
+            "Posner garden",
+            "Garden by Hunt"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "grad: r/cmu (since Oct 2023) 0, Sidechat 0; needs time on campus",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1fpdyei/",
+              "type": "reddit",
+              "date": "2023-2026",
+              "note": "\"Garden between Hunt and Posner\" (1fpdyei, corrected in thread)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Stever basement",
+          "aliases": [
+            "Stever"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 118,
+            "social": 24,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "grad: r/cmu (since Oct 2023) 118, Sidechat 24; needs time on campus",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1fpdyei/",
+              "type": "reddit",
+              "date": "2023-2026",
+              "note": "\"Stever basement. Good times.\" (1fpdyei)"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026",
+              "note": "CMU Sidechat: 24 posts mention Stever basement"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Center for Student Diversity and Inclusion",
+          "aliases": [
+            "CSDI",
+            "Diversity center"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 4,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "grad: r/cmu (since Oct 2023) 4, Sidechat 0; needs time on campus",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/19eqxh5/",
+              "type": "reddit",
+              "date": "2023-2026",
+              "note": "CSDI in the CUC basement as a safe space (19eqxh5)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Mellon Institute library",
+          "aliases": [
+            "Mellon Institute",
+            "MI library"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 29,
+            "social": 5,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "grad: r/cmu (since Oct 2023) 29, Sidechat 5; needs time on campus",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/19eqxh5/",
+              "type": "reddit",
+              "date": "2023-2026",
+              "note": "Back rooms of the Mellon Institute library \"where nobody ever goes\" (19eqxh5)"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026",
+              "note": "CMU Sidechat: 5 posts mention Mellon Institute library"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Tepper smoking spot",
+          "aliases": [
+            "Tepper"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 929,
+            "social": 153,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "grad: r/cmu (since Oct 2023) 929, Sidechat 153; needs time on campus",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1fpdyei/",
+              "type": "reddit",
+              "date": "2023-2026",
+              "note": "\"tepper but the spot where ppl smoke\" (1fpdyei)"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026",
+              "note": "CMU Sidechat: 153 posts mention Tepper smoking spot"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Benches on Frew Street",
+          "aliases": [
+            "Frew Street",
+            "Frew"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 21,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "grad: r/cmu (since Oct 2023) 21, Sidechat 0; needs time on campus",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1fpdyei/",
+              "type": "reddit",
+              "date": "2023-2026",
+              "note": "\"Benches on Frew behind Posner\" (1fpdyei)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Picnic table behind Cyert",
+          "aliases": [
+            "Cyert",
+            "Cyert Hall"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 24,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "tenured: r/cmu (since Oct 2023) 24, Sidechat 0; needs time on campus",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1fpdyei/",
+              "type": "reddit",
+              "date": "2023-2026",
+              "note": "\"Picnic table behind Cyert\" (1fpdyei)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Doherty Hall",
+          "aliases": [
+            "Doherty"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 54,
+            "social": 21,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "tenured: r/cmu (since Oct 2023) 54, Sidechat 21; needs time on campus",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/19eqxh5/",
+              "type": "reddit",
+              "date": "2023-2026",
+              "note": "Doherty stairwells (19eqxh5)"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026",
+              "note": "CMU Sidechat: 21 posts mention Doherty Hall"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Hunt Library",
+          "aliases": [
+            "Hunt"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 63,
+            "social": 22,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "tenured: r/cmu (since Oct 2023) 63, Sidechat 22; needs time on campus",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1fpdyei/",
+              "type": "reddit",
+              "date": "2023-2026",
+              "note": "Hunt garden and stairwells implied"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026",
+              "note": "CMU Sidechat: 22 posts mention Hunt Library"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Balcony",
+          "aliases": [
+            "Balconies"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 8,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "tenured: r/cmu (since Oct 2023) 8, Sidechat 0; needs time on campus",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1fpdyei/",
+              "type": "reddit",
+              "date": "2023-2026",
+              "note": "\"on the balcony?\" (1fpdyei)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Westinghouse Memorial",
+          "aliases": [
+            "Westinghouse Pond",
+            "Westinghouse"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 5,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "scotty",
+          "tierRationale": "scotty: r/cmu (since Oct 2023) 5, Sidechat 0; needs time on campus",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1fpdyei/",
+              "type": "reddit",
+              "date": "2023-2026",
+              "note": "\"Schenley Park, especially benches by the Westinghouse Memorial\" (1fpdyei)"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Westinghouse_Memorial",
+              "type": "reference",
+              "date": "2025",
+              "note": "Westinghouse Memorial and pond, Schenley Park, just below campus"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "Architect's Leap",
+          "reason": "Named in the thread but tied to a student suicide; left out on purpose"
+        },
+        {
+          "candidate": "Room of Requirement",
+          "reason": "Harry Potter joke, not a CMU place"
+        }
+      ],
+      "rejectedReason": "Cut on the review board, 2026-12-14."
+    },
+    {
+      "id": "x9e-rdread2-cmu-device",
+      "q": "Name a device CMU students hook up to CMU-DEVICE (the Wi-Fi for game consoles, TVs and gadgets)",
+      "status": "shipped",
+      "existingPrompt": null,
+      "inclusionRule": "A device that cannot log in to CMU-SECURE and is registered by MAC address on CMU's CMU-DEVICE network: consoles, media players, smart TVs, assistants, smart-home gear, printers and headless boards.",
+      "edgeCases": [
+        "Phones, tablets, laptops and desktops are out: Computing Services says they belong on CMU-SECURE.",
+        "Brand families are one answer (PS4/PS5 = PlayStation)."
+      ],
+      "gem": "Hatch alarm clock",
+      "answers": [
+        {
+          "canonical": "Nintendo Switch",
+          "aliases": [
+            "Switch",
+            "Switch 2",
+            "Nintendo"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 267,
+            "social": 11,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "freshman: r/cmu (since Oct 2023) 267, Sidechat 11; met in the first month",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1u3atr4/",
+              "type": "reddit",
+              "date": "2023-2026",
+              "note": "r/cmu: getting a Switch online (1u3atr4, 1x2xpzc)"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026",
+              "note": "CMU Sidechat: 11 posts mention Nintendo Switch"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "PlayStation",
+          "aliases": [
+            "PS5",
+            "PS4",
+            "PlayStation 5",
+            "PlayStation 4"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 6,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "freshman: r/cmu (since Oct 2023) 6, Sidechat 1; met in the first month",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/17xqsqb/",
+              "type": "reddit",
+              "date": "2023-2026",
+              "note": "PS5 on CMU Wi-Fi (17xqsqb)"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026",
+              "note": "CMU Sidechat: 1 posts mention PlayStation"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Xbox",
+          "aliases": [
+            "Xbox Series X",
+            "Xbox One"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 2,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "freshman: r/cmu (since Oct 2023) 2, Sidechat 0; met in the first month",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1apcgxd/",
+              "type": "reddit",
+              "date": "2023-2026",
+              "note": "Xbox on CMU Wi-Fi (1apcgxd)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Smart TV",
+          "aliases": [
+            "TV",
+            "Television"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 4,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "tryhard",
+          "tierRationale": "tryhard: r/cmu (since Oct 2023) 4, Sidechat 0; met in the first month",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/computing/services/endpoint/network-access/wireless/how-to/cmudevice.html",
+              "type": "official",
+              "date": "2026",
+              "note": "CMU-DEVICE is for gaming consoles, smart TVs, media players and more"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Amazon Echo",
+          "aliases": [
+            "Echo",
+            "Alexa",
+            "Echo Dot"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 5,
+            "social": 2,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "upper: r/cmu (since Oct 2023) 5, Sidechat 2; needs time on campus",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/computing/services/endpoint/network-access/wireless/how-to/cmudevice.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Amazon Echo setup instructions on the CMU-DEVICE page"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026",
+              "note": "CMU Sidechat: 2 posts mention Amazon Echo"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Google Home",
+          "aliases": [
+            "Google Nest",
+            "Nest speaker",
+            "Nest Mini",
+            "Google Home speaker"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "upper: r/cmu (since Oct 2023) 1, Sidechat 0; needs time on campus",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/computing/services/endpoint/network-access/wireless/how-to/cmudevice.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Google Home Speaker setup on the CMU-DEVICE page"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Roku",
+          "aliases": [
+            "Roku stick"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "upper: r/cmu (since Oct 2023) 0, Sidechat 0; needs time on campus",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/computing/services/endpoint/network-access/wireless/how-to/cmudevice.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Media players named as CMU-DEVICE devices"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Chromecast",
+          "aliases": [
+            "Google Chromecast",
+            "Google TV Streamer"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "upper: r/cmu (since Oct 2023) 0, Sidechat 0; needs time on campus",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/computing/services/endpoint/network-access/wireless/how-to/cmudevice.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Media players named as CMU-DEVICE devices"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Fire TV Stick",
+          "aliases": [
+            "Fire Stick",
+            "Firestick",
+            "Amazon Fire TV"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "upper: r/cmu (since Oct 2023) 0, Sidechat 0; needs time on campus",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/computing/services/endpoint/network-access/wireless/how-to/cmudevice.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Media players named as CMU-DEVICE devices"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Apple TV",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "upper: r/cmu (since Oct 2023) 0, Sidechat 0; needs time on campus",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/computing/services/endpoint/network-access/wireless/how-to/cmudevice.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Media players named as CMU-DEVICE devices"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Printer",
+          "aliases": [
+            "Wireless printer",
+            "Home printer"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 13,
+            "social": 9,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "upper: r/cmu (since Oct 2023) 13, Sidechat 9; needs time on campus",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/computing/services/endpoint/network-access/wireless/how-to/cmudevice.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Printers named as CMU-DEVICE devices"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026",
+              "note": "CMU Sidechat: 9 posts mention Printer"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "HomePod",
+          "aliases": [
+            "HomePod mini",
+            "Apple HomePod"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "upper: r/cmu (since Oct 2023) 1, Sidechat 0; needs time on campus",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1edz2mw/",
+              "type": "reddit",
+              "date": "2023-2026",
+              "note": "r/cmu: bringing a HomePod Mini to the dorm and getting it online (1edz2mw)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Raspberry Pi",
+          "aliases": [
+            "Pi",
+            "Arduino",
+            "ESP32"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 9,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "grad: r/cmu (since Oct 2023) 9, Sidechat 0; needs time on campus",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/computing/services/endpoint/network-access/wireless/how-to/cmudevice.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Headless devices; Raspberry Pi in r/cmu Wi-Fi threads"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Smart plug",
+          "aliases": [
+            "Smart plugs",
+            "Kasa plug",
+            "Wemo"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "grad: r/cmu (since Oct 2023) 0, Sidechat 0; needs time on campus",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/computing/services/endpoint/network-access/wireless/how-to/cmudevice.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Smart home systems named as CMU-DEVICE devices"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Smart light bulbs",
+          "aliases": [
+            "Philips Hue",
+            "Hue",
+            "Smart bulbs",
+            "Govee lights",
+            "LED strip lights",
+            "Smart lights"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "grad: r/cmu (since Oct 2023) 0, Sidechat 0; needs time on campus",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/computing/services/endpoint/network-access/wireless/how-to/cmudevice.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Smart home systems named as CMU-DEVICE devices"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Sonos speaker",
+          "aliases": [
+            "Sonos",
+            "Smart speaker"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "grad: r/cmu (since Oct 2023) 0, Sidechat 0; needs time on campus",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/computing/services/endpoint/network-access/wireless/how-to/cmudevice.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Smart speakers fall under digital assistants/media players"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Meta Quest",
+          "aliases": [
+            "Oculus",
+            "Quest",
+            "VR headset",
+            "Oculus Quest"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 10,
+            "social": 2,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "tenured: r/cmu (since Oct 2023) 10, Sidechat 2; needs time on campus",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/computing/services/endpoint/network-access/wireless/how-to/cmudevice.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Console-class device; plausibly registered"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026",
+              "note": "CMU Sidechat: 2 posts mention Meta Quest"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Nintendo Wii",
+          "aliases": [
+            "Wii",
+            "Wii U"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "tenured: r/cmu (since Oct 2023) 0, Sidechat 1; needs time on campus",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/computing/services/endpoint/network-access/wireless/how-to/cmudevice.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Older consoles are gaming consoles"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026",
+              "note": "CMU Sidechat: 1 posts mention Nintendo Wii"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Robot vacuum",
+          "aliases": [
+            "Roomba"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "tenured: r/cmu (since Oct 2023) 0, Sidechat 0; needs time on campus",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/computing/services/endpoint/network-access/wireless/how-to/cmudevice.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Smart-home device; plausible in apartments"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Kindle",
+          "aliases": [
+            "Kindle e-reader",
+            "E-reader"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "tenured: r/cmu (since Oct 2023) 0, Sidechat 0; needs time on campus",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/computing/services/endpoint/network-access/wireless/how-to/cmudevice.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Kindles cannot do WPA2-Enterprise logins, so they need a device network"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Hatch alarm clock",
+          "aliases": [
+            "Hatch",
+            "Hatch Restore",
+            "Sunrise alarm clock"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 4,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "scotty",
+          "tierRationale": "scotty: r/cmu (since Oct 2023) 4, Sidechat 0; needs time on campus",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1vujmd0/",
+              "type": "reddit",
+              "date": "2023-2026",
+              "note": "r/cmu: student asks how to get a Hatch sunrise alarm onto CMU Wi-Fi (1vujmd0); Hatch comes up 4 times in the corpus"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "Laptop / phone / iPad",
+          "reason": "CMU says these go on CMU-SECURE, not CMU-DEVICE"
+        }
+      ]
+    },
+    {
+      "id": "x9e-rdread2-music-lessons",
+      "q": "Name an instrument (or voice) a CMU non-music major can take private lessons in through the School of Music",
+      "status": "shipped",
+      "existingPrompt": null,
+      "inclusionRule": "An instrument or area listed for private lessons on the School of Music's non-majors (Music Extension Division) page.",
+      "edgeCases": [
+        "Styles fold into the instrument (jazz piano = Piano; musical-theatre voice = Voice).",
+        "Ensembles and StuCo instrument classes are out.",
+        "Alexander Technique and Vocal Jazz are listed as studio electives, not private lessons, so they are out."
+      ],
+      "gem": "Euphonium",
+      "answers": [
+        {
+          "canonical": "Piano",
+          "aliases": [
+            "Jazz piano",
+            "Classical piano",
+            "Keyboard"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 74,
+            "social": 5,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "freshman: r/cmu (since Oct 2023) 74, Sidechat 5; met in the first month",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cfa/music/programs/non-majors/index.html",
+              "type": "official",
+              "date": "2026",
+              "note": "School of Music non-majors page: Music Extension Division private lessons include Piano"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026",
+              "note": "CMU Sidechat: 5 posts mention Piano"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Classical Guitar",
+          "aliases": [
+            "Guitar",
+            "Acoustic guitar"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 12,
+            "social": 6,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "freshman: r/cmu (since Oct 2023) 12, Sidechat 6; met in the first month",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cfa/music/programs/non-majors/index.html",
+              "type": "official",
+              "date": "2026",
+              "note": "School of Music non-majors page: Music Extension Division private lessons include Classical Guitar"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026",
+              "note": "CMU Sidechat: 6 posts mention Classical Guitar"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Voice",
+          "aliases": [
+            "Singing",
+            "Vocals",
+            "Musical theatre voice",
+            "Voice lessons"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 56,
+            "social": 38,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "freshman: r/cmu (since Oct 2023) 56, Sidechat 38; met in the first month",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cfa/music/programs/non-majors/index.html",
+              "type": "official",
+              "date": "2026",
+              "note": "School of Music non-majors page: Music Extension Division private lessons include Voice"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026",
+              "note": "CMU Sidechat: 38 posts mention Voice"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Bagpipes",
+          "aliases": [
+            "Bagpipe",
+            "Pipes",
+            "Highland bagpipes"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 16,
+            "social": 2,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tryhard",
+          "tierRationale": "tryhard: r/cmu (since Oct 2023) 16, Sidechat 2; needs time on campus",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cfa/music/programs/non-majors/index.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Bagpipe is first on the non-majors private-lesson list; CMU is known for its bagpipe major"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1btgkwf/",
+              "type": "reddit",
+              "date": "2024-04",
+              "note": "Small-perks thread: free bagpipe lessons for students"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026",
+              "note": "CMU Sidechat: 2 posts mention Bagpipes"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Violin",
+          "aliases": [
+            "Fiddle"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 10,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "upper: r/cmu (since Oct 2023) 10, Sidechat 0; needs time on campus",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cfa/music/programs/non-majors/index.html",
+              "type": "official",
+              "date": "2026",
+              "note": "School of Music non-majors page: Music Extension Division private lessons include Violin"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Percussion",
+          "aliases": [
+            "Drums",
+            "Drumset",
+            "Drum set",
+            "Drum kit",
+            "Drumming"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 5,
+            "social": 2,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "upper: r/cmu (since Oct 2023) 5, Sidechat 2; needs time on campus",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1jzmopv/",
+              "type": "reddit",
+              "date": "2023-2026",
+              "note": "r/cmu: percussion lessons as a non-major (1jzmopv); listed on the non-majors page \"including drumset\""
+            },
+            {
+              "url": "https://www.cmu.edu/cfa/music/programs/non-majors/index.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Percussion (including drumset) private lessons"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026",
+              "note": "CMU Sidechat: 2 posts mention Percussion"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Saxophone",
+          "aliases": [
+            "Sax",
+            "Jazz saxophone"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 2,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "upper: r/cmu (since Oct 2023) 2, Sidechat 1; needs time on campus",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cfa/music/programs/non-majors/index.html",
+              "type": "official",
+              "date": "2026",
+              "note": "School of Music non-majors page: Music Extension Division private lessons include Saxophone"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026",
+              "note": "CMU Sidechat: 1 posts mention Saxophone"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Cello",
+          "aliases": [
+            "Violoncello"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "upper: r/cmu (since Oct 2023) 1, Sidechat 0; needs time on campus",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cfa/music/programs/non-majors/index.html",
+              "type": "official",
+              "date": "2026",
+              "note": "School of Music non-majors page: Music Extension Division private lessons include Cello"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Flute",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "upper: r/cmu (since Oct 2023) 1, Sidechat 0; needs time on campus",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cfa/music/programs/non-majors/index.html",
+              "type": "official",
+              "date": "2026",
+              "note": "School of Music non-majors page: Music Extension Division private lessons include Flute"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Trumpet",
+          "aliases": [
+            "Jazz trumpet"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "upper: r/cmu (since Oct 2023) 1, Sidechat 0; needs time on campus",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cfa/music/programs/non-majors/index.html",
+              "type": "official",
+              "date": "2026",
+              "note": "School of Music non-majors page: Music Extension Division private lessons include Trumpet"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Clarinet",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 3,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "upper: r/cmu (since Oct 2023) 3, Sidechat 0; needs time on campus",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cfa/music/programs/non-majors/index.html",
+              "type": "official",
+              "date": "2026",
+              "note": "School of Music non-majors page: Music Extension Division private lessons include Clarinet"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Viola",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 3,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "grad: r/cmu (since Oct 2023) 3, Sidechat 0; needs time on campus",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cfa/music/programs/non-majors/index.html",
+              "type": "official",
+              "date": "2026",
+              "note": "School of Music non-majors page: Music Extension Division private lessons include Viola"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Trombone",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "grad: r/cmu (since Oct 2023) 0, Sidechat 0; needs time on campus",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cfa/music/programs/non-majors/index.html",
+              "type": "official",
+              "date": "2026",
+              "note": "School of Music non-majors page: Music Extension Division private lessons include Trombone"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Double Bass",
+          "aliases": [
+            "Bass",
+            "Upright bass",
+            "String bass",
+            "Contrabass"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "grad: r/cmu (since Oct 2023) 0, Sidechat 0; needs time on campus",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cfa/music/programs/non-majors/index.html",
+              "type": "official",
+              "date": "2026",
+              "note": "School of Music non-majors page: Music Extension Division private lessons include Double Bass"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Oboe",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "grad: r/cmu (since Oct 2023) 0, Sidechat 0; needs time on campus",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cfa/music/programs/non-majors/index.html",
+              "type": "official",
+              "date": "2026",
+              "note": "School of Music non-majors page: Music Extension Division private lessons include Oboe"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Composition",
+          "aliases": [
+            "Music composition",
+            "Composing"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 22,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "grad: r/cmu (since Oct 2023) 22, Sidechat 0; needs time on campus",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cfa/music/programs/non-majors/index.html",
+              "type": "official",
+              "date": "2026",
+              "note": "School of Music non-majors page: Music Extension Division private lessons include Composition"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Tuba",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "tenured: r/cmu (since Oct 2023) 0, Sidechat 0; needs time on campus",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cfa/music/programs/non-majors/index.html",
+              "type": "official",
+              "date": "2026",
+              "note": "School of Music non-majors page: Music Extension Division private lessons include Tuba"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Euphonium",
+          "aliases": [
+            "Baritone horn"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "scotty",
+          "tierRationale": "scotty: r/cmu (since Oct 2023) 0, Sidechat 0; needs time on campus",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cfa/music/programs/non-majors/index.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Euphonium is on the Music Extension Division private-lesson list: a brass instrument most students could not picture, let alone guess"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "Ukulele",
+          "reason": "Not on the Music Extension Division list"
+        },
+        {
+          "candidate": "Alexander Technique",
+          "reason": "Studio elective, not an instrument lesson"
+        }
+      ]
+    }
+  ]
+}

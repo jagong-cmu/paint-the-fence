@@ -1,0 +1,3495 @@
+{
+  "category": "x9e-scread2",
+  "researchedAt": "2026-12-14",
+  "prompts": [
+    {
+      "id": "x9e-scread2-not-a-hall",
+      "q": "Name a CMU building that isn't called a \"Hall\"",
+      "status": "shipped",
+      "existingPrompt": null,
+      "inclusionRule": "A building on CMU's Pittsburgh campus (academic, athletic, residential or other) whose official name does not contain the word \"Hall\".",
+      "edgeCases": [
+        "Traps are rejected: Wean Hall, Doherty Hall, Hamerschlag Hall, Margaret Morrison Carnegie Hall, Hall of the Arts, Webster Hall.",
+        "Residence halls named House, Apartments or Gardens count (Donner House, Morewood Gardens).",
+        "Nicknames do not change the official name: \"Donner Hall\" is an alias of Donner House and counts.",
+        "Outdoor spaces (the Cut, the Mall) are not buildings."
+      ],
+      "gem": "Alumni House",
+      "answers": [
+        {
+          "canonical": "Gates Hillman Center",
+          "aliases": [
+            "Gates",
+            "GHC",
+            "Gates Hillman",
+            "Gates Center",
+            "Hillman Center"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 20,
+            "social": 2,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Most-named building.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/maps/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "CMU campus map: official building name"
+            },
+            {
+              "url": "https://mellion.fun/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Already an answer on the live prompt \"Name a building on CMU's campus\" (or the dining prompt), with this official name"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12",
+              "note": "CMU Sidechat: 2 posts mention Gates Hillman Center"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/xn10jl/",
+              "type": "reddit",
+              "date": "2022-09",
+              "note": "r/cmu: 20 posts/comments mention Gates Hillman Center (example linked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Hunt Library",
+          "aliases": [
+            "Hunt"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 48,
+            "social": 9,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Everyone knows Hunt.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/maps/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "CMU campus map: official building name"
+            },
+            {
+              "url": "https://mellion.fun/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Already an answer on the live prompt \"Name a building on CMU's campus\" (or the dining prompt), with this official name"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12",
+              "note": "CMU Sidechat: 9 posts mention Hunt Library"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/ijadin/",
+              "type": "reddit",
+              "date": "2020-08",
+              "note": "r/cmu: 48 posts/comments mention Hunt Library (example linked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Cohon University Center",
+          "aliases": [
+            "CUC",
+            "UC",
+            "Cohon Center",
+            "University Center"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 110,
+            "social": 27,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "The UC.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/maps/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "CMU campus map: official building name"
+            },
+            {
+              "url": "https://mellion.fun/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Already an answer on the live prompt \"Name a building on CMU's campus\" (or the dining prompt), with this official name"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12",
+              "note": "CMU Sidechat: 27 posts mention Cohon University Center"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/hzd9f4/",
+              "type": "reddit",
+              "date": "2020-07",
+              "note": "r/cmu: 110 posts/comments mention Cohon University Center (example linked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Mellon Institute",
+          "aliases": [
+            "MI"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 39,
+            "social": 5,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "tryhard",
+          "tierRationale": "The clever answer; already tryhard on the building prompt.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/maps/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "CMU campus map: official building name"
+            },
+            {
+              "url": "https://mellion.fun/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Already an answer on the live prompt \"Name a building on CMU's campus\" (or the dining prompt), with this official name"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12",
+              "note": "CMU Sidechat: 5 posts mention Mellon Institute"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/pnmfr3/",
+              "type": "reddit",
+              "date": "2021-09",
+              "note": "r/cmu: 39 posts/comments mention Mellon Institute (example linked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Tepper Building",
+          "aliases": [
+            "Tepper",
+            "Tepper Quad",
+            "Tepper Quadrangle"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 23,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "official listing; Sidechat 1, r/cmu 23 mentions.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/maps/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "CMU campus map: official building name"
+            },
+            {
+              "url": "https://mellion.fun/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Already an answer on the live prompt \"Name a building on CMU's campus\" (or the dining prompt), with this official name"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12",
+              "note": "CMU Sidechat: 1 posts mention Tepper Building"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/f19c3b/",
+              "type": "reddit",
+              "date": "2020-02",
+              "note": "r/cmu: 23 posts/comments mention Tepper Building (example linked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Purnell Center for the Arts",
+          "aliases": [
+            "Purnell",
+            "Purnell Center"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 17,
+            "social": 8,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "official listing; Sidechat 8, r/cmu 17 mentions.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/maps/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "CMU campus map: official building name"
+            },
+            {
+              "url": "https://mellion.fun/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Already an answer on the live prompt \"Name a building on CMU's campus\" (or the dining prompt), with this official name"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12",
+              "note": "CMU Sidechat: 8 posts mention Purnell Center for the Arts"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1foesh7/",
+              "type": "reddit",
+              "date": "2024-09",
+              "note": "r/cmu: 17 posts/comments mention Purnell Center for the Arts (example linked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "College of Fine Arts Building",
+          "aliases": [
+            "CFA",
+            "College of Fine Arts",
+            "CFA Building"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 44,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "official listing; Sidechat 0, r/cmu 44 mentions.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/maps/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "CMU campus map: official building name"
+            },
+            {
+              "url": "https://mellion.fun/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Already an answer on the live prompt \"Name a building on CMU's campus\" (or the dining prompt), with this official name"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/fvtmof/",
+              "type": "reddit",
+              "date": "2020-04",
+              "note": "r/cmu: 44 posts/comments mention College of Fine Arts Building (example linked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Highmark Center",
+          "aliases": [
+            "Highmark",
+            "Highmark Center for Health, Wellness and Athletics"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 61,
+            "social": 9,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "official listing; Sidechat 9, r/cmu 61 mentions.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/maps/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "CMU campus map: official building name"
+            },
+            {
+              "url": "https://mellion.fun/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Already an answer on the live prompt \"Name a building on CMU's campus\" (or the dining prompt), with this official name"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12",
+              "note": "CMU Sidechat: 9 posts mention Highmark Center"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/ogngou/",
+              "type": "reddit",
+              "date": "2021-07",
+              "note": "r/cmu: 61 posts/comments mention Highmark Center (example linked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Morewood Gardens",
+          "aliases": [
+            "Morewood",
+            "Morewood E-Tower",
+            "E-Tower"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 294,
+            "social": 71,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "official listing; Sidechat 71, r/cmu 294 mentions.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/maps/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "CMU campus map: official building name"
+            },
+            {
+              "url": "https://mellion.fun/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Already an answer on the live prompt \"Name a building on CMU's campus\" (or the dining prompt), with this official name"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12",
+              "note": "CMU Sidechat: 71 posts mention Morewood Gardens"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/elmp5p/",
+              "type": "reddit",
+              "date": "2020-01",
+              "note": "r/cmu: 294 posts/comments mention Morewood Gardens (example linked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Donner House",
+          "aliases": [
+            "Donner",
+            "Donner Hall"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 127,
+            "social": 48,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "official listing; Sidechat 48, r/cmu 127 mentions.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/maps/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "CMU campus map: official building name"
+            },
+            {
+              "url": "https://mellion.fun/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Already an answer on the live prompt \"Name a building on CMU's campus\" (or the dining prompt), with this official name"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12",
+              "note": "CMU Sidechat: 48 posts mention Donner House"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/fvp1wr/",
+              "type": "reddit",
+              "date": "2020-04",
+              "note": "r/cmu: 127 posts/comments mention Donner House (example linked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Mudge House",
+          "aliases": [
+            "Mudge"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 127,
+            "social": 32,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "official listing; Sidechat 32, r/cmu 127 mentions.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/maps/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "CMU campus map: official building name"
+            },
+            {
+              "url": "https://mellion.fun/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Already an answer on the live prompt \"Name a building on CMU's campus\" (or the dining prompt), with this official name"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12",
+              "note": "CMU Sidechat: 32 posts mention Mudge House"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/fvp1wr/",
+              "type": "reddit",
+              "date": "2020-04",
+              "note": "r/cmu: 127 posts/comments mention Mudge House (example linked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Stever House",
+          "aliases": [
+            "Stever"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 149,
+            "social": 24,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "official listing; Sidechat 24, r/cmu 149 mentions.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/maps/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "CMU campus map: official building name"
+            },
+            {
+              "url": "https://mellion.fun/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Already an answer on the live prompt \"Name a building on CMU's campus\" (or the dining prompt), with this official name"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12",
+              "note": "CMU Sidechat: 24 posts mention Stever House"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/i027qd/",
+              "type": "reddit",
+              "date": "2020-07",
+              "note": "r/cmu: 149 posts/comments mention Stever House (example linked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Resnik House",
+          "aliases": [
+            "Resnik"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 48,
+            "social": 15,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "official listing; Sidechat 15, r/cmu 48 mentions.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/maps/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "CMU campus map: official building name"
+            },
+            {
+              "url": "https://mellion.fun/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Already an answer on the live prompt \"Name a building on CMU's campus\" (or the dining prompt), with this official name"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12",
+              "note": "CMU Sidechat: 15 posts mention Resnik House"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/elmp5p/",
+              "type": "reddit",
+              "date": "2020-01",
+              "note": "r/cmu: 48 posts/comments mention Resnik House (example linked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Fifth and Clyde",
+          "aliases": [
+            "Fifth & Clyde",
+            "Fifth and Clyde House"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 35,
+            "social": 8,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "official listing; Sidechat 8, r/cmu 35 mentions.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/maps/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "CMU campus map: official building name"
+            },
+            {
+              "url": "https://mellion.fun/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Already an answer on the live prompt \"Name a building on CMU's campus\" (or the dining prompt), with this official name"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12",
+              "note": "CMU Sidechat: 8 posts mention Fifth and Clyde"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/mswub0/",
+              "type": "reddit",
+              "date": "2021-04",
+              "note": "r/cmu: 35 posts/comments mention Fifth and Clyde (example linked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Forbes Beeler Apartments",
+          "aliases": [
+            "Forbes Beeler",
+            "Forbes and Beeler"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 36,
+            "social": 9,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "official listing; Sidechat 9, r/cmu 36 mentions.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/maps/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "CMU campus map: official building name"
+            },
+            {
+              "url": "https://mellion.fun/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Already an answer on the live prompt \"Name a building on CMU's campus\" (or the dining prompt), with this official name"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12",
+              "note": "CMU Sidechat: 9 posts mention Forbes Beeler Apartments"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/104jb9x/",
+              "type": "reddit",
+              "date": "2023-01",
+              "note": "r/cmu: 36 posts/comments mention Forbes Beeler Apartments (example linked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Fairfax Apartments",
+          "aliases": [
+            "Fairfax"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 71,
+            "social": 41,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "official listing; Sidechat 41, r/cmu 71 mentions.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/maps/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "CMU campus map: official building name"
+            },
+            {
+              "url": "https://mellion.fun/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Already an answer on the live prompt \"Name a building on CMU's campus\" (or the dining prompt), with this official name"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12",
+              "note": "CMU Sidechat: 41 posts mention Fairfax Apartments"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/elmp5p/",
+              "type": "reddit",
+              "date": "2020-01",
+              "note": "r/cmu: 71 posts/comments mention Fairfax Apartments (example linked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "West Wing",
+          "aliases": [
+            "WWG"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 35,
+            "social": 4,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "official listing; Sidechat 4, r/cmu 35 mentions.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/maps/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "CMU campus map: official building name"
+            },
+            {
+              "url": "https://mellion.fun/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Already an answer on the live prompt \"Name a building on CMU's campus\" (or the dining prompt), with this official name"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12",
+              "note": "CMU Sidechat: 4 posts mention West Wing"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/mjl57w/",
+              "type": "reddit",
+              "date": "2021-04",
+              "note": "r/cmu: 35 posts/comments mention West Wing (example linked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Mehrabian Collaborative Innovation Center",
+          "aliases": [
+            "Collaborative Innovation Center"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "official listing; Sidechat 0, r/cmu 0 mentions.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/maps/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "CMU campus map: official building name"
+            },
+            {
+              "url": "https://mellion.fun/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Already an answer on the live prompt \"Name a building on CMU's campus\" (or the dining prompt), with this official name"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Skibo Gymnasium",
+          "aliases": [
+            "Skibo Gym",
+            "Skibo"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 3,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "official listing; Sidechat 0, r/cmu 3 mentions.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/maps/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "CMU campus map: official building name"
+            },
+            {
+              "url": "https://mellion.fun/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Already an answer on the live prompt \"Name a building on CMU's campus\" (or the dining prompt), with this official name"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/11xxi90/comment/jdftl4x/",
+              "type": "reddit",
+              "date": "2023-03",
+              "note": "r/cmu: 3 posts/comments mention Skibo Gymnasium (example linked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Gesling Stadium",
+          "aliases": [
+            "Gesling"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 2,
+            "social": 3,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "official listing; Sidechat 3, r/cmu 2 mentions.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/maps/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "CMU campus map: official building name"
+            },
+            {
+              "url": "https://mellion.fun/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Already an answer on the live prompt \"Name a building on CMU's campus\" (or the dining prompt), with this official name"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12",
+              "note": "CMU Sidechat: 3 posts mention Gesling Stadium"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/mpvbeq/",
+              "type": "reddit",
+              "date": "2021-04",
+              "note": "r/cmu: 2 posts/comments mention Gesling Stadium (example linked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "East Campus Garage",
+          "aliases": [
+            "ECG",
+            "East Campus Parking Garage"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 34,
+            "social": 2,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "official listing; Sidechat 2, r/cmu 34 mentions.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/maps/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "CMU campus map: official building name"
+            },
+            {
+              "url": "https://mellion.fun/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Already an answer on the live prompt \"Name a building on CMU's campus\" (or the dining prompt), with this official name"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12",
+              "note": "CMU Sidechat: 2 posts mention East Campus Garage"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/ffnd2o/",
+              "type": "reddit",
+              "date": "2020-03",
+              "note": "r/cmu: 34 posts/comments mention East Campus Garage (example linked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Residence on Fifth",
+          "aliases": [
+            "Rez",
+            "Res on Fifth",
+            "ROF"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 26,
+            "social": 2,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "official listing; Sidechat 2, r/cmu 26 mentions.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/maps/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "CMU campus map: official building name"
+            },
+            {
+              "url": "https://mellion.fun/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Already an answer on the live prompt \"Name a building on CMU's campus\" (or the dining prompt), with this official name"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12",
+              "note": "CMU Sidechat: 2 posts mention Residence on Fifth"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/pe37ob/",
+              "type": "reddit",
+              "date": "2021-08",
+              "note": "r/cmu: 26 posts/comments mention Residence on Fifth (example linked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Boss House",
+          "aliases": [
+            "Boss"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 3,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "official listing; Sidechat 0, r/cmu 3 mentions.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/maps/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "CMU campus map: official building name"
+            },
+            {
+              "url": "https://mellion.fun/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Already an answer on the live prompt \"Name a building on CMU's campus\" (or the dining prompt), with this official name"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/ggavyu/",
+              "type": "reddit",
+              "date": "2020-05",
+              "note": "r/cmu: 3 posts/comments mention Boss House (example linked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "McGill House",
+          "aliases": [
+            "McGill"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 45,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "official listing; Sidechat 0, r/cmu 45 mentions.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/maps/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "CMU campus map: official building name"
+            },
+            {
+              "url": "https://mellion.fun/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Already an answer on the live prompt \"Name a building on CMU's campus\" (or the dining prompt), with this official name"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/ggavyu/",
+              "type": "reddit",
+              "date": "2020-05",
+              "note": "r/cmu: 45 posts/comments mention McGill House (example linked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Posner Center",
+          "aliases": [
+            "Posner Center for Special Collections"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 2,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Not Posner Hall.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/maps/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "CMU campus map: official building name"
+            },
+            {
+              "url": "https://mellion.fun/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Already an answer on the live prompt \"Name a building on CMU's campus\" (or the dining prompt), with this official name"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12",
+              "note": "CMU Sidechat: 1 posts mention Posner Center"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1vwlml0/",
+              "type": "reddit",
+              "date": "2026-08",
+              "note": "r/cmu: 2 posts/comments mention Posner Center (example linked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Software Engineering Institute",
+          "aliases": [
+            "SEI"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 6,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "official listing; Sidechat 0, r/cmu 6 mentions.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/maps/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "CMU campus map: official building name"
+            },
+            {
+              "url": "https://mellion.fun/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Already an answer on the live prompt \"Name a building on CMU's campus\" (or the dining prompt), with this official name"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1ejr4t6/",
+              "type": "reddit",
+              "date": "2024-08",
+              "note": "r/cmu: 6 posts/comments mention Software Engineering Institute (example linked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Mill 19",
+          "aliases": [
+            "M19"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 3,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "official listing; Sidechat 0, r/cmu 3 mentions.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/maps/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "CMU campus map: official building name"
+            },
+            {
+              "url": "https://mellion.fun/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Already an answer on the live prompt \"Name a building on CMU's campus\" (or the dining prompt), with this official name"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1b00dft/comment/ks5a3j2/",
+              "type": "reddit",
+              "date": "2024-02",
+              "note": "r/cmu: 3 posts/comments mention Mill 19 (example linked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Robotics Innovation Center",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 3,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "official listing; Sidechat 0, r/cmu 3 mentions.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/maps/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "CMU campus map: official building name"
+            },
+            {
+              "url": "https://mellion.fun/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Already an answer on the live prompt \"Name a building on CMU's campus\" (or the dining prompt), with this official name"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1rljlpt/",
+              "type": "reddit",
+              "date": "2026-03",
+              "note": "r/cmu: 3 posts/comments mention Robotics Innovation Center (example linked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Rand Building",
+          "aliases": [
+            "Rand"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "official listing; Sidechat 0, r/cmu 0 mentions.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/maps/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "CMU campus map: official building name"
+            },
+            {
+              "url": "https://mellion.fun/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Already an answer on the live prompt \"Name a building on CMU's campus\" (or the dining prompt), with this official name"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Facilities Management Services Building",
+          "aliases": [
+            "FMS Building",
+            "FMS"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "official listing; Sidechat 0, r/cmu 1 mentions.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/maps/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "CMU campus map: official building name"
+            },
+            {
+              "url": "https://mellion.fun/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Already an answer on the live prompt \"Name a building on CMU's campus\" (or the dining prompt), with this official name"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1m78stk/comment/n4rmptf/",
+              "type": "reddit",
+              "date": "2025-07",
+              "note": "r/cmu: 1 posts/comments mention Facilities Management Services Building (example linked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "National Robotics Engineering Center",
+          "aliases": [
+            "NREC"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "official listing; Sidechat 0, r/cmu 0 mentions.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/maps/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "CMU campus map: official building name"
+            },
+            {
+              "url": "https://mellion.fun/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Already an answer on the live prompt \"Name a building on CMU's campus\" (or the dining prompt), with this official name"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Cyert Center for Early Education",
+          "aliases": [
+            "Cyert Center"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Not Cyert Hall.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/maps/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "CMU campus map: official building name"
+            },
+            {
+              "url": "https://mellion.fun/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Already an answer on the live prompt \"Name a building on CMU's campus\" (or the dining prompt), with this official name"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/hcoihz/",
+              "type": "reddit",
+              "date": "2020-06",
+              "note": "r/cmu: 1 posts/comments mention Cyert Center for Early Education (example linked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Bramer House",
+          "aliases": [
+            "Bramer"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "official listing; Sidechat 0, r/cmu 0 mentions.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/maps/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "CMU campus map: official building name"
+            },
+            {
+              "url": "https://mellion.fun/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Already an answer on the live prompt \"Name a building on CMU's campus\" (or the dining prompt), with this official name"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Alumni House",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 2,
+            "social": 2,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "scotty",
+          "tierRationale": "A real campus building on the map almost nobody thinks of, and it passes the no-Hall rule.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/maps/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "CMU campus map: official building name"
+            },
+            {
+              "url": "https://mellion.fun/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Already an answer on the live prompt \"Name a building on CMU's campus\" (or the dining prompt), with this official name"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12",
+              "note": "CMU Sidechat: 2 posts mention Alumni House"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/17gcwd4/",
+              "type": "reddit",
+              "date": "2023-10",
+              "note": "r/cmu: 2 posts/comments mention Alumni House (example linked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "Wean Hall",
+          "reason": "Has \"Hall\" in its name"
+        },
+        {
+          "candidate": "Doherty Hall",
+          "reason": "Has \"Hall\""
+        },
+        {
+          "candidate": "Hamerschlag Hall",
+          "reason": "Has \"Hall\""
+        },
+        {
+          "candidate": "Margaret Morrison Carnegie Hall",
+          "reason": "Has \"Hall\""
+        },
+        {
+          "candidate": "Hall of the Arts",
+          "reason": "Has \"Hall\""
+        },
+        {
+          "candidate": "Posner Hall",
+          "reason": "Has \"Hall\""
+        },
+        {
+          "candidate": "The Cut",
+          "reason": "Outdoor space, not a building"
+        }
+      ]
+    },
+    {
+      "id": "x9e-scread2-dining-food-name",
+      "q": "Name a CMU dining spot with a food or drink in its name (past or present)",
+      "status": "shipped",
+      "existingPrompt": null,
+      "inclusionRule": "A CMU Dining location (current or past, on campus) whose name contains a word for a food or a drink (noodle, grains, sushi, coffee, espresso, toast, pizza...). Words for meals or places (breakfast, café, deli, grill, market, bar) do not count on their own.",
+      "edgeCases": [
+        "\"Café\", \"Deli\", \"Grill\", \"Market\", \"Kitchen\" and \"Express\" are places, not foods: Heinz Café or Downtown Deli alone do not count.",
+        "Taste of India and Fire and Stone have no food word: rejected.",
+        "Shake Smart counts (shake), Stack'd Dessert Bar counts (dessert), Crisp and Crust counts (crust).",
+        "Off-campus places (Chipotle, Berry Fresh) are out."
+      ],
+      "gem": "Baroque Toast",
+      "answers": [
+        {
+          "canonical": "Revolution Noodle",
+          "aliases": [
+            "Rev Noodle",
+            "Rev"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 22,
+            "social": 6,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Rev Noodle is a daily Sidechat topic.",
+          "evidence": [
+            {
+              "url": "https://dining.apis.scottylabs.org/v2/locations",
+              "type": "official",
+              "date": "2026-12",
+              "note": "CMU Eats (ScottyLabs) feed of CMU Dining locations, with building and floor"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12",
+              "note": "CMU Sidechat: 6 posts mention Revolution Noodle"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/15hg3ib/",
+              "type": "reddit",
+              "date": "2023-08",
+              "note": "r/cmu: 22 posts/comments mention Revolution Noodle (example linked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Capital Grains",
+          "aliases": [
+            "Cap Grains"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 3,
+            "social": 15,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Very popular.",
+          "evidence": [
+            {
+              "url": "https://dining.apis.scottylabs.org/v2/locations",
+              "type": "official",
+              "date": "2026-12",
+              "note": "CMU Eats (ScottyLabs) feed of CMU Dining locations, with building and floor"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12",
+              "note": "CMU Sidechat: 15 posts mention Capital Grains"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1jwx5jt/comment/mmvqkra/",
+              "type": "reddit",
+              "date": "2025-04",
+              "note": "r/cmu: 3 posts/comments mention Capital Grains (example linked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Tahini",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 12,
+            "social": 3,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "tryhard",
+          "tierRationale": "A food word hiding in plain sight.",
+          "evidence": [
+            {
+              "url": "https://dining.apis.scottylabs.org/v2/locations",
+              "type": "official",
+              "date": "2026-12",
+              "note": "CMU Eats (ScottyLabs) feed of CMU Dining locations, with building and floor"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12",
+              "note": "CMU Sidechat: 3 posts mention Tahini"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/17v7o12/",
+              "type": "reddit",
+              "date": "2023-11",
+              "note": "r/cmu: 12 posts/comments mention Tahini (example linked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Wild Blue Sushi",
+          "aliases": [
+            "Wild Blue"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 5,
+            "social": 5,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "current official listing; Sidechat 5, r/cmu 5 mentions.",
+          "evidence": [
+            {
+              "url": "https://dining.apis.scottylabs.org/v2/locations",
+              "type": "official",
+              "date": "2026-12",
+              "note": "CMU Eats (ScottyLabs) feed of CMU Dining locations, with building and floor"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12",
+              "note": "CMU Sidechat: 5 posts mention Wild Blue Sushi"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1e3cxj8/comment/ld7d0t1/",
+              "type": "reddit",
+              "date": "2024-07",
+              "note": "r/cmu: 5 posts/comments mention Wild Blue Sushi (example linked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "La Prima Espresso",
+          "aliases": [
+            "La Prima"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 38,
+            "social": 12,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "current official listing; Sidechat 12, r/cmu 38 mentions.",
+          "evidence": [
+            {
+              "url": "https://dining.apis.scottylabs.org/v2/locations",
+              "type": "official",
+              "date": "2026-12",
+              "note": "CMU Eats (ScottyLabs) feed of CMU Dining locations, with building and floor"
+            },
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2016/october/dining-directory.html",
+              "type": "official",
+              "date": "2016-10",
+              "note": "The Piper dining directory, fall 2016, listing each dining spot by building"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12",
+              "note": "CMU Sidechat: 12 posts mention La Prima Espresso"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/t8szrz/",
+              "type": "reddit",
+              "date": "2022-03",
+              "note": "r/cmu: 38 posts/comments mention La Prima Espresso (example linked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "De Fer Coffee & Tea",
+          "aliases": [
+            "De Fer",
+            "Defer"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 84,
+            "social": 18,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "current official listing; Sidechat 18, r/cmu 84 mentions.",
+          "evidence": [
+            {
+              "url": "https://dining.apis.scottylabs.org/v2/locations",
+              "type": "official",
+              "date": "2026-12",
+              "note": "CMU Eats (ScottyLabs) feed of CMU Dining locations, with building and floor"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12",
+              "note": "CMU Sidechat: 18 posts mention De Fer Coffee & Tea"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/g21zkc/",
+              "type": "reddit",
+              "date": "2020-04",
+              "note": "r/cmu: 84 posts/comments mention De Fer Coffee & Tea (example linked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Millie's Coffee 'n' Creamery",
+          "aliases": [
+            "Millie's",
+            "Millies"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 9,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "current official listing; Sidechat 1, r/cmu 9 mentions.",
+          "evidence": [
+            {
+              "url": "https://dining.apis.scottylabs.org/v2/locations",
+              "type": "official",
+              "date": "2026-12",
+              "note": "CMU Eats (ScottyLabs) feed of CMU Dining locations, with building and floor"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12",
+              "note": "CMU Sidechat: 1 posts mention Millie's Coffee 'n' Creamery"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/vq1bba/",
+              "type": "reddit",
+              "date": "2022-07",
+              "note": "r/cmu: 9 posts/comments mention Millie's Coffee 'n' Creamery (example linked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Shake Smart",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 5,
+            "social": 5,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "current official listing; Sidechat 5, r/cmu 5 mentions.",
+          "evidence": [
+            {
+              "url": "https://dining.apis.scottylabs.org/v2/locations",
+              "type": "official",
+              "date": "2026-12",
+              "note": "CMU Eats (ScottyLabs) feed of CMU Dining locations, with building and floor"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12",
+              "note": "CMU Sidechat: 5 posts mention Shake Smart"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1fkx5ia/",
+              "type": "reddit",
+              "date": "2024-09",
+              "note": "r/cmu: 5 posts/comments mention Shake Smart (example linked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Stack'd Dessert Bar",
+          "aliases": [
+            "Dessert Bar",
+            "Stacked Dessert Bar"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 2,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "current official listing; Sidechat 2, r/cmu 0 mentions.",
+          "evidence": [
+            {
+              "url": "https://dining.apis.scottylabs.org/v2/locations",
+              "type": "official",
+              "date": "2026-12",
+              "note": "CMU Eats (ScottyLabs) feed of CMU Dining locations, with building and floor"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12",
+              "note": "CMU Sidechat: 2 posts mention Stack'd Dessert Bar"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Forbes Avenue Subs",
+          "aliases": [
+            "Forbes Ave Subs"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "current official listing; Sidechat 1, r/cmu 0 mentions.",
+          "evidence": [
+            {
+              "url": "https://dining.apis.scottylabs.org/v2/locations",
+              "type": "official",
+              "date": "2026-12",
+              "note": "CMU Eats (ScottyLabs) feed of CMU Dining locations, with building and floor"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12",
+              "note": "CMU Sidechat: 1 posts mention Forbes Avenue Subs"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Redhawk Coffee",
+          "aliases": [
+            "Redhawk"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 9,
+            "social": 2,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "current official listing; Sidechat 2, r/cmu 9 mentions.",
+          "evidence": [
+            {
+              "url": "https://dining.apis.scottylabs.org/v2/locations",
+              "type": "official",
+              "date": "2026-12",
+              "note": "CMU Eats (ScottyLabs) feed of CMU Dining locations, with building and floor"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12",
+              "note": "CMU Sidechat: 2 posts mention Redhawk Coffee"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1t064i5/",
+              "type": "reddit",
+              "date": "2026-04",
+              "note": "r/cmu: 9 posts/comments mention Redhawk Coffee (example linked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Sweet Plantain",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 2,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "current official listing; Sidechat 2, r/cmu 0 mentions.",
+          "evidence": [
+            {
+              "url": "https://dining.apis.scottylabs.org/v2/locations",
+              "type": "official",
+              "date": "2026-12",
+              "note": "CMU Eats (ScottyLabs) feed of CMU Dining locations, with building and floor"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12",
+              "note": "CMU Sidechat: 2 posts mention Sweet Plantain"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Crisp and Crust",
+          "aliases": [
+            "Crisp & Crust"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 3,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "current official listing; Sidechat 3, r/cmu 0 mentions.",
+          "evidence": [
+            {
+              "url": "https://dining.apis.scottylabs.org/v2/locations",
+              "type": "official",
+              "date": "2026-12",
+              "note": "CMU Eats (ScottyLabs) feed of CMU Dining locations, with building and floor"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12",
+              "note": "CMU Sidechat: 3 posts mention Crisp and Crust"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Gingers Express",
+          "aliases": [
+            "Ginger's Deli",
+            "Gingers"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Ginger is a food.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2016/october/dining-directory.html",
+              "type": "official",
+              "date": "2016-10",
+              "note": "The Piper dining directory, fall 2016, listing each dining spot by building"
+            },
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2018/august/dining-news.html",
+              "type": "official",
+              "date": "2018-08",
+              "note": "The Piper dining news, fall 2018, listing each dining spot by building"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/16qilx8/comment/k1y82kr/",
+              "type": "reddit",
+              "date": "2023-09",
+              "note": "r/cmu: 1 posts/comments mention Gingers Express (example linked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Nakama Sushi",
+          "aliases": [
+            "Nakama"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "past spot from an old official directory; Sidechat 0, r/cmu 0 mentions.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2016/october/dining-directory.html",
+              "type": "official",
+              "date": "2016-10",
+              "note": "The Piper dining directory, fall 2016, listing each dining spot by building"
+            },
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2018/august/dining-news.html",
+              "type": "official",
+              "date": "2018-08",
+              "note": "The Piper dining news, fall 2018, listing each dining spot by building"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Tartans Pizza",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "past spot from an old official directory; Sidechat 0, r/cmu 0 mentions.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2016/october/dining-directory.html",
+              "type": "official",
+              "date": "2016-10",
+              "note": "The Piper dining directory, fall 2016, listing each dining spot by building"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Rice Bowl",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "past spot from an old official directory; Sidechat 0, r/cmu 1 mentions.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2016/october/dining-directory.html",
+              "type": "official",
+              "date": "2016-10",
+              "note": "The Piper dining directory, fall 2016, listing each dining spot by building"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/12stih3/comment/jh0cssi/",
+              "type": "reddit",
+              "date": "2023-04",
+              "note": "r/cmu: 1 posts/comments mention Rice Bowl (example linked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Pasta Villaggio",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "past spot from an old official directory; Sidechat 0, r/cmu 0 mentions.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2016/october/dining-directory.html",
+              "type": "official",
+              "date": "2016-10",
+              "note": "The Piper dining directory, fall 2016, listing each dining spot by building"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Saigon Pho",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "past spot from an old official directory; Sidechat 0, r/cmu 0 mentions.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2016/october/dining-directory.html",
+              "type": "official",
+              "date": "2016-10",
+              "note": "The Piper dining directory, fall 2016, listing each dining spot by building"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Creperie",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "past spot from an old official directory; Sidechat 0, r/cmu 0 mentions.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2016/october/dining-directory.html",
+              "type": "official",
+              "date": "2016-10",
+              "note": "The Piper dining directory, fall 2016, listing each dining spot by building"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "El Burrito Grande",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "past spot from an old official directory; Sidechat 0, r/cmu 0 mentions.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2016/october/dining-directory.html",
+              "type": "official",
+              "date": "2016-10",
+              "note": "The Piper dining directory, fall 2016, listing each dining spot by building"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "The Pomegranate",
+          "aliases": [
+            "Pomegranate"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "past spot from an old official directory; Sidechat 0, r/cmu 0 mentions.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2016/october/dining-directory.html",
+              "type": "official",
+              "date": "2016-10",
+              "note": "The Piper dining directory, fall 2016, listing each dining spot by building"
+            },
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2018/august/dining-news.html",
+              "type": "official",
+              "date": "2018-08",
+              "note": "The Piper dining news, fall 2018, listing each dining spot by building"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Spinning Salads",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "past spot from an old official directory; Sidechat 0, r/cmu 1 mentions.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2016/october/dining-directory.html",
+              "type": "official",
+              "date": "2016-10",
+              "note": "The Piper dining directory, fall 2016, listing each dining spot by building"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1rdqfb6/comment/o775z04/",
+              "type": "reddit",
+              "date": "2026-02",
+              "note": "r/cmu: 1 posts/comments mention Spinning Salads (example linked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Fresh Select Soup & Salad",
+          "aliases": [
+            "Fresh Select"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "past spot from an old official directory; Sidechat 0, r/cmu 0 mentions.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2016/october/dining-directory.html",
+              "type": "official",
+              "date": "2016-10",
+              "note": "The Piper dining directory, fall 2016, listing each dining spot by building"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Grill'N'Greens",
+          "aliases": [
+            "Grill and Greens"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "past spot from an old official directory; Sidechat 0, r/cmu 0 mentions.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2016/october/dining-directory.html",
+              "type": "official",
+              "date": "2016-10",
+              "note": "The Piper dining directory, fall 2016, listing each dining spot by building"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Bibimbap",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "official listing; Sidechat 0, r/cmu 0 mentions.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2018/august/dining-news.html",
+              "type": "official",
+              "date": "2018-08",
+              "note": "The Piper dining news, fall 2018, listing each dining spot by building"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Baroque Toast",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "scotty",
+          "tierRationale": "A current Rohr Commons counter whose name puns on \"broke toast\"; listed in the official Dining feed, almost never named.",
+          "evidence": [
+            {
+              "url": "https://dining.apis.scottylabs.org/v2/locations",
+              "type": "official",
+              "date": "2026-12",
+              "note": "CMU Eats (ScottyLabs) feed of CMU Dining locations, with building and floor"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "Taste of India",
+          "reason": "No food word in the name"
+        },
+        {
+          "candidate": "Fire and Stone",
+          "reason": "No food word"
+        },
+        {
+          "candidate": "Heinz Café",
+          "reason": "Café is a place, not a food"
+        },
+        {
+          "candidate": "Berry Fresh",
+          "reason": "Off campus"
+        },
+        {
+          "candidate": "Chipotle",
+          "reason": "Off campus"
+        }
+      ]
+    },
+    {
+      "id": "x9e-scread2-resnik-dining",
+      "q": "Name a place to eat in Resnik House (past or present)",
+      "status": "shipped",
+      "existingPrompt": null,
+      "inclusionRule": "A CMU Dining counter, café or market located in Resnik House (the Resnik Servery / Tartans Pavilion / Food Hall), current or past.",
+      "edgeCases": [
+        "Counters that rotated through the same space (Tahini, Sweet Plantain) each count.",
+        "The servery itself counts once (Resnik Servery, Tartans Pavilion and Resnik Food Hall are aliases of one answer).",
+        "Spots elsewhere (Stack'd in Morewood, Schatz in the CUC) are out."
+      ],
+      "gem": "Take Comfort",
+      "answers": [
+        {
+          "canonical": "Taste of India",
+          "aliases": [
+            "Tindia",
+            "TOI"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 16,
+            "social": 7,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "current official listing; Sidechat 7, r/cmu 16 mentions.",
+          "evidence": [
+            {
+              "url": "https://dining.apis.scottylabs.org/v2/locations",
+              "type": "official",
+              "date": "2026-12",
+              "note": "CMU Eats (ScottyLabs) feed of CMU Dining locations, with building and floor"
+            },
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2018/august/dining-news.html",
+              "type": "official",
+              "date": "2018-08",
+              "note": "The Piper dining news, fall 2018, listing each dining spot by building"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12",
+              "note": "CMU Sidechat: 7 posts mention Taste of India"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/mpvbeq/",
+              "type": "reddit",
+              "date": "2021-04",
+              "note": "r/cmu: 16 posts/comments mention Taste of India (example linked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Fire and Stone",
+          "aliases": [
+            "Fire & Stone"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 4,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "current official listing; Sidechat 4, r/cmu 0 mentions.",
+          "evidence": [
+            {
+              "url": "https://dining.apis.scottylabs.org/v2/locations",
+              "type": "official",
+              "date": "2026-12",
+              "note": "CMU Eats (ScottyLabs) feed of CMU Dining locations, with building and floor"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12",
+              "note": "CMU Sidechat: 4 posts mention Fire and Stone"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Tahini",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 12,
+            "social": 3,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "tryhard",
+          "tierRationale": "current official listing; Sidechat 3, r/cmu 12 mentions.",
+          "evidence": [
+            {
+              "url": "https://dining.apis.scottylabs.org/v2/locations",
+              "type": "official",
+              "date": "2026-12",
+              "note": "CMU Eats (ScottyLabs) feed of CMU Dining locations, with building and floor"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12",
+              "note": "CMU Sidechat: 3 posts mention Tahini"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/17v7o12/",
+              "type": "reddit",
+              "date": "2023-11",
+              "note": "r/cmu: 12 posts/comments mention Tahini (example linked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "De Fer Coffee & Tea",
+          "aliases": [
+            "De Fer",
+            "Defer",
+            "De Fer at Resnik"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 84,
+            "social": 18,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "current official listing; Sidechat 18, r/cmu 84 mentions.",
+          "evidence": [
+            {
+              "url": "https://dining.apis.scottylabs.org/v2/locations",
+              "type": "official",
+              "date": "2026-12",
+              "note": "CMU Eats (ScottyLabs) feed of CMU Dining locations, with building and floor"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12",
+              "note": "CMU Sidechat: 18 posts mention De Fer Coffee & Tea"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/g21zkc/",
+              "type": "reddit",
+              "date": "2020-04",
+              "note": "r/cmu: 84 posts/comments mention De Fer Coffee & Tea (example linked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "The Edge Cafe & Market",
+          "aliases": [
+            "The Edge",
+            "Edge"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "current official listing; Sidechat 0, r/cmu 0 mentions.",
+          "evidence": [
+            {
+              "url": "https://dining.apis.scottylabs.org/v2/locations",
+              "type": "official",
+              "date": "2026-12",
+              "note": "CMU Eats (ScottyLabs) feed of CMU Dining locations, with building and floor"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Sweet Plantain",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 2,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "current official listing; Sidechat 2, r/cmu 0 mentions.",
+          "evidence": [
+            {
+              "url": "https://dining.apis.scottylabs.org/v2/locations",
+              "type": "official",
+              "date": "2026-12",
+              "note": "CMU Eats (ScottyLabs) feed of CMU Dining locations, with building and floor"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12",
+              "note": "CMU Sidechat: 2 posts mention Sweet Plantain"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Tartans Pavilion",
+          "aliases": [
+            "Resnik Servery",
+            "Resnik Food Hall",
+            "Food Hall",
+            "Servery"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "current official listing; Sidechat 0, r/cmu 1 mentions.",
+          "evidence": [
+            {
+              "url": "https://dining.apis.scottylabs.org/v2/locations",
+              "type": "official",
+              "date": "2026-12",
+              "note": "CMU Eats (ScottyLabs) feed of CMU Dining locations, with building and floor"
+            },
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2018/august/dining-news.html",
+              "type": "official",
+              "date": "2018-08",
+              "note": "The Piper dining news, fall 2018, listing each dining spot by building"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1sdgb3n/",
+              "type": "reddit",
+              "date": "2026-04",
+              "note": "r/cmu: 1 posts/comments mention Tartans Pavilion (example linked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Nakama Sushi",
+          "aliases": [
+            "Nakama"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "past spot from an old official directory; Sidechat 0, r/cmu 0 mentions.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2016/october/dining-directory.html",
+              "type": "official",
+              "date": "2016-10",
+              "note": "The Piper dining directory, fall 2016, listing each dining spot by building"
+            },
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2018/august/dining-news.html",
+              "type": "official",
+              "date": "2018-08",
+              "note": "The Piper dining news, fall 2018, listing each dining spot by building"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "The Pomegranate",
+          "aliases": [
+            "Pomegranate"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "past spot from an old official directory; Sidechat 0, r/cmu 0 mentions.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2016/october/dining-directory.html",
+              "type": "official",
+              "date": "2016-10",
+              "note": "The Piper dining directory, fall 2016, listing each dining spot by building"
+            },
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2018/august/dining-news.html",
+              "type": "official",
+              "date": "2018-08",
+              "note": "The Piper dining news, fall 2018, listing each dining spot by building"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Carnegie Mellon Café",
+          "aliases": [
+            "CM Cafe",
+            "CMU Cafe"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "past spot from an old official directory; Sidechat 0, r/cmu 1 mentions.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2016/october/dining-directory.html",
+              "type": "official",
+              "date": "2016-10",
+              "note": "The Piper dining directory, fall 2016, listing each dining spot by building"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1wcs2tq/comment/p953otb/",
+              "type": "reddit",
+              "date": "2026-09",
+              "note": "r/cmu: 1 posts/comments mention Carnegie Mellon Café (example linked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Cucina",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "official listing; Sidechat 0, r/cmu 0 mentions.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2018/august/dining-news.html",
+              "type": "official",
+              "date": "2018-08",
+              "note": "The Piper dining news, fall 2018, listing each dining spot by building"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Manna",
+          "aliases": [],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Students ask where Manna went (spring 2026) and mention its staff (Dec 2026); its building is not confirmed as Resnik.",
+          "evidence": [
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12",
+              "note": "CMU Sidechat: 1 posts mention Manna (asking where it went; staff mentioned); location not confirmed"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Fresh52",
+          "aliases": [
+            "Fresh 52"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "official listing; Sidechat 0, r/cmu 0 mentions.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2018/august/dining-news.html",
+              "type": "official",
+              "date": "2018-08",
+              "note": "The Piper dining news, fall 2018, listing each dining spot by building"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Innovation Kitchen",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 3,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "official listing; Sidechat 0, r/cmu 3 mentions.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2018/august/dining-news.html",
+              "type": "official",
+              "date": "2018-08",
+              "note": "The Piper dining news, fall 2018, listing each dining spot by building"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/h0u6lu/",
+              "type": "reddit",
+              "date": "2020-06",
+              "note": "r/cmu: 3 posts/comments mention Innovation Kitchen (example linked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "BYOB",
+          "aliases": [
+            "Build Your Own Burger"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "official listing; Sidechat 0, r/cmu 0 mentions.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2018/august/dining-news.html",
+              "type": "official",
+              "date": "2018-08",
+              "note": "The Piper dining news, fall 2018, listing each dining spot by building"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Breakfast Express",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "past spot from an old official directory; Sidechat 0, r/cmu 0 mentions.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2016/october/dining-directory.html",
+              "type": "official",
+              "date": "2016-10",
+              "note": "The Piper dining directory, fall 2016, listing each dining spot by building"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "El Burrito Grande",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "past spot from an old official directory; Sidechat 0, r/cmu 0 mentions.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2016/october/dining-directory.html",
+              "type": "official",
+              "date": "2016-10",
+              "note": "The Piper dining directory, fall 2016, listing each dining spot by building"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Chef's Table",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "past spot from an old official directory; Sidechat 0, r/cmu 0 mentions.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2016/october/dining-directory.html",
+              "type": "official",
+              "date": "2016-10",
+              "note": "The Piper dining directory, fall 2016, listing each dining spot by building"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Fresh Select Soup & Salad",
+          "aliases": [
+            "Fresh Select"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "past spot from an old official directory; Sidechat 0, r/cmu 0 mentions.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2016/october/dining-directory.html",
+              "type": "official",
+              "date": "2016-10",
+              "note": "The Piper dining directory, fall 2016, listing each dining spot by building"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Global Flavour",
+          "aliases": [
+            "Global Flavor"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "past spot from an old official directory; Sidechat 0, r/cmu 0 mentions.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2016/october/dining-directory.html",
+              "type": "official",
+              "date": "2016-10",
+              "note": "The Piper dining directory, fall 2016, listing each dining spot by building"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Grill'N'Greens",
+          "aliases": [
+            "Grill and Greens"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "past spot from an old official directory; Sidechat 0, r/cmu 0 mentions.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2016/october/dining-directory.html",
+              "type": "official",
+              "date": "2016-10",
+              "note": "The Piper dining directory, fall 2016, listing each dining spot by building"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Saigon Pho",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "past spot from an old official directory; Sidechat 0, r/cmu 0 mentions.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2016/october/dining-directory.html",
+              "type": "official",
+              "date": "2016-10",
+              "note": "The Piper dining directory, fall 2016, listing each dining spot by building"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Spice It Up Grill",
+          "aliases": [
+            "Spice It Up"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "past spot from an old official directory; Sidechat 0, r/cmu 0 mentions.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2016/october/dining-directory.html",
+              "type": "official",
+              "date": "2016-10",
+              "note": "The Piper dining directory, fall 2016, listing each dining spot by building"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Stir Crazy",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "past spot from an old official directory; Sidechat 0, r/cmu 1 mentions.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2016/october/dining-directory.html",
+              "type": "official",
+              "date": "2016-10",
+              "note": "The Piper dining directory, fall 2016, listing each dining spot by building"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1ljoipe/",
+              "type": "reddit",
+              "date": "2025-06",
+              "note": "r/cmu: 1 posts/comments mention Stir Crazy (example linked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Tartans Pizza",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "past spot from an old official directory; Sidechat 0, r/cmu 0 mentions.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2016/october/dining-directory.html",
+              "type": "official",
+              "date": "2016-10",
+              "note": "The Piper dining directory, fall 2016, listing each dining spot by building"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Take Comfort",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "scotty",
+          "tierRationale": "A 2016 Resnik comfort-food counter with a name like a self-care slogan; in the official directory, gone from memory.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2016/october/dining-directory.html",
+              "type": "official",
+              "date": "2016-10",
+              "note": "The Piper dining directory, fall 2016, listing each dining spot by building"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1f3jv5p/comment/lkjkeux/",
+              "type": "reddit",
+              "date": "2024-08",
+              "note": "r/cmu: 1 posts/comments mention Take Comfort (example linked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "Stack'd",
+          "reason": "In Morewood Gardens"
+        },
+        {
+          "candidate": "Schatz Dining Room",
+          "reason": "In the Cohon Center"
+        }
+      ]
+    }
+  ]
+}

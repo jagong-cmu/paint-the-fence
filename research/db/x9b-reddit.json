@@ -1,0 +1,4416 @@
+{
+  "category": "x9b-reddit",
+  "researchedAt": "2026-12-13",
+  "prompts": [
+    {
+      "id": "x9b-reddit-apartment-ad",
+      "q": "Name a selling point in an off-campus apartment or sublet ad aimed at CMU students",
+      "status": "shipped",
+      "existingPrompt": null,
+      "inclusionRule": "An amenity, feature or lease term that r/cmu housing and sublet ads list or boast about (2020-2026). Specific buildings, landlords and neighborhoods are another prompt's answers and are rejected.",
+      "edgeCases": [
+        "Neighborhood names (Shadyside, Squirrel Hill) belong to the rent-where prompt: rejected.",
+        "Generic adjectives (nice, great) rejected; 'spacious' kept because ads use it as a feature."
+      ],
+      "gem": "Escort drop-off",
+      "answers": [
+        {
+          "canonical": "In-unit laundry",
+          "aliases": [
+            "Washer and dryer",
+            "Washer/dryer",
+            "Laundry",
+            "In-unit washer and dryer",
+            "Washer dryer"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 75,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1rvgthv/",
+              "type": "reddit",
+              "date": "2026-03",
+              "note": "r/cmu: 75 posts/comments since 2020 match this answer (regex count, sample checked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Utilities included",
+          "aliases": [
+            "Utilities",
+            "All utilities included",
+            "Includes utilities"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 200,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1sk0tdy/comment/ofzrt2r/",
+              "type": "reddit",
+              "date": "2026-04",
+              "note": "r/cmu: 200 posts/comments since 2020 match this answer (regex count, sample checked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Furnished",
+          "aliases": [
+            "Fully furnished",
+            "Furniture included"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 144,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1skcba6/",
+              "type": "reddit",
+              "date": "2026-04",
+              "note": "r/cmu: 144 posts/comments since 2020 match this answer (regex count, sample checked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Walking distance to campus",
+          "aliases": [
+            "Close to campus",
+            "Walk to campus",
+            "Minutes from campus",
+            "Short walk to CMU"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 264,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tryhard",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1xc9bei/comment/19rhhf3bm3535/",
+              "type": "reddit",
+              "date": "2026-10",
+              "note": "r/cmu: 264 posts/comments since 2020 match this answer (regex count, sample checked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Dishwasher",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 27,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1kv7axz/",
+              "type": "reddit",
+              "date": "2025-05",
+              "note": "r/cmu: 27 posts/comments since 2020 match this answer (regex count, sample checked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Air conditioning",
+          "aliases": [
+            "AC",
+            "Central air",
+            "A/C",
+            "Air conditioner"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 230,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1uo3970/comment/ovqtemn/",
+              "type": "reddit",
+              "date": "2026-07",
+              "note": "r/cmu: 230 posts/comments since 2020 match this answer (regex count, sample checked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Parking",
+          "aliases": [
+            "Off-street parking",
+            "Parking spot",
+            "Garage parking",
+            "Free parking"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 355,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1xlzt8d/comment/19s41dhuih4jo/",
+              "type": "reddit",
+              "date": "2026-11",
+              "note": "r/cmu: 355 posts/comments since 2020 match this answer (regex count, sample checked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Bus stop nearby",
+          "aliases": [
+            "Near a bus stop",
+            "On the bus line",
+            "Bus line",
+            "Close to the 61",
+            "Close to the 71"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 207,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1vtl3fm/",
+              "type": "reddit",
+              "date": "2026-08",
+              "note": "r/cmu: 207 posts/comments since 2020 match this answer (regex count, sample checked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Wi-Fi included",
+          "aliases": [
+            "Internet included",
+            "WiFi",
+            "Wifi included",
+            "Internet"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 4,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1s3akq1/comment/oce1ghn/",
+              "type": "reddit",
+              "date": "2026-03",
+              "note": "r/cmu: 4 posts/comments since 2020 match this answer (regex count, sample checked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Private bathroom",
+          "aliases": [
+            "Own bathroom",
+            "Private bath",
+            "Ensuite"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 74,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1xc9bei/comment/19ri1eusfsj2d/",
+              "type": "reddit",
+              "date": "2026-10",
+              "note": "r/cmu: 74 posts/comments since 2020 match this answer (regex count, sample checked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Rent negotiable",
+          "aliases": [
+            "Negotiable",
+            "Price negotiable",
+            "Negotiable rent"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 45,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1sazfjh/",
+              "type": "reddit",
+              "date": "2026-04",
+              "note": "r/cmu: 45 posts/comments since 2020 match this answer (regex count, sample checked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Lease takeover",
+          "aliases": [
+            "Take over my lease",
+            "Lease transfer"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 41,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1ycra5u/",
+              "type": "reddit",
+              "date": "2026-12",
+              "note": "r/cmu: 41 posts/comments since 2020 match this answer (regex count, sample checked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Heating",
+          "aliases": [
+            "Central heating",
+            "Heat included",
+            "Heat"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 4,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/15jvh0v/",
+              "type": "reddit",
+              "date": "2023-08",
+              "note": "r/cmu: 4 posts/comments since 2020 match this answer (regex count, sample checked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Near Giant Eagle",
+          "aliases": [
+            "Close to groceries",
+            "Near a grocery store",
+            "Grocery store nearby"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 27,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1s2itbg/comment/oce36pv/",
+              "type": "reddit",
+              "date": "2026-03",
+              "note": "r/cmu: 27 posts/comments since 2020 match this answer (regex count, sample checked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "CMU shuttle stop",
+          "aliases": [
+            "Shuttle",
+            "Near the shuttle",
+            "Shuttle stop"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 66,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1tob73b/",
+              "type": "reddit",
+              "date": "2026-05",
+              "note": "r/cmu: 66 posts/comments since 2020 match this answer in a \"relevant\" context (regex count, sample checked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Hardwood floors",
+          "aliases": [
+            "Hardwood"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 4,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1offw8p/",
+              "type": "reddit",
+              "date": "2025-10",
+              "note": "r/cmu: 4 posts/comments since 2020 match this answer (regex count, sample checked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Microwave",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 42,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1ul0xc9/comment/ov4hi1j/",
+              "type": "reddit",
+              "date": "2026-07",
+              "note": "r/cmu: 42 posts/comments since 2020 match this answer in a \"relevant\" context (regex count, sample checked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Pets allowed",
+          "aliases": [
+            "Pet friendly",
+            "Pets OK",
+            "Pet-friendly"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 6,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1sgeail/",
+              "type": "reddit",
+              "date": "2026-04",
+              "note": "r/cmu: 6 posts/comments since 2020 match this answer (regex count, sample checked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Porch",
+          "aliases": [
+            "Balcony",
+            "Deck",
+            "Backyard",
+            "Yard",
+            "Outdoor space"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 19,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1offw8p/",
+              "type": "reddit",
+              "date": "2025-10",
+              "note": "r/cmu: 19 posts/comments since 2020 match this answer in a \"relevant\" context (regex count, sample checked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Storage space",
+          "aliases": [
+            "Storage",
+            "Closet space",
+            "Large closet"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 42,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1pcwbro/comment/nuhlqxk/",
+              "type": "reddit",
+              "date": "2025-12",
+              "note": "r/cmu: 42 posts/comments since 2020 match this answer in a \"relevant\" context (regex count, sample checked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Security deposit",
+          "aliases": [
+            "Deposit",
+            "No deposit"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 12,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1ijc59p/comment/mbkk12c/",
+              "type": "reddit",
+              "date": "2025-02",
+              "note": "r/cmu: 12 posts/comments since 2020 match this answer (regex count, sample checked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Spacious",
+          "aliases": [
+            "Spacious rooms",
+            "Large bedroom"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 49,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1m91e47/",
+              "type": "reddit",
+              "date": "2025-07",
+              "note": "r/cmu: 49 posts/comments since 2020 match this answer in a \"relevant\" context (regex count, sample checked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Lock on bedroom door",
+          "aliases": [
+            "Bedroom lock",
+            "Lockable bedroom",
+            "Bedroom door has lock"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 4,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1tkooem/comment/onaak7j/",
+              "type": "reddit",
+              "date": "2026-05",
+              "note": "r/cmu: 4 posts/comments since 2020 match this answer (regex count, sample checked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Card-operated laundry",
+          "aliases": [
+            "Coin laundry",
+            "Basement laundry",
+            "Laundry in the basement",
+            "Shared laundry"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 17,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1kv7axz/",
+              "type": "reddit",
+              "date": "2025-05",
+              "note": "r/cmu: 17 posts/comments since 2020 match this answer (regex count, sample checked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Gym",
+          "aliases": [
+            "Fitness center",
+            "Building gym"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 72,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1ws1obe/comment/pcofo1t/",
+              "type": "reddit",
+              "date": "2026-09",
+              "note": "r/cmu: 72 posts/comments since 2020 match this answer in a \"relevant\" context (regex count, sample checked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Quiet neighborhood",
+          "aliases": [
+            "Safe neighborhood",
+            "Quiet and safe"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 16,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1kxj6ls/",
+              "type": "reddit",
+              "date": "2025-05",
+              "note": "r/cmu: 16 posts/comments since 2020 match this answer (regex count, sample checked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Elevator",
+          "aliases": [
+            "Intercom entry",
+            "Intercom"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 14,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1x09lrc/",
+              "type": "reddit",
+              "date": "2026-10",
+              "note": "r/cmu: 14 posts/comments since 2020 match this answer in a \"relevant\" context (regex count, sample checked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Escort drop-off",
+          "aliases": [
+            "Escort stop",
+            "CMU Escort",
+            "Escort bus",
+            "NightSafe Transit"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 8,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "scotty",
+          "tierRationale": "Ads boast the CMU Escort drops off outside; only someone who has read many CMU sublet ads would say it.",
+          "evidence": [
+            {
+              "url": "https://cmu.edu/transportation/transport/escort.html",
+              "type": "official",
+              "date": "2026",
+              "note": "CMU Escort (renamed NightSafe Transit in 2025) drops riders near homes in Oakland, Shadyside and Squirrel Hill"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1kd81h8/",
+              "type": "reddit",
+              "date": "2025-05",
+              "note": "r/cmu: 8 posts/comments since 2020 match this answer in a \"relevant\" context (regex count, sample checked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "Shadyside / Squirrel Hill / Oakland",
+          "reason": "Neighborhoods: the rent-where prompt's answers."
+        },
+        {
+          "candidate": "Specific buildings (Webster Hall, Devon Towers)",
+          "reason": "Rent-where prompt's answers."
+        }
+      ]
+    },
+    {
+      "id": "x9b-reddit-ap-credit",
+      "q": "Name an AP exam that can earn you credit at CMU (2026 chart)",
+      "status": "shipped",
+      "existingPrompt": null,
+      "inclusionRule": "An AP exam listed on CMU's University AP Policy chart (updated 16 March 2026) as earning a CMU course credit at some score. Exams not on the chart get no credit.",
+      "edgeCases": [
+        "AP Physics 1, Physics 2, Precalculus and Research alone earn no credit: rejected (they are the trap).",
+        "Physics C counts as two answers (Mechanics; E&M); a bare 'Physics C' is an alias of Mechanics.",
+        "Spanish Language and Spanish Literature are separate answers, as on the chart."
+      ],
+      "gem": "AP Capstone",
+      "answers": [
+        {
+          "canonical": "Calculus BC",
+          "aliases": [
+            "Calc BC",
+            "AP Calc BC",
+            "AP Calculus BC",
+            "BC Calc"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 124,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/registrar/docs/ap-credit.pdf",
+              "type": "official",
+              "date": "2026-03",
+              "note": "5 = 21-120 and 21-122"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1xp6bz2/comment/19sa6x6yrvtoj/",
+              "type": "reddit",
+              "date": "2026-11",
+              "note": "r/cmu: 124 posts/comments since 2020 match this answer (regex count, sample checked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Calculus AB",
+          "aliases": [
+            "Calc AB",
+            "AP Calc AB",
+            "AP Calculus AB",
+            "AB Calc"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 66,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/registrar/docs/ap-credit.pdf",
+              "type": "official",
+              "date": "2026-03",
+              "note": "4 = 21-111 (some colleges), 5 = 21-120"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1xxidwf/",
+              "type": "reddit",
+              "date": "2026-11",
+              "note": "r/cmu: 66 posts/comments since 2020 match this answer (regex count, sample checked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Computer Science A",
+          "aliases": [
+            "CSA",
+            "AP CSA",
+            "AP CS A",
+            "AP Computer Science A",
+            "APCSA",
+            "AP CS"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 142,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tryhard",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/registrar/docs/ap-credit.pdf",
+              "type": "official",
+              "date": "2026-03",
+              "note": "4 = 15-110, 5 = 15-112"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1xxidwf/",
+              "type": "reddit",
+              "date": "2026-11",
+              "note": "r/cmu: 142 posts/comments since 2020 match this answer (regex count, sample checked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Physics C: Mechanics",
+          "aliases": [
+            "Physics C Mechanics",
+            "AP Physics C",
+            "Physics C Mech",
+            "AP Physics C Mechanics",
+            "Mechanics"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 109,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/registrar/docs/ap-credit.pdf",
+              "type": "official",
+              "date": "2026-03",
+              "note": "5 = 33-141"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1xxidwf/",
+              "type": "reddit",
+              "date": "2026-11",
+              "note": "r/cmu: 109 posts/comments since 2020 match this answer (regex count, sample checked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Physics C: Electricity and Magnetism",
+          "aliases": [
+            "Physics C E&M",
+            "E&M",
+            "AP Physics C E&M",
+            "Electricity and Magnetism",
+            "Physics C EM"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 39,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/registrar/docs/ap-credit.pdf",
+              "type": "official",
+              "date": "2026-03",
+              "note": "5 = 33-142"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1ttrjwv/comment/ox6zimu/",
+              "type": "reddit",
+              "date": "2026-07",
+              "note": "r/cmu: 39 posts/comments since 2020 match this answer (regex count, sample checked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Chemistry",
+          "aliases": [
+            "AP Chem",
+            "AP Chemistry",
+            "Chem"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 45,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/registrar/docs/ap-credit.pdf",
+              "type": "official",
+              "date": "2026-03",
+              "note": "5 = 09-105"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1utrari/comment/ozhz5f3/",
+              "type": "reddit",
+              "date": "2026-07",
+              "note": "r/cmu: 45 posts/comments since 2020 match this answer (regex count, sample checked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Biology",
+          "aliases": [
+            "AP Bio",
+            "AP Biology",
+            "Bio"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 16,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/registrar/docs/ap-credit.pdf",
+              "type": "official",
+              "date": "2026-03",
+              "note": "4 or 5 = 03-011 / 03-110"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1y2dydp/",
+              "type": "reddit",
+              "date": "2026-11",
+              "note": "r/cmu: 16 posts/comments since 2020 match this answer (regex count, sample checked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Statistics",
+          "aliases": [
+            "AP Stats",
+            "AP Statistics",
+            "Stats"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 38,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/registrar/docs/ap-credit.pdf",
+              "type": "official",
+              "date": "2026-03",
+              "note": "5 = 36-200 Reasoning with Data"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1xiuqp1/comment/19s5ekglnvps0/",
+              "type": "reddit",
+              "date": "2026-11",
+              "note": "r/cmu: 38 posts/comments since 2020 match this answer (regex count, sample checked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Computer Science Principles",
+          "aliases": [
+            "CSP",
+            "AP CSP",
+            "AP Computer Science Principles"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 17,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/registrar/docs/ap-credit.pdf",
+              "type": "official",
+              "date": "2026-03",
+              "note": "4 or 5 = 15-110 if no CS A credit"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1xxidwf/",
+              "type": "reddit",
+              "date": "2026-11",
+              "note": "r/cmu: 17 posts/comments since 2020 match this answer (regex count, sample checked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Microeconomics",
+          "aliases": [
+            "AP Micro",
+            "Economics-Micro",
+            "AP Microeconomics"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 54,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/registrar/docs/ap-credit.pdf",
+              "type": "official",
+              "date": "2026-03",
+              "note": "4 or 5 = 73-011"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1v3do2i/",
+              "type": "reddit",
+              "date": "2026-07",
+              "note": "r/cmu: 54 posts/comments since 2020 match this answer (regex count, sample checked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Macroeconomics",
+          "aliases": [
+            "AP Macro",
+            "Economics-Macro",
+            "AP Macroeconomics"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 17,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/registrar/docs/ap-credit.pdf",
+              "type": "official",
+              "date": "2026-03",
+              "note": "4 or 5 = 73-012"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1tqlgbc/",
+              "type": "reddit",
+              "date": "2026-05",
+              "note": "r/cmu: 17 posts/comments since 2020 match this answer (regex count, sample checked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "English Language and Composition",
+          "aliases": [
+            "AP Lang",
+            "AP English Language",
+            "English Language",
+            "Lang"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 15,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/registrar/docs/ap-credit.pdf",
+              "type": "official",
+              "date": "2026-03",
+              "note": "4 or 5 = 76-011 (still must take 76-101)"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1utty80/comment/owyfd8k/",
+              "type": "reddit",
+              "date": "2026-07",
+              "note": "r/cmu: 15 posts/comments since 2020 match this answer (regex count, sample checked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "English Literature and Composition",
+          "aliases": [
+            "AP Lit",
+            "AP English Literature",
+            "English Literature",
+            "Lit"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 16,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/registrar/docs/ap-credit.pdf",
+              "type": "official",
+              "date": "2026-03",
+              "note": "5 = 76-012"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1nilgc8/",
+              "type": "reddit",
+              "date": "2025-09",
+              "note": "r/cmu: 16 posts/comments since 2020 match this answer (regex count, sample checked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Psychology",
+          "aliases": [
+            "AP Psych",
+            "AP Psychology",
+            "Psych"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 12,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/registrar/docs/ap-credit.pdf",
+              "type": "official",
+              "date": "2026-03",
+              "note": "4 or 5 = 85-011"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1t9abhn/comment/ol1iwnw/",
+              "type": "reddit",
+              "date": "2026-05",
+              "note": "r/cmu: 12 posts/comments since 2020 match this answer (regex count, sample checked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "United States History",
+          "aliases": [
+            "APUSH",
+            "AP US History",
+            "US History",
+            "AP U.S. History"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 22,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/registrar/docs/ap-credit.pdf",
+              "type": "official",
+              "date": "2026-03",
+              "note": "5 = 79-012"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1wtu87c/comment/pcxtua5/",
+              "type": "reddit",
+              "date": "2026-09",
+              "note": "r/cmu: 22 posts/comments since 2020 match this answer (regex count, sample checked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Spanish Language and Culture",
+          "aliases": [
+            "AP Spanish",
+            "Spanish",
+            "AP Spanish Language",
+            "Spanish Language"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 6,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/registrar/docs/ap-credit.pdf",
+              "type": "official",
+              "date": "2026-03",
+              "note": "4 or 5 = 82-021/82-022"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1t6sit4/",
+              "type": "reddit",
+              "date": "2026-05",
+              "note": "r/cmu: 6 posts/comments since 2020 match this answer (regex count, sample checked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Environmental Science",
+          "aliases": [
+            "APES",
+            "AP Environmental Science",
+            "AP Enviro"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 12,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/registrar/docs/ap-credit.pdf",
+              "type": "official",
+              "date": "2026-03",
+              "note": "4 or 5 = 38-012"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1szceca/comment/p6qu48t/",
+              "type": "reddit",
+              "date": "2026-08",
+              "note": "r/cmu: 12 posts/comments since 2020 match this answer (regex count, sample checked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "World History: Modern",
+          "aliases": [
+            "AP World",
+            "AP World History",
+            "World History",
+            "APWH"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 8,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/registrar/docs/ap-credit.pdf",
+              "type": "official",
+              "date": "2026-03",
+              "note": "5 = 79-015"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1s7wziz/comment/odcjpci/",
+              "type": "reddit",
+              "date": "2026-03",
+              "note": "r/cmu: 8 posts/comments since 2020 match this answer (regex count, sample checked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "European History",
+          "aliases": [
+            "AP Euro",
+            "APEH",
+            "AP European History",
+            "Euro"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/registrar/docs/ap-credit.pdf",
+              "type": "official",
+              "date": "2026-03",
+              "note": "5 = 79-011"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/mxu391/",
+              "type": "reddit",
+              "date": "2021-04",
+              "note": "r/cmu: 1 posts/comments since 2020 match this answer (regex count, sample checked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "US Government and Politics",
+          "aliases": [
+            "AP Gov",
+            "AP US Gov",
+            "US Government",
+            "Government and Politics: US",
+            "AP Government"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 18,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/registrar/docs/ap-credit.pdf",
+              "type": "official",
+              "date": "2026-03",
+              "note": "4 or 5 = 84-012"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1wtu87c/comment/pcxtua5/",
+              "type": "reddit",
+              "date": "2026-09",
+              "note": "r/cmu: 18 posts/comments since 2020 match this answer (regex count, sample checked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Comparative Government and Politics",
+          "aliases": [
+            "AP Comp Gov",
+            "Comparative Government",
+            "Comp Gov"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/registrar/docs/ap-credit.pdf",
+              "type": "official",
+              "date": "2026-03",
+              "note": "4 or 5 = 84-011"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1j78752/",
+              "type": "reddit",
+              "date": "2025-03",
+              "note": "r/cmu: 1 posts/comments since 2020 match this answer (regex count, sample checked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Human Geography",
+          "aliases": [
+            "AP Human Geo",
+            "APHG",
+            "AP Human Geography",
+            "Human Geo"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 6,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/registrar/docs/ap-credit.pdf",
+              "type": "official",
+              "date": "2026-03",
+              "note": "4 or 5 = 66-011"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1tzhays/",
+              "type": "reddit",
+              "date": "2026-06",
+              "note": "r/cmu: 6 posts/comments since 2020 match this answer (regex count, sample checked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Chinese Language and Culture",
+          "aliases": [
+            "AP Chinese",
+            "Chinese"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 3,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/registrar/docs/ap-credit.pdf",
+              "type": "official",
+              "date": "2026-03",
+              "note": "4 or 5 = 82-011/82-012, 12 units"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1ggmxtz/",
+              "type": "reddit",
+              "date": "2024-10",
+              "note": "r/cmu: 3 posts/comments since 2020 match this answer (regex count, sample checked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "French Language and Culture",
+          "aliases": [
+            "AP French",
+            "French"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/registrar/docs/ap-credit.pdf",
+              "type": "official",
+              "date": "2026-03",
+              "note": "4 or 5 = 82-013/82-014"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Japanese Language and Culture",
+          "aliases": [
+            "AP Japanese",
+            "Japanese"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/registrar/docs/ap-credit.pdf",
+              "type": "official",
+              "date": "2026-03",
+              "note": "4 or 5 = 82-019/82-020"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "German Language and Culture",
+          "aliases": [
+            "AP German",
+            "German"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/registrar/docs/ap-credit.pdf",
+              "type": "official",
+              "date": "2026-03",
+              "note": "4 or 5 = 82-015/82-016"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Italian Language and Culture",
+          "aliases": [
+            "AP Italian",
+            "Italian"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/registrar/docs/ap-credit.pdf",
+              "type": "official",
+              "date": "2026-03",
+              "note": "4 or 5 = 82-017/82-018"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1t9abhn/comment/ol1sqn9/",
+              "type": "reddit",
+              "date": "2026-05",
+              "note": "r/cmu: 1 posts/comments since 2020 match this answer (regex count, sample checked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Latin",
+          "aliases": [
+            "AP Latin"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/registrar/docs/ap-credit.pdf",
+              "type": "official",
+              "date": "2026-03",
+              "note": "4 = 66-019; 5 = 66-019 and 66-020"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Spanish Literature and Culture",
+          "aliases": [
+            "AP Spanish Lit",
+            "Spanish Literature",
+            "AP Spanish Literature"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/registrar/docs/ap-credit.pdf",
+              "type": "official",
+              "date": "2026-03",
+              "note": "4 or 5 = 82-023/82-024"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Art History",
+          "aliases": [
+            "AP Art History",
+            "AP Art Hist"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 3,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/registrar/docs/ap-credit.pdf",
+              "type": "official",
+              "date": "2026-03",
+              "note": "5 = 60-011"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1k2dyxw/comment/mnuxnno/",
+              "type": "reddit",
+              "date": "2025-04",
+              "note": "r/cmu: 3 posts/comments since 2020 match this answer (regex count, sample checked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Music Theory",
+          "aliases": [
+            "AP Music Theory"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 6,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/registrar/docs/ap-credit.pdf",
+              "type": "official",
+              "date": "2026-03",
+              "note": "4 or 5 = 57-012"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1lxp3wp/",
+              "type": "reddit",
+              "date": "2025-07",
+              "note": "r/cmu: 6 posts/comments since 2020 match this answer in a \"relevant\" context (regex count, sample checked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "2-D Art and Design",
+          "aliases": [
+            "2D Art",
+            "AP 2-D Art",
+            "2-D Art",
+            "2D Art and Design"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/registrar/docs/ap-credit.pdf",
+              "type": "official",
+              "date": "2026-03",
+              "note": "4 or 5 = 51-011"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "3-D Art and Design",
+          "aliases": [
+            "3D Art",
+            "AP 3-D Art",
+            "3-D Art",
+            "3D Art and Design"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 2,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/registrar/docs/ap-credit.pdf",
+              "type": "official",
+              "date": "2026-03",
+              "note": "4 or 5 = 51-012"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1ivvp0y/",
+              "type": "reddit",
+              "date": "2025-02",
+              "note": "r/cmu: 2 posts/comments since 2020 match this answer (regex count, sample checked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Drawing",
+          "aliases": [
+            "AP Drawing"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/registrar/docs/ap-credit.pdf",
+              "type": "official",
+              "date": "2026-03",
+              "note": "4 or 5 = 60-012"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1ed5ae6/",
+              "type": "reddit",
+              "date": "2024-07",
+              "note": "r/cmu: 1 posts/comments since 2020 match this answer (regex count, sample checked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "African American Studies",
+          "aliases": [
+            "AP African American Studies",
+            "AP AAS"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/registrar/docs/ap-credit.pdf",
+              "type": "official",
+              "date": "2026-03",
+              "note": "5 = 79-017"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Social and Cultural Anthropology",
+          "aliases": [
+            "AP Anthropology",
+            "Anthropology",
+            "AP Anthro"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/registrar/docs/ap-credit.pdf",
+              "type": "official",
+              "date": "2026-03",
+              "note": "4 or 5 = 79-016"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "AP Capstone",
+          "aliases": [
+            "Capstone",
+            "AP Seminar and AP Research",
+            "Seminar and Research",
+            "Capstone Seminar and Research"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "scotty",
+          "tierRationale": "Two exams that only count together; nearly nobody knows CMU gives credit for them.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/registrar/docs/ap-credit.pdf",
+              "type": "official",
+              "date": "2026-03",
+              "note": "AP Capstone Seminar + Research (4+5 or 5+5) = 99-004/99-005"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "AP Physics 1 / AP Physics 2",
+          "reason": "Not on CMU's chart: no credit (a common surprise on r/cmu)."
+        },
+        {
+          "candidate": "AP Precalculus",
+          "reason": "Earns only a prerequisite waiver for 21-090, not credit."
+        },
+        {
+          "candidate": "AP Seminar or AP Research alone",
+          "reason": "Credit only for the Capstone pair."
+        }
+      ]
+    },
+    {
+      "id": "x9b-reddit-easy-a",
+      "q": "Name a CMU course students recommend as an easy A or a fun, light elective",
+      "status": "rejected",
+      "existingPrompt": null,
+      "inclusionRule": "A CMU course (or course type) that r/cmu comments (2020-2026) recommend as an easy A, a GPA booster or a fun low-workload elective. Opinion-based: kept only with at least one explicit student recommendation.",
+      "edgeCases": [
+        "StuCo and P.E. count as course types (98-xxx, 69-xxx) because students name them that way.",
+        "76-101 rejected: 'easy' only with particular instructors.",
+        "80-100 Intro to Philosophy rejected: a comment warns it is not an easy A."
+      ],
+      "gem": "Chinese Calligraphy: Culture and Skills",
+      "answers": [
+        {
+          "canonical": "StuCo",
+          "aliases": [
+            "StuCo course",
+            "Student-taught course",
+            "98-xxx",
+            "Stucos"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 22,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1s4lvdn/comment/octecd2/",
+              "type": "reddit",
+              "date": "2026-03",
+              "note": "r/cmu: 22 posts/comments since 2020 match this answer in a \"easy/chill/fun/GPA booster\" context (regex count, sample checked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "36-200",
+          "aliases": [
+            "36200",
+            "Reasoning with Data"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 21,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1uy6wea/comment/oy05bge/",
+              "type": "reddit",
+              "date": "2026-07",
+              "note": "r/cmu: 21 posts/comments since 2020 match this answer in a \"easy/chill/fun/GPA booster\" context (regex count, sample checked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "The Beatles",
+          "aliases": [
+            "57-209",
+            "57209",
+            "Beatles course",
+            "Beatles class"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 7,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tryhard",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1xhwvt1/comment/19rsmyoekdadf/",
+              "type": "reddit",
+              "date": "2026-10",
+              "note": "r/cmu: 7 posts/comments since 2020 match this answer (regex count, sample checked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "P.E. course",
+          "aliases": [
+            "PE",
+            "Physical education",
+            "69-xxx",
+            "Gym class"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1s4lvdn/",
+              "type": "reddit",
+              "date": "2026-03",
+              "note": "r/cmu: 1 posts/comments since 2020 match this answer in a \"easy/chill/fun/GPA booster\" context (regex count, sample checked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Anime - Visual Interplay between Japan and the World",
+          "aliases": [
+            "Anime course",
+            "Anime class",
+            "82-279",
+            "82279",
+            "Anime"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 9,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1s4uoh7/comment/od2v3b9/",
+              "type": "reddit",
+              "date": "2026-03",
+              "note": "r/cmu: 9 posts/comments since 2020 match this answer in a \"relevant\" context (regex count, sample checked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Chinese Calligraphy: Culture and Skills",
+          "aliases": [
+            "Chinese Calligraphy",
+            "82-137",
+            "82137",
+            "Calligraphy"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 20,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "scotty",
+          "tierRationale": "A gen-ed people hunt for as an easy A (several r/cmu posts) yet almost never thought of under time pressure.",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SOCServlet/search",
+              "type": "official",
+              "date": "2026",
+              "note": "82-137 Chinese Calligraphy: Culture and Skills in CMU Schedule of Classes (research/data/soc-courses.json)"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1yaqgwy/comment/19tj4cci3wdvk/",
+              "type": "reddit",
+              "date": "2026-12",
+              "note": "r/cmu: 20 posts/comments since 2020 match this answer (regex count, sample checked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "73-102",
+          "aliases": [
+            "73102",
+            "Principles of Microeconomics",
+            "Microeconomics",
+            "Micro"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 15,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1w4eaqg/comment/p7b602d/",
+              "type": "reddit",
+              "date": "2026-09",
+              "note": "r/cmu: 15 posts/comments since 2020 match this answer in a \"easy/chill/fun/GPA booster\" context (regex count, sample checked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "70-100",
+          "aliases": [
+            "70100",
+            "Global Business"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 13,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1rag8jp/",
+              "type": "reddit",
+              "date": "2026-02",
+              "note": "r/cmu: 13 posts/comments since 2020 match this answer (regex count, sample checked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "36-202",
+          "aliases": [
+            "36202",
+            "Methods for Statistics and Data Science"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 16,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1oqc19h/",
+              "type": "reddit",
+              "date": "2025-11",
+              "note": "r/cmu: 16 posts/comments since 2020 match this answer in a \"easy/chill/fun/GPA booster\" context (regex count, sample checked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "85-211",
+          "aliases": [
+            "85211",
+            "Cognitive Psychology",
+            "Cog Psych"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 23,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1q4q9n8/comment/nxwot63/",
+              "type": "reddit",
+              "date": "2026-01",
+              "note": "r/cmu: 23 posts/comments since 2020 match this answer (regex count, sample checked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "80-180",
+          "aliases": [
+            "80180",
+            "Nature of Language",
+            "Intro to Linguistics",
+            "Linguistics"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 16,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1xc9bei/comment/19ri63xzqephc/",
+              "type": "reddit",
+              "date": "2026-10",
+              "note": "r/cmu: 16 posts/comments since 2020 match this answer in a \"easy/chill/fun/GPA booster\" context (regex count, sample checked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "85-100",
+          "aliases": [
+            "85100",
+            "Introduction to Psychology",
+            "Intro Psych",
+            "Intro to Psych"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 7,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1mjf9wb/",
+              "type": "reddit",
+              "date": "2025-08",
+              "note": "r/cmu: 7 posts/comments since 2020 match this answer in a \"easy/chill/fun/GPA booster\" context (regex count, sample checked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "First-year writing minis",
+          "aliases": [
+            "76-106",
+            "76-107",
+            "76-108",
+            "Writing minis"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 56,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1y52rd1/",
+              "type": "reddit",
+              "date": "2026-11",
+              "note": "r/cmu: 56 posts/comments since 2020 match this answer in a \"easy/chill/fun/GPA booster\" context (regex count, sample checked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "09-106",
+          "aliases": [
+            "09106",
+            "Modern Chemistry II",
+            "Modern Chem 2",
+            "Modern Chem II"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 4,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1utrari/comment/owzpcy6/",
+              "type": "reddit",
+              "date": "2026-07",
+              "note": "r/cmu: 4 posts/comments since 2020 match this answer in a \"easy/chill/fun/GPA booster\" context (regex count, sample checked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "76-270",
+          "aliases": [
+            "76270",
+            "Writing for the Professions"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 10,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1os9rc5/",
+              "type": "reddit",
+              "date": "2025-11",
+              "note": "r/cmu: 10 posts/comments since 2020 match this answer in a \"easy/chill/fun/GPA booster\" context (regex count, sample checked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "57-337",
+          "aliases": [
+            "57337",
+            "Sound Recording"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 4,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1ucy626/",
+              "type": "reddit",
+              "date": "2026-06",
+              "note": "r/cmu: 4 posts/comments since 2020 match this answer (regex count, sample checked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "18-422",
+          "aliases": [
+            "18422",
+            "Digital Integrated Circuit Design",
+            "Digital IC"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 11,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1yaqgwy/comment/19tirm9gc1wzp/",
+              "type": "reddit",
+              "date": "2026-12",
+              "note": "r/cmu: 11 posts/comments since 2020 match this answer (regex count, sample checked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "05-333",
+          "aliases": [
+            "05333",
+            "Gadgets, Sensors and Activity Recognition in HCI",
+            "Gadgets and Sensors"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 9,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1qs88lk/comment/oo38sjc/",
+              "type": "reddit",
+              "date": "2026-05",
+              "note": "r/cmu: 9 posts/comments since 2020 match this answer (regex count, sample checked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "79-280",
+          "aliases": [
+            "79280",
+            "Coffee and Capitalism"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1yaqgwy/comment/19tj4cci3wdvk/",
+              "type": "reddit",
+              "date": "2026-12",
+              "note": "r/cmu: 1 posts/comments since 2020 match this answer (regex count, sample checked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "88-237",
+          "aliases": [
+            "88237",
+            "The Happy Cyborg",
+            "Happy Cyborg"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1yaqgwy/comment/19tj4cci3wdvk/",
+              "type": "reddit",
+              "date": "2026-12",
+              "note": "r/cmu: 1 posts/comments since 2020 match this answer (regex count, sample checked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "70-415",
+          "aliases": [
+            "70415",
+            "Introduction to Entrepreneurship",
+            "Intro to Entrepreneurship",
+            "Intro to Ent"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 5,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1y28bc5/",
+              "type": "reddit",
+              "date": "2026-11",
+              "note": "r/cmu: 5 posts/comments since 2020 match this answer (regex count, sample checked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "79-281",
+          "aliases": [
+            "79281",
+            "Introduction to Religion",
+            "Intro to Religion"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 2,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1fcpwsn/comment/lnmwger/",
+              "type": "reddit",
+              "date": "2024-09",
+              "note": "r/cmu: 2 posts/comments since 2020 match this answer (regex count, sample checked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "15-110",
+          "aliases": [
+            "15110",
+            "Principles of Computing"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 12,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1m62xew/comment/n4jytwc/",
+              "type": "reddit",
+              "date": "2025-07",
+              "note": "r/cmu: 12 posts/comments since 2020 match this answer in a \"easy/chill/fun/GPA booster\" context (regex count, sample checked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "99-101",
+          "aliases": [
+            "99101",
+            "Core@CMU",
+            "Computing @ Carnegie Mellon",
+            "Core"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 10,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1ureas2/comment/owf64u8/",
+              "type": "reddit",
+              "date": "2026-07",
+              "note": "r/cmu: 10 posts/comments since 2020 match this answer in a \"easy/chill/fun/GPA booster\" context (regex count, sample checked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Arabic Calligraphy",
+          "aliases": [
+            "82-119",
+            "82119",
+            "Arabic Calligraphy Culture and Skills"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/i48mtp/",
+              "type": "reddit",
+              "date": "2020-08",
+              "note": "r/cmu: 1 posts/comments since 2020 match this answer (regex count, sample checked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "76-101 Interpretation and Argument",
+          "reason": "Called easy only with specific instructors."
+        },
+        {
+          "candidate": "80-100 Introduction to Philosophy",
+          "reason": "A student warns it is not an easy A."
+        },
+        {
+          "candidate": "15-251",
+          "reason": "Joke answer in an easy-A thread."
+        }
+      ],
+      "rejectedReason": "Cut on the review board, 2026-12-14."
+    },
+    {
+      "id": "x9b-reddit-parking",
+      "q": "Name a place to park a car at or near CMU (a lot, garage or kind of spot)",
+      "status": "shipped",
+      "existingPrompt": null,
+      "inclusionRule": "A CMU parking lot, garage or remote lot named by CMU Transportation Services, or a public spot r/cmu recommends for parking near the Pittsburgh campus (streets, meters, Schenley Park).",
+      "edgeCases": [
+        "'Parking permit' alone is not a place: rejected; 'Residential permit parking' accepted as a kind of street spot.",
+        "Silicon Valley campus (NASA Research Park) rejected: prompt means Pittsburgh.",
+        "Lots named only in the staff policy (4700 Fifth, Whitfield, Henry Street) kept as deep cuts since students can lease some of them."
+      ],
+      "gem": "Chatham Eastside lot",
+      "answers": [
+        {
+          "canonical": "East Campus Garage",
+          "aliases": [
+            "ECG",
+            "East Garage",
+            "East Campus parking garage",
+            "Campus garage"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 42,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/transportation/news/2026/student-2026-2027-parking-updates.html",
+              "type": "official",
+              "date": "2026",
+              "note": "East Campus Garage student permits"
+            },
+            {
+              "url": "https://www.cmu.edu/transportation/park/parking-policies.pdf",
+              "type": "official",
+              "date": "2025",
+              "note": "Free with CMU ID 6-11 pm weekdays and on weekends"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1xp6bz2/comment/19s8dz3vnkrgl/",
+              "type": "reddit",
+              "date": "2026-11",
+              "note": "r/cmu: 42 posts/comments since 2020 match this answer (regex count, sample checked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Street parking",
+          "aliases": [
+            "On the street",
+            "Street",
+            "Free street parking"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 38,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1ox3mto/comment/noun1xv/",
+              "type": "reddit",
+              "date": "2025-11",
+              "note": "r/cmu: 38 posts/comments since 2020 match this answer (regex count, sample checked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Morewood Lot",
+          "aliases": [
+            "Morewood parking lot",
+            "Morewood Gardens lot",
+            "Morewood"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 15,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tryhard",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/transportation/park/parking-policies.pdf",
+              "type": "official",
+              "date": "2025",
+              "note": "Morewood Parking Lot free 5 pm-7 am Mon-Thu and weekends"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1xlzt8d/comment/19s41dhuih4jo/",
+              "type": "reddit",
+              "date": "2026-11",
+              "note": "r/cmu: 15 posts/comments since 2020 match this answer (regex count, sample checked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Parking meters",
+          "aliases": [
+            "Meters",
+            "Metered parking",
+            "Meter"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 10,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1rn1tl2/comment/o9h15z0/",
+              "type": "reddit",
+              "date": "2026-03",
+              "note": "r/cmu: 10 posts/comments since 2020 match this answer in a \"parking\" context (regex count, sample checked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Tepper Quad Garage",
+          "aliases": [
+            "Tepper garage",
+            "Tepper lot",
+            "Tepper parking lot",
+            "Tepper Quad parking"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 6,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/transportation/park/parking-policies.pdf",
+              "type": "official",
+              "date": "2025",
+              "note": "Tepper Quad Garage listed among CMU lots"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1ly8cyg/comment/n2ygqbm/",
+              "type": "reddit",
+              "date": "2025-07",
+              "note": "r/cmu: 6 posts/comments since 2020 match this answer (regex count, sample checked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Greek Quad Lot",
+          "aliases": [
+            "Greek Quad parking lot",
+            "Greek Quad"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 6,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/transportation/news/2024/summer-leases.html",
+              "type": "official",
+              "date": "2024",
+              "note": "Summer leases at the Greek Quad Lot"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1eyp371/",
+              "type": "reddit",
+              "date": "2024-08",
+              "note": "r/cmu: 6 posts/comments since 2020 match this answer (regex count, sample checked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Schenley Park",
+          "aliases": [
+            "Schenley Drive",
+            "Panther Hollow Road",
+            "Flagstaff Hill",
+            "Along Flagstaff"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 9,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1ssk99h/comment/oi0j5rv/",
+              "type": "reddit",
+              "date": "2026-04",
+              "note": "r/cmu: 9 posts/comments since 2020 match this answer in a \"relevant\" context (regex count, sample checked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Residential permit parking",
+          "aliases": [
+            "RPP",
+            "Residential permit",
+            "Residential parking permit",
+            "Permit parking zone"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 7,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1jncx0x/comment/mkiowda/",
+              "type": "reddit",
+              "date": "2025-03",
+              "note": "r/cmu: 7 posts/comments since 2020 match this answer (regex count, sample checked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Dithridge Street Garage",
+          "aliases": [
+            "Dithridge Garage",
+            "Dithridge"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 6,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/transportation/news/2024/summer-leases.html",
+              "type": "official",
+              "date": "2024",
+              "note": "Summer leases at the Dithridge Street Garage"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1vwlml0/comment/p6jxb0g/",
+              "type": "reddit",
+              "date": "2026-08",
+              "note": "r/cmu: 6 posts/comments since 2020 match this answer (regex count, sample checked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Fine Arts lot",
+          "aliases": [
+            "CFA lot",
+            "CFA parking lot",
+            "Fine Arts parking lot"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/transportation/park/parking-policies.pdf",
+              "type": "official",
+              "date": "2025",
+              "note": "Fine Arts lot (cleared first in snow emergencies; restricted at Carnival)"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1vvlpfe/comment/p5ar774/",
+              "type": "reddit",
+              "date": "2026-08",
+              "note": "r/cmu: 1 posts/comments since 2020 match this answer (regex count, sample checked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Stever lot",
+          "aliases": [
+            "Stever parking lot"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/15adyub/",
+              "type": "reddit",
+              "date": "2023-07",
+              "note": "r/cmu: 1 posts/comments since 2020 match this answer (regex count, sample checked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Bakery Square South Garage",
+          "aliases": [
+            "Bakery Square garage",
+            "Bakery Square"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 6,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/transportation/news/2025/2025-2026-parking-updates.html",
+              "type": "official",
+              "date": "2025",
+              "note": "Students may buy Bakery Square South Garage permits at the remote-lot rate"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1tdoklg/comment/olwwfxm/",
+              "type": "reddit",
+              "date": "2026-05",
+              "note": "r/cmu: 6 posts/comments since 2020 match this answer in a \"parking\" context (regex count, sample checked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Craig Street",
+          "aliases": [
+            "Craig St"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 5,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1mg70xi/comment/n6qiiks/",
+              "type": "reddit",
+              "date": "2025-08",
+              "note": "r/cmu: 5 posts/comments since 2020 match this answer in a \"parking\" context (regex count, sample checked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Frew Street",
+          "aliases": [
+            "Frew St"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 17,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1rn1tl2/comment/o9h15z0/",
+              "type": "reddit",
+              "date": "2026-03",
+              "note": "r/cmu: 17 posts/comments since 2020 match this answer in a \"parking\" context (regex count, sample checked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Margaret Morrison Street",
+          "aliases": [
+            "Margaret Morrison"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 3,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1rn1tl2/comment/o9h15z0/",
+              "type": "reddit",
+              "date": "2026-03",
+              "note": "r/cmu: 3 posts/comments since 2020 match this answer in a \"parking\" context (regex count, sample checked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Behind Hunt Library",
+          "aliases": [
+            "Hunt lot",
+            "Hunt Library lot"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 2,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1ni501l/comment/neh54xz/",
+              "type": "reddit",
+              "date": "2025-09",
+              "note": "r/cmu: 2 posts/comments since 2020 match this answer in a \"parking\" context (regex count, sample checked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Webster Hall garage",
+          "aliases": [
+            "Webster Hall"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 6,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1vp33i1/",
+              "type": "reddit",
+              "date": "2026-08",
+              "note": "r/cmu: 6 posts/comments since 2020 match this answer in a \"parking\" context (regex count, sample checked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "4700 Fifth Avenue",
+          "aliases": [
+            "4700 Fifth"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/transportation/park/parking-policies.pdf",
+              "type": "official",
+              "date": "2025",
+              "note": "Off-campus employee lot at 4700 Fifth Avenue"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Pittsburgh Technology Center lot",
+          "aliases": [
+            "PTC",
+            "Pittsburgh Technology Center"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/transportation/park/parking-policies.pdf",
+              "type": "official",
+              "date": "2025",
+              "note": "PTC off-campus permit location"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Fifth and Neville",
+          "aliases": [
+            "Fifth & Neville lot"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/transportation/park/parking-policies.pdf",
+              "type": "official",
+              "date": "2025",
+              "note": "Fifth & Neville leaseholders"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Chatham Eastside lot",
+          "aliases": [
+            "Chatham Eastside",
+            "6585 Penn Ave"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "scotty",
+          "tierRationale": "A brand-new remote student lot in East Liberty; almost no student knows it exists.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/transportation/news/2026/student-2026-2027-parking-updates.html",
+              "type": "official",
+              "date": "2026",
+              "note": "New Chatham Eastside lot at 6585 Penn Ave offered to students for 2026-27"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "NASA Research Park (Silicon Valley)",
+          "reason": "Other campus."
+        },
+        {
+          "candidate": "Parking permit",
+          "reason": "Not a place."
+        }
+      ]
+    },
+    {
+      "id": "x9b-reddit-exp-onboarding",
+      "q": "Name something from CMU orientation or a first-year's first weeks",
+      "status": "shipped",
+      "existingPrompt": "Name something from CMU orientation or a first-year's first weeks",
+      "inclusionRule": "Expansion: tasks on CMU's 2026 First-Year Onboarding Checklist (the summer before arrival) that the live list lacks.",
+      "edgeCases": [],
+      "gem": null,
+      "answers": [
+        {
+          "canonical": "Safer Scotties",
+          "aliases": [
+            "Safer Scotties modules",
+            "Safer Scotties: Healthy Relationships",
+            "Safer Scotties: Anti-Hazing"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 2,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/first-year-orientation/preparing-for-cmu/checklist.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Required Safer Scotties modules (substance use, healthy relationships, anti-hazing)"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1y1dmid/",
+              "type": "reddit",
+              "date": "2026-11",
+              "note": "r/cmu: 2 posts/comments since 2020 match this answer (regex count, sample checked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Security 101",
+          "aliases": [
+            "Security 101 training"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/first-year-orientation/preparing-for-cmu/checklist.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Complete Security 101 Training"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "ID card photo",
+          "aliases": [
+            "ID photo",
+            "Submit ID photo"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 3,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/first-year-orientation/preparing-for-cmu/checklist.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Submit ID Card Photo"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1rnl5l7/",
+              "type": "reddit",
+              "date": "2026-03",
+              "note": "r/cmu: 3 posts/comments since 2020 match this answer (regex count, sample checked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Meal plan enrollment form",
+          "aliases": [
+            "Choosing a meal plan",
+            "Meal plan selection"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 4,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/first-year-orientation/preparing-for-cmu/checklist.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Submit Meal Plan Enrollment Form"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1k88ghu/",
+              "type": "reddit",
+              "date": "2025-04",
+              "note": "r/cmu: 4 posts/comments since 2020 match this answer (regex count, sample checked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Career Launch",
+          "aliases": [
+            "Career Launch modules"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/first-year-orientation/preparing-for-cmu/checklist.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Complete Modules 1-3 in Career Launch"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Summer Sendoff",
+          "aliases": [
+            "CMU Network Summer Sendoff",
+            "Sendoff"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/first-year-orientation/preparing-for-cmu/checklist.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Attend a CMU Network Summer Sendoff Event"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/nenrn2/comment/kg9aueb/",
+              "type": "reddit",
+              "date": "2024-01",
+              "note": "r/cmu: 1 posts/comments since 2020 match this answer (regex count, sample checked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "First-Year Welcome Webinar",
+          "aliases": [
+            "Onboarding webinar",
+            "Welcome webinar"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 11,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/first-year-orientation/preparing-for-cmu/checklist.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Attend the First-Year Welcome & Onboarding Webinar"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1wcpnta/comment/p90owr6/",
+              "type": "reddit",
+              "date": "2026-09",
+              "note": "r/cmu: 11 posts/comments since 2020 match this answer (regex count, sample checked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Parent and Family Information Form",
+          "aliases": [
+            "Parent form"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/first-year-orientation/preparing-for-cmu/checklist.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Submit Parent and Family Information Form"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Renter's insurance",
+          "aliases": [
+            "Renters insurance"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 17,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/first-year-orientation/preparing-for-cmu/checklist.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Secure Renter's Insurance (recommended)"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1imjx8o/",
+              "type": "reddit",
+              "date": "2025-02",
+              "note": "r/cmu: 17 posts/comments since 2020 match this answer (regex count, sample checked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Final high school transcript",
+          "aliases": [
+            "Final transcript",
+            "HS transcript"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 6,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/first-year-orientation/preparing-for-cmu/checklist.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Submit Final High School Transcripts"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1tqlgbc/comment/oohfxot/",
+              "type": "reddit",
+              "date": "2026-05",
+              "note": "r/cmu: 6 posts/comments since 2020 match this answer (regex count, sample checked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Ready2Ride app",
+          "aliases": [
+            "Ready2Ride",
+            "PRT app"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/first-year-orientation/preparing-for-cmu/checklist.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Set up your Pittsburgh Regional Transit Ready2Ride App"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/12iw4m0/comment/jfyqyio/",
+              "type": "reddit",
+              "date": "2023-04",
+              "note": "r/cmu: 1 posts/comments since 2020 match this answer (regex count, sample checked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "MyOIE portal",
+          "aliases": [
+            "MyOIE"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 4,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/first-year-orientation/preparing-for-cmu/checklist.html",
+              "type": "official",
+              "date": "2026",
+              "note": "International students: complete information in MyOIE Portal"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1rounxt/",
+              "type": "reddit",
+              "date": "2026-03",
+              "note": "r/cmu: 4 posts/comments since 2020 match this answer (regex count, sample checked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Ordering a computer from the University Store",
+          "aliases": [
+            "University Store laptop"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/first-year-orientation/preparing-for-cmu/checklist.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Order your computer from the University Store"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1hd8qrw/comment/m1ub4vv/",
+              "type": "reddit",
+              "date": "2024-12",
+              "note": "r/cmu: 1 posts/comments since 2020 match this answer in a \"relevant\" context (regex count, sample checked)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Admitted Student Questionnaire",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/first-year-orientation/preparing-for-cmu/checklist.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Submit Admitted Student Questionnaire"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Paying the fall invoice",
+          "aliases": [
+            "Fall tuition bill",
+            "First tuition bill"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/first-year-orientation/preparing-for-cmu/checklist.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Pay Fall Semester Invoice"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": []
+    }
+  ]
+}

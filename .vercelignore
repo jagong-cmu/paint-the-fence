@@ -1,0 +1,18 @@
+# Only what mellion.fun serves goes up to Vercel: the pages, the game's scripts, the brand images and the API.
+# Everything else (research/, scripts/, test/, e2e/, prototypes/, .claude/, ...) stays in the repo only.
+# An allowlist, so a new dev folder stays off the live site unless it is added here.
+/*
+!/api
+!/brand
+!/*.html
+!/*.js
+!/*.css
+!/favicon.ico
+!/robots.txt
+!/sitemap.xml
+!/site.webmanifest
+# The build needs these ("type": "module" makes the API functions load as ES modules); Vercel never serves them.
+!/package.json
+!/package-lock.json
+# Root files that match the patterns above but are dev-only.
+/playwright.config.js

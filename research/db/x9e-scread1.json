@@ -1,0 +1,2214 @@
+{
+  "category": "x9e-scread1",
+  "researchedAt": "2026-12-13",
+  "prompts": [
+    {
+      "id": "x9e-scread1-day-week-names",
+      "q": "Name a CMU event, tradition or calendar day with \"Day,\" \"Week\" or \"Weekend\" in its name (past or present)",
+      "status": "shipped",
+      "existingPrompt": null,
+      "inclusionRule": "A CMU event, tradition or calendar day (any year) whose usual name has Day, Days, Week or Weekend in it, including run-together forms like Raceday.",
+      "edgeCases": [
+        "National holidays on the calendar (Labor Day, MLK Day, Thanksgiving) are out: not CMU events.",
+        "Breaks (Spring Break, Fall Break, Mid-Semester Break) are out: no Day or Week in the name.",
+        "Scotty Saturday is out: Saturday is not \"Day\".",
+        "Halloweekend is out: generic college slang, not a CMU event.",
+        "Cèilidh Weekend (2011-2015) counts as a past name for the combined Homecoming and Family Weekend.",
+        "Turn Tartan Day and Admitted Student Days are one answer."
+      ],
+      "gem": "Cèilidh Weekend",
+      "answers": [
+        {
+          "canonical": "Finals Week",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Everyone lives it.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/student-affairs/slice/involvement/traditions/index.html",
+              "type": "official",
+              "date": "2026",
+              "note": "CMU Student Involvement traditions page"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2025-08/2026-03",
+              "note": "CMU Sidechat: 28 posts mention finals week"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Family Weekend",
+          "aliases": [
+            "Parents Weekend"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "First big fall event for first-years.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/family/events/family-weekend/index.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Family Weekend page"
+            },
+            {
+              "url": "https://www.cmu.edu/student-affairs/slice/involvement/traditions/index.html",
+              "type": "official",
+              "date": "2026",
+              "note": "CMU Student Involvement traditions page"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Spring Carnival Weekend",
+          "aliases": [
+            "Carnival Weekend"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tryhard",
+          "tierRationale": "Most say just Carnival, so the Weekend form is a second thought.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/student-affairs/slice/involvement/traditions/index.html",
+              "type": "official",
+              "date": "2026",
+              "note": "CMU Student Involvement traditions page"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Democracy Day",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tryhard",
+          "tierRationale": "No-class day on Election Day; students notice.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/leadership/the-provost/provost-initiatives-democracy-day",
+              "type": "official",
+              "date": "2025",
+              "note": "Provost Democracy Day page"
+            },
+            {
+              "url": "https://www.cmu.edu/hub/calendar/docs/2526-academic-calendar.pdf",
+              "type": "official",
+              "date": "2025",
+              "note": "CMU 2025-26 academic calendar"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2025-08/2026-03",
+              "note": "CMU Sidechat: 6 posts mention Democracy Day"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Orientation Week",
+          "aliases": [
+            "O-Week",
+            "Oweek"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "tryhard",
+          "tierRationale": "Students call orientation O-Week.",
+          "evidence": [
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2025-08/2026-03",
+              "note": "CMU Sidechat: 40 posts mention O-Week or orientation week"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Move-in Day",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "tryhard",
+          "tierRationale": "Every first-year has one.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2015/august/move-in-day-photos.html",
+              "type": "official",
+              "date": "2015-08",
+              "note": "Move-in Day photos"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Reading Day",
+          "aliases": [
+            "Reading Days"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "On the calendar during finals; few think of it.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/calendar/docs/2526-academic-calendar.pdf",
+              "type": "official",
+              "date": "2025",
+              "note": "CMU 2025-26 academic calendar"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2025-08/2026-03",
+              "note": "CMU Sidechat: 3 posts mention Reading Day"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Homecoming Weekend",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Mostly alumni-facing.",
+          "evidence": [
+            {
+              "url": "https://csd.cmu.edu/calendar/2025-11-06/carnegie-mellon-homecoming-weekend",
+              "type": "official",
+              "date": "2025-11",
+              "note": "Carnegie Mellon Homecoming Weekend listing"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Senior Week",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Only seniors pay attention.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/student-affairs/slice/involvement/traditions/index.html",
+              "type": "official",
+              "date": "2026",
+              "note": "CMU Student Involvement traditions page"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Build Week",
+          "aliases": [
+            "Booth Build Week",
+            "Booth week"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Booth builders know it; others less so.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/admission/stories/archives/2026/april/the-road-to-carnival-behind-the-scenes-of-buggy-and-booth",
+              "type": "official",
+              "date": "2026-04",
+              "note": "Booth is built during Build Week"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Bid Day",
+          "aliases": [],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Greek-life students know it.",
+          "evidence": [
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2025-08/2026-03",
+              "note": "CMU Sidechat: 12 posts mention Bid Day"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Commencement Weekend",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Most just say Commencement.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/student-affairs/slice/involvement/traditions/index.html",
+              "type": "official",
+              "date": "2026",
+              "note": "CMU Student Involvement traditions page"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Raceday",
+          "aliases": [
+            "Buggy Raceday",
+            "Buggy Race Day"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Buggy insiders say Raceday.",
+          "evidence": [
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2025-08/2026-03",
+              "note": "CMU Sidechat: 1 posts mention race day"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "SCS Day",
+          "aliases": [
+            "School of Computer Science Day"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "One-school event.",
+          "evidence": [
+            {
+              "url": "https://www.cs.cmu.edu/~scsday/",
+              "type": "official",
+              "date": "2026",
+              "note": "SCS Day site"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2025-08/2026-03",
+              "note": "CMU Sidechat: 1 posts mention SCS Day"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Turn Tartan Day",
+          "aliases": [
+            "Admitted Student Days",
+            "Admitted Students Day",
+            "Turn Tartan Admitted Student Days"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Admitted-student visit day; students may not recall the name.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/admission/admitted/visit-opportunities",
+              "type": "official",
+              "date": "2026",
+              "note": "Turn Tartan Admitted Student Days"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Celebration of Diversity Weekend",
+          "aliases": [
+            "Diversity Weekend"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Admission visit program.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2019/january/diversity-weekend.html",
+              "type": "official",
+              "date": "2019-01",
+              "note": "Celebration of Diversity Weekend"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Sleeping Bag Weekend",
+          "aliases": [
+            "Sleeping Bag Weekends"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Old overnight visit program, named once on cmu.edu.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2015/april/become-a-world-changer-in-plaid.html",
+              "type": "official",
+              "date": "2015-04",
+              "note": "Mentions \"sleeping bag\" weekends for prospective students"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Cèilidh Weekend",
+          "aliases": [
+            "Celidh Weekend"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 4,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "scotty",
+          "tierRationale": "Gem: 2011-2015 name for the combined Homecoming and Family Weekend; several cmu.edu pages.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2011/october/october-20/celidh-weekend.html",
+              "type": "official",
+              "date": "2011-10",
+              "note": "First Cèilidh Weekend, Oct. 27-30, 2011"
+            },
+            {
+              "url": "https://www.cmu.edu/homepage/society/2013/fall/ceilidh-weekend.shtml",
+              "type": "official",
+              "date": "2013",
+              "note": "Cèilidh Weekend 2013"
+            },
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2015/october/ceilidh-weekend-2015.html",
+              "type": "official",
+              "date": "2015-10",
+              "note": "Cèilidh Weekend 2015"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "Spring Break",
+          "reason": "A break; no Day or Week in the name."
+        },
+        {
+          "candidate": "Scotty Saturday",
+          "reason": "Saturday is not \"Day\"."
+        },
+        {
+          "candidate": "Labor Day / MLK Day",
+          "reason": "National holidays, not CMU events."
+        },
+        {
+          "candidate": "Halloweekend",
+          "reason": "Generic college slang, not a CMU event."
+        },
+        {
+          "candidate": "Election Day",
+          "reason": "CMU calls it Democracy Day; Election Day is a national day."
+        },
+        {
+          "candidate": "Midterm week",
+          "reason": "Generic; not a named CMU period."
+        }
+      ]
+    },
+    {
+      "id": "x9e-scread1-new-buildings",
+      "q": "Name a CMU building that opened in 2000 or later",
+      "status": "shipped",
+      "existingPrompt": null,
+      "inclusionRule": "A building CMU newly built (or that newly opened for CMU) in Pittsburgh, opening in January 2000 or later; renovations and additions to older buildings do not count.",
+      "edgeCases": [
+        "Richard King Mellon Hall of Sciences is out until it opens (scheduled 2027).",
+        "The Cohon Center (1996) is out even though it had a 2016 addition; Hamburg Hall and Henderson House are out (renovated, not new).",
+        "Scaife Hall counts: the old building was torn down and a new Scaife Hall was finished in 2023.",
+        "The Pausch bridge and TechSpark are out (a bridge and a space).",
+        "Purnell Center counts: CMU dates its opening to 2000."
+      ],
+      "gem": "Robotics Innovation Center",
+      "answers": [
+        {
+          "canonical": "Gates Hillman Center",
+          "aliases": [
+            "Gates",
+            "GHC",
+            "Gates Hillman",
+            "Gates Center",
+            "Gates Center for Computer Science",
+            "Hillman Center",
+            "Hillman Center for Future Generation Technologies"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Opened 2009; the obvious modern building.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Carnegie_Mellon_University",
+              "type": "reference",
+              "date": "2026",
+              "note": "Gates Hillman Complex opened for occupancy August 7, 2009"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2025-08/2026-03",
+              "note": "CMU Sidechat: 48 posts mention Gates"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Tepper Quad",
+          "aliases": [
+            "Tepper Building",
+            "Tepper",
+            "TEP",
+            "Tepper School of Business",
+            "Tepper School",
+            "Tepper Quadrangle"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tryhard",
+          "tierRationale": "Opened 2018; big and new.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2018/september/tepper-quad-opening.html",
+              "type": "official",
+              "date": "2018-09",
+              "note": "Tepper Quad opening"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Scott Hall",
+          "aliases": [
+            "Scott"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tryhard",
+          "tierRationale": "Opened 2016; home of TechSpark.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/bme/About/scott_hall.html",
+              "type": "official",
+              "date": "2016",
+              "note": "Scott Hall official opening April 30, 2016"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2025-08/2026-03",
+              "note": "CMU Sidechat: 2 posts mention Scott Hall"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Highmark Center for Health, Wellness and Athletics",
+          "aliases": [
+            "Highmark Center",
+            "Highmark",
+            "HMC",
+            "Tepper Arena",
+            "Highmark Building",
+            "CMU Highmark"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "tryhard",
+          "tierRationale": "Opened 2024-25; the new gym.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/ambassadors/april-2025/cmu-community-dedicates-highmark-center.html",
+              "type": "official",
+              "date": "2025-04",
+              "note": "CMU community dedicates Highmark Center"
+            },
+            {
+              "url": "https://www.cmu.edu/visit/campus-tours/self-guided-campus-tour",
+              "type": "official",
+              "date": "2026",
+              "note": "Self-guided campus tour key stops"
+            },
+            {
+              "url": "https://www.cmu.edu/admission/stories/archives/2025/november/the-best-study-spots-on-campus",
+              "type": "studentPress",
+              "date": "2025-11",
+              "note": "Admissions student blog: Highmark Center, residential lounges, department lounges, Tartan Collaborative Commons"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2025-08/2026-03",
+              "note": "CMU Sidechat: 9 posts mention Highmark"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Fifth and Clyde",
+          "aliases": [
+            "Fifth and Clyde House",
+            "Fifth & Clyde Residence Hall",
+            "FCL",
+            "Fifth Clyde",
+            "5th and Clyde",
+            "5th Clyde",
+            "5C",
+            "Fifth n Clyde",
+            "F&C"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Opened August 2021.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cdfd/buildings/fifth-clyde/index.html",
+              "type": "official",
+              "date": "2021",
+              "note": "Fifth & Clyde Residence Hall"
+            },
+            {
+              "url": "https://www.lti.cmu.edu/contact/files/campus-map_october-2021.pdf",
+              "type": "official",
+              "date": "2021-10",
+              "note": "Official campus map legend (academic, residential, points of interest)"
+            },
+            {
+              "url": "https://www.cmu.edu/housing/our-communities/residences/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Housing Services residence list (halls and apartments)"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2025-08/2026-03",
+              "note": "CMU Sidechat: 11 posts mention Fifth and Clyde"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "TCS Hall",
+          "aliases": [
+            "TCS"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Finished 2020.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cdfd/buildings/building-list.html",
+              "type": "official",
+              "date": "2026",
+              "note": "CMU Campus Design building list with dates"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Carnegie_Mellon_University",
+              "type": "reference",
+              "date": "2026",
+              "note": "CMU campus section"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "ANSYS Hall",
+          "aliases": [
+            "Ansys",
+            "ANS"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 4,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "2019 per CMU Campus Design.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cdfd/buildings/building-list.html",
+              "type": "official",
+              "date": "2026",
+              "note": "CMU Campus Design building list with dates"
+            },
+            {
+              "url": "https://www.cmu.edu/visit/campus-tours/self-guided-campus-tour",
+              "type": "official",
+              "date": "2026",
+              "note": "Self-guided campus tour key stops"
+            },
+            {
+              "url": "https://www.lti.cmu.edu/contact/files/campus-map_october-2021.pdf",
+              "type": "official",
+              "date": "2021-10",
+              "note": "Official campus map legend (academic, residential, points of interest)"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2025-08/2026-03",
+              "note": "CMU Sidechat: 4 posts mention Ansys"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Forbes Beeler Apartments",
+          "aliases": [
+            "Forbes Beeler",
+            "Forbes and Beeler",
+            "Forbes Beeler Hall",
+            "Beeler"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 4,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Finished 2023; newest apartments.",
+          "evidence": [
+            {
+              "url": "https://cmu.edu/housing/our-communities/residences/forbes-beeler.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Forbes Beeler Apartments"
+            },
+            {
+              "url": "https://www.cmu.edu/housing/our-communities/residences/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Housing Services residence list (halls and apartments)"
+            },
+            {
+              "url": "https://apps.studentaffairs.cmu.edu/dining/conceptinfo/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "CMU Dining current location list"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2025-08/2026-03",
+              "note": "CMU Sidechat: 78 posts mention Forbes Beeler"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Mehrabian Collaborative Innovation Center",
+          "aliases": [
+            "Collaborative Innovation Center",
+            "CIC",
+            "Mehrabian",
+            "Mehrabian Center",
+            "Mehrabian CIC"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "2005 per CMU Campus Design.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cdfd/buildings/building-list.html",
+              "type": "official",
+              "date": "2026",
+              "note": "CMU Campus Design building list with dates"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Scaife Hall",
+          "aliases": [
+            "Scaife",
+            "Potato Chip"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "New building finished 2023; many think of the old one.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cdfd/buildings/scaife/index.html",
+              "type": "official",
+              "date": "2023",
+              "note": "Completion date 2023"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2025-08/2026-03",
+              "note": "CMU Sidechat: 12 posts mention Scaife"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Mill 19",
+          "aliases": [
+            "M19",
+            "Mill Nineteen"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Opened September 2019 in Hazelwood.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2019/september/mill-19-grand-opening.html",
+              "type": "official",
+              "date": "2019-09",
+              "note": "Mill 19 grand opening"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Stever House",
+          "aliases": [
+            "Stever",
+            "New House"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "2003; few know it is that new.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cdfd/buildings/building-list.html",
+              "type": "official",
+              "date": "2026",
+              "note": "CMU Campus Design building list with dates"
+            },
+            {
+              "url": "https://www.lti.cmu.edu/contact/files/campus-map_october-2021.pdf",
+              "type": "official",
+              "date": "2021-10",
+              "note": "Official campus map legend (academic, residential, points of interest)"
+            },
+            {
+              "url": "https://www.cmu.edu/housing/our-communities/residences/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Housing Services residence list (halls and apartments)"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2025-08/2026-03",
+              "note": "CMU Sidechat: 24 posts mention Stever"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Purnell Center for the Arts",
+          "aliases": [
+            "Purnell",
+            "Purnell Center",
+            "PCA"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Opened 2000, right at the cutoff.",
+          "evidence": [
+            {
+              "url": "https://drama.cmu.edu/about/history/",
+              "type": "official",
+              "date": "2026",
+              "note": "Purnell Center opened in 2000"
+            },
+            {
+              "url": "https://www.cmu.edu/cfa/about/history/index.html",
+              "type": "official",
+              "date": "2026",
+              "note": "2000: The Purnell Center for the Arts opens"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Posner Center",
+          "aliases": [
+            "Posner Center for Special Collections",
+            "Posner Center Special Collections"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Opened 2004; few students enter it.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cmnews/extra/040514_posnerctr.html",
+              "type": "official",
+              "date": "2004-05",
+              "note": "Posner Center Opens"
+            },
+            {
+              "url": "https://www.cmu.edu/cdfd/buildings/building-list.html",
+              "type": "official",
+              "date": "2026",
+              "note": "CMU Campus Design building list with dates"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Fifth Avenue Commons",
+          "aliases": [
+            "Neighborhood Commons",
+            "Fifth Avenue Neighborhood Commons",
+            "Fifth Ave Commons",
+            "5th Ave Commons"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Opened 2021 beside Fifth and Clyde.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2021/september/fifth-ave-neighborhood-commons.html",
+              "type": "official",
+              "date": "2021-09",
+              "note": "Fifth Avenue Neighborhood Commons opens"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/16i36zw/comment/k0hhsn0/",
+              "type": "reddit",
+              "date": "2026-12-12",
+              "note": "r/cmu"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Posner Hall",
+          "aliases": [
+            "Posner",
+            "POS"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Tepper building from the early 2000s; year not confirmed.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cdfd/buildings/building-list.html",
+              "type": "official",
+              "date": "2026",
+              "note": "CMU Campus Design building list with dates"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Fifth Neville Apartments",
+          "aliases": [
+            "Fifth Neville",
+            "Fifth and Neville",
+            "5th Neville",
+            "FIF"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 4,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Opened around 2018; year not confirmed.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/housing/roomselection/housing-options.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Housing options list this residence"
+            },
+            {
+              "url": "https://www.cmu.edu/housing/our-communities/residences/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Housing Services residence list (halls and apartments)"
+            },
+            {
+              "url": "https://www.lti.cmu.edu/contact/files/campus-map_october-2021.pdf",
+              "type": "official",
+              "date": "2021-10",
+              "note": "Official campus map legend (academic, residential, points of interest)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Robotics Innovation Center",
+          "aliases": [
+            "RIC",
+            "CMU Robotics Innovation Center",
+            "Hazelwood Green robotics building"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 1,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "scotty",
+          "tierRationale": "Gem: opened February 27, 2026 at Hazelwood Green; official CMU news.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2026/february/cmus-robotics-innovation-center-fuels-pittsburghs-new-economic-renaissance",
+              "type": "official",
+              "date": "2026-02",
+              "note": "RIC opens"
+            },
+            {
+              "url": "https://www.cmu.edu/ric/updates/opening.html",
+              "type": "official",
+              "date": "2026-02",
+              "note": "RIC opening"
+            },
+            {
+              "url": "https://www.cmu.edu/cdfd/buildings/building-list.html",
+              "type": "official",
+              "date": "2026",
+              "note": "CMU Campus Design building list with dates"
+            },
+            {
+              "url": "https://www.cmu.edu/ric/updates/opening.html",
+              "type": "official",
+              "date": "2026-02",
+              "note": "Robotics Innovation Center opened Feb 27, 2026 at Hazelwood Green"
+            },
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2026/february/cmus-robotics-innovation-center-fuels-pittsburghs-new-economic-renaissance",
+              "type": "official",
+              "date": "2026-02",
+              "note": "CMU News on the RIC opening"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "Richard King Mellon Hall of Sciences",
+          "reason": "Not open yet; completion scheduled for 2027."
+        },
+        {
+          "candidate": "Cohon University Center",
+          "reason": "Opened 1996; the 2016 addition does not count."
+        },
+        {
+          "candidate": "Hamburg Hall",
+          "reason": "1915 building, renovated in 2016."
+        },
+        {
+          "candidate": "Randy Pausch Memorial Footbridge",
+          "reason": "A bridge, not a building."
+        },
+        {
+          "candidate": "Newell-Simon Hall",
+          "reason": "Opened before 2000."
+        }
+      ]
+    },
+    {
+      "id": "x9e-scread1-pit-airport",
+      "q": "Name something at Pittsburgh International Airport (PIT), past or present",
+      "status": "rejected",
+      "existingPrompt": null,
+      "pgh": true,
+      "inclusionRule": "A named feature, facility, artwork, statue, program, service or former part of Pittsburgh International Airport; generic airport things (TSA, baggage claim, gates) do not count.",
+      "edgeCases": [
+        "Allowed under the owner rule's airport exception: every CMU student flies in and out of PIT.",
+        "The new landside terminal (opened November 2025) and the old landside terminal are one answer.",
+        "Concourses A-E are one answer.",
+        "Generic airport things (security, baggage claim, food court) are out."
+      ],
+      "gem": "myPITpass",
+      "answers": [
+        {
+          "canonical": "New terminal",
+          "aliases": [
+            "New landside terminal",
+            "Landside terminal",
+            "Landside",
+            "New PIT terminal"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Opened November 2025; the first thing anyone flying in sees.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Pittsburgh_International_Airport",
+              "type": "reference",
+              "date": "2026",
+              "note": "Pittsburgh International Airport article"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "28X Airport Flyer",
+          "aliases": [
+            "28X",
+            "28X bus",
+            "Airport Flyer"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "The bus from Oakland to the airport.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Pittsburgh_International_Airport",
+              "type": "reference",
+              "date": "2026",
+              "note": "Pittsburgh International Airport article"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2025-08/2026-03",
+              "note": "CMU Sidechat: 11 posts mention the 28X"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "People mover",
+          "aliases": [
+            "Tram",
+            "Airport train",
+            "Underground train",
+            "Plane train"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tryhard",
+          "tierRationale": "The underground tram between terminals.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Pittsburgh_International_Airport",
+              "type": "reference",
+              "date": "2026",
+              "note": "Pittsburgh International Airport article"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Airside terminal",
+          "aliases": [
+            "Airside",
+            "Midfield terminal",
+            "X-shaped terminal"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tryhard",
+          "tierRationale": "Where the gates are.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Pittsburgh_International_Airport",
+              "type": "reference",
+              "date": "2026",
+              "note": "Pittsburgh International Airport article"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Concourses",
+          "aliases": [
+            "Concourse A",
+            "Concourse B",
+            "Concourse C",
+            "Concourse D",
+            "Concourse E"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tryhard",
+          "tierRationale": "A, B, C and D (once E).",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Pittsburgh_International_Airport",
+              "type": "reference",
+              "date": "2026",
+              "note": "Pittsburgh International Airport article"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Moving walkways",
+          "aliases": [
+            "Moving walkway",
+            "Moving sidewalk",
+            "Moving sidewalks",
+            "Travelators"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Long walkways between terminals and parking.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Pittsburgh_International_Airport",
+              "type": "reference",
+              "date": "2026",
+              "note": "Pittsburgh International Airport article"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "AirMall",
+          "aliases": [
+            "Airmall shops"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "The airside shopping mall.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Pittsburgh_International_Airport",
+              "type": "reference",
+              "date": "2026",
+              "note": "Pittsburgh International Airport article"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Franco Harris statue",
+          "aliases": [
+            "Immaculate Reception statue",
+            "Franco statue",
+            "Franco Harris"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 2,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Immaculate Reception statue, famous among visitors.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Pittsburgh_International_Airport",
+              "type": "reference",
+              "date": "2026",
+              "note": "Pittsburgh International Airport article"
+            },
+            {
+              "url": "https://www.cbsnews.com/pittsburgh/news/franco-harris-statue-moved-to-landside-terminal-at-pittsburgh-international-airport",
+              "type": "news",
+              "date": "2023",
+              "note": "Franco Harris statue moved to the landside terminal"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Hyatt Regency",
+          "aliases": [
+            "Hyatt",
+            "Airport hotel",
+            "Hyatt Regency Pittsburgh International Airport"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "On-site hotel.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Pittsburgh_International_Airport",
+              "type": "reference",
+              "date": "2026",
+              "note": "Pittsburgh International Airport article"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "George Washington statue",
+          "aliases": [
+            "Washington statue",
+            "George Washington"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 2,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Statue near the escalators.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Pittsburgh_International_Airport",
+              "type": "reference",
+              "date": "2026",
+              "note": "Pittsburgh International Airport article"
+            },
+            {
+              "url": "https://www.cbsnews.com/pittsburgh/news/franco-harris-statue-moved-to-landside-terminal-at-pittsburgh-international-airport",
+              "type": "news",
+              "date": "2023",
+              "note": "Franco Harris statue moved to the landside terminal"
+            },
+            {
+              "url": "https://cbsnews.com/pittsburgh/news/franco-harris-george-washington-statues-pittsburgh-airport",
+              "type": "news",
+              "date": "2021",
+              "note": "Refurbished Franco Harris and George Washington statues return"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Calder mobile",
+          "aliases": [
+            "Alexander Calder mobile",
+            "Calder",
+            "Pittsburgh mobile"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Alexander Calder mobile hanging in the airside core.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Pittsburgh_International_Airport",
+              "type": "reference",
+              "date": "2026",
+              "note": "Pittsburgh International Airport article"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Microgrid",
+          "aliases": [
+            "Solar panels",
+            "Solar farm",
+            "Microgrid power plant"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "First airport powered entirely by its own microgrid (gas and solar).",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Pittsburgh_International_Airport",
+              "type": "reference",
+              "date": "2026",
+              "note": "Pittsburgh International Airport article"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "US Airways hub",
+          "aliases": [
+            "US Airways",
+            "USAir hub",
+            "USAir"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Past: PIT was a US Airways hub.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Pittsburgh_International_Airport",
+              "type": "reference",
+              "date": "2026",
+              "note": "Pittsburgh International Airport article"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Nellie Bly statue",
+          "aliases": [
+            "Nellie Bly"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 1,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Third statue beside Franco and George.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Pittsburgh_International_Airport",
+              "type": "reference",
+              "date": "2026",
+              "note": "Pittsburgh International Airport article"
+            },
+            {
+              "url": "https://news.yahoo.com/franco-harris-statue-moved-pittsburgh-220139343.html",
+              "type": "news",
+              "date": "2023",
+              "note": "Franco Harris statue moved (George & Nellie, too)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Natural gas wells",
+          "aliases": [
+            "Gas wells",
+            "Fracking wells",
+            "Fracking"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Fracking wells on airport land since 2014.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Pittsburgh_International_Airport",
+              "type": "reference",
+              "date": "2026",
+              "note": "Pittsburgh International Airport article"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "The Club lounge",
+          "aliases": [
+            "The Club",
+            "Club at PIT"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Airport lounge in Concourse C.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Pittsburgh_International_Airport",
+              "type": "reference",
+              "date": "2026",
+              "note": "Pittsburgh International Airport article"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Amazon Air cargo",
+          "aliases": [
+            "Amazon Air",
+            "Amazon cargo"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Daily Amazon cargo flights since 2021.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Pittsburgh_International_Airport",
+              "type": "reference",
+              "date": "2026",
+              "note": "Pittsburgh International Airport article"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "myPITpass",
+          "aliases": [
+            "PITpass"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "scotty",
+          "tierRationale": "Gem: PIT lets non-flyers through security to shop and eat with a myPITpass.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Pittsburgh_International_Airport",
+              "type": "reference",
+              "date": "2026",
+              "note": "Pittsburgh International Airport article"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "TSA / security",
+          "reason": "Generic to every airport."
+        },
+        {
+          "candidate": "Baggage claim",
+          "reason": "Generic to every airport."
+        },
+        {
+          "candidate": "T. rex / dinosaur",
+          "reason": "No source found for a dinosaur at PIT."
+        }
+      ],
+      "rejectedReason": "Owner 2026-12-14: no Pittsburgh-specific questions."
+    },
+    {
+      "id": "x9e-scread1-speakers-expansion",
+      "q": "Name a famous person who has come to CMU to speak or perform comedy",
+      "status": "shipped",
+      "existingPrompt": "Name a famous person who has come to CMU to speak or perform comedy",
+      "inclusionRule": "Same as the live prompt: a famous person who gave a public talk, address or comedy set at CMU in Pittsburgh.",
+      "edgeCases": [
+        "People only seen on campus (Sidechat sightings of Alex Karp and Ted Cruz in fall 2025) are out without a talk.",
+        "A summit or roundtable held at CMU counts."
+      ],
+      "gem": null,
+      "answers": [
+        {
+          "canonical": "Donald Trump",
+          "aliases": [
+            "Trump",
+            "President Trump"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 2,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Spoke at the July 2025 Pennsylvania Energy and Innovation Summit in McConomy; Sidechat still jokes about it.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2025/july/energy-and-innovation-summit-brings-government-and-industry-leadership-to-cmu",
+              "type": "official",
+              "date": "2025-07",
+              "note": "Energy and Innovation Summit at CMU"
+            },
+            {
+              "url": "https://www.pbs.org/newshour/politics/watch-live-trump-plugs-energy-agenda-at-pennsylvania-innovation-summit",
+              "type": "news",
+              "date": "2025-07",
+              "note": "Trump speaks at the summit at CMU"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2025-08/2026-03",
+              "note": "CMU Sidechat: 3 posts mention Trump coming to campus"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Kamala Harris",
+          "aliases": [
+            "Kamala",
+            "Vice President Harris"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Gave an economic address at CMU in September 2024.",
+          "evidence": [
+            {
+              "url": "https://cmu.edu/news/stories/archives/2024/september/vice-president-kamala-harris-delivers-economic-address-at-carnegie-mellon",
+              "type": "official",
+              "date": "2024-09",
+              "note": "Vice President Kamala Harris delivers economic address at Carnegie Mellon"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Dave McCormick",
+          "aliases": [
+            "David McCormick",
+            "Senator McCormick"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Convened the 2025 summit at CMU; less famous.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/campus-life/pennsylvania-energy-and-innovation-summit",
+              "type": "official",
+              "date": "2025-07",
+              "note": "Summit convened by Senator David McCormick"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "John Green",
+          "aliases": [],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Activities Board spring 2026 speaker per Sidechat ticket posts; no official page found.",
+          "evidence": [
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2025-08/2026-03",
+              "note": "CMU Sidechat: 8 posts mention John Green tickets and talk (spring 2026)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "Alex Karp",
+          "reason": "Seen on campus per Sidechat (Nov 2025); no talk found."
+        },
+        {
+          "candidate": "Ted Cruz",
+          "reason": "Seen on campus per Sidechat (Sept 2025); no talk found."
+        }
+      ]
+    }
+  ]
+}

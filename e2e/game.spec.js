@@ -792,6 +792,41 @@ test('admin question bank: respell an answer and undo it; remove a question from
   expect(await edits()).toEqual({});
 });
 
+test('admin question bank: tick several questions and remove them at once, then put them back', async ({ page }, info) => {
+  await page.unroute('**/api/bank');
+  page.on('dialog', (d) => d.accept());
+  const qs = PROMPTS.slice(info.project.name === 'phone' ? 30 : 20).slice(0, 3).map((x) => x.q); // shared server: own questions
+  const edits = async () => (await (await page.request.get('/api/bank')).json()).edits;
+  expect((await page.request.post('/api/bank', { data: { qs, op: 'remove' } })).status()).toBe(401); // needs the password
+
+  await page.goto('/admin.html');
+  await page.locator('#pw').fill('local');
+  await page.locator('#unlock button').click();
+  await page.getByRole('button', { name: 'Question bank' }).click();
+  await expect(page.locator('#qb-bulk')).toBeHidden();
+  for (const q of qs) await page.getByLabel(`Select ${q}`, { exact: true }).check();
+  await expect(page.locator('#qb-picked')).toHaveText('3 selected');
+  await expect(page.locator('#qb-bulk-restore')).toBeDisabled(); // none of them is out yet
+  await page.locator('#qb-bulk-remove').click();
+  await expect(page.locator('#qb-status')).toContainText(`Removed 3 questions from day #${TODAY + 1}`);
+  await expect(page.locator('#qb-bulk')).toBeHidden(); // done: the ticks are cleared
+  const off = dayNumber(new Date()) + 1; // the server goes by the real date
+  const after = await edits();
+  for (const q of qs) expect(after[q]).toEqual({ off });
+  for (const q of qs) await expect(page.locator('#qb-list tbody tr').filter({ hasText: q }).first()).toContainText('Removed from');
+
+  // Put them back the same way: the search narrows the list, the header box ticks everything it shows.
+  await page.locator('#qb-search').fill(qs[0]);
+  await page.getByLabel('Select every question shown').check();
+  await page.locator('#qb-search').fill('');
+  for (const q of qs.slice(1)) await page.getByLabel(`Select ${q}`, { exact: true }).check();
+  await expect(page.locator('#qb-picked')).toHaveText('3 selected');
+  await page.locator('#qb-bulk-restore').click();
+  await expect(page.locator('#qb-status')).toContainText('Put back 3 questions');
+  const back = await edits();
+  for (const q of qs) expect(back[q]).toBeUndefined();
+});
+
 // The suggestion box is limited per sender per hour: each test sends as its own made-up address so they don't share a budget.
 const fakeIp = () => `10.${[0, 0, 0].map(() => Math.floor(Math.random() * 250) + 1).join('.')}`;
 

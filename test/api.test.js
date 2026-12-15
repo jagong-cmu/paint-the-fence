@@ -39,6 +39,7 @@ function fakeStore() {
   const mem = new Map();
   const run = ([cmd, key, ...a]) => {
     if (cmd === 'INCR') return mem.set(key, (mem.get(key) ?? 0) + 1).get(key);
+    if (cmd === 'HINCRBY') { const h = mem.get(key) ?? {}; mem.set(key, h); h[a[0]] = String(Number(h[a[0]] ?? 0) + Number(a[1])); return Number(h[a[0]]); }
     if (cmd === 'HGETALL') return Object.entries(mem.get(key) ?? {}).flat();
     if (cmd === 'HSETNX' || cmd === 'HSET') { const h = mem.get(key) ?? {}; mem.set(key, h); if (cmd === 'HSETNX' && a[0] in h) return 0; h[a[0]] = a[1]; return 1; }
     if (cmd === 'SADD') { const s = mem.get(key) ?? new Set(); mem.set(key, s); const had = s.has(a[0]); s.add(a[0]); return had ? 0 : 1; }
@@ -65,6 +66,21 @@ test('api/reports: one address gets REPORTS_PER_HOUR reports an hour; others are
   for (let i = 0; i < REPORTS_PER_HOUR; i++) assert.equal((await call(reports, { method: 'POST', body: report, headers: from('1.1.1.1') })).status, 200);
   assert.equal((await call(reports, { method: 'POST', body: report, headers: from('1.1.1.1') })).status, 429);
   assert.equal((await call(reports, { method: 'POST', body: report, headers: from('2.2.2.2') })).status, 200);
+});
+
+test('api/scores: one address adds SCORES_PER_HOUR scores an hour; past that it still sees the chart', async (t) => {
+  const store = fakeStore();
+  t.after(store.restore);
+  const { SCORES_PER_HOUR } = await import('../api/scores.js');
+  const { dayNumber } = await import('../logic.js');
+  const post = (ip) => call(scores, { method: 'POST', body: { day: dayNumber(new Date()), score: 300 }, headers: from(ip) });
+  let last;
+  for (let i = 0; i < SCORES_PER_HOUR; i++) last = await post('5.5.5.5');
+  assert.equal(last.body.total, SCORES_PER_HOUR);
+  const over = await post('5.5.5.5');
+  assert.equal(over.status, 200); // the game still draws the chart
+  assert.equal(over.body.total, SCORES_PER_HOUR); // but the score isn't counted
+  assert.equal((await post('6.6.6.6')).body.total, SCORES_PER_HOUR + 1); // another address is
 });
 
 test('api/event: one address gets EVENTS_PER_HOUR events an hour', async (t) => {

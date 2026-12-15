@@ -1,0 +1,3435 @@
+{
+  "category": "x9b-media",
+  "researchedAt": "2026-12-13",
+  "prompts": [
+    {
+      "id": "x9b-media-police-blotter",
+      "q": "Name something that has shown up in CMU's police blotter (a crime or incident University Police responded to)",
+      "status": "rejected",
+      "existingPrompt": null,
+      "inclusionRule": "A category of crime/incident, or a specific memorable incident, that appears in CMU University Police reports as printed in The Tartan's Crime and Incident column (2007-2023) or the CMU Daily Crime Log.",
+      "edgeCases": [
+        "Generic categories (theft, underage drinking) and specific blotter oddities (robot fire, stolen plant) are both accepted as separate answers.",
+        "Specific theft items (bike, laptop, cannon) are separate answers from plain Theft because the blotter lists them under their own headings.",
+        "Vandalism and graffiti are aliases of Criminal mischief (the blotter's heading for them)."
+      ],
+      "gem": "Stolen cardboard cutout of David Tepper",
+      "answers": [
+        {
+          "canonical": "Theft",
+          "aliases": [
+            "Stolen property",
+            "Stealing",
+            "Larceny",
+            "Stolen item"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 28,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Most frequent heading (28 of 51 Tartan blotters in the corpus).",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2019/9/9/news/crime-incident",
+              "type": "studentPress",
+              "date": "2019-09",
+              "note": "The Tartan's Crime and Incident police blotter"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Underage drinking",
+          "aliases": [
+            "Underage alcohol",
+            "Underage consumption",
+            "Drinking underage"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 20,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "20 of 51 blotters; the obvious college answer.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2019/9/9/news/crime-incident",
+              "type": "studentPress",
+              "date": "2019-09",
+              "note": "The Tartan's Crime and Incident police blotter"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Noise complaint",
+          "aliases": [
+            "Noise",
+            "Loud music",
+            "Loud party"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 7,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Classic dorm/party incident; 7 blotters.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2008/2/25/news/crime",
+              "type": "studentPress",
+              "date": "2008-02",
+              "note": "The Tartan's Crime and Incident police blotter"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Alcohol amnesty",
+          "aliases": [
+            "Amnesty",
+            "Medical amnesty"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 25,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tryhard",
+          "tierRationale": "The most common heading of recent years (25 blotters); the insider answer everyone lands on.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2019/9/9/news/crime-incident",
+              "type": "studentPress",
+              "date": "2019-09",
+              "note": "The Tartan's Crime and Incident police blotter"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Bike theft",
+          "aliases": [
+            "Stolen bike",
+            "Bicycle theft",
+            "Theft of bicycle",
+            "Stolen bicycle"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 15,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Bikes stolen from dorm racks; 15 blotters mention bikes.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2013/9/16/news/crimeandincident",
+              "type": "studentPress",
+              "date": "2013-09",
+              "note": "The Tartan's Crime and Incident police blotter"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Laptop theft",
+          "aliases": [
+            "Stolen laptop",
+            "Theft of laptop"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 10,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Laptops left in libraries and labs; 10 blotters.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2007/1/22/news/crime",
+              "type": "studentPress",
+              "date": "2007-01",
+              "note": "The Tartan's Crime and Incident police blotter"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Fire alarm",
+          "aliases": [
+            "Pulled fire alarm",
+            "Fire alarm activation",
+            "False alarm"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 9,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "9 blotters.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2019/9/9/news/crime-incident",
+              "type": "studentPress",
+              "date": "2019-09",
+              "note": "The Tartan's Crime and Incident police blotter"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Suspicious person",
+          "aliases": [
+            "Suspicious male",
+            "Suspicious activity",
+            "Suspicious behavior"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 15,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "15 blotters.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2007/10/29/news/crime",
+              "type": "studentPress",
+              "date": "2007-10",
+              "note": "The Tartan's Crime and Incident police blotter"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Disorderly conduct",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 17,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "17 blotters, often paired with alcohol or marijuana.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2016/3/28/news/crime-and-incident",
+              "type": "studentPress",
+              "date": "2016-03",
+              "note": "The Tartan's Crime and Incident police blotter"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Marijuana",
+          "aliases": [
+            "Odor of marijuana",
+            "Weed",
+            "Smell of weed",
+            "Pot"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 14,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "\"Odor of marijuana\" is a recurring dorm heading (14 blotters).",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2016/3/28/news/crime-and-incident",
+              "type": "studentPress",
+              "date": "2016-03",
+              "note": "The Tartan's Crime and Incident police blotter"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Fake ID",
+          "aliases": [
+            "False identification",
+            "False ID",
+            "Fake identification"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 3,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Cited alongside underage drinking.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2019/9/9/news/crime-incident",
+              "type": "studentPress",
+              "date": "2019-09",
+              "note": "The Tartan's Crime and Incident police blotter"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Public drunkenness",
+          "aliases": [
+            "Public intoxication",
+            "Drunk in public"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 9,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "9 blotters.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2017/10/9/news/crime-and-incident",
+              "type": "studentPress",
+              "date": "2017-10",
+              "note": "The Tartan's Crime and Incident police blotter"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Drug paraphernalia",
+          "aliases": [
+            "Paraphernalia",
+            "Possession of drug paraphernalia"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 8,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "8 blotters.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2016/3/28/news/crime-and-incident",
+              "type": "studentPress",
+              "date": "2016-03",
+              "note": "The Tartan's Crime and Incident police blotter"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "DUI",
+          "aliases": [
+            "Drunk driving",
+            "Driving under the influence"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 7,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "7 blotters, usually non-affiliates on Forbes.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2017/11/20/news/crime-and-incident",
+              "type": "studentPress",
+              "date": "2017-11",
+              "note": "The Tartan's Crime and Incident police blotter"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Criminal mischief",
+          "aliases": [
+            "Vandalism",
+            "Graffiti"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 7,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "The blotter heading for vandalism and graffiti.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2019/9/9/news/crime-incident",
+              "type": "studentPress",
+              "date": "2019-09",
+              "note": "The Tartan's Crime and Incident police blotter"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Trespassing",
+          "aliases": [
+            "Defiant trespass",
+            "Criminal trespass",
+            "Trespass"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 10,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "\"Defiant trespass\" warnings for non-affiliates sleeping in buildings.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2016/3/28/news/crime-and-incident",
+              "type": "studentPress",
+              "date": "2016-03",
+              "note": "The Tartan's Crime and Incident police blotter"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Harassment",
+          "aliases": [
+            "Harassment by communication"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 6,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "6 blotters.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2017/10/9/news/crime-and-incident",
+              "type": "studentPress",
+              "date": "2017-10",
+              "note": "The Tartan's Crime and Incident police blotter"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Phone scam",
+          "aliases": [
+            "Telephone scam",
+            "Scam",
+            "Scam call"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 6,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "6 blotters.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2017/11/20/news/crime-and-incident",
+              "type": "studentPress",
+              "date": "2017-11",
+              "note": "The Tartan's Crime and Incident police blotter"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Burglary",
+          "aliases": [
+            "Break-in",
+            "Breaking and entering"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 5,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "5 blotters.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2007/10/29/news/crime",
+              "type": "studentPress",
+              "date": "2007-10",
+              "note": "The Tartan's Crime and Incident police blotter"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Car crash",
+          "aliases": [
+            "Motor vehicle collision",
+            "Vehicle accident",
+            "Car accident",
+            "Hit by a car"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 4,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Collisions on Forbes and Morewood.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2017/2/20/news/crime-and-incident",
+              "type": "studentPress",
+              "date": "2017-02",
+              "note": "The Tartan's Crime and Incident police blotter"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Assault",
+          "aliases": [
+            "Physical altercation",
+            "Fight"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 3,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "3 blotters.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2009/11/23/news/crimes",
+              "type": "studentPress",
+              "date": "2009-11",
+              "note": "The Tartan's Crime and Incident police blotter"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Hit and run",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 3,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "3 blotters.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2019/4/29/news/crime-incident",
+              "type": "studentPress",
+              "date": "2019-04",
+              "note": "The Tartan's Crime and Incident police blotter"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Retail theft",
+          "aliases": [
+            "Shoplifting"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 4,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "4 blotters.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2007/11/5/news/crime",
+              "type": "studentPress",
+              "date": "2007-11",
+              "note": "The Tartan's Crime and Incident police blotter"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Access device fraud",
+          "aliases": [
+            "Credit card fraud",
+            "Card fraud",
+            "Fraud"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 3,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "A stolen card gets used; 3 blotters.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2017/11/20/news/crime-and-incident",
+              "type": "studentPress",
+              "date": "2017-11",
+              "note": "The Tartan's Crime and Incident police blotter"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Suspicious vehicle",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 3,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "3 blotters.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2007/1/22/news/crime",
+              "type": "studentPress",
+              "date": "2007-01",
+              "note": "The Tartan's Crime and Incident police blotter"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Suspicious package",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 2,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "2 blotters.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2016/4/4/news/crime-and-incident",
+              "type": "studentPress",
+              "date": "2016-04",
+              "note": "The Tartan's Crime and Incident police blotter"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Assist outside agency",
+          "aliases": [
+            "Assisting Pittsburgh police",
+            "Outside agency"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 6,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Heading used when University Police help city or Pitt police.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2016/4/4/news/crime-and-incident",
+              "type": "studentPress",
+              "date": "2016-04",
+              "note": "The Tartan's Crime and Incident police blotter"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Elevator entrapment",
+          "aliases": [
+            "Stuck in an elevator",
+            "Trapped in an elevator"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "A student trapped in a Hamerschlag Hall elevator (2023).",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2023/1/30/news/c-i-1-29",
+              "type": "studentPress",
+              "date": "2023-01",
+              "note": "The Tartan's Crime and Incident police blotter"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Students on the Wean Hall roof",
+          "aliases": [
+            "Wean roof",
+            "Roof access",
+            "On the roof"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Four students bypassed a freight elevator to reach the Wean roof during a Carnival concert (2012).",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2012/4/30/news/crime",
+              "type": "studentPress",
+              "date": "2012-04",
+              "note": "The Tartan's Crime and Incident police blotter"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Indecent exposure",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "1 blotter.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2018/10/15/news/crime-and-incident",
+              "type": "studentPress",
+              "date": "2018-10",
+              "note": "The Tartan's Crime and Incident police blotter"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Public urination",
+          "aliases": [
+            "Peeing in public"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "1 blotter.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2018/10/15/news/crime-and-incident",
+              "type": "studentPress",
+              "date": "2018-10",
+              "note": "The Tartan's Crime and Incident police blotter"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Robot fire",
+          "aliases": [
+            "Robot caught fire",
+            "Burning robot"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Students started a small fire powering on a robot in Newell-Simon Hall (2019).",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2019/9/9/news/crime-incident",
+              "type": "studentPress",
+              "date": "2019-09",
+              "note": "The Tartan's Crime and Incident police blotter"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Plant theft",
+          "aliases": [
+            "Stolen plant"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "A plant taken from the second floor of Porter Hall (2015).",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2015/8/31/news/crime",
+              "type": "studentPress",
+              "date": "2015-08",
+              "note": "The Tartan's Crime and Incident police blotter"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Mulch fire",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Small mulch fire at Forbes and Morewood (2015).",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2015/8/31/news/crime",
+              "type": "studentPress",
+              "date": "2015-08",
+              "note": "The Tartan's Crime and Incident police blotter"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Dumpster fire",
+          "aliases": [
+            "Trash fire"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Dumpster fire next to a Greek Quad house (2008).",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2008/4/21/news/crime",
+              "type": "studentPress",
+              "date": "2008-04",
+              "note": "The Tartan's Crime and Incident police blotter"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Cannon theft",
+          "aliases": [
+            "Stolen cannon",
+            "Theft of cannon",
+            "Fraternity cannon"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "A Greek Quad fraternity reported its cannon stolen (2018).",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2018/4/30/news/crime-and-incident",
+              "type": "studentPress",
+              "date": "2018-04",
+              "note": "The Tartan's Crime and Incident police blotter"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Stolen cardboard cutout of David Tepper",
+          "aliases": [
+            "David Tepper cutout",
+            "Tepper cutout",
+            "Cardboard cutout",
+            "Cardboard cutout theft",
+            "Cardboard David Tepper"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "scotty",
+          "tierRationale": "March 2016: a cardboard cutout of David Tepper was reported stolen from Tepper Hall, along with headphones and an umbrella. Primary source is the blotter itself.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2016/3/28/news/crime-and-incident",
+              "type": "studentPress",
+              "date": "2016-03",
+              "note": "The Tartan's Crime and Incident police blotter"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "Snow day",
+          "reason": "Not a police incident."
+        }
+      ],
+      "rejectedReason": "Cut on the review board, 2026-12-14."
+    },
+    {
+      "id": "x9b-media-covid-era",
+      "q": "Name something from CMU's COVID years (2020-2022)",
+      "status": "rejected",
+      "existingPrompt": null,
+      "inclusionRule": "A policy, program, practice or event at CMU tied to the COVID-19 pandemic, spring 2020 through 2022. Generic pandemic words count where CMU used them (masks, Zoom, quarantine).",
+      "edgeCases": [
+        "Dated in the question so it ages well.",
+        "Zoom allowed because remote teaching ran on it.",
+        "Gap years and deferrals rejected: r/cmu mentions are mostly about admissions, not COVID."
+      ],
+      "gem": "Minecraft Spring Carnival",
+      "answers": [
+        {
+          "canonical": "Zoom",
+          "aliases": [
+            "Zoom classes",
+            "Zoom lectures",
+            "Zoom University"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 20,
+            "reddit": 93,
+            "social": 13,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Remote classes ran on Zoom.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/foln3n/",
+              "type": "reddit",
+              "date": "2026-12-13",
+              "note": "r/cmu"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Masks",
+          "aliases": [
+            "Mask mandate",
+            "Face masks",
+            "Masking"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 15,
+            "reddit": 39,
+            "social": 6,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Campus mask requirements.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/l7by6c/",
+              "type": "reddit",
+              "date": "2026-12-13",
+              "note": "r/cmu"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Remote classes",
+          "aliases": [
+            "Online classes",
+            "Remote learning",
+            "Remote semester",
+            "Online learning"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 54,
+            "social": 2,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Spring 2020 onward.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/fg3n66/",
+              "type": "reddit",
+              "date": "2026-12-13",
+              "note": "r/cmu"
+            },
+            {
+              "url": "https://thetartan.org/2021/11/1/news/interviewseries",
+              "type": "studentPress",
+              "date": "2021-11",
+              "note": "Student learning experiences in digital vs. in-person classes"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Pass/No Pass",
+          "aliases": [
+            "P/NP",
+            "Pass fail",
+            "Pass/fail",
+            "Pass no pass"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 41,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tryhard",
+          "tierRationale": "Spring 2020 pass/no-pass grading option.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/gmb0m4/",
+              "type": "reddit",
+              "date": "2026-12-13",
+              "note": "r/cmu"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Hybrid classes",
+          "aliases": [
+            "Hybrid",
+            "Hybrid learning"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 10,
+            "reddit": 34,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Fall 2020 mix of in-person and remote.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/gjuz83/",
+              "type": "reddit",
+              "date": "2026-12-13",
+              "note": "r/cmu"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Quarantine",
+          "aliases": [
+            "Quarantining"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 8,
+            "reddit": 19,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/fsn1v0/",
+              "type": "reddit",
+              "date": "2026-12-13",
+              "note": "r/cmu"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Isolation housing",
+          "aliases": [
+            "Isolation",
+            "Isolation dorm",
+            "Isolation room"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 2,
+            "reddit": 6,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Students who tested positive moved to isolation housing.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/iso2jm/",
+              "type": "reddit",
+              "date": "2026-12-13",
+              "note": "r/cmu"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Vaccine mandate",
+          "aliases": [
+            "Vaccines",
+            "Vaccine requirement",
+            "Booster",
+            "Booster mandate"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 10,
+            "reddit": 53,
+            "social": 3,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/jw9sjo/",
+              "type": "reddit",
+              "date": "2026-12-13",
+              "note": "r/cmu"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Social distancing",
+          "aliases": [
+            "Six feet",
+            "Distancing"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 6,
+            "reddit": 7,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/fksz3x/",
+              "type": "reddit",
+              "date": "2026-12-13",
+              "note": "r/cmu"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Tartan Testing",
+          "aliases": [
+            "Asymptomatic testing",
+            "COVID testing",
+            "COVID test",
+            "Weekly testing"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 17,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "CMU's asymptomatic testing program.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/coronavirus/news-and-communications/communications-archive/2021/january/tartan-testing-progress-update.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Tartan Testing progress update"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/ilu22h/",
+              "type": "reddit",
+              "date": "2026-12-13",
+              "note": "r/cmu"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Daily Self-Assessment",
+          "aliases": [
+            "Self-assessment",
+            "Daily symptom check",
+            "Symptom tracker",
+            "Daily assessment"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 3,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Daily yes/no symptom check before coming to campus (from Aug 2020).",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/coronavirus/news-and-communications/communications-archive/2020/august/cmu-daily-self-assessment.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "CMU Daily Self-Assessment"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/s3ahuw/",
+              "type": "reddit",
+              "date": "2026-12-13",
+              "note": "r/cmu"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Virtual Spring Carnival",
+          "aliases": [
+            "Carnival canceled",
+            "Cancelled Carnival",
+            "Online Carnival"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "2020 Carnival went virtual (April 16-19).",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/piper/briefs/2020/april/virtual-spring-carnival-weekend.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Piper: virtual Spring Carnival weekend 2020"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Tents",
+          "aliases": [
+            "Outdoor tents",
+            "Tents on the Cut",
+            "Dining tents",
+            "Class tents"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 15,
+            "social": 2,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Outdoor tents for dining and gathering.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/wo9o52/",
+              "type": "reddit",
+              "date": "2026-12-13",
+              "note": "r/cmu"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Grab-and-go dining",
+          "aliases": [
+            "Grab and go",
+            "Takeout only",
+            "Mobile ordering",
+            "Grubhub ordering"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 26,
+            "social": 14,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Dining switched to takeout and app ordering.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/pwy956/",
+              "type": "reddit",
+              "date": "2026-12-13",
+              "note": "r/cmu"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Virtual Commencement",
+          "aliases": [
+            "Online graduation",
+            "Virtual graduation",
+            "Postponed commencement"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "2020 graduates celebrated online.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/hboyb9/",
+              "type": "reddit",
+              "date": "2026-12-13",
+              "note": "r/cmu"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "A Tartan's Responsibility",
+          "aliases": [
+            "Tartan's Responsibility",
+            "Community pledge",
+            "COVID pledge"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 2,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "The August 2020 community agreement.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/coronavirus/news-and-communications/communications-archive/2020/august/a-tartans-responsibility-covid-daily-assessment-tracker.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "A Tartan's Responsibility"
+            },
+            {
+              "url": "https://www.cmu.edu/coronavirus/assets/documents/tartan-responsibility.pdf",
+              "type": "official",
+              "date": "2026-12",
+              "note": "PDF"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Cancelled spring break",
+          "aliases": [
+            "No spring break",
+            "Break days",
+            "Spring break canceled"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 3,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Spring 2021 replaced spring break with scattered break days; The Tartan ran opposing editorials.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2020/11/9/forum/spring-break",
+              "type": "studentPress",
+              "date": "2020-11",
+              "note": "Spring break is important for student wellbeing; CMU should reconsider its decision"
+            },
+            {
+              "url": "https://thetartan.org/2020/11/9/forum/spring-break2",
+              "type": "studentPress",
+              "date": "2020-11",
+              "note": "CMU should keep the revised schedule"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Stay-at-home order",
+          "aliases": [
+            "Stay at home",
+            "Lockdown"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 5,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Pennsylvania 2020 stay-at-home order.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/gcis4a/",
+              "type": "reddit",
+              "date": "2026-12-13",
+              "note": "r/cmu"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "COVID dashboard",
+          "aliases": [
+            "Case dashboard",
+            "Dashboard"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 3,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Public case-count dashboard.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/s3ahuw/",
+              "type": "reddit",
+              "date": "2026-12-13",
+              "note": "r/cmu"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Remote-only first two weeks",
+          "aliases": [
+            "First two weeks remote",
+            "Remote start"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Spring 2021 opened remote-only.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/coronavirus/news-and-communications/communications-archive/2021/january/first-two-weeks-will-be-remote-only.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "First two weeks will be remote only"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Wellness kits",
+          "aliases": [
+            "Welcome back wellness kit",
+            "Wellness kit"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Students got wellness kits on return in August 2020.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/coronavirus/news-and-communications/communications-archive/2020/august/update-welcome-back-wellness-kits-health-reminders.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Welcome back wellness kits"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Minecraft Spring Carnival",
+          "aliases": [
+            "Minecraft Carnival",
+            "Minecraft campus",
+            "Minecraft booth",
+            "CMU Minecraft server"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 7,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "scotty",
+          "tierRationale": "With Carnival virtual, booths were built on an official CMU Minecraft server of the campus (Build Week, ribbon cutting over Zoom).",
+          "evidence": [
+            {
+              "url": "https://minecraft.alumni.cmu.edu",
+              "type": "official",
+              "date": "2026-12",
+              "note": "CMU Minecraft server: Spring Carnival Build Competition"
+            },
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2020/october/across-the-cut-minecraft.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "CMU News: campus rebuilt in Minecraft"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/fyg5wz/",
+              "type": "reddit",
+              "date": "2026-12-13",
+              "note": "r/cmu"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "Gap year",
+          "reason": "r/cmu mentions are about admissions deferrals generally, not CMU COVID policy."
+        },
+        {
+          "candidate": "REMO / IRL course codes",
+          "reason": "Not found in the corpus; unverified."
+        }
+      ],
+      "rejectedReason": "Cut on the review board, 2026-12-14."
+    },
+    {
+      "id": "x9b-media-fees",
+      "q": "Name a fee or charge CMU students pay (on the bill or around campus)",
+      "status": "shipped",
+      "existingPrompt": null,
+      "inclusionRule": "A named cost the university charges students: student-account line items (tuition, mandatory fees, housing, dining, insurance) or official university charges and fines (ID replacement, parking, printing beyond quota).",
+      "edgeCases": [
+        "Off-campus costs (rent to a landlord, Uber) rejected.",
+        "Books and personal expenses rejected: in the cost of attendance but not charged by CMU."
+      ],
+      "gem": "First-Year Experience Fee",
+      "answers": [
+        {
+          "canonical": "Tuition",
+          "aliases": [
+            "Tuition fee"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 100,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "$69,702 (2026-27).",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/sfs/tuition/undergraduate/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "SFS undergraduate cost of attendance"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Housing",
+          "aliases": [
+            "Room",
+            "Rent",
+            "Housing fee",
+            "Room charge"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/sfs/tuition/undergraduate/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "SFS"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Meal plan",
+          "aliases": [
+            "Dining plan",
+            "Food",
+            "Board",
+            "Dining"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/sfs/tuition/undergraduate/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "SFS"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Student Activities Fee",
+          "aliases": [
+            "Activities fee",
+            "Activity fee",
+            "SAF"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tryhard",
+          "tierRationale": "$322/yr; funds clubs and AB; students love to complain about it.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/sfs/tuition/fees/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "SFS university fees"
+            },
+            {
+              "url": "https://www.instagram.com/activitiesboard/reel/DfqFWnQhY6U/",
+              "type": "social",
+              "date": "2026-12",
+              "note": "AB: \"Funded by your student activities fee!\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Technology Fee",
+          "aliases": [
+            "Tech fee"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "$490/yr.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/sfs/tuition/fees/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "SFS university fees"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Transportation Fee",
+          "aliases": [
+            "Transit fee",
+            "Bus pass fee",
+            "Port Authority fee",
+            "Shuttle fee"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "$302/yr; pays for transit access and shuttles.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/sfs/tuition/fees/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "SFS university fees"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Health insurance",
+          "aliases": [
+            "Student health insurance",
+            "SHIP",
+            "Insurance"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 6,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "$3,093/yr unless waived.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/sfs/tuition/undergraduate/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "SFS"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "ID card replacement",
+          "aliases": [
+            "Lost ID fee",
+            "Replacement ID",
+            "ID replacement fee"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "$30 for a lost card.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/idplus/idcards/students.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "ID+ student ID cards"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Printing",
+          "aliases": [
+            "Print quota",
+            "Printing overage",
+            "Plaid Cash printing"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "$40 quota a semester, then Plaid Cash.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/computing/services/endpoint/printing-kiosks/quota.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Print quota"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Per-unit tuition",
+          "aliases": [
+            "Overload charge",
+            "Extra units",
+            "Per unit"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "$969 per unit.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/sfs/tuition/undergraduate/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "SFS"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Course fee",
+          "aliases": [
+            "Lab fee",
+            "Studio fee",
+            "Materials fee"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "SFS: \"additional academic-related fees may be charged depending on a student's program\".",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/sfs/tuition/fees/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "SFS university fees"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Loan fees",
+          "aliases": [
+            "Loan origination fee",
+            "Origination fee"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Estimated $100 on the cost of attendance.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/sfs/tuition/undergraduate/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "SFS"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Parking permit",
+          "aliases": [
+            "Parking pass",
+            "Parking"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/parking/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Parking and Transportation Services"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Parking ticket",
+          "aliases": [
+            "Parking citation",
+            "Parking fine"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/parking/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Parking and Transportation Services"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Enrollment deposit",
+          "aliases": [
+            "Deposit",
+            "Admission deposit"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Paid to accept the offer.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/admission/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Admission"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Late payment fee",
+          "aliases": [
+            "Late fee"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "SFO terms describe late-payment consequences; no amount confirmed.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/sfs/billing/sfo.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Student Financial Obligation"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Room damage charge",
+          "aliases": [
+            "Damage charge",
+            "Damage fee",
+            "Damages"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Billed after housing checkout inspections.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/housing/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Housing Services"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Lost key fee",
+          "aliases": [
+            "Key replacement",
+            "Lockout fee",
+            "Lost key"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/housing/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Housing Services"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Library fine",
+          "aliases": [
+            "Overdue fine",
+            "Library fee",
+            "Replacement book fee"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.library.cmu.edu/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Libraries"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Cap and gown",
+          "aliases": [
+            "Regalia",
+            "Graduation gown",
+            "Custom regalia"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Sold through The University Store.",
+          "evidence": [
+            {
+              "url": "https://www.instagram.com/carnegiemellonstores/p/DeJ8u36iV0P/",
+              "type": "social",
+              "date": "2026-12",
+              "note": "University Store custom regalia sale"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "First-Year Experience Fee",
+          "aliases": [
+            "FYE fee",
+            "Orientation fee",
+            "First year fee"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "scotty",
+          "tierRationale": "New for 2026-27: $374 a semester for incoming first-years and transfers, funding orientation.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/sfs/tuition/fees/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "SFS university fees: First-Year Experience Fee"
+            },
+            {
+              "url": "https://www.cmu.edu/sfs/tuition/undergraduate/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "SFS cost of attendance"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "Rent to a landlord",
+          "reason": "Not a CMU charge."
+        },
+        {
+          "candidate": "Books",
+          "reason": "Not charged to the student account."
+        }
+      ]
+    },
+    {
+      "id": "x9b-media-university-store",
+      "q": "Name something you can buy at The University Store (CMU's campus store)",
+      "status": "shipped",
+      "existingPrompt": null,
+      "inclusionRule": "A product or product category sold at The University Store in the Cohon Center (in store or online), past or present.",
+      "edgeCases": [
+        "Generic categories (hoodie) and specific CMU lines (Scotty ornament) both accepted.",
+        "Free swag belongs to another prompt; here it must be for sale."
+      ],
+      "gem": "Scotty ornament",
+      "answers": [
+        {
+          "canonical": "Hoodie",
+          "aliases": [
+            "Sweatshirt",
+            "CMU hoodie"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 18,
+            "social": 3,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.instagram.com/carnegiemellonstores/p/Dd_piR3Dedf/",
+              "type": "social",
+              "date": "2026-12",
+              "note": "League Tonal Hoodie"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "T-shirt",
+          "aliases": [
+            "Tee",
+            "Shirt",
+            "CMU shirt"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 2,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.instagram.com/carnegiemellonstores/p/DehH5D2DAWx/",
+              "type": "social",
+              "date": "2026-12",
+              "note": "character tees back in stock"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Textbooks",
+          "aliases": [
+            "Books",
+            "Course books"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 40,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/ej4n7x/",
+              "type": "reddit",
+              "date": "2026-12-13",
+              "note": "r/cmu"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Scotty plush",
+          "aliases": [
+            "Stuffed Scotty",
+            "Plushie",
+            "Scotty stuffed animal",
+            "Plush"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 6,
+            "social": 5,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tryhard",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.instagram.com/carnegiemellon/reel/DgbgenUOTUR/",
+              "type": "social",
+              "date": "2026-12",
+              "note": "CMU plushies hidden around campus for Giving Day"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/phz44z/",
+              "type": "reddit",
+              "date": "2026-12-13",
+              "note": "r/cmu"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Crewneck",
+          "aliases": [
+            "Crew",
+            "Crewneck sweatshirt"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 2,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.instagram.com/carnegiemellonstores/p/Dd_piR3Dedf/",
+              "type": "social",
+              "date": "2026-12",
+              "note": "CMU Tackle Twill Crewneck"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Quarter-zip",
+          "aliases": [
+            "Quarter zip",
+            "1/4 zip"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 3,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.instagram.com/carnegiemellonstores/p/Dewkoz6EewD/",
+              "type": "social",
+              "date": "2026-12",
+              "note": "League Quarter Zip"
+            },
+            {
+              "url": "https://www.instagram.com/carnegiemellonstores/p/DfcdCszibte/",
+              "type": "social",
+              "date": "2026-12",
+              "note": "mock neck now in a quarter zip"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Mock neck",
+          "aliases": [
+            "Mockneck"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 2,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "\"Everyone's favorite mock neck.\"",
+          "evidence": [
+            {
+              "url": "https://www.instagram.com/carnegiemellonstores/p/Dgsnnn3u9oj/",
+              "type": "social",
+              "date": "2026-12",
+              "note": "mock neck back in stock"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Hat",
+          "aliases": [
+            "Bucket hat",
+            "Baseball cap",
+            "Cap",
+            "Beanie"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.instagram.com/carnegiemellonstores/p/Dd_piR3Dedf/",
+              "type": "social",
+              "date": "2026-12",
+              "note": "Scotty Bucket Hat"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Stickers",
+          "aliases": [
+            "Sticker",
+            "Decal"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 5,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/fsnsj3/",
+              "type": "reddit",
+              "date": "2026-12-13",
+              "note": "r/cmu"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Mug",
+          "aliases": [
+            "Coffee mug"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 7,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/n05e9q/",
+              "type": "reddit",
+              "date": "2026-12-13",
+              "note": "r/cmu"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Water bottle",
+          "aliases": [
+            "Tumbler"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://bookstore.web.cmu.edu/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "University Store online"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Laptop",
+          "aliases": [
+            "Apple products",
+            "AirPods",
+            "MacBook",
+            "iPad",
+            "Computer"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "\"The University Store Tech\" with education pricing.",
+          "evidence": [
+            {
+              "url": "https://bookstore.web.cmu.edu/SiteText?id=75259",
+              "type": "official",
+              "date": "2026-12",
+              "note": "University Store Tech"
+            },
+            {
+              "url": "https://www.instagram.com/chartwellsatcmu/p/DecPfGpILGu/",
+              "type": "social",
+              "date": "2026-12",
+              "note": "\"From CMU merch to AirPods\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Art supplies",
+          "aliases": [
+            "Art store",
+            "Art supply"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Art and stationery supplies.",
+          "evidence": [
+            {
+              "url": "https://bookstore.web.cmu.edu/SiteText?id=75259",
+              "type": "official",
+              "date": "2026-12",
+              "note": "University Store: apparel, gifts, art supplies, technology"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "School supplies",
+          "aliases": [
+            "Notebooks",
+            "Pens",
+            "Stationery",
+            "Supplies"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://bookstore.web.cmu.edu/SiteText?id=75259",
+              "type": "official",
+              "date": "2026-12",
+              "note": "University Store"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Graduation stole",
+          "aliases": [
+            "Stole",
+            "Grad stole"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Sold out two years running.",
+          "evidence": [
+            {
+              "url": "https://www.instagram.com/carnegiemellonstores/p/De9cnFhD_Mw/",
+              "type": "social",
+              "date": "2026-12",
+              "note": "graduation stoles"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Cap and gown",
+          "aliases": [
+            "Regalia",
+            "Custom regalia",
+            "Graduation gown"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.instagram.com/carnegiemellonstores/p/DeJ8u36iV0P/",
+              "type": "social",
+              "date": "2026-12",
+              "note": "Custom Regalia sale"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Diploma frame",
+          "aliases": [
+            "Frame"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/12hovcd/",
+              "type": "reddit",
+              "date": "2026-12-13",
+              "note": "r/cmu"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Tote bag",
+          "aliases": [
+            "Tote"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.instagram.com/carnegiemellonstores/p/DfZ4Nv0D0Nx/",
+              "type": "social",
+              "date": "2026-12",
+              "note": "new tote"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Gift card",
+          "aliases": [
+            "University Store gift card"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.instagram.com/carnegiemellonstores/p/DfHvzZaCGdt/",
+              "type": "social",
+              "date": "2026-12",
+              "note": "gift card"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Lanyard",
+          "aliases": [
+            "Keychain"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 2,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1izt5ot/",
+              "type": "reddit",
+              "date": "2026-12-13",
+              "note": "r/cmu"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Kids clothes",
+          "aliases": [
+            "Youth shirt",
+            "Onesie",
+            "Baby clothes"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Youth League Scotty crew.",
+          "evidence": [
+            {
+              "url": "https://www.instagram.com/carnegiemellonstores/p/Dd_piR3Dedf/",
+              "type": "social",
+              "date": "2026-12",
+              "note": "Youth League CMU Scotty Shield Crew"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Hockey jersey",
+          "aliases": [
+            "Replica hockey jersey",
+            "Hockey sweatshirt"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "CMU Hockey sweatshirts and replica jerseys.",
+          "evidence": [
+            {
+              "url": "https://www.instagram.com/carnegiemellonstores/p/Dgc18Vtlt0u/",
+              "type": "social",
+              "date": "2026-12",
+              "note": "CMU Hockey sweatshirts and replica jerseys"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Members Only jacket",
+          "aliases": [
+            "Members Only",
+            "Embroidered jacket",
+            "Jacket"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Members Only x CMU tonal jackets.",
+          "evidence": [
+            {
+              "url": "https://www.instagram.com/carnegiemellonstores/p/DeEzJdKnVne/",
+              "type": "social",
+              "date": "2026-12",
+              "note": "Members Only x CMU"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Scotty ornament",
+          "aliases": [
+            "Christmas ornament",
+            "Ornament",
+            "Holiday ornament"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "scotty",
+          "tierRationale": "A Scotty tree ornament in a Santa hat (new December 2026), per the store's own account.",
+          "evidence": [
+            {
+              "url": "https://www.instagram.com/carnegiemellonstores/p/DgaQGLkjo7D/",
+              "type": "social",
+              "date": "2026-12",
+              "note": "\"our Scotty ornament, complete with a Santa hat\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "Kilt",
+          "reason": "Not found for sale."
+        }
+      ]
+    }
+  ]
+}
