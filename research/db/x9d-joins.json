@@ -1,0 +1,3098 @@
+{
+  "category": "x9d-joins",
+  "researchedAt": "2026-12-13",
+  "prompts": [
+    {
+      "id": "x9d-joins-namesake-company",
+      "q": "Name a company whose name, or whose founder's or boss's name, is on something at CMU",
+      "status": "shipped",
+      "existingPrompt": null,
+      "inclusionRule": "A company that is linked to a name on a CMU building, school, department, center, auditorium, theater, dining space or named program: either the company's own name is on it (Ansys Hall), or the person or family it honors founded, owned or ran the company (Gates Hillman Center -> Microsoft). The link must be documented.",
+      "edgeCases": [
+        "Heinz College is named for Sen. H. John Heinz III, heir to the H.J. Heinz Company: accepted (family company).",
+        "Kresge Theatre was renamed with Kresge Foundation support; the foundation was set up by S.S. Kresge, whose S.S. Kresge Company became Kmart: accepted as the gem.",
+        "Named fellowships and competitions (Rales Fellows, Bertucci Fellowship, McGinnis Venture Competition) count as named programs.",
+        "A company the namesake only worked at briefly is excluded; top executives (president, CEO, chair) count even if they did not found it (Ray Lane at Oracle).",
+        "Carnegie Steel and U.S. Steel are one answer (Carnegie Steel was folded into U.S. Steel in 1901)."
+      ],
+      "gem": "Kmart",
+      "answers": [
+        {
+          "canonical": "Microsoft",
+          "aliases": [
+            "Microsoft Corporation"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 42,
+            "social": 46,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "42 r/cmu + 46 social mentions; researcher call on how many players link it to CMU.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Gates_Hillman_Centers",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Gates Hillman Center is named partly for Bill Gates (Microsoft co-founder), via a Bill & Melinda Gates Foundation gift."
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/10l765y/comment/j5zaacv/",
+              "type": "reddit",
+              "date": "2026-12",
+              "note": "r/cmu since 2020: 42 posts/comments match."
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12",
+              "note": "CMU Sidechat / IG / Tartan corpus: 46 posts mention it."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Citadel",
+          "aliases": [
+            "Citadel LLC",
+            "Citadel Securities"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 39,
+            "social": 27,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "39 r/cmu + 27 social mentions; researcher call on how many players link it to CMU.",
+          "evidence": [
+            {
+              "url": "https://cmu.edu/news/stories/archives/2026/september/carnegie-mellon-university-announces-historic-3-billion-gift-from-ken-griffin-pioneering-a-new-model",
+              "type": "official",
+              "date": "2026-09",
+              "note": "SCS renamed the Kenneth C. Griffin School of Computer Science; Griffin founded and runs Citadel."
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/11eiwlq/comment/jaf8eab/",
+              "type": "reddit",
+              "date": "2026-12",
+              "note": "r/cmu since 2020: 39 posts/comments match."
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12",
+              "note": "CMU Sidechat / IG / Tartan corpus: 27 posts mention it."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "H.J. Heinz Company",
+          "aliases": [
+            "Heinz",
+            "Kraft Heinz",
+            "Heinz ketchup"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 2,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "0 r/cmu + 2 social mentions; researcher call on how many players link it to CMU.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Heinz_College_of_Information_Systems_and_Public_Policy",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Heinz College is named for Sen. H. John Heinz III, heir to the H.J. Heinz Company fortune."
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12",
+              "note": "CMU Sidechat / IG / Tartan corpus: 2 posts mention it."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Appaloosa Management",
+          "aliases": [
+            "Appaloosa"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": true
+          },
+          "suggestedTier": "tryhard",
+          "tierRationale": "0 r/cmu + 0 social mentions; researcher call on how many players link it to CMU.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/David_Tepper",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Tepper School and Tepper Quad named for David Tepper, founder of hedge fund Appaloosa Management."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Carolina Panthers",
+          "aliases": [
+            "Panthers",
+            "Charlotte FC"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 3,
+            "social": 4,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "3 r/cmu + 4 social mentions; researcher call on how many players link it to CMU.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/David_Tepper",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "David Tepper (Tepper School, Tepper Quad) owns the NFL Carolina Panthers and MLS Charlotte FC."
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1uu5523/comment/ox2yl1v/",
+              "type": "reddit",
+              "date": "2026-12",
+              "note": "r/cmu since 2020: 3 posts/comments match."
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12",
+              "note": "CMU Sidechat / IG / Tartan corpus: 4 posts mention it."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Tata Consultancy Services",
+          "aliases": [
+            "TCS",
+            "Tata"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 19,
+            "social": 8,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "19 r/cmu + 8 social mentions; researcher call on how many players link it to CMU.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cdfd/buildings/building-list.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "TCS Hall (4665 Forbes) is named for Tata Consultancy Services, which funded it."
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/10rkl7k/comment/j6ya9ge/",
+              "type": "reddit",
+              "date": "2026-12",
+              "note": "r/cmu since 2020: 19 posts/comments match."
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12",
+              "note": "CMU Sidechat / IG / Tartan corpus: 8 posts mention it."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Ansys",
+          "aliases": [
+            "ANSYS Inc"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 25,
+            "social": 10,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "25 r/cmu + 10 social mentions; researcher call on how many players link it to CMU.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cdfd/buildings/building-list.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Ansys Hall, the engineering building named for the simulation-software company Ansys."
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/10rkl7k/comment/j6ya9ge/",
+              "type": "reddit",
+              "date": "2026-12",
+              "note": "r/cmu since 2020: 25 posts/comments match."
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12",
+              "note": "CMU Sidechat / IG / Tartan corpus: 10 posts mention it."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Highmark",
+          "aliases": [
+            "Highmark Health",
+            "Highmark Blue Cross Blue Shield"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 61,
+            "social": 23,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "61 r/cmu + 23 social mentions; researcher call on how many players link it to CMU.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cdfd/buildings/building-list.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Highmark Center for Health, Wellness and Athletics is named for health insurer Highmark."
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/10rkl7k/comment/j6xd9ni/",
+              "type": "reddit",
+              "date": "2026-12",
+              "note": "r/cmu since 2020: 61 posts/comments match."
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12",
+              "note": "CMU Sidechat / IG / Tartan corpus: 23 posts mention it."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Mellon Bank",
+          "aliases": [
+            "BNY Mellon",
+            "Mellon Financial",
+            "Bank of New York Mellon"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 5,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": true
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "5 r/cmu + 1 social mentions; researcher call on how many players link it to CMU.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Andrew_Mellon",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "The Mellons (Mellon Institute, Mellon College of Science, Richard King Mellon Hall) ran Mellon Bank, now part of BNY."
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/16q5e52/comment/kwhgyp7/",
+              "type": "reddit",
+              "date": "2026-12",
+              "note": "r/cmu since 2020: 5 posts/comments match."
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12",
+              "note": "CMU Sidechat / IG / Tartan corpus: 1 posts mention it."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Carnegie Steel Company",
+          "aliases": [
+            "Carnegie Steel",
+            "U.S. Steel",
+            "US Steel",
+            "United States Steel"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 3,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": true
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "3 r/cmu + 1 social mentions; researcher call on how many players link it to CMU.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Carnegie_Steel_Company",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Andrew Carnegie's company; sold in 1901 to form U.S. Steel. CMU carries Carnegie's name."
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/10rkl7k/comment/j6xd9ni/",
+              "type": "reddit",
+              "date": "2026-12",
+              "note": "r/cmu since 2020: 3 posts/comments match."
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12",
+              "note": "CMU Sidechat / IG / Tartan corpus: 1 posts mention it."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Alcoa",
+          "aliases": [
+            "Aluminum Company of America"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "0 r/cmu + 0 social mentions; researcher call on how many players link it to CMU.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Hunt_Library",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Hunt Library is named for Roy A. Hunt, longtime president of Alcoa (son of Alcoa founder Alfred Hunt)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Salesforce",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 4,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "1 r/cmu + 4 social mentions; researcher call on how many players link it to CMU.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2018/february/block-center.html",
+              "type": "official",
+              "date": "2018-02",
+              "note": "Block Center for Technology and Society funded by alum Keith Block, then co-CEO of Salesforce."
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/tpue9n/",
+              "type": "reddit",
+              "date": "2026-12",
+              "note": "r/cmu since 2020: 1 posts/comments match."
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12",
+              "note": "CMU Sidechat / IG / Tartan corpus: 4 posts mention it."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Oracle",
+          "aliases": [
+            "Oracle Corporation"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 3,
+            "social": 7,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "3 r/cmu + 7 social mentions; researcher call on how many players link it to CMU.",
+          "evidence": [
+            {
+              "url": "https://www.cs.cmu.edu/news/2023/lane-comp-bio-gift",
+              "type": "official",
+              "date": "2023-11",
+              "note": "Ray and Stephanie Lane Computational Biology Department; Ray Lane was president and COO of Oracle."
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1rdaayj/comment/o75hadu/",
+              "type": "reddit",
+              "date": "2026-12",
+              "note": "r/cmu since 2020: 3 posts/comments match."
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12",
+              "note": "CMU Sidechat / IG / Tartan corpus: 7 posts mention it."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "PNC",
+          "aliases": [
+            "PNC Bank",
+            "PNC Financial Services"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 94,
+            "social": 56,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "94 r/cmu + 56 social mentions; researcher call on how many players link it to CMU.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2015/february/three-gifts.html",
+              "type": "official",
+              "date": "2015-02",
+              "note": "Rohr Commons (Tepper Quad dining) named for trustee James Rohr, former PNC CEO; also the PNC Center for Financial Services Innovation."
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/10khz07/comment/j5r7nwp/",
+              "type": "reddit",
+              "date": "2026-12",
+              "note": "r/cmu since 2020: 94 posts/comments match."
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12",
+              "note": "CMU Sidechat / IG / Tartan corpus: 56 posts mention it."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Hillman Company",
+          "aliases": [
+            "The Hillman Company"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "0 r/cmu + 0 social mentions; researcher call on how many players link it to CMU.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Henry_Hillman",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Gates Hillman Center honors Henry Hillman, who ran the Hillman Company."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Teledyne",
+          "aliases": [
+            "Teledyne Technologies"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 1,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "0 r/cmu + 0 social mentions; researcher call on how many players link it to CMU.",
+          "evidence": [
+            {
+              "url": "https://www.teledyne.com/en-us/news/Pages/Teledyne-Mourns-the-Passing-of-Dr.-George-A.-Roberts.aspx",
+              "type": "news",
+              "date": "2013-02",
+              "note": "Roberts Engineering Hall is named for alum George A. Roberts, Teledyne president and CEO. Mehrabian Collaborative Innovation Center honors ex-president Robert Mehrabian, later Teledyne CEO."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Dietrich Industries",
+          "aliases": [],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "0 r/cmu + 0 social mentions; researcher call on how many players link it to CMU.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/William_S._Dietrich_II",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Dietrich College is named for William S. Dietrich II, who ran steel-framing maker Dietrich Industries."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Accel",
+          "aliases": [
+            "Accel Partners"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 2,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "2 r/cmu + 1 social mentions; researcher call on how many players link it to CMU.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Jim_Swartz",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Swartz Center for Entrepreneurship is named for alum Jim Swartz, co-founder of venture firm Accel."
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/vo9my4/",
+              "type": "reddit",
+              "date": "2026-12",
+              "note": "r/cmu since 2020: 2 posts/comments match."
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12",
+              "note": "CMU Sidechat / IG / Tartan corpus: 1 posts mention it."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Danaher",
+          "aliases": [
+            "Danaher Corporation"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "0 r/cmu + 1 social mentions; researcher call on how many players link it to CMU.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2023/february/rales-fellows.html",
+              "type": "official",
+              "date": "2023-02",
+              "note": "CMU Rales Fellows funded by the Rales Foundation; Mitchell and Steven Rales co-founded Danaher."
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12",
+              "note": "CMU Sidechat / IG / Tartan corpus: 1 posts mention it."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Allegheny Technologies",
+          "aliases": [
+            "ATI",
+            "Allegheny Ludlum"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "0 r/cmu + 0 social mentions; researcher call on how many players link it to CMU.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2014/june/june19_simmonsgift.html",
+              "type": "official",
+              "date": "2014-06",
+              "note": "Simmons Auditorium (Tepper Quad) named for Richard P. Simmons, who ran Allegheny Ludlum / Allegheny Technologies."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Kleiner Perkins",
+          "aliases": [
+            "Kleiner Perkins Caufield & Byers",
+            "KPCB"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 3,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "0 r/cmu + 3 social mentions; researcher call on how many players link it to CMU.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/homepage/collaboration/2007/summer/supporting-a-cancer-cure.shtml",
+              "type": "official",
+              "date": "2007",
+              "note": "Ray Lane (Lane Center / Lane department) was a partner at Kleiner Perkins."
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12",
+              "note": "CMU Sidechat / IG / Tartan corpus: 3 posts mention it."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Hewlett-Packard",
+          "aliases": [
+            "HP"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 2,
+            "social": 3,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "2 r/cmu + 3 social mentions; researcher call on how many players link it to CMU.",
+          "evidence": [
+            {
+              "url": "https://www.cs.cmu.edu/news/2023/lane-comp-bio-gift",
+              "type": "official",
+              "date": "2023-11",
+              "note": "Ray Lane, namesake of the Lane department, was executive chairman of Hewlett-Packard."
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/11xrwy8/comment/jd6lfh7/",
+              "type": "reddit",
+              "date": "2026-12",
+              "note": "r/cmu since 2020: 2 posts/comments match."
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12",
+              "note": "CMU Sidechat / IG / Tartan corpus: 3 posts mention it."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Delmar Systems",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "0 r/cmu + 0 social mentions; researcher call on how many players link it to CMU.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2016/april/scott-hall-dedication.html",
+              "type": "official",
+              "date": "2016-04",
+              "note": "Sherman and Joyce Bowie Scott Hall: Sherman Scott founded offshore-mooring firm Delmar Systems."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "MKS Instruments",
+          "aliases": [
+            "MKS"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "0 r/cmu + 0 social mentions; researcher call on how many players link it to CMU.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/engage//alumni-awards-recipients/bio-j-bertucci.html",
+              "type": "official",
+              "date": "2022",
+              "note": "Bertucci Fellowship named for alum John Bertucci, longtime chairman and CEO of MKS Instruments."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Respironics",
+          "aliases": [
+            "Philips Respironics"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "0 r/cmu + 0 social mentions; researcher call on how many players link it to CMU.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Respironics",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "McGinnis Venture Competition is named for Gerald McGinnis, founder of Respironics (named program; link from Respironics history, CMU page not checked)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Wean United",
+          "aliases": [
+            "Wean Engineering",
+            "Wean Industries"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "0 r/cmu + 0 social mentions; researcher call on how many players link it to CMU.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cmnews/extra/060922_wean.html",
+              "type": "official",
+              "date": "2006-09",
+              "note": "Wean Hall honors the Wean family of Warren, Ohio (Raymond J. Wean, steel-mill equipment maker Wean United); company link from background knowledge."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Chambers Development",
+          "aliases": [],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "0 r/cmu + 0 social mentions; researcher call on how many players link it to CMU.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cohon-university-center/center-facilities/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Rangos Ballroom honors John Rangos, founder of waste firm Chambers Development (company link from background knowledge)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Kmart",
+          "aliases": [
+            "S.S. Kresge Company",
+            "Kresge",
+            "K-Mart"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 2,
+            "social": 41,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "scotty",
+          "tierRationale": "2 r/cmu + 41 social mentions; researcher call on how many players link it to CMU.",
+          "evidence": [
+            {
+              "url": "https://drama.cmu.edu/about/history/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "School of Drama history: in 1974 the Carnegie Theater was renovated and renamed Kresge Theatre with support from the Kresge Foundation."
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Kresge_Foundation",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "The Kresge Foundation was founded by Sebastian S. Kresge, whose S.S. Kresge Company became Kmart."
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/14ag7kx/comment/joejuc6/",
+              "type": "reddit",
+              "date": "2026-12",
+              "note": "r/cmu since 2020: 2 posts/comments match."
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12",
+              "note": "CMU Sidechat / IG / Tartan corpus: 41 posts mention it."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "Google",
+          "reason": "Nothing at CMU is named for Google or its founders (Google offices are nearby, but no named building or program was found)."
+        },
+        {
+          "candidate": "Legendary Entertainment",
+          "reason": "Trustee Thomas Tull gave to the Tepper Quad, but no space bearing his name was confirmed."
+        },
+        {
+          "candidate": "Contours Ltd.",
+          "reason": "Steinbrenner Institute namesake Lowell Steinbrenner founded Contours Ltd., but the firm is too obscure to be guessable; left out."
+        }
+      ]
+    },
+    {
+      "id": "x9d-joins-startup-buyer",
+      "q": "Name a company that bought a startup founded by CMU people",
+      "status": "rejected",
+      "existingPrompt": null,
+      "inclusionRule": "A company that acquired a startup or spinout founded (or co-founded) by CMU alumni, faculty or students, or spun out of CMU research. Investments, partnerships and acqui-hires of individual people do not count.",
+      "edgeCases": [
+        "Ford and Volkswagen invested in Argo AI but did not buy it: rejected.",
+        "Uber hired dozens of NREC researchers in 2015 but bought no company: rejected.",
+        "Facebook counts for either Jibbigo (Mobile Technologies, 2013) or FacioMetrics (2016); Meta is an alias.",
+        "Delphi bought Ottomatika in 2015; its later names (Aptiv) are aliases."
+      ],
+      "gem": "Terra Networks",
+      "answers": [
+        {
+          "canonical": "Google",
+          "aliases": [
+            "Alphabet"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "0 r/cmu + 0 social mentions; researcher call on how many players link it to CMU.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/ReCAPTCHA",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Google acquired reCAPTCHA (Luis von Ahn, CMU) in 2009."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Amazon",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "tryhard",
+          "tierRationale": "0 r/cmu + 0 social mentions; researcher call on how many players link it to CMU.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/project-olympus/news/2016/march/4-carnegie-mellon-spinoffs-acquired-by-global-companies-in-2015.html",
+              "type": "official",
+              "date": "2016-03",
+              "note": "Amazon acquired CMU spinout Safaba Translation Solutions (2015)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Microsoft",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": true
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "0 r/cmu + 0 social mentions; researcher call on how many players link it to CMU.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Acompli",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Microsoft bought Acompli (CEO Javier Soltero, CMU alum) in 2014; it became Outlook mobile."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Apple",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "0 r/cmu + 1 social mentions; researcher call on how many players link it to CMU.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Turi_(company)",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Apple bought Turi (GraphLab, started by CMU professor Carlos Guestrin) in 2016."
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12",
+              "note": "CMU Sidechat / IG / Tartan corpus: 1 posts mention it."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Facebook",
+          "aliases": [
+            "Meta"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 2,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "0 r/cmu + 2 social mentions; researcher call on how many players link it to CMU.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Jibbigo",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Facebook bought Mobile Technologies (Jibbigo, Alex Waibel, CMU) in 2013 and CMU spinout FacioMetrics in 2016."
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12",
+              "note": "CMU Sidechat / IG / Tartan corpus: 2 posts mention it."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Yahoo",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "0 r/cmu + 0 social mentions; researcher call on how many players link it to CMU.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Delicious_(website)",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Yahoo bought del.icio.us (Joshua Schachter, CMU alum) in 2005."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Walmart",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "0 r/cmu + 0 social mentions; researcher call on how many players link it to CMU.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/ModCloth",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Walmart (via Jet.com) bought ModCloth, founded by CMU students Susan Gregg Koger and Eric Koger, in 2017."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "IBM",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "0 r/cmu + 1 social mentions; researcher call on how many players link it to CMU.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Vivisimo",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "IBM bought CMU spinouts Vivisimo (2012) and Transarc (AFS, 1994)."
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12",
+              "note": "CMU Sidechat / IG / Tartan corpus: 1 posts mention it."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Yelp",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "0 r/cmu + 0 social mentions; researcher call on how many players link it to CMU.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Yelp",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Yelp bought NoWait (Pittsburgh, CMU founders) in 2017."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "FanDuel",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "0 r/cmu + 0 social mentions; researcher call on how many players link it to CMU.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/NumberFire",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "FanDuel bought numberFire (Nik Bonaddio, CMU alum) in 2015."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Delphi",
+          "aliases": [
+            "Aptiv",
+            "Delphi Automotive"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 1,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "0 r/cmu + 0 social mentions; researcher call on how many players link it to CMU.",
+          "evidence": [
+            {
+              "url": "https://archive.triblive.com/business/local-stories/delphi-buys-cmu-spinoff-that-makes-self-driving-car-software/",
+              "type": "news",
+              "date": "2015-08",
+              "note": "Delphi bought CMU self-driving spinoff Ottomatika."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Proofpoint",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "0 r/cmu + 0 social mentions; researcher call on how many players link it to CMU.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Proofpoint,_Inc.",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Proofpoint bought CMU spinout Wombat Security Technologies in 2018."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Marconi",
+          "aliases": [
+            "Marconi plc"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 2,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "1 r/cmu + 2 social mentions; researcher call on how many players link it to CMU.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/FORE_Systems",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Marconi bought FORE Systems (founded by CMU faculty and grads) in 1999."
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1htms6a/comment/m5g12l4/",
+              "type": "reddit",
+              "date": "2026-12",
+              "note": "r/cmu since 2020: 1 posts/comments match."
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12",
+              "note": "CMU Sidechat / IG / Tartan corpus: 2 posts mention it."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Cisco",
+          "aliases": [
+            "Cisco Systems"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "0 r/cmu + 0 social mentions; researcher call on how many players link it to CMU.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Andy_Bechtolsheim",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Cisco bought Granite Systems, founded by Andy Bechtolsheim (CMU MS), in 1996."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Texas Instruments",
+          "aliases": [
+            "TI"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "0 r/cmu + 0 social mentions; researcher call on how many players link it to CMU.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Tartan_Laboratories",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Tartan Laboratories (Bill Wulf, CMU) was sold to Texas Instruments in 1996."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Logica",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 1,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "0 r/cmu + 1 social mentions; researcher call on how many players link it to CMU.",
+          "evidence": [
+            {
+              "url": "https://capedge.com/filing/s3-content/0000927016-98-003590/1",
+              "type": "news",
+              "date": "1998-09",
+              "note": "Logica agreed to buy CMU spinout Carnegie Group Inc. (Pittsburgh) in 1998."
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12",
+              "note": "CMU Sidechat / IG / Tartan corpus: 1 posts mention it."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Smith & Nephew",
+          "aliases": [
+            "Smith and Nephew"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "0 r/cmu + 0 social mentions; researcher call on how many players link it to CMU.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Smith_%26_Nephew",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Smith & Nephew bought CMU spinout Blue Belt Technologies (surgical robotics)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Lernout & Hauspie",
+          "aliases": [
+            "Lernout and Hauspie"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "0 r/cmu + 0 social mentions; researcher call on how many players link it to CMU.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Dragon_Systems",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Lernout & Hauspie bought Dragon Systems (James and Janet Baker, CMU PhDs) in 2000."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Apollo Group",
+          "aliases": [
+            "Apollo Education Group",
+            "University of Phoenix"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "0 r/cmu + 0 social mentions; researcher call on how many players link it to CMU.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Carnegie_Learning",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Apollo Group (University of Phoenix owner) bought CMU spinout Carnegie Learning in 2011."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Sun Microsystems",
+          "aliases": [
+            "Sun"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "0 r/cmu + 0 social mentions; researcher call on how many players link it to CMU.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Andy_Bechtolsheim",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Sun bought Kealia, co-founded by Andy Bechtolsheim (CMU MS), in 2004."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Kubota",
+          "aliases": [],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "0 r/cmu + 0 social mentions; researcher call on how many players link it to CMU.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/swartz-center-for-entrepreneurship/news/news-archive-2025.html",
+              "type": "official",
+              "date": "2025",
+              "note": "Swartz Center news: CMU spinout Bloomfield Robotics acquired by Kubota (2024)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Enverus",
+          "aliases": [],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "0 r/cmu + 0 social mentions; researcher call on how many players link it to CMU.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/swartz-center-for-entrepreneurship/news/news-archive-2025.html",
+              "type": "official",
+              "date": "2025",
+              "note": "Swartz Center news: CMU spinout Pearl Street Technologies acquired by Enverus (March 2025)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Cadence",
+          "aliases": [
+            "Cadence Design Systems"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "0 r/cmu + 0 social mentions; researcher call on how many players link it to CMU.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Rob_A._Rutenbar",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Cadence bought Neolinear, a CMU spinout co-founded by Prof. Rob Rutenbar, in 2004."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Terra Networks",
+          "aliases": [
+            "Terra",
+            "Terra Lycos"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 2,
+            "firstMonth": false
+          },
+          "suggestedTier": "scotty",
+          "tierRationale": "0 r/cmu + 0 social mentions; researcher call on how many players link it to CMU.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Lycos",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Lycos (Michael Mauldin, CMU) was bought by Spain's Terra Networks in 2000 for about $12.5 billion, one of the biggest dot-com deals."
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Michael_Loren_Mauldin",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Mauldin built Lycos at CMU in 1994; it was spun out and later sold to Terra."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "Ford",
+          "reason": "Invested in Argo AI (with VW) but did not acquire it."
+        },
+        {
+          "candidate": "Uber",
+          "reason": "Hired NREC researchers in 2015; acquired no CMU company."
+        },
+        {
+          "candidate": "Aurora",
+          "reason": "Aurora (CMU founders) was the buyer of Uber ATG, not a buyer of a CMU startup; reverse direction."
+        }
+      ],
+      "rejectedReason": "Cut on the review board, 2026-12-14."
+    },
+    {
+      "id": "x9d-joins-contest-won",
+      "q": "Name a competition or showdown that a CMU team, robot or AI has won",
+      "status": "rejected",
+      "existingPrompt": null,
+      "inclusionRule": "A named competition, championship or human-vs-machine match that a CMU team, CMU-built robot or AI, a CMU spinout team, or a CMU professor leading a team has won outright (or co-won). Contests CMU hosts are excluded unless an outside field competes (Buggy, Mobot are internal).",
+      "edgeCases": [
+        "Contests CMU only hosts or runs (Buggy, Mobot, picoCTF, TartanHacks) are excluded: they belong to the x9b \"contest held at CMU\" prompt.",
+        "Second-place finishes (2005 DARPA Grand Challenge, DARPA Robotics Challenge) are rejected.",
+        "Deep Thought lost to Kasparov but won the 1989 World Computer Chess Championship: the championship is the answer.",
+        "Po-Shen Loh (CMU math professor) coached the U.S. team to IMO wins: accepted as a CMU-led team.",
+        "Spinout teams (ForAllSecure in the Cyber Grand Challenge, Astrobotic in the Lunar XPRIZE milestones) count."
+      ],
+      "gem": "World Correspondence Chess Championship",
+      "answers": [
+        {
+          "canonical": "DARPA Urban Challenge",
+          "aliases": [
+            "Urban Challenge",
+            "Boss",
+            "Tartan Racing"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 3,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "0 r/cmu + 3 social mentions; researcher call on how many players link it to CMU.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/DARPA_Grand_Challenge_(2007)",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "CMU's Tartan Racing (Boss) won the 2007 DARPA Urban Challenge."
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12",
+              "note": "CMU Sidechat / IG / Tartan corpus: 3 posts mention it."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Brains vs. AI poker match (Libratus)",
+          "aliases": [
+            "Libratus",
+            "Brains vs. Artificial Intelligence",
+            "heads-up poker",
+            "poker"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "0 r/cmu + 0 social mentions; researcher call on how many players link it to CMU.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Libratus",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Libratus beat four top heads-up no-limit poker pros in 2017."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Six-player poker vs. pros (Pluribus)",
+          "aliases": [
+            "Pluribus",
+            "six-player poker"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "0 r/cmu + 0 social mentions; researcher call on how many players link it to CMU.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Pluribus_(poker_bot)",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Pluribus (CMU and Facebook AI) beat elite pros at six-player no-limit hold'em in 2019."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "RoboCup",
+          "aliases": [
+            "robot soccer",
+            "RoboCup soccer"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "0 r/cmu + 1 social mentions; researcher call on how many players link it to CMU.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/RoboCup",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "CMU teams (CMUnited, CMDragons) won several RoboCup world titles."
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12",
+              "note": "CMU Sidechat / IG / Tartan corpus: 1 posts mention it."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Putnam competition",
+          "aliases": [
+            "Putnam",
+            "Putnam exam",
+            "William Lowell Putnam Mathematical Competition"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 42,
+            "social": 7,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "42 r/cmu + 7 social mentions; researcher call on how many players link it to CMU.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2017/april/putnam-mathematics-competition.html",
+              "type": "official",
+              "date": "2017-04",
+              "note": "CMU took first place in the 2016 Putnam competition."
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/12b8348/comment/jeyby6f/",
+              "type": "reddit",
+              "date": "2026-12",
+              "note": "r/cmu since 2020: 42 posts/comments match."
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12",
+              "note": "CMU Sidechat / IG / Tartan corpus: 7 posts mention it."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "DEF CON CTF",
+          "aliases": [
+            "DEF CON Capture the Flag",
+            "DEF CON"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 3,
+            "social": 4,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "3 r/cmu + 4 social mentions; researcher call on how many players link it to CMU.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Plaid_Parliament_of_Pwning",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "CMU's Plaid Parliament of Pwning has won DEF CON CTF many times."
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1cpb7so/comment/l3lrgjf/",
+              "type": "reddit",
+              "date": "2026-12",
+              "note": "r/cmu since 2020: 3 posts/comments match."
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12",
+              "note": "CMU Sidechat / IG / Tartan corpus: 4 posts mention it."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "World Computer Chess Championship",
+          "aliases": [
+            "Deep Thought",
+            "computer chess championship"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "0 r/cmu + 1 social mentions; researcher call on how many players link it to CMU.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Deep_Thought_(chess_computer)",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Deep Thought (built by CMU grad students) won the 1989 World Computer Chess Championship."
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12",
+              "note": "CMU Sidechat / IG / Tartan corpus: 1 posts mention it."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "DARPA Cyber Grand Challenge",
+          "aliases": [
+            "Cyber Grand Challenge",
+            "Mayhem"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "0 r/cmu + 1 social mentions; researcher call on how many players link it to CMU.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/2016_Cyber_Grand_Challenge",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Mayhem, from CMU spinout ForAllSecure, won the 2016 DARPA Cyber Grand Challenge."
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12",
+              "note": "CMU Sidechat / IG / Tartan corpus: 1 posts mention it."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "International Mathematical Olympiad",
+          "aliases": [
+            "IMO",
+            "Math Olympiad"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 12,
+            "social": 2,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "12 r/cmu + 2 social mentions; researcher call on how many players link it to CMU.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Po-Shen_Loh",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "CMU professor Po-Shen Loh coached the U.S. team to IMO wins (2015, 2016, 2018, 2019)."
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/12q0z99/comment/jgoqq5a/",
+              "type": "reddit",
+              "date": "2026-12",
+              "note": "r/cmu since 2020: 12 posts/comments match."
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12",
+              "note": "CMU Sidechat / IG / Tartan corpus: 2 posts mention it."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "DARPA SubT Challenge Tunnel Circuit",
+          "aliases": [
+            "SubT",
+            "Subterranean Challenge",
+            "Tunnel Circuit"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 6,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "1 r/cmu + 6 social mentions; researcher call on how many players link it to CMU.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/DARPA_Subterranean_Challenge",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Team Explorer (CMU and Oregon State) won the 2019 Tunnel Circuit."
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1izqi9k/comment/mf5gceu/",
+              "type": "reddit",
+              "date": "2026-12",
+              "note": "r/cmu since 2020: 1 posts/comments match."
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12",
+              "note": "CMU Sidechat / IG / Tartan corpus: 6 posts mention it."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Global Learning XPRIZE",
+          "aliases": [
+            "Learning XPRIZE",
+            "RoboTutor"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "0 r/cmu + 1 social mentions; researcher call on how many players link it to CMU.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Global_Learning_XPRIZE",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "CMU's RoboTutor co-won the $10M Global Learning XPRIZE in 2019."
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12",
+              "note": "CMU Sidechat / IG / Tartan corpus: 1 posts mention it."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Google Lunar XPRIZE milestone prize",
+          "aliases": [
+            "Lunar XPRIZE",
+            "Google Lunar XPRIZE"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 2,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "0 r/cmu + 2 social mentions; researcher call on how many players link it to CMU.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cie/news/2015/january/google-lunar-x-prize-awards-1-million-to-astrobotic.html",
+              "type": "official",
+              "date": "2015-01",
+              "note": "CMU spinout Astrobotic won Google Lunar XPRIZE milestone prizes."
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12",
+              "note": "CMU Sidechat / IG / Tartan corpus: 2 posts mention it."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Backgammon world champion match (BKG 9.8)",
+          "aliases": [
+            "BKG 9.8",
+            "backgammon"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "0 r/cmu + 0 social mentions; researcher call on how many players link it to CMU.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Hans_Berliner",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Hans Berliner's BKG 9.8 beat world champion Luigi Villa in 1979, the first program to beat a world champion at a board game."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Annual Computer Poker Competition",
+          "aliases": [
+            "ACPC",
+            "Baby Tartanian8",
+            "Tartanian"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "0 r/cmu + 0 social mentions; researcher call on how many players link it to CMU.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Tuomas_Sandholm",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Sandholm's Tartanian bots won events in the Annual Computer Poker Competition (Baby Tartanian8, 2016)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Visual Doom AI Competition",
+          "aliases": [
+            "VizDoom",
+            "Doom"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "0 r/cmu + 0 social mentions; researcher call on how many players link it to CMU.",
+          "evidence": [
+            {
+              "url": "https://arxiv.org/abs/1609.05521",
+              "type": "reference",
+              "date": "2017",
+              "note": "Arnold (CMU students Chaplot and Lample) won a track of the Visual Doom AI Competition."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "North American Computer Chess Championship",
+          "aliases": [
+            "HiTech"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "1 r/cmu + 0 social mentions; researcher call on how many players link it to CMU.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/HiTech",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "CMU chess machines HiTech and Deep Thought won North American Computer Chess Championships in the late 1980s (titles not individually checked)."
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/zqmt0d/",
+              "type": "reddit",
+              "date": "2026-12",
+              "note": "r/cmu since 2020: 1 posts/comments match."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "World Correspondence Chess Championship",
+          "aliases": [
+            "correspondence chess"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 2,
+            "firstMonth": false
+          },
+          "suggestedTier": "scotty",
+          "tierRationale": "0 r/cmu + 0 social mentions; researcher call on how many players link it to CMU.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Hans_Berliner",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Hans Berliner, longtime CMU CS professor, won the 5th World Correspondence Chess Championship (1965-68)."
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/ICCF_World_Correspondence_Chess_Championship",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "List of ICCF world champions includes Berliner."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "DARPA Grand Challenge (2005)",
+          "reason": "CMU finished 2nd and 3rd; Stanford won."
+        },
+        {
+          "candidate": "DARPA Robotics Challenge",
+          "reason": "CMU's CHIMP placed 3rd."
+        },
+        {
+          "candidate": "Kasparov vs. Deep Thought",
+          "reason": "Deep Thought lost to Kasparov (1989); Deep Blue later beat him as an IBM project."
+        },
+        {
+          "candidate": "Buggy / Mobot",
+          "reason": "Internal CMU contests: covered by the x9b contest-held-at-CMU prompt."
+        }
+      ],
+      "rejectedReason": "Merged into x9c-salvage-competitions (duplicate), 2026-12-14."
+    },
+    {
+      "id": "x9d-joins-left-early",
+      "q": "Name a famous person who went to CMU but left without a CMU degree",
+      "status": "shipped",
+      "existingPrompt": null,
+      "inclusionRule": "A well-known person documented as having attended Carnegie Mellon (or Carnegie Tech) who left, transferred or attended only a non-degree program, and never earned a CMU degree.",
+      "edgeCases": [
+        "People who left and later came back to finish (Blair Underwood, per CMU records a 1988 graduate) are rejected.",
+        "Current students (e.g. celebrity children enrolled now) are excluded: not famous in their own right and still enrolled.",
+        "Transfers count (Michael Chabon moved to Pitt; Jonathan Schwartz to Wesleyan).",
+        "Henry Mancini and George Hotz are kept as unverified: commonly said to have attended briefly, not confirmed here."
+      ],
+      "gem": "Christina Crawford",
+      "answers": [
+        {
+          "canonical": "Josh Groban",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "0 r/cmu + 0 social mentions; researcher call on how many players link it to CMU.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Josh Groban: \"left after freshman year\" (drama)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Ethan Hawke",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "0 r/cmu + 1 social mentions; researcher call on how many players link it to CMU.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Ethan Hawke: \"briefly attended\"."
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12",
+              "note": "CMU Sidechat / IG / Tartan corpus: 1 posts mention it."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Kurt Vonnegut",
+          "aliases": [
+            "Vonnegut"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tryhard",
+          "tierRationale": "0 r/cmu + 1 social mentions; researcher call on how many players link it to CMU.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Kurt_Vonnegut",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Studied mechanical engineering at Carnegie Tech in an Army program (1943) before being sent to war; no degree."
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12",
+              "note": "CMU Sidechat / IG / Tartan corpus: 1 posts mention it."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Lucy Guo",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 2,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "2 r/cmu + 0 social mentions; researcher call on how many players link it to CMU.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Lucy_Guo",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Dropped out of CMU in 2014 for a Thiel Fellowship; later co-founded Scale AI."
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1k3kg4y/comment/mo2ycus/",
+              "type": "reddit",
+              "date": "2026-12",
+              "note": "r/cmu since 2020: 2 posts/comments match."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Sutton Foster",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "0 r/cmu + 0 social mentions; researcher call on how many players link it to CMU.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Sutton Foster: \"left after freshman year\"."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Albert Brooks",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "0 r/cmu + 1 social mentions; researcher call on how many players link it to CMU.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Albert Brooks: \"attended for two years\"."
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12",
+              "note": "CMU Sidechat / IG / Tartan corpus: 1 posts mention it."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Michael Chabon",
+          "aliases": [
+            "Chabon"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "0 r/cmu + 0 social mentions; researcher call on how many players link it to CMU.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Michael_Chabon",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Attended Carnegie Mellon, then transferred to the University of Pittsburgh."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Bill Peduto",
+          "aliases": [
+            "Peduto"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 16,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "1 r/cmu + 16 social mentions; researcher call on how many players link it to CMU.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Bill Peduto, Pittsburgh mayor: \"(attended)\"."
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1m2neo6/comment/n3zjvuw/",
+              "type": "reddit",
+              "date": "2026-12",
+              "note": "r/cmu since 2020: 1 posts/comments match."
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12",
+              "note": "CMU Sidechat / IG / Tartan corpus: 16 posts mention it."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Sally Jessy Raphaël",
+          "aliases": [
+            "Sally Jessy Raphael",
+            "Sally Jessy"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "0 r/cmu + 0 social mentions; researcher call on how many players link it to CMU.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Talk-show host: \"briefly attended\"."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Loudon Wainwright III",
+          "aliases": [
+            "Loudon Wainwright"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "0 r/cmu + 0 social mentions; researcher call on how many players link it to CMU.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Musician: \"withdrew in 1967\"."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Jonathan Schwartz",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "0 r/cmu + 0 social mentions; researcher call on how many players link it to CMU.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Former Sun Microsystems CEO: \"transferred to Wesleyan University\"."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "George Hotz",
+          "aliases": [
+            "geohot"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 2,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "2 r/cmu + 0 social mentions; researcher call on how many players link it to CMU.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/George_Hotz",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "iPhone jailbreaker and comma.ai founder; commonly reported to have enrolled at CMU briefly (not confirmed in sources read)."
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1e54ho9/comment/ldjrq5a/",
+              "type": "reddit",
+              "date": "2026-12",
+              "note": "r/cmu since 2020: 2 posts/comments match."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Henry Mancini",
+          "aliases": [
+            "Mancini"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "0 r/cmu + 1 social mentions; researcher call on how many players link it to CMU.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Henry_Mancini",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Composer listed among CMU people; reported to have attended Carnegie Tech briefly before Juilliard (not confirmed here)."
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12",
+              "note": "CMU Sidechat / IG / Tartan corpus: 1 posts mention it."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Gust Avrakotos",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "0 r/cmu + 0 social mentions; researcher call on how many players link it to CMU.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "CIA officer (Charlie Wilson's War): \"attended for two years\"."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Michael Batterberry",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "0 r/cmu + 0 social mentions; researcher call on how many players link it to CMU.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Co-founder of Food & Wine magazine: \"(attended)\"."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Dennis B. Sullivan",
+          "aliases": [
+            "Dennis Sullivan"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "0 r/cmu + 0 social mentions; researcher call on how many players link it to CMU.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "U.S. Air Force brigadier general: \"(non-degree program)\"."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Christina Crawford",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 2,
+            "firstMonth": false
+          },
+          "suggestedTier": "scotty",
+          "tierRationale": "0 r/cmu + 0 social mentions; researcher call on how many players link it to CMU.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/List_of_Carnegie_Mellon_University_people",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Author of Mommie Dearest: \"(attended)\"."
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Christina_Crawford",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Joan Crawford's daughter studied drama at Carnegie Tech before leaving for an acting career."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "Blair Underwood",
+          "reason": "CMU records list him as a 1988 graduate (he finished after a break)."
+        },
+        {
+          "candidate": "James Cromwell",
+          "reason": "CMU alumni lists give a 1964 BFA."
+        },
+        {
+          "candidate": "Suri Cruise",
+          "reason": "Current student, not famous in her own right; privacy."
+        },
+        {
+          "candidate": "Andy Warhol",
+          "reason": "Graduated (BFA 1949)."
+        },
+        {
+          "candidate": "Sam Hyde",
+          "reason": "Listed as attending one year, but left out as a divisive internet figure few players would name."
+        }
+      ]
+    }
+  ]
+}

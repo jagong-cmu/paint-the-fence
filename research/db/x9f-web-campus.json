@@ -1,0 +1,2655 @@
+{
+  "category": "x9f-web-campus",
+  "researchedAt": "2026-12-14",
+  "prompts": [
+    {
+      "id": "x9f-web-campus-built-1930-1999",
+      "q": "Name a CMU building that opened between 1930 and 1999 (and is still in use)",
+      "status": "rejected",
+      "existingPrompt": null,
+      "inclusionRule": "A building (or a stand-alone structure such as a stadium, garage or rooftop addition) CMU uses today whose original construction was completed between 1930 and 1999 inclusive, per the 'Completed' column of the 2022 Institutional Master Plan building inventory; buildings CMU bought count by their build year.",
+      "edgeCases": [
+        "Fills the gap between x9b-traits \"since before 1930\" and x9e-scread1 \"opened in 2000 or later\"; no answer overlaps either list except Posner Hall, which x9e-scread1 lists as unverified for 2000+ but the IMP dates to 1993 (flag for that prompt).",
+        "Skibo Gymnasium (1924-1932) started before 1930: rejected. Purnell Center (2000) is just outside: rejected.",
+        "Morewood Gardens towers A-D are 1927 (rejected); only the E-Tower (1960) counts.",
+        "Additions to older buildings (Doherty Hall 1959 addition, Baker Hall addition 2000) do not count, except the Intelligent Workplace, which the IMP lists as its own 1997 entry.",
+        "Demolished buildings (Skibo Hall 1957-1994, the 1962 Scaife Hall) are rejected: the prompt says still in use.",
+        "Lower (1956) and Upper (1970) Greek Quads are one answer."
+      ],
+      "gem": "Intelligent Workplace",
+      "answers": [
+        {
+          "canonical": "Wean Hall",
+          "aliases": [
+            "Wean",
+            "WEH",
+            "Science Hall"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 197,
+            "social": 133,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Core campus building every student uses; corpus r/cmu 197, social 133.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cdfd/process/master-plan/pdf/nov-2022-cmu-institutional-master-plan.pdf",
+              "type": "official",
+              "date": "2022-11",
+              "note": "CMU 2022 Institutional Master Plan, 2.2.17 Building Inventory: completed 1971 (as the Computer-Science Building)"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/",
+              "type": "reddit",
+              "date": "2026-12",
+              "note": "Local corpus: 197 r/cmu posts/comments and 133 captured social posts mention it"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Hunt Library",
+          "aliases": [
+            "Hunt",
+            "Hunt Lib"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 65,
+            "social": 88,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Core campus building every student uses; corpus r/cmu 65, social 88.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cdfd/process/master-plan/pdf/nov-2022-cmu-institutional-master-plan.pdf",
+              "type": "official",
+              "date": "2022-11",
+              "note": "CMU 2022 Institutional Master Plan, 2.2.17 Building Inventory: completed 1961"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/",
+              "type": "reddit",
+              "date": "2026-12",
+              "note": "Local corpus: 65 r/cmu posts/comments and 88 captured social posts mention it"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Cohon University Center",
+          "aliases": [
+            "CUC",
+            "University Center",
+            "UC",
+            "Cohon Center",
+            "Cohon"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 140,
+            "social": 238,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Core campus building every student uses; corpus r/cmu 140, social 238.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cdfd/process/master-plan/pdf/nov-2022-cmu-institutional-master-plan.pdf",
+              "type": "official",
+              "date": "2022-11",
+              "note": "CMU 2022 Institutional Master Plan, 2.2.17 Building Inventory: completed 1996"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/",
+              "type": "reddit",
+              "date": "2026-12",
+              "note": "Local corpus: 140 r/cmu posts/comments and 238 captured social posts mention it"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Mellon Institute",
+          "aliases": [
+            "MI",
+            "Mellon Institute building"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 39,
+            "social": 27,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tryhard",
+          "tierRationale": "The clever \"it looks 1930s\" answer; corpus r/cmu 39, social 27.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cdfd/process/master-plan/pdf/nov-2022-cmu-institutional-master-plan.pdf",
+              "type": "official",
+              "date": "2022-11",
+              "note": "CMU 2022 Institutional Master Plan, 2.2.17 Building Inventory: completed 1931 (building started; completed 1937, acquired by CMU in 1967)"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/",
+              "type": "reddit",
+              "date": "2026-12",
+              "note": "Local corpus: 39 r/cmu posts/comments and 27 captured social posts mention it"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Donner House",
+          "aliases": [
+            "Donner",
+            "Donner Hall",
+            "Big Blue"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 126,
+            "social": 67,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Known building; its era takes a moment; corpus r/cmu 126, social 67.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cdfd/process/master-plan/pdf/nov-2022-cmu-institutional-master-plan.pdf",
+              "type": "official",
+              "date": "2022-11",
+              "note": "CMU 2022 Institutional Master Plan, 2.2.17 Building Inventory: completed 1954"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/",
+              "type": "reddit",
+              "date": "2026-12",
+              "note": "Local corpus: 126 r/cmu posts/comments and 67 captured social posts mention it"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Warner Hall",
+          "aliases": [
+            "Warner",
+            "Flashcube"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 16,
+            "social": 9,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Known building; its era takes a moment; corpus r/cmu 16, social 9.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cdfd/process/master-plan/pdf/nov-2022-cmu-institutional-master-plan.pdf",
+              "type": "official",
+              "date": "2022-11",
+              "note": "CMU 2022 Institutional Master Plan, 2.2.17 Building Inventory: completed 1966"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/",
+              "type": "reddit",
+              "date": "2026-12",
+              "note": "Local corpus: 16 r/cmu posts/comments and 9 captured social posts mention it"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Newell-Simon Hall",
+          "aliases": [
+            "Newell Simon",
+            "NSH"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 46,
+            "social": 17,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Known building; its era takes a moment; corpus r/cmu 46, social 17.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cdfd/process/master-plan/pdf/nov-2022-cmu-institutional-master-plan.pdf",
+              "type": "official",
+              "date": "2022-11",
+              "note": "CMU 2022 Institutional Master Plan, 2.2.17 Building Inventory: completed 1999"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/",
+              "type": "reddit",
+              "date": "2026-12",
+              "note": "Local corpus: 46 r/cmu posts/comments and 17 captured social posts mention it"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Roberts Engineering Hall",
+          "aliases": [
+            "Roberts Hall",
+            "Roberts",
+            "REH"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 3,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Known building; its era takes a moment; corpus r/cmu 1, social 3.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cdfd/process/master-plan/pdf/nov-2022-cmu-institutional-master-plan.pdf",
+              "type": "official",
+              "date": "2022-11",
+              "note": "CMU 2022 Institutional Master Plan, 2.2.17 Building Inventory: completed 1997"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/",
+              "type": "reddit",
+              "date": "2026-12",
+              "note": "Local corpus: 1 r/cmu posts/comments and 3 captured social posts mention it"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Morewood E-Tower",
+          "aliases": [
+            "E-Tower",
+            "E Tower",
+            "Morewood Gardens E-Tower"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 60,
+            "social": 24,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Known building; its era takes a moment; corpus r/cmu 60, social 24.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cdfd/process/master-plan/pdf/nov-2022-cmu-institutional-master-plan.pdf",
+              "type": "official",
+              "date": "2022-11",
+              "note": "CMU 2022 Institutional Master Plan, 2.2.17 Building Inventory: completed 1960"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/",
+              "type": "reddit",
+              "date": "2026-12",
+              "note": "Local corpus: 60 r/cmu posts/comments and 24 captured social posts mention it"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Hamerschlag House",
+          "aliases": [
+            "Hamerschlag dorm",
+            "Hammerschlag House"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 4,
+            "social": 12,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Known building; its era takes a moment; corpus r/cmu 4, social 12.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cdfd/process/master-plan/pdf/nov-2022-cmu-institutional-master-plan.pdf",
+              "type": "official",
+              "date": "2022-11",
+              "note": "CMU 2022 Institutional Master Plan, 2.2.17 Building Inventory: completed 1960"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/",
+              "type": "reddit",
+              "date": "2026-12",
+              "note": "Local corpus: 4 r/cmu posts/comments and 12 captured social posts mention it"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Resnik House",
+          "aliases": [
+            "Resnik",
+            "Resnick House"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 48,
+            "social": 39,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Known building; its era takes a moment; corpus r/cmu 48, social 39.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cdfd/process/master-plan/pdf/nov-2022-cmu-institutional-master-plan.pdf",
+              "type": "official",
+              "date": "2022-11",
+              "note": "CMU 2022 Institutional Master Plan, 2.2.17 Building Inventory: completed 1990"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/",
+              "type": "reddit",
+              "date": "2026-12",
+              "note": "Local corpus: 48 r/cmu posts/comments and 39 captured social posts mention it"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "West Wing",
+          "aliases": [
+            "WWG",
+            "West Wing Hall",
+            "West Wing House"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 35,
+            "social": 15,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Known building; its era takes a moment; corpus r/cmu 35, social 15.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cdfd/process/master-plan/pdf/nov-2022-cmu-institutional-master-plan.pdf",
+              "type": "official",
+              "date": "2022-11",
+              "note": "CMU 2022 Institutional Master Plan, 2.2.17 Building Inventory: completed 1990"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/",
+              "type": "reddit",
+              "date": "2026-12",
+              "note": "Local corpus: 35 r/cmu posts/comments and 15 captured social posts mention it"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Gesling Stadium",
+          "aliases": [
+            "Gesling",
+            "Gesling Field"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 2,
+            "social": 41,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Known building; its era takes a moment; corpus r/cmu 2, social 41.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cdfd/process/master-plan/pdf/nov-2022-cmu-institutional-master-plan.pdf",
+              "type": "official",
+              "date": "2022-11",
+              "note": "CMU 2022 Institutional Master Plan, 2.2.17 Building Inventory: completed 1990 (with the East Campus Garage underneath)"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/",
+              "type": "reddit",
+              "date": "2026-12",
+              "note": "Local corpus: 2 r/cmu posts/comments and 41 captured social posts mention it"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Cyert Hall",
+          "aliases": [
+            "Cyert",
+            "CYH",
+            "University Computer Center"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 6,
+            "social": 4,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Known building; its era takes a moment; corpus r/cmu 6, social 4.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cdfd/process/master-plan/pdf/nov-2022-cmu-institutional-master-plan.pdf",
+              "type": "official",
+              "date": "2022-11",
+              "note": "CMU 2022 Institutional Master Plan, 2.2.17 Building Inventory: completed 1983 (as the University Computer Center)"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/",
+              "type": "reddit",
+              "date": "2026-12",
+              "note": "Local corpus: 6 r/cmu posts/comments and 4 captured social posts mention it"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Margaret Morrison Apartments",
+          "aliases": [
+            "Margaret Morrison Apts",
+            "MMA",
+            "Maggie Mo Apartments"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 6,
+            "social": 9,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Known building; its era takes a moment; corpus r/cmu 6, social 9.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cdfd/process/master-plan/pdf/nov-2022-cmu-institutional-master-plan.pdf",
+              "type": "official",
+              "date": "2022-11",
+              "note": "CMU 2022 Institutional Master Plan, 2.2.17 Building Inventory: completed 1984 (Apartments A, B and C)"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/",
+              "type": "reddit",
+              "date": "2026-12",
+              "note": "Local corpus: 6 r/cmu posts/comments and 9 captured social posts mention it"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Residence on Fifth",
+          "aliases": [
+            "ROF",
+            "Rez on Fifth",
+            "Res on Fifth",
+            "Residence on 5th"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 48,
+            "social": 11,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Real but rarely dated correctly; corpus r/cmu 48, social 11.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cdfd/process/master-plan/pdf/nov-2022-cmu-institutional-master-plan.pdf",
+              "type": "official",
+              "date": "2022-11",
+              "note": "CMU 2022 Institutional Master Plan, 2.2.17 Building Inventory: completed 1986 (acquired 2010)"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/",
+              "type": "reddit",
+              "date": "2026-12",
+              "note": "Local corpus: 48 r/cmu posts/comments and 11 captured social posts mention it"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Posner Hall",
+          "aliases": [
+            "Posner",
+            "POS",
+            "GSIA addition"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 11,
+            "social": 8,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Real but rarely dated correctly; corpus r/cmu 11, social 8.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cdfd/process/master-plan/pdf/nov-2022-cmu-institutional-master-plan.pdf",
+              "type": "official",
+              "date": "2022-11",
+              "note": "CMU 2022 Institutional Master Plan, 2.2.17 Building Inventory: completed 1993 (as the GSIA addition)"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/",
+              "type": "reddit",
+              "date": "2026-12",
+              "note": "Local corpus: 11 r/cmu posts/comments and 8 captured social posts mention it"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Hall of the Arts",
+          "aliases": [
+            "HOA",
+            "GSIA building",
+            "Old GSIA building",
+            "Graduate School of Industrial Administration building"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 3,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Real but rarely dated correctly; corpus r/cmu 1, social 3.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cdfd/process/master-plan/pdf/nov-2022-cmu-institutional-master-plan.pdf",
+              "type": "official",
+              "date": "2022-11",
+              "note": "CMU 2022 Institutional Master Plan, 2.2.17 Building Inventory: completed 1952 (built for GSIA)"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/",
+              "type": "reddit",
+              "date": "2026-12",
+              "note": "Local corpus: 1 r/cmu posts/comments and 3 captured social posts mention it"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Smith Hall",
+          "aliases": [
+            "Elliott Dunlap Smith Hall",
+            "EDS"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Real but rarely dated correctly; corpus r/cmu 0, social 1.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cdfd/process/master-plan/pdf/nov-2022-cmu-institutional-master-plan.pdf",
+              "type": "official",
+              "date": "2022-11",
+              "note": "CMU 2022 Institutional Master Plan, 2.2.17 Building Inventory: completed 1939 (built for the U.S. Bureau of Mines, acquired 1984)"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/",
+              "type": "reddit",
+              "date": "2026-12",
+              "note": "Local corpus: 0 r/cmu posts/comments and 1 captured social posts mention it"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Software Engineering Institute",
+          "aliases": [
+            "SEI",
+            "SEI building"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 6,
+            "social": 12,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Real but rarely dated correctly; corpus r/cmu 6, social 12.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cdfd/process/master-plan/pdf/nov-2022-cmu-institutional-master-plan.pdf",
+              "type": "official",
+              "date": "2022-11",
+              "note": "CMU 2022 Institutional Master Plan, 2.2.17 Building Inventory: completed 1987"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/",
+              "type": "reddit",
+              "date": "2026-12",
+              "note": "Local corpus: 6 r/cmu posts/comments and 12 captured social posts mention it"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "East Campus Garage",
+          "aliases": [
+            "ECG",
+            "East Campus Parking Garage"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 38,
+            "social": 8,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Real but rarely dated correctly; corpus r/cmu 38, social 8.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cdfd/process/master-plan/pdf/nov-2022-cmu-institutional-master-plan.pdf",
+              "type": "official",
+              "date": "2022-11",
+              "note": "CMU 2022 Institutional Master Plan, 2.2.17 Building Inventory: completed 1990"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/",
+              "type": "reddit",
+              "date": "2026-12",
+              "note": "Local corpus: 38 r/cmu posts/comments and 8 captured social posts mention it"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Greek Quad",
+          "aliases": [
+            "FSL Quad",
+            "Fraternity Quad",
+            "Lower Greek Quad",
+            "Upper Greek Quad"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 9,
+            "social": 33,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Real but rarely dated correctly; corpus r/cmu 9, social 33.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cdfd/process/master-plan/pdf/nov-2022-cmu-institutional-master-plan.pdf",
+              "type": "official",
+              "date": "2022-11",
+              "note": "CMU 2022 Institutional Master Plan, 2.2.17 Building Inventory: completed Lower Quad 1956, Upper Quad 1970"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/",
+              "type": "reddit",
+              "date": "2026-12",
+              "note": "Local corpus: 9 r/cmu posts/comments and 33 captured social posts mention it"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Pittsburgh Technology Center",
+          "aliases": [
+            "PTC",
+            "Pittsburgh Tech Center"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 2,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Real but rarely dated correctly; corpus r/cmu 2, social 1.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cdfd/process/master-plan/pdf/nov-2022-cmu-institutional-master-plan.pdf",
+              "type": "official",
+              "date": "2022-11",
+              "note": "CMU 2022 Institutional Master Plan, 2.2.17 Building Inventory: completed 1995 (home of the Entertainment Technology Center)"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/",
+              "type": "reddit",
+              "date": "2026-12",
+              "note": "Local corpus: 2 r/cmu posts/comments and 1 captured social posts mention it"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Roselawn Houses",
+          "aliases": [
+            "Roselawn",
+            "Roselawn Terrace",
+            "Roselawn Terrace Apartments"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 5,
+            "social": 6,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Real but rarely dated correctly; corpus r/cmu 5, social 6.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cdfd/process/master-plan/pdf/nov-2022-cmu-institutional-master-plan.pdf",
+              "type": "official",
+              "date": "2022-11",
+              "note": "CMU 2022 Institutional Master Plan, 2.2.17 Building Inventory: completed 1930 (acquired 1957)"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/",
+              "type": "reddit",
+              "date": "2026-12",
+              "note": "Local corpus: 5 r/cmu posts/comments and 6 captured social posts mention it"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Doherty Apartments",
+          "aliases": [
+            "Doherty Apts",
+            "Doherty Apartment Building"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 2,
+            "social": 4,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Obscure property; corpus r/cmu 2, social 4.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cdfd/process/master-plan/pdf/nov-2022-cmu-institutional-master-plan.pdf",
+              "type": "official",
+              "date": "2022-11",
+              "note": "CMU 2022 Institutional Master Plan, 2.2.17 Building Inventory: completed 1959"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/",
+              "type": "reddit",
+              "date": "2026-12",
+              "note": "Local corpus: 2 r/cmu posts/comments and 4 captured social posts mention it"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Spirit House",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Obscure property; corpus r/cmu 0, social 0.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cdfd/process/master-plan/pdf/nov-2022-cmu-institutional-master-plan.pdf",
+              "type": "official",
+              "date": "2022-11",
+              "note": "CMU 2022 Institutional Master Plan, 2.2.17 Building Inventory: completed 1959"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Woodlawn Apartments",
+          "aliases": [
+            "Woodlawn",
+            "Woodlawn Apts"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 4,
+            "social": 5,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Obscure property; corpus r/cmu 4, social 5.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cdfd/process/master-plan/pdf/nov-2022-cmu-institutional-master-plan.pdf",
+              "type": "official",
+              "date": "2022-11",
+              "note": "CMU 2022 Institutional Master Plan, 2.2.17 Building Inventory: completed 1959"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/",
+              "type": "reddit",
+              "date": "2026-12",
+              "note": "Local corpus: 4 r/cmu posts/comments and 5 captured social posts mention it"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Shirley Apartments",
+          "aliases": [
+            "Shirley",
+            "Shirley Apts"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 3,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Obscure property; corpus r/cmu 1, social 3.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cdfd/process/master-plan/pdf/nov-2022-cmu-institutional-master-plan.pdf",
+              "type": "official",
+              "date": "2022-11",
+              "note": "CMU 2022 Institutional Master Plan, 2.2.17 Building Inventory: completed 1930s"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/",
+              "type": "reddit",
+              "date": "2026-12",
+              "note": "Local corpus: 1 r/cmu posts/comments and 3 captured social posts mention it"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "300 South Craig",
+          "aliases": [
+            "300 S. Craig",
+            "300 S Craig Street",
+            "Vision Service Center"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 2,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Obscure property; corpus r/cmu 1, social 2.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cdfd/process/master-plan/pdf/nov-2022-cmu-institutional-master-plan.pdf",
+              "type": "official",
+              "date": "2022-11",
+              "note": "CMU 2022 Institutional Master Plan, 2.2.17 Building Inventory: completed 1935 (acquired 2005)"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/",
+              "type": "reddit",
+              "date": "2026-12",
+              "note": "Local corpus: 1 r/cmu posts/comments and 2 captured social posts mention it"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "4616 Henry Street",
+          "aliases": [
+            "4616 Henry",
+            "INI building",
+            "Information Networking Institute building"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Obscure property; corpus r/cmu 0, social 0.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cdfd/process/master-plan/pdf/nov-2022-cmu-institutional-master-plan.pdf",
+              "type": "official",
+              "date": "2022-11",
+              "note": "CMU 2022 Institutional Master Plan, 2.2.17 Building Inventory: completed 1985 (acquired 2006)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Facilities Management Services Building",
+          "aliases": [
+            "FMS Building",
+            "FMS",
+            "Physical Plant building"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 3,
+            "social": 10,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Obscure property; corpus r/cmu 3, social 10.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cdfd/process/master-plan/pdf/nov-2022-cmu-institutional-master-plan.pdf",
+              "type": "official",
+              "date": "2022-11",
+              "note": "CMU 2022 Institutional Master Plan, 2.2.17 Building Inventory: completed 1988"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/",
+              "type": "reddit",
+              "date": "2026-12",
+              "note": "Local corpus: 3 r/cmu posts/comments and 10 captured social posts mention it"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Graphic Arts Technical Foundation building",
+          "aliases": [
+            "Graphic Arts Technical Foundation",
+            "GATF building",
+            "4615 Forbes Avenue",
+            "4615 Forbes"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 2,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Obscure property; corpus r/cmu 2, social 0. The 4615 Forbes address alias is from memory, not the IMP.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cdfd/process/master-plan/pdf/nov-2022-cmu-institutional-master-plan.pdf",
+              "type": "official",
+              "date": "2022-11",
+              "note": "CMU 2022 Institutional Master Plan, 2.2.17 Building Inventory: completed 1966 (acquired 2009)"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/",
+              "type": "reddit",
+              "date": "2026-12",
+              "note": "Local corpus: 2 r/cmu posts/comments and 0 captured social posts mention it"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Intelligent Workplace",
+          "aliases": [
+            "Robert L. Preger Intelligent Workplace",
+            "Preger Intelligent Workplace",
+            "IW"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "scotty",
+          "tierRationale": "Gem: a 1997 glass research lab perched on the roof of 1913 Margaret Morrison, so it looks brand new on an old building; almost nobody would date it to the 1990s.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cdfd/process/master-plan/pdf/nov-2022-cmu-institutional-master-plan.pdf",
+              "type": "official",
+              "date": "2022-11",
+              "note": "CMU 2022 Institutional Master Plan, 2.2.17 Building Inventory: completed 1997 (a glass rooftop lab added on top of Margaret Morrison)"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/",
+              "type": "reddit",
+              "date": "2026-12",
+              "note": "Local corpus: 1 r/cmu posts/comments and 1 captured social posts mention it"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "Purnell Center for the Arts",
+          "reason": "Completed 2000 per the IMP: belongs to the 2000-or-later prompt."
+        },
+        {
+          "candidate": "Skibo Gymnasium",
+          "reason": "Built 1924-1932; construction started before 1930 (already on the before-1930 prompt)."
+        },
+        {
+          "candidate": "Morewood Gardens (A-D towers)",
+          "reason": "Completed 1927."
+        },
+        {
+          "candidate": "Skibo Hall",
+          "reason": "1957 student union, demolished 1994 (replaced by the University Center)."
+        },
+        {
+          "candidate": "Scaife Hall",
+          "reason": "The 1962 building was demolished; the current Scaife Hall opened in 2023."
+        },
+        {
+          "candidate": "Mudge House",
+          "reason": "1922 mansion (acquired in the 1960s)."
+        },
+        {
+          "candidate": "Neville Apartments",
+          "reason": "1925 per the IMP."
+        },
+        {
+          "candidate": "Stever House",
+          "reason": "2002."
+        }
+      ],
+      "rejectedReason": "Cut on the review board, 2026-12-14."
+    },
+    {
+      "id": "x9f-web-campus-club-not-varsity",
+      "q": "Name a sport CMU has a club team in but NO varsity team",
+      "status": "shipped",
+      "existingPrompt": null,
+      "splitFrom": "Name a sport CMU has a varsity or club team in",
+      "inclusionRule": "A sport with a CMU student club team (TartanConnect, Club Sports/Recreation or Martial Arts) in which CMU fields no NCAA varsity team for men or women. CMU's 19 varsity teams cover basketball, cross country, football, golf, soccer, softball, swimming and diving, tennis, track and field, and volleyball, so all of those are wrong.",
+      "edgeCases": [
+        "Narrow, trap-laden slice of the live sport prompt: the fun is avoiding the varsity sports (club soccer, club basketball, club swimming, club tennis and men's club volleyball all exist, but those sports have varsity teams).",
+        "Baseball counts (club only; CMU added softball, not baseball, as its 19th varsity sport in 2017).",
+        "Running clubs (Running Club, Marathon Club, Club XC) are rejected: cross country and track are varsity.",
+        "Golf (Tartan Links, Tepper Golf) rejected: men's and women's golf are varsity.",
+        "Futsal rejected as a form of soccer. Esports, chess, poker and Formula SAE racing are not filed as sports clubs: rejected.",
+        "Ballroom dance and Quadball are kept but marked single-source (see notes)."
+      ],
+      "gem": "Arm wrestling",
+      "answers": [
+        {
+          "canonical": "Ultimate Frisbee",
+          "aliases": [
+            "Ultimate",
+            "Frisbee",
+            "Ultimate frisbee club"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 56,
+            "social": 54,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "The famous CMU club sport; corpus r/cmu 56, social 54.",
+          "evidence": [
+            {
+              "url": "https://tartanconnect.cmu.edu/club_signup?view=all&",
+              "type": "official",
+              "date": "2026-12",
+              "note": "TartanConnect club directory: Men's Ultimate Frisbee Club; Women's Ultimate Frisbee Club"
+            },
+            {
+              "url": "https://www.cmu.edu/admission/campus-experience/activities-and-engagement",
+              "type": "official",
+              "date": "2025",
+              "note": "CMU sponsors 19 Division III varsity teams; listed varsity sports do not include this one"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Rowing",
+          "aliases": [
+            "Crew",
+            "Crew team"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 3,
+            "social": 7,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Well-known club team; corpus r/cmu 3, social 7.",
+          "evidence": [
+            {
+              "url": "https://tartanconnect.cmu.edu/club_signup?view=all&",
+              "type": "official",
+              "date": "2026-12",
+              "note": "TartanConnect club directory: University Rowing Club"
+            },
+            {
+              "url": "https://www.cmu.edu/admission/campus-experience/activities-and-engagement",
+              "type": "official",
+              "date": "2025",
+              "note": "CMU sponsors 19 Division III varsity teams; listed varsity sports do not include this one"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Ice hockey",
+          "aliases": [
+            "Hockey",
+            "Club hockey"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 6,
+            "social": 4,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Well-known club team; corpus r/cmu 6, social 4.",
+          "evidence": [
+            {
+              "url": "https://tartanconnect.cmu.edu/club_signup?view=all&",
+              "type": "official",
+              "date": "2026-12",
+              "note": "TartanConnect club directory: Ice Hockey"
+            },
+            {
+              "url": "https://www.cmu.edu/admission/campus-experience/activities-and-engagement",
+              "type": "official",
+              "date": "2025",
+              "note": "CMU sponsors 19 Division III varsity teams; listed varsity sports do not include this one"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Rugby",
+          "aliases": [
+            "Rugby union",
+            "Rugby football"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 2,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Well-known club team; corpus r/cmu 1, social 2.",
+          "evidence": [
+            {
+              "url": "https://tartanconnect.cmu.edu/club_signup?view=all&",
+              "type": "official",
+              "date": "2026-12",
+              "note": "TartanConnect club directory: Rugby Football Club"
+            },
+            {
+              "url": "https://www.cmu.edu/admission/campus-experience/activities-and-engagement",
+              "type": "official",
+              "date": "2025",
+              "note": "CMU sponsors 19 Division III varsity teams; listed varsity sports do not include this one"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Lacrosse",
+          "aliases": [
+            "Lax"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 5,
+            "social": 5,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Well-known club team; corpus r/cmu 5, social 5.",
+          "evidence": [
+            {
+              "url": "https://tartanconnect.cmu.edu/club_signup?view=all&",
+              "type": "official",
+              "date": "2026-12",
+              "note": "TartanConnect club directory: Carnegie Mellon Men's Lacrosse; Women's Club Lacrosse"
+            },
+            {
+              "url": "https://www.cmu.edu/admission/campus-experience/activities-and-engagement",
+              "type": "official",
+              "date": "2025",
+              "note": "CMU sponsors 19 Division III varsity teams; listed varsity sports do not include this one"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Baseball",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 2,
+            "social": 13,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tryhard",
+          "tierRationale": "The trap-dodger's clever pick: no varsity baseball at CMU (only softball), but a club team; corpus r/cmu 2, social 13.",
+          "evidence": [
+            {
+              "url": "https://tartanconnect.cmu.edu/club_signup?view=all&",
+              "type": "official",
+              "date": "2026-12",
+              "note": "TartanConnect club directory: Club Baseball"
+            },
+            {
+              "url": "https://www.cmu.edu/admission/campus-experience/activities-and-engagement",
+              "type": "official",
+              "date": "2025",
+              "note": "CMU sponsors 19 Division III varsity teams; listed varsity sports do not include this one"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Fencing",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 5,
+            "social": 7,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Well-known club team; corpus r/cmu 5, social 7.",
+          "evidence": [
+            {
+              "url": "https://tartanconnect.cmu.edu/club_signup?view=all&",
+              "type": "official",
+              "date": "2026-12",
+              "note": "TartanConnect club directory: Fencing Club"
+            },
+            {
+              "url": "https://www.cmu.edu/admission/campus-experience/activities-and-engagement",
+              "type": "official",
+              "date": "2025",
+              "note": "CMU sponsors 19 Division III varsity teams; listed varsity sports do not include this one"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Water polo",
+          "aliases": [
+            "Polo"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 8,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Well-known club team; corpus r/cmu 1, social 8.",
+          "evidence": [
+            {
+              "url": "https://tartanconnect.cmu.edu/club_signup?view=all&",
+              "type": "official",
+              "date": "2026-12",
+              "note": "TartanConnect club directory: Men's Water Polo Club; Women's Water Polo"
+            },
+            {
+              "url": "https://www.cmu.edu/admission/campus-experience/activities-and-engagement",
+              "type": "official",
+              "date": "2025",
+              "note": "CMU sponsors 19 Division III varsity teams; listed varsity sports do not include this one"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Cycling",
+          "aliases": [
+            "Bike racing",
+            "Road cycling",
+            "Mountain biking"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 14,
+            "social": 3,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Well-known club team; corpus r/cmu 14, social 3.",
+          "evidence": [
+            {
+              "url": "https://tartanconnect.cmu.edu/club_signup?view=all&",
+              "type": "official",
+              "date": "2026-12",
+              "note": "TartanConnect club directory: Tartan Cycling"
+            },
+            {
+              "url": "https://www.cmu.edu/admission/campus-experience/activities-and-engagement",
+              "type": "official",
+              "date": "2025",
+              "note": "CMU sponsors 19 Division III varsity teams; listed varsity sports do not include this one"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Badminton",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 25,
+            "social": 9,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Well-known club team; corpus r/cmu 25, social 9.",
+          "evidence": [
+            {
+              "url": "https://tartanconnect.cmu.edu/club_signup?view=all&",
+              "type": "official",
+              "date": "2026-12",
+              "note": "TartanConnect club directory: Badminton Club; CMU Recreational Badminton Club"
+            },
+            {
+              "url": "https://www.cmu.edu/admission/campus-experience/activities-and-engagement",
+              "type": "official",
+              "date": "2025",
+              "note": "CMU sponsors 19 Division III varsity teams; listed varsity sports do not include this one"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Squash",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 21,
+            "social": 5,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Real club, few think of it; corpus r/cmu 21, social 5.",
+          "evidence": [
+            {
+              "url": "https://tartanconnect.cmu.edu/club_signup?view=all&",
+              "type": "official",
+              "date": "2026-12",
+              "note": "TartanConnect club directory: Carnegie Mellon University Club Squash"
+            },
+            {
+              "url": "https://www.cmu.edu/admission/campus-experience/activities-and-engagement",
+              "type": "official",
+              "date": "2025",
+              "note": "CMU sponsors 19 Division III varsity teams; listed varsity sports do not include this one"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Figure skating",
+          "aliases": [
+            "Ice skating"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 7,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Real club, few think of it; corpus r/cmu 0, social 7.",
+          "evidence": [
+            {
+              "url": "https://tartanconnect.cmu.edu/club_signup?view=all&",
+              "type": "official",
+              "date": "2026-12",
+              "note": "TartanConnect club directory: Carnegie Mellon University Figure Skating Club"
+            },
+            {
+              "url": "https://www.cmu.edu/admission/campus-experience/activities-and-engagement",
+              "type": "official",
+              "date": "2025",
+              "note": "CMU sponsors 19 Division III varsity teams; listed varsity sports do not include this one"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Cricket",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 8,
+            "social": 7,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Real club, few think of it; corpus r/cmu 8, social 7.",
+          "evidence": [
+            {
+              "url": "https://tartanconnect.cmu.edu/club_signup?view=all&",
+              "type": "official",
+              "date": "2026-12",
+              "note": "TartanConnect club directory: Carnegie Mellon University Cricket Club"
+            },
+            {
+              "url": "https://www.cmu.edu/admission/campus-experience/activities-and-engagement",
+              "type": "official",
+              "date": "2025",
+              "note": "CMU sponsors 19 Division III varsity teams; listed varsity sports do not include this one"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Climbing",
+          "aliases": [
+            "Rock climbing",
+            "Bouldering"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 7,
+            "social": 5,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Real club, few think of it; corpus r/cmu 7, social 5.",
+          "evidence": [
+            {
+              "url": "https://tartanconnect.cmu.edu/club_signup?view=all&",
+              "type": "official",
+              "date": "2026-12",
+              "note": "TartanConnect club directory: CMU Climbing Club"
+            },
+            {
+              "url": "https://www.cmu.edu/admission/campus-experience/activities-and-engagement",
+              "type": "official",
+              "date": "2025",
+              "note": "CMU sponsors 19 Division III varsity teams; listed varsity sports do not include this one"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Skiing",
+          "aliases": [
+            "Snowboarding",
+            "Ski",
+            "Alpine skiing",
+            "Ski and snowboard"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 19,
+            "social": 9,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Real club, few think of it; corpus r/cmu 19, social 9.",
+          "evidence": [
+            {
+              "url": "https://tartanconnect.cmu.edu/club_signup?view=all&",
+              "type": "official",
+              "date": "2026-12",
+              "note": "TartanConnect club directory: Alpine Racing & Freestyle Team; Ski & Snowboard Club"
+            },
+            {
+              "url": "https://www.cmu.edu/admission/campus-experience/activities-and-engagement",
+              "type": "official",
+              "date": "2025",
+              "note": "CMU sponsors 19 Division III varsity teams; listed varsity sports do not include this one"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Table tennis",
+          "aliases": [
+            "Ping pong",
+            "Ping-pong"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 14,
+            "social": 15,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Real club, few think of it; corpus r/cmu 14, social 15.",
+          "evidence": [
+            {
+              "url": "https://tartanconnect.cmu.edu/club_signup?view=all&",
+              "type": "official",
+              "date": "2026-12",
+              "note": "TartanConnect club directory: CMU Table Tennis Club"
+            },
+            {
+              "url": "https://www.cmu.edu/admission/campus-experience/activities-and-engagement",
+              "type": "official",
+              "date": "2025",
+              "note": "CMU sponsors 19 Division III varsity teams; listed varsity sports do not include this one"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Sailing",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 7,
+            "social": 5,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Real club, few think of it; corpus r/cmu 7, social 5.",
+          "evidence": [
+            {
+              "url": "https://tartanconnect.cmu.edu/club_signup?view=all&",
+              "type": "official",
+              "date": "2026-12",
+              "note": "TartanConnect club directory: CMU Sailing Club"
+            },
+            {
+              "url": "https://www.cmu.edu/admission/campus-experience/activities-and-engagement",
+              "type": "official",
+              "date": "2025",
+              "note": "CMU sponsors 19 Division III varsity teams; listed varsity sports do not include this one"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Pickleball",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 14,
+            "social": 6,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Real club, few think of it; corpus r/cmu 14, social 6.",
+          "evidence": [
+            {
+              "url": "https://tartanconnect.cmu.edu/club_signup?view=all&",
+              "type": "official",
+              "date": "2026-12",
+              "note": "TartanConnect club directory: CMU Pickleball"
+            },
+            {
+              "url": "https://www.cmu.edu/admission/campus-experience/activities-and-engagement",
+              "type": "official",
+              "date": "2025",
+              "note": "CMU sponsors 19 Division III varsity teams; listed varsity sports do not include this one"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Racquetball",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 3,
+            "social": 4,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Real club, few think of it; corpus r/cmu 3, social 4.",
+          "evidence": [
+            {
+              "url": "https://tartanconnect.cmu.edu/club_signup?view=all&",
+              "type": "official",
+              "date": "2026-12",
+              "note": "TartanConnect club directory: Carnegie Mellon Racquetball Club"
+            },
+            {
+              "url": "https://www.cmu.edu/admission/campus-experience/activities-and-engagement",
+              "type": "official",
+              "date": "2025",
+              "note": "CMU sponsors 19 Division III varsity teams; listed varsity sports do not include this one"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Taekwondo",
+          "aliases": [
+            "Tae kwon do",
+            "TKD"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 18,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Real club, few think of it; corpus r/cmu 0, social 18.",
+          "evidence": [
+            {
+              "url": "https://tartanconnect.cmu.edu/club_signup?view=all&",
+              "type": "official",
+              "date": "2026-12",
+              "note": "TartanConnect club directory: CMU Sport Taekwondo Club"
+            },
+            {
+              "url": "https://www.cmu.edu/admission/campus-experience/activities-and-engagement",
+              "type": "official",
+              "date": "2025",
+              "note": "CMU sponsors 19 Division III varsity teams; listed varsity sports do not include this one"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Karate",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 2,
+            "social": 2,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Real club, few think of it; corpus r/cmu 2, social 2.",
+          "evidence": [
+            {
+              "url": "https://tartanconnect.cmu.edu/club_signup?view=all&",
+              "type": "official",
+              "date": "2026-12",
+              "note": "TartanConnect club directory: CMU Mumon Karate; Shotokan Karate Club"
+            },
+            {
+              "url": "https://www.cmu.edu/admission/campus-experience/activities-and-engagement",
+              "type": "official",
+              "date": "2025",
+              "note": "CMU sponsors 19 Division III varsity teams; listed varsity sports do not include this one"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Roller hockey",
+          "aliases": [
+            "Inline hockey"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Niche club; corpus r/cmu 0, social 0.",
+          "evidence": [
+            {
+              "url": "https://tartanconnect.cmu.edu/club_signup?view=all&",
+              "type": "official",
+              "date": "2026-12",
+              "note": "TartanConnect club directory: Roller Hockey Club"
+            },
+            {
+              "url": "https://www.cmu.edu/admission/campus-experience/activities-and-engagement",
+              "type": "official",
+              "date": "2025",
+              "note": "CMU sponsors 19 Division III varsity teams; listed varsity sports do not include this one"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Triathlon",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 2,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Niche club; corpus r/cmu 2, social 1.",
+          "evidence": [
+            {
+              "url": "https://tartanconnect.cmu.edu/club_signup?view=all&",
+              "type": "official",
+              "date": "2026-12",
+              "note": "TartanConnect club directory: Triathlon Club"
+            },
+            {
+              "url": "https://www.cmu.edu/admission/campus-experience/activities-and-engagement",
+              "type": "official",
+              "date": "2025",
+              "note": "CMU sponsors 19 Division III varsity teams; listed varsity sports do not include this one"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Powerlifting",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 2,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Niche club; corpus r/cmu 2, social 0.",
+          "evidence": [
+            {
+              "url": "https://tartanconnect.cmu.edu/club_signup?view=all&",
+              "type": "official",
+              "date": "2026-12",
+              "note": "TartanConnect club directory: CMU Powerlifting"
+            },
+            {
+              "url": "https://www.cmu.edu/admission/campus-experience/activities-and-engagement",
+              "type": "official",
+              "date": "2025",
+              "note": "CMU sponsors 19 Division III varsity teams; listed varsity sports do not include this one"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Spikeball",
+          "aliases": [
+            "Roundnet"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Niche club; corpus r/cmu 0, social 1.",
+          "evidence": [
+            {
+              "url": "https://tartanconnect.cmu.edu/club_signup?view=all&",
+              "type": "official",
+              "date": "2026-12",
+              "note": "TartanConnect club directory: Spikeball Club"
+            },
+            {
+              "url": "https://www.cmu.edu/admission/campus-experience/activities-and-engagement",
+              "type": "official",
+              "date": "2025",
+              "note": "CMU sponsors 19 Division III varsity teams; listed varsity sports do not include this one"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Wushu",
+          "aliases": [
+            "Kung fu"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 3,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Niche club; corpus r/cmu 1, social 3.",
+          "evidence": [
+            {
+              "url": "https://tartanconnect.cmu.edu/club_signup?view=all&",
+              "type": "official",
+              "date": "2026-12",
+              "note": "TartanConnect club directory: CMU Wushu Club (TartanConnect category: Martial Arts)"
+            },
+            {
+              "url": "https://www.cmu.edu/admission/campus-experience/activities-and-engagement",
+              "type": "official",
+              "date": "2025",
+              "note": "CMU sponsors 19 Division III varsity teams; listed varsity sports do not include this one"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Grappling",
+          "aliases": [
+            "Brazilian jiu-jitsu",
+            "BJJ",
+            "Jiu-jitsu",
+            "Submission grappling"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 4,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Niche club; corpus r/cmu 1, social 4.",
+          "evidence": [
+            {
+              "url": "https://tartanconnect.cmu.edu/club_signup?view=all&",
+              "type": "official",
+              "date": "2026-12",
+              "note": "TartanConnect club directory: Grappling Club (TartanConnect category: Martial Arts)"
+            },
+            {
+              "url": "https://www.cmu.edu/admission/campus-experience/activities-and-engagement",
+              "type": "official",
+              "date": "2025",
+              "note": "CMU sponsors 19 Division III varsity teams; listed varsity sports do not include this one"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Historical European martial arts",
+          "aliases": [
+            "HEMA",
+            "Longsword",
+            "Sword fighting"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 2,
+            "social": 3,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Niche club; corpus r/cmu 2, social 3.",
+          "evidence": [
+            {
+              "url": "https://tartanconnect.cmu.edu/club_signup?view=all&",
+              "type": "official",
+              "date": "2026-12",
+              "note": "TartanConnect club directory: Historical European Martial Arts Club"
+            },
+            {
+              "url": "https://www.cmu.edu/admission/campus-experience/activities-and-engagement",
+              "type": "official",
+              "date": "2025",
+              "note": "CMU sponsors 19 Division III varsity teams; listed varsity sports do not include this one"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Tricking",
+          "aliases": [
+            "Martial arts tricking"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 4,
+            "social": 2,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Niche club; corpus r/cmu 4, social 2.",
+          "evidence": [
+            {
+              "url": "https://tartanconnect.cmu.edu/club_signup?view=all&",
+              "type": "official",
+              "date": "2026-12",
+              "note": "TartanConnect club directory: Carnegie Mellon Tricking Club"
+            },
+            {
+              "url": "https://www.cmu.edu/admission/campus-experience/activities-and-engagement",
+              "type": "official",
+              "date": "2025",
+              "note": "CMU sponsors 19 Division III varsity teams; listed varsity sports do not include this one"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Slacklining",
+          "aliases": [
+            "Slackline"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Niche club; corpus r/cmu 1, social 1.",
+          "evidence": [
+            {
+              "url": "https://tartanconnect.cmu.edu/club_signup?view=all&",
+              "type": "official",
+              "date": "2026-12",
+              "note": "TartanConnect club directory: Slackline Club"
+            },
+            {
+              "url": "https://www.cmu.edu/admission/campus-experience/activities-and-engagement",
+              "type": "official",
+              "date": "2025",
+              "note": "CMU sponsors 19 Division III varsity teams; listed varsity sports do not include this one"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Surfing",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 3,
+            "social": 2,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Niche club; corpus r/cmu 3, social 2.",
+          "evidence": [
+            {
+              "url": "https://tartanconnect.cmu.edu/club_signup?view=all&",
+              "type": "official",
+              "date": "2026-12",
+              "note": "TartanConnect club directory: CMU Surf Club"
+            },
+            {
+              "url": "https://www.cmu.edu/admission/campus-experience/activities-and-engagement",
+              "type": "official",
+              "date": "2025",
+              "note": "CMU sponsors 19 Division III varsity teams; listed varsity sports do not include this one"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Skateboarding",
+          "aliases": [
+            "Skateboard"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 17,
+            "social": 12,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Niche club; corpus r/cmu 17, social 12.",
+          "evidence": [
+            {
+              "url": "https://tartanconnect.cmu.edu/club_signup?view=all&",
+              "type": "official",
+              "date": "2026-12",
+              "note": "TartanConnect club directory: CMU Skateclub"
+            },
+            {
+              "url": "https://www.cmu.edu/admission/campus-experience/activities-and-engagement",
+              "type": "official",
+              "date": "2025",
+              "note": "CMU sponsors 19 Division III varsity teams; listed varsity sports do not include this one"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Pool",
+          "aliases": [
+            "Billiards",
+            "Pocket billiards"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Niche club; corpus r/cmu 0, social 0.",
+          "evidence": [
+            {
+              "url": "https://tartanconnect.cmu.edu/club_signup?view=all&",
+              "type": "official",
+              "date": "2026-12",
+              "note": "TartanConnect club directory: CMU Pool Club"
+            },
+            {
+              "url": "https://www.cmu.edu/admission/campus-experience/activities-and-engagement",
+              "type": "official",
+              "date": "2025",
+              "note": "CMU sponsors 19 Division III varsity teams; listed varsity sports do not include this one"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Ballroom dance",
+          "aliases": [
+            "DanceSport",
+            "Competitive ballroom",
+            "Ballroom"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 12,
+            "social": 24,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Niche club; corpus r/cmu 12, social 24. Counts only if dance is accepted as a sport (CMU files the club under Club Sports/Recreation).",
+          "evidence": [
+            {
+              "url": "https://tartanconnect.cmu.edu/club_signup?view=all&",
+              "type": "official",
+              "date": "2026-12",
+              "note": "TartanConnect club directory: Ballroom Dance Club (listed under Club Sports/Recreation)"
+            },
+            {
+              "url": "https://www.cmu.edu/admission/campus-experience/activities-and-engagement",
+              "type": "official",
+              "date": "2025",
+              "note": "CMU sponsors 19 Division III varsity teams; listed varsity sports do not include this one"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Quadball",
+          "aliases": [
+            "Quidditch"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 5,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Niche club; corpus r/cmu 0, social 5. Club page found in search results; not in the local club export.",
+          "evidence": [
+            {
+              "url": "https://tartanconnect.cmu.edu/club_signup?view=all&",
+              "type": "official",
+              "date": "2026-12",
+              "note": "TartanConnect club directory: CMU Quadball Club (tartanconnect.cmu.edu/quadball)"
+            },
+            {
+              "url": "https://www.cmu.edu/admission/campus-experience/activities-and-engagement",
+              "type": "official",
+              "date": "2025",
+              "note": "CMU sponsors 19 Division III varsity teams; listed varsity sports do not include this one"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Arm wrestling",
+          "aliases": [
+            "Armwrestling"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "scotty",
+          "tierRationale": "Gem: CMU has an official, Student Government-recognized Arm Wrestling Club filed under Club Sports; nobody expects it.",
+          "evidence": [
+            {
+              "url": "https://tartanconnect.cmu.edu/club_signup?view=all&",
+              "type": "official",
+              "date": "2026-12",
+              "note": "TartanConnect club directory: Arm Wrestling Club"
+            },
+            {
+              "url": "https://www.cmu.edu/admission/campus-experience/activities-and-engagement",
+              "type": "official",
+              "date": "2025",
+              "note": "CMU sponsors 19 Division III varsity teams; listed varsity sports do not include this one"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "Soccer / Futsal",
+          "reason": "Men's and women's soccer are varsity (club soccer and futsal clubs exist too)."
+        },
+        {
+          "candidate": "Basketball",
+          "reason": "Varsity (club basketball also exists)."
+        },
+        {
+          "candidate": "Volleyball",
+          "reason": "Women's volleyball is varsity (men's club volleyball exists, but the sport has a varsity team)."
+        },
+        {
+          "candidate": "Swimming",
+          "reason": "Varsity swimming and diving."
+        },
+        {
+          "candidate": "Tennis",
+          "reason": "Varsity."
+        },
+        {
+          "candidate": "Golf",
+          "reason": "Varsity (Tartan Links Golf Club is recreational)."
+        },
+        {
+          "candidate": "Running / Cross country / Track",
+          "reason": "Varsity."
+        },
+        {
+          "candidate": "Football",
+          "reason": "Varsity."
+        },
+        {
+          "candidate": "Softball",
+          "reason": "Varsity since 2017."
+        },
+        {
+          "candidate": "Esports",
+          "reason": "Filed under Gaming, not Club Sports."
+        },
+        {
+          "candidate": "Chess / Poker",
+          "reason": "Games, not sports clubs (poker club is filed under Club Sports/Recreation but is a card game)."
+        },
+        {
+          "candidate": "Formula racing (Carnegie Mellon Racing)",
+          "reason": "An engineering build team, not a sport team."
+        },
+        {
+          "candidate": "Juggling (Masters of Flying Objects)",
+          "reason": "A performance club, not a sport."
+        }
+      ]
+    }
+  ]
+}

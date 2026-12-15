@@ -1,0 +1,2917 @@
+{
+  "category": "x9c-traits2",
+  "researchedAt": "2026-12-14",
+  "prompts": [
+    {
+      "id": "x9c-traits2-place-name",
+      "q": "Name something at CMU named after a place (a street, neighborhood, city or castle; past or present)",
+      "status": "shipped",
+      "existingPrompt": null,
+      "inclusionRule": "A CMU building, dorm, room, dining spot, publication, colour or other CMU-run thing whose name is taken from a real place: a street, neighbourhood, city, region, park or castle. The place name has to be in the official or standard name.",
+      "edgeCases": [
+        "Things named after a person stay out even when a street shares the name (Margaret Morrison Hall and Apartments: the street and the buildings are all named for Carnegie's mother)",
+        "Campuses named for the city they are in (CMU-Qatar, CMU-Africa, Silicon Valley) belong to the live campus prompt",
+        "Morewood E-Tower is an alias of Morewood Gardens so one street does not score twice; each Skibo thing (gym, cafe, old student union, brand colour) is its own answer",
+        "Nicknames and derived spots (Morewood parking lot, Morewood makerspace) are not names and do not count",
+        "Mill 19 is named after a mill number, not a place: rejected"
+      ],
+      "gem": "Skibo Red",
+      "answers": [
+        {
+          "canonical": "Morewood Gardens",
+          "aliases": [
+            "Morewood",
+            "Morewood E-Tower",
+            "E-Tower",
+            "Morewood Gardens E-Tower"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 49,
+            "reddit": 277,
+            "social": 79,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "First-year hall everyone knows, on and named for Morewood Avenue (1060 Morewood Ave).",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/housing/our-communities/residences/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Housing Services residence list (read 2026-12-14)"
+            },
+            {
+              "url": "https://www.lti.cmu.edu/contact/files/campus-map_october-2021.pdf",
+              "type": "official",
+              "date": "2021-10",
+              "note": "Official campus map legend"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1068b2c/comment/j3g5bvi/",
+              "type": "reddit",
+              "date": "2026-12-14",
+              "note": "r/cmu: 277 posts/comments match (example link)"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12-14",
+              "note": "CMU Sidechat/Instagram/LinkedIn capture: 79 posts mention it"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Fifth and Clyde",
+          "aliases": [
+            "Fifth & Clyde",
+            "Fifth and Clyde Residence Hall",
+            "5th and Clyde",
+            "Fifth Clyde"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 2,
+            "reddit": 40,
+            "social": 12,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Newer first-year hall named for its corner, Fifth Avenue and Clyde Street.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/housing/our-communities/residences/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Housing Services residence list (read 2026-12-14)"
+            },
+            {
+              "url": "https://www.cmu.edu/housing/our-communities/residences/fifth-clyde.html",
+              "type": "official",
+              "date": "2021",
+              "note": "Fifth & Clyde residence hall page (via existing research)"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/10e1cq1/comment/j4ohna5/",
+              "type": "reddit",
+              "date": "2026-12-14",
+              "note": "r/cmu: 40 posts/comments match (example link)"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12-14",
+              "note": "CMU Sidechat/Instagram/LinkedIn capture: 12 posts mention it"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Skibo Gym",
+          "aliases": [
+            "Skibo",
+            "Skibo Gymnasium",
+            "Skibo field house"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 20,
+            "reddit": 3,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tryhard",
+          "tierRationale": "The clever answer: Skibo is Carnegie's Highland castle; the old gym (now a field house) carries the name.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Skibo_Castle",
+              "type": "reference",
+              "date": "2026-12-13",
+              "note": "Skibo Castle, Andrew Carnegie's Highland estate (via x9b-traits)"
+            },
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2024/august/highmark-center-to-welcome-campus-community-as-destination-for-well-being",
+              "type": "official",
+              "date": "2024-08",
+              "note": "Former Skibo Gym became a field house when the Highmark Center opened"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/11xxi90/comment/jdftl4x/",
+              "type": "reddit",
+              "date": "2026-12-14",
+              "note": "r/cmu: 3 posts/comments match (example link)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Residence on Fifth",
+          "aliases": [
+            "Rez on Fifth",
+            "Res on Fifth",
+            "Residence on 5th",
+            "Rez on 5th",
+            "ROF"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 7,
+            "reddit": 72,
+            "social": 5,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Upperclass hall named for Fifth Avenue (4700 Fifth Ave, also the Housing office).",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/housing/our-communities/residences/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Housing Services residence list (read 2026-12-14)"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/10e1cq1/comment/j4oj13e/",
+              "type": "reddit",
+              "date": "2026-12-14",
+              "note": "r/cmu: 72 posts/comments match (example link)"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12-14",
+              "note": "CMU Sidechat/Instagram/LinkedIn capture: 5 posts mention it"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Forbes Beeler Apartments",
+          "aliases": [
+            "Forbes Beeler",
+            "Forbes and Beeler",
+            "Forbes & Beeler",
+            "Forbes Beeler Hall"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 40,
+            "social": 11,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Named for its corner, Forbes Avenue and Beeler Street.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/housing/our-communities/residences/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Housing Services residence list (read 2026-12-14)"
+            },
+            {
+              "url": "https://www.cmu.edu/cdfd/campus-updates/images/forbes-beeler-project-update-09-2019.pdf",
+              "type": "official",
+              "date": "2019-09",
+              "note": "Forbes-Beeler construction update"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/106eka7/comment/j3jswnv/",
+              "type": "reddit",
+              "date": "2026-12-14",
+              "note": "r/cmu: 40 posts/comments match (example link)"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12-14",
+              "note": "CMU Sidechat/Instagram/LinkedIn capture: 11 posts mention it"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Pittsburgh Supercomputing Center",
+          "aliases": [
+            "PSC",
+            "Pittsburgh Supercomputing"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 1,
+            "reddit": 7,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Joint CMU-Pitt centre (1986) named for its city; known from Bridges-2 accounts in courses.",
+          "evidence": [
+            {
+              "url": "https://www.psc.edu/about/",
+              "type": "official",
+              "date": "2026",
+              "note": "PSC about page: joint CMU-Pitt centre established 1986"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Pittsburgh_Supercomputing_Center",
+              "type": "reference",
+              "date": "2026-12-13",
+              "note": "Joint computational research centre of CMU and Pitt"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1kwkbl9/comment/muie7ud/",
+              "type": "reddit",
+              "date": "2026-12-14",
+              "note": "r/cmu: 7 posts/comments match (example link)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Skibo Café",
+          "aliases": [
+            "Skibo Cafe",
+            "Skibo Coffeehouse",
+            "Skibo coffee"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 6,
+            "reddit": 2,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "UC cafe named after the old Skibo student union (and so the castle); few connect it to a place.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cohon-university-center/center-facilities/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Cohon Center facilities list Skibo Cafe"
+            },
+            {
+              "url": "https://apps.studentaffairs.cmu.edu/dining/conceptinfo/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "CMU Dining current location list (via existing research on the live dining prompt)"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/16qilx8/comment/k1y82kr/",
+              "type": "reddit",
+              "date": "2026-12-14",
+              "note": "r/cmu: 2 posts/comments match (example link)"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12-14",
+              "note": "CMU Sidechat/Instagram/LinkedIn capture: 1 posts mention it"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Scotland Yard",
+          "aliases": [
+            "Scotland Yard game room",
+            "UC game room"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 1,
+            "reddit": 3,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "The Cohon Center game room, named after London's Scotland Yard; known to UC regulars.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cohon-university-center/center-facilities/scotland-yard/index.html",
+              "type": "official",
+              "date": "2026-12-13",
+              "note": "Scotland Yard Game Room, lower level of the Cohon Center"
+            },
+            {
+              "url": "https://the-tartan.org/2026/02/09/cmu-imo-proposes-new-practice-room-in-cuc/",
+              "type": "studentPress",
+              "date": "2026-02",
+              "note": "Tartan: proposal to partition the Scotland Yard"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1gvf0yh/comment/ly5629z/",
+              "type": "reddit",
+              "date": "2026-12-14",
+              "note": "r/cmu: 3 posts/comments match (example link)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "The Oakland Review",
+          "aliases": [
+            "Oakland Review"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 3,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "CMU's undergraduate literary journal (almost 50 years old), named after the neighbourhood.",
+          "evidence": [
+            {
+              "url": "https://www.library.cmu.edu/about/news/2021-05/almost-50-years-oakland-review",
+              "type": "official",
+              "date": "2021-05",
+              "note": "Libraries: almost 50 years of The Oakland Review"
+            },
+            {
+              "url": "https://www.cmu.edu/dietrich/english/news-and-events/news-archive/2019/the-oakland-review-launch-2019.html",
+              "type": "official",
+              "date": "2019",
+              "note": "English Dept: Oakland Review launch"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1frwfpv/comment/lpgb07e/",
+              "type": "reddit",
+              "date": "2026-12-14",
+              "note": "r/cmu: 1 posts/comments match (example link)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Fifth Neville Apartments",
+          "aliases": [
+            "Fifth Neville",
+            "Fifth and Neville",
+            "5th Neville",
+            "Fifth & Neville"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 5,
+            "reddit": 11,
+            "social": 18,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Apartments named for the corner of Fifth Avenue and Neville Street.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/housing/our-communities/residences/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Housing Services residence list (read 2026-12-14)"
+            },
+            {
+              "url": "https://www.lti.cmu.edu/contact/files/campus-map_october-2021.pdf",
+              "type": "official",
+              "date": "2021-10",
+              "note": "Official campus map legend"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/11oa7v2/comment/jbti7hx/",
+              "type": "reddit",
+              "date": "2026-12-14",
+              "note": "r/cmu: 11 posts/comments match (example link)"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12-14",
+              "note": "CMU Sidechat/Instagram/LinkedIn capture: 18 posts mention it"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Clyde House",
+          "aliases": [
+            "Clyde"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 1,
+            "reddit": 11,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Small upperclass house named for Clyde Street.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/housing/our-communities/residences/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Housing Services residence list (read 2026-12-14)"
+            },
+            {
+              "url": "https://www.lti.cmu.edu/contact/files/campus-map_october-2021.pdf",
+              "type": "official",
+              "date": "2021-10",
+              "note": "Official campus map legend"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1bop431/comment/kwr18kc/",
+              "type": "reddit",
+              "date": "2026-12-14",
+              "note": "r/cmu: 11 posts/comments match (example link)"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12-14",
+              "note": "CMU Sidechat/Instagram/LinkedIn capture: 1 posts mention it"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Skibo Hall",
+          "aliases": [
+            "Old Skibo",
+            "Skibo student union",
+            "Skibo student center"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 3,
+            "social": 0,
+            "news": 0,
+            "archive": 1,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "The student union until it was razed in 1994 for the University Center; alumni and archivists know it.",
+          "evidence": [
+            {
+              "url": "https://wiki.cmukgb.org/index.php/Skibo",
+              "type": "studentPress",
+              "date": "2026-12",
+              "note": "KGB wiki: Skibo was the student center until 1994"
+            },
+            {
+              "url": "https://findingaids.library.cmu.edu/repositories/2/top_containers/1097?page=3",
+              "type": "archive",
+              "date": "2026-12",
+              "note": "Archives folders: Former Buildings, Skibo, demolition 1994"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1lvsf16/comment/n2f3fgq/",
+              "type": "reddit",
+              "date": "2026-12-14",
+              "note": "r/cmu: 3 posts/comments match (example link)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Neville Apartments",
+          "aliases": [
+            "Neville",
+            "Neville Apts"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 7,
+            "reddit": 7,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Small apartment building on Neville Street; only its residents think of it.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/housing/our-communities/residences/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Housing Services residence list (read 2026-12-14)"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/11oa7v2/comment/jbti7hx/",
+              "type": "reddit",
+              "date": "2026-12-14",
+              "note": "r/cmu: 7 posts/comments match (example link)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Roselawn Houses",
+          "aliases": [
+            "Roselawn",
+            "Roselawn Terrace",
+            "Roselawn Apartments"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 5,
+            "reddit": 5,
+            "social": 2,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Upperclass houses on the little Roselawn Terrace lane; the street origin is inferred from the address.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/housing/our-communities/residences/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Housing Services residence list (read 2026-12-14)"
+            },
+            {
+              "url": "https://thetartan.org/2012/9/10/news/maggiemolaundry",
+              "type": "studentPress",
+              "date": "2012-09-10",
+              "note": "Tartan: Margaret Morrison, Roselawn and Woodlawn apartments form \"the Intersection\""
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1f2qbta/comment/lk8l07b/",
+              "type": "reddit",
+              "date": "2026-12-14",
+              "note": "r/cmu: 5 posts/comments match (example link)"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12-14",
+              "note": "CMU Sidechat/Instagram/LinkedIn capture: 2 posts mention it"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Woodlawn Apartments",
+          "aliases": [
+            "Woodlawn",
+            "Woodlawn Apts"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 4,
+            "reddit": 4,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Small upperclass apartment building; named like the nearby Woodlawn Avenue, but the origin is not confirmed.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/housing/our-communities/residences/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Housing Services residence list (read 2026-12-14)"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/jta5wq/",
+              "type": "reddit",
+              "date": "2026-12-14",
+              "note": "r/cmu: 4 posts/comments match (example link)"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12-14",
+              "note": "CMU Sidechat/Instagram/LinkedIn capture: 1 posts mention it"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "The Highlands",
+          "aliases": [
+            "Highlands",
+            "Highlands Apartments"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 2,
+            "reddit": 4,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "CMU apartment building whose name is a place name (the Scottish Highlands or Highland Avenue); origin unconfirmed.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/housing/our-communities/residences/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Housing Services residence list (read 2026-12-14)"
+            },
+            {
+              "url": "https://www.lti.cmu.edu/contact/files/campus-map_october-2021.pdf",
+              "type": "official",
+              "date": "2021-10",
+              "note": "Official campus map legend"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/13ft7ww/comment/jk02sy3/",
+              "type": "reddit",
+              "date": "2026-12-14",
+              "note": "r/cmu: 4 posts/comments match (example link)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Highlander Café",
+          "aliases": [
+            "Highlander Cafe",
+            "Highlander"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Former campus cafe named for the Scottish Highlands (by way of \"Highlander\"); a deep cut.",
+          "evidence": [
+            {
+              "url": "https://mellion.fun/",
+              "type": "official",
+              "date": "2026-12-13",
+              "note": "Already an answer on the live Mellion prompt \"Name a CMU dining spot (past or present)\" (verified there)"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1moj06b/comment/n8cuh74/",
+              "type": "reddit",
+              "date": "2026-12-14",
+              "note": "r/cmu: 1 posts/comments match (example link)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Forbes Avenue Subs",
+          "aliases": [
+            "Forbes Ave Subs",
+            "Forbes Subs"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Campus sub shop named after Forbes Avenue; people say \"the sub place\".",
+          "evidence": [
+            {
+              "url": "https://apps.studentaffairs.cmu.edu/dining/conceptinfo/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "CMU Dining current location list (via existing research on the live dining prompt)"
+            },
+            {
+              "url": "https://www.cmu.edu/osher/publications/weekly-essentials/2023/winter/campus-dining.html",
+              "type": "official",
+              "date": "2023-03",
+              "note": "Campus dining list"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12-14",
+              "note": "CMU Sidechat/Instagram/LinkedIn capture: 1 posts mention it"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Schenley the Sheep",
+          "aliases": [
+            "Schenley sheep",
+            "Buggy sheep"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 2,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "The Buggy Alumni Association's sheep mascot, named after Schenley Park where the races run.",
+          "evidence": [
+            {
+              "url": "https://www.instagram.com/cmubuggy/p/Dap7q4GDY6p/",
+              "type": "social",
+              "date": "2026-07-12",
+              "note": "cmubuggy Instagram: Schenley the Sheep (mascot)"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12-14",
+              "note": "CMU Sidechat/Instagram/LinkedIn capture: 1 posts mention it"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Skibo Red",
+          "aliases": [
+            "Skibo red color",
+            "Skibo red colour"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "scotty",
+          "tierRationale": "CMU's brand palette has a red named after Carnegie's Scottish castle, Skibo: official, delightful and almost never guessed.",
+          "evidence": [
+            {
+              "url": "https://brand.cmu.edu/visual-identity/colors",
+              "type": "official",
+              "date": "2026",
+              "note": "CMU brand colors page (via x9-heritage palette research)"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Skibo_Castle",
+              "type": "reference",
+              "date": "2026-12-13",
+              "note": "Skibo Castle in Sutherland, Scotland: Andrew Carnegie's Highland home"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "Margaret Morrison Apartments",
+          "reason": "Named (like its street) after Carnegie's mother, a person"
+        },
+        {
+          "candidate": "Mill 19",
+          "reason": "Named after the steel mill's number, not a place"
+        },
+        {
+          "candidate": "Fairfax Apartments",
+          "reason": "No source says the old Fairfax hotel was named for a place"
+        },
+        {
+          "candidate": "Webster Hall",
+          "reason": "Origin of the name not found (built as a 1920s hotel)"
+        },
+        {
+          "candidate": "Morewood parking lot",
+          "reason": "A description, not a name; Morewood already counts"
+        },
+        {
+          "candidate": "CMU-Qatar",
+          "reason": "Campus named for where it is: live campus-outside-Pittsburgh prompt"
+        },
+        {
+          "candidate": "Schenley Drive",
+          "reason": "A city street, not a CMU thing"
+        }
+      ]
+    },
+    {
+      "id": "x9c-traits2-word-name",
+      "q": "Name something at CMU whose name is just an everyday English word (like the Fence)",
+      "status": "shipped",
+      "existingPrompt": null,
+      "inclusionRule": "The proper name of one specific CMU place, building, dorm, dining spot, publication or student group is, once \"the\" and a generic label (Hall, Library, House, Center, Cafe) are dropped, a single ordinary English dictionary word (Gates, Hunt, Wean, Entropy, Fringe).",
+      "edgeCases": [
+        "Generic category nouns that name no single thing (booth, buggy, carnival, dorm, the dining hall) are out",
+        "Surnames count when they are also everyday words (Baker, Porter, Smith, Boss, Hunt, Gates, Wean): that is the joke",
+        "Two-word names (Black Chairs, Delta Force) and coined words (Mobot, Skibo, Kiltie) are out",
+        "Welch House left out on purpose: \"welch\" is a slur-derived verb",
+        "FSL Quad and Tepper Quad are one answer, \"the Quad\""
+      ],
+      "gem": "The Thistle",
+      "answers": [
+        {
+          "canonical": "The Fence",
+          "aliases": [
+            "Fence"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 30,
+            "reddit": 306,
+            "social": 148,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "The first answer and the prompt's example: CMU's painted fence.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cdfd/buildings/fence-artwork.html",
+              "type": "official",
+              "date": "n.d.",
+              "note": "Campus Design Fence artwork page"
+            },
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2021/august/campus-art.html",
+              "type": "official",
+              "date": "2021-08",
+              "note": "Public-art tour: CMU's unofficial billboard"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1068b2c/comment/j3js4sf/",
+              "type": "reddit",
+              "date": "2026-12-14",
+              "note": "r/cmu: 306 posts/comments match (example link)"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12-14",
+              "note": "CMU Sidechat/Instagram/LinkedIn capture: 148 posts mention it"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "The Cut",
+          "aliases": [
+            "Cut"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 47,
+            "reddit": 48,
+            "social": 83,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "The big lawn every tour crosses; a plain word.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cdfd/planning-and-design/master-plan/pdf/2019-imp-amendment.pdf",
+              "type": "official",
+              "date": "2019",
+              "note": "Master plan: \"the Cut and the Mall\""
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/13au160/comment/jj88dyz/",
+              "type": "reddit",
+              "date": "2026-12-14",
+              "note": "r/cmu: 48 posts/comments match (example link)"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12-14",
+              "note": "CMU Sidechat/Instagram/LinkedIn capture: 83 posts mention it"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Gates Hillman Center",
+          "aliases": [
+            "Gates",
+            "GHC",
+            "Gates Center",
+            "Gates Hillman"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 51,
+            "reddit": 152,
+            "social": 69,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Everyone says \"Gates\", which is also just the plural of gate.",
+          "evidence": [
+            {
+              "url": "https://api.cmumaps.com/buildings/GHC/floors",
+              "type": "studentPress",
+              "date": "2026-12-13",
+              "note": "ScottyLabs CMU Maps: Gates Hillman Center"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/10fdoaf/comment/j4yeldd/",
+              "type": "reddit",
+              "date": "2026-12-14",
+              "note": "r/cmu: 152 posts/comments match (example link)"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12-14",
+              "note": "CMU Sidechat/Instagram/LinkedIn capture: 69 posts mention it"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Wean Hall",
+          "aliases": [
+            "Wean",
+            "WEH"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 35,
+            "reddit": 198,
+            "social": 100,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "tryhard",
+          "tierRationale": "The clever pick: \"wean\" is a verb. Known to all, so not rare.",
+          "evidence": [
+            {
+              "url": "https://api.cmumaps.com/buildings/WEH/floors",
+              "type": "studentPress",
+              "date": "2026-12-13",
+              "note": "ScottyLabs CMU Maps: Wean Hall"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/104szu7/comment/j386qjo/",
+              "type": "reddit",
+              "date": "2026-12-14",
+              "note": "r/cmu: 198 posts/comments match (example link)"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12-14",
+              "note": "CMU Sidechat/Instagram/LinkedIn capture: 100 posts mention it"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "The Mall",
+          "aliases": [
+            "Mall"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 14,
+            "reddit": 13,
+            "social": 17,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "The long lawn from CFA to Hamerschlag.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cdfd/planning-and-design/master-plan/pdf/2019-imp-amendment.pdf",
+              "type": "official",
+              "date": "2019",
+              "note": "Master plan: \"the Cut and the Mall\""
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/14ag7kx/comment/joejuc6/",
+              "type": "reddit",
+              "date": "2026-12-14",
+              "note": "r/cmu: 13 posts/comments match (example link)"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12-14",
+              "note": "CMU Sidechat/Instagram/LinkedIn capture: 17 posts mention it"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Hunt Library",
+          "aliases": [
+            "Hunt",
+            "Hunt Lib"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 41,
+            "reddit": 133,
+            "social": 198,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Everyone says \"Hunt\"; it is an ordinary word too.",
+          "evidence": [
+            {
+              "url": "https://api.cmumaps.com/buildings/HL/floors",
+              "type": "studentPress",
+              "date": "2026-12-13",
+              "note": "ScottyLabs CMU Maps: Hunt Library"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/10fdoaf/comment/j4wvq2c/",
+              "type": "reddit",
+              "date": "2026-12-14",
+              "note": "r/cmu: 133 posts/comments match (example link)"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12-14",
+              "note": "CMU Sidechat/Instagram/LinkedIn capture: 198 posts mention it"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Baker Hall",
+          "aliases": [
+            "Baker",
+            "BH"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 49,
+            "reddit": 28,
+            "social": 10,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Named for president Thomas Baker; a baker bakes.",
+          "evidence": [
+            {
+              "url": "https://api.cmumaps.com/buildings/BH/floors",
+              "type": "studentPress",
+              "date": "2026-12-13",
+              "note": "ScottyLabs CMU Maps: Baker Hall"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1068b2c/comment/j3g5bvi/",
+              "type": "reddit",
+              "date": "2026-12-14",
+              "note": "r/cmu: 28 posts/comments match (example link)"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12-14",
+              "note": "CMU Sidechat/Instagram/LinkedIn capture: 10 posts mention it"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Porter Hall",
+          "aliases": [
+            "Porter",
+            "PH"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 35,
+            "reddit": 29,
+            "social": 17,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Baker's twin; a porter carries bags.",
+          "evidence": [
+            {
+              "url": "https://api.cmumaps.com/buildings/PH/floors",
+              "type": "studentPress",
+              "date": "2026-12-13",
+              "note": "ScottyLabs CMU Maps: Porter Hall"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/18nfh4l/comment/kecs154/",
+              "type": "reddit",
+              "date": "2026-12-14",
+              "note": "r/cmu: 29 posts/comments match (example link)"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12-14",
+              "note": "CMU Sidechat/Instagram/LinkedIn capture: 17 posts mention it"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Entropy+",
+          "aliases": [
+            "Entropy",
+            "Entropy Plus"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 17,
+            "reddit": 39,
+            "social": 17,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "The UC convenience store, named after a physics word.",
+          "evidence": [
+            {
+              "url": "https://apps.studentaffairs.cmu.edu/dining/conceptinfo/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "CMU Dining current location list (via existing research on the live dining prompt)"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/10knbrh/comment/j5rxmf0/",
+              "type": "reddit",
+              "date": "2026-12-14",
+              "note": "r/cmu: 39 posts/comments match (example link)"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12-14",
+              "note": "CMU Sidechat/Instagram/LinkedIn capture: 17 posts mention it"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "The Exchange",
+          "aliases": [
+            "Exchange"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 19,
+            "reddit": 33,
+            "social": 29,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Posner Hall dining spot; known to anyone who eats near Tepper.",
+          "evidence": [
+            {
+              "url": "https://apps.studentaffairs.cmu.edu/dining/conceptinfo/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "CMU Dining current location list (via existing research on the live dining prompt)"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/11cn7e7/comment/ja4mn9v/",
+              "type": "reddit",
+              "date": "2026-12-14",
+              "note": "r/cmu: 33 posts/comments match (example link)"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12-14",
+              "note": "CMU Sidechat/Instagram/LinkedIn capture: 29 posts mention it"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "The Underground",
+          "aliases": [
+            "Underground"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 24,
+            "reddit": 18,
+            "social": 3,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Morewood-area dining spot.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2023/1/30/forum/underground",
+              "type": "studentPress",
+              "date": "2023-01",
+              "note": "Tartan piece on The Underground"
+            },
+            {
+              "url": "https://apps.studentaffairs.cmu.edu/dining/conceptinfo/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "CMU Dining current location list (via existing research on the live dining prompt)"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1106wp0/comment/j8da1kk/",
+              "type": "reddit",
+              "date": "2026-12-14",
+              "note": "r/cmu: 18 posts/comments match (example link)"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12-14",
+              "note": "CMU Sidechat/Instagram/LinkedIn capture: 3 posts mention it"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "The Tartan",
+          "aliases": [
+            "Tartan newspaper",
+            "The Tartan newspaper"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 50,
+            "reddit": 14,
+            "social": 14,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "The student newspaper (1906); tartan is the plaid cloth.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/The_Tartan_(Carnegie_Mellon_University)",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "The Tartan, founded 1906"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/170sldb/comment/k3o0ajx/",
+              "type": "reddit",
+              "date": "2026-12-14",
+              "note": "r/cmu: 14 posts/comments match (example link)"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12-14",
+              "note": "CMU Sidechat/Instagram/LinkedIn capture: 14 posts mention it"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Fringe",
+          "aliases": [
+            "Fringe Buggy",
+            "Fringe Racing"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 51,
+            "reddit": 7,
+            "social": 3,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Famous buggy team, everyday word.",
+          "evidence": [
+            {
+              "url": "https://cmubuggy.org/",
+              "type": "studentPress",
+              "date": "2026-12",
+              "note": "cmubuggy.org (Buggy Alumni Association) team pages (via existing research on the live buggy-organization prompt)"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/18fsffm/comment/kd48qru/",
+              "type": "reddit",
+              "date": "2026-12-14",
+              "note": "r/cmu: 7 posts/comments match (example link)"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12-14",
+              "note": "CMU Sidechat/Instagram/LinkedIn capture: 3 posts mention it"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Spirit",
+          "aliases": [
+            "SPIRIT",
+            "Spirit Buggy",
+            "Spirit House",
+            "SPIRIT Black Student Union"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 15,
+            "reddit": 10,
+            "social": 4,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "The Black Student Union, its buggy team and its house.",
+          "evidence": [
+            {
+              "url": "https://cmubuggy.org/",
+              "type": "studentPress",
+              "date": "2026-12",
+              "note": "cmubuggy.org (Buggy Alumni Association) team pages (via existing research on the live buggy-organization prompt)"
+            },
+            {
+              "url": "https://tartanconnect.cmu.edu/organizations",
+              "type": "official",
+              "date": "2026-12",
+              "note": "TartanConnect directory lists the organization (via existing org research)"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/12956kn/comment/jexdmuw/",
+              "type": "reddit",
+              "date": "2026-12-14",
+              "note": "r/cmu: 10 posts/comments match (example link)"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12-14",
+              "note": "CMU Sidechat/Instagram/LinkedIn capture: 4 posts mention it"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "The Hill",
+          "aliases": [
+            "Hill",
+            "Hill dorms"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 14,
+            "reddit": 50,
+            "social": 5,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "The housing area around Boss, McGill and Scobell.",
+          "evidence": [
+            {
+              "url": "https://the-tartan.org/2024/03/18/in-defense-of-donner/",
+              "type": "studentPress",
+              "date": "2024-03",
+              "note": "Tartan: \"If I lived on The Hill...\""
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/12vasa6/comment/jhbctks/",
+              "type": "reddit",
+              "date": "2026-12-14",
+              "note": "r/cmu: 50 posts/comments match (example link)"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12-14",
+              "note": "CMU Sidechat/Instagram/LinkedIn capture: 5 posts mention it"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Boss House",
+          "aliases": [
+            "Boss",
+            "Boss Hall"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 3,
+            "reddit": 5,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "One of the oldest dorms; \"boss\" is a plain word.",
+          "evidence": [
+            {
+              "url": "https://cmu.edu/housing/our-communities/residences/boss.html",
+              "type": "official",
+              "date": "2026-12-13",
+              "note": "Boss House: one of the oldest residence halls"
+            },
+            {
+              "url": "https://www.cmu.edu/housing/our-communities/residences/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Housing Services residence list (read 2026-12-14)"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/13jk57p/comment/jkfin8d/",
+              "type": "reddit",
+              "date": "2026-12-14",
+              "note": "r/cmu: 5 posts/comments match (example link)"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12-14",
+              "note": "CMU Sidechat/Instagram/LinkedIn capture: 1 posts mention it"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Smith Hall",
+          "aliases": [
+            "Smith",
+            "EDS"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Robotics building named for Elliott Dunlap Smith; a smith works metal.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/assets/pdfs/cmu-master-building-list-09-2019.pdf",
+              "type": "official",
+              "date": "2019-09",
+              "note": "Master building list (via existing research on the live building prompt)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "The HUB",
+          "aliases": [
+            "HUB"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 3,
+            "reddit": 78,
+            "social": 4,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Enrollment Services front desk in Warner Hall.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/pre-college/admitted-students/cmu-glossary.pdf",
+              "type": "official",
+              "date": "n.d.",
+              "note": "Pre-College CMU terminology guide: The HUB"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/10q2zs9/comment/j6qhhm5/",
+              "type": "reddit",
+              "date": "2026-12-14",
+              "note": "r/cmu: 78 posts/comments match (example link)"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12-14",
+              "note": "CMU Sidechat/Instagram/LinkedIn capture: 4 posts mention it"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "The Quad",
+          "aliases": [
+            "Quad",
+            "FSL Quad",
+            "Greek Quad",
+            "Tepper Quad"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 5,
+            "reddit": 6,
+            "social": 6,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Both the Greek Quad and the Tepper Quad get called \"the Quad\".",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/housing/our-communities/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Housing communities: FSL Quad"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1afatgo/comment/kobb5z9/",
+              "type": "reddit",
+              "date": "2026-12-14",
+              "note": "r/cmu: 6 posts/comments match (example link)"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12-14",
+              "note": "CMU Sidechat/Instagram/LinkedIn capture: 6 posts mention it"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Nourish",
+          "aliases": [],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 1,
+            "reddit": 9,
+            "social": 2,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Allergen-friendly dining spot.",
+          "evidence": [
+            {
+              "url": "https://mellion.fun/",
+              "type": "official",
+              "date": "2026-12-13",
+              "note": "Already an answer on the live Mellion prompt \"Name a CMU dining spot (past or present)\" (verified there)"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1dnm1cg/comment/la403k4/",
+              "type": "reddit",
+              "date": "2026-12-14",
+              "note": "r/cmu: 9 posts/comments match (example link)"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12-14",
+              "note": "CMU Sidechat/Instagram/LinkedIn capture: 2 posts mention it"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Manna",
+          "aliases": [
+            "Manna sushi",
+            "Manna at Resnik"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 4,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Kosher poke and sushi in Resnik; manna fell from heaven.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/dining/our-food/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "CMU Dining: Manna in Resnik House"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1smnyod/comment/ohbbpgl/",
+              "type": "reddit",
+              "date": "2026-12-14",
+              "note": "r/cmu: 1 posts/comments match (example link)"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12-14",
+              "note": "CMU Sidechat/Instagram/LinkedIn capture: 4 posts mention it"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Pioneers",
+          "aliases": [
+            "Pioneers Buggy"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 8,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Buggy team (residence-hall team).",
+          "evidence": [
+            {
+              "url": "https://cmubuggy.org/",
+              "type": "studentPress",
+              "date": "2026-12",
+              "note": "cmubuggy.org (Buggy Alumni Association) team pages (via existing research on the live buggy-organization prompt)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Apex",
+          "aliases": [
+            "Apex Racing",
+            "Apex Buggy"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 40,
+            "reddit": 4,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Buggy team.",
+          "evidence": [
+            {
+              "url": "https://cmubuggy.org/",
+              "type": "studentPress",
+              "date": "2026-12",
+              "note": "cmubuggy.org (Buggy Alumni Association) team pages (via existing research on the live buggy-organization prompt)"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/165wymv/comment/jygmims/",
+              "type": "reddit",
+              "date": "2026-12-14",
+              "note": "r/cmu: 4 posts/comments match (example link)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "The Intersection",
+          "aliases": [
+            "Intersection"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 51,
+            "reddit": 32,
+            "social": 12,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Housing area of the Margaret Morrison, Roselawn and Woodlawn apartments.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2012/9/10/news/maggiemolaundry",
+              "type": "studentPress",
+              "date": "2012-09-10",
+              "note": "Tartan: the housing area known as the Intersection"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/10h6iqm/comment/j5ka653/",
+              "type": "reddit",
+              "date": "2026-12-14",
+              "note": "r/cmu: 32 posts/comments match (example link)"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12-14",
+              "note": "CMU Sidechat/Instagram/LinkedIn capture: 12 posts mention it"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Rooted",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Past dining spot on the 2019-20 dining map.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/dining/news/2020/pdf/diningmap_01_spring2020-min.pdf",
+              "type": "official",
+              "date": "2019-05",
+              "note": "CMU Dining location map, spring 2020"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12-14",
+              "note": "CMU Sidechat/Instagram/LinkedIn capture: 1 posts mention it"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Pillbox",
+          "aliases": [
+            "Tartan Pillbox"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 50,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "The Tartan's arts and culture section.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/The_Tartan_(Carnegie_Mellon_University)",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Pillbox: The Tartan's arts and living insert"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12-14",
+              "note": "CMU Sidechat/Instagram/LinkedIn capture: 1 posts mention it"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Dossier",
+          "aliases": [
+            "Dossier literary magazine"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 3,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Student literary and art magazine.",
+          "evidence": [
+            {
+              "url": "https://issuu.com/cmu_dossier/docs/dossier",
+              "type": "studentPress",
+              "date": "2014",
+              "note": "Dossier literary magazine issue"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Patterns",
+          "aliases": [
+            "Patterns magazine"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 1,
+            "reddit": 1,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Student literary magazine (defunct).",
+          "evidence": [
+            {
+              "url": "https://www.library.cmu.edu/about/news/2024-09/student-publications-forum",
+              "type": "official",
+              "date": "2024-09",
+              "note": "CMU Libraries student-publications exhibit lists it (current or defunct)"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1navrl0/comment/ndew5hn/",
+              "type": "reddit",
+              "date": "2026-12-14",
+              "note": "r/cmu: 1 posts/comments match (example link)"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12-14",
+              "note": "CMU Sidechat/Instagram/LinkedIn capture: 1 posts mention it"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Dialog",
+          "aliases": [
+            "Dialog zine",
+            "Dialogue"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Old student zine found in the Archives.",
+          "evidence": [
+            {
+              "url": "https://www.library.cmu.edu/about/news/2025-10/archives-research-students",
+              "type": "official",
+              "date": "2025-10",
+              "note": "Libraries: students ran a zine called Dialog"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "The Thistle",
+          "aliases": [
+            "Thistle",
+            "Thistle yearbook"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 4,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 2,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "scotty",
+          "tierRationale": "CMU's yearbook (1906-2019) is named after Scotland's national flower; current students have never seen one. The Archives hold the full run.",
+          "evidence": [
+            {
+              "url": "https://digitalcollections.library.cmu.edu/cmu-collection/thistle",
+              "type": "archive",
+              "date": "current",
+              "note": "CMU Digital Collections: Thistle yearbook 1906-2019, stopped publishing 2020"
+            },
+            {
+              "url": "https://www.e-yearbook.com/yearbooks/Carnegie_Mellon_University_Thistle_Yearbook/1974/Page_1.html",
+              "type": "archive",
+              "date": "1974",
+              "note": "Scanned Thistle yearbook"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "Booth",
+          "reason": "A category of Carnival structure, not the name of one thing"
+        },
+        {
+          "candidate": "Buggy",
+          "reason": "Generic noun for the vehicles"
+        },
+        {
+          "candidate": "Black Chairs",
+          "reason": "Two words"
+        },
+        {
+          "candidate": "Mobot",
+          "reason": "Coined word"
+        },
+        {
+          "candidate": "Skibo",
+          "reason": "Gaelic place name, not an English word"
+        },
+        {
+          "candidate": "Welch House",
+          "reason": "Left out on purpose: \"welch\" as a word is slur-derived"
+        },
+        {
+          "candidate": "Melt",
+          "reason": "Could not confirm it was a CMU dining concept rather than a nearby restaurant"
+        },
+        {
+          "candidate": "Create",
+          "reason": "Could not confirm the dining concept's name or dates"
+        }
+      ]
+    },
+    {
+      "id": "x9c-traits2-space-word",
+      "q": "Name something at CMU with an outer-space word in its name (like Moon, Star or Sky)",
+      "status": "rejected",
+      "existingPrompt": null,
+      "inclusionRule": "A CMU event, artwork, club, course, centre, robot, colour or project whose official name contains a word for something in space or the sky: moon/lunar, sun/solar, star/astro-, sky, planet, galaxy, cosmos/cosmology, space, rocket.",
+      "edgeCases": [
+        "Brand names that merely contain the letters (Starbucks) are out",
+        "Ad Astra (Latin \"to the stars\", the 2022 Carnival theme) is accepted as a deep cut",
+        "Robots without a space word in the name (Andy, Iris) are out even though they were built for space",
+        "Off-campus companies (Astrobotic) are out: not a CMU thing",
+        "Lunar New Year is a holiday, not a CMU name: out"
+      ],
+      "gem": "MoonArk",
+      "answers": [
+        {
+          "canonical": "Lunar Gala",
+          "aliases": [
+            "LG"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 9,
+            "reddit": 8,
+            "social": 7,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "The big student fashion show: the obvious first answer.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2007/2/19/pillbox/lunargala",
+              "type": "studentPress",
+              "date": "2007-02",
+              "note": "Tartan: Lunar Gala"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/11nac5h/comment/jboyuy8/",
+              "type": "reddit",
+              "date": "2026-12-14",
+              "note": "r/cmu: 8 posts/comments match (example link)"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12-14",
+              "note": "CMU Sidechat/Instagram/LinkedIn capture: 7 posts mention it"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Walking to the Sky",
+          "aliases": [
+            "Walking to the Sky sculpture"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 5,
+            "reddit": 11,
+            "social": 3,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Borofsky's pole of figures outside Warner Hall.",
+          "evidence": [
+            {
+              "url": "https://publicart.cmu.edu/objects/1086/walking-to-the-sky",
+              "type": "official",
+              "date": "n.d.",
+              "note": "Public Art collection page"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Walking_to_the_Sky",
+              "type": "reference",
+              "date": "n.d.",
+              "note": "Wikipedia article"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/13x3174/comment/jmfanpj/",
+              "type": "reddit",
+              "date": "2026-12-14",
+              "note": "r/cmu: 11 posts/comments match (example link)"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12-14",
+              "note": "CMU Sidechat/Instagram/LinkedIn capture: 3 posts mention it"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Astronomy Club",
+          "aliases": [
+            "CMU Astronomy Club",
+            "Carnegie Mellon Astronomy Club"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 3,
+            "reddit": 4,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Runs the rooftop observatory and stargazing nights.",
+          "evidence": [
+            {
+              "url": "https://tartanconnect.cmu.edu/organizations",
+              "type": "official",
+              "date": "2026-12",
+              "note": "TartanConnect directory lists the organization (via existing org research)"
+            },
+            {
+              "url": "https://thetartan.org/2016/10/17/news/astronomyclub",
+              "type": "studentPress",
+              "date": "2016-10-17",
+              "note": "Tartan: Astronomy Club's Kohman Observatory turns 30"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1bt50j8/comment/kxmfvpk/",
+              "type": "reddit",
+              "date": "2026-12-14",
+              "note": "r/cmu: 4 posts/comments match (example link)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Carnegie Mellon Rocket Command",
+          "aliases": [
+            "Rocket Command",
+            "CMU Rocket Command"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 2,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Rocketry team that has won NASA Student Launch.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2018/may/rocket-command.html",
+              "type": "official",
+              "date": "2018-05",
+              "note": "CMU News: Rocket Command"
+            },
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2024/june/carnegie-mellon-rocket-command-competes-in-nasa-event",
+              "type": "official",
+              "date": "2024-06",
+              "note": "Rocket Command at NASA Student Launch"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1cywqdn/comment/l5s4xbd/",
+              "type": "reddit",
+              "date": "2026-12-14",
+              "note": "r/cmu: 2 posts/comments match (example link)"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12-14",
+              "note": "CMU Sidechat/Instagram/LinkedIn capture: 1 posts mention it"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Carnegie Mellon Solar Racing",
+          "aliases": [
+            "Solar Racing",
+            "CMU Solar Racing"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 2,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Engineering club that builds a solar boat.",
+          "evidence": [
+            {
+              "url": "https://www.meche.engineering.cmu.edu/education/undergraduate-education/undergraduate-experience/student-organizations.html",
+              "type": "official",
+              "date": "current",
+              "note": "MechE student orgs: Solar Racing"
+            },
+            {
+              "url": "https://tartanconnect.cmu.edu/organizations",
+              "type": "official",
+              "date": "2026-12",
+              "note": "TartanConnect directory lists the organization (via existing org research)"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/14ka1tf/comment/jpy1kl2/",
+              "type": "reddit",
+              "date": "2026-12-14",
+              "note": "r/cmu: 2 posts/comments match (example link)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "33-124 Introduction to Astronomy",
+          "aliases": [
+            "33-124",
+            "33124",
+            "Intro to Astronomy",
+            "Introduction to Astronomy"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 1,
+            "reddit": 7,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Popular gen-ed science course.",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SOCServlet/courseDetails?COURSE=33124&SEMESTER=F26",
+              "type": "official",
+              "date": "Fall 2026",
+              "note": "CMU Schedule of Classes: 33-124 Introduction to Astronomy (via existing research on the live course prompt)"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/12r1rde/comment/jhvv00k/",
+              "type": "reddit",
+              "date": "2026-12-14",
+              "note": "r/cmu: 7 posts/comments match (example link)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "CMU Star Wars",
+          "aliases": [
+            "Star Wars club",
+            "Star Wars Club at CMU"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Fan club on TartanConnect.",
+          "evidence": [
+            {
+              "url": "https://tartanconnect.cmu.edu/organizations",
+              "type": "official",
+              "date": "2026-12",
+              "note": "TartanConnect directory lists the organization (via existing org research)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "33-224 Stars, Galaxies and the Universe",
+          "aliases": [
+            "33-224",
+            "33224",
+            "Stars Galaxies and the Universe"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 1,
+            "reddit": 3,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Astronomy elective.",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SOCServlet/courseDetails?COURSE=33224&SEMESTER=F26",
+              "type": "official",
+              "date": "Fall 2026",
+              "note": "CMU Schedule of Classes: 33-224 Stars, Galaxies and the Universe (via existing research on the live course prompt)"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1hjsb8s/comment/m3bu27c/",
+              "type": "reddit",
+              "date": "2026-12-14",
+              "note": "r/cmu: 3 posts/comments match (example link)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "McWilliams Center for Cosmology and Astrophysics",
+          "aliases": [
+            "McWilliams Center",
+            "McWilliams Center for Cosmology",
+            "Center for Cosmology"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 8,
+            "reddit": 3,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Physics research centre founded 2007.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cosmology/",
+              "type": "official",
+              "date": "2026",
+              "note": "McWilliams Center home, founded 2007"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/12tms8r/comment/jh5eu14/",
+              "type": "reddit",
+              "date": "2026-12-14",
+              "note": "r/cmu: 3 posts/comments match (example link)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "MoonRanger",
+          "aliases": [
+            "Moon Ranger"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 2,
+            "reddit": 5,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "CMU-built lunar rover, now booked on a Firefly Blue Ghost lander.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/MoonRanger",
+              "type": "reference",
+              "date": "2026-12-14",
+              "note": "13 kg rover developed by CMU and Astrobotic under NASA CLPS; July 2025: to fly on Firefly Blue Ghost"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/11vayoz/comment/jctfrko/",
+              "type": "reddit",
+              "date": "2026-12-14",
+              "note": "r/cmu: 5 posts/comments match (example link)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Carnegie Mellon Moon Miners",
+          "aliases": [
+            "Moon Miners",
+            "CMU Moon Miners"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Student team on TartanConnect named for lunar mining.",
+          "evidence": [
+            {
+              "url": "https://tartanconnect.cmu.edu/organizations",
+              "type": "official",
+              "date": "2026-12",
+              "note": "TartanConnect directory lists the organization (via existing org research)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Highlands Sky Blue",
+          "aliases": [
+            "Sky Blue"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "A colour in CMU's brand palette.",
+          "evidence": [
+            {
+              "url": "https://brand.cmu.edu/visual-identity/colors",
+              "type": "official",
+              "date": "2026",
+              "note": "CMU brand colors page (via x9-heritage palette research)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "16-861 Space Robotics",
+          "aliases": [
+            "16-861",
+            "16861",
+            "Space Robotics"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 4,
+            "reddit": 7,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Space robotics course in the Robotics Institute.",
+          "evidence": [
+            {
+              "url": "https://mellion.fun/",
+              "type": "official",
+              "date": "2026-12-13",
+              "note": "Already an answer on the live Mellion prompt \"Name a CMU course (number or name)\" (verified there)"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/141kdad/comment/jnhjvjw/",
+              "type": "reddit",
+              "date": "2026-12-14",
+              "note": "r/cmu: 7 posts/comments match (example link)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "18-873 Spacecraft Design-Build-Fly Laboratory",
+          "aliases": [
+            "18-873",
+            "18873",
+            "Spacecraft Design-Build-Fly",
+            "Spacecraft Design Build Fly"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 1,
+            "reddit": 2,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "ECE lab course that builds a spacecraft.",
+          "evidence": [
+            {
+              "url": "https://mellion.fun/",
+              "type": "official",
+              "date": "2026-12-13",
+              "note": "Already an answer on the live Mellion prompt \"Name a CMU course (number or name)\" (verified there)"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1kcn0dn/comment/mqhn72h/",
+              "type": "reddit",
+              "date": "2026-12-14",
+              "note": "r/cmu: 2 posts/comments match (example link)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "33-431 Stars and Black Holes",
+          "aliases": [
+            "33-431",
+            "33431",
+            "Stars and Black Holes"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Upper-level astrophysics course.",
+          "evidence": [
+            {
+              "url": "https://mellion.fun/",
+              "type": "official",
+              "date": "2026-12-13",
+              "note": "Already an answer on the live Mellion prompt \"Name a CMU course (number or name)\" (verified there)"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/11thoo3/comment/jclg2r9/",
+              "type": "reddit",
+              "date": "2026-12-14",
+              "note": "r/cmu: 1 posts/comments match (example link)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Ad Astra",
+          "aliases": [
+            "Ad Astra Carnival"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "The 2022 Spring Carnival theme: Latin for \"to the stars\".",
+          "evidence": [
+            {
+              "url": "https://www.springcarnival.org/pastThemes.shtml",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Spring Carnival Committee list of past themes"
+            },
+            {
+              "url": "https://news.pantheon.cmu.edu/stories/archives/2022/april/stellar-carnival-revives-in-person-tradition",
+              "type": "official",
+              "date": "2022-04",
+              "note": "Carnival 2022: Ad Astra"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "MoonArk",
+          "aliases": [
+            "Moon Ark",
+            "Moon museum",
+            "CMU Moon Ark"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "scotty",
+          "tierRationale": "CMU's tiny \"Moon museum\" of art and objects (begun 2008) launched toward the Moon on Peregrine Mission One on 8 Jan 2024: true, delightful, almost unknown.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/MoonArk",
+              "type": "reference",
+              "date": "2026-12-14",
+              "note": "MoonArk: lunar museum made by Carnegie Mellon; launched 8 Jan 2024 on Astrobotic's Peregrine Mission One (Vulcan Centaur)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "Starbucks",
+          "reason": "Brand name, not a space word"
+        },
+        {
+          "candidate": "Andy",
+          "reason": "Lunar rover, but no space word in the name (on the live robot and x9b Andrew prompts)"
+        },
+        {
+          "candidate": "Kohman Observatory",
+          "reason": "\"Observatory\" is not a space object; on the x9b rooftop prompt"
+        },
+        {
+          "candidate": "Astrobotic",
+          "reason": "Company, not a CMU thing"
+        },
+        {
+          "candidate": "Lunar New Year",
+          "reason": "A holiday, not a CMU name"
+        }
+      ],
+      "rejectedReason": "Merged into x9d-bankmine-outer-space (duplicate), 2026-12-14."
+    }
+  ]
+}

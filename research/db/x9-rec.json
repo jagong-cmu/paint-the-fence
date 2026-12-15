@@ -1,0 +1,3582 @@
+{
+  "category": "x9-rec",
+  "researchedAt": "2026-12-13",
+  "prompts": [
+    {
+      "id": "x9-rec-workout-places",
+      "q": "Name a place on or next to CMU's campus to work out or play sports",
+      "status": "shipped",
+      "existingPrompt": null,
+      "inclusionRule": "A CMU-run gym, pool, court, field, studio or athletics space on the Pittsburgh campus (current, or replaced within the last few years), or an open space right next to campus that students actually use to exercise (Schenley Park, the Oval, Flagstaff, the Cut). Other schools' rec centers are out.",
+      "edgeCases": [
+        "Pitt's rec facilities: rejected (another school).",
+        "Spaces inside the Highmark Center (arena, field house, batting cages) count as separate answers; the building itself is also an answer.",
+        "Squash and racquetball courts kept as two answers: CMU lists them together but students book them separately.",
+        "Dorm fitness rooms: kept as one answer, unverified by name."
+      ],
+      "gem": "Batting cages",
+      "answers": [
+        {
+          "canonical": "CUC Fitness Center",
+          "aliases": [
+            "UC gym",
+            "CUC gym",
+            "Cohon Center gym",
+            "Cohon fitness center",
+            "UC fitness center",
+            "University Center gym",
+            "Cohon gym"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 1,
+            "reddit": 62,
+            "social": 35,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "The default campus gym, constant Sidechat topic.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cohon-university-center/wellness-facilities/index.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Two-story fitness center in the Cohon Center"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12-13",
+              "note": "CMU Sidechat: 29 posts mention it (text count, not all checked by hand)"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/102gh9u/comment/j2t2ivm/",
+              "type": "reddit",
+              "date": "2026-12-13",
+              "note": "r/cmu"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Highmark Center",
+          "aliases": [
+            "Highmark Center for Health, Wellness and Athletics",
+            "Highmark",
+            "HWAC",
+            "Highmark gym",
+            "New gym"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 61,
+            "social": 18,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "New (2024) athletics and wellness building; heavily discussed.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2024/august/highmark-center-to-welcome-campus-community-as-destination-for-well-being",
+              "type": "official",
+              "date": "2024-08",
+              "note": "Opening of the Highmark Center"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12-13",
+              "note": "CMU Sidechat: 9 posts mention it (text count, not all checked by hand)"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/10rkl7k/comment/j6xd9ni/",
+              "type": "reddit",
+              "date": "2026-12-13",
+              "note": "r/cmu"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Tepper Fitness Center",
+          "aliases": [
+            "Tepper gym",
+            "Tepper Quad gym",
+            "Tepper fitness",
+            "Tepper Quad fitness center"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 18,
+            "social": 7,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tryhard",
+          "tierRationale": "The \"insider\" second gym; Sidechat calls it gatekept.",
+          "evidence": [
+            {
+              "url": "https://carnegiemellon.prestosports.com/facilities/hours",
+              "type": "official",
+              "date": "2026",
+              "note": "Recreation hours page lists the Tepper Fitness Center"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12-13",
+              "note": "CMU Sidechat: 7 posts mention it (text count, not all checked by hand)"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/11xxi90/comment/jdcaagp/",
+              "type": "reddit",
+              "date": "2026-12-13",
+              "note": "r/cmu"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Wiegand Gym",
+          "aliases": [
+            "Wiegand",
+            "Wiegand Gymnasium"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 2,
+            "reddit": 13,
+            "social": 10,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Main basketball/volleyball gym in the Cohon Center.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cohon-university-center/wellness-facilities/index.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Wiegand Gym listed"
+            },
+            {
+              "url": "https://thetartan.org/2012/8/27/sports/workout",
+              "type": "studentPress",
+              "date": "2012-08",
+              "note": "Wiegand Gymnasium has two full basketball courts"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12-13",
+              "note": "CMU Sidechat: 3 posts mention it (text count, not all checked by hand)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "CUC Pool",
+          "aliases": [
+            "UC pool",
+            "Cohon pool",
+            "Swimming pool",
+            "Pool",
+            "Swimming and diving pool",
+            "Diving pool",
+            "Lap pool",
+            "Natatorium"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 1,
+            "reddit": 22,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Eight-lane pool and diving well in the Cohon Center.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cohon-university-center/wellness-facilities/index.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Swimming & diving pool"
+            },
+            {
+              "url": "https://thetartan.org/2012/8/27/sports/workout",
+              "type": "studentPress",
+              "date": "2012-08",
+              "note": "\"work out in the UC pool or Skibo\""
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/11lgsd7/comment/jbn6det/",
+              "type": "reddit",
+              "date": "2026-12-13",
+              "note": "r/cmu"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Gesling Stadium",
+          "aliases": [
+            "Gesling",
+            "Football stadium",
+            "Gesling track",
+            "Stadium track",
+            "The track",
+            "Track"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 3,
+            "reddit": 8,
+            "social": 5,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Football/track stadium; students run on the track.",
+          "evidence": [
+            {
+              "url": "https://athletics.cmu.edu/",
+              "type": "official",
+              "date": "2026",
+              "note": "Home venue of Tartans football and track"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1l1e493/comment/mvm89iz/",
+              "type": "reddit",
+              "date": "2026-12-13",
+              "note": "r/cmu: trying to run on the track"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Tennis courts",
+          "aliases": [
+            "Varsity tennis courts",
+            "CMU tennis courts"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 2,
+            "reddit": 17,
+            "social": 2,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Six courts in the middle of campus.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2012/8/27/sports/workout",
+              "type": "studentPress",
+              "date": "2012-08",
+              "note": "\"six tennis courts in the middle of campus that you can reserve\""
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/12alpyn/comment/jet7xhx/",
+              "type": "reddit",
+              "date": "2026-12-13",
+              "note": "r/cmu"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Schenley Park",
+          "aliases": [
+            "Schenley",
+            "Schenley Park trails"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 20,
+            "social": 3,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Where students run, bike and hike next to campus.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/10mkpkh/comment/j63rqii/",
+              "type": "reddit",
+              "date": "2026-12-13",
+              "note": "r/cmu: running and hiking in Schenley"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Skibo Gym",
+          "aliases": [
+            "Skibo",
+            "Skibo Gymnasium",
+            "Field house",
+            "Fieldhouse",
+            "Skibo field house"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 20,
+            "reddit": 3,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Old varsity gym, now the Highmark field house.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2024/august/highmark-center-to-welcome-campus-community-as-destination-for-well-being",
+              "type": "official",
+              "date": "2024-08",
+              "note": "Former Skibo Gym became a modified field house"
+            },
+            {
+              "url": "https://thetartan.org/2012/8/27/sports/workout",
+              "type": "studentPress",
+              "date": "2012-08",
+              "note": "Skibo Gymnasium weight room open to all students"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Squash courts",
+          "aliases": [
+            "Squash court",
+            "Squash"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 5,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Reservable courts in the Cohon Center.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cohon-university-center/wellness-facilities/index.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Squash/racquetball courts"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1c04jrp/comment/kyuqt5k/",
+              "type": "reddit",
+              "date": "2026-12-13",
+              "note": "r/cmu"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Racquetball courts",
+          "aliases": [
+            "Racquetball court",
+            "Racquetball"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 1,
+            "reddit": 2,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Cohon Center courts; one was turned into a dance studio.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cohon-university-center/wellness-facilities/index.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Squash/racquetball courts"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1f3i177/comment/lkozgh8/",
+              "type": "reddit",
+              "date": "2026-12-13",
+              "note": "pilot to turn a racquetball court into a dance studio"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Cycling studio",
+          "aliases": [
+            "Spin studio",
+            "Spin room",
+            "Cycling room"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "GroupX cycling room in the Cohon Center.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cohon-university-center/wellness-facilities/index.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Cycling studio"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Dance studios",
+          "aliases": [
+            "Dance studio",
+            "CUC studios",
+            "Studio space",
+            "GroupX studio",
+            "Morewood multipurpose room"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 4,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Studio space for yoga, dance and GroupX.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cohon-university-center/wellness-facilities/index.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Studio space for cycling, yoga, dance and GroupX"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/12mf9ax/comment/jgagt3y/",
+              "type": "reddit",
+              "date": "2026-12-13",
+              "note": "r/cmu"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Varsity weight room",
+          "aliases": [
+            "Varsity gym",
+            "Athletes weight room"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 13,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Athletes-only; regular students covet it.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2024/august/highmark-center-to-welcome-campus-community-as-destination-for-well-being",
+              "type": "official",
+              "date": "2024-08",
+              "note": "6,000 sq ft varsity weight room"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12-13",
+              "note": "CMU Sidechat: 1 posts mention it (text count, not all checked by hand)"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/11xxi90/comment/jdacmky/",
+              "type": "reddit",
+              "date": "2026-12-13",
+              "note": "r/cmu"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Tepper Arena",
+          "aliases": [
+            "David A. Tepper Arena",
+            "Highmark arena",
+            "Main arena",
+            "Competition arena"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 2,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Highmark main arena, dedicated to David Tepper.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2024/august/highmark-center-to-welcome-campus-community-as-destination-for-well-being",
+              "type": "official",
+              "date": "2024-08",
+              "note": "16,000 sq ft main arena"
+            },
+            {
+              "url": "https://www.instagram.com/",
+              "type": "social",
+              "date": "2026-12-13",
+              "note": "CMU Instagram: \"Highmark | Tepper Arena\" and the arena dedication post"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Schenley Oval",
+          "aliases": [
+            "The Oval",
+            "Schenley Oval Sports Complex",
+            "Oval track"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 6,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Track and fields in Schenley Park.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/135mhhr/comment/jsglc9q/",
+              "type": "reddit",
+              "date": "2026-12-13",
+              "note": "r/cmu"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Flagstaff Hill",
+          "aliases": [
+            "Flagstaff"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 20,
+            "social": 6,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Running hills, frisbee and sledding.",
+          "evidence": [
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12-13",
+              "note": "CMU Sidechat: 3 posts mention it (text count, not all checked by hand)"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/11d5zc4/comment/jgdi75b/",
+              "type": "reddit",
+              "date": "2026-12-13",
+              "note": "r/cmu"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "The Cut",
+          "aliases": [
+            "Cut"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 3,
+            "social": 2,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Pickup volleyball and frisbee.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/100l4o4/comment/j2oltdc/",
+              "type": "reddit",
+              "date": "2026-12-13",
+              "note": "volleyball on the Cut"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Intramural Field",
+          "aliases": [
+            "IM field",
+            "IM fields",
+            "Intramural fields",
+            "Stadium fields"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 4,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Where IM soccer and frisbee are played; known mostly from IM play.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2012/9/10/news/crime",
+              "type": "studentPress",
+              "date": "2012-09",
+              "note": "\"the side of the IM field while he played soccer\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Pickleball courts",
+          "aliases": [
+            "Pickleball court"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 2,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Wiegand was relined for six pickleball courts in 2025.",
+          "evidence": [
+            {
+              "url": "https://carnegiemellon.prestosports.com/recreation/facilities",
+              "type": "official",
+              "date": "2025",
+              "note": "Wiegand floor refurbished and lined for six pickleball courts"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Junction Hollow Trail",
+          "aliases": [
+            "Junction Hollow"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Trail below campus, used by runners and bikers.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1tj162f/comment/on55c3o/",
+              "type": "reddit",
+              "date": "2026-12-13",
+              "note": "r/cmu"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Steam room",
+          "aliases": [
+            "CUC steam room",
+            "Locker room steam room"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Hidden perk in the Cohon Center locker room.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/102gh9u/comment/j2szbgq/",
+              "type": "reddit",
+              "date": "2026-12-13",
+              "note": "\"There's a steam room in the locker room\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Dorm fitness rooms",
+          "aliases": [
+            "Dorm gym",
+            "Residence hall gym",
+            "Fitness room"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 3,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Small gyms in some residence halls.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/13taha4/comment/jm0zvn0/",
+              "type": "reddit",
+              "date": "2026-12-13",
+              "note": "\"some of the dorms have fitness rooms but are very small\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Batting cages",
+          "aliases": [
+            "Batting cage"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 2,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "scotty",
+          "tierRationale": "Two batting cages hide inside the Highmark field house; most students assume CMU has none.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2024/august/highmark-center-to-welcome-campus-community-as-destination-for-well-being",
+              "type": "official",
+              "date": "2024-08",
+              "note": "Modified field house with two batting cages, five 50-meter lanes and a sand pit"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1j1t44j/comment/mfnywd8/",
+              "type": "reddit",
+              "date": "2026-12-13",
+              "note": "r/cmu: one student says there are none at CMU; another describes sneaking into the batting cage"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "Pitt rec center",
+          "reason": "Another school's facility."
+        },
+        {
+          "candidate": "North Gym / Thistle Hall",
+          "reason": "Demolished for the Highmark Center."
+        },
+        {
+          "candidate": "Ascend climbing gym",
+          "reason": "Off campus (a Pittsburgh business), not next to campus."
+        }
+      ]
+    },
+    {
+      "id": "x9-rec-im-sports",
+      "q": "Name an intramural (IM) sport CMU has offered",
+      "status": "shipped",
+      "existingPrompt": null,
+      "inclusionRule": "Any sport, game or event run as a CMU intramural (IM) league or tournament, past or present, including the graduate summer league. Co-rec, 3-person and indoor variants are aliases of the base sport unless they are a distinct contest (3-point shootout, foul shooting).",
+      "edgeCases": [
+        "Co-rec volleyball, three-person volleyball: aliases of Volleyball.",
+        "Indoor soccer and futsal: aliases of Soccer.",
+        "Team call pool: alias of Pool.",
+        "Wiffle ball is from the GSA graduate summer league, not the IM office: kept, single-source.",
+        "Cricket: only a student wishing for it: rejected."
+      ],
+      "gem": "Euchre",
+      "answers": [
+        {
+          "canonical": "Flag football",
+          "aliases": [
+            "Football",
+            "IM football",
+            "Intramural football"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 17,
+            "reddit": 0,
+            "social": 2,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "The marquee fall IM.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2005/9/19/sports/imnews",
+              "type": "studentPress",
+              "date": "2005-9-19",
+              "note": "The Tartan \"IM News\" column (2005-2008): listed in 17 weekly issues"
+            },
+            {
+              "url": "https://www.cmu.edu/admission/campus-experience/activities-and-engagement",
+              "type": "official",
+              "date": "2025",
+              "note": "Admissions: flag football among IM options"
+            },
+            {
+              "url": "https://www.instagram.com/",
+              "type": "social",
+              "date": "2026-12-13",
+              "note": "CMU org Instagram: \"IM Frisbee + Football\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Basketball",
+          "aliases": [
+            "IM basketball",
+            "Intramural basketball",
+            "Hoops",
+            "3-on-3 basketball"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 15,
+            "reddit": 3,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Biggest winter IM.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2005/12/5/sports/imnews",
+              "type": "studentPress",
+              "date": "2005-12-5",
+              "note": "The Tartan \"IM News\" column (2005-2008): listed in 15 weekly issues"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1mhrncj/comment/nvola3m/",
+              "type": "reddit",
+              "date": "2026-12-13",
+              "note": "r/cmu"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Soccer",
+          "aliases": [
+            "IM soccer",
+            "Intramural soccer",
+            "Indoor soccer",
+            "Futsal",
+            "Co-rec soccer"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 33,
+            "reddit": 4,
+            "social": 2,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Outdoor and indoor leagues.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2005/11/21/sports/imnews",
+              "type": "studentPress",
+              "date": "2005-11-21",
+              "note": "The Tartan \"IM News\" column (2005-2008): listed in 33 weekly issues; includes indoor soccer"
+            },
+            {
+              "url": "https://www.cmu.edu/admission/stories/archives/2025/october/my-favorite-club-and-intramural-sports",
+              "type": "official",
+              "date": "2025-10",
+              "note": "Co-ed IM soccer"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1uc6y1w/",
+              "type": "reddit",
+              "date": "2026-12-13",
+              "note": "r/cmu"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Dodgeball",
+          "aliases": [
+            "IM dodgeball"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 10,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tryhard",
+          "tierRationale": "The \"fun\" IM people reach for.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2005/11/21/sports/imnews",
+              "type": "studentPress",
+              "date": "2005-11-21",
+              "note": "The Tartan \"IM News\" column (2005-2008): listed in 9 weekly issues"
+            },
+            {
+              "url": "https://thetartan.org/2014/10/13/sports/baseball",
+              "type": "studentPress",
+              "date": "2014-10",
+              "note": "Baseball team were reigning intramural dodgeball champions"
+            },
+            {
+              "url": "https://www.cmu.edu/admission/campus-experience/activities-and-engagement",
+              "type": "official",
+              "date": "2025",
+              "note": "Admissions lists dodgeball"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Volleyball",
+          "aliases": [
+            "IM volleyball",
+            "Co-rec volleyball",
+            "Three-person volleyball",
+            "3-person volleyball"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 27,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Co-rec and 3-person leagues.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2007/11/19/sports/imnews",
+              "type": "studentPress",
+              "date": "2007-11-19",
+              "note": "The Tartan \"IM News\" column (2005-2008): listed in 27 weekly issues; co-rec and three-person"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Ultimate Frisbee",
+          "aliases": [
+            "Ultimate",
+            "Frisbee",
+            "IM frisbee"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 5,
+            "reddit": 0,
+            "social": 2,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "IM ultimate; a grad department team made the semis.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2006/4/24/sports/imnews",
+              "type": "studentPress",
+              "date": "2006-4-24",
+              "note": "The Tartan \"IM News\" column (2005-2008): listed in 5 weekly issues"
+            },
+            {
+              "url": "https://www.instagram.com/",
+              "type": "social",
+              "date": "2026-12-13",
+              "note": "CMU department Instagram: grad team in the IM Ultimate Frisbee semifinals"
+            },
+            {
+              "url": "https://www.cmu.edu/wellbeing/resources/be-active.html",
+              "type": "official",
+              "date": "2025",
+              "note": "Wellbeing page lists ultimate frisbee"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Softball",
+          "aliases": [
+            "Co-rec softball",
+            "IM softball"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 11,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Spring IM.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2006/3/27/sports/imnews",
+              "type": "studentPress",
+              "date": "2006-3-27",
+              "note": "The Tartan \"IM News\" column (2005-2008): listed in 11 weekly issues"
+            },
+            {
+              "url": "https://www.cmu.edu/admission/campus-experience/activities-and-engagement",
+              "type": "official",
+              "date": "2025",
+              "note": "Admissions lists softball"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Tennis",
+          "aliases": [
+            "IM tennis",
+            "Intramural tennis"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 37,
+            "reddit": 2,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Singles/doubles IM; r/cmu asks how to join.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2005/12/5/sports/imnews",
+              "type": "studentPress",
+              "date": "2005-12-5",
+              "note": "The Tartan \"IM News\" column (2005-2008): listed in 37 weekly issues"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1kgkdmg/",
+              "type": "reddit",
+              "date": "2026-12-13",
+              "note": "How do you join the intramural tennis team"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Badminton",
+          "aliases": [
+            "Co-rec badminton",
+            "Team badminton",
+            "IM badminton"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 31,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Co-rec and team badminton every fall.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2005/12/5/sports/imnews",
+              "type": "studentPress",
+              "date": "2005-12-5",
+              "note": "The Tartan \"IM News\" column (2005-2008): listed in 31 weekly issues"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Water polo",
+          "aliases": [
+            "Inner-tube water polo",
+            "Innertube water polo",
+            "Inner tube water polo",
+            "IM water polo"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 20,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Inner-tube water polo is a CMU admissions talking point.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2005/9/19/sports/imnews",
+              "type": "studentPress",
+              "date": "2005-9-19",
+              "note": "The Tartan \"IM News\" column (2005-2008): listed in 20 weekly issues"
+            },
+            {
+              "url": "https://www.cmu.edu/admission/campus-experience/activities-and-engagement",
+              "type": "official",
+              "date": "2025",
+              "note": "Admissions lists inner-tube water polo"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Kickball",
+          "aliases": [
+            "Co-rec kickball",
+            "IM kickball"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 2,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Co-rec spring tournament; also grad summer league.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2006/5/1/sports/imnews",
+              "type": "studentPress",
+              "date": "2006-5-1",
+              "note": "The Tartan \"IM News\" column (2005-2008): listed in 2 weekly issues; co-rec kickball tournament on the stadium fields"
+            },
+            {
+              "url": "https://www.cmu.edu/wellbeing/resources/be-active.html",
+              "type": "official",
+              "date": "2025",
+              "note": "Wellbeing page lists kickball"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Floor hockey",
+          "aliases": [
+            "IM floor hockey"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 16,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Played upstairs in old Skibo Gym.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2005/12/5/sports/imnews",
+              "type": "studentPress",
+              "date": "2005-12-5",
+              "note": "The Tartan \"IM News\" column (2005-2008): listed in 15 weekly issues"
+            },
+            {
+              "url": "https://thetartan.org/2012/8/27/sports/workout",
+              "type": "studentPress",
+              "date": "2012-08",
+              "note": "\"an area on the second floor where intramural floor hockey is played\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Table tennis",
+          "aliases": [
+            "Ping pong",
+            "Team table tennis",
+            "IM table tennis"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 22,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Team table tennis league.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2005/12/5/sports/imnews",
+              "type": "studentPress",
+              "date": "2005-12-5",
+              "note": "The Tartan \"IM News\" column (2005-2008): listed in 22 weekly issues"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Racquetball",
+          "aliases": [
+            "IM racquetball"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 16,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Fall racquetball league.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2005/11/21/sports/imnews",
+              "type": "studentPress",
+              "date": "2005-11-21",
+              "note": "The Tartan \"IM News\" column (2005-2008): listed in 16 weekly issues"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Bowling",
+          "aliases": [
+            "IM bowling"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 20,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Bowling league.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2005/11/21/sports/imnews",
+              "type": "studentPress",
+              "date": "2005-11-21",
+              "note": "The Tartan \"IM News\" column (2005-2008): listed in 20 weekly issues"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Chess",
+          "aliases": [
+            "IM chess"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 11,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Chess is an IM sport at CMU.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2005/11/21/sports/imnews",
+              "type": "studentPress",
+              "date": "2005-11-21",
+              "note": "The Tartan \"IM News\" column (2005-2008): listed in 11 weekly issues"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Spikeball",
+          "aliases": [
+            "Roundnet",
+            "IM spikeball"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Newer IM named in a 2025 admissions story.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/admission/stories/archives/2025/october/my-favorite-club-and-intramural-sports",
+              "type": "official",
+              "date": "2025-10",
+              "note": "\"Spike ball\" next on the writer's IM list"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Swimming",
+          "aliases": [
+            "Swim meet",
+            "IM swim meet"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 8,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Annual IM swim meet.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2006/4/10/sports/imnews",
+              "type": "studentPress",
+              "date": "2006-4-10",
+              "note": "The Tartan \"IM News\" column (2005-2008): listed in 8 weekly issues"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Track",
+          "aliases": [
+            "Track meet",
+            "IM track meet",
+            "Track and field"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 7,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Spring IM track meet.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2006/4/10/sports/imnews",
+              "type": "studentPress",
+              "date": "2006-4-10",
+              "note": "The Tartan \"IM News\" column (2005-2008): listed in 7 weekly issues"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Golf",
+          "aliases": [
+            "IM golf"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 7,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Spring golf event.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2006/4/17/sports/imnews",
+              "type": "studentPress",
+              "date": "2006-4-17",
+              "note": "The Tartan \"IM News\" column (2005-2008): listed in 7 weekly issues"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Squash",
+          "aliases": [
+            "IM squash"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 4,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Short squash league.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2006/4/10/sports/imnews",
+              "type": "studentPress",
+              "date": "2006-4-10",
+              "note": "The Tartan \"IM News\" column (2005-2008): listed in 4 weekly issues"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Cross country",
+          "aliases": [
+            "IM cross country",
+            "XC"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 4,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "One-day IM race.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2006/10/16/sports/imnews",
+              "type": "studentPress",
+              "date": "2006-10-16",
+              "note": "The Tartan \"IM News\" column (2005-2008): listed in 4 weekly issues"
+            },
+            {
+              "url": "https://www.cmu.edu/admission/campus-experience/activities-and-engagement",
+              "type": "official",
+              "date": "2025",
+              "note": "Admissions lists cross country"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Darts",
+          "aliases": [
+            "IM darts"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 9,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Part of the fall table-games block.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2006/10/30/sports/imnews",
+              "type": "studentPress",
+              "date": "2006-10-30",
+              "note": "The Tartan \"IM News\" column (2005-2008): listed in 9 weekly issues"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Foosball",
+          "aliases": [
+            "IM foosball",
+            "Table soccer"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 17,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Foosball league with playoffs.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2005/11/21/sports/imnews",
+              "type": "studentPress",
+              "date": "2005-11-21",
+              "note": "The Tartan \"IM News\" column (2005-2008): listed in 17 weekly issues"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Pool",
+          "aliases": [
+            "Billiards",
+            "Team call pool",
+            "IM pool"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 23,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "\"Team call pool\" league.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2005/11/21/sports/imnews",
+              "type": "studentPress",
+              "date": "2005-11-21",
+              "note": "The Tartan \"IM News\" column (2005-2008): listed in 23 weekly issues; \"Pool and Table Tennis\", \"Team Call Pool\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Foul shooting",
+          "aliases": [
+            "Free throws",
+            "Free throw contest",
+            "Foul shooting contest"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 6,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "One-night basketball contest.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2006/3/27/sports/imnews",
+              "type": "studentPress",
+              "date": "2006-3-27",
+              "note": "The Tartan \"IM News\" column (2005-2008): listed in 6 weekly issues"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Three-point shootout",
+          "aliases": [
+            "3-point shootout",
+            "Three point shootout",
+            "3-point contest"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 4,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Paired with foul shooting.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2006/3/27/sports/imnews",
+              "type": "studentPress",
+              "date": "2006-3-27",
+              "note": "The Tartan \"IM News\" column (2005-2008): listed in 4 weekly issues"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Spades",
+          "aliases": [
+            "IM spades"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 9,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "A card game run as an IM league.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2005/11/21/sports/imnews",
+              "type": "studentPress",
+              "date": "2005-11-21",
+              "note": "The Tartan \"IM News\" column (2005-2008): listed in 9 weekly issues; \"Foosball, Table Tennis, Team Call Pool, Spades, Darts\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Fencing",
+          "aliases": [
+            "IM fencing"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 3,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "One-night tournament in the Arena Room.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2007/4/16/sports/imnews",
+              "type": "studentPress",
+              "date": "2007-4-16",
+              "note": "The Tartan \"IM News\" column (2005-2008): listed in 3 weekly issues; \"intramural fencing tournament ... in the Arena Room\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Wiffle ball",
+          "aliases": [
+            "Whiffle ball",
+            "Wiffleball"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "GSA graduate summer league sport.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/stugov/gsa/Upcoming-Events/sports.html",
+              "type": "official",
+              "date": "2026",
+              "note": "GSA Summer Sports League: soccer, football, wiffle ball, kickball, volleyball, ultimate"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Euchre",
+          "aliases": [
+            "IM euchre"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 4,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "scotty",
+          "tierRationale": "The card game euchre ran as a scheduled IM league with playoffs; almost nobody would guess a card game.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2006/4/10/sports/imnews",
+              "type": "studentPress",
+              "date": "2006-4-10",
+              "note": "The Tartan \"IM News\" column (2005-2008): listed in 4 weekly issues; \"Euchre — Playoffs will be posted Tuesday at noon\"; \"Euchre — Schedules are available in the IM Office\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "Cricket",
+          "reason": "Only a student proposing an IM cricket league on r/cmu; cricket is a club sport."
+        },
+        {
+          "candidate": "Quadball / Quidditch",
+          "reason": "Club, not IM."
+        }
+      ]
+    },
+    {
+      "id": "x9-rec-highmark-center",
+      "q": "Name something inside CMU's Highmark Center (health, wellness and athletics)",
+      "status": "shipped",
+      "existingPrompt": null,
+      "inclusionRule": "A named space, service, feature or fixture inside (or on the roof of) the Highmark Center for Health, Wellness and Athletics, opened 2024, as listed by CMU or as students call it.",
+      "edgeCases": [
+        "UHS and CaPS count: both moved into the building.",
+        "Skibo Gym counts as the field house now inside the complex.",
+        "Buggy markers on the sidewalk outside: outside the building, rejected."
+      ],
+      "gem": "Rohr Intercollegiate Golf Training Facility",
+      "answers": [
+        {
+          "canonical": "University Health Services",
+          "aliases": [
+            "UHS",
+            "Health Services",
+            "Health center",
+            "Student health"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 53,
+            "social": 3,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Everyone goes to UHS; the clinic is on the third floor.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2024/august/highmark-center-to-welcome-campus-community-as-destination-for-well-being",
+              "type": "official",
+              "date": "2024-08",
+              "note": "UHS clinic, third floor"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/12a4i9m/comment/jes6j33/",
+              "type": "reddit",
+              "date": "2026-12-13",
+              "note": "r/cmu"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Counseling and Psychological Services",
+          "aliases": [
+            "CaPS",
+            "Counseling center",
+            "Counseling"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 130,
+            "social": 13,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "The CaPS suite is in the building.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2024/august/highmark-center-to-welcome-campus-community-as-destination-for-well-being",
+              "type": "official",
+              "date": "2024-08",
+              "note": "CaPS suite with counseling rooms, group room and quiet room"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12-13",
+              "note": "CMU Sidechat: 8 posts mention it (text count, not all checked by hand)"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/10bf59p/comment/j4dydjj/",
+              "type": "reddit",
+              "date": "2026-12-13",
+              "note": "r/cmu"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Shake Smart",
+          "aliases": [
+            "ShakeSmart",
+            "Smoothie shop"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 11,
+            "social": 14,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tryhard",
+          "tierRationale": "Smoothie spot students know (there is also one in the CUC).",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2024/august/highmark-center-to-welcome-campus-community-as-destination-for-well-being",
+              "type": "official",
+              "date": "2024-08",
+              "note": "Shake Smart location, second floor"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12-13",
+              "note": "CMU Sidechat: 7 posts mention it (text count, not all checked by hand)"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1hehyas/comment/m24n56n/",
+              "type": "reddit",
+              "date": "2026-12-13",
+              "note": "r/cmu"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Tepper Arena",
+          "aliases": [
+            "David A. Tepper Arena",
+            "Main arena",
+            "Arena",
+            "Competition arena",
+            "Basketball arena"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 2,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Home of Tartans basketball and volleyball.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2024/august/highmark-center-to-welcome-campus-community-as-destination-for-well-being",
+              "type": "official",
+              "date": "2024-08",
+              "note": "16,000 sq ft main arena, ~1,000 seats"
+            },
+            {
+              "url": "https://www.instagram.com/",
+              "type": "social",
+              "date": "2026-12-13",
+              "note": "CMU Instagram: dedication of David A. Tepper Arena"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Gym",
+          "aliases": [
+            "Auxiliary gym",
+            "Gymnasium",
+            "Practice gym"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "8,000 sq ft second gymnasium.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2024/august/highmark-center-to-welcome-campus-community-as-destination-for-well-being",
+              "type": "official",
+              "date": "2024-08",
+              "note": "8,000 sq ft gymnasium"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12-13",
+              "note": "CMU Sidechat: 1 posts mention it (text count, not all checked by hand)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Varsity weight room",
+          "aliases": [
+            "Weight room",
+            "Varsity gym"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 13,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Athletes-only, envied on Sidechat.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2024/august/highmark-center-to-welcome-campus-community-as-destination-for-well-being",
+              "type": "official",
+              "date": "2024-08",
+              "note": "6,000 sq ft varsity weight room"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12-13",
+              "note": "CMU Sidechat: 1 posts mention it (text count, not all checked by hand)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Field house",
+          "aliases": [
+            "Fieldhouse",
+            "Skibo Gym",
+            "Skibo",
+            "Skibo field house"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 2,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Old Skibo Gym turned into a field house.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2024/august/highmark-center-to-welcome-campus-community-as-destination-for-well-being",
+              "type": "official",
+              "date": "2024-08",
+              "note": "Modified field house in former Skibo Gym"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Locker rooms",
+          "aliases": [
+            "Locker room",
+            "Team locker rooms"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Each team got its own.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2024/august/highmark-center-to-welcome-campus-community-as-destination-for-well-being",
+              "type": "official",
+              "date": "2024-08",
+              "note": "Each team has its own locker room"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Batting cages",
+          "aliases": [
+            "Batting cage"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 2,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Two cages in the field house.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2024/august/highmark-center-to-welcome-campus-community-as-destination-for-well-being",
+              "type": "official",
+              "date": "2024-08",
+              "note": "Two batting cages in the field house"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Sprint lanes",
+          "aliases": [
+            "50-meter lanes",
+            "Running lanes",
+            "Indoor track"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Five 50 m lanes in the field house.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2024/august/highmark-center-to-welcome-campus-community-as-destination-for-well-being",
+              "type": "official",
+              "date": "2024-08",
+              "note": "Five 50-meter lanes"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Sand pit",
+          "aliases": [
+            "Long jump pit",
+            "Jump pit"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Indoor jumping pit.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2024/august/highmark-center-to-welcome-campus-community-as-destination-for-well-being",
+              "type": "official",
+              "date": "2024-08",
+              "note": "A sand pit in the field house"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Interfaith room",
+          "aliases": [
+            "Interfaith space",
+            "Prayer room",
+            "Meditation room"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Circular first-floor room.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2024/august/highmark-center-to-welcome-campus-community-as-destination-for-well-being",
+              "type": "official",
+              "date": "2024-08",
+              "note": "Circular interfaith room, first floor"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Ablution rooms",
+          "aliases": [
+            "Ablution room",
+            "Wudu room",
+            "Foot-washing room"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Two ablution rooms in the Buncher Suite.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2024/august/highmark-center-to-welcome-campus-community-as-destination-for-well-being",
+              "type": "official",
+              "date": "2024-08",
+              "note": "Two ablution rooms"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Contemplation nooks",
+          "aliases": [
+            "Contemplation nook",
+            "Quiet nooks"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Four nooks on the first floor.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2024/august/highmark-center-to-welcome-campus-community-as-destination-for-well-being",
+              "type": "official",
+              "date": "2024-08",
+              "note": "Four contemplation nooks"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Posner Family Wellness Garden",
+          "aliases": [
+            "Rooftop garden",
+            "Wellness garden",
+            "Roof garden",
+            "Posner garden"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Open-air rooftop garden.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2024/august/highmark-center-to-welcome-campus-community-as-destination-for-well-being",
+              "type": "official",
+              "date": "2024-08",
+              "note": "Rooftop Posner Family Wellness Garden"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Hoplamazian Family Well-Being Lab",
+          "aliases": [
+            "Well-Being Lab",
+            "Wellbeing lab"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Wellness programming space, first floor.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2024/august/highmark-center-to-welcome-campus-community-as-destination-for-well-being",
+              "type": "official",
+              "date": "2024-08",
+              "note": "Hoplamazian Family Well-Being Lab"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Coulter Sports Medicine Suite",
+          "aliases": [
+            "Sports medicine",
+            "Athletic training room",
+            "Training room"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Athletic trainers' suite.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2024/august/highmark-center-to-welcome-campus-community-as-destination-for-well-being",
+              "type": "official",
+              "date": "2024-08",
+              "note": "Coulter Sports Medicine Suite"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Athletics Hall of Fame",
+          "aliases": [
+            "Hall of Fame",
+            "Hall of Fame screens"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Interactive Hall of Fame screens, second floor.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2024/august/highmark-center-to-welcome-campus-community-as-destination-for-well-being",
+              "type": "official",
+              "date": "2024-08",
+              "note": "Athletics Hall of Fame interactive screens"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Trophy case",
+          "aliases": [
+            "Trophies"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "In the athletics reception area.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2024/august/highmark-center-to-welcome-campus-community-as-destination-for-well-being",
+              "type": "official",
+              "date": "2024-08",
+              "note": "Athletics reception with trophy case"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Block-Kelley Tartan Room",
+          "aliases": [
+            "Tartan Room",
+            "Highmark 202"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Second-floor event room clubs book.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2024/august/highmark-center-to-welcome-campus-community-as-destination-for-well-being",
+              "type": "official",
+              "date": "2024-08",
+              "note": "Block-Kelley Tartan Room"
+            },
+            {
+              "url": "https://www.instagram.com/",
+              "type": "social",
+              "date": "2026-12-13",
+              "note": "CMU club Instagram: meeting in \"Highmark 202, Tartan Room\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Varsity athletes lounge",
+          "aliases": [
+            "Athletes lounge",
+            "Athlete lounge"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Built with salvaged Skibo floor.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2024/august/highmark-center-to-welcome-campus-community-as-destination-for-well-being",
+              "type": "official",
+              "date": "2024-08",
+              "note": "Varsity athletes lounge using salvaged Skibo floor"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Covered bike storage",
+          "aliases": [
+            "Bike storage",
+            "Bike room"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Second floor.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2024/august/highmark-center-to-welcome-campus-community-as-destination-for-well-being",
+              "type": "official",
+              "date": "2024-08",
+              "note": "Covered bike storage"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Pharmacy lockers",
+          "aliases": [
+            "Pharmaceutical lockers",
+            "Prescription lockers"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "UHS pickup lockers in the Health Lobby.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2024/august/highmark-center-to-welcome-campus-community-as-destination-for-well-being",
+              "type": "official",
+              "date": "2024-08",
+              "note": "Health Lobby with pharmaceutical lockers"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Copper wall",
+          "aliases": [
+            "Copper feature wall",
+            "Copper fascia",
+            "North Gym copper wall"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Made from the demolished North Gym and Thistle Hall.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2024/august/highmark-center-to-welcome-campus-community-as-destination-for-well-being",
+              "type": "official",
+              "date": "2024-08",
+              "note": "Salvaged copper fascia of North Gym and Thistle Hall forms an interior wall"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Rohr Intercollegiate Golf Training Facility",
+          "aliases": [
+            "Golf training facility",
+            "Golf simulator",
+            "Golf bays",
+            "Rohr golf",
+            "Indoor golf"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "scotty",
+          "tierRationale": "A three-bay indoor golf training facility on the second floor: true, specific, and almost nobody knows it.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2024/august/highmark-center-to-welcome-campus-community-as-destination-for-well-being",
+              "type": "official",
+              "date": "2024-08",
+              "note": "\"Rohr Intercollegiate Golf Training Facility\" (second floor, three bays)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "Bronze Buggy markers",
+          "reason": "On the sidewalk outside, not inside."
+        },
+        {
+          "candidate": "Climbing wall",
+          "reason": "The building has none."
+        },
+        {
+          "candidate": "Pool",
+          "reason": "The pool is in the Cohon Center."
+        }
+      ]
+    },
+    {
+      "id": "x9-rec-cut-expansion",
+      "q": "Name something you'd see on the Cut or the Mall",
+      "status": "shipped",
+      "existingPrompt": "Name something you'd see on the Cut or the Mall",
+      "inclusionRule": "As the live prompt. Adds the outdoor-recreation answers (what students do on the Cut when it is nice) the live list is missing; fills its empty upper tier.",
+      "edgeCases": [
+        "Sledding is on Flagstaff Hill and the Gates hill, not the Cut: left out.",
+        "Snowmen already on the live list."
+      ],
+      "gem": null,
+      "answers": [
+        {
+          "canonical": "Frisbee",
+          "aliases": [
+            "Ultimate frisbee",
+            "People throwing a frisbee",
+            "Ultimate"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Classic quad activity.",
+          "evidence": [
+            {
+              "url": "https://www.instagram.com/",
+              "type": "social",
+              "date": "2026-12-13",
+              "note": "Captured CMU Instagram confessions page: people playing frisbee on the Cut"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Spikeball",
+          "aliases": [
+            "Roundnet"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "\"spikeball galore\" in spring.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2022/4/25/forum/summer-break",
+              "type": "studentPress",
+              "date": "2022-04",
+              "note": "\"With spikeball galore and hammocks by the tennis courts\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Picnics",
+          "aliases": [
+            "Picnic",
+            "Picnic blankets",
+            "Picnic tables",
+            "Midnight picnic"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 2,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Picnic blankets and tables on nice days.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1bggtku/comment/kv7gyul/",
+              "type": "reddit",
+              "date": "2026-12-13",
+              "note": "\"always people playing games on the Cut, sitting at picnic tables\""
+            },
+            {
+              "url": "https://thetartan.org/2023/11/6/pillbox/twentyone",
+              "type": "studentPress",
+              "date": "2023-11",
+              "note": "\"Plan a midnight picnic ... on the Cut\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "People studying outside",
+          "aliases": [
+            "Studying",
+            "Reading",
+            "Doing homework",
+            "People on laptops"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Homework on the grass.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2007/2/26/news/bikes",
+              "type": "studentPress",
+              "date": "2007-02",
+              "note": "\"relax, read a book, or do homework on the cut\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Hammocks",
+          "aliases": [
+            "Hammock",
+            "People in hammocks"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 2,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Strung between trees by the tennis courts and Donner.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2022/4/25/forum/summer-break",
+              "type": "studentPress",
+              "date": "2022-04",
+              "note": "hammocks by the tennis courts"
+            },
+            {
+              "url": "https://thetartan.org/2014/11/3/news/criminals",
+              "type": "studentPress",
+              "date": "2014-11",
+              "note": "Donner House lawn hammock"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Lawn games",
+          "aliases": [
+            "People playing games",
+            "Cornhole"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Assorted games on the Cut.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1bggtku/comment/kv7gyul/",
+              "type": "reddit",
+              "date": "2026-12-13",
+              "note": "\"there are always people playing games on the Cut\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Bagpiper",
+          "aliases": [
+            "Bagpipes",
+            "Bagpipers",
+            "Piper"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 3,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Bagpipers practicing on campus are a Sidechat staple.",
+          "evidence": [
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12-13",
+              "note": "CMU Sidechat: 3 posts mention it (text count, not all checked by hand)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Kites",
+          "aliases": [
+            "Kite",
+            "Kite flying"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Clubs host kite days.",
+          "evidence": [
+            {
+              "url": "https://www.instagram.com/",
+              "type": "social",
+              "date": "2026-12-13",
+              "note": "CMU org Instagram: \"kites and crepes\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Slackline",
+          "aliases": [
+            "Slacklining",
+            "Slackliners"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "There is a Slackline Club; lines go up between trees.",
+          "evidence": [
+            {
+              "url": "https://tartanconnect.cmu.edu/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "TartanConnect club directory lists \"Slackline Club\""
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/t666qt/",
+              "type": "reddit",
+              "date": "2026-12-13",
+              "note": "r/cmu"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Police dog demonstration",
+          "aliases": [
+            "K9 demo",
+            "Police dogs"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Emergency Awareness Day on the Cut.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2010/10/25/news/fire",
+              "type": "studentPress",
+              "date": "2010-10",
+              "note": "Two police dog demonstrations on the Cut at Emergency Awareness Day"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "Sledding",
+          "reason": "Happens on Flagstaff Hill and the Gates hill, not the Cut."
+        }
+      ]
+    },
+    {
+      "id": "x9-rec-hobby-clubs-expansion",
+      "q": "Name a CMU club for a game, hobby, craft or fandom",
+      "status": "shipped",
+      "existingPrompt": "Name a CMU club for a game, hobby, craft or fandom",
+      "inclusionRule": "As the live prompt: current TartanConnect clubs whose purpose is a game, hobby, craft or fandom. These are on TartanConnect but missing from the live list.",
+      "edgeCases": [
+        "Sports clubs (Pool Club, Slackline) are left to the sport prompt.",
+        "Music groups are left to the music prompt."
+      ],
+      "gem": null,
+      "answers": [
+        {
+          "canonical": "Social Deduction Club",
+          "aliases": [
+            "Social Deduction",
+            "Mafia club",
+            "Werewolf club"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Mafia/Werewolf-style games; mafia nights come up on Sidechat.",
+          "evidence": [
+            {
+              "url": "https://tartanconnect.cmu.edu/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "TartanConnect club directory lists \"Social Deduction Club\""
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12-13",
+              "note": "CMU Sidechat: 21 posts mention it (text count, not all checked by hand)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Yarnivores",
+          "aliases": [
+            "Knitting club",
+            "Crochet club"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 63,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Knitting and crochet; crochet is a frequent r/cmu topic.",
+          "evidence": [
+            {
+              "url": "https://tartanconnect.cmu.edu/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "TartanConnect club directory lists \"Yarnivores\""
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1243dja/comment/je0msha/",
+              "type": "reddit",
+              "date": "2026-12-13",
+              "note": "crochet on r/cmu"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "CMU Explorers Club",
+          "aliases": [
+            "Explorers Club",
+            "Explorers",
+            "CMUX"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Hiking, camping and outdoor trips.",
+          "evidence": [
+            {
+              "url": "https://tartanconnect.cmu.edu/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "TartanConnect club directory lists \"CMU Explorers Club\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Witchcraft@CMU",
+          "aliases": [
+            "Witchcraft",
+            "Witchcraft club"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "On TartanConnect.",
+          "evidence": [
+            {
+              "url": "https://tartanconnect.cmu.edu/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "TartanConnect club directory lists \"Witchcraft@CMU\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Artist Alley Club",
+          "aliases": [
+            "Artist Alley"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Fan-art and convention artists.",
+          "evidence": [
+            {
+              "url": "https://tartanconnect.cmu.edu/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "TartanConnect club directory lists \"Artist Alley Club\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "CMU Fishing Club",
+          "aliases": [
+            "Fishing Club",
+            "Fishing"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "On TartanConnect.",
+          "evidence": [
+            {
+              "url": "https://tartanconnect.cmu.edu/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "TartanConnect club directory lists \"CMU Fishing Club\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Carnegie Tech Radio Club",
+          "aliases": [
+            "Radio Club",
+            "Ham radio club",
+            "W3VC",
+            "Amateur radio club"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Ham radio, callsign W3VC.",
+          "evidence": [
+            {
+              "url": "https://tartanconnect.cmu.edu/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "TartanConnect club directory lists \"Carnegie Tech Radio Club\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "The Flying Club",
+          "aliases": [
+            "Flying Club"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Aviation hobby club.",
+          "evidence": [
+            {
+              "url": "https://tartanconnect.cmu.edu/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "TartanConnect club directory lists \"The Flying Club\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Automotive Mechanic Club",
+          "aliases": [
+            "Car club",
+            "Automotive club"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Working on cars.",
+          "evidence": [
+            {
+              "url": "https://tartanconnect.cmu.edu/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "TartanConnect club directory lists \"Automotive Mechanic Club\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Pickled Arts",
+          "aliases": [],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Crafts and maker activities club.",
+          "evidence": [
+            {
+              "url": "https://tartanconnect.cmu.edu/",
+              "type": "official",
+              "date": "2026-12",
+              "note": "TartanConnect club directory lists \"Pickled Arts\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": []
+    }
+  ]
+}

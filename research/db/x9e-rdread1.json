@@ -1,0 +1,4573 @@
+{
+  "category": "x9e-rdread1",
+  "researchedAt": "2026-12-14",
+  "prompts": [
+    {
+      "id": "x9e-rdread1-2020",
+      "q": "Name something that happened at CMU in 2020",
+      "status": "rejected",
+      "existingPrompt": null,
+      "inclusionRule": "An event, announcement, controversy, opening, closing or milestone at or about CMU (Pittsburgh) dated January-December 2020.",
+      "edgeCases": [
+        "Generic pandemic life (masks, Zoom, quarantine) belongs to the COVID-years prompt; only CMU milestones dated to 2020 count here (classes going remote in March, Carnival cancelled, the spring Pass/No Pass option, the virtual Commencement).",
+        "National events count only where they hit CMU directly (the July 2020 ICE rule for international students); the protests themselves do not.",
+        "Alumni news counts only when it is a 2020 event (Industry premiered on HBO in November 2020).",
+        "Private students involved in incidents are never named."
+      ],
+      "gem": "Keller's conjecture solved",
+      "answers": [
+        {
+          "canonical": "Classes went online (March 2020)",
+          "aliases": [
+            "Classes moved online",
+            "Classes went remote",
+            "Remote classes",
+            "Online classes",
+            "Zoom University",
+            "Everything went online",
+            "Campus closed"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 7,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "First thing most students would say.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/fh3qpi/",
+              "type": "reddit",
+              "date": "2020-03",
+              "note": "ALL CMU CLASSES TO GO REMOTE"
+            },
+            {
+              "url": "https://thetartan.org/2020/6/4/pillbox/zoom",
+              "type": "studentPress",
+              "date": "2020-08",
+              "note": "Tartan: CMU moved classes online in spring 2020"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Spring Carnival 2020 cancelled",
+          "aliases": [
+            "Carnival cancelled",
+            "Carnival was cancelled",
+            "No Carnival",
+            "Spring Carnival cancelled",
+            "Virtual Carnival"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 2,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "First thing most students would say.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/fhsr4p/",
+              "type": "reddit",
+              "date": "2020-03",
+              "note": "CMU cancels Spring Carnival 2020 amid coronavirus concerns"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Richard Grenell hired at IPS",
+          "aliases": [
+            "Grenell",
+            "Richard Grenell",
+            "Ric Grenell",
+            "Grenell controversy",
+            "Grenell hired"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 35,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tryhard",
+          "tierRationale": "The clever answer people reach for.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2020/10/5/news/grenell-milk",
+              "type": "studentPress",
+              "date": "2020-10",
+              "note": "Grenell makes first appearance at IPS debate"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/h8z8xf/",
+              "type": "reddit",
+              "date": "2020-06",
+              "note": "Richard Grenell appointed IPS senior fellow; students object"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Pass/No Pass option for spring 2020",
+          "aliases": [
+            "Pass/fail",
+            "Pass/No Pass",
+            "Pass fail option",
+            "P/NP",
+            "Optional pass/fail"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 10,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Known to most students who were around or follow campus news.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/fii1be/",
+              "type": "reddit",
+              "date": "2020-03",
+              "note": "Petition and new interim grading policy: choose which courses go pass/fail"
+            },
+            {
+              "url": "https://thetartan.org/2020/11/1/forum/pass-fail",
+              "type": "studentPress",
+              "date": "2020-11",
+              "note": "Tartan on pandemic pass/fail grading"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Black Lives Matter Fence vandalized",
+          "aliases": [
+            "BLM Fence vandalized",
+            "All Lives Matter on the Fence",
+            "Fence vandalized",
+            "Black Lives Matter Fence",
+            "BLM Fence"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 11,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Known to most students who were around or follow campus news.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2020/8/30/news/fence-vandal",
+              "type": "studentPress",
+              "date": "2020-09",
+              "note": "Students take back the Fence after vandals change it to read \"All Lives Matter\""
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/ikkyxs/",
+              "type": "reddit",
+              "date": "2020-09",
+              "note": "r/cmu: 11 posts/comments mention Black Lives Matter Fence vandalized (local corpus)"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12-14",
+              "note": "CMU Sidechat/social corpus: 1 posts mention Black Lives Matter Fence vandalized"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Fence painted for Kobe Bryant",
+          "aliases": [
+            "Kobe Fence",
+            "Kobe Bryant memorial",
+            "Kobe Bryant Fence",
+            "Kobe"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Known to most students who were around or follow campus news.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/euohk9/",
+              "type": "reddit",
+              "date": "2020-01",
+              "note": "Fence painted in honor of Kobe Bryant"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Virtual Commencement",
+          "aliases": [
+            "Online commencement",
+            "Commencement on Zoom",
+            "Virtual graduation",
+            "Zoom graduation"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Known to most students who were around or follow campus news.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/hboyb9/",
+              "type": "reddit",
+              "date": "2020-06",
+              "note": "r/cmu: 1 posts/comments mention Virtual Commencement (local corpus)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Hybrid fall semester",
+          "aliases": [
+            "Hybrid semester",
+            "Fall 2020 hybrid",
+            "Hybrid model",
+            "Hybrid fall"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 11,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Known to most students who were around or follow campus news.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/gjuz83/",
+              "type": "reddit",
+              "date": "2020-05",
+              "note": "r/cmu: 11 posts/comments mention Hybrid fall semester (local corpus)"
+            },
+            {
+              "url": "https://www.instagram.com/",
+              "type": "social",
+              "date": "2026-12-14",
+              "note": "CMU org Instagram/LinkedIn corpus: 1 posts mention Hybrid fall semester"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Staff layoffs and furloughs",
+          "aliases": [
+            "Layoffs",
+            "Furloughs",
+            "Staff layoffs",
+            "Heinz layoffs",
+            "Hiring freeze"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 42,
+            "social": 4,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Known, but few would think of it under time pressure.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/hcoihz/",
+              "type": "reddit",
+              "date": "2020-06",
+              "note": "Staff Layoffs and Furloughs thread"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12-14",
+              "note": "CMU Sidechat/social corpus: 4 posts mention Staff layoffs and furloughs"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Fall sports cancelled",
+          "aliases": [
+            "Fall athletics cancelled",
+            "No fall sports",
+            "Athletic competition cancelled",
+            "Football season cancelled"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Known, but few would think of it under time pressure.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/hnnvf0/",
+              "type": "reddit",
+              "date": "2020-07",
+              "note": "CMU Cancels Tartan Athletic Competition for Fall Semester"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "ICE online-class rule for international students",
+          "aliases": [
+            "ICE rule",
+            "ICE policy",
+            "SEVP rule",
+            "ICE rescinded",
+            "International students online rule"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 3,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Known, but few would think of it under time pressure.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/ho50lv/",
+              "type": "reddit",
+              "date": "2020-07",
+              "note": "In-person classes with regards to the new ICE policy for international students"
+            },
+            {
+              "url": "https://www.instagram.com/",
+              "type": "social",
+              "date": "2026-12-14",
+              "note": "CMU org Instagram/LinkedIn corpus: 1 posts mention ICE online-class rule for international students"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "On-campus COVID testing site opened",
+          "aliases": [
+            "COVID testing facility",
+            "Testing site opened",
+            "COVID testing center"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 2,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Known, but few would think of it under time pressure.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2020/8/30/news/covid-testing",
+              "type": "studentPress",
+              "date": "2020-08",
+              "note": "New COVID-19 testing facility opens on campus"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/17fka0k/comment/k6aosfm/",
+              "type": "reddit",
+              "date": "2023-10",
+              "note": "r/cmu: 2 posts/comments mention On-campus COVID testing site opened (local corpus)"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12-14",
+              "note": "CMU Sidechat/social corpus: 1 posts mention On-campus COVID testing site opened"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "The Original Hot Dog Shop closed",
+          "aliases": [
+            "The O closed",
+            "The O",
+            "Original Hot Dog Shop",
+            "Dirty O"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 12,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Known, but few would think of it under time pressure.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/gbh55y/",
+              "type": "reddit",
+              "date": "2020-05",
+              "note": "RIP The O - The Original Hot Dog Shop closes for good"
+            },
+            {
+              "url": "https://www.instagram.com/",
+              "type": "social",
+              "date": "2026-12-14",
+              "note": "CMU org Instagram/LinkedIn corpus: 1 posts mention The Original Hot Dog Shop closed"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "COVIDcast launched",
+          "aliases": [
+            "COVIDcast",
+            "Delphi COVIDcast",
+            "Delphi",
+            "COVID map with Facebook"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 10,
+            "social": 5,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Known, but few would think of it under time pressure.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/g6p8la/",
+              "type": "reddit",
+              "date": "2020-04",
+              "note": "Covidcast site launched - CMU in conjunction with Facebook"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12-14",
+              "note": "CMU Sidechat/social corpus: 5 posts mention COVIDcast launched"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Virtual club FAIR crashed on Gather.town",
+          "aliases": [
+            "Gather.town",
+            "Gathertown",
+            "Virtual FAIR",
+            "Virtual club fair",
+            "Club fair crashed"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 3,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Deep cut: needs real time on campus or close reading of campus news.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2020/9/14/news/virtual-fair",
+              "type": "studentPress",
+              "date": "2020-09",
+              "note": "The virtual FAIR struggles after going over capacity, rescheduled"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/ippqva/",
+              "type": "reddit",
+              "date": "2020-09",
+              "note": "r/cmu: 3 posts/comments mention Virtual club FAIR crashed on Gather.town (local corpus)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Student Activities Fee cut without a vote",
+          "aliases": [
+            "Activities fee cut",
+            "Student activities fee decreased",
+            "Activities fee"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Deep cut: needs real time on campus or close reading of campus news.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2020/9/28/news/stud-govt",
+              "type": "studentPress",
+              "date": "2020-09",
+              "note": "The Student Activities Fee decreased by administrators, executives; no vote in Student Government"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Campus map controversy",
+          "aliases": [
+            "Map controversy",
+            "CMU map controversy",
+            "Neighborhood map",
+            "Map that left out Black neighborhoods"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 2,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Deep cut: needs real time on campus or close reading of campus news.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2020/2/24/news/map-controversy",
+              "type": "studentPress",
+              "date": "2020-02",
+              "note": "Map given to new students for a decade omitted predominantly Black neighborhoods"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/l82pcm/",
+              "type": "reddit",
+              "date": "2021-01",
+              "note": "r/cmu: 2 posts/comments mention Campus map controversy (local corpus)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Tuition up 3.2 percent",
+          "aliases": [
+            "3.2% tuition increase",
+            "Tuition increase",
+            "Tuition went up"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Deep cut: needs real time on campus or close reading of campus news.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2020/1/27/news/tuition-increase",
+              "type": "studentPress",
+              "date": "2020-01",
+              "note": "Undergraduate tuition increased by 3.2 percent for next academic year"
+            },
+            {
+              "url": "https://www.instagram.com/",
+              "type": "social",
+              "date": "2026-12-14",
+              "note": "CMU org Instagram/LinkedIn corpus: 1 posts mention Tuition up 3.2 percent"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Zoom Memes for Quaranteens went viral",
+          "aliases": [
+            "Zoom Memes",
+            "Zoom Memes for Quaranteens",
+            "Zoom memes Facebook group"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Deep cut: needs real time on campus or close reading of campus news.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2020/6/4/pillbox/zoom",
+              "type": "studentPress",
+              "date": "2020-08",
+              "note": "CMU students started the Facebook group \"Zoom Memes for Quaranteens\", which went viral"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Bill Sanders named dean of engineering",
+          "aliases": [
+            "Bill Sanders",
+            "New engineering dean",
+            "William Sanders"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 2,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Deep cut: needs real time on campus or close reading of campus news.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/eobkxb/",
+              "type": "reddit",
+              "date": "2020-01",
+              "note": "Bill Sanders is the new Dean of CMU Engineering"
+            },
+            {
+              "url": "https://www.instagram.com/",
+              "type": "social",
+              "date": "2026-12-14",
+              "note": "CMU org Instagram/LinkedIn corpus: 1 posts mention Bill Sanders named dean of engineering"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "AI initiative funded by the Director of National Intelligence",
+          "aliases": [
+            "ODNI",
+            "ODNI AI initiative",
+            "National intelligence AI initiative"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Deep cut: needs real time on campus or close reading of campus news.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2020/10/19/news/odni-init",
+              "type": "studentPress",
+              "date": "2020-10",
+              "note": "New AI initiative at CMU funded by the Office of the Director of National Intelligence"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1foesh7/comment/lopp1hb/",
+              "type": "reddit",
+              "date": "2024-09",
+              "note": "r/cmu: 1 posts/comments mention AI initiative funded by the Director of National Intelligence (local corpus)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Twitter bots COVID misinformation study",
+          "aliases": [
+            "Twitter bots",
+            "COVID bots study",
+            "Bot misinformation study"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Deep cut: needs real time on campus or close reading of campus news.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2020/9/7/scitech/twt-bots",
+              "type": "studentPress",
+              "date": "2020-09",
+              "note": "Twitter bots create COVID misinformation according to pre-print CMU study"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Myha'la Herrold starred in HBO's Industry",
+          "aliases": [
+            "Industry",
+            "HBO Industry",
+            "Myha'la Herrold",
+            "Myhala Herrold"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Deep cut: needs real time on campus or close reading of campus news.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/kar0n9/",
+              "type": "reddit",
+              "date": "2020-12",
+              "note": "HBO show \"Industry\", starring recent CMU grad Myha'la Herrold, renewed"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Keller's conjecture solved",
+          "aliases": [
+            "Keller's conjecture",
+            "Keller conjecture",
+            "90-year-old geometry problem",
+            "Mackey solved Keller's conjecture"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 3,
+            "social": 1,
+            "news": 1,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "scotty",
+          "tierRationale": "A 90-year-old geometry problem cracked at CMU by a SAT solver; almost nobody remembers it as a 2020 event.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/j4a33t/",
+              "type": "reddit",
+              "date": "2020-10",
+              "note": "CMU Scientists Solve 90-Year-Old Geometry Problem (ft. Mackey)"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Keller%27s_conjecture",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "Dimension-7 case settled in 2020 by a computer search (Brakensiek, Heule, Mackey, Narvaez), CMU"
+            },
+            {
+              "url": "https://www.quantamagazine.org/computer-search-settles-90-year-old-math-problem-20200819/",
+              "type": "news",
+              "date": "2020-08",
+              "note": "Quanta: computer search settles 90-year-old math problem"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12-14",
+              "note": "CMU Sidechat/social corpus: 1 posts mention Keller's conjecture solved"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "Masks, Zoom, quarantine",
+          "reason": "Generic pandemic life; belongs to the COVID-years prompt."
+        },
+        {
+          "candidate": "Columbus statue protest in Schenley Park",
+          "reason": "A city event, not a CMU one."
+        }
+      ],
+      "rejectedReason": "Cut on the review board, 2026-12-14."
+    },
+    {
+      "id": "x9e-rdread1-2021",
+      "q": "Name something that happened at CMU in 2021",
+      "status": "rejected",
+      "existingPrompt": null,
+      "inclusionRule": "An event, announcement, controversy, opening, closing or milestone at or about CMU (Pittsburgh) dated January-December 2021.",
+      "edgeCases": [
+        "Generic pandemic life belongs to the COVID-years prompt; 2021-specific CMU milestones (the return to in-person classes, the vaccine requirement) count.",
+        "Gifts count in the year announced (the Richard King Mellon grant, May 2021; the Hoskinson Center, September 2021).",
+        "Private students and staff involved in incidents are never named."
+      ],
+      "gem": "Hoskinson Center for Formal Mathematics founded",
+      "answers": [
+        {
+          "canonical": "Back to in-person classes",
+          "aliases": [
+            "In-person classes returned",
+            "Return to campus",
+            "Back in person",
+            "Classes back in person",
+            "Fully in person"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 10,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "First thing most students would say.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2021/9/27/news/dance-returns",
+              "type": "studentPress",
+              "date": "2021-09",
+              "note": "Campus activities return in person in fall 2021"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/hn7hgs/",
+              "type": "reddit",
+              "date": "2020-07",
+              "note": "r/cmu: 10 posts/comments mention Back to in-person classes (local corpus)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "COVID vaccine requirement",
+          "aliases": [
+            "Vaccine mandate",
+            "Vaccine requirement",
+            "97 percent vaccinated",
+            "Vaccination requirement"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "First thing most students would say.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2021/10/11/news/covidroundup",
+              "type": "studentPress",
+              "date": "2021-10",
+              "note": "COVID-19 update: 97 percent of students vaccinated"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/rty7ze/",
+              "type": "reddit",
+              "date": "2022-01",
+              "note": "r/cmu: 1 posts/comments mention COVID vaccine requirement (local corpus)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Kiron Skinner removed as IPS director",
+          "aliases": [
+            "Kiron Skinner",
+            "Skinner removed",
+            "Skinner out",
+            "IPS director replaced"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 7,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tryhard",
+          "tierRationale": "The clever answer people reach for.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/idnklc/",
+              "type": "reddit",
+              "date": "2020-08",
+              "note": "r/cmu: 7 posts/comments mention Kiron Skinner removed as IPS director (local corpus)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Old Scaife Hall demolished",
+          "aliases": [
+            "Scaife demolished",
+            "Scaife torn down",
+            "Scaife Hall demolition",
+            "New Scaife construction"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 2,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Known to most students who were around or follow campus news.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2021/2/15/news/new-scaife",
+              "type": "studentPress",
+              "date": "2021-02",
+              "note": "With old Scaife Hall demolished, construction begins on its replacement"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/18nfh4l/comment/kebx7vu/",
+              "type": "reddit",
+              "date": "2023-12",
+              "note": "r/cmu: 2 posts/comments mention Old Scaife Hall demolished (local corpus)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "$150 million Richard King Mellon Foundation grant",
+          "aliases": [
+            "Richard King Mellon grant",
+            "RK Mellon grant",
+            "$150 million grant",
+            "Record grant",
+            "R.K. Mellon Foundation gift"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 5,
+            "social": 4,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Known to most students who were around or follow campus news.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/ngyh31/",
+              "type": "reddit",
+              "date": "2021-05",
+              "note": "Record grant from Richard King Mellon Foundation to fund CMU science building, robotics center"
+            },
+            {
+              "url": "https://www.instagram.com/",
+              "type": "social",
+              "date": "2026-12-14",
+              "note": "CMU org Instagram/LinkedIn corpus: 4 posts mention $150 million Richard King Mellon Foundation grant"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Hasan Minhaj talk",
+          "aliases": [
+            "Hasan Minhaj",
+            "Minhaj"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Known to most students who were around or follow campus news.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2021/4/19/news/minhaj",
+              "type": "studentPress",
+              "date": "2021-04",
+              "note": "Hasan Minhaj comes to CMU virtually"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Fence painted for reproductive rights",
+          "aliases": [
+            "Abortion is not a bad word",
+            "Reproductive rights Fence",
+            "Hands off reproductive rights"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Known to most students who were around or follow campus news.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2021/10/4/news/fencepaint",
+              "type": "studentPress",
+              "date": "2021-10",
+              "note": "The Fence painted in support of reproductive rights (Sept. 29, 2021)"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1usxy60/comment/owrvfwt/",
+              "type": "reddit",
+              "date": "2026-07",
+              "note": "r/cmu: 1 posts/comments mention Fence painted for reproductive rights (local corpus)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "E-scooters arrived",
+          "aliases": [
+            "Spin scooters",
+            "Scooters",
+            "E-scooters",
+            "Neuter the scooter",
+            "Orange scooters"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 10,
+            "social": 2,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Known to most students who were around or follow campus news.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2021/9/27/pillbox/scooter",
+              "type": "studentPress",
+              "date": "2021-09",
+              "note": "Neuter the scooter! (e-scooters around campus)"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/p9ki0c/",
+              "type": "reddit",
+              "date": "2021-08",
+              "note": "r/cmu: 10 posts/comments mention E-scooters arrived (local corpus)"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12-14",
+              "note": "CMU Sidechat/social corpus: 2 posts mention E-scooters arrived"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Fence painted for Taiwan's Double Ten",
+          "aliases": [
+            "Taiwan Fence",
+            "Double Ten Fence",
+            "ROC flag on the Fence",
+            "Double Ten"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 2,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Known, but few would think of it under time pressure.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/q90tul/",
+              "type": "reddit",
+              "date": "2021-10",
+              "note": "Fence painted in ROC/Taiwanese colors on 10/10"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Ibram X. Kendi lecture",
+          "aliases": [
+            "Ibram X. Kendi",
+            "Kendi",
+            "Ibram Kendi"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Known, but few would think of it under time pressure.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2021/2/15/news/kendi",
+              "type": "studentPress",
+              "date": "2021-02",
+              "note": "Dr. Ibram X. Kendi speaks for the University Lecture Series"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Health insurance switched from Aetna to Highmark",
+          "aliases": [
+            "Highmark insurance",
+            "SHIP switched to Highmark",
+            "Aetna to Highmark",
+            "Insurance switch"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Known, but few would think of it under time pressure.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/ogngou/",
+              "type": "reddit",
+              "date": "2021-07",
+              "note": "r/cmu: 1 posts/comments mention Health insurance switched from Aetna to Highmark (local corpus)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "India on Wheels and Shah's food trucks shut down",
+          "aliases": [
+            "India on Wheels closed",
+            "Shah's closed",
+            "Food trucks shut down"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 2,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Known, but few would think of it under time pressure.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/q61p7i/",
+              "type": "reddit",
+              "date": "2021-10",
+              "note": "India On Wheels and Shah's Express Food Trucks Closed by Allegheny County Health Department"
+            },
+            {
+              "url": "https://www.instagram.com/",
+              "type": "social",
+              "date": "2026-12-14",
+              "note": "CMU org Instagram/LinkedIn corpus: 1 posts mention India on Wheels and Shah's food trucks shut down"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Football pulled out of the NCAA playoffs over COVID",
+          "aliases": [
+            "Football playoff withdrawal",
+            "Football pulled out of playoffs",
+            "Football left the playoffs"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Known, but few would think of it under time pressure.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/qz239k/",
+              "type": "reddit",
+              "date": "2021-11",
+              "note": "CMU Football pulled out of Division III playoffs due to COVID"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Dietrich's new gen-ed curriculum",
+          "aliases": [
+            "New Dietrich gen eds",
+            "Dietrich gen ed change",
+            "Dietrich new General Education",
+            "Dietrich Grand Challenge seminar"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 2,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Known, but few would think of it under time pressure.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2021/10/11/forum/stemification",
+              "type": "studentPress",
+              "date": "2021-10",
+              "note": "EdBoard: the STEM-ification of Dietrich (new gen-ed structure)"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/pby19j/",
+              "type": "reddit",
+              "date": "2021-08",
+              "note": "r/cmu: 2 posts/comments mention Dietrich's new gen-ed curriculum (local corpus)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Bomb threat calls",
+          "aliases": [
+            "Bomb threats",
+            "Bomb threat phone calls"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 3,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Deep cut: needs real time on campus or close reading of campus news.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2021/11/15/news/bomb-threat",
+              "type": "studentPress",
+              "date": "2021-11",
+              "note": "Wave of bomb threat phone calls hit CMU, other universities"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/10tss9c/comment/j78kofl/",
+              "type": "reddit",
+              "date": "2023-02",
+              "note": "r/cmu: 3 posts/comments mention Bomb threat calls (local corpus)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Dining staff union negotiations",
+          "aliases": [
+            "Dining workers union",
+            "Dining staff raises",
+            "Dining union"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Deep cut: needs real time on campus or close reading of campus news.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2021/11/8/news/cmu-dining",
+              "type": "studentPress",
+              "date": "2021-11",
+              "note": "Dining staff demands raises, benefits in union negotiations"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "HackCMU record submissions",
+          "aliases": [
+            "HackCMU returned",
+            "HackCMU record",
+            "HackCMU"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Deep cut: needs real time on campus or close reading of campus news.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2021/10/11/news/hackcmu-returns",
+              "type": "studentPress",
+              "date": "2021-10",
+              "note": "Hackers submit projects at record rate for HackCMU"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Skibo Gym renovation",
+          "aliases": [
+            "Skibo renovation",
+            "Skibo Gymnasium renovated",
+            "Skibo Gym renovated"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Deep cut: needs real time on campus or close reading of campus news.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2021/4/12/sports/renovation",
+              "type": "studentPress",
+              "date": "2021-04",
+              "note": "Skibo Gymnasium renovations"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Rothberg's Roasters became a Starbucks",
+          "aliases": [
+            "Rothberg's became Starbucks",
+            "Rothberg's Roasters",
+            "New Starbucks on campus"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Deep cut: needs real time on campus or close reading of campus news.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/por887/",
+              "type": "reddit",
+              "date": "2021-09",
+              "note": "Disappointed that Rothberg Roasters is now starbucks"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Datamatch came to CMU",
+          "aliases": [
+            "Datamatch"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 2,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Deep cut: needs real time on campus or close reading of campus news.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/lidk69/",
+              "type": "reddit",
+              "date": "2021-02",
+              "note": "Datamatch closes in 2 days at CMU!!"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Capture the Flag with Stuff played in Minecraft",
+          "aliases": [
+            "Minecraft Capture the Flag",
+            "Capture the Flag with Stuff in Minecraft",
+            "Minecraft Wean and Doherty"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Deep cut: needs real time on campus or close reading of campus news.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/msxfyp/",
+              "type": "reddit",
+              "date": "2021-04",
+              "note": "Capture the Flag with Stuff in an incredibly detailed Minecraft build of Wean and Doherty"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Hoskinson Center for Formal Mathematics founded",
+          "aliases": [
+            "Hoskinson Center",
+            "Charles Hoskinson gift",
+            "$20 million math center",
+            "Formal math center",
+            "Cardano founder's gift"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "scotty",
+          "tierRationale": "A cryptocurrency founder (Cardano's Charles Hoskinson) paying for computer-checked proofs; few students ever heard of it.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/ptmvpb/",
+              "type": "reddit",
+              "date": "2021-09",
+              "note": "Carnegie Mellon Receives $20 Million to Establish Hoskinson Center for Formal Mathematics in Dietrich College"
+            },
+            {
+              "url": "https://thetartan.org/2021/10/4/scitech/scitechroundup",
+              "type": "studentPress",
+              "date": "2021-10",
+              "note": "Tartan SciTech roundup on the Hoskinson Center gift"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "Tartan Testing",
+          "reason": "Generic pandemic life; COVID-years prompt."
+        },
+        {
+          "candidate": "Fifth and Clyde residence hall opened",
+          "reason": "Opening year not confirmed in sources at hand."
+        }
+      ],
+      "rejectedReason": "Cut on the review board, 2026-12-14."
+    },
+    {
+      "id": "x9e-rdread1-2022",
+      "q": "Name something that happened at CMU in 2022",
+      "status": "rejected",
+      "existingPrompt": null,
+      "inclusionRule": "An event, announcement, controversy, opening, closing or milestone at or about CMU (Pittsburgh) dated January-December 2022.",
+      "edgeCases": [
+        "Generic pandemic life belongs to the COVID-years prompt; 2022-specific CMU milestones (the online start to spring, the end of the mask rule) count.",
+        "Annual events count only with a 2022-specific detail (Carnival returning in person after two virtual years).",
+        "Faculty controversies are named by the public figure only; private students are never named."
+      ],
+      "gem": "A CMU student played in the Jeopardy! National College Championship",
+      "answers": [
+        {
+          "canonical": "Fence painted for Ukraine",
+          "aliases": [
+            "Ukraine Fence",
+            "Ukrainian flag on the Fence",
+            "Fence for Ukraine",
+            "Stand with Ukraine"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 5,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "First thing most students would say.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/t04tpn/",
+              "type": "reddit",
+              "date": "2022-02",
+              "note": "Painting the fence as Ukrainian flag"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Spring Carnival back in person",
+          "aliases": [
+            "Carnival returned",
+            "Carnival back",
+            "In-person Carnival",
+            "Spring Carnival 2022"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 2,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "First thing most students would say.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/tqqrzr/",
+              "type": "reddit",
+              "date": "2022-03",
+              "note": "Carnival 2022 parties? (first in-person Carnival since 2019)"
+            },
+            {
+              "url": "https://www.instagram.com/",
+              "type": "social",
+              "date": "2026-12-14",
+              "note": "CMU org Instagram/LinkedIn corpus: 1 posts mention Spring Carnival back in person"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Uju Anya's tweet about Queen Elizabeth",
+          "aliases": [
+            "Uju Anya",
+            "Anya tweet",
+            "Queen Elizabeth tweet",
+            "Professor's tweet about the Queen"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 6,
+            "social": 7,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tryhard",
+          "tierRationale": "The clever answer people reach for.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/x9am69/",
+              "type": "reddit",
+              "date": "2022-09",
+              "note": "Thoughts on Uju Anya's tweets on the Queen"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Uju_Anya",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "CMU professor whose September 2022 tweet about Queen Elizabeth II drew national coverage"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12-14",
+              "note": "CMU Sidechat/social corpus: 7 posts mention Uju Anya's tweet about Queen Elizabeth"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "First two weeks of spring online",
+          "aliases": [
+            "Remote first two weeks",
+            "Online until end of January",
+            "Omicron remote start",
+            "Remote start to spring"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 3,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Known to most students who were around or follow campus news.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/rxhdiq/",
+              "type": "reddit",
+              "date": "2022-01",
+              "note": "r/cmu: 3 posts/comments mention First two weeks of spring online (local corpus)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Mask mandate lifted",
+          "aliases": [
+            "Masks optional",
+            "Mask mandate dropped",
+            "End of the mask mandate",
+            "Masks came off"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 5,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Known to most students who were around or follow campus news.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/sqcj1z/",
+              "type": "reddit",
+              "date": "2022-02",
+              "note": "With more colleges dropping mask mandates, will Carnegie follow soon?"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Revolution Noodle opened in the CUC",
+          "aliases": [
+            "Revolution Noodle",
+            "Rev Noodle"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 25,
+            "social": 17,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Known to most students who were around or follow campus news.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2022/10/3/news/rev-noodle",
+              "type": "studentPress",
+              "date": "2022-10",
+              "note": "Interview with owner of CUC's new dining option, Revolution Noodle"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/15hg3ib/",
+              "type": "reddit",
+              "date": "2023-08",
+              "note": "r/cmu: 25 posts/comments mention Revolution Noodle opened in the CUC (local corpus)"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12-14",
+              "note": "CMU Sidechat/social corpus: 17 posts mention Revolution Noodle opened in the CUC"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "CMU on r/place",
+          "aliases": [
+            "r/place",
+            "Reddit place",
+            "CMU logo on r/place"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 9,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Known to most students who were around or follow campus news.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/tttph9/",
+              "type": "reddit",
+              "date": "2022-04",
+              "note": "CMU in r/place!"
+            },
+            {
+              "url": "https://thetartan.org/2022/4/11/scitech/roundup",
+              "type": "studentPress",
+              "date": "2022-04",
+              "note": "Tartan roundup on r/place"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Donner House flooding",
+          "aliases": [
+            "Donner flooded",
+            "Donner floods",
+            "Donner flood"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Known, but few would think of it under time pressure.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2022/2/28/news/donner-floods",
+              "type": "studentPress",
+              "date": "2022-02",
+              "note": "Donner facilities flood maintenance requests"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Mudge House flooding",
+          "aliases": [
+            "Mudge flooded",
+            "Mudge flood"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Known, but few would think of it under time pressure.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2022/4/18/news/mudge-flood",
+              "type": "studentPress",
+              "date": "2022-04",
+              "note": "Mudge House flooding displaces 8 residents"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Chartwells closed Resnik lunch",
+          "aliases": [
+            "Resnik lunch closed",
+            "No lunch at Resnik",
+            "Resnik closed at lunch"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Known, but few would think of it under time pressure.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2022/4/4/news/resniklunch",
+              "type": "studentPress",
+              "date": "2022-04",
+              "note": "Chartwells quietly closes Resnik lunch options"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Fence painted for the Urumqi fire victims",
+          "aliases": [
+            "Urumqi vigil",
+            "A4 protest",
+            "White paper protest",
+            "Blank paper protest",
+            "China protests Fence"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 2,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Known, but few would think of it under time pressure.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/z6nixt/",
+              "type": "reddit",
+              "date": "2022-11",
+              "note": "Possible candlelight vigil in remembrance of Urumqi fire victims / Fence"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "CMU Australia winding down",
+          "aliases": [
+            "CMU Australia closing",
+            "CMU Australia",
+            "Adelaide campus closing"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 4,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Known, but few would think of it under time pressure.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/vn78hk/",
+              "type": "reddit",
+              "date": "2022-06",
+              "note": "CMU Australia to wind down"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Football won an NCAA playoff game",
+          "aliases": [
+            "Football playoff win",
+            "Beat DePauw",
+            "Football NCAA playoffs"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Known, but few would think of it under time pressure.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2022/11/21/sports/cmu-sports-11-21",
+              "type": "studentPress",
+              "date": "2022-11",
+              "note": "CMU sports: football wins big in first round"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "4 percent tuition increase",
+          "aliases": [
+            "Tuition increase",
+            "Tuition went up 4%",
+            "4% tuition increase"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 1,
+            "social": 2,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Deep cut: needs real time on campus or close reading of campus news.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2022/2/14/news/tuition-increase",
+              "type": "studentPress",
+              "date": "2022-02",
+              "note": "Carnegie Mellon announces 4 percent tuition increase"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1sne6f3/comment/oglk18h/",
+              "type": "reddit",
+              "date": "2026-04",
+              "note": "r/cmu: 1 posts/comments mention 4 percent tuition increase (local corpus)"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12-14",
+              "note": "CMU Sidechat/social corpus: 2 posts mention 4 percent tuition increase"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Fewer admission offers after a high-yield year",
+          "aliases": [
+            "Fewer admits",
+            "Fewer admissions",
+            "Smaller admit pool"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Deep cut: needs real time on campus or close reading of campus news.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2022/5/2/news/admissions22",
+              "type": "studentPress",
+              "date": "2022-05",
+              "note": "CMU offers fewer admissions following high yield last year"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Theme park design competition win",
+          "aliases": [
+            "Theme park competition",
+            "Theme park design award"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 2,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Deep cut: needs real time on campus or close reading of campus news.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2022/11/21/news/theme-park-comp",
+              "type": "studentPress",
+              "date": "2022-11",
+              "note": "CMU team wins top recognitions in theme park design competition"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/qu2f9j/",
+              "type": "reddit",
+              "date": "2021-11",
+              "note": "r/cmu: 2 posts/comments mention Theme park design competition win (local corpus)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "COVID test vending machine",
+          "aliases": [
+            "COVID vending machine",
+            "Test vending machine"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 2,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Deep cut: needs real time on campus or close reading of campus news.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/udn0vs/",
+              "type": "reddit",
+              "date": "2022-04",
+              "note": "How often can u get a covid test from the vending machine?"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "A CMU student played in the Jeopardy! National College Championship",
+          "aliases": [
+            "Jeopardy!",
+            "Jeopardy",
+            "Jeopardy College Championship",
+            "Jeopardy National College Championship"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "scotty",
+          "tierRationale": "A CMU student on prime-time ABC; almost nobody on campus remembers it.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Jeopardy!_National_College_Championship",
+              "type": "reference",
+              "date": "2026-12",
+              "note": "First National College Championship aired February 2022 on ABC"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/sk1gp7/",
+              "type": "reddit",
+              "date": "2022-02",
+              "note": "Watch me represent CMU in the Jeopardy! National College Championship (ABC, Feb. 15)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "Spring Carnival 2022 theme",
+          "reason": "Theme not confirmed in sources at hand; Carnival themes are their own prompt."
+        }
+      ],
+      "rejectedReason": "Cut on the review board, 2026-12-14."
+    },
+    {
+      "id": "x9e-rdread1-fence-painted-for",
+      "q": "Name a cause, event or person the Fence has been painted for (any year)",
+      "status": "rejected",
+      "existingPrompt": null,
+      "inclusionRule": "A specific occasion, cause, person or event that a documented paint job on the Fence (on the Cut) honored, supported or advertised.",
+      "edgeCases": [
+        "Rules and history of the Fence itself (guarding, hand brushes, the 1993 collapse) belong to the Fence-lore prompt; this prompt is about what the paint said.",
+        "Generic categories count when well documented (birthdays, proposals, Greek and club recruitment, memorials for students).",
+        "Both sides of contested causes count as separate answers (Palestine, Israel)."
+      ],
+      "gem": "Nixon's resignation",
+      "answers": [
+        {
+          "canonical": "Black Lives Matter",
+          "aliases": [
+            "BLM",
+            "Black Lives Matter Fence"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 3,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "First thing most students would say.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2020/8/30/news/fence-vandal",
+              "type": "studentPress",
+              "date": "2020-09",
+              "note": "BLM Fence vandalized; students took it back"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/ikkyxs/",
+              "type": "reddit",
+              "date": "2020-09",
+              "note": "r/cmu: 3 posts/comments mention Black Lives Matter (local corpus)"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12-14",
+              "note": "CMU Sidechat/social corpus: 1 posts mention Black Lives Matter"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Birthdays",
+          "aliases": [
+            "Birthday",
+            "Happy birthday",
+            "Birthday message"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 1,
+            "social": 2,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "First thing most students would say.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2019/10/14/news/the-fence",
+              "type": "studentPress",
+              "date": "2019-10",
+              "note": "The Fence is painted nearly every day for clubs, birthdays and causes"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1mehona/comment/n69yhdc/",
+              "type": "reddit",
+              "date": "2025-08",
+              "note": "r/cmu: 1 posts/comments mention Birthdays (local corpus)"
+            },
+            {
+              "url": "https://www.instagram.com/",
+              "type": "social",
+              "date": "2026-12-14",
+              "note": "CMU org Instagram/LinkedIn corpus: 2 posts mention Birthdays"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Club and Greek recruitment",
+          "aliases": [
+            "Rush",
+            "Recruitment",
+            "Club events",
+            "Greek life",
+            "Fraternity",
+            "Sorority",
+            "Club ads",
+            "Event ads"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 11,
+            "social": 6,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "First thing most students would say.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/stugov/fence/index.html",
+              "type": "official",
+              "date": "2025",
+              "note": "Student Government Fence page: organizations paint the Fence to advertise"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/xdmmbl/",
+              "type": "reddit",
+              "date": "2022-09",
+              "note": "r/cmu: 11 posts/comments mention Club and Greek recruitment (local corpus)"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12-14",
+              "note": "CMU Sidechat/social corpus: 6 posts mention Club and Greek recruitment"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Ukraine",
+          "aliases": [
+            "Ukrainian flag",
+            "Support for Ukraine",
+            "Stand with Ukraine"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 6,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tryhard",
+          "tierRationale": "The clever answer people reach for.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/t04tpn/",
+              "type": "reddit",
+              "date": "2022-02",
+              "note": "We are painting the fence as the Ukrainian flag"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Palestine",
+          "aliases": [
+            "Free Palestine",
+            "Gaza",
+            "Palestinian flag"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 12,
+            "social": 8,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Known to most students who were around or follow campus news.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/12lysxg/comment/jg8dga7/",
+              "type": "reddit",
+              "date": "2023-04",
+              "note": "r/cmu: 12 posts/comments mention Palestine (local corpus)"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12-14",
+              "note": "CMU Sidechat/social corpus: 8 posts mention Palestine"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Israel",
+          "aliases": [
+            "Israeli flag",
+            "Bring them home",
+            "Hostages",
+            "Israeli hostages"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 13,
+            "social": 2,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Known to most students who were around or follow campus news.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/12lysxg/comment/jg8dga7/",
+              "type": "reddit",
+              "date": "2023-04",
+              "note": "r/cmu: 13 posts/comments mention Israel (local corpus)"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12-14",
+              "note": "CMU Sidechat/social corpus: 2 posts mention Israel"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Pride",
+          "aliases": [
+            "LGBTQ+",
+            "LGBT",
+            "Coming Out Day",
+            "Rainbow",
+            "Pride flag",
+            "National Coming Out Day"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 3,
+            "social": 4,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Known to most students who were around or follow campus news.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/mpvbeq/",
+              "type": "reddit",
+              "date": "2021-04",
+              "note": "r/cmu: 3 posts/comments mention Pride (local corpus)"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12-14",
+              "note": "CMU Sidechat/social corpus: 4 posts mention Pride"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Make America Great Again",
+          "aliases": [
+            "MAGA",
+            "Trump",
+            "Trump 2024",
+            "Trump 2016"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 26,
+            "social": 4,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Known to most students who were around or follow campus news.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2016/4/11/forum/fence_vandals",
+              "type": "studentPress",
+              "date": "2016-04",
+              "note": "A memorial was painted over with \"Make America Great Again\" (April 2016)"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1gltl68/",
+              "type": "reddit",
+              "date": "2024-11",
+              "note": "r/cmu: 26 posts/comments mention Make America Great Again (local corpus)"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12-14",
+              "note": "CMU Sidechat/social corpus: 4 posts mention Make America Great Again"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Randy Pausch",
+          "aliases": [
+            "Pausch",
+            "Last Lecture",
+            "Randy Pausch memorial"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 2,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Known to most students who were around or follow campus news.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/stugov/fence/index.html",
+              "type": "official",
+              "date": "2025",
+              "note": "Fence history timeline: painted for Randy Pausch (2008)"
+            },
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2023/april/old-fence-new-paint",
+              "type": "official",
+              "date": "2023-04",
+              "note": "Old Fence, New Paint: Pausch 2008"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/mpvbeq/",
+              "type": "reddit",
+              "date": "2021-04",
+              "note": "r/cmu: 1 posts/comments mention Randy Pausch (local corpus)"
+            },
+            {
+              "url": "https://www.instagram.com/",
+              "type": "social",
+              "date": "2026-12-14",
+              "note": "CMU org Instagram/LinkedIn corpus: 2 posts mention Randy Pausch"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Spring Carnival",
+          "aliases": [
+            "Carnival",
+            "Booth",
+            "Buggy",
+            "Sweepstakes"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 9,
+            "social": 4,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Known to most students who were around or follow campus news.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/mpvbeq/",
+              "type": "reddit",
+              "date": "2021-04",
+              "note": "r/cmu: 9 posts/comments mention Spring Carnival (local corpus)"
+            },
+            {
+              "url": "https://www.instagram.com/",
+              "type": "social",
+              "date": "2026-12-14",
+              "note": "CMU org Instagram/LinkedIn corpus: 4 posts mention Spring Carnival"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Marriage proposals",
+          "aliases": [
+            "Proposal",
+            "Marriage proposal",
+            "Will you marry me",
+            "Marry me",
+            "Engagement"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 2,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Known to most students who were around or follow campus news.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/10mkpkh/comment/j67ngul/",
+              "type": "reddit",
+              "date": "2023-01",
+              "note": "r/cmu: 2 posts/comments mention Marriage proposals (local corpus)"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12-14",
+              "note": "CMU Sidechat/social corpus: 1 posts mention Marriage proposals"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Kobe Bryant",
+          "aliases": [
+            "Kobe",
+            "Kobe Bryant memorial"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Known to most students who were around or follow campus news.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/euohk9/",
+              "type": "reddit",
+              "date": "2020-01",
+              "note": "Fence painted in honor of Kobe Bryant"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Memorials for students who died",
+          "aliases": [
+            "Student memorial",
+            "Memorial",
+            "In memoriam",
+            "Memorial for a student"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Known, but few would think of it under time pressure.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2016/4/11/forum/fence_vandals",
+              "type": "studentPress",
+              "date": "2016-04",
+              "note": "A memorial for recently deceased students on the Fence"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Tree of Life synagogue shooting",
+          "aliases": [
+            "Tree of Life",
+            "Pittsburgh synagogue shooting",
+            "Squirrel Hill synagogue shooting"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Known, but few would think of it under time pressure.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2021/11/1/forum/tree-of-life-edboard",
+              "type": "studentPress",
+              "date": "2021-11",
+              "note": "The group painted the Fence black with Jewish stars and white handprints in remembrance"
+            },
+            {
+              "url": "https://www.instagram.com/",
+              "type": "social",
+              "date": "2026-12-14",
+              "note": "CMU org Instagram/LinkedIn corpus: 1 posts mention Tree of Life synagogue shooting"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Reproductive rights",
+          "aliases": [
+            "Abortion rights",
+            "Roe v. Wade",
+            "Abortion is not a bad word",
+            "Pro-choice"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 2,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Known, but few would think of it under time pressure.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2021/10/4/news/fencepaint",
+              "type": "studentPress",
+              "date": "2021-10",
+              "note": "The Fence painted in support of reproductive rights"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1ulkr6e/comment/ov57y2f/",
+              "type": "reddit",
+              "date": "2026-07",
+              "note": "r/cmu: 2 posts/comments mention Reproductive rights (local corpus)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "September 11 attacks",
+          "aliases": [
+            "9/11",
+            "September 11",
+            "9/11 vigil"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 4,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Known, but few would think of it under time pressure.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/stugov/fence/index.html",
+              "type": "official",
+              "date": "2025",
+              "note": "Fence history timeline: 9/11 candlelight vigil (2001)"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1up1vbv/comment/ovxtsck/",
+              "type": "reddit",
+              "date": "2026-07",
+              "note": "r/cmu: 1 posts/comments mention September 11 attacks (local corpus)"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12-14",
+              "note": "CMU Sidechat/social corpus: 4 posts mention September 11 attacks"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Hong Kong protests",
+          "aliases": [
+            "Hong Kong",
+            "Stand with Hong Kong"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Known, but few would think of it under time pressure.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2019/10/14/news/the-fence",
+              "type": "studentPress",
+              "date": "2019-10",
+              "note": "\"Don't forget about us\": Fence painting sparks China and Hong Kong discourse on campus"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Elections and voting",
+          "aliases": [
+            "Vote",
+            "Election",
+            "Go vote",
+            "Register to vote",
+            "Election results"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 5,
+            "social": 5,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Known, but few would think of it under time pressure.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2008/10/27/news/mcain",
+              "type": "studentPress",
+              "date": "2008-10",
+              "note": "Campus political groups planned to paint the Fence after the 2008 election"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1un7pmz/",
+              "type": "reddit",
+              "date": "2026-07",
+              "note": "r/cmu: 5 posts/comments mention Elections and voting (local corpus)"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12-14",
+              "note": "CMU Sidechat/social corpus: 5 posts mention Elections and voting"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Taiwan's Double Ten Day",
+          "aliases": [
+            "Taiwan",
+            "Double Ten",
+            "ROC National Day"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Deep cut: needs real time on campus or close reading of campus news.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/q90tul/",
+              "type": "reddit",
+              "date": "2021-10",
+              "note": "Fence painted in ROC/Taiwanese colors on 10/10"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Urumqi fire and the China protests",
+          "aliases": [
+            "Urumqi",
+            "A4 movement",
+            "White paper protests",
+            "China protests"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Deep cut: needs real time on campus or close reading of campus news.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/z6nixt/",
+              "type": "reddit",
+              "date": "2022-11",
+              "note": "Candlelight vigil for Urumqi fire victims; Fence and censorship debate"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Iran's Woman, Life, Freedom protests",
+          "aliases": [
+            "Iran",
+            "Mahsa Amini",
+            "Woman Life Freedom"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 4,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Deep cut: needs real time on campus or close reading of campus news.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1m1yst4/",
+              "type": "reddit",
+              "date": "2025-07",
+              "note": "r/cmu: 4 posts/comments mention Iran's Woman, Life, Freedom protests (local corpus)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "John Lennon",
+          "aliases": [
+            "Lennon",
+            "Imagine",
+            "John Lennon memorial"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Deep cut: needs real time on campus or close reading of campus news.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/stugov/fence/index.html",
+              "type": "official",
+              "date": "2025",
+              "note": "Fence history timeline: John Lennon \"Imagine\" memorial (1980)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Nixon's resignation",
+          "aliases": [
+            "Nixon",
+            "Nixon resigns",
+            "Watergate"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "scotty",
+          "tierRationale": "A 1974 paint job almost no current student knows about, recorded on the official Fence history.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/stugov/fence/index.html",
+              "type": "official",
+              "date": "2025",
+              "note": "Student Government Fence history timeline: painted when Nixon resigned (1974)"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12-14",
+              "note": "CMU Sidechat/social corpus: 1 posts mention Nixon's resignation"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "Diwali, Holi, Lunar New Year",
+          "reason": "Plausible but no Fence-specific source in the corpus; left out rather than guessed."
+        }
+      ],
+      "rejectedReason": "Cut on the review board, 2026-12-14."
+    },
+    {
+      "id": "x9e-rdread1-love-about-cmu",
+      "q": "Name something CMU students say they love about CMU",
+      "status": "rejected",
+      "existingPrompt": null,
+      "inclusionRule": "A tradition, resource, place or quality of CMU that students name as a favorite or a reason they are glad they came (r/cmu \"favorite things\" threads, Sidechat, student press).",
+      "edgeCases": [
+        "The mirror of the live complaints prompt: answers must be things students praise, not just things that exist.",
+        "Broad qualities count when students say them in those words (the people, collaborative classmates, research opportunities).",
+        "Pittsburgh-wide perks count only when they come through CMU (free bus pass and museum entry with the CMU ID)."
+      ],
+      "gem": "Capture the Flag with Stuff",
+      "answers": [
+        {
+          "canonical": "Spring Carnival",
+          "aliases": [
+            "Carnival",
+            "Spring Carnival weekend"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 17,
+            "social": 28,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "First thing most students would say.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/g351ji/",
+              "type": "reddit",
+              "date": "2020-04",
+              "note": "r/cmu: 17 posts/comments mention Spring Carnival (local corpus)"
+            },
+            {
+              "url": "https://www.instagram.com/",
+              "type": "social",
+              "date": "2026-12-14",
+              "note": "CMU org Instagram/LinkedIn corpus: 28 posts mention Spring Carnival"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "The people",
+          "aliases": [
+            "Smart people",
+            "Passionate people",
+            "Classmates",
+            "Peers",
+            "The students",
+            "Friends"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 130,
+            "social": 19,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "First thing most students would say.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/fksz3x/",
+              "type": "reddit",
+              "date": "2020-03",
+              "note": "r/cmu: 130 posts/comments mention The people (local corpus)"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12-14",
+              "note": "CMU Sidechat/social corpus: 19 posts mention The people"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "The Fence",
+          "aliases": [
+            "Fence",
+            "Painting the Fence"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 17,
+            "social": 6,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "tryhard",
+          "tierRationale": "The clever answer people reach for.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/iked18/",
+              "type": "reddit",
+              "date": "2020-09",
+              "note": "r/cmu: 17 posts/comments mention The Fence (local corpus)"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12-14",
+              "note": "CMU Sidechat/social corpus: 6 posts mention The Fence"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Buggy",
+          "aliases": [
+            "Sweepstakes",
+            "Buggy races",
+            "Raceday"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 18,
+            "social": 12,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Known to most students who were around or follow campus news.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/mpvbeq/",
+              "type": "reddit",
+              "date": "2021-04",
+              "note": "r/cmu: 18 posts/comments mention Buggy (local corpus)"
+            },
+            {
+              "url": "https://www.instagram.com/",
+              "type": "social",
+              "date": "2026-12-14",
+              "note": "CMU org Instagram/LinkedIn corpus: 12 posts mention Buggy"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Booth",
+          "aliases": [
+            "Booths",
+            "Carnival booths",
+            "Midway"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 12,
+            "social": 16,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Known to most students who were around or follow campus news.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/mpvbeq/",
+              "type": "reddit",
+              "date": "2021-04",
+              "note": "r/cmu: 12 posts/comments mention Booth (local corpus)"
+            },
+            {
+              "url": "https://www.instagram.com/",
+              "type": "social",
+              "date": "2026-12-14",
+              "note": "CMU org Instagram/LinkedIn corpus: 16 posts mention Booth"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Collaborative culture",
+          "aliases": [
+            "Collaborative",
+            "Collaboration",
+            "Collaborative students",
+            "People help each other"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 20,
+            "social": 2,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Known to most students who were around or follow campus news.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/mi15jt/",
+              "type": "reddit",
+              "date": "2021-04",
+              "note": "r/cmu: 20 posts/comments mention Collaborative culture (local corpus)"
+            },
+            {
+              "url": "https://www.instagram.com/",
+              "type": "social",
+              "date": "2026-12-14",
+              "note": "CMU org Instagram/LinkedIn corpus: 2 posts mention Collaborative culture"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Research opportunities",
+          "aliases": [
+            "Undergrad research",
+            "Research",
+            "Research with professors"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 164,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Known to most students who were around or follow campus news.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/ft8j2k/",
+              "type": "reddit",
+              "date": "2020-04",
+              "note": "r/cmu: 164 posts/comments mention Research opportunities (local corpus)"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12-14",
+              "note": "CMU Sidechat/social corpus: 1 posts mention Research opportunities"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "The professors",
+          "aliases": [
+            "Professors",
+            "Profs",
+            "Faculty",
+            "Great professors"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 45,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Known to most students who were around or follow campus news.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/fr0053/",
+              "type": "reddit",
+              "date": "2020-03",
+              "note": "r/cmu: 45 posts/comments mention The professors (local corpus)"
+            },
+            {
+              "url": "https://www.instagram.com/",
+              "type": "social",
+              "date": "2026-12-14",
+              "note": "CMU org Instagram/LinkedIn corpus: 1 posts mention The professors"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Clubs",
+          "aliases": [
+            "Student organizations",
+            "Student orgs",
+            "Orgs"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 110,
+            "social": 3,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Known to most students who were around or follow campus news.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/gq2bvs/",
+              "type": "reddit",
+              "date": "2020-05",
+              "note": "r/cmu: 110 posts/comments mention Clubs (local corpus)"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12-14",
+              "note": "CMU Sidechat/social corpus: 3 posts mention Clubs"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Job outcomes",
+          "aliases": [
+            "Career outcomes",
+            "Recruiting",
+            "Internships",
+            "Jobs",
+            "Career fair",
+            "Getting a job"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 58,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Known to most students who were around or follow campus news.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/fqqejt/",
+              "type": "reddit",
+              "date": "2020-03",
+              "note": "r/cmu: 58 posts/comments mention Job outcomes (local corpus)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Interdisciplinary freedom",
+          "aliases": [
+            "Interdisciplinary",
+            "Double majors",
+            "Double majoring",
+            "Minors",
+            "Additional majors"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 26,
+            "social": 5,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Known to most students who were around or follow campus news.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/ftp50x/",
+              "type": "reddit",
+              "date": "2020-04",
+              "note": "r/cmu: 26 posts/comments mention Interdisciplinary freedom (local corpus)"
+            },
+            {
+              "url": "https://www.instagram.com/",
+              "type": "social",
+              "date": "2026-12-14",
+              "note": "CMU org Instagram/LinkedIn corpus: 5 posts mention Interdisciplinary freedom"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Free bus pass",
+          "aliases": [
+            "Free buses",
+            "Bus pass",
+            "Free bus rides",
+            "Riding the bus free"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 42,
+            "social": 9,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Known to most students who were around or follow campus news.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/ej2z4d/",
+              "type": "reddit",
+              "date": "2020-01",
+              "note": "r/cmu: 42 posts/comments mention Free bus pass (local corpus)"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12-14",
+              "note": "CMU Sidechat/social corpus: 9 posts mention Free bus pass"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Free museum entry",
+          "aliases": [
+            "Carnegie Museums",
+            "Free museums",
+            "Museums",
+            "Free museum admission"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 8,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Known to most students who were around or follow campus news.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1btgkwf/",
+              "type": "reddit",
+              "date": "2024-04",
+              "note": "r/cmu: 8 posts/comments mention Free museum entry (local corpus)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "StuCo",
+          "aliases": [
+            "Student-taught courses",
+            "StuCos",
+            "Student Taught Courses"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 18,
+            "social": 3,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Known to most students who were around or follow campus news.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/yvc1kt/",
+              "type": "reddit",
+              "date": "2022-11",
+              "note": "r/cmu: 18 posts/comments mention StuCo (local corpus)"
+            },
+            {
+              "url": "https://www.instagram.com/",
+              "type": "social",
+              "date": "2026-12-14",
+              "note": "CMU org Instagram/LinkedIn corpus: 3 posts mention StuCo"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "The campus",
+          "aliases": [
+            "Pretty campus",
+            "Beautiful campus",
+            "Campus architecture",
+            "Small campus",
+            "Walkable campus"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 18,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Known to most students who were around or follow campus news.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/meoaoq/",
+              "type": "reddit",
+              "date": "2021-03",
+              "note": "r/cmu: 18 posts/comments mention The campus (local corpus)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "The CMU name",
+          "aliases": [
+            "Reputation",
+            "Prestige",
+            "Name recognition",
+            "Ranking"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 79,
+            "social": 2,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Known to most students who were around or follow campus news.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/ftp50x/",
+              "type": "reddit",
+              "date": "2020-04",
+              "note": "r/cmu: 79 posts/comments mention The CMU name (local corpus)"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12-14",
+              "note": "CMU Sidechat/social corpus: 2 posts mention The CMU name"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Scotty",
+          "aliases": [
+            "Scotty the mascot",
+            "Scottie dog",
+            "Mascot",
+            "Scottish terrier"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 5,
+            "social": 13,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Known to most students who were around or follow campus news.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/hriy78/",
+              "type": "reddit",
+              "date": "2020-07",
+              "note": "r/cmu: 5 posts/comments mention Scotty (local corpus)"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12-14",
+              "note": "CMU Sidechat/social corpus: 13 posts mention Scotty"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Schenley Park",
+          "aliases": [
+            "Schenley",
+            "Flagstaff Hill"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 17,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Known, but few would think of it under time pressure.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/mpvbeq/",
+              "type": "reddit",
+              "date": "2021-04",
+              "note": "r/cmu: 17 posts/comments mention Schenley Park (local corpus)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "TechSpark and IDeATe",
+          "aliases": [
+            "TechSpark",
+            "IDeATe",
+            "Maker spaces",
+            "Makerspace"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 10,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Known, but few would think of it under time pressure.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/g4e6s3/",
+              "type": "reddit",
+              "date": "2020-04",
+              "note": "r/cmu: 10 posts/comments mention TechSpark and IDeATe (local corpus)"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12-14",
+              "note": "CMU Sidechat/social corpus: 1 posts mention TechSpark and IDeATe"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Kiltie Band and the bagpipes",
+          "aliases": [
+            "Kiltie Band",
+            "Bagpipes",
+            "Pipe band",
+            "Bagpipers"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 3,
+            "social": 3,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Known, but few would think of it under time pressure.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/m34412/",
+              "type": "reddit",
+              "date": "2021-03",
+              "note": "r/cmu: 3 posts/comments mention Kiltie Band and the bagpipes (local corpus)"
+            },
+            {
+              "url": "https://www.instagram.com/",
+              "type": "social",
+              "date": "2026-12-14",
+              "note": "CMU org Instagram/LinkedIn corpus: 3 posts mention Kiltie Band and the bagpipes"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Hackathons",
+          "aliases": [
+            "TartanHacks",
+            "HackCMU",
+            "Hackathon"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 10,
+            "social": 14,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Known, but few would think of it under time pressure.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/gyir8e/",
+              "type": "reddit",
+              "date": "2020-06",
+              "note": "r/cmu: 10 posts/comments mention Hackathons (local corpus)"
+            },
+            {
+              "url": "https://www.instagram.com/",
+              "type": "social",
+              "date": "2026-12-14",
+              "note": "CMU org Instagram/LinkedIn corpus: 14 posts mention Hackathons"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Nerdy culture",
+          "aliases": [
+            "Nerds",
+            "Nerd culture",
+            "Quirky people",
+            "Everyone is a nerd"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 13,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Known, but few would think of it under time pressure.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/meoaoq/",
+              "type": "reddit",
+              "date": "2021-03",
+              "note": "r/cmu: 13 posts/comments mention Nerdy culture (local corpus)"
+            },
+            {
+              "url": "https://www.instagram.com/",
+              "type": "social",
+              "date": "2026-12-14",
+              "note": "CMU org Instagram/LinkedIn corpus: 1 posts mention Nerdy culture"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Club sports and IMs",
+          "aliases": [
+            "Intramurals",
+            "IM sports",
+            "Club sports",
+            "IMs"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 5,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Known, but few would think of it under time pressure.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/ovb21i/",
+              "type": "reddit",
+              "date": "2021-07",
+              "note": "r/cmu: 5 posts/comments mention Club sports and IMs (local corpus)"
+            },
+            {
+              "url": "https://www.instagram.com/",
+              "type": "social",
+              "date": "2026-12-14",
+              "note": "CMU org Instagram/LinkedIn corpus: 1 posts mention Club sports and IMs"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Minis",
+          "aliases": [
+            "Mini courses",
+            "Half-semester courses",
+            "Mini"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 6,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Known, but few would think of it under time pressure.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/k6epgn/",
+              "type": "reddit",
+              "date": "2020-12",
+              "note": "r/cmu: 6 posts/comments mention Minis (local corpus)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Lunar Gala",
+          "aliases": [
+            "Lunar Gala fashion show"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 8,
+            "social": 7,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Known, but few would think of it under time pressure.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/irfp85/",
+              "type": "reddit",
+              "date": "2020-09",
+              "note": "r/cmu: 8 posts/comments mention Lunar Gala (local corpus)"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12-14",
+              "note": "CMU Sidechat/social corpus: 7 posts mention Lunar Gala"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Alumni network",
+          "aliases": [
+            "Alumni",
+            "Strong alumni network",
+            "Alums"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 56,
+            "social": 4,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Known, but few would think of it under time pressure.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/fuwuoa/",
+              "type": "reddit",
+              "date": "2020-04",
+              "note": "r/cmu: 56 posts/comments mention Alumni network (local corpus)"
+            },
+            {
+              "url": "https://www.instagram.com/",
+              "type": "social",
+              "date": "2026-12-14",
+              "note": "CMU org Instagram/LinkedIn corpus: 4 posts mention Alumni network"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Therapy dogs",
+          "aliases": [
+            "Puppies",
+            "Dog therapy",
+            "Paws to Relax",
+            "Therapy dog"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 6,
+            "social": 2,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Known, but few would think of it under time pressure.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1jwc6qj/",
+              "type": "reddit",
+              "date": "2025-04",
+              "note": "r/cmu: 6 posts/comments mention Therapy dogs (local corpus)"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12-14",
+              "note": "CMU Sidechat/social corpus: 2 posts mention Therapy dogs"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Mobot",
+          "aliases": [
+            "Mobile robot races",
+            "Mobot races"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 4,
+            "social": 3,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Deep cut: needs real time on campus or close reading of campus news.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1esja06/comment/lib0ptl/",
+              "type": "reddit",
+              "date": "2024-08",
+              "note": "r/cmu: 4 posts/comments mention Mobot (local corpus)"
+            },
+            {
+              "url": "https://www.instagram.com/",
+              "type": "social",
+              "date": "2026-12-14",
+              "note": "CMU org Instagram/LinkedIn corpus: 3 posts mention Mobot"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "KGB",
+          "aliases": [
+            "KGB pranks",
+            "KGB events"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 26,
+            "social": 21,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Deep cut: needs real time on campus or close reading of campus news.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1flfkom/",
+              "type": "reddit",
+              "date": "2024-09",
+              "note": "r/cmu: 26 posts/comments mention KGB (local corpus)"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12-14",
+              "note": "CMU Sidechat/social corpus: 21 posts mention KGB"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Playtest Night",
+          "aliases": [
+            "Game playtest night",
+            "Playtest night at Hunt"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 3,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Deep cut: needs real time on campus or close reading of campus news.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/xom9a3/",
+              "type": "reddit",
+              "date": "2022-09",
+              "note": "Playtest Night at Hunt Library"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Free massages",
+          "aliases": [
+            "Massages",
+            "Free massage during finals"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Deep cut: needs real time on campus or close reading of campus news.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/uaktda/",
+              "type": "reddit",
+              "date": "2022-04",
+              "note": "Cool things that cmu does? (carnival/ free massages)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "The swings by Resnik",
+          "aliases": [
+            "The swings",
+            "Swing set",
+            "Resnik swings"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Deep cut: needs real time on campus or close reading of campus news.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1068b2c/comment/j3faiv9/",
+              "type": "reddit",
+              "date": "2023-01",
+              "note": "People on the swing set by Resnik from 8am to 3am"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Capture the Flag with Stuff",
+          "aliases": [
+            "CTF with Stuff",
+            "Capture the Flag",
+            "Capture the Flag with Stuff (KGB)"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 4,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "scotty",
+          "tierRationale": "A long-running campus-wide game students rave about but few outsiders or first-years know.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/msxfyp/",
+              "type": "reddit",
+              "date": "2021-04",
+              "note": "The classic game of Capture the Flag with Stuff (Minecraft edition)"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/qwtx7e/",
+              "type": "reddit",
+              "date": "2021-11",
+              "note": "The classic game of Capture the Flag with Stuff is back in person"
+            },
+            {
+              "url": "https://www.instagram.com/",
+              "type": "social",
+              "date": "2026-12-14",
+              "note": "CMU org Instagram/LinkedIn corpus: 1 posts mention Capture the Flag with Stuff"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "Pittsburgh cost of living",
+          "reason": "Praise of the city, not of CMU."
+        }
+      ],
+      "rejectedReason": "Cut on the review board, 2026-12-14."
+    }
+  ]
+}

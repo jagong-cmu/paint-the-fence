@@ -1,0 +1,1933 @@
+{
+  "category": "x9c-archive",
+  "researchedAt": "2026-12-13",
+  "prompts": [
+    {
+      "id": "x9c-archive-2023",
+      "q": "Name something that happened at CMU in 2023",
+      "status": "rejected",
+      "existingPrompt": null,
+      "inclusionRule": "An event, announcement, controversy, opening, closing or milestone at or about CMU (Pittsburgh) dated January-December 2023.",
+      "edgeCases": [
+        "National events count only where they hit CMU directly (campus rallies over the Israel-Hamas war, lawsuits against CMU); the war itself does not.",
+        "Annual events count only with a 2023-specific detail (the Wonderland Carnival theme, the COIN concert), not \"Spring Carnival\" alone.",
+        "Construction counts at the 2023 milestone: Forbes Beeler and Scaife opened, R.K. Mellon Hall was only unveiled, the Robotics Innovation Center only broke ground.",
+        "Private students involved in incidents or lawsuits are never named.",
+        "Iris rover: shipping it to Florida was 2023; the failed Peregrine launch was January 2024 and belongs to the 2024 prompt."
+      ],
+      "gem": "Men's golf won CMU's first NCAA team title",
+      "answers": [
+        {
+          "canonical": "Israel-Hamas war rallies on campus",
+          "aliases": [
+            "Gaza protests",
+            "Palestine protests",
+            "Israel Palestine rallies",
+            "Gaza rallies"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 137,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Biggest campus story of fall 2023; 137 r/cmu posts/comments in late 2023 on it.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/17t5uj8/",
+              "type": "reddit",
+              "date": "2023-11",
+              "note": "Thread on rallies at CMU vs other schools, linking Jahanian statement"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/18396lj/",
+              "type": "reddit",
+              "date": "2023-11",
+              "note": "Israel-Hamas war thread from a CMU student"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Forbes Beeler Apartments opened",
+          "aliases": [
+            "Forbes Beeler",
+            "Forbes and Beeler opened",
+            "New Forbes Beeler dorm"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 27,
+            "social": 9,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "New upper-class apartments opened for fall 2023; students fought for spots all year.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/housing/our-communities/residences/index.html",
+              "type": "official",
+              "date": "2026-12",
+              "note": "Forbes Beeler Apartments in the residence list"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/104jb9x/",
+              "type": "reddit",
+              "date": "2023-01",
+              "note": "Students forming groups to live in Forbes Beeler next year"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Antisemitism lawsuit against CMU",
+          "aliases": [
+            "Antisemitism lawsuit",
+            "Title VI lawsuit",
+            "Sued over antisemitism"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 56,
+            "social": 0,
+            "news": 2,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "December 2023 lawsuits made national news; 56 r/cmu mentions of antisemitism.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/18lkzf4/",
+              "type": "reddit",
+              "date": "2023-12",
+              "note": "\"Carnegie Mellon Is Latest College Sued Over Antisemitism Claims\" (news link)"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/18i3z0n/",
+              "type": "reddit",
+              "date": "2023-12",
+              "note": "Student sues over a professor (news link)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Scaife Hall reopened",
+          "aliases": [
+            "New Scaife Hall",
+            "Scaife Hall opened",
+            "Scaife grand opening"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 13,
+            "social": 3,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Rebuilt Scaife Hall opened November 2023; engineering students took classes there right away.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2023/november/cmu-celebrates-alan-magee-scaife-hall-grand-opening",
+              "type": "official",
+              "date": "2023-11",
+              "note": "Alan Magee Scaife Hall grand opening"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/164k4ex/comment/jyby5zz/",
+              "type": "reddit",
+              "date": "2023-08",
+              "note": "Student took a chair from the old Scaife teardown"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "The Underground closed",
+          "aliases": [
+            "Underground closed",
+            "The UG closed",
+            "End of the Underground"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 19,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Beloved late-night dining spot in Morewood closed in 2023 and was replaced by a new concept.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1653a01/",
+              "type": "reddit",
+              "date": "2023-08",
+              "note": "\"Is The Underground shut down?\""
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/170sldb/",
+              "type": "reddit",
+              "date": "2023-10",
+              "note": "Underground to be replaced by a Mero Restaurant Group concept; links Tartan farewell http://thetartan.org/2023/1/30/forum/underground"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Spring Carnival theme Scotty in Wonderland",
+          "aliases": [
+            "Scotty in Wonderland",
+            "Wonderland Carnival",
+            "Alice in Wonderland Carnival"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 2,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "2023 Carnival theme; seniors were first-years for the next one, so mostly older students.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/oie/community-connections/friday-email/spring-2023/14apr2023.html",
+              "type": "official",
+              "date": "2023-04",
+              "note": "Spring Carnival 2023 \"Scotty in Wonderland\""
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/12lpcjg/comment/jg8u1yh/",
+              "type": "reddit",
+              "date": "2023-04",
+              "note": "\"Alice in Wonderland booth was stellar\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "COIN headlined the Carnival concert",
+          "aliases": [
+            "COIN",
+            "COIN concert",
+            "Carnival concert COIN"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "2023 AB Spring Carnival headliner, with Bren Joy opening.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/12g7tj3/",
+              "type": "reddit",
+              "date": "2023-04",
+              "note": "\"COIN Concert Guest\" post"
+            },
+            {
+              "url": "https://www.cmu.edu/oie/community-connections/friday-email/spring-2023/14apr2023.html",
+              "type": "official",
+              "date": "2023-04",
+              "note": "Carnival 2023 listing (also cited in the Carnival musicians research)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Fence vandalized",
+          "aliases": [
+            "Fence vandalism",
+            "Fence defaced",
+            "Fence painted over"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 2,
+            "reddit": 40,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "April 2023 Fence vandalism and the fight over painting twice in one night drew big threads.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/12lysxg/",
+              "type": "reddit",
+              "date": "2023-04",
+              "note": "\"Fence Vandalized.\""
+            },
+            {
+              "url": "https://thetartan.org/2023/4/17/pillbox/fencepart2",
+              "type": "studentPress",
+              "date": "2023-04",
+              "note": "Tartan two-part Fence history run that month"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Robotics major launched",
+          "aliases": [
+            "BS in Robotics",
+            "Robotics bachelor's",
+            "New robotics major"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 13,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "SCS launched its Bachelor of Science in Robotics in September 2023.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2023/december/year-in-review-2023",
+              "type": "official",
+              "date": "2023-12",
+              "note": "September: SCS launched a new Bachelor of Science in Robotics"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/142h220/",
+              "type": "reddit",
+              "date": "2023-06",
+              "note": "Student weighing the new Robotics major"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Generative AI course policies",
+          "aliases": [
+            "ChatGPT policies",
+            "ChatGPT rules",
+            "AI policy in syllabus",
+            "ChatGPT ban"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 18,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "First full year of ChatGPT: courses wrote AI rules into syllabi; Eberly launched GAITAR in October.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2023/december/year-in-review-2023",
+              "type": "official",
+              "date": "2023-12",
+              "note": "October: Eberly Center launched GAITAR on generative AI in teaching"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Delta Tau Delta closed",
+          "aliases": [
+            "DTD closed",
+            "Delts kicked off",
+            "Delta Tau Delta shut down"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Fraternity closed spring 2023; remembered by current seniors.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/fsl/about/history.html",
+              "type": "official",
+              "date": "2024",
+              "note": "FSL history timeline: Delta Tau Delta closed 2023"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Kappa Sigma closed",
+          "aliases": [
+            "Kap Sig closed",
+            "Kappa Sig shut down"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Fraternity (roots in 1921) closed fall 2023.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/fsl/about/history.html",
+              "type": "official",
+              "date": "2024",
+              "note": "FSL history timeline: Kappa Sigma closed 2023"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Richard King Mellon Hall of Sciences design unveiled",
+          "aliases": [
+            "R.K. Mellon Hall design",
+            "Hall of Sciences design",
+            "RK Mellon Hall announced"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Design for the new science building unveiled November 2023.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2023/december/year-in-review-2023",
+              "type": "official",
+              "date": "2023-12",
+              "note": "November: CMU unveiled the design for a 330,000 sq ft science building"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/17ugpq2/",
+              "type": "reddit",
+              "date": "2023-11",
+              "note": "News link posted"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Robotics Innovation Center groundbreaking",
+          "aliases": [
+            "Robotics Innovation Center",
+            "Hazelwood robotics building groundbreaking"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Broke ground at Hazelwood Green in December 2023.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2023/december/carnegie-mellon-holds-groundbreaking-for-robotics-innovation",
+              "type": "official",
+              "date": "2023-12",
+              "note": "Groundbreaking for Robotics Innovation Center"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Jahanian reappointed",
+          "aliases": [
+            "Jahanian second term",
+            "President Jahanian renewed",
+            "Farnam Jahanian reappointed"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 4,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Trustees renewed Farnam Jahanian for a second five-year term in February 2023.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2023/december/year-in-review-2023",
+              "type": "official",
+              "date": "2023-12",
+              "note": "February: Jahanian reappointed for a second five-year term"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Josh Shapiro signed an AI executive order at CMU",
+          "aliases": [
+            "Shapiro visit",
+            "Governor Shapiro AI order",
+            "Shapiro at CMU"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Gov. Shapiro came to CMU on Sept. 20, 2023 to sign a generative-AI executive order.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2023/december/year-in-review-2023",
+              "type": "official",
+              "date": "2023-12",
+              "note": "September: Gov. Josh Shapiro visited CMU to sign a generative AI executive order"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Jill Biden visited Mill 19",
+          "aliases": [
+            "Jill Biden visit",
+            "First Lady at Mill 19"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "First Lady and the acting Labor Secretary toured Mill 19 in November 2023; few undergrads noticed.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2023/december/year-in-review-2023",
+              "type": "official",
+              "date": "2023-12",
+              "note": "November: Jill Biden and Julie Su at Mill 19"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Iris rover and MoonArk shipped for launch",
+          "aliases": [
+            "Iris rover",
+            "MoonArk",
+            "Iris shipped to Florida"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 11,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "CMU's student-built lunar rover and the MoonArk sculpture left for the Florida launch site in October 2023.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2023/december/year-in-review-2023",
+              "type": "official",
+              "date": "2023-12",
+              "note": "October: Iris and MoonArk left Pittsburgh for their launch site"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "PPP won DEF CON CTF",
+          "aliases": [
+            "Plaid Parliament of Pwning",
+            "DEF CON win",
+            "PPP DEF CON"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "CMU's hacking team won its seventh DEF CON Capture the Flag title in August 2023.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2023/december/year-in-review-2023",
+              "type": "official",
+              "date": "2023-12",
+              "note": "August: Plaid Parliament of Pwning won its seventh DEF CON CTF title"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "First Tartan Scholars class graduated",
+          "aliases": [
+            "Tartan Scholars graduation",
+            "First Tartan Scholars cohort"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 20,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "The first-gen/low-income support program celebrated its first graduating class in May 2023.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2023/december/year-in-review-2023",
+              "type": "official",
+              "date": "2023-12",
+              "note": "May: first Tartan Scholars cohort graduated"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "U.S. News ranking drop",
+          "aliases": [
+            "Fell in U.S. News",
+            "Ranking drop",
+            "Dropped to 24"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 5,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Sept 2023 U.S. News methodology change; r/cmu complained CS and engineering got \"snubbed\".",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/16mr78z/",
+              "type": "reddit",
+              "date": "2023-09",
+              "note": "\"US News Rankings: CS and many engineering majors got snubbed\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "$500 last-hand-on-the-Fence contest",
+          "aliases": [
+            "Hands on the Fence contest",
+            "Last to take their hands off the Fence",
+            "Fence endurance contest"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 3,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "March 2023 charity endurance contest at the Fence, live-streamed on r/cmu.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/11ws4kc/",
+              "type": "reddit",
+              "date": "2023-03",
+              "note": "\"Last to take their hands off THE FENCE, wins $500, Wednesday 6PM, March 22nd\""
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/11z6riy/",
+              "type": "reddit",
+              "date": "2023-03",
+              "note": "Live stream update: 3 left"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "FRIDA painting robot named artist-in-residence",
+          "aliases": [
+            "FRIDA",
+            "Robot artist in residence",
+            "FRIDA robot"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Robotics Institute named its AI painting robot an artist-in-residence in February 2023.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2023/december/year-in-review-2023",
+              "type": "official",
+              "date": "2023-12",
+              "note": "February: FRIDA painting robot named artist-in-residence"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "125th Commencement",
+          "aliases": [
+            "125th commencement",
+            "Class of 2023 graduation"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "CMU held its 125th commencement on May 14, 2023.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2023/december/year-in-review-2023",
+              "type": "official",
+              "date": "2023-12",
+              "note": "May: 125th Commencement on May 14"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Layne's Chicken Fingers opened in Oakland",
+          "aliases": [
+            "Layne's",
+            "Layne's opened",
+            "Layne's Chicken"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 2,
+            "news": 1,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Chicken chain opened on Forbes Ave in Oakland in 2023; students know the place, not the year.",
+          "evidence": [
+            {
+              "url": "https://utimes.pitt.edu/news/let-chicken-wars-begin-2",
+              "type": "news",
+              "date": "2023",
+              "note": "Layne's at Forbes Avenue and Atwood Street"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Men's golf won CMU's first NCAA team title",
+          "aliases": [
+            "Men's golf national championship",
+            "Golf national title",
+            "Golf won nationals",
+            "NCAA golf championship"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "scotty",
+          "tierRationale": "May 2023: men's golf won the first NCAA team championship in CMU athletics history. True, official, almost nobody would think of it.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2023/december/year-in-review-2023",
+              "type": "official",
+              "date": "2023-12",
+              "note": "May: men's golf won the first NCAA team championship in CMU athletics history"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "Central Catholic active-shooter hoax",
+          "reason": "Swatting call at the high school across Fifth Ave, not a CMU event, and a scary rather than fun answer."
+        },
+        {
+          "candidate": "Chatham University closing",
+          "reason": "A rumor on r/cmu about a different school; Chatham did not close."
+        },
+        {
+          "candidate": "ChatGPT released",
+          "reason": "Released November 2022 and not a CMU event; the CMU course policies are listed instead."
+        }
+      ],
+      "rejectedReason": "Cut on the review board, 2026-12-14."
+    },
+    {
+      "id": "x9c-archive-2024",
+      "q": "Name something that happened at CMU in 2024",
+      "status": "rejected",
+      "existingPrompt": null,
+      "inclusionRule": "An event, announcement, controversy, opening, closing or milestone at or about CMU (Pittsburgh) dated January-December 2024.",
+      "edgeCases": [
+        "Announcements count in the year announced: the CMU Pathway free-tuition program was announced Nov 2024 (it starts 2025-26, which the 2025 prompt lists separately).",
+        "Annual events count only with a 2024-specific detail (Arcade Carnival theme, Ruel concert, LIMINAL Lunar Gala), not the event alone.",
+        "Restaurants next to campus count when students treated the closing as campus news (Orient Express, Kohli's).",
+        "Iris: the January 2024 launch and loss belongs here; shipping it in 2023 belongs to the 2023 prompt.",
+        "A spring 2024 Gaza encampment was NOT found in the 2024 r/cmu data; not listed. Private persons in incidents are never named."
+      ],
+      "gem": "The Last Lecture remastered",
+      "answers": [
+        {
+          "canonical": "MAGA painted on the Fence",
+          "aliases": [
+            "MAGA Fence",
+            "Trump Fence",
+            "Election night Fence",
+            "Fence MAGA"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 38,
+            "social": 3,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Biggest r/cmu thread of 2024 (score 509, 451 comments) after election night.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1glttmn/",
+              "type": "reddit",
+              "date": "2024-11",
+              "note": "\"MAGA @The Fence\""
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1gn7rxz/",
+              "type": "reddit",
+              "date": "2024-11",
+              "note": "\"Fence after maga\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Free tuition for families under $75K announced",
+          "aliases": [
+            "CMU Pathway",
+            "CMU Pathway Program",
+            "Free tuition",
+            "Free tuition under 75K",
+            "No loans under 100K"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 26,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Announced Nov 20, 2024; huge r/cmu post and national news.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2024/november/new-cmu-pathway-program-to-provide-significant-financial-relief-to-undergraduate-students",
+              "type": "official",
+              "date": "2024-11",
+              "note": "CMU Pathway Program announced"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1gvysoz/",
+              "type": "reddit",
+              "date": "2024-11",
+              "note": "Free tuition announcement post (score 361)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Kamala Harris speech",
+          "aliases": [
+            "Kamala Harris visit",
+            "Kamala at CMU",
+            "Harris economic speech",
+            "VP Harris"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 71,
+            "social": 5,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Sept 25, 2024 economic address in the Chosky Theater, weeks before the election.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2024/september/vice-president-kamala-harris-delivers-economic-address-at-carnegie-mellon",
+              "type": "official",
+              "date": "2024-09",
+              "note": "VP Harris delivers economic address at CMU"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1foesh7/",
+              "type": "reddit",
+              "date": "2024-09",
+              "note": "\"Kamala speaking at CMU tomorrow\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Orient Express closed",
+          "aliases": [
+            "Orient Express closing",
+            "RIP Orient Express"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 3,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Beloved cheap Chinese spot near campus closed May 2024 (score 173 post).",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1crm1nk/",
+              "type": "reddit",
+              "date": "2024-05",
+              "note": "\"Orient Express is permanently closing\""
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1fnxglp/",
+              "type": "reddit",
+              "date": "2024-09",
+              "note": "New Asian place opened in the old Orient Express spot"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Jared Cohon died",
+          "aliases": [
+            "Cohon died",
+            "Jared Cohon passed away",
+            "Former president Cohon died"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 12,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Former president (1997-2013), namesake of the Cohon Center, died March 2024.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2024/march/remembering-jared-cohon-a-transformative-leader-at-carnegie-mellon-university",
+              "type": "official",
+              "date": "2024-03",
+              "note": "Remembering Jared Cohon"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1bgwb56/",
+              "type": "reddit",
+              "date": "2024-03",
+              "note": "\"Jared Cohon passed away\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Ranked 21st in U.S. News",
+          "aliases": [
+            "#21 in U.S. News",
+            "Ranked 21",
+            "U.S. News ranking"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 18,
+            "social": 6,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Sept 24, 2024 release; students cheered the climb on r/cmu.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2024/september/us-news-and-world-report-ranks-carnegie-mellon-university-no-1-in-5-categories-21st-among-national",
+              "type": "official",
+              "date": "2024-09",
+              "note": "No. 21 national, No. 1 in five categories"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1fob8op/",
+              "type": "reddit",
+              "date": "2024-09",
+              "note": "\"Cmu climbed to #21 in the US\""
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Highmark Center opened",
+          "aliases": [
+            "Highmark Center",
+            "New gym opened",
+            "Highmark Center for Health, Wellness and Athletics"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 10,
+            "social": 9,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Opened Aug 2024, dedicated Oct 24; new gym, health services and CaPS.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2024/october/cmu-community-dedicates-highmark-center-as-a-home-for-holistic-student-experience",
+              "type": "official",
+              "date": "2024-10",
+              "note": "Highmark Center dedicated"
+            },
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2024/august/highmark-center-to-welcome-campus-community-as-destination-for-well-being",
+              "type": "official",
+              "date": "2024-08",
+              "note": "Highmark Center opens to campus"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Ruel headlined the Carnival concert",
+          "aliases": [
+            "Ruel",
+            "Flyana Boss",
+            "Ruel concert",
+            "Lyn Lapid"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 2,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "AB Spring Carnival concert, April 2024 (Ruel, Flyana Boss, Lyn Lapid).",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2024/april/a-spring-carnival-arcade",
+              "type": "official",
+              "date": "2024-04",
+              "note": "A Spring Carnival Arcade: concert with Ruel and Flyana Boss"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Spring Carnival theme Arcade",
+          "aliases": [
+            "Arcade",
+            "Arcade Carnival",
+            "Let the Games Begin"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "2024 theme \"Arcade: Let the Games Begin\"; current seniors and juniors booth-built it.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2024/april/a-spring-carnival-arcade",
+              "type": "official",
+              "date": "2024-04",
+              "note": "Carnival 2024 theme Arcade"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Solar eclipse",
+          "aliases": [
+            "Eclipse",
+            "Eclipse at the Fence",
+            "Eclipse glasses",
+            "Total solar eclipse"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 8,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "April 8, 2024; ~97% coverage in Pittsburgh, free glasses handed out at the Fence.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2024/april/carnegie-mellon-prepares-for-eclipse",
+              "type": "official",
+              "date": "2024-04",
+              "note": "CMU prepares for eclipse, glasses at the Fence"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "\"Banned from Hunan\" copypasta",
+          "aliases": [
+            "Banned from Hunan",
+            "Hunan copypasta",
+            "Hunan Express ban"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 13,
+            "social": 26,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Nov 2024 r/cmu post about being banned from a Chinese takeout became a copypasta; still echoed on Sidechat.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1gupagg/",
+              "type": "reddit",
+              "date": "2024-11",
+              "note": "\"I was banned from Hunan\" (score 157); top comment calls it a new copypasta"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-12",
+              "note": "CMU Sidechat: 26 posts mention Hunan (any year)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Women's golf won the national title",
+          "aliases": [
+            "Women's golf national championship",
+            "Golf national title",
+            "Women's golf NCAA title"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 12,
+            "social": 4,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "May 2024: first NCAA title for any CMU women's team; the team went to the White House in July.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2024/may/national-champions-womens-golf-wins-first-ncaa-team-title",
+              "type": "official",
+              "date": "2024-05",
+              "note": "Women's golf wins first NCAA team title"
+            },
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2024/july/carnegie-mellon-champion-womens-golf-team-travels-to-white-house",
+              "type": "official",
+              "date": "2024-07",
+              "note": "Team visits White House"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Richard King Mellon Hall groundbreaking",
+          "aliases": [
+            "R.K. Mellon Hall groundbreaking",
+            "RK Mellon Hall",
+            "Hall of Sciences groundbreaking"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 9,
+            "social": 5,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Broke ground April 12, 2024 (Carnival weekend).",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2024/april/carnegie-mellon-breaks-ground-for-richard-king-mellon-hall-of-sciences",
+              "type": "official",
+              "date": "2024-04",
+              "note": "Groundbreaking for R.K. Mellon Hall of Sciences"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Iris rover launched and lost",
+          "aliases": [
+            "Iris rover",
+            "Iris launch",
+            "Peregrine",
+            "Moon rover",
+            "MoonArk launch"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Jan 8, 2024 launch on Peregrine; the lander failed and Iris burned up Jan 18 after sending \"Hello, Earth!\".",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2024/january/carnegie-mellon-university-payloads-iris-moonark-launch-as-part-of-historic-lunar-mission",
+              "type": "official",
+              "date": "2024-01",
+              "note": "Iris and MoonArk launch"
+            },
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2024/january/cmus-iris-rover-a-heartbeat-in-space-a-legacy-on-earth",
+              "type": "official",
+              "date": "2024-01",
+              "note": "Iris: a heartbeat in space"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Sundar Pichai lecture",
+          "aliases": [
+            "Sundar Pichai",
+            "Google CEO visit",
+            "President's Lecture Series"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Google's CEO opened the 2024-25 President's Lecture Series in September.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2024/september/google-ceo-sundar-pichai-launches-the-2024-25-presidents-lecture-series-at-carnegie-mellon",
+              "type": "official",
+              "date": "2024-09",
+              "note": "Pichai launches President's Lecture Series"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Wean Hall Minecraft cave noises",
+          "aliases": [
+            "Wean Minecraft noises",
+            "Wean cave noises",
+            "Wean hamburger vending machine"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 14,
+            "social": 15,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "December 2024 meme posts about Wean at night (and its burger vending machine).",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1h6sh2h/",
+              "type": "reddit",
+              "date": "2024-12",
+              "note": "Wean Hall \"generates Minecraft cave noises past 12:00 AM\" (score 89)"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1hbkxyx/",
+              "type": "reddit",
+              "date": "2024-12",
+              "note": "Wean 2 hamburger vending machine post"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Reeta Roy commencement speech",
+          "aliases": [
+            "Reeta Roy",
+            "2024 commencement speaker",
+            "Mastercard Foundation CEO"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "126th Commencement, May 12, 2024; few remember the speaker.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2024/may/carnegie-mellon-university-holds-126th-commencement",
+              "type": "official",
+              "date": "2024-05",
+              "note": "126th Commencement, speaker Reeta Roy"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Kohli's shut down by the health department",
+          "aliases": [
+            "Kohli's closed",
+            "Kohli's health inspection",
+            "Kohli's"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 5,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Dec 2024 Allegheny County Health Department closure of the nearby Indian spot.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1hfnysn/",
+              "type": "reddit",
+              "date": "2024-12",
+              "note": "Kohli's closed by the health department"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Lunar Gala LIMINAL",
+          "aliases": [
+            "LIMINAL",
+            "Lunar Gala 2024"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 3,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "March 30, 2024 student fashion show, theme LIMINAL.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2024/april/lunar-gala-2024-liminal",
+              "type": "official",
+              "date": "2024-04",
+              "note": "Lunar Gala 2024: LIMINAL"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Morewood fire alarms during finals",
+          "aliases": [
+            "Morewood fire alarm",
+            "Fire alarm pulled during finals"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 6,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Alarm pulled repeatedly in one December 2024 finals week.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1hdzefe/",
+              "type": "reddit",
+              "date": "2024-12",
+              "note": "Morewood fire alarm pulled five times in finals week"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Football joined the Centennial Conference",
+          "aliases": [
+            "Centennial Conference",
+            "Football conference switch"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Announced Sept 9, 2024, effective the 2025 season.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2024/september/tartan-football-joins-centennial-conference",
+              "type": "official",
+              "date": "2024-09",
+              "note": "Tartan football joins Centennial Conference"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Pete Buttigieg visit",
+          "aliases": [
+            "Buttigieg",
+            "Secretary Buttigieg",
+            "Transportation Secretary visit"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Jan 26, 2024 visit on road safety and self-driving tech.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2024/january/secretary-of-transportation-buttigieg-emphasizes-safety-during-cmu-visit",
+              "type": "official",
+              "date": "2024-01",
+              "note": "Buttigieg emphasizes safety during CMU visit"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Josh Shapiro at Mill 19",
+          "aliases": [
+            "Shapiro visit",
+            "Governor Shapiro",
+            "Shapiro economic plan"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Feb 1, 2024: governor laid out his 10-year economic plan at Mill 19.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2024/february/with-mill-19-visit-pa-gov-shapiro-details-10-year-economic-development-plan",
+              "type": "official",
+              "date": "2024-02",
+              "note": "Shapiro details economic plan at Mill 19"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Gordon Bell died",
+          "aliases": [
+            "Gordon Bell",
+            "C. Gordon Bell"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Computing pioneer and longtime CMU faculty member died May 2024.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2024/may/obituary-c-gordon-bell-built-the-foundation-for-modern-computing",
+              "type": "official",
+              "date": "2024-05",
+              "note": "Obituary: C. Gordon Bell"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Modern Languages renamed",
+          "aliases": [
+            "Languages, Cultures and Applied Linguistics",
+            "LCAL",
+            "Modern Languages new name"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Department renamed Languages, Cultures & Applied Linguistics, March 2024.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2024/March/modern-lanuages-renaming",
+              "type": "official",
+              "date": "2024-03",
+              "note": "Modern Languages renamed"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "WRCT turned 75",
+          "aliases": [
+            "WRCT 75th anniversary",
+            "WRCT anniversary"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 3,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Student radio station marked 75 years in April 2024.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2024/april/student-run-radio-station-wrct-celebrates-75-years-of-music-discovery",
+              "type": "official",
+              "date": "2024-04",
+              "note": "WRCT celebrates 75 years"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "CMU-Qatar turned 20",
+          "aliases": [
+            "CMU-Q 20th anniversary",
+            "Qatar 20 years"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "CMU-Qatar celebrated 20 years in Education City (fall 2024).",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2024/november/carnegie-mellon-celebrates-20-years-in-qatar-foundations-education-city",
+              "type": "official",
+              "date": "2024-11",
+              "note": "CMU celebrates 20 years in Qatar"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "The Last Lecture remastered",
+          "aliases": [
+            "Last Lecture remaster",
+            "Randy Pausch remaster",
+            "Last Lecture remastered with AI"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 2,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "scotty",
+          "tierRationale": "Sept 17, 2024: CMU released an AI-restored version of Randy Pausch's 2007 lecture, almost exactly 17 years later. Official, surprising, nearly unknown.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2024/september/carnegie-mellon-releases-remastered-version-of-the-last-lecture",
+              "type": "official",
+              "date": "2024-09",
+              "note": "CMU releases remastered Last Lecture"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "rejected": [
+        {
+          "candidate": "Gaza encampment (2024)",
+          "reason": "No 2024 CMU encampment found in r/cmu data and the Tartan could not be read; left out rather than guessed."
+        },
+        {
+          "candidate": "Lunar Gala 30th year",
+          "reason": "Lunar Gala began in 1996, so 2024 was not its 30th; LIMINAL theme listed instead."
+        },
+        {
+          "candidate": "Bathroom camera arrest",
+          "reason": "About a private person; kept out."
+        },
+        {
+          "candidate": "Endowment reached $3.2B",
+          "reason": "Verified but nobody would say it; dropped to keep the list fun."
+        }
+      ],
+      "rejectedReason": "Cut on the review board, 2026-12-14."
+    }
+  ]
+}
