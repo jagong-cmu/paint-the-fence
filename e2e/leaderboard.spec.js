@@ -4,6 +4,7 @@ import { test, expect } from '@playwright/test';
 import PROMPTS from '../prompts.js';
 import { TIERS, judge, dayNumber, dailyPrompts } from '../logic.js';
 
+test.describe.configure({ timeout: 60_000 }); // these sign in and play prompts in real time: slow when the whole suite runs at once
 const uniq = () => `p_${Math.random().toString(36).slice(2, 10)}`;
 const TODAY = dayNumber(new Date());
 function real(p, want) { // a real answer to p at tier `want`, or its first tier that has one

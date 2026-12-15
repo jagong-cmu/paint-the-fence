@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { judge } from '../logic.js';
-import { decodeEdits, retired, inPlay, edited, applyEdits, nextEdit, saveCommands, BANK_KEY } from '../bank.js';
+import { decodeEdits, retired, inPlay, edited, applyEdits, nextEdit, saveCommands, bulkEdits, BULK_MAX, BANK_KEY } from '../bank.js';
 
 const base = () => ({ q: 'Q', freshman: ['Sleep|Naps', 'Weather'], upper: ['Rain'], scotty: 'Gem|Jewel' });
 const step = (body, current = null, p = base()) => nextEdit(body, p, current, 10);
@@ -53,4 +53,17 @@ test('bank: bad requests are refused', () => {
 test('bank: stored edits are read back, skipping anything unreadable', () => {
   assert.deepEqual(decodeEdits(['Q', '{"off":3}', 'R', 'not json', 'S', 'null']), { Q: { off: 3 } });
   assert.deepEqual(decodeEdits({ Q: '{"drop":["Rain"]}' }), { Q: { drop: ['Rain'] } });
+});
+
+test('bank: many questions removed or put back at once; ones already that way are left alone', () => {
+  const byQ = new Map(['A', 'B', 'C'].map((q) => [q, { ...base(), q }]));
+  const current = { B: { off: 5 }, C: { off: 9, drop: ['Rain'] } }; // B and C are already out (since days 5 and 9)
+  const gone = bulkEdits({ qs: ['A', 'B', 'A'], op: 'remove' }, byQ, current, 10);
+  assert.deepEqual(gone, { changes: [{ q: 'A', edit: { off: 11 } }] }, 'B keeps its day: removing it again would put it back in play until tomorrow');
+  const back = bulkEdits({ qs: ['A', 'B', 'C'], op: 'restore' }, byQ, current, 10);
+  assert.deepEqual(back, { changes: [{ q: 'B', edit: null }, { q: 'C', edit: { drop: ['Rain'] } }] }, 'C keeps its answer edits');
+  assert.match(bulkEdits({ qs: ['A', 'nope'], op: 'remove' }, byQ, {}, 10).error, /no such question/);
+  for (const bad of [{ qs: ['A'], op: 'answer' }, { qs: [], op: 'remove' }, { qs: 'A', op: 'remove' }, { qs: Array(BULK_MAX + 1).fill('A'), op: 'remove' }, null]) {
+    assert.ok(bulkEdits(bad, byQ, {}, 10).error, JSON.stringify(bad)?.slice(0, 40));
+  }
 });
