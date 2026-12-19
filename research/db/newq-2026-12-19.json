@@ -1,0 +1,4274 @@
+{
+  "category": "newq-2026-12-19",
+  "researchedAt": "2026-12-19",
+  "prompts": [
+    {
+      "id": "newq-20261219-scams",
+      "q": "Name a scam or phishing trick CMU students get warned about",
+      "status": "proposed",
+      "inclusionRule": "A kind of scam that CMU offices, CMU Police or CMU students have warned about, or that plainly targets students. Jokes that something overpriced is \"a scam\" do not count.",
+      "edgeCases": [
+        "Kinds of scam, not single emails",
+        "Several low-sourced ones are general student scams: review"
+      ],
+      "answers": [
+        {
+          "canonical": "Phishing email",
+          "aliases": [
+            "phishing",
+            "fake email",
+            "phishing link"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/iso/aware/phish/index.html",
+              "type": "official",
+              "date": "undated",
+              "note": "ISO Phish Bowl collects real phishing emails"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Fake job offer",
+          "aliases": [
+            "job scam",
+            "fake internship",
+            "job offer scam",
+            "fake research assistant job"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/iso/news/2020/cmu-job-offer-scams.html",
+              "type": "official",
+              "date": "undated",
+              "note": "ISO alert on fake job offers aimed at students"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Gift card scam",
+          "aliases": [
+            "gift cards",
+            "professor asking for gift cards",
+            "buy gift cards"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/iso/news/2019/gift-card-scam-emails.html",
+              "type": "official",
+              "date": "undated",
+              "note": "ISO alert: scammer posing as professor, gift cards"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Fake check",
+          "aliases": [
+            "check scam",
+            "overpayment scam",
+            "bad check"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/oie/news-and-events/archives/2023-2024/december/winter-scam-alert.html",
+              "type": "official",
+              "date": "undated",
+              "note": "OIE lists unexpected or fraudulent checks"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Fake housing listing",
+          "aliases": [
+            "rental scam",
+            "sublet scam",
+            "apartment scam",
+            "fake landlord"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/oie/news-and-events/archives/2023-2024/december/winter-scam-alert.html",
+              "type": "official",
+              "date": "undated",
+              "note": "OIE lists rental deposits for properties not for rent"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Government impersonation call",
+          "aliases": [
+            "IRS scam",
+            "fake police",
+            "immigration scam",
+            "SSA scam",
+            "social security scam",
+            "fake ICE call"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/oie/news-and-events/archives/2023-2024/december/winter-scam-alert.html",
+              "type": "official",
+              "date": "undated",
+              "note": "OIE: callers posing as SSA, DHS or police"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Fake professor email",
+          "aliases": [
+            "professor impersonation",
+            "impersonating a professor",
+            "dean email scam"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/iso/news/2019/gift-card-scam-emails.html",
+              "type": "official",
+              "date": "undated",
+              "note": "ISO: scammer posing as a professor"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Duo push scam",
+          "aliases": [
+            "Duo phishing",
+            "2FA scam",
+            "MFA fatigue",
+            "Duo"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/computing/verify/index.html",
+              "type": "official",
+              "date": "undated",
+              "note": "CMU alert log lists phishing that targets Duo 2FA"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Fake Andrew login page",
+          "aliases": [
+            "fake login",
+            "fake SSO page",
+            "password reset scam",
+            "account expiring email"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/computing/safe/secure-your/dont-take-the-bait/look-before-you-log-in.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Computing Services warns about lookalike login pages"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Scam text message",
+          "aliases": [
+            "smishing",
+            "package text",
+            "USPS text",
+            "toll text",
+            "E-ZPass text"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/iso/news/index.html",
+              "type": "official",
+              "date": "undated",
+              "note": "ISO news listed a fraudulent text message warning (search snippet)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Marketplace scam",
+          "aliases": [
+            "Facebook Marketplace scam",
+            "fake seller",
+            "Venmo scam",
+            "Zelle scam"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/oie/news-and-events/archives/2023-2024/december/winter-scam-alert.html",
+              "type": "official",
+              "date": "undated",
+              "note": "OIE lists online marketplace scams"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Crypto scam",
+          "aliases": [
+            "fake crypto startup",
+            "investment scam"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1k3kg4y/comment/mo35xcl/",
+              "type": "reddit",
+              "date": "undated",
+              "note": "Student mentions flyers recruiting into a dubious crypto or AI startup"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Fake ticket seller",
+          "aliases": [
+            "Carnival ticket scam",
+            "concert ticket scam"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/oie/news-and-events/archives/2023-2024/december/winter-scam-alert.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Plausible answer; no direct source found. Link is general context for the prompt only."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Scholarship or prize scam",
+          "aliases": [
+            "you won a prize",
+            "fake scholarship"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/oie/news-and-events/archives/2023-2024/december/winter-scam-alert.html",
+              "type": "official",
+              "date": "undated",
+              "note": "OIE lists prize scams"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Health insurance seller scam",
+          "aliases": [
+            "fake insurance",
+            "SHIP waiver scam"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1tua1yx/",
+              "type": "reddit",
+              "date": "undated",
+              "note": "PSA about outside health insurance sellers"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Extortion email",
+          "aliases": [
+            "sextortion",
+            "blackmail email",
+            "gang threat scam"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2020/1/27/news/crime-incident",
+              "type": "studentPress",
+              "date": "undated",
+              "note": "Police blotter: student reported extortion scam demanding gift cards"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Fake Chinese police or consulate call",
+          "aliases": [
+            "Chinese government impersonation",
+            "consulate scam",
+            "Chinese police scam"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "scotty",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/oie/news-and-events/archives/2019-2020/august/telephone-scam.html",
+              "type": "official",
+              "date": "undated",
+              "note": "OIE alert: callers posing as Chinese government agents"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ]
+    },
+    {
+      "id": "newq-20261219-rejections",
+      "q": "Name something CMU students apply or audition for and get rejected from",
+      "status": "proposed",
+      "inclusionRule": "Anything with an application, audition or selection step that CMU students go through while enrolled. Admission to CMU itself does not count.",
+      "edgeCases": [
+        "College admission excluded",
+        "\"Club\" answers split by type where students name them differently"
+      ],
+      "answers": [
+        {
+          "canonical": "Internship",
+          "aliases": [
+            "internships",
+            "summer internship",
+            "co-op"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1nfa633/",
+              "type": "reddit",
+              "date": "undated",
+              "note": "Student describes only being rejected from internships"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Business or finance club",
+          "aliases": [
+            "finance club",
+            "business fraternity",
+            "AKPsi",
+            "investment club",
+            "DSP"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/xqo1ls/",
+              "type": "reddit",
+              "date": "undated",
+              "note": "Student got rejected from almost every business club"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "TA position",
+          "aliases": [
+            "teaching assistant",
+            "course assistant",
+            "TAing"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/r50d2e/",
+              "type": "reddit",
+              "date": "undated",
+              "note": "Student asks how TA applications are reviewed"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "A cappella group",
+          "aliases": [
+            "a cappella",
+            "a capella",
+            "singing group"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1w8zadx/",
+              "type": "reddit",
+              "date": "undated",
+              "note": "Student got no a cappella callback"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Consulting club",
+          "aliases": [
+            "consulting",
+            "consulting group"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/student-affairs/sit/traditions/senior/index.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Plausible answer; no direct source found. Link is general context for the prompt only."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Dance team",
+          "aliases": [
+            "dance group",
+            "Dancers' Symposium",
+            "dance audition"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "undated",
+              "note": "Sidechat: a student mentions a dance group rejection (paraphrased)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Research position",
+          "aliases": [
+            "research lab",
+            "SURF",
+            "SURG",
+            "research assistant"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/student-affairs/sit/traditions/senior/index.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Plausible answer; no direct source found. Link is general context for the prompt only."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Full-time job",
+          "aliases": [
+            "jobs",
+            "new grad job"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "undated",
+              "note": "Sidechat posts about job rejections (paraphrased)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Internal transfer",
+          "aliases": [
+            "transfer into SCS",
+            "SCS transfer",
+            "switching colleges",
+            "transferring colleges"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/l3gf3b/",
+              "type": "reddit",
+              "date": "undated",
+              "note": "Students discuss internal transfer into SCS"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Grad school",
+          "aliases": [
+            "master's program",
+            "PhD",
+            "MSCS",
+            "fifth-year master's"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1eng9ig/",
+              "type": "reddit",
+              "date": "undated",
+              "note": "Student rejected from two CMU PhD programs"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Additional major or minor",
+          "aliases": [
+            "CS minor",
+            "ML minor",
+            "minor",
+            "double major"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/student-affairs/sit/traditions/senior/index.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Plausible answer; no direct source found. Link is general context for the prompt only."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Study abroad",
+          "aliases": [
+            "exchange program"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/student-affairs/sit/traditions/senior/index.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Plausible answer; no direct source found. Link is general context for the prompt only."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Theater or musical casting",
+          "aliases": [
+            "Scotch'n'Soda",
+            "auditions",
+            "school play",
+            "casting"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/student-affairs/sit/traditions/senior/index.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Plausible answer; no direct source found. Link is general context for the prompt only."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Sorority or fraternity",
+          "aliases": [
+            "bid",
+            "rush",
+            "Greek life"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/student-affairs/sit/traditions/senior/index.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Plausible answer; no direct source found. Link is general context for the prompt only."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "RA or orientation leader",
+          "aliases": [
+            "community advisor",
+            "CA",
+            "housefellow",
+            "orientation counselor",
+            "OC"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/student-affairs/sit/traditions/senior/index.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Plausible answer; no direct source found. Link is general context for the prompt only."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "ScottyLabs or a tech club",
+          "aliases": [
+            "ScottyLabs",
+            "tech club",
+            "software club"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/student-affairs/sit/traditions/senior/index.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Plausible answer; no direct source found. Link is general context for the prompt only."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Hackathon",
+          "aliases": [
+            "TartanHacks",
+            "HackCMU"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/student-affairs/sit/traditions/senior/index.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Plausible answer; no direct source found. Link is general context for the prompt only."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Scholarship or fellowship",
+          "aliases": [
+            "fellowship",
+            "scholarship",
+            "Goldwater",
+            "Fulbright"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/student-affairs/sit/traditions/senior/index.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Plausible answer; no direct source found. Link is general context for the prompt only."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "A date",
+          "aliases": [
+            "a relationship",
+            "a crush",
+            "getting a date"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "undated",
+              "note": "Sidechat joke about romantic rejection (paraphrased)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Fifth Year Scholars",
+          "aliases": [
+            "Fifth Year Scholar",
+            "5th year scholarship"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "scotty",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/student-affairs/get-involved/fifth-year/prospective-scholars.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Official selective application with interviews for a tuition-free fifth year"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ]
+    },
+    {
+      "id": "newq-20261219-lost-points",
+      "q": "Name a way CMU students lose points on an assignment besides getting the answer wrong",
+      "status": "proposed",
+      "inclusionRule": "A deduction for process, format, timing or conduct in a CMU course.",
+      "edgeCases": [
+        "Course policies differ by class and term",
+        "Academic integrity answers overlap the live AIV prompt only loosely"
+      ],
+      "answers": [
+        {
+          "canonical": "Turning it in late",
+          "aliases": [
+            "late",
+            "late penalty",
+            "late submission",
+            "missed the deadline"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "http://www.cs.cmu.edu/~15122-archive/s17/syllabus.shtml",
+              "type": "official",
+              "date": "undated",
+              "note": "Late written homework penalized 50 percent"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Forgetting to submit",
+          "aliases": [
+            "didn't submit",
+            "forgot to turn it in",
+            "never hit submit"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1panfya/",
+              "type": "reddit",
+              "date": "undated",
+              "note": "Student forgot to submit finished work"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Bad code style",
+          "aliases": [
+            "style points",
+            "style",
+            "style grading",
+            "variable names"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/14zvrvk/comment/js3rown/",
+              "type": "reddit",
+              "date": "undated",
+              "note": "Grader describes taking off style points"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Running out of late days",
+          "aliases": [
+            "no late days left",
+            "used all late days"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://www.cs.cmu.edu/~15122-archive/n24/syllabus.shtml",
+              "type": "official",
+              "date": "undated",
+              "note": "No late days left means zero"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Code that does not compile",
+          "aliases": [
+            "compile error",
+            "didn't compile",
+            "won't compile"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1oys7z4/comment/np7ajgd/",
+              "type": "reddit",
+              "date": "undated",
+              "note": "Teams lost points when the compiler failed test cases"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Not showing work",
+          "aliases": [
+            "no work shown",
+            "missing steps",
+            "show your work"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "http://www.cs.cmu.edu/~15122/about.shtml",
+              "type": "official",
+              "date": "undated",
+              "note": "Plausible answer; no direct source found. Link is general context for the prompt only."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Attendance or participation",
+          "aliases": [
+            "attendance",
+            "participation",
+            "missing class",
+            "iClicker",
+            "TopHat"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1pphxlm/comment/nuspx75/",
+              "type": "reddit",
+              "date": "undated",
+              "note": "Mentions attendance points"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Cheating or an AIV",
+          "aliases": [
+            "academic integrity violation",
+            "AIV",
+            "plagiarism",
+            "copying"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "http://www.cs.cmu.edu/~15122/about.shtml",
+              "type": "official",
+              "date": "undated",
+              "note": "Instructors may set negative points for dishonesty"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Not tagging pages on Gradescope",
+          "aliases": [
+            "tagging pages",
+            "page tagging",
+            "forgot to tag"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "http://www.cs.cmu.edu/~15122/about.shtml",
+              "type": "official",
+              "date": "undated",
+              "note": "Plausible answer; no direct source found. Link is general context for the prompt only."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Messy handwriting",
+          "aliases": [
+            "handwriting",
+            "illegible",
+            "not typesetting",
+            "not using LaTeX"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "http://www.cs.cmu.edu/~15122/about.shtml",
+              "type": "official",
+              "date": "undated",
+              "note": "Plausible answer; no direct source found. Link is general context for the prompt only."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Submitting the wrong file",
+          "aliases": [
+            "wrong file",
+            "wrong version",
+            "blank PDF",
+            "old version"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "http://www.cs.cmu.edu/~15122/about.shtml",
+              "type": "official",
+              "date": "undated",
+              "note": "Plausible answer; no direct source found. Link is general context for the prompt only."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Sloppy proof writing",
+          "aliases": [
+            "proof style",
+            "not rigorous enough",
+            "unclear proof"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/xta2r7/",
+              "type": "reddit",
+              "date": "undated",
+              "note": "Student keeps losing points on proof write-ups"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Missing collaboration statement",
+          "aliases": [
+            "not listing collaborators",
+            "citing collaborators"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "http://www.cs.cmu.edu/~15122/about.shtml",
+              "type": "official",
+              "date": "undated",
+              "note": "Plausible answer; no direct source found. Link is general context for the prompt only."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Bad or missing citations",
+          "aliases": [
+            "citation format",
+            "no citations",
+            "APA"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "http://www.cs.cmu.edu/~15122/about.shtml",
+              "type": "official",
+              "date": "undated",
+              "note": "Plausible answer; no direct source found. Link is general context for the prompt only."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Going over the page or word limit",
+          "aliases": [
+            "word limit",
+            "page limit",
+            "too long"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "http://www.cs.cmu.edu/~15122/about.shtml",
+              "type": "official",
+              "date": "undated",
+              "note": "Plausible answer; no direct source found. Link is general context for the prompt only."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Failing hidden autograder tests",
+          "aliases": [
+            "autograder",
+            "hidden test cases",
+            "efficiency",
+            "too slow",
+            "timeout"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "http://www.cs.cmu.edu/~15122/about.shtml",
+              "type": "official",
+              "date": "undated",
+              "note": "Plausible answer; no direct source found. Link is general context for the prompt only."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Forgetting your name or Andrew ID",
+          "aliases": [
+            "no name",
+            "Andrew ID"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "http://www.cs.cmu.edu/~15122/about.shtml",
+              "type": "official",
+              "date": "undated",
+              "note": "Plausible answer; no direct source found. Link is general context for the prompt only."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Missing a reading quiz or check-in",
+          "aliases": [
+            "recitation quiz",
+            "pre-lecture quiz",
+            "reading quiz"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "http://www.cs.cmu.edu/~15122/about.shtml",
+              "type": "official",
+              "date": "undated",
+              "note": "Plausible answer; no direct source found. Link is general context for the prompt only."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Too many Autolab submissions",
+          "aliases": [
+            "submission limit",
+            "resubmitting too much",
+            "Autolab limit"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "scotty",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/pawyd8/",
+              "type": "reddit",
+              "date": "undated",
+              "note": "Student asks about 15-213 per-lab Autolab submission limits"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ]
+    },
+    {
+      "id": "newq-20261219-refresh",
+      "q": "Name something CMU students refresh over and over",
+      "status": "proposed",
+      "inclusionRule": "A page, app or inbox a CMU student reloads while waiting for news or a slot.",
+      "edgeCases": [
+        "Overlaps answers (not the prompt) of the live \"website or system CMU students use\""
+      ],
+      "answers": [
+        {
+          "canonical": "SIO",
+          "aliases": [
+            "Student Information Online",
+            "registration",
+            "SIO registration"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1e926al/comment/lebgj0p/",
+              "type": "reddit",
+              "date": "undated",
+              "note": "Refresh the registration page right at your time slot"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Email",
+          "aliases": [
+            "Gmail",
+            "inbox",
+            "Andrew email"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1e926al/comment/lebgj0p/",
+              "type": "reddit",
+              "date": "undated",
+              "note": "Plausible answer; no direct source found. Link is general context for the prompt only."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Canvas",
+          "aliases": [
+            "grades",
+            "Canvas grades"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1e926al/comment/lebgj0p/",
+              "type": "reddit",
+              "date": "undated",
+              "note": "Plausible answer; no direct source found. Link is general context for the prompt only."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Gradescope",
+          "aliases": [
+            "exam scores",
+            "midterm grades"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1e926al/comment/lebgj0p/",
+              "type": "reddit",
+              "date": "undated",
+              "note": "Plausible answer; no direct source found. Link is general context for the prompt only."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Waitlist position",
+          "aliases": [
+            "waitlist",
+            "class waitlist"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/w424fv/",
+              "type": "reddit",
+              "date": "undated",
+              "note": "Advice to check SIO every day or two while waitlisted"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Autolab",
+          "aliases": [
+            "autograder",
+            "autolab scoreboard",
+            "scoreboard"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1e926al/comment/lebgj0p/",
+              "type": "reddit",
+              "date": "undated",
+              "note": "Plausible answer; no direct source found. Link is general context for the prompt only."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Sidechat",
+          "aliases": [
+            "Yik Yak",
+            "Fizz"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "undated",
+              "note": "Sidechat users joke about checking it daily (paraphrased)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Admission decision portal",
+          "aliases": [
+            "applicant portal",
+            "decision status",
+            "Where Am I In the Process"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1bfu2il/",
+              "type": "reddit",
+              "date": "undated",
+              "note": "Applicant refreshing the status page for an hour"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Handshake",
+          "aliases": [
+            "job applications",
+            "application portal",
+            "Workday applications"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1e926al/comment/lebgj0p/",
+              "type": "reddit",
+              "date": "undated",
+              "note": "Plausible answer; no direct source found. Link is general context for the prompt only."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "LinkedIn",
+          "aliases": [],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1e926al/comment/lebgj0p/",
+              "type": "reddit",
+              "date": "undated",
+              "note": "Plausible answer; no direct source found. Link is general context for the prompt only."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Piazza",
+          "aliases": [
+            "Ed",
+            "Ed Discussion",
+            "office hours post"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1e926al/comment/lebgj0p/",
+              "type": "reddit",
+              "date": "undated",
+              "note": "Plausible answer; no direct source found. Link is general context for the prompt only."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Transit app",
+          "aliases": [
+            "bus tracker",
+            "TrueTime",
+            "Transit",
+            "bus times",
+            "shuttle tracker"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1hrfffp/comment/m6ue5wk/",
+              "type": "reddit",
+              "date": "undated",
+              "note": "Refreshing the Transit app when the bus skips a stop"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "OHQueue",
+          "aliases": [
+            "office hours queue",
+            "OHQ",
+            "the queue"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1e926al/comment/lebgj0p/",
+              "type": "reddit",
+              "date": "undated",
+              "note": "Plausible answer; no direct source found. Link is general context for the prompt only."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Housing room selection",
+          "aliases": [
+            "room selection",
+            "housing lottery",
+            "housing portal"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1e926al/comment/lebgj0p/",
+              "type": "reddit",
+              "date": "undated",
+              "note": "Plausible answer; no direct source found. Link is general context for the prompt only."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "FCEs",
+          "aliases": [
+            "course evaluations",
+            "FCE results"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1e926al/comment/lebgj0p/",
+              "type": "reddit",
+              "date": "undated",
+              "note": "Plausible answer; no direct source found. Link is general context for the prompt only."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Grubhub order",
+          "aliases": [
+            "Grubhub",
+            "food order status"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1e926al/comment/lebgj0p/",
+              "type": "reddit",
+              "date": "undated",
+              "note": "Plausible answer; no direct source found. Link is general context for the prompt only."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Package notification",
+          "aliases": [
+            "mailbox",
+            "SMC box",
+            "mail"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/kv54uu/",
+              "type": "reddit",
+              "date": "undated",
+              "note": "Student asks about checking the SMC mailbox"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Stellic",
+          "aliases": [
+            "degree audit"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1e926al/comment/lebgj0p/",
+              "type": "reddit",
+              "date": "undated",
+              "note": "Plausible answer; no direct source found. Link is general context for the prompt only."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "isitcarnivalyet.com",
+          "aliases": [
+            "is it carnival yet",
+            "Carnival countdown"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2014/4/7/pillbox/advice",
+              "type": "studentPress",
+              "date": "undated",
+              "note": "Tartan advice column says they checked it constantly for two weeks"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "The SCS Coke machine",
+          "aliases": [
+            "Coke machine",
+            "internet Coke machine",
+            "networked vending machine"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "scotty",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://www.cs.cmu.edu/~coke/history_long.txt",
+              "type": "official",
+              "date": "undated",
+              "note": "Historical: CS people checked the networked Coke machine status remotely"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ]
+    },
+    {
+      "id": "newq-20261219-grad-photos",
+      "q": "Name a spot CMU seniors pose for grad photos",
+      "status": "proposed",
+      "inclusionRule": "A place or backdrop on or right next to the Pittsburgh campus used for graduation pictures.",
+      "edgeCases": [
+        "Few sources name photo use directly: most are campus landmarks marked unverified",
+        "Off-campus Oakland backdrops count"
+      ],
+      "answers": [
+        {
+          "canonical": "The Fence",
+          "aliases": [
+            "fence"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/student-affairs/sit/traditions/senior/index.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Plausible answer; no direct source found. Link is general context for the prompt only."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Walking to the Sky",
+          "aliases": [
+            "sky statue",
+            "the pole statue",
+            "Borofsky"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/student-affairs/sit/traditions/senior/index.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Plausible answer; no direct source found. Link is general context for the prompt only."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Scotty statue",
+          "aliases": [
+            "Scotty dog statue",
+            "Scotty"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/student-affairs/sit/traditions/senior/index.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Official page names the Scotty statue as a regalia backdrop"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "CMU letters",
+          "aliases": [
+            "red letters",
+            "big C M U"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/student-affairs/sit/traditions/senior/index.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Official page: photos with the red CMU letters"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "The Cut",
+          "aliases": [
+            "cut"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/student-affairs/sit/traditions/senior/index.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Plausible answer; no direct source found. Link is general context for the prompt only."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Hamerschlag Hall",
+          "aliases": [
+            "Hamerschlag",
+            "Hamerschlag tower",
+            "the smokestack"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/student-affairs/sit/traditions/senior/index.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Plausible answer; no direct source found. Link is general context for the prompt only."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "College of Fine Arts",
+          "aliases": [
+            "CFA",
+            "CFA steps",
+            "CFA building"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://architecture.cmu.edu/commencement",
+              "type": "official",
+              "date": "undated",
+              "note": "Graduates tossing caps in front of CFA"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "The Mall",
+          "aliases": [
+            "mall",
+            "grass in front of Hamerschlag"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/student-affairs/sit/traditions/senior/index.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Plausible answer; no direct source found. Link is general context for the prompt only."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Randy Pausch Memorial Bridge",
+          "aliases": [
+            "Pausch Bridge",
+            "the light up bridge",
+            "Kissing Bridge"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/student-affairs/sit/traditions/senior/index.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Plausible answer; no direct source found. Link is general context for the prompt only."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Cathedral of Learning",
+          "aliases": [
+            "Cathedral",
+            "Cathy"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/student-affairs/sit/traditions/senior/index.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Plausible answer; no direct source found. Link is general context for the prompt only."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Schenley Park",
+          "aliases": [
+            "Schenley"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/student-affairs/sit/traditions/senior/index.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Plausible answer; no direct source found. Link is general context for the prompt only."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Gates Hillman Center",
+          "aliases": [
+            "Gates",
+            "GHC",
+            "Gates helix",
+            "the helix"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/student-affairs/sit/traditions/senior/index.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Plausible answer; no direct source found. Link is general context for the prompt only."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Tepper Quad",
+          "aliases": [
+            "Tepper"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/mcs/news-events/2025/0515-commencement-weekend",
+              "type": "official",
+              "date": "undated",
+              "note": "Commencement roundup shows graduates outside campus buildings"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Mellon Institute",
+          "aliases": [
+            "Mellon Institute columns",
+            "the columns"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/mcs/news-events/2025/0515-commencement-weekend",
+              "type": "official",
+              "date": "undated",
+              "note": "MCS graduates pictured at Mellon Institute"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Doherty Hall",
+          "aliases": [
+            "Doherty"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/mcs/news-events/2025/0515-commencement-weekend",
+              "type": "official",
+              "date": "undated",
+              "note": "MCS graduates pictured at Doherty"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Baker Hall",
+          "aliases": [
+            "Porter Hall",
+            "Baker"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/student-affairs/sit/traditions/senior/index.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Plausible answer; no direct source found. Link is general context for the prompt only."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Phipps Conservatory",
+          "aliases": [
+            "Phipps"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/student-affairs/sit/traditions/senior/index.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Plausible answer; no direct source found. Link is general context for the prompt only."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Merson Courtyard",
+          "aliases": [
+            "East-West walkway",
+            "the Triangles"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/student-affairs/sit/traditions/senior/index.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Official Senior Snapshots location"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Wean Hall roof",
+          "aliases": [
+            "roof of Wean",
+            "Wean roof",
+            "top of Wean"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "scotty",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/student-affairs/sit/traditions/senior/index.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Official Skyline Tour takes seniors to the Wean roof, by lottery"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ]
+    },
+    {
+      "id": "newq-20261219-squirrel-hill",
+      "q": "Name an errand or reason that takes CMU students up to Squirrel Hill",
+      "status": "proposed",
+      "inclusionRule": "Something a student plausibly goes to Squirrel Hill to do or get. Business names are accepted as aliases of the errand.",
+      "edgeCases": [
+        "Answers are errands, not businesses, to avoid repeating the restaurant and grocery prompts",
+        "Most are plausible everyday errands"
+      ],
+      "answers": [
+        {
+          "canonical": "Buy groceries",
+          "aliases": [
+            "groceries",
+            "Giant Eagle",
+            "grocery shopping",
+            "Aldi"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/106eka7/comment/j3jswnv/",
+              "type": "reddit",
+              "date": "undated",
+              "note": "Walk to the Squirrel Hill Giant Eagle"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Eat out",
+          "aliases": [
+            "dinner",
+            "restaurants",
+            "food",
+            "lunch"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1j07hl1/comment/mfakqrv/",
+              "type": "reddit",
+              "date": "undated",
+              "note": "Recommends walking Forbes and Murray for places to eat"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Get bubble tea",
+          "aliases": [
+            "boba",
+            "bubble tea",
+            "milk tea"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1mulu4a/comment/n9xyyex/",
+              "type": "reddit",
+              "date": "undated",
+              "note": "New dessert and bubble tea places in Squirrel Hill"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Live there",
+          "aliases": [
+            "go home",
+            "apartment",
+            "housing",
+            "apartment tour"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/13mib8d/",
+              "type": "reddit",
+              "date": "undated",
+              "note": "Student subleases in Squirrel Hill"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Pharmacy run",
+          "aliases": [
+            "CVS",
+            "Rite Aid",
+            "pharmacy",
+            "prescription",
+            "medicine"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/106eka7/comment/j3jswnv/",
+              "type": "reddit",
+              "date": "undated",
+              "note": "Lived near the CVS, walk to Squirrel Hill"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Get a haircut",
+          "aliases": [
+            "haircut",
+            "barber",
+            "salon"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1fb9l18/comment/lnfczyf/",
+              "type": "reddit",
+              "date": "undated",
+              "note": "Haircuts on Murray Ave"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Hot pot",
+          "aliases": [
+            "hotpot",
+            "KBBQ",
+            "Korean barbecue"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2016/2/8/pillbox/column",
+              "type": "studentPress",
+              "date": "undated",
+              "note": "Plausible answer; no direct source found. Link is general context for the prompt only."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Get dessert",
+          "aliases": [
+            "ice cream",
+            "bakery",
+            "dessert"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1mulu4a/comment/n9xyyex/",
+              "type": "reddit",
+              "date": "undated",
+              "note": "Dessert places"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Go to the movies",
+          "aliases": [
+            "movie",
+            "Manor Theatre",
+            "the Manor",
+            "cinema"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/11xj9pc/comment/jd3qn9z/",
+              "type": "reddit",
+              "date": "undated",
+              "note": "Manor Theater recommendation"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Get bagels",
+          "aliases": [
+            "bagels",
+            "Pigeon Bagels",
+            "Bagel Factory"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1u7alni/comment/os6y0lz/",
+              "type": "reddit",
+              "date": "undated",
+              "note": "Pigeon Bagel"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Visit the library",
+          "aliases": [
+            "Carnegie Library",
+            "Squirrel Hill library",
+            "library"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1upc3yo/comment/ovz32wu/",
+              "type": "reddit",
+              "date": "undated",
+              "note": "Squirrel Hill library"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Work out at the JCC",
+          "aliases": [
+            "JCC",
+            "gym"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1mqfl6j/comment/n93yynz/",
+              "type": "reddit",
+              "date": "undated",
+              "note": "Recommends the JCC"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Bank errand",
+          "aliases": [
+            "bank",
+            "ATM",
+            "PNC"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2016/2/8/pillbox/column",
+              "type": "studentPress",
+              "date": "undated",
+              "note": "Plausible answer; no direct source found. Link is general context for the prompt only."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Part-time job",
+          "aliases": [
+            "work",
+            "job"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "undated",
+              "note": "Sidechat request for part-time work ideas there (paraphrased)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Religious services",
+          "aliases": [
+            "synagogue",
+            "Shabbat",
+            "church"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2016/2/8/pillbox/column",
+              "type": "studentPress",
+              "date": "undated",
+              "note": "Plausible answer; no direct source found. Link is general context for the prompt only."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Doctor or dentist",
+          "aliases": [
+            "dentist",
+            "urgent care",
+            "doctor"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2016/2/8/pillbox/column",
+              "type": "studentPress",
+              "date": "undated",
+              "note": "Plausible answer; no direct source found. Link is general context for the prompt only."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Catch a bus or walk for fresh air",
+          "aliases": [
+            "a walk",
+            "go for a walk",
+            "explore"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1j07hl1/comment/mfakqrv/",
+              "type": "reddit",
+              "date": "undated",
+              "note": "Recommends just walking around the business district"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Buy vinyl records",
+          "aliases": [
+            "Jerry's Records",
+            "records",
+            "vinyl",
+            "record store"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "scotty",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1k4lm40/comment/n3op7l1/",
+              "type": "reddit",
+              "date": "undated",
+              "note": "Mentions Jerry's Records"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ]
+    },
+    {
+      "id": "newq-20261219-no-ac",
+      "q": "Name a way CMU students survive a hot dorm without AC",
+      "status": "proposed",
+      "inclusionRule": "An action, purchase or place to escape heat while living in an un-air-conditioned CMU dorm.",
+      "edgeCases": [
+        "Seasonal: only the first and last weeks of the year",
+        "Upper-class dorms have AC, so this is mostly a first-year experience"
+      ],
+      "answers": [
+        {
+          "canonical": "Box fan",
+          "aliases": [
+            "fan",
+            "a fan",
+            "floor fan",
+            "desk fan"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1ugdph6/comment/otzvamv/",
+              "type": "reddit",
+              "date": "undated",
+              "note": "Get a box fan for the window"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Open the windows",
+          "aliases": [
+            "open window",
+            "windows open"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1tg3m5o/",
+              "type": "reddit",
+              "date": "undated",
+              "note": "Plan is open window and fan"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Window fan",
+          "aliases": [
+            "fan in the window"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tryhard",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1cxtdmw/comment/l59oqqc/",
+              "type": "reddit",
+              "date": "undated",
+              "note": "A window fan is enough"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Hang out in an air-conditioned common room",
+          "aliases": [
+            "lounge",
+            "common room",
+            "common area"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1jw0fn7/comment/mmg3c8c/",
+              "type": "reddit",
+              "date": "undated",
+              "note": "Common areas generally have AC"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Study in the library",
+          "aliases": [
+            "Hunt",
+            "Hunt Library",
+            "library",
+            "Sorrells"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1jw0fn7/",
+              "type": "reddit",
+              "date": "undated",
+              "note": "Plausible answer; no direct source found. Link is general context for the prompt only."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Camp out in Gates or another academic building",
+          "aliases": [
+            "Gates",
+            "GHC",
+            "Tepper",
+            "academic building"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1jw0fn7/",
+              "type": "reddit",
+              "date": "undated",
+              "note": "Plausible answer; no direct source found. Link is general context for the prompt only."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Go to the Cohon Center",
+          "aliases": [
+            "UC",
+            "CUC",
+            "Cohon"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1jw0fn7/",
+              "type": "reddit",
+              "date": "undated",
+              "note": "Plausible answer; no direct source found. Link is general context for the prompt only."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Cold showers",
+          "aliases": [
+            "cold shower",
+            "shower"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1jw0fn7/",
+              "type": "reddit",
+              "date": "undated",
+              "note": "Plausible answer; no direct source found. Link is general context for the prompt only."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Get ice cream or a cold drink",
+          "aliases": [
+            "ice cream",
+            "iced coffee",
+            "cold drinks",
+            "boba"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1jw0fn7/",
+              "type": "reddit",
+              "date": "undated",
+              "note": "Plausible answer; no direct source found. Link is general context for the prompt only."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Drink lots of water",
+          "aliases": [
+            "hydrate",
+            "water bottle"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1jw0fn7/",
+              "type": "reddit",
+              "date": "undated",
+              "note": "Plausible answer; no direct source found. Link is general context for the prompt only."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Sleep with barely any covers",
+          "aliases": [
+            "no blanket",
+            "sleep naked",
+            "less clothes",
+            "strip down"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1jw0fn7/",
+              "type": "reddit",
+              "date": "undated",
+              "note": "Plausible answer; no direct source found. Link is general context for the prompt only."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Ice packs",
+          "aliases": [
+            "ice",
+            "frozen water bottle",
+            "cooling towel"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1jw0fn7/",
+              "type": "reddit",
+              "date": "undated",
+              "note": "Plausible answer; no direct source found. Link is general context for the prompt only."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Portable AC",
+          "aliases": [
+            "portable air conditioner",
+            "buy an AC"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1kkbc6z/",
+              "type": "reddit",
+              "date": "undated",
+              "note": "Student asks whether a portable AC is allowed"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Move to a dorm that has AC",
+          "aliases": [
+            "switch dorms",
+            "room change",
+            "pick a dorm with AC"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/137lkco/",
+              "type": "reddit",
+              "date": "undated",
+              "note": "Students choose dorms partly for AC"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Sleep in a friend's air-conditioned room",
+          "aliases": [
+            "friend's room",
+            "crash with a friend",
+            "significant other's room"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1jw0fn7/",
+              "type": "reddit",
+              "date": "undated",
+              "note": "Plausible answer; no direct source found. Link is general context for the prompt only."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Wait it out",
+          "aliases": [
+            "suffer",
+            "cope",
+            "just deal with it",
+            "complain"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1jw0fn7/comment/mmeokop/",
+              "type": "reddit",
+              "date": "undated",
+              "note": "It is only warm for part of the year"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Stay out until night when it cools off",
+          "aliases": [
+            "stay out late",
+            "go outside",
+            "sit on the Cut"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1jw0fn7/",
+              "type": "reddit",
+              "date": "undated",
+              "note": "Plausible answer; no direct source found. Link is general context for the prompt only."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Get an AC accommodation from Disability Resources",
+          "aliases": [
+            "accommodation",
+            "disability accommodation",
+            "medical accommodation",
+            "doctor's note"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "scotty",
+          "tierRationale": "Estimate from how likely a student is to think of it in 25 seconds.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/housing/resident-services/special-accommodations.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Housing: AC granted for medical reasons through Disability Resources"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ]
+    }
+  ]
+}
