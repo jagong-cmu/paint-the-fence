@@ -1306,7 +1306,7 @@ export default [
     tryhard: ['Additional major|Double major|Second major'],
     upper: ['Integrated master\'s|IMB|Integrated Master\'s/Bachelor\'s|4+1|Five-year master\'s|Accelerated master\'s', 'Science and Humanities Scholars|SHS', 'Bachelor of Humanities and Arts|BHA', 'Bachelor of Science and Arts|BSA', 'Bachelor of Computer Science and Arts|BCSA|Computer Science and Arts', 'Dual degree|Dual bachelor\'s|Two degrees'],
     grad: ['Bachelor of Engineering Studies and Arts|BESA|Engineering Studies and Arts', 'Humanities Scholars Program|HSP|Humanities Scholars', 'Quantitative Social Science Scholars|QSSP|QSSS|Quantitative Social Science Scholars Program', 'Washington Semester Program|CMU/WSP|WSP|Semester in DC|CMU in Washington|Washington Semester', 'Student-Defined Major|Self-defined major|Design your own major', 'Dietrich Senior Honors Program|Senior Honors|H&SS Senior Honors|Dietrich Honors Fellowship', 'Engineering and Public Policy additional major|EPP double major|EPP|Engineering and Public Policy', 'Health Professions Program|HPP|Pre-med advising|Pre-health'],
-    tenured: ['Music and Technology|Music Technology|BS in Music and Technology', 'Tartan Scholars|Tartan Scholars Program'],
+    tenured: ['Music and Technology|Music Technology|BS in Music and Technology', 'Tartan Scholars|Tartan Scholars Program', 'Andrew Carnegie Society Scholars|ACS Scholars|ACS Scholar|Andrew Carnegie Scholars|Andrew Carnegie Society Scholar|ACS Scholars Program', 'Undergraduate Innovation Scholars|Innovation Scholars|Swartz Innovation Scholars|Swartz Scholars|Innovation Scholars Program', 'Yahoo Scholars|Yahoo Scholars Program|Yahoo Undergraduate Scholars'],
     scotty: 'Fifth-Year Scholars|Fifth Year Scholars Program|Fifth-Year Scholar',
   },
   {
@@ -1454,8 +1454,8 @@ export default [
     q: 'Name a boba or bubble tea shop near CMU (past or present)',
     freshman: ['Rose Tea Cafe|Rose Tea|Rose Tea Express'],
     upper: ['Kung Fu Tea|KFT', 'Fuku Tea', 'Tsaocaa|Tsao Caa', 'Wushiland Boba|Wushiland'],
-    grad: ['TapiLab|Tapi Lab', 'Yi Fang Taiwan Fruit Tea|Yi Fang|Yifang', 'Chick\'n Bubbly|Chicken Bubbly', 'Bao', 'Lulu\'s Noodles|Lulu\'s', 'Hunan Express|Hunan'],
-    tenured: ['Love Tea', 'JJ Poke', 'Bomb Chicken & Summer Tea|Bomb Chicken|Summer Tea', 'Yo!Tea|YoTea|Yoka Kitchen|Yoka Kitchen Boba Studio', 'Bubble Bee', 'DR Tea', 'Happy Boba', 'Taiwanese Bistro Cafe 33|Cafe 33|Taiwan Cafe 33'],
+    grad: ['TapiLab|Tapi Lab', 'Yi Fang Taiwan Fruit Tea|Yi Fang|Yifang', 'Chick\'n Bubbly|Chicken Bubbly', 'Bao', 'Lulu\'s Noodles|Lulu\'s', 'Hunan Express|Hunan', 'Tiger Sugar|TigerSugar|Tiger Sugar Boba'],
+    tenured: ['Love Tea', 'JJ Poke', 'Bomb Chicken & Summer Tea|Bomb Chicken|Summer Tea', 'Yo!Tea|YoTea|Yoka Kitchen|Yoka Kitchen Boba Studio', 'Bubble Bee', 'DR Tea', 'Happy Boba', 'Taiwanese Bistro Cafe 33|Cafe 33|Taiwan Cafe 33', 'Meetcha|MeetCha|Meet Cha|Meetcha Bubble Tea', 'I Tea Cafe|I Tea Café|iTea Cafe|i-Tea|I-Tea Cafe|ITea'],
     scotty: 'Koreyinz Bubble Tea|Koreyinz',
   },
   {
@@ -1780,9 +1780,9 @@ export default [
     q: 'Name something inside (or carved on) the College of Fine Arts building',
     freshman: ['Kresge Theatre|Kresge|Kresge Theater', 'Great Hall|CFA Great Hall|Main hall|Lobby'],
     tryhard: ['Zebra Lounge|Zebra'],
-    upper: ['Alumni Concert Hall|ACH|Concert hall', 'Ceiling mural|Great Hall ceiling|Murals|Mural|Painted ceiling|Ceiling', 'Niches|Facade niches|CFA niches|Stone niches|Carved niches', 'Architecture studios|Studio|Studios|Archie studios|SoArch studio|Architecture studio', 'School of Music|Music department|Music'],
-    grad: ['School of Art|Art department|Art', 'Practice rooms|Practice room|Music practice rooms', 'Inlaid marble floor plans|Floor plans|Marble floor|Inlaid floor|St. Peter\'s floor plan|Floor plan of St. Peter\'s', 'A-level vending machine|Vending machine|CFA vending machine|A level', 'Computer lab|CFA 322|Multimedia Studio|Cluster|Computer cluster'],
-    tenured: ['Department inscriptions|Inscriptions|Carved department names|Drama Painting Sculpture Architecture Music', 'CFA 214|214', 'Printer|Printers|Printing', 'Mezzanine|M floor|Mezzanine floor', 'Cornerstone|1912 cornerstone|MCMXII', 'Steam tunnel hatch|Steam tunnels|Steam tunnel|Hatch'],
+    upper: ['Alumni Concert Hall|ACH|Concert hall', 'Ceiling mural|Great Hall ceiling|Murals|Mural|Painted ceiling|Ceiling', 'Niches|Facade niches|CFA niches|Stone niches|Carved niches', 'Architecture studios|Studio|Studios|Archie studios|SoArch studio|Architecture studio', 'School of Music|Music department|Music', 'School of Architecture|SoArch|SoA|Architecture department|Architecture|Architecture office|SoArch office|CFA architecture office'],
+    grad: ['School of Art|Art department|Art', 'Practice rooms|Practice room|Music practice rooms', 'Inlaid marble floor plans|Floor plans|Marble floor|Inlaid floor|St. Peter\'s floor plan|Floor plan of St. Peter\'s', 'A-level vending machine|Vending machine|CFA vending machine|A level', 'Computer lab|CFA 322|Multimedia Studio|Cluster|Computer cluster', 'Wood shop|Woodshop|CFA woodshop|Woodworking shop', 'Elevator|CFA elevator|Elevators', 'Pianos|Piano|Upright pianos|Uprights|Mezzanine pianos', 'Exhibitions|Student exhibitions|Art shows|Open Studios|Installations|Exhibits'],
+    tenured: ['Department inscriptions|Inscriptions|Carved department names|Drama Painting Sculpture Architecture Music', 'CFA 214|214', 'Printer|Printers|Printing', 'Mezzanine|M floor|Mezzanine floor', 'Cornerstone|1912 cornerstone|MCMXII', 'Steam tunnel hatch|Steam tunnels|Steam tunnel|Hatch', 'Ellis Gallery|The Ellis Gallery|Ellis', 'Roof|CFA roof|Rooftop', 'Stairwells|Stairs|Staircase|North stairwell|CFA stairs|Stairwell', 'Bathrooms|Mezzanine bathrooms|Restrooms|Bathroom', 'Classrooms|CFA classrooms|Classroom'],
     scotty: 'Hell Gate Bridge|Hell Gate Bridge mural|Hell\'s Gate Bridge',
   },
   {
@@ -1790,8 +1790,8 @@ export default [
     freshman: ['Columns|62 columns|Limestone columns|Monolithic columns|Pillars|Giant columns', 'Chemistry labs|Chemistry|Chem labs|Chemistry department|Labs|Research labs'],
     tryhard: ['The Dark Knight Rises|Batman|Dark Knight Rises|Gotham City Hall|Batman filming'],
     upper: ['Security desk|ID check|Security|Security guard|Card check|Guards', 'Library|Mellon Institute Library|MI library|Fourth floor library|4th floor library', 'Marble lobby|Lobby|Marble|Marble columns|Fourth floor lobby|Fourteen kinds of marble', 'Biology labs|Biological Sciences|Biology|Bio labs'],
-    grad: ['Front steps|Steps|Stairs|Grand staircase|Mellon Institute stairs', 'Mellon Institute Auditorium|Auditorium|MI auditorium', 'Underground floors|Basement|Floors below ground|Three underground floors|Bottom of Mellon Institute'],
-    tenured: ['Fluted Mushroom|Fluted Mushroom cafe|Cafe', 'MI 348|Mellon Institute 348|348', 'MI 355|Mellon Institute 355|355', 'Interior courtyards|Courtyards|Inner courts|Light courts|Four courtyards', 'Boardroom|Director\'s office|Board room', 'Weathering-test roof|Roof|Test roof|Quarry tile roof', 'Pittsburgh Supercomputing Center offices|Pittsburgh Supercomputing Center|PSC', 'Center for Nucleic Acids Science and Technology|CNAST', 'Blackened columns|Dirty columns|Black columns|Soot'],
+    grad: ['Front steps|Steps|Stairs|Grand staircase|Mellon Institute stairs', 'Mellon Institute Auditorium|Auditorium|MI auditorium', 'Underground floors|Basement|Floors below ground|Three underground floors|Bottom of Mellon Institute', 'MRI scanner|MRI|BRIDGE Center|CMU-Pitt BRIDGE Center|Brain scanner|Big magnet|Giant magnet|Magnet', 'Dean\'s office|MCS Dean\'s office|Mellon College of Science|MCS|MCS offices', 'Bellefield Avenue entrance|Bellefield entrance|Side entrance|Bellefield Ave entrance|Bellefield'],
+    tenured: ['Fluted Mushroom|Fluted Mushroom cafe|Cafe', 'MI 348|Mellon Institute 348|348', 'MI 355|Mellon Institute 355|355', 'Interior courtyards|Courtyards|Inner courts|Light courts|Four courtyards', 'Boardroom|Director\'s office|Board room', 'Weathering-test roof|Roof|Test roof|Quarry tile roof', 'Pittsburgh Supercomputing Center offices|Pittsburgh Supercomputing Center|PSC', 'Center for Nucleic Acids Science and Technology|CNAST', 'Blackened columns|Dirty columns|Black columns|Soot', 'NMR facility|NMR Center|NMR|NMR lab|Nuclear magnetic resonance|NMR spectrometers', 'Lorenzo\'s Oil|Lorenzos Oil|Lorenzo\'s Oil filming', 'Chemical Landmark plaque|National Historic Chemical Landmark|Chemical Landmark|Historic landmark plaque|ACS landmark|Plaque', 'Machine shop|Machine shops', 'Glassblowing shop|Glassblowing|Glass shop|Glassblowers|Glassblowing facilities', 'Social room|Pool tables|Lounge', 'Center for the Neural Basis of Cognition|CNBC|Neural Basis of Cognition|Neuroscience Institute', 'Tunnels|Tunnel|Underground tunnel|Underground passage', 'Bathrooms|Restrooms|Bathroom|Missing bathrooms'],
     scotty: 'Aluminum elevator doors|Aluminum elevators|Aluminum doors|Aluminum',
   },
   {
@@ -1851,8 +1851,8 @@ export default [
     freshman: ['CS undergrad lounge|CS lounge|SCS lounge|Computer science lounge|Gates lounge', 'Dorm lounge|Floor lounge|Common room|Residence hall lounge'],
     tryhard: ['Zebra Lounge|Zebra'],
     upper: ['ECE lounge|ECE undergrad lounge|Schlag lounge', 'Robotics lounge|Robotics Institute lounge|RI lounge', 'Graduate Student Lounge|Grad lounge|GSA lounge|Grad student lounge', 'Danforth Lounge|Danforth'],
-    grad: ['MSE lounge|Materials Science lounge', 'EPP lounge|Engineering and Public Policy lounge', 'CIT lounge|Engineering lounge', 'ChemE lounge|Chemical engineering lounge|ChemE undergrad lounge|Armero lounge', 'Tartan Scholars Lounge|Tartan Scholars|Scholars lounge', 'Fifth and Clyde lounge|Fifth Avenue Commons|Fifth Ave Commons lounge'],
-    tenured: ['Chemistry lounge|Chemistry department lounge', 'MechE lounge|Mechanical engineering lounge|Mech lounge', 'Architecture lounge|Archie lounge|SoArch lounge', 'BXA lounge|BXA', 'LTI lounge|Language Technologies lounge', 'Athlete lounge|Athletes lounge|Varsity lounge'],
+    grad: ['MSE lounge|Materials Science lounge', 'EPP lounge|Engineering and Public Policy lounge', 'CIT lounge|Engineering lounge', 'ChemE lounge|Chemical engineering lounge|ChemE undergrad lounge|Armero lounge', 'Tartan Scholars Lounge|Tartan Scholars|Scholars lounge', 'Fifth and Clyde lounge|Fifth Avenue Commons|Fifth Ave Commons lounge', 'Schlounge|The Schlounge|Hamerschlag House lounge|Schlag House lounge'],
+    tenured: ['Chemistry lounge|Chemistry department lounge', 'MechE lounge|Mechanical engineering lounge|Mech lounge', 'Architecture lounge|Archie lounge|SoArch lounge', 'BXA lounge|BXA', 'LTI lounge|Language Technologies lounge', 'Athlete lounge|Athletes lounge|Varsity lounge', 'Math lounge|Math department lounge|Mathematics lounge|Math sciences lounge', 'INI student lounge|INI lounge|Information Networking Institute lounge'],
     scotty: 'Phlounge|Physics lounge|Physics undergrad lounge|Wean 7 lounge',
   },
   {
@@ -2384,8 +2384,8 @@ export default [
     freshman: ['Too hard|Too difficult|Hard class|Weed-out class|Weed out', 'Too much work|Workload|Too many units|Overloaded|Overload|Too heavy'],
     tryhard: ['Bad grade on the first exam|Bad grade|Failing|Failed the midterm|Bad midterm|Bombed the midterm'],
     upper: ['Protect my GPA|GPA|QPA|Save my GPA|Protect QPA', 'Bad professor|Bad prof|Bad teaching|Didn\'t like the professor|Bad lecturer', 'Got off the waitlist for another class|Waitlist|Got into another class|Swapped for a different class', 'Schedule conflict|Time conflict|Conflicts with another class', 'Switched majors|Changed majors|No longer needed for my major|Not required anymore|Changed major', 'Mental health or burnout|Mental health|Burnout|Burned out|Stress', 'Take it next semester instead|Next semester|Take it later|Retake it later'],
-    grad: ['Boring or not interested|Boring|Not interested|Lost interest', 'Too early (an 8 a.m.)|8am|8 am|Too early|8:00 class', 'Attendance is required|Mandatory attendance|Attendance', 'Take it over the summer|Summer|Summer session', 'Recruiting or internship search|Recruiting|Internship search|Job search|Interviews', 'Group project teammates|Group project|Bad group|Teammates'],
-    tenured: ['Medical leave or illness|Medical leave|Illness|Hospitalized|Sick', 'Too many gen eds at once|Gen ed|Dropping a gen ed', 'Fell below the prerequisite grade|Missing prerequisite|Prereq|Didn\'t meet the prereq'],
+    grad: ['Boring or not interested|Boring|Not interested|Lost interest', 'Too early (an 8 a.m.)|8am|8 am|Too early|8:00 class', 'Attendance is required|Mandatory attendance|Attendance', 'Take it over the summer|Summer|Summer session', 'Recruiting or internship search|Recruiting|Internship search|Job search|Interviews', 'Group project teammates|Group project|Bad group|Teammates', 'Move to an easier version of the course|Switch to an easier class|Easier version|Drop down to 15-110|Drop to 110|Switch to 110|Switch levels'],
+    tenured: ['Medical leave or illness|Medical leave|Illness|Hospitalized|Sick', 'Too many gen eds at once|Gen ed|Dropping a gen ed', 'Fell below the prerequisite grade|Missing prerequisite|Prereq|Didn\'t meet the prereq', 'Already have credit for it|AP credit|Transfer credit|Already took it|Have credit', 'Over-registered or shopping around|Shopping classes|Over-registered|Just trying it out|Registered for extra classes', 'Save on tuition by going part-time|Tuition|Money|Save money|Go part-time|Part time', 'Family emergency|Family issues|Family reasons|Personal emergency'],
     scotty: 'Avoid a W on the transcript (drop before the deadline or use a voucher)|Avoid a W|Drop voucher|Voucher|No W|Avoid a withdrawal',
   },
   {
@@ -2400,10 +2400,10 @@ export default [
   {
     q: 'Name something CMU students stay up all night for (besides homework)',
     freshman: ['Partying|Party|Parties|Going out|Frat party', 'Booth build|Booth|Building Booth|Carnival booth'],
-    tryhard: ['Hackathon|TartanHacks|Hackathons|Hack night'],
+    tryhard: ['Hackathon|TartanHacks|Hackathons|Hack night', 'Studying for an exam|Studying|Cramming|Finals|Midterms|Exams|Exam|Final exam|Studying for finals'],
     upper: ['Video games|Gaming|Games|League|Valorant', 'Buggy rolls|Buggy|Rolls|Buggy practice|Sweepstakes', 'Scrolling Sidechat or TikTok|Sidechat|TikTok|Doomscrolling|Scrolling|Instagram|Reels', 'Talking with friends or a roommate|Talking|Deep talks|Roommate talks|Hanging out', 'Late-night food run|Food run|Late-night food|Midnight snack|Primanti\'s', 'Calling family in another time zone|Calling home|FaceTime with family|Time zone calls|Calling family', 'Watching sports in another time zone|Sports|World Cup|Cricket|Champions League|Watching a game', 'Leetcode or recruiting prep|LeetCode|OA|Online assessment|Internship applications|Job applications'],
     grad: ['Lunar Gala or a show tech week|Lunar Gala|Tech week|Show rehearsal|Rehearsal', 'Side project or startup|Side project|Startup|Personal project', 'Movie or TV marathon|Binge-watching|Netflix|Movie marathon|Bingeing a show', 'Northern lights or a meteor shower|Northern lights|Aurora|Meteor shower|Stargazing', 'An early flight home|Flight|Red-eye|Airport|Early flight', 'Course registration or a housing selection time|Registration|Housing selection|Room selection|Concert tickets'],
-    tenured: ['Election night|Election|Election results', 'Watching the sunrise|Sunrise|Sunrise from a roof'],
+    tenured: ['Election night|Election|Election results', 'Watching the sunrise|Sunrise|Sunrise from a roof', 'Relay For Life|Relay|Relay 4 Life', 'WRCT overnight radio show|WRCT|Radio show|Radio shift|DJing', 'Poker or card games|Poker|Card games|Cards|Mahjong|Board games'],
     scotty: 'Guarding the Fence (painting it overnight)|Guarding the Fence|Painting the Fence|Fence|Fence guarding',
   },
   {
@@ -2990,7 +2990,7 @@ export default [
     tryhard: ['Hunt Library|Hunt'],
     upper: ['Resnik House|Resnik|Resnik Servery', 'Posner Hall|Posner|POS', 'Wean Hall|Wean', 'Gates and Hillman Centers|Gates|GHC|Gates Hillman', 'Morewood Gardens|Morewood|MWG', 'Newell-Simon Hall|NSH|Newell Simon|Newell-Simon Atrium', 'Forbes Beeler Apartments|Forbes Beeler|Forbes and Beeler'],
     grad: ['Highmark Center|Highmark|Highmark Center for Health, Wellness and Athletics', 'Scaife Hall|Scaife|New Scaife', 'Scott Hall|Scott|Ruge Atrium', 'Hamburg Hall|Hamburg|Heinz College building', 'College of Fine Arts Building|CFA|College of Fine Arts'],
-    tenured: ['Baker Hall|Baker', 'Purnell Center for the Arts|Purnell', 'Software Engineering Institute|SEI|SEI building'],
+    tenured: ['Baker Hall|Baker', 'Purnell Center for the Arts|Purnell', 'Software Engineering Institute|SEI|SEI building', 'Tartans Pavilion|Tartan Pavilion|The Tartans Pavilion|The Pavilion', 'West Wing|West Wing residence hall|West Wing dorm', 'Skibo Hall|Old Skibo|Skibo student center'],
     scotty: 'Mellon Institute|MI',
   },
   {
@@ -3158,7 +3158,7 @@ export default [
     freshman: ['Science Fiction|76-224|Sci-Fi class', 'Science and Science Fiction|33-120'],
     upper: ['Philosophy & Literature: Tolkien, Lewis, and the Inklings|80-207|Tolkien|Tolkien, Lewis, and the Inklings|The Inklings', 'Role Playing Game Writing Workshop|76-368|53-371|53-871|Role Playing Game Writing|RPG Writing Workshop', 'Black Myth: Wukong and the Journey to the West|82-439|Black Myth: Wukong|Journey to the West'],
     grad: ['Comic Books & Pop Culture|76-268|Comic Books', 'Black Mirror - Cultural Representations of Technology|67-348|Black Mirror', 'Mystery! From Detective Fiction to True Crime|76-220|Mystery!|Detective Fiction|True Crime', 'Crit Studies: Once Upon A Time: A Survey of International Folk & Fairy Tale Film|60-356|Folk & Fairy Tale Film|Once Upon A Time', 'Fables, Legends and Stories from Ancient Chinese Civilization|82-235|Fables, Legends and Stories from Ancient China', 'Advanced DP3: Advanced Comics Workshop|60-464|Advanced Comics Workshop', 'Intermediate Studio: Graphic Novel|60-263|Graphic Novel'],
-    tenured: ['Global Science Fiction|82-188', 'Robots, Aliens, and Utopias: Russian, Slavic, and Western Science Fiction|82-190|Robots, Aliens, and Utopias', 'Science Fictions/Speculative Futures: Utopian/Dystopian Visions in Film & Media|76-493|Speculative Futures|Utopian/Dystopian Visions', 'Investigating Italy through Crime Fiction|82-364|Italy through Crime Fiction', 'Non-Major Film: Creature Features|60-109|Creature Features', 'Comics for Non-Majors|60-122'],
+    tenured: ['Global Science Fiction|82-188', 'Robots, Aliens, and Utopias: Russian, Slavic, and Western Science Fiction|82-190|Robots, Aliens, and Utopias', 'Science Fictions/Speculative Futures: Utopian/Dystopian Visions in Film & Media|76-493|Speculative Futures|Utopian/Dystopian Visions', 'Investigating Italy through Crime Fiction|82-364|Italy through Crime Fiction', 'Non-Major Film: Creature Features|60-109|Creature Features', 'Comics for Non-Majors|60-122', 'Chinese Digital Arts and Literature: Nezha and Wukong|82-539|Nezha and Wukong', 'Design Fusion: Comics, Cybernetics and Dynamics of Change|51-510|Comics, Cybernetics and Dynamics of Change', 'Critical Studies: Science Fiction Film|60-378|Science Fiction Film', 'Critical Studies: The Supernatural + Paranormal in Art: Other Histories|60-390|The Supernatural and Paranormal in Art|Supernatural + Paranormal in Art', 'Latin American Comics Archive|82-198|Research Training: Latin American Comics Archive'],
     scotty: 'Possible Minds: Exploring Intelligence in Science Fiction|85-103|Possible Minds|Intelligence in Science Fiction',
   },
   {
@@ -3172,9 +3172,9 @@ export default [
   {
     q: 'Name a CMU course about the internet, social media or smartphones',
     freshman: ['Doomscroll: Understanding the Platforms That Understand Us|88-310|90-735|Doomscroll', 'Topics in Film & Media: YouTube, TikTok, and Beyond: Understanding Online Video|76-339|YouTube, TikTok, and Beyond|YouTube and TikTok'],
-    upper: ['Networking and the Internet|15-441|Computer Networks|441', 'Designing for the Internet of Things|49-313', 'Internet of Things|95-433'],
-    grad: ['Telegraphs, Tapes & TikTok: Media and the Making of the Modern World|79-176|Telegraphs, Tapes & TikTok', 'Fake News: "Truth" in the History of American Journalism|79-355|Fake News', 'The Politics of Fake News and Misinformation|84-365|Politics of Fake News|Misinformation', 'Social Media, Technology, and Conflict|84-390', 'Communication: Social Media in Action|70-354|Social Media in Action', 'Digital Marketing and Social Media Strategy|70-443|Digital Marketing and Social Media', 'Personalized Online Learning|05-432'],
-    tenured: ['Influence: From Social Media to IRL|85-250', 'The Surveillance Society: Understanding Privacy in Today\'s Digital World|17-339|Surveillance Society', 'The Infinite Roll: Cell Phone Photography|62-168|Cell Phone Photography|The Infinite Roll', 'Digital Trace and Identity|67-223', 'From Tweets to Treaties: Digital and Cyber Diplomacy|84-349|From Tweets to Treaties', 'Digital Rhetorics|76-490'],
+    upper: ['Networking and the Internet|15-441|Computer Networks|441', 'Designing for the Internet of Things|49-313', 'Internet of Things|95-433', 'Web Application Development with AI|17-437|17-637|95-481|95-881|Web Application Development|Web App Development|Web Apps|437'],
+    grad: ['Telegraphs, Tapes & TikTok: Media and the Making of the Modern World|79-176|Telegraphs, Tapes & TikTok', 'Fake News: "Truth" in the History of American Journalism|79-355|Fake News', 'The Politics of Fake News and Misinformation|84-365|Politics of Fake News|Misinformation', 'Social Media, Technology, and Conflict|84-390', 'Communication: Social Media in Action|70-354|Social Media in Action', 'Digital Marketing and Social Media Strategy|70-443|Digital Marketing and Social Media', 'Personalized Online Learning|05-432', 'Social Web|05-320|05-820', 'Mobile Application Design and Development|67-443|67-743|443|Mobile App Design|Mobile App Development'],
+    tenured: ['Influence: From Social Media to IRL|85-250', 'The Surveillance Society: Understanding Privacy in Today\'s Digital World|17-339|Surveillance Society', 'The Infinite Roll: Cell Phone Photography|62-168|Cell Phone Photography|The Infinite Roll', 'Digital Trace and Identity|67-223', 'From Tweets to Treaties: Digital and Cyber Diplomacy|84-349|From Tweets to Treaties', 'Digital Rhetorics|76-490', 'Human-Centered Mobile Web Design & Development|67-240|240|Mobile Web Design', 'Measuring Social|94-823|94-423|Measuring Social Media', 'Network and Internet Security|95-758|Internet Security', 'Mobile and IoT Security|14-829|Mobile Security', 'Network Analysis: The Hidden Structures behind the Webs We Weave|17-338|17-668|Webs We Weave|The Webs We Weave'],
     scotty: 'Thinking in Person vs. Thinking Online|88-231|Thinking Online',
   },
   {
@@ -3225,8 +3225,8 @@ export default [
     q: 'Name a CMU robot that has a person\'s name or is named after a god, a poet or a planet',
     freshman: ['Andy|Andy rover|Andy lunar rover'],
     upper: ['Iris|Iris rover|Iris lunar rover', 'Zoë|Zoe rover', 'Dante|Dante II|Dante 2|Dante robot', 'FRIDA|FRIDA robot|CoFRIDA'],
-    grad: ['HERB|Home Exploring Robot Butler', 'Valerie|Valerie the Roboceptionist'],
-    tenured: ['Minerva', 'Xavier|Xavier robot', 'Hyperion', 'Grace', 'Pearl|Nursebot Pearl|Nursebot', 'Hala|Hala the Roboceptionist', 'Sage', 'Virgil', 'Neptune', 'Uranus', 'Pluto|CMU Rover'],
+    grad: ['HERB|Home Exploring Robot Butler', 'Valerie|Valerie the Roboceptionist', 'Victor|Victor the Scrabble robot|Victor the Gamebot|Victor Gamebot|Scrabble robot Victor'],
+    tenured: ['Minerva', 'Xavier|Xavier robot', 'Hyperion', 'Grace', 'Pearl|Nursebot Pearl|Nursebot', 'Hala|Hala the Roboceptionist', 'Sage', 'Virgil', 'Neptune', 'Uranus', 'Pluto|CMU Rover', 'Marion LeFleur|Marion|Marion (Tank) LeFleur|Marion the Roboceptionist', 'Flo|Flo the Nursebot|Nursebot Flo', 'Chiara|Chiara robot', 'Calliope|Calliope robot|Calliope5SP', 'Houdini|Houdini robot|Houdini II'],
     scotty: 'Demeter|Demeter harvester',
   },
   {
@@ -3296,8 +3296,8 @@ export default [
     freshman: ['OpenPose', 'EyeVision|Super Bowl replay|Virtualized Reality'],
     tryhard: ['Panoptic Studio|Panoptic dome'],
     upper: ['Lucas-Kanade method|Lucas Kanade|KLT tracker', 'ESP Game|Peekaboom|Google Image Labeler', 'ALVINN'],
-    grad: ['reCAPTCHA', 'Navlab', 'CREATE Lab'],
-    tenured: ['Tomasi-Kanade factorization|Tomasi Kanade', 'Human Sensing Lab', 'Illumination and Imaging Lab', 'Graphics Lab', 'Robot Perception Lab', 'Deep Robot Optical Perception Lab', 'Physical Perception Lab', 'Computer Graphics & Animation Club|Computer Graphics and Animation Club', 'Photography Club|CMU Photography Club'],
+    grad: ['reCAPTCHA', 'Navlab', 'CREATE Lab', 'Smart Headlights|Smart headlight|Programmable headlights|See through rain headlights', 'Face detection|Schneiderman-Kanade|Schneiderman Kanade face detector|Kanade face detector|Face detector'],
+    tenured: ['Tomasi-Kanade factorization|Tomasi Kanade', 'Human Sensing Lab', 'Illumination and Imaging Lab', 'Graphics Lab', 'Robot Perception Lab', 'Deep Robot Optical Perception Lab', 'Physical Perception Lab', 'Computer Graphics & Animation Club|Computer Graphics and Animation Club', 'Photography Club|CMU Photography Club', 'PittPatt|Pittsburgh Pattern Recognition|Pitt Patt', 'IntraFace|FacioMetrics|Intra Face', 'Seegrid|See grid', 'Informedia|Informedia Digital Video Library', 'Video-rate Stereo Machine|Stereo machine|CMU stereo machine', 'Carnegie Robotics|MultiSense|Carnegie Robotics LLC', 'EyeSee360|GoPano|Eye See 360', 'GumGum|Gum Gum', 'Gather AI|GatherAI', 'UltronAI|Ultron AI', 'Phlux|Phlux depth camera'],
     scotty: 'GigaPan',
   },
   {

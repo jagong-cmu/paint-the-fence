@@ -1,29 +1,28 @@
 # Pipeline report
 
-Run 2026-12-19 (applied). Gate: 16+ answers not rejected on review (single-source and unverified ones count and ship one tier rarer), a Freshman answer and exactly one gem.
+Run 2026-12-20 (applied). Gate: 16+ answers not rejected on review (single-source and unverified ones count and ship one tier rarer), a Freshman answer and exactly one gem.
 
-**Bank after the run:** 370 prompts (44 Pittsburgh), 26180 answers.
+**Bank after the run:** 370 prompts (44 Pittsburgh), 26255 answers.
 
 ## New prompts that passed (0)
 
 
-## Merged into live prompts (15)
+## Merged into live prompts (14)
 
-- `daily-20261219-moved-spot` → Name a CMU school, office, service or event that moved to a different building or spot (any year): +11 (6 single-source/unverified, shipped one tier rarer)
-- `daily-20261219-nonmajor-lessons` → Name an instrument (or voice) a CMU non-music major can take private lessons in through the School of Music: +3
-- `daily-20261219-day-week-weekend` → Name a CMU event, tradition or calendar day with "Day," "Week" or "Weekend" in its name (past or present): +36 (10 single-source/unverified, shipped one tier rarer)
-- `daily-20261219-buildings-2000s` → Name a CMU building that opened in 2000 or later: +2
-- `daily-20261219-nonmajor-courses` → Name a CMU course made for non-majors (like "Drawing for Non-Majors"): +14 (6 single-source/unverified, shipped one tier rarer)
-- `daily-20261219-language-tech` → Name something from CMU (an app, program, project, center or company) about language, speech or translation: +17 (11 single-source/unverified, shipped one tier rarer)
-- `daily-20261219-outside-pittsburgh` → Name a CMU campus or location outside Pittsburgh: +2 (2 single-source/unverified, shipped one tier rarer)
-- `daily-20261219-ranking-labels` → Name a college ranking, list or label applicants cite about CMU (like U.S. News or "T20"): +7 (2 single-source/unverified, shipped one tier rarer)
-- `daily-20261219-indoor-route` → Name a building or connection on CMU's indoor route (walking between buildings without going outside): +0
-- `daily-20261219-hidden-spots` → Name a hidden, secret or off-limits spot on CMU's campus (past or present): +11 (9 single-source/unverified, shipped one tier rarer)
-- `daily-20261219-named-after-woman` → Name something at CMU named after a woman: +5
-- `daily-20261219-rain-to-class` → Name a way CMU students get to class when it's raining: +6 (6 single-source/unverified, shipped one tier rarer)
-- `daily-20261219-pun-student-groups` → Name a CMU student group whose name is a pun or wordplay: +6
-- `daily-20261219-game-franchise-clubs` → Name a game or franchise that has its own club at CMU: +2 (1 single-source/unverified, shipped one tier rarer)
-- `daily-20261219-repurposed-buildings` → Name a CMU building that was built for something else (a mansion, apartments, a hotel, a mill, a school...): +5 (4 single-source/unverified, shipped one tier rarer)
+- `daily-20261220-cmu-building-with-a-dining-spot-inside-i` → Name a CMU building with a dining spot inside it (past or present): +3 (2 single-source/unverified, shipped one tier rarer)
+- `daily-20261220-cmu-course-about-science-fiction-fantasy` → Name a CMU course about science fiction, fantasy, comics, fairy tales or mysteries (not StuCo): +5
+- `daily-20261220-cmu-course-about-the-internet-social-med` → Name a CMU course about the internet, social media or smartphones: +8
+- `daily-20261220-cmu-robot-that-has-a-person-s-name-or-is` → Name a CMU robot that has a person's name or is named after a god, a poet or a planet: +6 (1 single-source/unverified, shipped one tier rarer)
+- `daily-20261220-cmu-invention-project-lab-or-company-abo` → Name a CMU invention, project, lab or company about cameras, images or computer vision: +13 (6 single-source/unverified, shipped one tier rarer)
+- `daily-20261220-carnegie-library-of-pittsburgh-branch-pa` → Name a Carnegie Library of Pittsburgh branch (past or present): +0
+- `daily-20261220-cmu-interdisciplinary-scholars-or-specia` → Name a CMU interdisciplinary, scholars or special undergrad program (like BXA or SHS): +3 (1 single-source/unverified, shipped one tier rarer)
+- `daily-20261220-boba-or-bubble-tea-shop-near-cmu-past-or` → Name a boba or bubble tea shop near CMU (past or present): +3 (2 single-source/unverified, shipped one tier rarer)
+- `daily-20261220-inside-or-carved-on-the-college-of-fine` → Name something inside (or carved on) the College of Fine Arts building: +10 (3 single-source/unverified, shipped one tier rarer)
+- `daily-20261220-inside-or-part-of-mellon-institute` → Name something inside (or part of) Mellon Institute: +12 (3 single-source/unverified, shipped one tier rarer)
+- `daily-20261220-cmu-department-college-or-student-lounge` → Name a CMU department, college or student lounge: +3 (2 single-source/unverified, shipped one tier rarer)
+- `daily-20261220-cmu-building-with-a-public-campus-printe` → Name a CMU building with a public campus printer: +0
+- `daily-20261220-reason-cmu-students-drop-a-class` → Name a reason CMU students drop a class: +5 (4 single-source/unverified, shipped one tier rarer)
+- `daily-20261220-cmu-students-stay-up-all-night-for-besid` → Name something CMU students stay up all night for (besides homework): +4 (2 single-source/unverified, shipped one tier rarer)
 
 ## Did not pass (0)
 

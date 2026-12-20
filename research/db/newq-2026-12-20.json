@@ -1,0 +1,2898 @@
+{
+  "category": "newq-2026-12-20",
+  "researchedAt": "2026-12-20",
+  "prompts": [
+    {
+      "id": "newq-20261220-cmu-programming-languages",
+      "q": "Name a programming language created at CMU or by CMU people",
+      "status": "proposed",
+      "inclusionRule": "A programming language (or language system) designed at CMU / Carnegie Tech, or led by a CMU-trained creator.",
+      "edgeCases": [
+        "Java was created at Sun by a CMU PhD alum.",
+        "Dylan left out: created at Apple, CMU only implemented it.",
+        "Overlaps the live 'language taught in a CMU course' prompt for C0 and Java. CS-heavy; owner may want an audience tag."
+      ],
+      "audience": {
+        "kind": "major",
+        "groups": [
+          "School of Computer Science"
+        ],
+        "note": "Leans heavily on CS history."
+      },
+      "answers": [
+        {
+          "canonical": "Alice",
+          "aliases": [
+            "Alice programming language",
+            "Alice 3"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Randy Pausch's language, widely known.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Alice_(software)",
+              "type": "reference",
+              "date": "undated",
+              "note": "Educational programming environment from CMU"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "C0",
+          "aliases": [
+            "C zero",
+            "C naught"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Every 15-122 student uses it.",
+          "evidence": [
+            {
+              "url": "https://bitbucket.org/c0-lang/docs",
+              "type": "reference",
+              "date": "undated",
+              "note": "CMU teaching language (bank source)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Java",
+          "aliases": [
+            "James Gosling's Java"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Gosling is a CMU PhD; he created Java at Sun, not at CMU.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/James_Gosling",
+              "type": "reference",
+              "date": "undated",
+              "note": "CMU PhD 1983; lead designer of Java"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "BLISS",
+          "aliases": [
+            "Bliss language"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Old systems language.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/BLISS",
+              "type": "reference",
+              "date": "undated",
+              "note": "Developed at CMU by Wulf, Russell, Habermann"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Alphard",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "1970s abstraction language.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2023/march/obituary-computing-pioneer-william-wulf-leaves-lasting-mark-on-teaching-research",
+              "type": "official",
+              "date": "undated",
+              "note": "Wulf, Shaw, London language (search summary)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Information Processing Language",
+          "aliases": [
+            "IPL",
+            "IPL-V"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Newell and Simon's list language.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Information_Processing_Language",
+              "type": "reference",
+              "date": "undated",
+              "note": "Newell, Shaw, Simon"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "IT",
+          "aliases": [
+            "IT compiler",
+            "Internal Translator",
+            "IT language"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "1950s compiler.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Alan_Perlis",
+              "type": "reference",
+              "date": "undated",
+              "note": "Perlis finished IT at Carnegie Tech"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "OPS5",
+          "aliases": [
+            "OPS 5",
+            "OPS"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Rule language from AI history.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/OPS5",
+              "type": "reference",
+              "date": "undated",
+              "note": "CMU production system language"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Spice Lisp",
+          "aliases": [
+            "CMU Common Lisp",
+            "CMUCL",
+            "CMU CL"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Lisp fans know CMUCL.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Spice_Lisp",
+              "type": "reference",
+              "date": "undated",
+              "note": "CMU Spice Lisp group, Fahlman"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Twelf",
+          "aliases": [
+            "LF Twelf"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Known to PL students.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Twelf",
+              "type": "reference",
+              "date": "undated",
+              "note": "Pfenning and Schuermann at CMU"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Plaid",
+          "aliases": [
+            "Plaid programming language"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Fitting CMU name.",
+          "evidence": [
+            {
+              "url": "https://www.cs.cmu.edu/~aldrich/plaid/",
+              "type": "official",
+              "date": "undated",
+              "note": "Aldrich's typestate language"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Wyvern",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Research language.",
+          "evidence": [
+            {
+              "url": "https://www.cs.cmu.edu/~aldrich/wyvern/spec-rationale.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Aldrich's secure web and mobile language"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Obsidian",
+          "aliases": [
+            "Obsidian smart contract language"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Blockchain research language.",
+          "evidence": [
+            {
+              "url": "https://www.sei.cmu.edu/blog/obsidian-a-new-more-secure-programming-language-for-blockchain/",
+              "type": "official",
+              "date": "undated",
+              "note": "Coblenz at CMU"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Nomos",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Smart contract research language.",
+          "evidence": [
+            {
+              "url": "https://cs.cmu.edu/news/2021/scs-cylab-grad-student-safeguards-digital-transactions",
+              "type": "official",
+              "date": "undated",
+              "note": "Ankush Das, CMU"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Penrose",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Math-to-diagram language that made the news.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2020/june/tool-turns-math-into-pictures.html",
+              "type": "official",
+              "date": "2020-06",
+              "note": "CMU diagramming system with domain-specific languages"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Forsythe",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Reynolds research language.",
+          "evidence": [
+            {
+              "url": "https://link.springer.com/chapter/10.1007/978-1-4612-4118-8_9",
+              "type": "reference",
+              "date": "undated",
+              "note": "Reynolds CMU-CS-88-159"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Soar",
+          "aliases": [
+            "Soar architecture"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Cognitive architecture with its own rule language.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Soar_(cognitive_architecture)",
+              "type": "reference",
+              "date": "undated",
+              "note": "Created at CMU by Laird, Newell, Rosenbloom"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Tartan",
+          "aliases": [
+            "Tartan programming language"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "scotty",
+          "tierRationale": "CMU really had a language named Tartan; almost nobody knows.",
+          "evidence": [
+            {
+              "url": "https://kilthub.cmu.edu/articles/journal_contribution/Tartan_language_design_for_the_Ironman_requirement_reference_manual/6610256",
+              "type": "official",
+              "date": "1978",
+              "note": "Shaw, Hilfinger, Wulf 1978 reference manual"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ]
+    },
+    {
+      "id": "newq-20261220-cmu-library-treasures",
+      "q": "Name a rare book, relic or collection that CMU's libraries or Posner Center hold",
+      "status": "proposed",
+      "inclusionRule": "A rare book, object, artwork or archival collection held by CMU Libraries, University Archives or the Posner Center.",
+      "edgeCases": [
+        "Item-level current display not confirmed; the prompt asks what CMU holds.",
+        "Some Posner and library pages timed out; several entries rest on search summaries."
+      ],
+      "answers": [
+        {
+          "canonical": "Enigma machine",
+          "aliases": [
+            "Enigma",
+            "Enigma machines",
+            "WWII Enigma"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "The best-known object in the libraries.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2018/february/enigma-machines.html",
+              "type": "official",
+              "date": "2018-02",
+              "note": "Two Enigma machines in Special Collections"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Calculating machines",
+          "aliases": [
+            "Calculators",
+            "Mechanical calculators",
+            "Antique calculators"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Shown with the Enigmas.",
+          "evidence": [
+            {
+              "url": "https://www.library.cmu.edu/about/news/2018-02/traub-mccorduck-collection",
+              "type": "official",
+              "date": "2018-02",
+              "note": "Over 50 calculating machines"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Thomas Arithmometer",
+          "aliases": [
+            "Arithmometer"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Specialist object.",
+          "evidence": [
+            {
+              "url": "https://www.library.cmu.edu/about/news/2018-02/traub-mccorduck-collection",
+              "type": "official",
+              "date": "2018-02",
+              "note": "In the Traub-McCorduck collection"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Traub-McCorduck Collection",
+          "aliases": [
+            "McCorduck collection",
+            "Traub collection"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Name of the gift.",
+          "evidence": [
+            {
+              "url": "https://www.library.cmu.edu/about/news/2018-02/traub-mccorduck-collection",
+              "type": "official",
+              "date": "2018-02",
+              "note": "Computing history collection"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Charles Babbage books",
+          "aliases": [
+            "Babbage",
+            "Babbage book"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "CS students might guess Babbage.",
+          "evidence": [
+            {
+              "url": "https://www.library.cmu.edu/about/news/2018-02/traub-mccorduck-collection",
+              "type": "official",
+              "date": "2018-02",
+              "note": "Rare Babbage books"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Shakespeare's First Folio",
+          "aliases": [
+            "First Folio",
+            "Shakespeare folio",
+            "Shakespeare"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Publicized exhibits.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2016/september/shakespeare-folio.html",
+              "type": "official",
+              "date": "2016-09",
+              "note": "Rosenbloom gift, 1974"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Shakespeare's later folios",
+          "aliases": [
+            "Second Folio",
+            "Third Folio",
+            "Fourth Folio"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Few know about these.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/posner-center/collection/",
+              "type": "official",
+              "date": "undated",
+              "note": "Posner copies of 1632, 1663, 1685 folios (search summary)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Newton's Principia",
+          "aliases": [
+            "Principia",
+            "Principia Mathematica",
+            "Newton"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Famous science first edition.",
+          "evidence": [
+            {
+              "url": "https://library.cmu.edu/distinctive-collections",
+              "type": "official",
+              "date": "undated",
+              "note": "First edition, Posner (search summary)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Galileo's sunspot letters",
+          "aliases": [
+            "Galileo",
+            "Galileo book"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Galileo is guessable.",
+          "evidence": [
+            {
+              "url": "https://library.cmu.edu/distinctive-collections",
+              "type": "official",
+              "date": "undated",
+              "note": "1613 first edition on sunspots (search summary)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Darwin's On the Origin of Species",
+          "aliases": [
+            "Origin of Species",
+            "Darwin",
+            "On the Origin of Species"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Guessable classic.",
+          "evidence": [
+            {
+              "url": "https://www.library.cmu.edu/sites/default/files/2021-10/2021.10.26_Desiderata_Prospectus_SpecialCollections_Web.pdf",
+              "type": "official",
+              "date": "2021-10",
+              "note": "Darwin first edition listed"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Kepler first edition",
+          "aliases": [
+            "Kepler"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Less guessed.",
+          "evidence": [
+            {
+              "url": "https://www.library.cmu.edu/sites/default/files/2021-10/2021.10.26_Desiderata_Prospectus_SpecialCollections_Web.pdf",
+              "type": "official",
+              "date": "2021-10",
+              "note": "Listed"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Marie Curie first edition",
+          "aliases": [
+            "Marie Curie",
+            "Curie"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Less guessed.",
+          "evidence": [
+            {
+              "url": "https://www.library.cmu.edu/sites/default/files/2021-10/2021.10.26_Desiderata_Prospectus_SpecialCollections_Web.pdf",
+              "type": "official",
+              "date": "2021-10",
+              "note": "Listed"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Vesalius first edition",
+          "aliases": [
+            "Vesalius",
+            "Fabrica"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Obscure.",
+          "evidence": [
+            {
+              "url": "https://www.library.cmu.edu/sites/default/files/2021-10/2021.10.26_Desiderata_Prospectus_SpecialCollections_Web.pdf",
+              "type": "official",
+              "date": "2021-10",
+              "note": "Listed"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Alan Turing article",
+          "aliases": [
+            "Turing paper",
+            "Turing"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "CS students might guess Turing.",
+          "evidence": [
+            {
+              "url": "https://www.library.cmu.edu/about/news/2020-07/imitation-game-rare-alan-turing-article-cmu-libraries",
+              "type": "official",
+              "date": "2020-07",
+              "note": "Rare Turing article"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "First published book on computer programming",
+          "aliases": [
+            "First programming book"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Obscure.",
+          "evidence": [
+            {
+              "url": "https://www.library.cmu.edu/about/news/2022-12/first-computer-programming-book",
+              "type": "official",
+              "date": "2022-12",
+              "note": "New to Special Collections"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Herbert Simon's papers",
+          "aliases": [
+            "Herb Simon papers",
+            "Herbert Simon",
+            "Simon's Nobel Prize",
+            "Herb Simon's library"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Simon is campus lore.",
+          "evidence": [
+            {
+              "url": "https://www.library.cmu.edu/about/news/2023-07/herb-simon-allen-newell-ai-cmu",
+              "type": "official",
+              "date": "2023-07",
+              "note": "Simon papers include awards"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Allen Newell's papers",
+          "aliases": [
+            "Newell papers",
+            "Allen Newell"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Paired with Simon.",
+          "evidence": [
+            {
+              "url": "https://www.library.cmu.edu/about/news/2023-07/herb-simon-allen-newell-ai-cmu",
+              "type": "official",
+              "date": "2023-07",
+              "note": "Newell collection"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Harold Cohen's AI art",
+          "aliases": [
+            "AARON",
+            "Harold Cohen"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Obscure.",
+          "evidence": [
+            {
+              "url": "https://library.cmu.edu/about/news/2024-05/harold-cohen-ai-art",
+              "type": "official",
+              "date": "2024-05",
+              "note": "Early AI art in the libraries"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "The Bill of Rights",
+          "aliases": [
+            "Bill of Rights",
+            "US Bill of Rights",
+            "Original Bill of Rights"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "scotty",
+          "tierRationale": "CMU holds an original first printing of the US Bill of Rights.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/posner-center/exhibits/bill-of-rights.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Posner Collection copy of the first official printing"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ]
+    },
+    {
+      "id": "newq-20261220-reserve-or-book",
+      "q": "Name something at CMU you can reserve or book ahead (a room, a space, a court or an appointment)",
+      "status": "proposed",
+      "inclusionRule": "A CMU space, court, studio, session or appointment a student can reserve or sign up for in advance.",
+      "edgeCases": [
+        "Off-campus reservations (restaurants, apartments) do not count",
+        "Overlaps a little with the live borrow/check-out prompt: keep this one to bookings",
+        "Course seats and event tickets are left out"
+      ],
+      "answers": [
+        {
+          "canonical": "Study room",
+          "aliases": [
+            "Group study room",
+            "Hunt study room",
+            "Library study room",
+            "Study rooms"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Most common booking",
+          "evidence": [
+            {
+              "url": "https://guides.library.cmu.edu/c.php?g=1260504&p=10301276",
+              "type": "official",
+              "date": "undated",
+              "note": "Libraries let students reserve group study rooms"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Library seat",
+          "aliases": [
+            "Sorrells seat",
+            "Seat at Sorrells",
+            "Study carrel",
+            "Carrel",
+            "Monitor seat"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Sorrells seat reservations are a running joke",
+          "evidence": [
+            {
+              "url": "https://guides.library.cmu.edu/c.php?g=1260504&p=10301276",
+              "type": "official",
+              "date": "undated",
+              "note": "Study carrels and seats with monitors are reservable"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Classroom",
+          "aliases": [
+            "Empty classroom",
+            "Lecture hall",
+            "Classrooms"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "25Live booking",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/registrar/courses-and-scheduling/classrooms.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Registrar spaces are requested through 25Live"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Cohon Center meeting room",
+          "aliases": [
+            "UC room",
+            "CUC room",
+            "Meeting room",
+            "Conference room",
+            "Cohon Center room"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Club staple",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cohon-university-center/",
+              "type": "official",
+              "date": "undated",
+              "note": "Scheduling and reservations office books UC spaces"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Rangos Ballroom",
+          "aliases": [
+            "Rangos",
+            "Ballroom"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Big event space",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/conferences/facilities/meeting/uc/index.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Official CMU page found by search (summary only)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Tennis court",
+          "aliases": [
+            "Tennis courts",
+            "Tennis"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Booked at the equipment desk",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/15ggjtr/",
+              "type": "reddit",
+              "date": "2023-08-02",
+              "note": "Student booked a court; The Tartan 2012 says courts are reservable"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Gym court",
+          "aliases": [
+            "Basketball court",
+            "Court",
+            "Wiegand Gym",
+            "Highmark court",
+            "Badminton court"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Common pickup-sports question",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1jjhxrd/comment/mjo3dxn/",
+              "type": "reddit",
+              "date": "2025-03-25",
+              "note": "Court reservations are an hour per person; 25Live threads agree"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Practice room",
+          "aliases": [
+            "Music practice room",
+            "Drum practice room",
+            "5th Ave Commons practice room",
+            "Practice rooms"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Music students and hobbyists",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1lp3j5d/",
+              "type": "reddit",
+              "date": "2025-07-01",
+              "note": "Reserving a practice room on 25Live; Music facilities policy also covers reservations"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Posner study room",
+          "aliases": [
+            "Posner room",
+            "Posner study rooms"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Niche building",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/11oq3b0/comment/jbxuxcj/",
+              "type": "reddit",
+              "date": "2023-03-12",
+              "note": "Posner study rooms are reserved on arrival"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Career center study room",
+          "aliases": [
+            "CPDC room",
+            "CPDC study room",
+            "Interview room",
+            "CPDC"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Little-known evening rooms",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/17fqgwn/comment/k6bwwiq/",
+              "type": "reddit",
+              "date": "2023-10-25",
+              "note": "CPDC has reservable study rooms in the evenings"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Career appointment",
+          "aliases": [
+            "Career counseling",
+            "Career consultation",
+            "Resume review",
+            "CPDC appointment"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Booked through the career center",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/career/students-and-alumni/schedule-an-appointment/index.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Official CMU page found by search (summary only)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "CaPS appointment",
+          "aliases": [
+            "CaPS",
+            "Counseling appointment",
+            "Therapy"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Counseling intake is booked",
+          "evidence": [
+            {
+              "url": "https://cmu.edu/counseling/services/index.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Official CMU page found by search (summary only)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "UHS appointment",
+          "aliases": [
+            "Health Services appointment",
+            "Doctor appointment",
+            "UHS",
+            "Flu shot"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Health visits are booked",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/health-services/services-and-fees/index.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Official CMU page found by search (summary only)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "GroupX class",
+          "aliases": [
+            "Fitness class",
+            "GroupX",
+            "Yoga class"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Class spots",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cmuexp-taskforce/wellness/group-x.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Official CMU page found by search (summary only)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "IDeATe studio",
+          "aliases": [
+            "Hunt Studio A",
+            "Hunt Studio B",
+            "IDeATe room",
+            "Studio A"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Request by email",
+          "evidence": [
+            {
+              "url": "https://guides.library.cmu.edu/c.php?g=1260504&p=10301276",
+              "type": "official",
+              "date": "undated",
+              "note": "Hunt Studios A and B are requested from IDeATe"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Fifth Avenue Commons room",
+          "aliases": [
+            "Commons room",
+            "Common room",
+            "Residence hall common room"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Residence space booking",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1e2fqaj/comment/ld0p722/",
+              "type": "reddit",
+              "date": "2024-07-13",
+              "note": "Suggests reserving a room in a housing commons"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Parking spot",
+          "aliases": [
+            "Parking",
+            "Morewood parking",
+            "Parking space",
+            "Parking reservation"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Visitors and residents",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1xlzt8d/",
+              "type": "reddit",
+              "date": "2026-11-02",
+              "note": "Website says Morewood spots can be reserved"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Vlahakis Recording Studio",
+          "aliases": [
+            "Vlahakis",
+            "Recording studio",
+            "Recording session"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "scotty",
+          "tierRationale": "A professional studio inside CFA that can be booked",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cfa/music/current-students/guidelines-forms/recording.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Recording sessions may be requested; eligibility favors School of Music students (search summary)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ]
+    },
+    {
+      "id": "newq-20261220-open-24-7",
+      "q": "Name a CMU place or service that is open or reachable around the clock (card access counts)",
+      "status": "proposed",
+      "inclusionRule": "A CMU space students can use overnight (ID or program access counts) or a support line or service that answers 24/7.",
+      "edgeCases": [
+        "Hours change: Sorrells ran 24 hours from 2019 but may not now; past round-the-clock access counts",
+        "Off-campus businesses do not count",
+        "Spaces open 24 hours only to their own majors count"
+      ],
+      "answers": [
+        {
+          "canonical": "Computer clusters",
+          "aliases": [
+            "Computer cluster",
+            "Clusters",
+            "Cluster",
+            "Computer labs",
+            "Computer lab"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Classic all-nighter space",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/computing/services/teach-learn/tes/computer-labs/",
+              "type": "official",
+              "date": "undated",
+              "note": "Drop-in 24/7 unless reserved"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Cohon University Center",
+          "aliases": [
+            "Cohon Center",
+            "CUC",
+            "UC",
+            "University Center",
+            "Cohon"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "ID access overnight",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cohon-university-center/",
+              "type": "official",
+              "date": "2026",
+              "note": "Outside 6am to midnight accessible with CMU ID"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Gates Hillman Center",
+          "aliases": [
+            "Gates",
+            "GHC",
+            "Gates Center"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "SCS late-night home",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/18ed01g/comment/kcpqcrk/",
+              "type": "reddit",
+              "date": "2023-12",
+              "note": "Two replies recommend Gates for 24/7 study"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Wean Hall classrooms",
+          "aliases": [
+            "Wean",
+            "Wean Hall",
+            "Empty classrooms",
+            "Wean classrooms"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Common overnight study",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/18ed01g/comment/kcnkyc7/",
+              "type": "reddit",
+              "date": "2023-12",
+              "note": "Random classrooms in Wean for late study"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Sorrells Library",
+          "aliases": [
+            "Sorrells",
+            "Sorrels",
+            "E&S Library"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Known for long hours",
+          "evidence": [
+            {
+              "url": "https://www.library.cmu.edu/about/news/2019-09/expanded-hours-mellon-and-sorrells",
+              "type": "official",
+              "date": "2019-09",
+              "note": "24 hours five days a week in 2019; may have changed"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Hunt Library",
+          "aliases": [
+            "Hunt"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Was 24/7 in the past",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1106wp0/comment/j88itgt/",
+              "type": "reddit",
+              "date": "2023-02-12",
+              "note": "Students recall Hunt being open 24 hours (past)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Hamburg Hall interview rooms",
+          "aliases": [
+            "Hamburg Hall",
+            "Hamburg",
+            "Heinz interview rooms"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Hidden overnight spot",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/18ed01g/comment/kcmomri/",
+              "type": "reddit",
+              "date": "2023-12",
+              "note": "Basement interview rooms; a second reply agrees"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Dorm lounges",
+          "aliases": [
+            "Dorm lounge",
+            "Morewood lounge",
+            "Residence hall lounge",
+            "Common room"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Where residents end up",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/18ed01g/comment/kcnkyc7/",
+              "type": "reddit",
+              "date": "2023-12",
+              "note": "Lounge areas in Morewood for late study"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Design studios",
+          "aliases": [
+            "Design studio",
+            "School of Design studios"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Majors only",
+          "evidence": [
+            {
+              "url": "https://design.cmu.edu/design-cmu/campus-student-life",
+              "type": "official",
+              "date": "undated",
+              "note": "Studios accessible 24 hours a day"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Art studios",
+          "aliases": [
+            "Painting studio",
+            "Painting and drawing studios",
+            "School of Art studios"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Majors only",
+          "evidence": [
+            {
+              "url": "https://art.cmu.edu/facilities/",
+              "type": "official",
+              "date": "undated",
+              "note": "All Art students have 24-hour access to workspaces"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Architecture studios",
+          "aliases": [
+            "Studio",
+            "Archie studios",
+            "SoArch studio",
+            "Architecture studio"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Famous for all-nighters",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1kdif3q/",
+              "type": "reddit",
+              "date": "2025-05-03",
+              "note": "Studios open to their majors 24/7"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "CMU Police",
+          "aliases": [
+            "University Police",
+            "CMUPD",
+            "Police",
+            "Campus police"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Always on call",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1lpj84i/comment/n11nmrz/",
+              "type": "reddit",
+              "date": "2025-07-03",
+              "note": "CMU police has a 24/7 on-call team"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "CaPS hotline",
+          "aliases": [
+            "CaPS",
+            "Counseling and Psychological Services",
+            "CaPS phone line"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "After-hours counseling line",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/counseling/contact/index.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Official CMU page found by search (summary only)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "TimelyCare",
+          "aliases": [
+            "Timely Care"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Free telehealth",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1r1db46/comment/o4oqewp/",
+              "type": "reddit",
+              "date": "2026-02-10",
+              "note": "24/7 support free through the university"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Vending machines",
+          "aliases": [
+            "Vending machine"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Late-night food",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1ewj06o/comment/lizj8ve/",
+              "type": "reddit",
+              "date": "2024-08-20",
+              "note": "Vending machines available 24/7"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "The Fence",
+          "aliases": [
+            "Fence",
+            "Fence vigil"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Painters guard it around the clock",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/stugov/fence/index.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Official CMU page found by search (summary only)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Art fabrication and print shops",
+          "aliases": [
+            "Sculpture shop",
+            "Printmaking shop",
+            "Digital fabrication lab",
+            "Print shop",
+            "Art shops"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "scotty",
+          "tierRationale": "Round-the-clock shop access surprises non-art students",
+          "evidence": [
+            {
+              "url": "https://art.cmu.edu/facilities/",
+              "type": "official",
+              "date": "undated",
+              "note": "Art students have 24-hour access to fabrication labs and printmaking and sculpture shops"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ]
+    },
+    {
+      "id": "newq-20261220-no-class-days",
+      "q": "Name a day or break when CMU cancels or skips classes (any year)",
+      "status": "proposed",
+      "inclusionRule": "A named holiday, break, event or weather/emergency closure on which CMU Pittsburgh undergraduate classes did not meet. Weekends do not count.",
+      "edgeCases": [
+        "Election Day is an alias of Democracy Day",
+        "Religious holidays CMU does not cancel for are rejected",
+        "Partial overlap with the fall/spring semester prompts"
+      ],
+      "answers": [
+        {
+          "canonical": "Thanksgiving",
+          "aliases": [
+            "Thanksgiving Break"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Universal",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/calendar/docs/2627-academic-calendar.pdf",
+              "type": "official",
+              "date": "2026-07-01",
+              "note": "No classes Nov 25-27 2026"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Spring Break",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Universal",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/calendar/docs/2627-academic-calendar.pdf",
+              "type": "official",
+              "date": "2026-07-01",
+              "note": "No classes Mar 8-12 2027"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Fall Break",
+          "aliases": [
+            "Mid-semester break",
+            "Midsemester break",
+            "October break"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Universal",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/calendar/docs/2627-academic-calendar.pdf",
+              "type": "official",
+              "date": "2026-07-01",
+              "note": "Week-long no classes Oct 12-16 2026"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Winter Break",
+          "aliases": [
+            "Christmas",
+            "Christmas Eve",
+            "Christmas Day",
+            "Winter closure",
+            "Holiday break"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tryhard",
+          "tierRationale": "Obvious",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/calendar/docs/2627-academic-calendar.pdf",
+              "type": "official",
+              "date": "2026-07-01",
+              "note": "University closed late December"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Spring Carnival",
+          "aliases": [
+            "Carnival",
+            "Carnival Thursday",
+            "Carnival Friday"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tryhard",
+          "tierRationale": "Every student knows",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/calendar/docs/2627-academic-calendar.pdf",
+              "type": "official",
+              "date": "2026-07-01",
+              "note": "Carnival April 15-17 2027 shaded as no-class days"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Labor Day",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Early fall",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/calendar/docs/2627-academic-calendar.pdf",
+              "type": "official",
+              "date": "2026-07-01",
+              "note": "University closed Sep 7 2026"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "MLK Day",
+          "aliases": [
+            "Martin Luther King Jr Day",
+            "Martin Luther King Day",
+            "MLK"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Well known",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/calendar/docs/2627-academic-calendar.pdf",
+              "type": "official",
+              "date": "2026-07-01",
+              "note": "University closed Jan 18 2027"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Democracy Day",
+          "aliases": [
+            "Election Day"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "CMU specific and discussed",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/calendar/docs/2627-academic-calendar.pdf",
+              "type": "official",
+              "date": "2026-07-01",
+              "note": "No classes before 5 pm Nov 3 2026"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Reading Days",
+          "aliases": [
+            "Reading Day"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Often not thought of as a day off",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/calendar/docs/2627-academic-calendar.pdf",
+              "type": "official",
+              "date": "2026-07-01",
+              "note": "Reading days between finals"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Summer Break",
+          "aliases": [
+            "Summer",
+            "Summer vacation"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Lateral answer",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/calendar/docs/2627-academic-calendar.pdf",
+              "type": "official",
+              "date": "2026-07-01",
+              "note": "Spring finals to fall start"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "New Year's Day",
+          "aliases": [
+            "New Years",
+            "New Year's Eve",
+            "New Years Day"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Falls inside winter break",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/calendar/docs/2627-academic-calendar.pdf",
+              "type": "official",
+              "date": "2026-07-01",
+              "note": "University closed Dec 31 and Jan 1"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Memorial Day",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Summer only",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/calendar/docs/2627-academic-calendar.pdf",
+              "type": "official",
+              "date": "2026-07-01",
+              "note": "University closed May 31 2027"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Juneteenth",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Summer only",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/calendar/docs/2627-academic-calendar.pdf",
+              "type": "official",
+              "date": "2026-07-01",
+              "note": "University closed Jun 18 2027"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Independence Day",
+          "aliases": [
+            "Fourth of July",
+            "4th of July",
+            "July 4th"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Summer only",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/calendar/docs/2627-academic-calendar.pdf",
+              "type": "official",
+              "date": "2026-07-01",
+              "note": "University closed Jul 5 2027"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Snow day or extreme cold",
+          "aliases": [
+            "Snow day",
+            "Polar vortex",
+            "Cold snap",
+            "Weather cancellation",
+            "Snow"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Rare and memorable",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2019/2/4/news/class-cancelled",
+              "type": "studentPress",
+              "date": "2019-02-03",
+              "note": "Classes cancelled two days during the January 2019 cold snap (local capture)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Break days of spring 2021",
+          "aliases": [
+            "Break day",
+            "Rest day",
+            "Wellness day"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Pandemic-era only",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2020/11/9/forum/spring-break",
+              "type": "studentPress",
+              "date": "2020-11-09",
+              "note": "Tartan on single break days replacing spring break (local capture)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "September 11, 2001",
+          "aliases": [
+            "9/11",
+            "September 11"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Alumni memory",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1qkbouo/comment/o15l6ib/",
+              "type": "reddit",
+              "date": "2026-01",
+              "note": "Alum says classes were cancelled on 9/11"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Tartan Community Day",
+          "aliases": [
+            "Community Day",
+            "CMU Community Day",
+            "Community Engagement Day"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "scotty",
+          "tierRationale": "A whole day with classes canceled that few current students know of",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/leadership/the-provost/campus-comms/2019/2019-09-18.html",
+              "type": "official",
+              "date": "2019-09-18",
+              "note": "Provost message 2019-09-18: all classes canceled in Pittsburgh for the first Tartan Community Day, Oct 25 2019 (read)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ]
+    }
+  ]
+}

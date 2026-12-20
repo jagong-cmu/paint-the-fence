@@ -1,0 +1,2784 @@
+{
+  "category": "daily-2026-12-20",
+  "researchedAt": "2026-12-20",
+  "prompts": [
+    {
+      "id": "daily-20261220-cmu-building-with-a-dining-spot-inside-i",
+      "q": "Name a CMU building with a dining spot inside it (past or present)",
+      "status": "shipped",
+      "existingPrompt": "Name a CMU building with a dining spot inside it (past or present)",
+      "inclusionRule": "A CMU building or structure that houses (or housed) a staffed CMU dining location. Food trucks and vending machines do not count.",
+      "edgeCases": [
+        "Tartans Pavilion is listed separately from Resnik House although the 2016 directory groups it under Resnik.",
+        "Skibo Cafe is inside the Cohon Center; the Skibo Hall answer means the old student center building, so check that aliases do not reward the modern cafe."
+      ],
+      "answers": [
+        {
+          "canonical": "Tartans Pavilion",
+          "aliases": [
+            "Tartan Pavilion",
+            "The Tartans Pavilion",
+            "The Pavilion"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Small structure by Resnik that few count as a building.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/piper/briefs/2016/october/dining-directory.html",
+              "type": "official",
+              "date": "2016-10",
+              "note": "2016 directory lists The Pomegranate and Tartans Pizza in Tartans Pavilion; Tartan 2012 places Worlds of Flavor there"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "West Wing",
+          "aliases": [
+            "West Wing residence hall",
+            "West Wing dorm"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Only older alumni remember the cafeteria.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1moj06b/comment/n8cuh74/",
+              "type": "reddit",
+              "date": "2025-08",
+              "note": "One alumni comment: the Highlander Cafe was housed at West Wing"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Skibo Hall",
+          "aliases": [
+            "Old Skibo",
+            "Skibo student center"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Old student center, long gone.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hr/news/2026/06-01-marcia-gerwig.html",
+              "type": "official",
+              "date": "2026-06",
+              "note": "Search summary shows Skibo Hall served as the student center; no source seen for food service inside it"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ]
+    },
+    {
+      "id": "daily-20261220-cmu-course-about-science-fiction-fantasy",
+      "q": "Name a CMU course about science fiction, fantasy, comics, fairy tales or mysteries (not StuCo)",
+      "status": "shipped",
+      "existingPrompt": "Name a CMU course about science fiction, fantasy, comics, fairy tales or mysteries (not StuCo)",
+      "inclusionRule": "A for-credit (non-StuCo) CMU course, Fall 2024 to Spring 2027, whose title or section title is about science fiction, fantasy, utopias, comics, fairy tales and fables, myth tales, crime or mystery fiction, or monster/horror/supernatural fiction.",
+      "edgeCases": [
+        "Section titles count (60-108 Horror Film, 60-378 Science Fiction Film).",
+        "Supernatural and horror entries are a stretch of the prompt's genre list; drop if too loose.",
+        "82-279 Anime and 79-265 Russian History: Game of Thrones left out (medium, and a history course)."
+      ],
+      "answers": [
+        {
+          "canonical": "Chinese Digital Arts and Literature: Nezha and Wukong",
+          "aliases": [
+            "82-539",
+            "Nezha and Wukong"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Little-known upper-level language course.",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SOCServlet/search",
+              "type": "official",
+              "date": "2024-2027",
+              "note": "Listed in the CMU Schedule of Classes (local soc-courses.json)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Design Fusion: Comics, Cybernetics and Dynamics of Change",
+          "aliases": [
+            "51-510",
+            "Comics, Cybernetics and Dynamics of Change"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Design course few outside the school know.",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SOCServlet/search",
+              "type": "official",
+              "date": "2024-2027",
+              "note": "Listed in the CMU Schedule of Classes (local soc-courses.json)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Critical Studies: Science Fiction Film",
+          "aliases": [
+            "60-378",
+            "Science Fiction Film"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Section title inside an art critical-studies number.",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SOCServlet/search",
+              "type": "official",
+              "date": "2024-2027",
+              "note": "Section title of 60-378 in the Schedule of Classes"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Critical Studies: The Supernatural + Paranormal in Art: Other Histories",
+          "aliases": [
+            "60-390",
+            "The Supernatural and Paranormal in Art",
+            "Supernatural + Paranormal in Art"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Obscure art elective.",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SOCServlet/search",
+              "type": "official",
+              "date": "2024-2027",
+              "note": "Listed in the CMU Schedule of Classes (local soc-courses.json)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Latin American Comics Archive",
+          "aliases": [
+            "82-198",
+            "Research Training: Latin American Comics Archive"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Research training section, very obscure.",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SOCServlet/search",
+              "type": "official",
+              "date": "2024-2027",
+              "note": "Section title of 82-198 in the Schedule of Classes"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "aliasSuggestions": [
+        {
+          "answer": "Science Fictions/Speculative Futures: Utopian/Dystopian Visions in Film & Media",
+          "add": [
+            "76-807"
+          ],
+          "evidence": "soc-courses.json: 76-807 section is the cross-listed graduate number of 76-493"
+        }
+      ]
+    },
+    {
+      "id": "daily-20261220-cmu-course-about-the-internet-social-med",
+      "q": "Name a CMU course about the internet, social media or smartphones",
+      "status": "shipped",
+      "existingPrompt": "Name a CMU course about the internet, social media or smartphones",
+      "inclusionRule": "A for-credit CMU course, Fall 2024 to Spring 2027, whose title is about the internet, the web, social media, online life, misinformation online, or phones and mobile apps.",
+      "edgeCases": [
+        "82-138 Comparative China: Perceptions Through YouTube & TikTok has a cmu.edu page in search results but is not in the 2024-2027 schedule; left out.",
+        "84-368 is now titled Technology Ethics; left out."
+      ],
+      "answers": [
+        {
+          "canonical": "Social Web",
+          "aliases": [
+            "05-320",
+            "05-820"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "HCII course on social sites; known among HCI students.",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SOCServlet/search",
+              "type": "official",
+              "date": "2024-2027",
+              "note": "Listed in the CMU Schedule of Classes (local soc-courses.json)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Web Application Development with AI",
+          "aliases": [
+            "17-437",
+            "17-637",
+            "95-481",
+            "95-881",
+            "Web Application Development",
+            "Web App Development",
+            "Web Apps",
+            "437"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Popular project course.",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SOCServlet/search",
+              "type": "official",
+              "date": "2024-2027",
+              "note": "Listed in the CMU Schedule of Classes (local soc-courses.json)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Mobile Application Design and Development",
+          "aliases": [
+            "67-443",
+            "67-743",
+            "443",
+            "Mobile App Design",
+            "Mobile App Development"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "IS smartphone app course.",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SOCServlet/search",
+              "type": "official",
+              "date": "2024-2027",
+              "note": "Listed in the CMU Schedule of Classes (local soc-courses.json)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Human-Centered Mobile Web Design & Development",
+          "aliases": [
+            "67-240",
+            "240",
+            "Mobile Web Design"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Smaller IS course.",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SOCServlet/search",
+              "type": "official",
+              "date": "2024-2027",
+              "note": "Listed in the CMU Schedule of Classes (local soc-courses.json)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Measuring Social",
+          "aliases": [
+            "94-823",
+            "94-423",
+            "Measuring Social Media"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Heinz social media analytics, little known to undergrads.",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SOCServlet/search",
+              "type": "official",
+              "date": "2024-2027",
+              "note": "Listed in the CMU Schedule of Classes (local soc-courses.json)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Network and Internet Security",
+          "aliases": [
+            "95-758",
+            "Internet Security"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Heinz graduate course.",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SOCServlet/search",
+              "type": "official",
+              "date": "2024-2027",
+              "note": "Listed in the CMU Schedule of Classes (local soc-courses.json)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Mobile and IoT Security",
+          "aliases": [
+            "14-829",
+            "Mobile Security"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "INI graduate course.",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SOCServlet/search",
+              "type": "official",
+              "date": "2024-2027",
+              "note": "Listed in the CMU Schedule of Classes (local soc-courses.json)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Network Analysis: The Hidden Structures behind the Webs We Weave",
+          "aliases": [
+            "17-338",
+            "17-668",
+            "Webs We Weave",
+            "The Webs We Weave"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Network science elective.",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SOCServlet/search",
+              "type": "official",
+              "date": "2024-2027",
+              "note": "Listed in the CMU Schedule of Classes (local soc-courses.json)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "aliasSuggestions": [
+        {
+          "answer": "Internet of Things",
+          "add": [
+            "04-645",
+            "Internet of Things (IoT)"
+          ],
+          "evidence": "soc-courses.json: 04-645 Internet of Things (IoT)"
+        }
+      ]
+    },
+    {
+      "id": "daily-20261220-cmu-robot-that-has-a-person-s-name-or-is",
+      "q": "Name a CMU robot that has a person's name or is named after a god, a poet or a planet",
+      "status": "shipped",
+      "existingPrompt": "Name a CMU robot that has a person's name or is named after a god, a poet or a planet",
+      "inclusionRule": "A robot built at CMU whose name is a human first name or the name of a mythological figure, poet, artist, famous person or planet.",
+      "edgeCases": [
+        "Tank still does not count, but the roboceptionist's character name Marion LeFleur is a person's name.",
+        "cs.cmu.edu and ri.cmu.edu pages timed out; those entries rest on search-result summaries of the pages."
+      ],
+      "answers": [
+        {
+          "canonical": "Victor",
+          "aliases": [
+            "Victor the Scrabble robot",
+            "Victor the Gamebot",
+            "Victor Gamebot",
+            "Scrabble robot Victor"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Trash-talking Scrabble robot in Gates, seen by many visitors.",
+          "evidence": [
+            {
+              "url": "https://www.youtube.com/watch?v=dvXuphbHqkA",
+              "type": "social",
+              "date": "2014-06",
+              "note": "CMU video: Victor, a Scrabble-playing Gamebot from the Robotics Institute"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Marion LeFleur",
+          "aliases": [
+            "Marion",
+            "Marion (Tank) LeFleur",
+            "Marion the Roboceptionist"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Few know the roboceptionist's formal name.",
+          "evidence": [
+            {
+              "url": "https://www.ri.cmu.edu/event/2025-national-robotics-week-robotics-institute-open-house",
+              "type": "official",
+              "date": "2025",
+              "note": "RI open house lists Marion (Tank) LeFleur"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Flo",
+          "aliases": [
+            "Flo the Nursebot",
+            "Nursebot Flo"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "First Nursebot prototype, retired before Pearl.",
+          "evidence": [
+            {
+              "url": "https://www.cs.cmu.edu/~rll/guide2001/flo/html/flo.html",
+              "type": "official",
+              "date": "2001",
+              "note": "Nursebot prototype named for Florence Nightingale (search summary)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Chiara",
+          "aliases": [
+            "Chiara robot"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Obscure Tekkotsu lab hexapod.",
+          "evidence": [
+            {
+              "url": "https://www.ri.cmu.edu/project/chiara",
+              "type": "official",
+              "date": "undated",
+              "note": "RI project page: educational robot from the Tekkotsu lab (search summary)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Calliope",
+          "aliases": [
+            "Calliope robot",
+            "Calliope5SP"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Obscure Tekkotsu robot named after a muse.",
+          "evidence": [
+            {
+              "url": "https://ri.cmu.edu/?p=114849",
+              "type": "official",
+              "date": "undated",
+              "note": "Search summary: mobile robot designed in the CMU Tekkotsu lab"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Houdini",
+          "aliases": [
+            "Houdini robot",
+            "Houdini II"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "1990s tank-cleanup robot.",
+          "evidence": [
+            {
+              "url": "https://www.ri.cmu.edu/project/houdini",
+              "type": "official",
+              "date": "undated",
+              "note": "RI project: in-tank cleanup robot by RedZone and CMU (search summary)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ]
+    },
+    {
+      "id": "daily-20261220-cmu-invention-project-lab-or-company-abo",
+      "q": "Name a CMU invention, project, lab or company about cameras, images or computer vision",
+      "status": "shipped",
+      "existingPrompt": "Name a CMU invention, project, lab or company about cameras, images or computer vision",
+      "inclusionRule": "A CMU invention, research system, lab or CMU-founded company whose main subject is cameras, images, video or computer vision.",
+      "edgeCases": [
+        "GumGum, UltronAI, Gather AI and Phlux are founder or startup ties rather than lab spinoffs."
+      ],
+      "answers": [
+        {
+          "canonical": "PittPatt",
+          "aliases": [
+            "Pittsburgh Pattern Recognition",
+            "Pitt Patt"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Face recognition spinoff bought by Google in 2011.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/homepage/computing/2011/summer/google-acquires-pittpatt.shtml",
+              "type": "official",
+              "date": "2011",
+              "note": "CMU spinoff, face recognition"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "IntraFace",
+          "aliases": [
+            "FacioMetrics",
+            "Intra Face"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Face analysis app, bought by Facebook.",
+          "evidence": [
+            {
+              "url": "https://cs.cmu.edu/news/2016/facebook-acquire-cmu-facial-analysis-spinoff",
+              "type": "official",
+              "date": "2016-11",
+              "note": "RI spinoff FacioMetrics built on IntraFace"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Smart Headlights",
+          "aliases": [
+            "Smart headlight",
+            "Programmable headlights",
+            "See through rain headlights"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Widely covered see-through-rain demo.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2012/july/july9_smartheadlights.html",
+              "type": "official",
+              "date": "2012-07",
+              "note": "Camera-and-projector headlight that avoids lighting raindrops"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Seegrid",
+          "aliases": [
+            "See grid"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Vision-guided warehouse vehicles.",
+          "evidence": [
+            {
+              "url": "https://frc.ri.cmu.edu/~hpm/seegrid.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Hans Moravec co-founded it in 2003; stereo-camera navigation"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Face detection",
+          "aliases": [
+            "Schneiderman-Kanade",
+            "Schneiderman Kanade face detector",
+            "Kanade face detector",
+            "Face detector"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Classic CMU vision result.",
+          "evidence": [
+            {
+              "url": "https://www.ri.cmu.edu/project/face-detection",
+              "type": "official",
+              "date": "undated",
+              "note": "RI face detection projects under Kanade"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Informedia",
+          "aliases": [
+            "Informedia Digital Video Library"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "1990s video indexing project.",
+          "evidence": [
+            {
+              "url": "https://www.cs.cmu.edu/~har/faces.html",
+              "type": "official",
+              "date": "undated",
+              "note": "CMU video indexing and retrieval system (search summary)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Video-rate Stereo Machine",
+          "aliases": [
+            "Stereo machine",
+            "CMU stereo machine"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "1990s depth camera hardware.",
+          "evidence": [
+            {
+              "url": "https://www.ri.cmu.edu/project/video-rate-stereo-machine",
+              "type": "official",
+              "date": "undated",
+              "note": "RI project page and CMU stereo-machine site"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Carnegie Robotics",
+          "aliases": [
+            "MultiSense",
+            "Carnegie Robotics LLC"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "NREC spinoff making stereo cameras.",
+          "evidence": [
+            {
+              "url": "https://www.robotics.press/companies/carnegie-robotics/",
+              "type": "reference",
+              "date": "undated",
+              "note": "NREC spinoff; MultiSense stereo cameras"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "EyeSee360",
+          "aliases": [
+            "GoPano",
+            "Eye See 360"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Alumni 360-degree video startup.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/homepage/computing/2011/spring/eyesee360.shtml",
+              "type": "official",
+              "date": "2011",
+              "note": "CMU alumni startup for 360 video"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "GumGum",
+          "aliases": [
+            "Gum Gum"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Alum-founded computer vision ad company.",
+          "evidence": [
+            {
+              "url": "https://www.youtube.com/watch?v=1q8CBuTOEfQ",
+              "type": "social",
+              "date": "2019-04",
+              "note": "Ophir Tanz (CMU) founded it on computer vision"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Gather AI",
+          "aliases": [
+            "GatherAI"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Alumni drone inventory startup.",
+          "evidence": [
+            {
+              "url": "https://engineering.cmu.edu/news-events/news/2024/11/07-engineering-entrepenuers.html",
+              "type": "official",
+              "date": "2024-11",
+              "note": "Co-founded by CMU alumni (search summary); camera drones"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "UltronAI",
+          "aliases": [
+            "Ultron AI"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Retail vision startup.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/swartz-center-for-entrepreneurship/resources-funding-and-talent/venturebridge/venturebridge-2023-article.html",
+              "type": "official",
+              "date": "2023",
+              "note": "Marios Savvides computer vision software for retailers"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Phlux",
+          "aliases": [
+            "Phlux depth camera"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Small Project Olympus startup.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/swartz-center-for-entrepreneurship/education-and-resources/project-olympus/olympus-projects/business-products.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Depth camera startup"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ]
+    },
+    {
+      "id": "daily-20261220-carnegie-library-of-pittsburgh-branch-pa",
+      "q": "Name a Carnegie Library of Pittsburgh branch (past or present)",
+      "status": "shipped",
+      "existingPrompt": "Name a Carnegie Library of Pittsburgh branch (past or present)",
+      "inclusionRule": "A location of the Carnegie Library of Pittsburgh system, current or former.",
+      "edgeCases": [
+        "Current branches are already all live; no verified new branch found",
+        "Allegheny County Law Library and libraries outside the city system stay out"
+      ],
+      "answers": [],
+      "aliasSuggestions": [
+        {
+          "answer": "Allegheny",
+          "add": [
+            "North Side",
+            "Northside",
+            "Allegheny Regional"
+          ],
+          "evidence": "Allegheny branch is the North Side library"
+        },
+        {
+          "answer": "Library of Accessible Media for Pennsylvanians",
+          "add": [
+            "LAMP",
+            "LBPH",
+            "Accessible Media"
+          ],
+          "evidence": "https://en.wikipedia.org/wiki/Carnegie_Library_of_Pittsburgh (former name Library for the Blind and Physically Handicapped)"
+        },
+        {
+          "answer": "Downtown and Business",
+          "add": [
+            "Business Library",
+            "Business Branch",
+            "Smithfield Street"
+          ],
+          "evidence": "Common shorthand for the Downtown & Business branch"
+        }
+      ]
+    },
+    {
+      "id": "daily-20261220-cmu-interdisciplinary-scholars-or-specia",
+      "q": "Name a CMU interdisciplinary, scholars or special undergrad program (like BXA or SHS)",
+      "status": "shipped",
+      "existingPrompt": "Name a CMU interdisciplinary, scholars or special undergrad program (like BXA or SHS)",
+      "inclusionRule": "A CMU undergraduate degree structure, scholars cohort, intercollege program or CMU-run semester away that sits on top of or across majors.",
+      "edgeCases": [
+        "Single majors stay out (including Computational Finance and Information Systems)",
+        "Dietrich Grand Challenge Seminars left out: a course requirement, not a program",
+        "Graduate-only cohorts (Rales Fellows, Dietrich Scholars) rejected"
+      ],
+      "answers": [
+        {
+          "canonical": "Andrew Carnegie Society Scholars",
+          "aliases": [
+            "ACS Scholars",
+            "ACS Scholar",
+            "Andrew Carnegie Scholars",
+            "Andrew Carnegie Society Scholar",
+            "ACS Scholars Program"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Senior-year honor few underclassmen know",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/engage/give/donor-recognition/andrew-carnegie-society/acs-scholars",
+              "type": "official",
+              "date": "undated",
+              "note": "Deans choose undergraduate seniors each year; program since 1975"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Undergraduate Innovation Scholars",
+          "aliases": [
+            "Innovation Scholars",
+            "Swartz Innovation Scholars",
+            "Swartz Scholars",
+            "Innovation Scholars Program"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Small Swartz Center cohort",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/swartz-center-for-entrepreneurship/mentorship-and-programs/undergraduate-innovation-scholars/index.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Two-year cohort program open to undergraduates in any school"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Yahoo Scholars",
+          "aliases": [
+            "Yahoo Scholars Program",
+            "Yahoo Undergraduate Scholars"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Old CS scholars cohort, probably inactive",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/uro/Yahoo%20Scholars%20Program/index.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Seen in search summary only: CS undergraduate program begun Spring 2015"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "aliasSuggestions": [
+        {
+          "answer": "Integrated master's",
+          "add": [
+            "AMP",
+            "Accelerated Master's Program",
+            "Accelerated Master of HCI",
+            "Accelerated MSCF"
+          ],
+          "evidence": "https://www.cs.cmu.edu/education/masters/fifth-year-and-accelerated"
+        }
+      ]
+    },
+    {
+      "id": "daily-20261220-boba-or-bubble-tea-shop-near-cmu-past-or",
+      "q": "Name a boba or bubble tea shop near CMU (past or present)",
+      "status": "shipped",
+      "existingPrompt": "Name a boba or bubble tea shop near CMU (past or present)",
+      "inclusionRule": "A shop, counter or truck selling bubble tea in Oakland, North Oakland, Squirrel Hill or Shadyside, or on the CMU or Pitt campuses; closed shops count.",
+      "edgeCases": [
+        "Matcha dessert shops stay out (Kyo Matcha, Meccha Matcha)",
+        "East Liberty (TBaar), Lawrenceville, Strip District and Downtown shops are too far",
+        "Gong Cha rejected: no western Pennsylvania location"
+      ],
+      "answers": [
+        {
+          "canonical": "Tiger Sugar",
+          "aliases": [
+            "TigerSugar",
+            "Tiger Sugar Boba"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 1,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Squirrel Hill chain open since 2024",
+          "evidence": [
+            {
+              "url": "https://www.pennsylvasia.com/2024/09/pittsburghs-first-tiger-sugar-opening.html",
+              "type": "news",
+              "date": "2024-09-06",
+              "note": "First Pittsburgh location at 5847 Forbes Ave; a MapQuest listing also appears"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Meetcha",
+          "aliases": [
+            "MeetCha",
+            "Meet Cha",
+            "Meetcha Bubble Tea"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 1,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Newer Squirrel Hill shop sharing space with Kyo Matcha",
+          "evidence": [
+            {
+              "url": "https://www.pennsylvasia.com/2024/07/",
+              "type": "news",
+              "date": "2024-07-26",
+              "note": "Soft opening at 5864 Forbes Ave; a Craig Street location was announced but not confirmed open"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "I Tea Cafe",
+          "aliases": [
+            "I Tea Café",
+            "iTea Cafe",
+            "i-Tea",
+            "I-Tea Cafe",
+            "ITea"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 1,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Old Shadyside cafe, likely closed",
+          "evidence": [
+            {
+              "url": "https://www.pennsylvasia.com/2013/06/taiwanese-i-tea-cafe-opens-in-shadyside.html",
+              "type": "news",
+              "date": "2013-06",
+              "note": "Cafe at 709 Bellefonte St with 12 bubble tea varieties"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ]
+    },
+    {
+      "id": "daily-20261220-inside-or-carved-on-the-college-of-fine",
+      "q": "Name something inside (or carved on) the College of Fine Arts building",
+      "status": "shipped",
+      "existingPrompt": "Name something inside (or carved on) the College of Fine Arts building",
+      "inclusionRule": "A room, space, fixture, artwork or carving inside or on the facade of the CFA building (not Purnell, not the CFA lawn).",
+      "edgeCases": [
+        "Purnell, Miller ICA and The Frame are different buildings",
+        "Plaster casts are at the Carnegie Museum, not CFA: rejected",
+        "Ceramics, metal and print studios not added: not confirmed to be in CFA"
+      ],
+      "answers": [
+        {
+          "canonical": "School of Architecture",
+          "aliases": [
+            "SoArch",
+            "SoA",
+            "Architecture department",
+            "Architecture",
+            "Architecture office",
+            "SoArch office",
+            "CFA architecture office"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Peer of the School of Art and School of Music answers",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1nu5n2t/comment/niakeam/",
+              "type": "reddit",
+              "date": "2025-10-07",
+              "note": "Student points to the CFA architecture office"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Ellis Gallery",
+          "aliases": [
+            "The Ellis Gallery",
+            "Ellis"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "School of Art insiders know it",
+          "evidence": [
+            {
+              "url": "https://art.cmu.edu/facilities/exhibitions/",
+              "type": "official",
+              "date": "undated",
+              "note": "Ellis Gallery is on the 3rd floor of CFA"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Wood shop",
+          "aliases": [
+            "Woodshop",
+            "CFA woodshop",
+            "Woodworking shop"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Used by art and architecture students",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1bx437c/comment/kyeltjg/",
+              "type": "reddit",
+              "date": "2024-04-07",
+              "note": "CFA has a very nice woodshop; thread 1397v1r says the same"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Roof",
+          "aliases": [
+            "CFA roof",
+            "Rooftop"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Off-limits spot known to architecture students",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1g4r279/",
+              "type": "reddit",
+              "date": "2024-10-16",
+              "note": "Asks how to get to CFA roof; replies and a Sidechat post also mention it"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Elevator",
+          "aliases": [
+            "CFA elevator",
+            "Elevators"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Notoriously sketchy elevator",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/16vr5q4/comment/k2stwpk/",
+              "type": "reddit",
+              "date": "2023-09-30",
+              "note": "CFA elevator gives homicidal vibes; an SoArch story also mentions it breaking"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Stairwells",
+          "aliases": [
+            "Stairs",
+            "Staircase",
+            "North stairwell",
+            "CFA stairs",
+            "Stairwell"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Obvious feature, rarely named",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/n6l7oy/",
+              "type": "reddit",
+              "date": "2021-05-06",
+              "note": "Mentions the north stairwell inside CFA"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Pianos",
+          "aliases": [
+            "Piano",
+            "Upright pianos",
+            "Uprights",
+            "Mezzanine pianos"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Hallway uprights students ask about",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1uofbq1/comment/ovrttqx/",
+              "type": "reddit",
+              "date": "2026-07-05",
+              "note": "Pianos on the mezzanine level of CFA; thread 1af52g1 also"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Exhibitions",
+          "aliases": [
+            "Student exhibitions",
+            "Art shows",
+            "Open Studios",
+            "Installations",
+            "Exhibits"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Great Hall and hallways host shows",
+          "evidence": [
+            {
+              "url": "https://art.cmu.edu/facilities/exhibitions/",
+              "type": "official",
+              "date": "undated",
+              "note": "CFA hallways and foyers can be reserved for student artwork"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Bathrooms",
+          "aliases": [
+            "Mezzanine bathrooms",
+            "Restrooms",
+            "Bathroom"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Minor feature",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/pkn35l/",
+              "type": "reddit",
+              "date": "2021-09-09",
+              "note": "Mentions the mezzanine bathrooms in CFA"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Classrooms",
+          "aliases": [
+            "CFA classrooms",
+            "Classroom"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Generic but true",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1xo4edl/comment/19s6wo40epdxf/",
+              "type": "reddit",
+              "date": "2026-11-05",
+              "note": "CFA classrooms recommended as study spots"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "aliasSuggestions": [
+        {
+          "answer": "Practice rooms",
+          "add": [
+            "Piano rooms"
+          ],
+          "evidence": "https://www.reddit.com/r/cmu/comments/14ag7kx/"
+        }
+      ]
+    },
+    {
+      "id": "daily-20261220-inside-or-part-of-mellon-institute",
+      "q": "Name something inside (or part of) Mellon Institute",
+      "status": "shipped",
+      "existingPrompt": "Name something inside (or part of) Mellon Institute",
+      "inclusionRule": "A room, space, material, architectural feature, occupant or well-known fact about the Mellon Institute building at 4400 Fifth Avenue.",
+      "edgeCases": [
+        "Basement animal or monkey research claims rejected (unverifiable, sensitive)",
+        "Lorenzo's Oil filming counts, like The Dark Knight Rises",
+        "Social room, machine shops and glassblowing are original 1930s features and may be gone"
+      ],
+      "answers": [
+        {
+          "canonical": "NMR facility",
+          "aliases": [
+            "NMR Center",
+            "NMR",
+            "NMR lab",
+            "Nuclear magnetic resonance",
+            "NMR spectrometers"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Chemistry facility in MI",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/chemistry/facilities/nmr/index.html",
+              "type": "official",
+              "date": "undated",
+              "note": "NMR Center is in Mellon Institute room 302 (search summary of official page)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "MRI scanner",
+          "aliases": [
+            "MRI",
+            "BRIDGE Center",
+            "CMU-Pitt BRIDGE Center",
+            "Brain scanner",
+            "Big magnet",
+            "Giant magnet",
+            "Magnet"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Students talk about the big magnet",
+          "evidence": [
+            {
+              "url": "https://magazine.mcs.cmu.edu/2019-issue/mri-scanner/",
+              "type": "official",
+              "date": "2019",
+              "note": "30,000-pound magnet craned into Mellon Institute; thread 17fka0k also mentions MRI"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Dean's office",
+          "aliases": [
+            "MCS Dean's office",
+            "Mellon College of Science",
+            "MCS",
+            "MCS offices"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "MI houses MCS leadership",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Mellon_Institute_of_Industrial_Research",
+              "type": "reference",
+              "date": "undated",
+              "note": "Houses the MCS Office of the Dean"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Bellefield Avenue entrance",
+          "aliases": [
+            "Bellefield entrance",
+            "Side entrance",
+            "Bellefield Ave entrance",
+            "Bellefield"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "The door students actually use",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1hzzb8c/comment/m6tq70w/",
+              "type": "reddit",
+              "date": "2025-01-12",
+              "note": "Use the Bellefield entrance; a second comment agrees"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Lorenzo's Oil",
+          "aliases": [
+            "Lorenzos Oil",
+            "Lorenzo's Oil filming"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Obscure film appearance",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Mellon_Institute_of_Industrial_Research",
+              "type": "reference",
+              "date": "undated",
+              "note": "Lecture hall appears in the 1992 film"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Chemical Landmark plaque",
+          "aliases": [
+            "National Historic Chemical Landmark",
+            "Chemical Landmark",
+            "Historic landmark plaque",
+            "ACS landmark",
+            "Plaque"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Designation few students know",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/mcs/news-events/2023/0310-acs-landmark-anniversary",
+              "type": "official",
+              "date": "2023-03",
+              "note": "Named an ACS National Historic Chemical Landmark"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Machine shop",
+          "aliases": [
+            "Machine shops"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Original building facility",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/mcs/news-events/2023/0310-acs-landmark-anniversary",
+              "type": "official",
+              "date": "2023-03",
+              "note": "Building was built with machine shops"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Glassblowing shop",
+          "aliases": [
+            "Glassblowing",
+            "Glass shop",
+            "Glassblowers",
+            "Glassblowing facilities"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Surprising original facility",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/mcs/news-events/2023/0310-acs-landmark-anniversary",
+              "type": "official",
+              "date": "2023-03",
+              "note": "Building included glassblowing facilities"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Social room",
+          "aliases": [
+            "Pool tables",
+            "Lounge"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Historical room",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/mcs/news-events/2023/0310-acs-landmark-anniversary",
+              "type": "official",
+              "date": "2023-03",
+              "note": "Original social room with pool tables and lounge chairs"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Center for the Neural Basis of Cognition",
+          "aliases": [
+            "CNBC",
+            "Neural Basis of Cognition",
+            "Neuroscience Institute"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Research center insiders know",
+          "evidence": [
+            {
+              "url": "https://cmu.edu/mcs/news-events/2024/1007_center-for-the-neural-basis-of-cognition-anniversary.html",
+              "type": "official",
+              "date": "undated",
+              "note": "CNBC helped establish the BRIDGE center in Mellon Institute (search summary); a LinkedIn capture describes a CNBC workshop there"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Tunnels",
+          "aliases": [
+            "Tunnel",
+            "Underground tunnel",
+            "Underground passage"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Student talk of underground routes",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1av77o4/comment/ksb478u/",
+              "type": "reddit",
+              "date": "2024-03",
+              "note": "Comments ask about and affirm tunnel access; a Sidechat post mentions getting there underground"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Bathrooms",
+          "aliases": [
+            "Restrooms",
+            "Bathroom",
+            "Missing bathrooms"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Quirk: bathrooms skip floors",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1av77o4/comment/kraoib6/",
+              "type": "reddit",
+              "date": "2024-02",
+              "note": "Bathrooms skip every floor"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "aliasSuggestions": [
+        {
+          "answer": "Boardroom",
+          "add": [
+            "Conference room",
+            "Conference rooms"
+          ],
+          "evidence": "https://www.reddit.com/r/cmu/comments/17fka0k/comment/k6aguj7/"
+        },
+        {
+          "answer": "Aluminum elevator doors",
+          "add": [
+            "Elevator",
+            "Elevators",
+            "Freight elevator"
+          ],
+          "evidence": "https://www.reddit.com/r/cmu/comments/1av77o4/comment/kr8prfx/"
+        },
+        {
+          "answer": "Columns",
+          "add": [
+            "Colonnade",
+            "Ionic columns"
+          ],
+          "evidence": "https://en.wikipedia.org/wiki/Mellon_Institute_of_Industrial_Research"
+        }
+      ]
+    },
+    {
+      "id": "daily-20261220-cmu-department-college-or-student-lounge",
+      "q": "Name a CMU department, college or student lounge",
+      "status": "shipped",
+      "existingPrompt": "Name a CMU department, college or student lounge",
+      "inclusionRule": "A lounge at CMU tied to a department, college, student group or residence community that students refer to as a lounge (or an obvious lounge nickname). Off-campus apartment amenity lounges do not count.",
+      "edgeCases": [
+        "\"Schlounge\"/\"Schlag lounge\" is the Hamerschlag House lounge, but the live ECE lounge answer lists \"Schlag lounge\" as an alias; that alias looks wrong and should be removed before this answer ships, otherwise the two collide",
+        "Skyvue and other off-campus apartment lounges rejected"
+      ],
+      "answers": [
+        {
+          "canonical": "Schlounge",
+          "aliases": [
+            "The Schlounge",
+            "Hamerschlag House lounge",
+            "Schlag House lounge"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Well known to Hill first-years, less to others",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/admission/stories/archives/2024/october/finding-my-community-at-carnegie-mellon",
+              "type": "official",
+              "date": "2024-10",
+              "note": "Admission story: the large Hamerschlag House lounge is called the Schlounge; r/cmu comment 2026-06 says the same"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Math lounge",
+          "aliases": [
+            "Math department lounge",
+            "Mathematics lounge",
+            "Math sciences lounge"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Plausible department answer; no source names a math lounge",
+          "evidence": [
+            {
+              "url": "https://sites.google.com/andrew.cmu.edu/cmu-math-club/events/friday-events",
+              "type": "reference",
+              "date": "undated",
+              "note": "Search snippet only: math department holds Friday tea in Wean 6220; the word lounge was not seen"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "INI student lounge",
+          "aliases": [
+            "INI lounge",
+            "Information Networking Institute lounge"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Only INI students use it",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/ini/ini-experience/space.html",
+              "type": "official",
+              "date": "undated",
+              "note": "INI reserves a floor of its Henry Street building as student space (search summary); not described as a lounge"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "aliasSuggestions": [
+        {
+          "answer": "ECE lounge",
+          "add": [
+            "ECE grad lounge",
+            "ECE grad student lounge"
+          ],
+          "evidence": "r/cmu comment 2025-03 (thread 1jk01ui). Also REMOVE alias \"Schlag lounge\": r/cmu 2026-06 (1ugq5he) and the admission story show it means the Hamerschlag House lounge"
+        },
+        {
+          "answer": "Athlete lounge",
+          "add": [
+            "Highmark Athlete lounge",
+            "Highmark lounge"
+          ],
+          "evidence": "Sidechat 2026-10, paraphrased: free drinks in the Highmark athlete lounge"
+        },
+        {
+          "answer": "Architecture lounge",
+          "add": [
+            "SoA grad lounge",
+            "Architecture grad lounge",
+            "Archie grad lounge"
+          ],
+          "evidence": "r/cmu comments 2023-06 (14ag7kx) and 2023-10 (17gvx46)"
+        },
+        {
+          "answer": "Dorm lounge",
+          "add": [
+            "Study lounge",
+            "Floor study lounge"
+          ],
+          "evidence": "Sidechat 2026-09 mentions a study lounge in Donner"
+        }
+      ]
+    },
+    {
+      "id": "daily-20261220-cmu-building-with-a-public-campus-printe",
+      "q": "Name a CMU building with a public campus printer",
+      "status": "shipped",
+      "existingPrompt": "Name a CMU building with a public campus printer",
+      "inclusionRule": "A building with a Computing Services public printer, current or recent.",
+      "edgeCases": [
+        "The official Printer Locations page lists only buildings already in the prompt",
+        "Department, SCS-only and INI-only printers not counted"
+      ],
+      "answers": [],
+      "aliasSuggestions": [
+        {
+          "answer": "College of Fine Arts",
+          "add": [
+            "Fine Arts",
+            "Fine Arts building",
+            "CFA building"
+          ],
+          "evidence": "r/cmu comments call it the printer in fine arts (thread 160iz15)"
+        }
+      ]
+    },
+    {
+      "id": "daily-20261220-reason-cmu-students-drop-a-class",
+      "q": "Name a reason CMU students drop a class",
+      "status": "shipped",
+      "existingPrompt": "Name a reason CMU students drop a class",
+      "inclusionRule": "A reason a student gives, or could plausibly give, for dropping or withdrawing from a CMU course.",
+      "edgeCases": [
+        "Visa full-time minimum is a reason not to drop, so rejected",
+        "Lack of background treated as part of the prerequisite answer (alias suggestion)"
+      ],
+      "answers": [
+        {
+          "canonical": "Move to an easier version of the course",
+          "aliases": [
+            "Switch to an easier class",
+            "Easier version",
+            "Drop down to 15-110",
+            "Drop to 110",
+            "Switch to 110",
+            "Switch levels"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Common 112 to 110 or Concepts moves",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1lxu3es/comment/n2p9qvp/",
+              "type": "reddit",
+              "date": "2025-07",
+              "note": "Commenter dropped 15-112 to 15-110; another (13c8y73/jjfos2r) did the same"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Already have credit for it",
+          "aliases": [
+            "AP credit",
+            "Transfer credit",
+            "Already took it",
+            "Have credit"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Occasional among first-years",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1g6ba3v/",
+              "type": "reddit",
+              "date": "2024-10",
+              "note": "Student dropped 21-122 partly because they already had AP credit"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Over-registered or shopping around",
+          "aliases": [
+            "Shopping classes",
+            "Over-registered",
+            "Just trying it out",
+            "Registered for extra classes"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Real habit, rarely phrased as a reason",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/otlqfo/",
+              "type": "reddit",
+              "date": "2021-07",
+              "note": "Says many over-register and drop in the first two weeks"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Save on tuition by going part-time",
+          "aliases": [
+            "Tuition",
+            "Money",
+            "Save money",
+            "Go part-time",
+            "Part time"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Mostly part-time or final-semester students",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/si77f7/",
+              "type": "reddit",
+              "date": "2022-02",
+              "note": "Student planned to drop courses to become part-time"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Family emergency",
+          "aliases": [
+            "Family issues",
+            "Family reasons",
+            "Personal emergency"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Rare but plausible",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/135zfs5/comment/jimf3oq/",
+              "type": "reddit",
+              "date": "2023-05",
+              "note": "Advisor helped a student drop citing a family emergency"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "aliasSuggestions": [
+        {
+          "answer": "Too much work",
+          "add": [
+            "Focus on other classes",
+            "Other classes"
+          ],
+          "evidence": "r/cmu 2021-10 (q5ydjx): dropped to focus on other core classes"
+        },
+        {
+          "answer": "Bad professor",
+          "add": [
+            "Disorganized class",
+            "Unhelpful office hours"
+          ],
+          "evidence": "r/cmu 2023-04 (12m2pfd): dropped over unstructured lectures and unhelpful OH"
+        },
+        {
+          "answer": "Boring or not interested",
+          "add": [
+            "Not useful",
+            "Not what I expected"
+          ],
+          "evidence": "r/cmu 2021-09 (pqb9zn): course not benefitting them"
+        },
+        {
+          "answer": "Fell below the prerequisite grade",
+          "add": [
+            "Not prepared",
+            "Lack of background",
+            "Underprepared"
+          ],
+          "evidence": "r/cmu comments 1bhlako/kvn5l3g and 1ea14ld/lf4fiuh"
+        }
+      ]
+    },
+    {
+      "id": "daily-20261220-cmu-students-stay-up-all-night-for-besid",
+      "q": "Name something CMU students stay up all night for (besides homework)",
+      "status": "shipped",
+      "existingPrompt": "Name something CMU students stay up all night for (besides homework)",
+      "inclusionRule": "An activity or event, other than homework, that CMU students stay up all or most of the night for.",
+      "edgeCases": [
+        "Exam cramming counted: it is studying, not homework, but the owner may disagree",
+        "Fence guarding already covered by the gem"
+      ],
+      "answers": [
+        {
+          "canonical": "Studying for an exam",
+          "aliases": [
+            "Studying",
+            "Cramming",
+            "Finals",
+            "Midterms",
+            "Exams",
+            "Exam",
+            "Final exam",
+            "Studying for finals"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tryhard",
+          "tierRationale": "Very obvious, though some will read the prompt as excluding it",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1gx2mo1/",
+              "type": "reddit",
+              "date": "2024-11",
+              "note": "Student pulling an all-nighter studying for a midterm; several Sidechat posts about pre-final nights"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Relay For Life",
+          "aliases": [
+            "Relay",
+            "Relay 4 Life"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Historical overnight event on the Cut",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2013/september/sept-19/news-briefs.html",
+              "type": "official",
+              "date": "2013-09",
+              "note": "CMU Relay For Life ran 6 p.m. to 6 a.m. on the Cut (also 2007)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "WRCT overnight radio show",
+          "aliases": [
+            "WRCT",
+            "Radio show",
+            "Radio shift",
+            "DJing"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Few DJs",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/WRCT",
+              "type": "reference",
+              "date": "undated",
+              "note": "Station is student run and airs around the clock; no overnight shift specifically seen"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Poker or card games",
+          "aliases": [
+            "Poker",
+            "Card games",
+            "Cards",
+            "Mahjong",
+            "Board games"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Plausible late-night hangout",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1ufuzdc/comment/otvbyw7/",
+              "type": "reddit",
+              "date": "2026-06",
+              "note": "Comment about late poker in a dorm common area; all-night not stated"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "aliasSuggestions": [
+        {
+          "answer": "Booth build",
+          "add": [
+            "Carnival",
+            "Build week"
+          ],
+          "evidence": "Booth build happens around the clock before Carnival; players may type Carnival"
+        }
+      ]
+    }
+  ]
+}
