@@ -1,0 +1,5348 @@
+{
+  "category": "newq-2026-12-21",
+  "researchedAt": "2026-12-21",
+  "prompts": [
+    {
+      "id": "newq-20261221-name-a-way-to-get-more-time-on-a-cmu-ass",
+      "q": "Name a way to get more time on a CMU assignment, exam or course",
+      "status": "proposed",
+      "inclusionRule": "An official mechanism or common practice that gives a CMU student extra time on graded work: a policy, accommodation, tool feature or request. Reasons or excuses do not count, because a separate prompt covers excuses.",
+      "edgeCases": [
+        "Dropping or withdrawing gives no extra time and is excluded",
+        "Leave of absence is excluded because it is degree-level",
+        "Overlaps in theme with the live 'excuse for a late assignment' prompt, which asks for reasons, not mechanisms. Check with the owner"
+      ],
+      "answers": [
+        {
+          "canonical": "Ask the professor for an extension",
+          "aliases": [
+            "Extension",
+            "Email for an extension",
+            "Ask for an extension",
+            "Get an extension"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "The default move, all over r/cmu.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/",
+              "type": "reddit",
+              "date": "undated",
+              "note": "Many comments on professors who grant extensions and on asking ahead of time"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Use a late day",
+          "aliases": [
+            "Late day",
+            "Late days",
+            "Grace day",
+            "Grace days",
+            "Slip day"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Many CMU courses (18-240, 10-725, CS Academy courses) give a bank of late or grace days.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/",
+              "type": "reddit",
+              "date": "2023-06",
+              "note": "Comments describe 18-240's per-late-day penalty and a PhD course with 28 grace days"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Get ODR accommodations",
+          "aliases": [
+            "ODR",
+            "Disability Resources",
+            "Accommodations",
+            "Extended time",
+            "1.5x time",
+            "Time and a half"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tryhard",
+          "tierRationale": "The Office of Disability Resources grants extended test time.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/disability-resources/",
+              "type": "official",
+              "date": "undated",
+              "note": "r/cmu comments mention 1.5x test-time accommodations"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Take the exam at the Testing Center",
+          "aliases": [
+            "Testing Center",
+            "CMU Testing Center"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Accommodated exams with extra time are given at CMU's Testing Center.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/disability-resources/",
+              "type": "official",
+              "date": "undated",
+              "note": "The Testing Center appears in the live student-support prompt (Testing Center / Exam accommodations)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Take an Incomplete",
+          "aliases": [
+            "Incomplete",
+            "I grade",
+            "Incomplete grade"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "An 'I' grade lets you finish the course work after the semester ends.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/policies/student-and-student-life/grading.html",
+              "type": "official",
+              "date": "undated",
+              "note": "The CMU grading policy defines the Incomplete. r/cmu notes that student-support staff can advocate for one"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Schedule a makeup exam",
+          "aliases": [
+            "Makeup exam",
+            "Make-up exam",
+            "Makeup test",
+            "Reschedule the exam"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Common for illness or conflicts.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/",
+              "type": "reddit",
+              "date": "undated",
+              "note": "Several r/cmu mentions of makeup exams"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Get a note from UHS",
+          "aliases": [
+            "Doctor's note",
+            "UHS note",
+            "Medical note",
+            "Medical documentation"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Students go to UHS when sick and bring documentation to ask for extensions.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/",
+              "type": "reddit",
+              "date": "undated",
+              "note": "Advice: if you get sick, go to UHS and get extensions"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Ask your advisor to advocate",
+          "aliases": [
+            "Advisor",
+            "Academic advisor",
+            "Talk to your advisor"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Advisors contact professors on a student's behalf.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/",
+              "type": "reddit",
+              "date": "undated",
+              "note": "A comment says advisors will advocate for extensions or incompletes without sharing health details"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Go through the Dean of Students office",
+          "aliases": [
+            "Dean of Students",
+            "Student Support Resources",
+            "College liaison",
+            "Office of the Dean of Students"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Student-support case managers contact professors for extensions during crises.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/student-affairs/dean/",
+              "type": "official",
+              "date": "undated",
+              "note": "An r/cmu comment describes support staff talking to professors to arrange extensions"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Get an excused absence",
+          "aliases": [
+            "Excused absence",
+            "Excused"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Excused absences move deadlines, for example during travel delays.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/",
+              "type": "reddit",
+              "date": "2023-01",
+              "note": "A comment suggests asking for travel trouble to count as an excused absence"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Submit late and take the penalty",
+          "aliases": [
+            "Late penalty",
+            "Turn it in late",
+            "Late submission"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Many syllabi let you submit late for a percentage deduction.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/",
+              "type": "reddit",
+              "date": "2023-06",
+              "note": "18-240 deducts about 10% per late day on labs"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Religious observance accommodation",
+          "aliases": [
+            "Religious holiday",
+            "Religious accommodation"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "CMU policy lets students reschedule work for religious observances.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/policies/",
+              "type": "official",
+              "date": "undated",
+              "note": "CMU's policy on accommodating religious observances"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Ask for a final exam conflict reschedule",
+          "aliases": [
+            "Exam conflict",
+            "Conflict exam",
+            "Three finals in a day"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "CMU's final-exam rules may let students reschedule a final when several fall close together. Confirm with the HUB.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/registration/final-exams.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Check the conflict rules"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Official university travel (varsity or conference)",
+          "aliases": [
+            "Varsity travel",
+            "Athlete travel",
+            "University-sponsored travel"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Athletes and conference travelers get deadlines moved.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "undated",
+              "note": "Common student practice or knowledge; no single page (unverified)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Gradescope late window",
+          "aliases": [
+            "Gradescope late submission",
+            "Late due date"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Courses often set a later 'late due date' on Gradescope.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/",
+              "type": "reddit",
+              "date": "undated",
+              "note": "A CMU instructor's comment on late days not being tracked in Gradescope"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Ask the TA for an extension",
+          "aliases": [
+            "TA extension",
+            "Email the TAs",
+            "Course staff extension"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Many big CMU courses route extension requests to TAs or a staff form.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "undated",
+              "note": "Common student practice or knowledge; no single page (unverified)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Autolab grace days",
+          "aliases": [
+            "Autolab extension",
+            "Autolab grace day"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "scotty",
+          "tierRationale": "The gem: the extension system is built into the grader. Autolab, written at CMU for 15-213, has per-course grace days and per-student extensions as built-in features.",
+          "evidence": [
+            {
+              "url": "https://docs.autolabproject.com/",
+              "type": "official",
+              "date": "undated",
+              "note": "Autolab docs describe grace days and instructor-granted extensions. Autolab came out of CMU's 15-213"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ]
+    },
+    {
+      "id": "newq-20261221-name-a-cmu-course-with-a-notoriously-lon",
+      "q": "Name a CMU course with a notoriously long waitlist or that's hard to get into",
+      "status": "proposed",
+      "inclusionRule": "A CMU course (by number, name or nickname) that students describe as filling fast, having a long waitlist, or giving seats to priority groups first.",
+      "edgeCases": [
+        "Courses restricted by major (21-128 for MCS only) count only if students describe the waitlist",
+        "Course numbers need every form (15-445|15445|445)",
+        "Avoid naming instructors",
+        "Ages: re-check every couple of years"
+      ],
+      "answers": [
+        {
+          "canonical": "15-112",
+          "aliases": [
+            "15112",
+            "112",
+            "Fundamentals of Programming"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Incoming students get waitlisted for 112, and the department then makes room.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/",
+              "type": "reddit",
+              "date": "2025-07",
+              "note": "112 fills up, and waitlisted first-years got an email saying all would be accommodated"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Interp",
+          "aliases": [
+            "76-101",
+            "76101",
+            "Interpretation and Argument",
+            "First-year writing",
+            "FYW"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tryhard",
+          "tierRationale": "Popular sections fill, and students say you likely won't get off the waitlist.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/15a9bow/comment/jtjs5a8/",
+              "type": "reddit",
+              "date": "2023-07",
+              "note": "'Interp, chances are you won't make it off the waitlist'"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "15-445",
+          "aliases": [
+            "15445",
+            "445",
+            "Database Systems",
+            "Databases"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "A famously in-demand systems course.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/14wt8ic/",
+              "type": "reddit",
+              "date": "2023-07",
+              "note": "Student just got off the 15-445 waitlist. Another comment calls it more in demand than 15-440"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "15-440",
+          "aliases": [
+            "15440",
+            "440",
+            "Distributed Systems"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "ECE juniors are waitlisted for it.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/140v4qn/comment/jnyr3w4/",
+              "type": "reddit",
+              "date": "2023-06",
+              "note": "Even as a junior, the commenter is on the waitlist for 15-440"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "10-301/10-601",
+          "aliases": [
+            "10-301",
+            "10-601",
+            "10301",
+            "10601",
+            "Intro to ML",
+            "Introduction to Machine Learning"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Huge demand, with master's priority. It is widely said to be hard to get into.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "undated",
+              "note": "Common student practice or knowledge; no single page (unverified)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "11-785",
+          "aliases": [
+            "11785",
+            "785",
+            "Intro to Deep Learning",
+            "Introduction to Deep Learning"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "A deep learning class had 75+ people on its waitlist.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/13hwfg8/comment/jkaha83/",
+              "type": "reddit",
+              "date": "2023-05",
+              "note": "An intermediate deep learning class had 75+ on the waitlist, and all got in"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "05-391",
+          "aliases": [
+            "05391",
+            "DHCS",
+            "Designing Human Centered Software"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "A student was about 50th on the waitlist for a 60-seat class.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/g75u3c/",
+              "type": "reddit",
+              "date": "2020-04",
+              "note": "About 50th on the DHCS waitlist"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "PE courses",
+          "aliases": [
+            "Physical education",
+            "Tennis class",
+            "Squash class",
+            "PE"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Sport courses (tennis, squash) fill as soon as registration opens.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/xhzwpc/",
+              "type": "reddit",
+              "date": "2022-09",
+              "note": "The tennis course waitlist is very long. Another comment says PE courses fill early"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "15-259",
+          "aliases": [
+            "15259",
+            "PnC",
+            "Probability and Computing"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Fills quickly with sophomores, with SCS priority.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/",
+              "type": "reddit",
+              "date": "undated",
+              "note": "PnC 'gets quickly filled up by sophomores, priority to scs'"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "73-102",
+          "aliases": [
+            "73102",
+            "Principles of Microeconomics",
+            "Micro"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Students wait on the micro waitlist.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1625c29/",
+              "type": "reddit",
+              "date": "2023-08",
+              "note": "Microeconomics waitlist not clearing"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "76-108",
+          "aliases": [
+            "76108",
+            "Writing about Data"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Both 8am sections had waitlists.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1e2pbyg/",
+              "type": "reddit",
+              "date": "2024-07",
+              "note": "Waitlists for both 8am sections"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "21-241",
+          "aliases": [
+            "21241",
+            "241",
+            "Matrices",
+            "Matrices and Linear Transformations"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Popular sections have waitlists that don't move.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1hmut34/comment/m4ers1t/",
+              "type": "reddit",
+              "date": "2024-12",
+              "note": "Stuck at 11th on a Matrices section waitlist"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "18-100",
+          "aliases": [
+            "18100",
+            "Intro to ECE",
+            "Introduction to Electrical and Computer Engineering"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Students wait on the intro ECE waitlist.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/nw2en1/",
+              "type": "reddit",
+              "date": "2021-06",
+              "note": "First on the waitlist for intro to ECE"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "10-414",
+          "aliases": [
+            "10414",
+            "Deep Learning Systems"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "26 people were on its waitlist.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1eh4gka/comment/lgngf7m/",
+              "type": "reddit",
+              "date": "2024-08",
+              "note": "'10414 - 26 on waitlist'"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "54-192",
+          "aliases": [
+            "54192",
+            "Acting for non-majors",
+            "Acting Ensemble for non-majors"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Admission is by waitlist, with the instructor contacting students.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/10li635/",
+              "type": "reddit",
+              "date": "2023-01",
+              "note": "Students are told to join the waitlist for 54-192"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Chinese calligraphy",
+          "aliases": [
+            "Calligraphy"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "A student post lists Chinese calligraphy and Chinese culture courses as having huge waitlists.",
+          "evidence": [
+            {
+              "url": "https://www.sidechat.com/",
+              "type": "social",
+              "date": "2026-12",
+              "note": "Sidechat post, paraphrased: a list of gen-ed options, calling calligraphy and Chinese culture huge-waitlist classes"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Master's (6xx) versions of cross-listed courses",
+          "aliases": [
+            "Grad versions",
+            "600-level versions"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "BS students struggle to get into master's sections.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1poccij/comment/nuji0bu/",
+              "type": "reddit",
+              "date": "2025-12",
+              "note": "Says the department has been bad about waitlists for BS students in master's versions of cross-listed classes"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "24-358",
+          "aliases": [
+            "24358",
+            "Culinary Mechanics",
+            "Special Topics in Culinary Mechanics"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "scotty",
+          "tierRationale": "The gem: a MechE course about the mechanics of food, offered only every other spring. About 150 students had taken it in ten years, and students call it super competitive to get into.",
+          "evidence": [
+            {
+              "url": "https://www.meche.engineering.cmu.edu/education/courses/24-358.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Course page for 24-358 Special Topics in Culinary Mechanics"
+            },
+            {
+              "url": "https://engineering.cmu.edu/news-events/news/2023/06/07-culinary-mechanics.html",
+              "type": "official",
+              "date": "2023-06",
+              "note": "About 150 students had taken it since 2013"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/",
+              "type": "reddit",
+              "date": "undated",
+              "note": "Comment: offered every other spring and super competitive to get into, with MechE priority"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ]
+    },
+    {
+      "id": "newq-20261221-name-a-lecture-or-speaker-series-held-at",
+      "q": "Name a lecture or speaker series held at CMU (past or present)",
+      "status": "proposed",
+      "inclusionRule": "A named, recurring lecture, speaker or seminar series hosted on CMU's Pittsburgh campus by the university, a college, a department or a student group.",
+      "edgeCases": [
+        "CMU-Q series (Habermann, Scheines) are excluded under the Pittsburgh-only rule",
+        "Off-campus series (Pittsburgh Arts & Lectures) are excluded",
+        "Last Lecture and Journeys are kept separate: Journeys is the series' renamed form and is the gem. A reviewer may prefer it as an alias",
+        "Club one-offs called just 'Speaker Series' are excluded unless named"
+      ],
+      "answers": [
+        {
+          "canonical": "The Last Lecture series",
+          "aliases": [
+            "Last Lecture",
+            "Last Lecture Series"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Famous because of Randy Pausch's 2007 talk.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/The_Last_Lecture",
+              "type": "reference",
+              "date": "undated",
+              "note": "The series in which Pausch spoke"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "President's Lecture Series",
+          "aliases": [
+            "Presidents Lecture Series",
+            "PLS"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Started by President Farnam Jahanian in 2023 and heavily promoted, with speakers such as Sundar Pichai, Rene Haas and Rahm Emanuel.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/leadership/president/lecture-series/index.html",
+              "type": "official",
+              "date": "2025",
+              "note": "Official series page"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "TEDxCMU",
+          "aliases": [
+            "TEDx CMU",
+            "TEDx"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "A student-run TEDx conference.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2011/4/4/news/ted_x_cmu",
+              "type": "studentPress",
+              "date": "2011-04",
+              "note": "TEDxCMU conference in McConomy"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "University Lecture Series",
+          "aliases": [
+            "ULS"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "A university-wide lecture series, revived in 2018.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/uls/index.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Official ULS site"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "AB Lectures",
+          "aliases": [
+            "Activities Board Lectures",
+            "AB Lecture"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "The Activities Board committee that brings speakers and comedians.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/student-activities/",
+              "type": "social",
+              "date": "undated",
+              "note": "Two corpus mentions of AB Lectures"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "SCS Distinguished Lecture Series",
+          "aliases": [
+            "SCS Distinguished Lecture",
+            "Distinguished Lecture Series"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "The School of Computer Science's flagship talks.",
+          "evidence": [
+            {
+              "url": "https://www.ri.cmu.edu/event/the-teruko-yata-memorial-lecture-in-robotics-boris-sofman/",
+              "type": "official",
+              "date": "2026-04",
+              "note": "An RI talk 'in conjunction with the SCS Distinguished Lecture Series'"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "RI Seminar",
+          "aliases": [
+            "Robotics Institute Seminar",
+            "RI Seminar Series"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "The Robotics Institute's weekly seminar, mentioned more than 100 times in the corpus.",
+          "evidence": [
+            {
+              "url": "https://www.ri.cmu.edu/",
+              "type": "official",
+              "date": "undated",
+              "note": "Recurring RI Seminar talks"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Teruko Yata Memorial Lecture",
+          "aliases": [
+            "Yata Memorial Lecture",
+            "Yata Lecture"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "A named robotics lecture honoring an RI postdoc.",
+          "evidence": [
+            {
+              "url": "https://www.ri.cmu.edu/event/the-teruko-yata-memorial-lecture-in-robotics-boris-sofman/",
+              "type": "official",
+              "date": "2026-04",
+              "note": "Yata Memorial Lecture page"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "W.L. Mellon Speaker Series",
+          "aliases": [
+            "WL Mellon Speaker Series",
+            "Mellon Speaker Series"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Tepper's long-running speaker series.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/tepper/",
+              "type": "official",
+              "date": "undated",
+              "note": "A Tepper video: Manfred Honeck at the W.L. Mellon Speaker Series"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Design Lecture Series",
+          "aliases": [
+            "Design Nexus Speaker Series",
+            "Design Nexus",
+            "School of Design Lecture Series"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "The School of Design's recorded lecture series, renamed Design Nexus.",
+          "evidence": [
+            {
+              "url": "https://design.cmu.edu/",
+              "type": "official",
+              "date": "2026-04",
+              "note": "School of Design videos titled Design Lecture Series and Design Nexus Speaker Series"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Hilliard Family Speaker Series",
+          "aliases": [
+            "Hilliard Speaker Series"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "A Social and Decision Sciences series on behavioral economics.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/dietrich/sds/",
+              "type": "official",
+              "date": "undated",
+              "note": "An event 'as part of the Hilliard Family Speaker Series on Behavioral Economics'"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Deeper Conversations",
+          "aliases": [],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "A CMU conversation series run alongside the President's Lecture Series.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/",
+              "type": "official",
+              "date": "undated",
+              "note": "A CMU news item says a speaker appeared in both the President's Lecture Series and Deeper Conversations"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "CyLab Distinguished Seminar",
+          "aliases": [
+            "CyLab Seminar",
+            "CyLab Seminar Series"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "CyLab's security seminar series.",
+          "evidence": [
+            {
+              "url": "https://www.cylab.cmu.edu/",
+              "type": "official",
+              "date": "undated",
+              "note": "Five corpus mentions"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Margaret Morrison Lecture",
+          "aliases": [
+            "Margaret Morrison Lecture Series"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "A Dietrich history lecture named for Andrew Carnegie's mother.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/dietrich/history/department/margaret-morrison-lecture.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Official page"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Lehoczky Lecture",
+          "aliases": [
+            "Lehoczky Lecture Series"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Started in 2013 to honor former Dietrich dean John Lehoczky.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2013/october/oct7_lehoczkylectureseries.html",
+              "type": "official",
+              "date": "2013-10",
+              "note": "Launch announcement"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Buhl Lecture",
+          "aliases": [
+            "Buhl Lecture in Physics"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "An annual physics public lecture. Scott Aaronson gave it in 2011.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/physics/outreach/buhl-lect.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Physics department page"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Carl and Amy Jones Lecture in Interdisciplinary Science",
+          "aliases": [
+            "Jones Lecture",
+            "Carl & Amy Jones Lecture"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Part of the University Lecture Series.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/125/events.html",
+              "type": "official",
+              "date": "2025",
+              "note": "Listed on CMU's 125th events page"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Journeys",
+          "aliases": [
+            "Journeys lecture series",
+            "Journeys Series"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "scotty",
+          "tierRationale": "The gem: by the time Randy Pausch gave his 'Last Lecture' in 2007, the series had been renamed 'Journeys', so his famous talk was officially a Journeys lecture. The Tartan's events listings name 'Journeys Series' talks.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/The_Last_Lecture",
+              "type": "reference",
+              "date": "undated",
+              "note": "Says the Last Lecture series had been renamed Journeys before Pausch's talk"
+            },
+            {
+              "url": "https://thetartan.org/2007/12/3/news/lecture",
+              "type": "studentPress",
+              "date": "2007-12",
+              "note": "Tartan lecture previews list 'Journeys Series' and 'Journeys Lecture' talks"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ]
+    },
+    {
+      "id": "newq-20261221-name-something-you-can-recycle-compost-o",
+      "q": "Name something you can recycle, compost or donate at CMU (a material, item or program)",
+      "status": "proposed",
+      "inclusionRule": "An item, material or take-back program that CMU's Green Practices office says is accepted for recycling, composting, specialty recycling or reuse/donation on the Pittsburgh campus.",
+      "edgeCases": [
+        "Landfill-only items (coffee cups, plastic bags, Styrofoam, bottle caps) are wrong answers",
+        "Programs (Whatever Drive) and materials are both accepted",
+        "Scotty's Surplus is staff/faculty only and currently offline; still kept as tenured"
+      ],
+      "answers": [
+        {
+          "canonical": "Plastic bottles|Bottles|Water bottles",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "#1 and #2 bottles.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/environment/recycling-waste/what-recycled/index.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Bottles and cans stream"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Cans|Aluminum cans|Soda cans|Steel cans",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Bottles and cans stream.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/environment/recycling-waste/what-recycled/index.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Aluminum and steel cans"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Paper|Mixed paper|Notebooks|Magazines",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Paper stream.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/environment/recycling-waste/what-recycled/index.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Many paper types accepted"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Cardboard|Boxes|Amazon boxes",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tryhard",
+          "tierRationale": "Flattened, next to the paper bins.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/environment/recycling-waste/what-recycled/index.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Flatten cardboard and place it next to the paper bins"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Glass|Glass bottles|Glass jars",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Bottles and cans stream.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/environment/recycling-waste/what-recycled/index.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Glass accepted"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Food scraps|Food waste|Leftover food",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Compost bins at every dining location.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/environment/recycling-waste/food-composting/index.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Meat and dairy accepted, shells not"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Pizza boxes|Pizza box",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "They go in compost, not recycling.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/environment/recycling-waste/food-composting/index.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Pizza boxes go in compost"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Napkins|Paper towels|Paper plates",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Compostable paper.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/environment/recycling-waste/food-composting/index.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Napkins, towels, uncoated paper plates"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Coffee grounds|Tea bags|Coffee filters",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Compost.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/environment/recycling-waste/food-composting/index.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Coffee grounds, filters and tea bags"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Compostable utensils|Compostable cups|BPI-certified plastics|Compostable containers",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Only if labeled compostable or BPI Certified.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/environment/recycling-waste/food-composting/index.html",
+              "type": "official",
+              "date": "undated",
+              "note": "BPI-certified compostable plastics"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Batteries|AA batteries|Alkaline batteries|Rechargeable batteries",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Specialty kiosks and EH&S pickup.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/environment/recycling-waste/what-recycled/index.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Battery Recycling Program"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Electronics|E-waste|Computers|Old laptops",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "CMU Electronic Waste Program.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/environment/recycling-waste/what-recycled/index.html",
+              "type": "official",
+              "date": "undated",
+              "note": "EH&S e-waste pickup for computers and peripherals"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Cell phones|Old phones",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Specialty kiosk e-media.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/environment/recycling-waste/what-recycled/index.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Cell phones at specialty kiosks"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "CDs|DVDs|CDs and DVDs",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "E-media kiosks.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/environment/recycling-waste/what-recycled/index.html",
+              "type": "official",
+              "date": "undated",
+              "note": "CDs and DVDs"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Ink cartridges|Printer cartridges|Toner|Toner cartridges",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "HP prepaid label; toner at the Tepper kiosk.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/environment/recycling-waste/what-recycled/index.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Printer ink cartridges and toner"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Film negatives|Film",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Specialty kiosk.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/environment/recycling-waste/what-recycled/index.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Film negatives"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Furniture|Scotty's Surplus",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Through Scotty's Surplus or Green Practices bulk donation.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/environment/recycling-waste/reuse/index.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Scotty's Surplus reuse exchange"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Move-out donations|The Whatever Drive|Whatever Drive|Clothes|Dorm stuff",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Annual move-out donation drive.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/environment/recycling-waste/reuse/index.html",
+              "type": "official",
+              "date": "undated",
+              "note": "The Whatever Drive"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Scrap metal|Old air conditioners|Mini fridges",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Central scrap metal collection through FMS.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/environment/recycling-waste/what-recycled/index.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Scrap metal; ACs and fridges need refrigerant reclamation"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Aerosol cans|Spray cans",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Empty aerosol cans go in with cans.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/environment/recycling-waste/what-recycled/index.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Including empty aerosol cans"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Wood pallets|Pallets",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Standard 48x48 pallets only.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/environment/recycling-waste/what-recycled/index.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Warehouse pickup"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Athletic shoes|Sneakers|Nike Reuse-A-Shoe|Old running shoes",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "scotty",
+          "tierRationale": "GEM: old sneakers go to Nike's Reuse-A-Shoe program, through only one kiosk, in the Cohon Center Recycling Room. True, odd and almost nobody knows it.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/environment/recycling-waste/what-recycled/index.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Athletic shoes accepted for Nike Reuse-A-Shoe only at the CUC Recycling Room kiosk"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ]
+    },
+    {
+      "id": "newq-20261221-name-a-disease-or-health-problem-cmu-res",
+      "q": "Name a disease or health problem CMU researchers have built a device, treatment or tool for",
+      "status": "proposed",
+      "inclusionRule": "A disease, condition or health problem that a named CMU (Pittsburgh) project, device, algorithm or spinout targets, with a CMU source.",
+      "edgeCases": [
+        "Accept the condition or the device name (e.g. 'heart failure' or 'HeartLander')",
+        "Pitt/UPMC-only projects rejected",
+        "COVID and flu both count through Delphi forecasting"
+      ],
+      "answers": [
+        {
+          "canonical": "Heart disease|Heart failure|Heart|3D printed heart|FRESH heart|HeartLander",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "FRESH bioprinted heart parts (Feinberg lab); HeartLander heart robot.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/bme/",
+              "type": "official",
+              "date": "2019",
+              "note": "FRESH bioprinting of heart components, well publicized"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Cancer|Early cancer detection|Urine cancer test",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "ARPA-H at-home urine cancer screening.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2026/january/inside-cmus-push-to-transform-treatment-for-cancer-organ-failure-and-chronic-disease",
+              "type": "official",
+              "date": "2026-01",
+              "note": "Up to $26.7M from ARPA-H"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "COVID-19|COVID|Coronavirus|COVIDcast",
+          "aliases": [],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tryhard",
+          "tierRationale": "Delphi group's COVIDcast forecasting.",
+          "evidence": [
+            {
+              "url": "https://delphi.cmu.edu/",
+              "type": "official",
+              "date": "2020",
+              "note": "Delphi epidemic forecasting"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Kidney failure|Kidney disease|Kidney exchange",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Sandholm's kidney exchange matching algorithm.",
+          "evidence": [
+            {
+              "url": "https://www.cs.cmu.edu/~sandholm/",
+              "type": "official",
+              "date": "undated",
+              "note": "Kidney exchange algorithms used by UNOS"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Type 2 diabetes|Diabetes|Obesity|ROGUE",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "ROGUE 'living pharmacy' implant.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2024/october/cmu-led-project-to-fight-obesity-type-2-diabetes-receives-arpa-h-backing",
+              "type": "official",
+              "date": "2024-10",
+              "note": "Up to $34.9M ARPA-H"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Paralysis|Spinal cord injury|Mind-controlled robotic arm",
+          "aliases": [],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Bin He's noninvasive BCI robotic arm.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/bme/",
+              "type": "official",
+              "date": "2019",
+              "note": "Noninvasive BCI arm control (from memory)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Epilepsy|Seizures",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "3D nanoprinted brain electrode arrays.",
+          "evidence": [
+            {
+              "url": "https://news.pantheon.cmu.edu/stories/archives/2022/october/researchers-nanoprint-electrodes-for-customized-treatments-of-disease",
+              "type": "official",
+              "date": "2022-10",
+              "note": "Custom electrode arrays for epilepsy"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Stroke",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Same electrode-array work, aimed at limb function lost to stroke.",
+          "evidence": [
+            {
+              "url": "https://news.pantheon.cmu.edu/stories/archives/2022/october/researchers-nanoprint-electrodes-for-customized-treatments-of-disease",
+              "type": "official",
+              "date": "2022-10",
+              "note": "Limb function loss due to stroke"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Lung disease|Chronic lung disease|Artificial lung|COPD",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "scotty",
+          "tierRationale": "GEM: a wearable, portable artificial lung from the CMU spinoff Advanced Respiratory Technologies, so lung patients aren't tied to a hospital bed. Official CMU source.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2026/september/how-new-artificial-lung-technology-could-change-the-game-for-chronic-lung-disease",
+              "type": "official",
+              "date": "2026-09",
+              "note": "Portable artificial lung"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Liver failure|Liver disease|Bioprinted liver",
+          "aliases": [],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Bioprinted liver project.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2026/january/inside-cmus-push-to-transform-treatment-for-cancer-organ-failure-and-chronic-disease",
+              "type": "official",
+              "date": "2026-01",
+              "note": "Acute liver failure"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Blindness|Visual impairment|NavCog",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "NavCog navigation app for blind users (Asakawa).",
+          "evidence": [
+            {
+              "url": "https://www.cs.cmu.edu/",
+              "type": "official",
+              "date": "undated",
+              "note": "NavCog (already a live answer in the medicine prompt)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Flu|Influenza|Flu forecasting",
+          "aliases": [],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Delphi's flu forecasts won the CDC FluSight challenges.",
+          "evidence": [
+            {
+              "url": "https://delphi.cmu.edu/",
+              "type": "official",
+              "date": "undated",
+              "note": "Delphi flu forecasting"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Sickle cell disease|Sickle cell pain",
+          "aliases": [],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Sossena Wood's research on sickle cell pain.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/ni/",
+              "type": "official",
+              "date": "2026",
+              "note": "Neuroscience Institute story on sickle cell pain research"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Antibiotic resistance|Superbugs|Drug-resistant bacteria",
+          "aliases": [],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "CMU researchers found a vulnerability in resistant bacteria.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/",
+              "type": "official",
+              "date": "2026",
+              "note": "CMU news on an antimicrobial resistance vulnerability"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Fetal oxygen|C-section|Fetal distress",
+          "aliases": [],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Kainerstorfer team's ARPA-H award aimed at unnecessary C-sections.",
+          "evidence": [
+            {
+              "url": "https://www.instagram.com/",
+              "type": "social",
+              "date": "2026",
+              "note": "CMU BME Instagram post on an ARPA-H award related to C-section births"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Hand tremor|Tremor|Micron",
+          "aliases": [],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Riviere's Micron tremor-canceling microsurgery tool.",
+          "evidence": [
+            {
+              "url": "https://www.ri.cmu.edu/",
+              "type": "reference",
+              "date": "undated",
+              "note": "RI Surgical Mechatronics Lab (from memory)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Air pollution exposure|Asthma|Speck",
+          "aliases": [],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Speck home air monitor from the CREATE Lab.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/",
+              "type": "studentPress",
+              "date": "undated",
+              "note": "Tartan: Speck debuted at SXSW and tracks home air quality"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ]
+    },
+    {
+      "id": "newq-20261221-name-a-cmu-showcase-expo-or-demo-day-whe",
+      "q": "Name a CMU showcase, expo or demo day where students show off something they built",
+      "status": "proposed",
+      "inclusionRule": "A recurring or notable CMU (Pittsburgh) event where students present built projects, art, research or performances to an audience (showcases, expos, festivals, demo days, thesis shows, competitions with public demos).",
+      "edgeCases": [
+        "Feiyue Robotics showcase rejected (high schoolers)",
+        "Spring Carnival Booth counts (built and shown on Midway)",
+        "Concerts without a built or created project (Collage Concert) are borderline; left out"
+      ],
+      "answers": [
+        {
+          "canonical": "Booth|Spring Carnival Booth|Midway",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Student organizations build and show booths on Midway.",
+          "evidence": [
+            {
+              "url": "https://cmu.edu/engage/alumni/events/campus/spring-carnival/highlights.html",
+              "type": "official",
+              "date": "2026-04",
+              "note": "Booth results"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Meeting of the Minds|MOTM|Undergraduate Research Symposium",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Annual undergrad research symposium.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/uro/",
+              "type": "official",
+              "date": "undated",
+              "note": "Undergraduate Research Office's annual symposium"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "15-112 Term Project Showcase|112 TP showcase|Term project showcase|TP Showcase",
+          "aliases": [],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tryhard",
+          "tierRationale": "The 15-112 term project demos and showcase are widely known among CS students.",
+          "evidence": [
+            {
+              "url": "https://www.cs.cmu.edu/~112/",
+              "type": "official",
+              "date": "undated",
+              "note": "15-112 term project (showcase from student lore)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Build18",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "ECE's build festival, ending in a showcase in Wiegand Gym.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/",
+              "type": "studentPress",
+              "date": "undated",
+              "note": "Tartan editorial: Build18 showcased 74 student teams"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "TartanHacks|Hackathon demos",
+          "aliases": [],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "ScottyLabs hackathon ending in demos and judging.",
+          "evidence": [
+            {
+              "url": "https://tartanhacks.com/",
+              "type": "official",
+              "date": "undated",
+              "note": "ScottyLabs' annual hackathon"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Engineering Design Expo|MechE Design Expo|Mechanical engineering showcase|Design Expo",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "MechE capstone and design showcase.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/",
+              "type": "studentPress",
+              "date": "undated",
+              "note": "Tartan: a fold-out toaster and other projects won awards at the mechanical engineering showcase"
+            },
+            {
+              "url": "https://www.youtube.com/",
+              "type": "official",
+              "date": "2022-03",
+              "note": "CMU Engineering video of students at the design expo"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Lunar Gala",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Student fashion show of designers' garments.",
+          "evidence": [
+            {
+              "url": "https://www.lunargala.org/",
+              "type": "official",
+              "date": "undated",
+              "note": "Annual student-run fashion show"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "BVW Festival|Building Virtual Worlds Festival|BVW Show",
+          "aliases": [],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "ETC's public show of Building Virtual Worlds projects.",
+          "evidence": [
+            {
+              "url": "https://www.etc.cmu.edu/",
+              "type": "official",
+              "date": "undated",
+              "note": "Annual BVW show of student virtual worlds"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Mobot|Mobot race",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Mobile robot race at Carnival. Students run robots they built.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/",
+              "type": "studentPress",
+              "date": "undated",
+              "note": "Tartan Mobot coverage, including the exhibition division"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Drama Senior Showcase|Senior Showcase|Drama Showcase",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Senior acting and music theater showcase.",
+          "evidence": [
+            {
+              "url": "https://www.youtube.com/watch?v=9QFL6q35A8I",
+              "type": "official",
+              "date": "2016-01",
+              "note": "CMU Drama Showcase 2016 video"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Architecture Thesis Exhibition|Architecture thesis show|Final review",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Shown at the Miller ICA.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/",
+              "type": "studentPress",
+              "date": "2019-04",
+              "note": "Tartan calendar: CMU School of Architecture Thesis Exhibition reception at Miller ICA"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "MFA Thesis Exhibition|BFA Senior Exhibition|Senior art show|Thesis show",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "School of Art thesis shows.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/",
+              "type": "studentPress",
+              "date": "undated",
+              "note": "Tartan review of an MFA final thesis exhibition"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "E-Week Tech Showcase|Tech Showcase|Engineers Week",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Showcase added to E-Week events.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/",
+              "type": "studentPress",
+              "date": "undated",
+              "note": "Tartan: the Tech Showcase celebrates engineering research and technologies"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Data Privacy Day",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Annual event showing CMU privacy research.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/",
+              "type": "studentPress",
+              "date": "undated",
+              "note": "Tartan: CMU hosted its seventh annual Data Privacy Day"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Demo day|Swartz Center demo day|Incubator demo day|Pitch night",
+          "aliases": [],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "A student venture incubator ends with a demo-day pitch.",
+          "evidence": [
+            {
+              "url": "https://www.instagram.com/",
+              "type": "social",
+              "date": "2025-09",
+              "note": "Instagram post: incubator teams get a mentor and a chance to pitch at demo day"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "McGinnis Venture Competition|McGinnis",
+          "aliases": [],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Swartz Center startup competition.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/swartz-center-for-entrepreneurship/",
+              "type": "official",
+              "date": "undated",
+              "note": "Annual venture competition"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "ECE Capstone Demo|18-500 demo|Capstone Design Expo|Capstone showcase",
+          "aliases": [],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "ECE capstone public demo day.",
+          "evidence": [
+            {
+              "url": "https://course.ece.cmu.edu/~ece500/",
+              "type": "official",
+              "date": "undated",
+              "note": "18-500 capstone final demos"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "IDeATe Showcase|IDeATe Exhibition|IDeATe final show",
+          "aliases": [],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "End-of-semester IDeATe course exhibitions.",
+          "evidence": [
+            {
+              "url": "https://ideate.cmu.edu/",
+              "type": "official",
+              "date": "undated",
+              "note": "IDeATe course showcases"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Draft Week Showcase|NFL Draft Week Showcase|Powering the Future of Sport",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "scotty",
+          "tierRationale": "GEM: for the 2026 NFL Draft in Pittsburgh, CMU students demoed robots and sports analytics to NFL Commissioner Roger Goodell at the Robotics Innovation Center. True, delightful and almost unknown.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/",
+              "type": "official",
+              "date": "2026-04",
+              "note": "CMU coverage: CMSAC students demoed at 'Powering the Future of Sport: A Draft Week Showcase' on April 22, 2026, to Roger Goodell and President Jahanian"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ]
+    },
+    {
+      "id": "newq-20261221-name-a-cmu-building-with-a-single-user-r",
+      "q": "Name a CMU building with a single-user restroom",
+      "status": "proposed",
+      "inclusionRule": "Any building listed on CMU Facilities Management's single-user restroom page (academic, administrative or housing).",
+      "edgeCases": [
+        "Wean only has single-user on floor 4 but still counts",
+        "Baker and Porter are listed as Baker-Porter Hall; accept either",
+        "Off-campus CMU leases (Bakery Square) count since FMS lists them"
+      ],
+      "answers": [
+        {
+          "canonical": "Cohon University Center",
+          "aliases": [
+            "CUC",
+            "UC",
+            "University Center"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Listed (Lower Level, Floor 1).",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/fms/restrooms",
+              "type": "official",
+              "date": "undated",
+              "note": "FMS single-user restroom list"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Gates Hillman Center",
+          "aliases": [
+            "Gates",
+            "GHC"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Listed (Floors 4, 5).",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/fms/restrooms",
+              "type": "official",
+              "date": "undated",
+              "note": "FMS list"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Hunt Library",
+          "aliases": [
+            "Hunt"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Listed.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/fms/restrooms",
+              "type": "official",
+              "date": "undated",
+              "note": "FMS list"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Tepper Quad",
+          "aliases": [
+            "Tepper"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Listed (Floors 1-5).",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/fms/restrooms",
+              "type": "official",
+              "date": "undated",
+              "note": "FMS list"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Highmark Center",
+          "aliases": [
+            "Highmark"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Listed.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/fms/restrooms",
+              "type": "official",
+              "date": "undated",
+              "note": "FMS list"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Wean Hall",
+          "aliases": [
+            "Wean"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Listed (Floor 4).",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/fms/restrooms",
+              "type": "official",
+              "date": "undated",
+              "note": "FMS list"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Doherty Hall",
+          "aliases": [
+            "Doherty"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Listed.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/fms/restrooms",
+              "type": "official",
+              "date": "undated",
+              "note": "FMS list"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Baker-Porter Hall",
+          "aliases": [
+            "Baker",
+            "Porter",
+            "Baker Hall",
+            "Porter Hall"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Listed.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/fms/restrooms",
+              "type": "official",
+              "date": "undated",
+              "note": "FMS list"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "College of Fine Arts",
+          "aliases": [
+            "CFA"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Listed.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/fms/restrooms",
+              "type": "official",
+              "date": "undated",
+              "note": "FMS list"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Morewood Gardens",
+          "aliases": [
+            "Morewood"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Listed (housing).",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/fms/restrooms",
+              "type": "official",
+              "date": "undated",
+              "note": "FMS list"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Purnell Center for the Arts",
+          "aliases": [
+            "Purnell"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Listed.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/fms/restrooms",
+              "type": "official",
+              "date": "undated",
+              "note": "FMS list"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Margaret Morrison Carnegie Hall",
+          "aliases": [
+            "Margaret Morrison",
+            "Maggie Mo",
+            "MM"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Listed.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/fms/restrooms",
+              "type": "official",
+              "date": "undated",
+              "note": "FMS list"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Hamerschlag Hall",
+          "aliases": [
+            "Hamerschlag",
+            "Schlag"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Listed.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/fms/restrooms",
+              "type": "official",
+              "date": "undated",
+              "note": "FMS list"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Newell-Simon Hall",
+          "aliases": [
+            "NSH"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Listed.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/fms/restrooms",
+              "type": "official",
+              "date": "undated",
+              "note": "FMS list"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Scaife Hall",
+          "aliases": [
+            "Scaife"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Listed.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/fms/restrooms",
+              "type": "official",
+              "date": "undated",
+              "note": "FMS list"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Mellon Institute",
+          "aliases": [
+            "MI"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Listed.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/fms/restrooms",
+              "type": "official",
+              "date": "undated",
+              "note": "FMS list"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "TCS Hall",
+          "aliases": [
+            "TCS"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Listed.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/fms/restrooms",
+              "type": "official",
+              "date": "undated",
+              "note": "FMS list"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Warner Hall",
+          "aliases": [
+            "Warner"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Listed.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/fms/restrooms",
+              "type": "official",
+              "date": "undated",
+              "note": "FMS list"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Ansys Hall",
+          "aliases": [
+            "Ansys"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Listed.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/fms/restrooms",
+              "type": "official",
+              "date": "undated",
+              "note": "FMS list"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Hamburg Hall",
+          "aliases": [
+            "Hamburg"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Listed.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/fms/restrooms",
+              "type": "official",
+              "date": "undated",
+              "note": "FMS list"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Hall of the Arts",
+          "aliases": [
+            "HOA"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Listed.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/fms/restrooms",
+              "type": "official",
+              "date": "undated",
+              "note": "FMS list"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Cyert Hall",
+          "aliases": [
+            "Cyert"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Listed.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/fms/restrooms",
+              "type": "official",
+              "date": "undated",
+              "note": "FMS list"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Alumni House",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Listed.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/fms/restrooms",
+              "type": "official",
+              "date": "undated",
+              "note": "FMS list"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Bakery Square",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "CMU space at Bakery Square listed (Floor 4).",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/fms/restrooms",
+              "type": "official",
+              "date": "undated",
+              "note": "FMS list"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Robotics Innovation Center",
+          "aliases": [
+            "RIC"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Listed.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/fms/restrooms",
+              "type": "official",
+              "date": "undated",
+              "note": "FMS list"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "National Robotics Engineering Center",
+          "aliases": [
+            "NREC"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Listed.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/fms/restrooms",
+              "type": "official",
+              "date": "undated",
+              "note": "FMS list"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Landscape Support Facility",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "scotty",
+          "tierRationale": "Gem: the grounds-crew building is on the official single-user restroom list; almost no student knows it exists.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/fms/restrooms",
+              "type": "official",
+              "date": "undated",
+              "note": "FMS list: Landscape Support Facility, Floors 1-2"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ]
+    },
+    {
+      "id": "newq-20261221-name-a-place-on-or-near-cmu-s-campus-to-",
+      "q": "Name a place on or near CMU's campus to pray, meditate or reflect",
+      "status": "proposed",
+      "inclusionRule": "A CMU-designated prayer, meditation, reflection or wellbeing space, or a house of worship/faith center within walking distance (Oakland, Squirrel Hill edge, Shadyside) that CMU students use.",
+      "edgeCases": [
+        "Far temples (Penn Hills, Monroeville) excluded",
+        "Pitt's Heinz Chapel counts as near campus",
+        "Ablution stations are part of prayer spaces, not separate answers"
+      ],
+      "answers": [
+        {
+          "canonical": "CUC Prayer Room",
+          "aliases": [
+            "Prayer room",
+            "UC prayer room",
+            "Cohon prayer room"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Multi-denominational 24-hour prayer room on the Cohon Center lower level with ablution area.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cohon-university-center/center-facilities/prayer-room/index.html",
+              "type": "official",
+              "date": "undated",
+              "note": "CUC prayer room page"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Heinz Memorial Chapel",
+          "aliases": [
+            "Heinz Chapel"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Pitt's landmark chapel a short walk from CMU.",
+          "evidence": [
+            {
+              "url": "https://www.chapel.pitt.edu/",
+              "type": "official",
+              "date": "undated",
+              "note": "Heinz Memorial Chapel, Oakland"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Schenley Park",
+          "aliases": [
+            "Schenley"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "CMU wellbeing page suggests a walk in Schenley Park for reflection.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/wellbeing/wellbeing-spaces/index.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Suggests a walk in Schenley Park"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Wright-Rogal Chapel",
+          "aliases": [
+            "Rogal Chapel",
+            "CUC chapel"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Prayer space on the Cohon Center's first floor.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/wellbeing/wellbeing-spaces/index.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Wright-Rogal Chapel, first floor of Cohon Center"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Highmark contemplation nooks",
+          "aliases": [
+            "Contemplation nooks",
+            "Highmark nooks"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Four semi-private nooks on Highmark Center's first floor.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/wellbeing/wellbeing-spaces/index.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Contemplation Nooks"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Interfaith Room",
+          "aliases": [
+            "Highmark interfaith room"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Space for spiritual practice and learning (Highmark Center).",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/wellbeing/resources/religious-spiritual/index.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Interfaith Room photo caption"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Mindfulness Room",
+          "aliases": [
+            "West Wing mindfulness room"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "West Wing ground floor room with yoga mats and meditation pillows.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/wellbeing/wellbeing-spaces/mindfulness-room.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Mindfulness Room page"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Hillel Jewish University Center",
+          "aliases": [
+            "Hillel",
+            "Hillel JUC",
+            "JUC"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Hillel JUC on Forbes Ave in Oakland serves CMU and Pitt.",
+          "evidence": [
+            {
+              "url": "https://hillelpgh.org/",
+              "type": "official",
+              "date": "undated",
+              "note": "Hillel JUC Pittsburgh"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Chabad House on Campus",
+          "aliases": [
+            "Chabad",
+            "Chabad CMU"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Chabad lit the menorah on campus with Hillel; Chabad house serves CMU students.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/wellbeing/resources/religious-spiritual/index.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Chabad and Hillel Chanukah menorah lighting"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Islamic Center of Pittsburgh",
+          "aliases": [
+            "ICP",
+            "Oakland mosque"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Mosque on Bates St in Oakland used for Jumu'ah by Muslim students.",
+          "evidence": [
+            {
+              "url": "https://www.icp-pgh.org/",
+              "type": "reference",
+              "date": "undated",
+              "note": "Islamic Center of Pittsburgh, Oakland"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Ryan Catholic Newman Center",
+          "aliases": [
+            "Newman Center",
+            "Newman"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Catholic campus ministry center in Oakland serving Pitt and CMU.",
+          "evidence": [
+            {
+              "url": "https://www.pittsburghoratory.org/",
+              "type": "reference",
+              "date": "undated",
+              "note": "Pittsburgh Oratory / Ryan Catholic Newman Center"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "St. Paul Cathedral",
+          "aliases": [
+            "Saint Paul Cathedral",
+            "St. Paul's"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Catholic cathedral on Fifth Ave in Oakland, walking distance.",
+          "evidence": [
+            {
+              "url": "https://www.stpaulpgh.org/",
+              "type": "reference",
+              "date": "undated",
+              "note": "St. Paul Cathedral, Oakland"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Rodef Shalom",
+          "aliases": [
+            "Rodef Shalom Congregation"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Reform synagogue on Fifth Ave near campus.",
+          "evidence": [
+            {
+              "url": "https://www.rodefshalom.org/",
+              "type": "reference",
+              "date": "undated",
+              "note": "Rodef Shalom, Fifth Ave"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Posner green roof and walking maze",
+          "aliases": [
+            "Posner green roof",
+            "Walking maze",
+            "Labyrinth"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Rooftop garden between Posner Hall and CFA listed as a wellbeing space.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/wellbeing/wellbeing-spaces/index.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Posner Center's Green Roof & Walking Maze"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Fifth Avenue Commons wellness room",
+          "aliases": [
+            "Fifth Ave Commons wellness room"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Wellness room in Fifth Avenue Commons.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/wellbeing/wellbeing-spaces/index.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Fifth Ave Commons wellness room"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Well-Being Lab",
+          "aliases": [
+            "Wellbeing Lab"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Highmark Center wellbeing space.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/wellbeing/wellbeing-spaces/index.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Well-Being Lab"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Kraus Campo",
+          "aliases": [
+            "Campo"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Quiet garden between CFA and Tepper/Posner, cited by students as an iconic contemplative spot.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1f9uirt/comment/llu25zd/",
+              "type": "reddit",
+              "date": "2024-09",
+              "note": "Named as an iconic campus place"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Reflection Garden",
+          "aliases": [
+            "Reflective Garden"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "scotty",
+          "tierRationale": "Gem: a little-known garden tucked next to the tennis courts, officially listed as a CMU reflection space.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/wellbeing/wellbeing-spaces/index.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Reflection Garden next to the tennis courts"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ]
+    },
+    {
+      "id": "newq-20261221-name-a-spot-on-or-near-cmu-with-a-great-",
+      "q": "Name a spot on or near CMU with a great view (of campus, the skyline or a sunset)",
+      "status": "proposed",
+      "inclusionRule": "A specific campus spot, or a Pittsburgh lookout CMU students go to, recommended for its view.",
+      "edgeCases": [
+        "Overlaps 'something on a roof' prompt only where a terrace is the view spot",
+        "Generic 'any rooftop' excluded",
+        "Pitt's Cathedral of Learning counts as near"
+      ],
+      "answers": [
+        {
+          "canonical": "Mount Washington",
+          "aliases": [
+            "Mt. Washington",
+            "Mt Washington",
+            "Grandview Overlook",
+            "Grandview Avenue"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Students recommend late-night skyline trips up Mt. Washington.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1f9uirt/comment/llqa54g/",
+              "type": "reddit",
+              "date": "2024-09",
+              "note": "Skyline photos from Mt Washington, seconded"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Cathedral of Learning",
+          "aliases": [
+            "Cathedral",
+            "Cathy",
+            "Cathedral 35th floor"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Upper floors (34-35) give a view over CMU; multiple r/cmu mentions.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1fioesg/comment/lnipvxg/",
+              "type": "reddit",
+              "date": "2024-09",
+              "note": "Floor 35 has a nice view"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Flagstaff Hill",
+          "aliases": [
+            "Flagstaff"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Schenley Park hill beside campus, known for sunsets/movies.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/",
+              "type": "reddit",
+              "date": "2025-07",
+              "note": "Flagstaff Hill mentioned as a gathering spot"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Overlook Drive",
+          "aliases": [
+            "Schenley Overlook",
+            "Schenley Park overlook"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Schenley Park road with views, named in r/cmu.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/",
+              "type": "reddit",
+              "date": "2024-02",
+              "note": "The entirety of Overlook Drive starting at the pool"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Duquesne Incline",
+          "aliases": [
+            "Incline",
+            "The incline"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Free incline sunset outing proposed for CMU international students.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/",
+              "type": "reddit",
+              "date": "2025",
+              "note": "CultureConnect proposal lists incline sunset"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "West End Overlook",
+          "aliases": [],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Recommended Pittsburgh view in an r/cmu comment.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/",
+              "type": "reddit",
+              "date": "2025",
+              "note": "Listed with Phipps, Strip, museums"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Scaife Hall balcony",
+          "aliases": [
+            "Scaife balcony",
+            "Scaife"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Top answer in a 'any balconies?' thread; also named for views with Scott Hall.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1fioesg/comment/lnin78m/",
+              "type": "reddit",
+              "date": "2024-09",
+              "note": "The one next to Scaife Hall"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Gates 6th floor balcony",
+          "aliases": [
+            "Gates balcony",
+            "Gates 6"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Balcony on Gates 6.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1fioesg/comment/lniop19/",
+              "type": "reddit",
+              "date": "2024-09",
+              "note": "The one on gates 6"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Tepper Quad back terrace",
+          "aliases": [
+            "Back of Tepper",
+            "Tepper terrace",
+            "Tepper"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Back side of Tepper suggested for a view.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1fioesg/comment/lniprj3/",
+              "type": "reddit",
+              "date": "2024-09",
+              "note": "Back side of Tepper"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Roberts Hall back balcony",
+          "aliases": [
+            "Roberts Hall",
+            "Roberts"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Backside of Roberts Hall suggested in the balcony thread.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1fioesg/comment/lniq3a7/",
+              "type": "reddit",
+              "date": "2024-09",
+              "note": "Backside of Robert's hall"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Scott Hall",
+          "aliases": [
+            "Scott"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Two separate comments praise Scott Hall's windows/view.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1695njl/comment/jz53r33/",
+              "type": "reddit",
+              "date": "2023-09",
+              "note": "Next to Scott Hall has a really nice view"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "CUC windows over Gesling Stadium",
+          "aliases": [
+            "UC windows",
+            "Cohon Center windows"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Windows overlooking the football field in the Cohon Center.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1j07hl1/comment/mfcrag3/",
+              "type": "reddit",
+              "date": "2025-02",
+              "note": "Windows that overlook the football field"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Monongahela Incline",
+          "aliases": [
+            "Mon Incline"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Pittsburgh's other incline, cheaper with a student bus pass.",
+          "evidence": [
+            {
+              "url": "https://www.visitpittsburgh.com/",
+              "type": "reference",
+              "date": "undated",
+              "note": "Pittsburgh incline"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Point State Park",
+          "aliases": [
+            "The Point",
+            "Point Park fountain"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Downtown riverfront view; common student outing.",
+          "evidence": [
+            {
+              "url": "https://www.visitpittsburgh.com/",
+              "type": "reference",
+              "date": "undated",
+              "note": "Point State Park"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Posner green roof",
+          "aliases": [
+            "Posner roof",
+            "Walking maze"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Rooftop garden between Posner and CFA (official wellbeing space).",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/wellbeing/wellbeing-spaces/index.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Posner green roof & walking maze"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Highland Park Reservoir",
+          "aliases": [
+            "Highland Park"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Popular sunset walk in the East End.",
+          "evidence": [
+            {
+              "url": "https://www.visitpittsburgh.com/",
+              "type": "reference",
+              "date": "undated",
+              "note": "Highland Park"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Sunset behind Warner Hall",
+          "aliases": [
+            "Warner Hall",
+            "Warner",
+            "Warner sunset"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "scotty",
+          "tierRationale": "Gem: two separate r/cmu photo posts (2025 and 2026) titled 'Sunset behind Warner'; a campus-specific view few would name.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1icerwt/",
+              "type": "reddit",
+              "date": "2025-01",
+              "note": "Photo post: Sunset behind Warner (72 upvotes)"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1tcp13p/",
+              "type": "reddit",
+              "date": "2026-05",
+              "note": "Second photo post with same title"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ]
+    }
+  ]
+}
