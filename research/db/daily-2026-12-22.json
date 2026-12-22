@@ -1,0 +1,4036 @@
+{
+  "category": "daily-2026-12-22",
+  "researchedAt": "2026-12-22",
+  "prompts": [
+    {
+      "id": "daily-20261222-name-a-fee-or-charge-cmu-students-pay-on",
+      "q": "Name a fee or charge CMU students pay (on the bill or around campus)",
+      "status": "shipped",
+      "existingPrompt": "Name a fee or charge CMU students pay (on the bill or around campus)",
+      "inclusionRule": "A fee, deposit or charge a CMU Pittsburgh student pays to the university or routinely pays around campus because of student life.",
+      "edgeCases": [
+        "Interest on an unpaid balance is treated as an alias of the late payment fee",
+        "Application fees count: every student paid one to get in",
+        "Transcript and apostille fees are registrar charges, so they count"
+      ],
+      "answers": [
+        {
+          "canonical": "Housing cancellation fee",
+          "aliases": [
+            "Cancellation fee",
+            "Housing contract cancellation",
+            "Contract release fee",
+            "Housing release fee"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Housing charges $400 (fall or full year) or $200 (spring) to release a resident from the contract. Only students who leave housing meet it.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/housing/resident-services/cancellations.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Housing Services: an approved cancellation still carries a $400/$200 non-refundable cancellation fee"
+            },
+            {
+              "url": "https://www.cmu.edu/housing/our-communities/rates-and-fees/index.html",
+              "type": "official",
+              "date": "2026",
+              "note": "The rates page lists the $400 or $200 Housing Cancellation Fee"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Payment plan enrollment fee",
+          "aliases": [
+            "Nelnet fee",
+            "Payment plan fee",
+            "Monthly payment plan fee",
+            "Nelnet"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "The Nelnet semester payment plan has a $45 enrollment fee each term. Families on the plan know it; most students never see it.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/sfs/billing/payments/monthly-plan/",
+              "type": "official",
+              "date": "2026",
+              "note": "Student Financial Services: semester payment plans carry a $45 enrollment fee"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/vvrh5a/",
+              "type": "reddit",
+              "date": "2022-07",
+              "note": "A student asks whether the Nelnet monthly payment plan fee is worth it"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Application fee",
+          "aliases": [
+            "App fee",
+            "Admissions application fee",
+            "Grad application fee"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 2,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Every student paid one to apply. Tepper and Heinz advertise fee waivers, and students on r/cmu complain about wasting it.",
+          "evidence": [
+            {
+              "url": "https://www.instagram.com/",
+              "type": "social",
+              "date": "2026-12",
+              "note": "Tepper posts advertise an automatic application fee waiver for MBA, MSBA and MSM applicants"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/re6700/",
+              "type": "reddit",
+              "date": "2021-12",
+              "note": "A prospective MS ECE student does not want to throw the application fee away"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Transcript fee",
+          "aliases": [
+            "Transcript",
+            "Official transcript fee",
+            "Paying for transcripts"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Official transcripts are ordered through the Registrar for a fee. A Sidechat post complains about paying for transcripts after paying tuition.",
+          "evidence": [
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-09",
+              "note": "A student complains about having to pay for transcripts and textbooks on top of tuition"
+            },
+            {
+              "url": "https://www.cmu.edu/hub/registrar/student-records/transcripts",
+              "type": "official",
+              "date": "2026",
+              "note": "Registrar page for requesting official transcripts"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Textbooks",
+          "aliases": [
+            "Textbook",
+            "Books",
+            "Course materials",
+            "Textbook costs"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Not on the bill, but a cost students pay around campus. Students complain about it and ask which books classes need.",
+          "evidence": [
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-09",
+              "note": "A student complains about paying for textbooks after already paying for school"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1eu1yt4/",
+              "type": "reddit",
+              "date": "2024-08",
+              "note": "A student asks which textbooks two MechE courses use"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Greek dues",
+          "aliases": [
+            "Sorority dues",
+            "Fraternity dues",
+            "Frat dues",
+            "Dues",
+            "Chapter dues",
+            "Greek life dues"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Joining a fraternity or sorority means paying dues. Students ask about the cost before rushing.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/wjqhnh/",
+              "type": "reddit",
+              "date": "2022-08",
+              "note": "A low-income student asks about sorority fees before joining"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Private music lesson fee",
+          "aliases": [
+            "Music lessons",
+            "Lesson fee",
+            "Private lessons",
+            "Bagpipe lessons"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "The School of Music charges non-majors a fee for private instruction (voice, instruments, even bagpipes), priced by lesson length.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/127zt5t/comment/jehj7ai/",
+              "type": "reddit",
+              "date": "2023-04",
+              "note": "Quotes the course description: private lessons in instruments, voice and bagpipes carry a fee based on lesson length"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Study abroad program fee",
+          "aliases": [
+            "Study abroad fee",
+            "Program fee",
+            "Exchange program fee",
+            "ISP fee"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Some study-abroad programs add a program fee on top of CMU tuition; ChemE advertised covering the ISP fee for some students.",
+          "evidence": [
+            {
+              "url": "https://www.instagram.com/",
+              "type": "social",
+              "date": "2026-12",
+              "note": "A department post says it will cover the roughly 2,200 euro ISP program fee for selected students"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Notary or apostille fee",
+          "aliases": [
+            "Apostille fee",
+            "Notary fee",
+            "Apostille"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "The Registrar charges $20 per copy to notarize documents for an apostille. Mostly international students and grads need it.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/registrar/student-records/transcripts",
+              "type": "official",
+              "date": "2026",
+              "note": "Registrar: apostille requests need a $20-per-copy check for the notary fee"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "aliasSuggestions": [
+        {
+          "answer": "Late payment fee",
+          "alias": "Interest on unpaid balance"
+        },
+        {
+          "answer": "Late payment fee",
+          "alias": "Finance charge"
+        },
+        {
+          "answer": "Enrollment deposit",
+          "alias": "Acceptance fee"
+        }
+      ]
+    },
+    {
+      "id": "daily-20261222-name-a-place-to-park-a-car-at-or-near-cm",
+      "q": "Name a place to park a car at or near CMU (a lot, garage or kind of spot)",
+      "status": "shipped",
+      "existingPrompt": "Name a place to park a car at or near CMU (a lot, garage or kind of spot)",
+      "inclusionRule": "A specific lot, garage, street or kind of spot where CMU students, staff or visitors park, on campus or within normal commuting distance.",
+      "edgeCases": [
+        "Overlook Drive, the Schenley pool lot and the Bob O'Connor golf course are spots in Schenley Park, so they go in as alias suggestions",
+        "Specific residential streets (Wilkins, Northumberland, Murdoch) are left as part of street parking or Squirrel Hill"
+      ],
+      "answers": [
+        {
+          "canonical": "Squirrel Hill and take the bus",
+          "aliases": [
+            "Squirrel Hill",
+            "Park in Squirrel Hill",
+            "Park and ride the 61",
+            "Squirrel Hill street parking"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 6,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "A standard r/cmu tip: park free on a Squirrel Hill side street and ride the 61 in on your CMU ID.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1533h3n/comment/jshomvi/",
+              "type": "reddit",
+              "date": "2023-07",
+              "note": "Advises skipping a permit, parking in Squirrel Hill and taking the bus"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1grewix/comment/lxfv24m/",
+              "type": "reddit",
+              "date": "2024-11",
+              "note": "A former employee parked in Squirrel Hill and bused in"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1lceep0/comment/my2f8do/",
+              "type": "reddit",
+              "date": "2025-06",
+              "note": "Parks on a Squirrel Hill side street and takes the bus to avoid a permit"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Mehrabian CIC Garage",
+          "aliases": [
+            "CIC garage",
+            "CIC",
+            "Collaborative Innovation Center garage",
+            "Mehrabian garage",
+            "Mehrabian CIC"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "The garage under the Collaborative Innovation Center on Forbes, listed by CMU among its parking facilities.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/commencement/parking/index.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Commencement parking lists the Mehrabian CIC Garage"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/zqh7qp/",
+              "type": "reddit",
+              "date": "2022-12",
+              "note": "A student asks about getting a permit for the CIC garage for EV charging"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Beeler Street",
+          "aliases": [
+            "Beeler",
+            "Beeler St",
+            "Forbes and Beeler"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 4,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "A zoned residential street right next to campus. Students hunt for permits or driveway spots there, and get ticketed.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/15r353l/",
+              "type": "reddit",
+              "date": "2023-08",
+              "note": "An incoming grad student wants to park on Beeler"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1kkfkg1/comment/mrz9itl/",
+              "type": "reddit",
+              "date": "2025-05",
+              "note": "Warns that Beeler is zoned and you will be ticketed or towed"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1v2niq2/",
+              "type": "reddit",
+              "date": "2026-07",
+              "note": "A student looks to rent a driveway or garage spot off Beeler and Forbes"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Carnegie Museum lot",
+          "aliases": [
+            "Carnegie Museum garage",
+            "Museum lot",
+            "Carnegie Museum parking",
+            "Museum garage"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "The Carnegie Museums lot on Forbes, a few minutes' walk from CFA.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/15nl275/comment/jvn7cr3/",
+              "type": "reddit",
+              "date": "2023-08",
+              "note": "Suggests parking at the Carnegie Museum lot"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "TCS Hall lot",
+          "aliases": [
+            "TCS lot",
+            "TCS Hall parking",
+            "Tata lot"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "A surface lot by TCS Hall on Forbes, at the east end of campus.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/15nl275/comment/jvxod0y/",
+              "type": "reddit",
+              "date": "2023-08",
+              "note": "Mentions a parking lot outside TCS Hall"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Warner Hall lot",
+          "aliases": [
+            "Warner lot",
+            "Warner Hall parking"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "A small lot by Warner Hall, between Cyert and Gates.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1jbbwqp/",
+              "type": "reddit",
+              "date": "2025-03",
+              "note": "A student mentions the Warner Hall lot between Cyert and Gates"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "aliasSuggestions": [
+        {
+          "answer": "Schenley Park",
+          "alias": "Overlook Drive"
+        },
+        {
+          "answer": "Schenley Park",
+          "alias": "Schenley pool lot"
+        },
+        {
+          "answer": "Schenley Park",
+          "alias": "Bob O'Connor Golf Course"
+        },
+        {
+          "answer": "Schenley Park",
+          "alias": "Schenley Oval"
+        },
+        {
+          "answer": "Tepper Quad Garage",
+          "alias": "Tepper Building Garage"
+        }
+      ]
+    },
+    {
+      "id": "daily-20261222-name-something-cmu-students-complain-abo",
+      "q": "Name something CMU students complain about with campus dining",
+      "status": "shipped",
+      "existingPrompt": "Name something CMU students complain about with campus dining",
+      "inclusionRule": "A complaint CMU students actually make about CMU Dining Services food, prices, policies, locations or experience.",
+      "edgeCases": [
+        "Raw or undercooked food is separate from food poisoning, which is about getting sick",
+        "Unhealthy options are separate from dietary-restriction options"
+      ],
+      "answers": [
+        {
+          "canonical": "Raw or undercooked food",
+          "aliases": [
+            "Raw chicken",
+            "Undercooked",
+            "Undercooked food",
+            "Uncooked rice",
+            "Raw food"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 2,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Students post about raw chicken at El Gallo, undercooked rice in an Ola Ola bowl and undercooked curry at Taste of India.",
+          "evidence": [
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-03",
+              "note": "A student says El Gallo served raw chicken"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-10",
+              "note": "A student complains about uncooked rice and cold fries in an Ola Ola bowl"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/mqc94n/",
+              "type": "reddit",
+              "date": "2021-04",
+              "note": "A post warns about undercooked chicken curry at Taste of India"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Unhealthy food",
+          "aliases": [
+            "Unhealthy",
+            "No healthy options",
+            "Not healthy",
+            "Not enough vegetables",
+            "Healthy options",
+            "Too much fried food"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 1,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "A steady complaint: campus food is unhealthy and short on vegetables. A Student Senate survey found requests for more vegetables and salads.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1ix9tcr/comment/memligf/",
+              "type": "reddit",
+              "date": "2025-02",
+              "note": "Says all the food on campus is unhealthy"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2025-10",
+              "note": "Asks where on campus you can get both protein and vegetables"
+            },
+            {
+              "url": "https://thetartan.org/",
+              "type": "studentPress",
+              "date": "2022-04",
+              "note": "The Tartan reports Senate survey requests for more vegetables and salads were six times more common than requests for buffet dining"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Cold food",
+          "aliases": [
+            "Food is cold",
+            "Cold fries",
+            "Cold",
+            "Lukewarm food"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Cold fries and lukewarm food after waiting for a mobile order.",
+          "evidence": [
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-10",
+              "note": "A student complains their fries were cold"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Bland food",
+          "aliases": [
+            "Bland",
+            "No flavor",
+            "Tasteless",
+            "Flavorless",
+            "Too salty"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Students call some dishes bland, or say others are oversalted.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/f2ojdx/",
+              "type": "reddit",
+              "date": "2020-02",
+              "note": "A review calls a campus chicken dish incredibly bland"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-10",
+              "note": "A student bit into a mouthful of salt in a bowl"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Plastic containers and waste",
+          "aliases": [
+            "Plastic",
+            "Plastic bowls",
+            "Plastic utensils",
+            "Waste",
+            "Microplastics",
+            "Not sustainable"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Students object to single-use plastic, for example when Rev Noodle switched to plastic bowls.",
+          "evidence": [
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-09",
+              "note": "A student complains that Rev Noodle switched to plastic bowls"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/le1lf4/",
+              "type": "reddit",
+              "date": "2021-02",
+              "note": "Asks whether dining uses plastic utensils, worried about sustainability"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "No microwaves",
+          "aliases": [
+            "Microwaves removed",
+            "No microwave",
+            "Microwave"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Students who bring their own food complain the UC microwave was removed.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/ph5j7x/",
+              "type": "reddit",
+              "date": "2021-09",
+              "note": "A post asks where the microwaves went after the one in the UC poolside eating area was removed"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Card reader down",
+          "aliases": [
+            "Card reader",
+            "Card reader is down",
+            "ID not working",
+            "Can't pay with DineXtra"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Some spots that take DineXtra have a card reader that is often down.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1tqmbut/comment/oomnncn/",
+              "type": "reddit",
+              "date": "2026-05",
+              "note": "Says the card reader at a spot that takes DineXtra is down about half the time"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "aliasSuggestions": []
+    },
+    {
+      "id": "daily-20261222-name-something-at-cmu-with-an-animal-in",
+      "q": "Name something at CMU with an animal in its name",
+      "status": "shipped",
+      "existingPrompt": "Name something at CMU with an animal in its name",
+      "inclusionRule": "Something at or closely tied to CMU (a place, room, course mascot, robot, team, tradition or nearby landmark students use) with a real or mythical animal in its name.",
+      "edgeCases": [
+        "Mythical animals count (Dragon Runner is already live), so the Griffin School counts",
+        "Buggy names count only for famous record-holders",
+        "Squirrel Hill is a neighbourhood next to campus where many students live, so it counts at the general-student level",
+        "Excluded: Duolingo's owl (CMU tie-in), a Greek tradition with an animal name (one chapter only), and temporary photo booths"
+      ],
+      "answers": [
+        {
+          "canonical": "Griffin School of Computer Science",
+          "aliases": [
+            "Griffin School",
+            "Kenneth C. Griffin School of Computer Science",
+            "Griffin"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 8,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "SCS was renamed the Kenneth C. Griffin School of Computer Science in 2026. A griffin is a mythical eagle-lion, so it is the clever answer.",
+          "evidence": [
+            {
+              "url": "https://www.instagram.com/",
+              "type": "social",
+              "date": "2026-09",
+              "note": "SCS announces it is now the Kenneth C. Griffin School of Computer Science"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1xxql0g/",
+              "type": "reddit",
+              "date": "2026-11",
+              "note": "A post from an SCS assistant dean names the Kenneth C. Griffin School of Computer Science"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Squirrel Hill",
+          "aliases": [
+            "Squirrel Hill North",
+            "Squirrel Hill South",
+            "Squirrel"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 300,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "The neighbourhood next to campus where many upperclassmen and grads live, served by the 61 buses.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/12c29cp/comment/jfksfof/",
+              "type": "reddit",
+              "date": "2023-04",
+              "note": "A grad student says Squirrel Hill South is full of CMU students"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Panther Hollow",
+          "aliases": [
+            "Panther Hollow Lake",
+            "Panther Hollow Road",
+            "Panther Hollow Bridge",
+            "Panther"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 4,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "The ravine and lake in Schenley Park on campus's western edge; CMU has long planned a bridge across it.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/17ugpq2/comment/k93ir7q/",
+              "type": "reddit",
+              "date": "2023-11",
+              "note": "Asks what happened to the promised bridge across Panther Hollow"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1lz5ssw/comment/n2zaooh/",
+              "type": "reddit",
+              "date": "2025-07",
+              "note": "Recommends a walk through Schenley to Panther Hollow Lake"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Donner Fishbowl",
+          "aliases": [
+            "Fishbowl",
+            "Donner fishbowl",
+            "The fishbowl"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 2,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "The glass-walled study room in Donner Hall that students call the fishbowl.",
+          "evidence": [
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2025-12",
+              "note": "A student asks whether a senior studying in the Donner fishbowl is weird"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026-10",
+              "note": "A separate post mentions someone eating cookie dough in the Donner fishbowl"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "CHIMP robot",
+          "aliases": [
+            "CHIMP",
+            "Tartan Rescue CHIMP",
+            "CMU Highly Intelligent Mobile Platform"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Tartan Rescue's humanoid robot for the DARPA Robotics Challenge (third place in the 2015 finals).",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/DARPA_Robotics_Challenge",
+              "type": "reference",
+              "date": "2015",
+              "note": "The DARPA Robotics Challenge finals results list the Tartan Rescue CHIMP (CMU Highly Intelligent Mobile Platform) in third place"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Scarab lunar rover",
+          "aliases": [
+            "Scarab",
+            "Scarab rover"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "A Robotics Institute lunar rover prototype named after the beetle, built to drill for lunar ice.",
+          "evidence": [
+            {
+              "url": "https://www.ri.cmu.edu/",
+              "type": "official",
+              "date": "2008",
+              "note": "The Robotics Institute developed the Scarab lunar rover with NASA"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Kingfisher buggy",
+          "aliases": [
+            "Kingfisher",
+            "CIA Kingfisher"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 4,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "A CIA buggy that raced in the 2026 finals; buggy fans know the famous buggy names.",
+          "evidence": [
+            {
+              "url": "https://www.youtube.com/@cmubuggy",
+              "type": "social",
+              "date": "2026-04",
+              "note": "Raceday 2026 men's finals heats list CIA A in Kingfisher"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "aliasSuggestions": [
+        {
+          "answer": "Giant Eagle Auditorium",
+          "alias": "Giant Eagle Supermarket"
+        }
+      ]
+    },
+    {
+      "id": "daily-20261222-name-a-reason-cmu-students-email-a-profe",
+      "q": "Name a reason CMU students email a professor",
+      "status": "shipped",
+      "existingPrompt": "Name a reason CMU students email a professor",
+      "inclusionRule": "A real reason a CMU student sends an email to a professor or instructor.",
+      "edgeCases": [
+        "After-the-fact late submissions are separate from asking for an extension in advance",
+        "RA positions go in as an alias suggestion for joining a research lab"
+      ],
+      "answers": [
+        {
+          "canonical": "Ask them to be my PhD advisor",
+          "aliases": [
+            "PhD advisor",
+            "Advisor",
+            "PhD admissions",
+            "Ask to be my advisor",
+            "Thesis advisor"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 5,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Prospective and first-year PhD and MS-thesis students email professors to ask whether they will advise them.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/14tbxen/comment/jr469bo/",
+              "type": "reddit",
+              "date": "2023-07",
+              "note": "On reaching out to professors who might want to work with you as a grad applicant"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1xivic2/",
+              "type": "reddit",
+              "date": "2026-10",
+              "note": "A student asks whether to email professors to ask if they will advise them"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1ci5ri0/comment/l276g3f/",
+              "type": "reddit",
+              "date": "2024-05",
+              "note": "Asks whether emailing professors about a thesis helps"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Struggling in the class",
+          "aliases": [
+            "Falling behind",
+            "Struggling",
+            "Overwhelmed",
+            "Discuss my performance",
+            "Failing the class"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 4,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "r/cmu advice: if you are falling behind or overwhelmed, email the professor right away to talk it through.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1iwuwmc/comment/meiva3v/",
+              "type": "reddit",
+              "date": "2025-02",
+              "note": "Advises emailing the professor for a meeting to discuss performance"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1pkavhr/comment/ntk1hdu/",
+              "type": "reddit",
+              "date": "2025-12",
+              "note": "Advises explaining you are worried and asking what you can do"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1vgx3ro/comment/p2x3pil/",
+              "type": "reddit",
+              "date": "2026-08",
+              "note": "Advises emailing the professor when overwhelmed rather than cheating"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Forgot to submit an assignment",
+          "aliases": [
+            "Forgot to submit",
+            "Late submission",
+            "Missed the deadline",
+            "Submitted the wrong file"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "After a missed submission, students email asking if late work can still be accepted.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1panfya/",
+              "type": "reddit",
+              "date": "2025-11",
+              "note": "A student emailed the professor after discovering they never submitted an assignment"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Request an incomplete grade",
+          "aliases": [
+            "Incomplete",
+            "Incomplete grade",
+            "I grade",
+            "Take an incomplete"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 2,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "CMU lets an instructor give an Incomplete when a student cannot finish for reasons beyond their control; it starts with asking the instructor.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/jylnvu/",
+              "type": "reddit",
+              "date": "2020-11",
+              "note": "Asks about getting an Incomplete and quotes CMU grading policy"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/17heywu/comment/k75gkl8/",
+              "type": "reddit",
+              "date": "2023-10",
+              "note": "Says advocates can help arrange extensions or incomplete grades"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Ask about the background needed for the class",
+          "aliases": [
+            "Prerequisites",
+            "Is the class right for me",
+            "Background for the course",
+            "Expected background"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 2,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Before registering, students email to ask what background a course expects or whether it suits non-majors.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1324q3z/comment/ji31hvx/",
+              "type": "reddit",
+              "date": "2023-04",
+              "note": "Suggests emailing the professor about the expected background for a class"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1fgxjd4/comment/lnfazt1/",
+              "type": "reddit",
+              "date": "2024-09",
+              "note": "Suggests emailing art professors about classes for non-majors"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Family emergency",
+          "aliases": [
+            "Family emergency",
+            "Personal emergency",
+            "Family crisis",
+            "Death in the family",
+            "Funeral"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Students email to explain absences or late work after a family crisis.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/rdecuf/",
+              "type": "reddit",
+              "date": "2021-12",
+              "note": "A student who had family crises emailed their professor about the final grade"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Class time conflict",
+          "aliases": [
+            "Two classes at the same time",
+            "Overlapping classes",
+            "Alternate attendance",
+            "Schedule conflict"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Students taking two courses that overlap email both instructors to ask about alternate attendance.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/17wsn7x/",
+              "type": "reddit",
+              "date": "2023-11",
+              "note": "A student plans to email the professors of two overlapping courses to ask about alternate attendance"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Ask when the final is",
+          "aliases": [
+            "Final exam date",
+            "Exam date",
+            "When is the final",
+            "Final exam schedule"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Before booking flights home, students email to ask when the final or last class is.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1fz3cih/comment/lr6vsgh/",
+              "type": "reddit",
+              "date": "2024-10",
+              "note": "A student emailed professors to ask for final exam dates"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Ask which textbook to buy",
+          "aliases": [
+            "Textbook",
+            "Which textbook",
+            "Required textbook",
+            "Book for the class"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Before the semester, students email to find out which textbook a course uses.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1eu1yt4/",
+              "type": "reddit",
+              "date": "2024-08",
+              "note": "A student emailed MechE professors to ask which textbooks two courses use"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Ask them to post the slides",
+          "aliases": [
+            "Slides",
+            "Lecture slides",
+            "Upload the slides",
+            "Lecture recording",
+            "Recording"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Students email to ask that slides or recordings be posted on Canvas.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1yf9x62/",
+              "type": "reddit",
+              "date": "2026-12",
+              "note": "Says students had to keep asking instructors to upload the slides to Canvas"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "aliasSuggestions": [
+        {
+          "answer": "Ask to join their research lab",
+          "alias": "RA position"
+        },
+        {
+          "answer": "Ask to join their research lab",
+          "alias": "RAship"
+        },
+        {
+          "answer": "Regrade request",
+          "alias": "Missing grade"
+        },
+        {
+          "answer": "Ask about final grade or a grade bump",
+          "alias": "Ask how I did on the final"
+        }
+      ]
+    },
+    {
+      "id": "daily-20261222-name-a-cmu-group-with-a-greek-letter-nam",
+      "q": "Name a CMU group with a Greek-letter name that isn't a social fraternity or sorority (past or present)",
+      "status": "shipped",
+      "existingPrompt": "Name a CMU group with a Greek-letter name that isn't a social fraternity or sorority (past or present)",
+      "inclusionRule": "A CMU chapter of an honor society, professional, service, music or religious group whose name is Greek letters, active now or in the past; social fraternities and sororities (IFC, Panhellenic, MGC, NPHC) do not count.",
+      "edgeCases": [
+        "Delta Kappa Alpha rejected: the only corpus mention is a USC chapter",
+        "Theta Tau rejected: a Sidechat post says CMU has no Theta Tau or engineering fraternity",
+        "Mortar Board left out: CMU had a chapter but its name is not Greek letters"
+      ],
+      "answers": [
+        {
+          "canonical": "Beta Gamma Sigma",
+          "aliases": [
+            "BGS"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Tepper's business honor society. Business students know it; few others would think of it, like Omicron Delta Epsilon next to it on the list.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/tepper/news/stories/2025/april/undergraduate-honors-societies-2025.html",
+              "type": "official",
+              "date": "2025-04",
+              "note": "Tepper inducted undergraduates into Beta Gamma Sigma and Omicron Delta Epsilon at its Honors Student Reception"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/rnxshr/",
+              "type": "reddit",
+              "date": "2021-12",
+              "note": "A CMU student asks about the stole sent to Beta Gamma Sigma inductees"
+            },
+            {
+              "url": "https://www.instagram.com/cmupike/p/DXem83oDrid/",
+              "type": "instagram",
+              "date": "2026-04",
+              "note": "A fraternity post congratulates a member on induction into Beta Gamma Sigma (business)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Phi Alpha Theta",
+          "aliases": [
+            "PAT"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "The history honor society (Upsilon-Kappa chapter, est. 1973). Only history majors and minors meet it.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/dietrich/history/news-old/2017/phi-alpha-theta.html",
+              "type": "official",
+              "date": "2017",
+              "note": "Ten students inducted; CMU's chapter, Upsilon-Kappa, was established in 1973"
+            },
+            {
+              "url": "https://www.cmu.edu/dietrich/news/news-stories/2016/phi-alpha-theta.html",
+              "type": "official",
+              "date": "2016",
+              "note": "Eight history majors and minors inducted into Phi Alpha Theta"
+            },
+            {
+              "url": "https://thetartan.org/2009/3/23/news/elections",
+              "type": "studentPress",
+              "date": "2009-03",
+              "note": "A student government candidate lists Phi Alpha Theta History Honor Society among his activities"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "aliasSuggestions": []
+    },
+    {
+      "id": "daily-20261222-name-a-device-cmu-students-hook-up-to-cm",
+      "q": "Name a device CMU students hook up to CMU-DEVICE (the Wi-Fi for game consoles, TVs and gadgets)",
+      "status": "shipped",
+      "existingPrompt": "Name a device CMU students hook up to CMU-DEVICE (the Wi-Fi for game consoles, TVs and gadgets)",
+      "inclusionRule": "A kind of device a CMU student would register on CMU-DEVICE: something that needs Wi-Fi but cannot do the CMU-SECURE web/SSO login.",
+      "edgeCases": [
+        "Tablets, phones and laptops rejected: CMU's CMU-DEVICE page says they are not meant for this network and should use CMU-SECURE",
+        "Steam Deck kept as unverified even though it has a browser: students with handheld PCs may still use it the way Switch owners do"
+      ],
+      "answers": [
+        {
+          "canonical": "Smart home hub",
+          "aliases": [
+            "SmartThings",
+            "Samsung SmartThings",
+            "Hubitat",
+            "Home hub",
+            "Smart home system"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "CMU's own page lists smart home systems among CMU-DEVICE examples, but students rarely bring a hub.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/computing/services/endpoint/network-access/wireless/how-to/cmudevice.html",
+              "type": "official",
+              "date": "2026",
+              "note": "CMU-DEVICE is for gaming consoles, smart TVs, media players, digital assistants and smart home systems"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "3D printer",
+          "aliases": [
+            "Bambu Lab",
+            "Bambu printer",
+            "Bambu A1",
+            "Prusa",
+            "Wireless 3D printer"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Bambu-style printers need plain Wi-Fi and have no browser; a student was selling a Bambu Lab A1 on Sidechat. Rare in dorms.",
+          "evidence": [
+            {
+              "url": "https://sidechat.app/",
+              "type": "sidechat",
+              "date": "2026-10",
+              "note": "A student offers their year-old Bambu Lab A1 3D printer for sale (paraphrased)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Nintendo 3DS",
+          "aliases": [
+            "3DS",
+            "Nintendo DS",
+            "DS",
+            "2DS",
+            "New 3DS"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "An older Nintendo handheld with Wi-Fi but no SSO login. A campus confessions page post asks who still has a 3DS for StreetPass.",
+          "evidence": [
+            {
+              "url": "https://www.instagram.com/storiesofcmu/p/Dd7lApYGWHX/",
+              "type": "instagram",
+              "date": "2026-10",
+              "note": "A submitted post asks whether anyone on campus has a 3DS to StreetPass"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Steam Deck",
+          "aliases": [
+            "Steam Deck OLED",
+            "ROG Ally",
+            "Handheld gaming PC"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "A handheld gaming PC some students bring; it has a browser, so many would use CMU-SECURE, which makes it a less obvious answer.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2022/2/28/scitech/videogames",
+              "type": "studentPress",
+              "date": "2022-02",
+              "note": "The Tartan covers the Steam Deck launch; it says nothing about the campus network"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Security camera",
+          "aliases": [
+            "Wyze cam",
+            "Wyze",
+            "Ring camera",
+            "Blink camera",
+            "Pet camera",
+            "Wi-Fi camera"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Headless Wi-Fi cameras fit CMU's definition of a headless device; uncommon in dorms.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/computing/services/endpoint/network-access/wireless/how-to/cmudevice.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Headless devices (no screen, need Wi-Fi) belong on CMU-DEVICE; cameras are not named"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Digital photo frame",
+          "aliases": [
+            "Aura frame",
+            "Skylight frame",
+            "Smart photo frame",
+            "Wi-Fi photo frame"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "A gift-from-home gadget that only works on Wi-Fi and has no browser.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/computing/services/endpoint/network-access/wireless/how-to/cmudevice.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Fits the page's 'headless device' category; not named"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Smart air purifier",
+          "aliases": [
+            "Air purifier",
+            "Levoit",
+            "Coway",
+            "Smart humidifier",
+            "Smart fan"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Wi-Fi appliances like Levoit purifiers need a plain network; a deep cut.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/computing/services/endpoint/network-access/wireless/how-to/cmudevice.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Fits the page's smart home / headless device category; not named"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "aliasSuggestions": [
+        {
+          "answer": "Amazon Echo",
+          "alias": "Echo Show"
+        },
+        {
+          "answer": "Google Home",
+          "alias": "Nest Hub"
+        },
+        {
+          "answer": "Nintendo Switch",
+          "alias": "Switch Lite"
+        }
+      ]
+    },
+    {
+      "id": "daily-20261222-name-a-place-to-get-coffee-on-cmu-s-camp",
+      "q": "Name a place to get coffee on CMU's campus (past or present)",
+      "status": "shipped",
+      "existingPrompt": "Name a place to get coffee on CMU's campus (past or present)",
+      "inclusionRule": "A place on CMU's Pittsburgh campus where students can get coffee (cafe, cart, convenience store or free coffee spot), current or past.",
+      "edgeCases": [
+        "Starbucks on Craig Street rejected: off campus",
+        "Capital Grains (Tepper, 2023) left out: no source says it serves coffee",
+        "Merrill Hall coffee shop rejected: Central Michigan"
+      ],
+      "answers": [
+        {
+          "canonical": "The Exchange",
+          "aliases": [
+            "Exchange",
+            "Exchange Pop-Up Cafe",
+            "The Exchange Pop-Up Café"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 3,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "A Tepper/Posner cafe that The Tartan in 2019 called one of the most popular dining options on campus; it gave out free small coffee during Grad Week 2021.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2011/8/21/pillbox/caffeine_campus",
+              "type": "studentPress",
+              "date": "2011-08",
+              "note": "Lists The Exchange among CMU's 11 coffee venues"
+            },
+            {
+              "url": "https://thetartan.org/2019/9/16/news/pop-up",
+              "type": "studentPress",
+              "date": "2019-09",
+              "note": "The Exchange Pop-Up Cafe moved under the Purnell portico while its Posner Hall home was renovated"
+            },
+            {
+              "url": "https://thetartan.org/2021/4/5/pillbox/eventcalendar",
+              "type": "studentPress",
+              "date": "2021-04",
+              "note": "The Exchange offered a free small coffee during Graduate Student Appreciation Week"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Entropy+",
+          "aliases": [
+            "Entropy",
+            "Entropy Plus"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 3,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Everyone knows Entropy as the UC convenience store, but few think of it for coffee. The Tartan lists it as a coffee venue and it gave out free coffee in 2021.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2011/8/21/pillbox/caffeine_campus",
+              "type": "studentPress",
+              "date": "2011-08",
+              "note": "Entropy+ is one of the 11 coffee venues and one of the few open every day"
+            },
+            {
+              "url": "https://thetartan.org/2021/4/5/pillbox/eventcalendar",
+              "type": "studentPress",
+              "date": "2021-04",
+              "note": "Entropy+: free small coffee 8 a.m. to 6 p.m."
+            },
+            {
+              "url": "https://thetartan.org/2009/2/23/forum/dining",
+              "type": "studentPress",
+              "date": "2009-02",
+              "note": "A dining task force proposed a semester coffee-cup program in Entropy+"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "The Underground",
+          "aliases": [
+            "Underground",
+            "The Underground in Morewood"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 3,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "The Morewood Gardens late-night spot, run by the same operator as Zebra Lounge until 2023. It sold fair-trade coffee and gave free coffee to students studying during finals.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2011/3/21/pillbox/coffee",
+              "type": "studentPress",
+              "date": "2011-03",
+              "note": "The Underground in Morewood, managed by Gullifty's, sells fair-trade and organic coffee"
+            },
+            {
+              "url": "https://thetartan.org/2023/1/30/forum/underground",
+              "type": "studentPress",
+              "date": "2023-01",
+              "note": "During finals week The Underground stayed open late and gave free coffee to students studying"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/170sldb/comment/k3xpub9/",
+              "type": "reddit",
+              "date": "2023-10",
+              "note": "The Underground closed when its long-time operator retired and was redone as new concepts"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Ginger's Express",
+          "aliases": [
+            "Gingers Express",
+            "Ginger's"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 2,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "A former Starbucks-products cafe that The Tartan named in 2011 as one of the most popular coffee spots. It is long gone.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2011/3/21/pillbox/coffee",
+              "type": "studentPress",
+              "date": "2011-03",
+              "note": "Ginger's Express and The Exchange are among the most popular coffee locations and serve the widest range of Starbucks products"
+            },
+            {
+              "url": "https://thetartan.org/2011/8/21/pillbox/caffeine_campus",
+              "type": "studentPress",
+              "date": "2011-08",
+              "note": "Ginger's Express listed among the 11 coffee venues"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Seattle's Best (University Center)",
+          "aliases": [
+            "Seattle's Best",
+            "Seattle's Best Coffee",
+            "UC Seattle's Best"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 2,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "A student in The Tartan in 2011 picked Seattle's Best in the UC as a favourite. It is a historical deep cut.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2011/3/21/pillbox/coffee",
+              "type": "studentPress",
+              "date": "2011-03",
+              "note": "A sophomore names La Prima and Seattle's Best (from the University Center) as her favourites"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Center for Student Diversity and Inclusion",
+          "aliases": [
+            "CSDI",
+            "CSDI free coffee",
+            "Center for Diversity and Inclusion"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "CSDI in Cohon has a free coffee machine. A regular posted about it on r/cmu, and people in the thread knew it. Few would think of it under time pressure.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1gum5sb/",
+              "type": "reddit",
+              "date": "2024-11",
+              "note": "An alum describes being a regular at the Center for Student Diversity and Inclusion for its free coffee and couches"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "aliasSuggestions": []
+    },
+    {
+      "id": "daily-20261222-name-something-at-or-from-cmu-about-cybe",
+      "q": "Name something at or from CMU about cybersecurity, privacy or hacking",
+      "status": "shipped",
+      "existingPrompt": "Name something at or from CMU about cybersecurity, privacy or hacking",
+      "inclusionRule": "A CMU (Pittsburgh) institute, program, course, team, event, spin-off, invention or notable episode about cybersecurity, privacy or hacking.",
+      "edgeCases": [
+        "TartanHacks (hackathon) left out: 'hacking' here means security, not hackathons",
+        "Professors (such as Lorrie Cranor) left out: no professor-name answers",
+        "MITRE eCTF and DEF CON CTF wins folded into Plaid Parliament of Pwning (not aliases, so none suggested)"
+      ],
+      "answers": [
+        {
+          "canonical": "Master of Science in Information Security",
+          "aliases": [
+            "MSIS",
+            "INI MSIS",
+            "Information Networking Institute",
+            "INI",
+            "MS in Information Security"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 6,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "INI's flagship security master's. Grad students talk about it all the time on r/cmu; undergrads mostly don't know it.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/ini/about/sfs.html",
+              "type": "official",
+              "date": "2025",
+              "note": "Students in the INI's Pittsburgh MSIS program are eligible for CyberCorps SFS"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/gizugw/",
+              "type": "reddit",
+              "date": "2020-05",
+              "note": "An admit compares CMU MSIS (INI) with Columbia MSCS"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/11itgvs/comment/jb3i39w/",
+              "type": "reddit",
+              "date": "2023-03",
+              "note": "An INI grad student gives MSIS cohort size"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "15-330 Introduction to Computer Security",
+          "aliases": [
+            "15-330",
+            "15330",
+            "330",
+            "18-330",
+            "18330",
+            "Intro to Computer Security",
+            "Introduction to Computer Security",
+            "Computer Security"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 20,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "The undergrad security course in CS and ECE (18-330). It comes up often in r/cmu course-planning threads.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/12obu0p/comment/jgiik2d/",
+              "type": "reddit",
+              "date": "2023-04",
+              "note": "Describes 15-330 (computer security): a third is stack exploitation"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/140v4qn/comment/jnyr3w4/",
+              "type": "reddit",
+              "date": "2023-06",
+              "note": "18-330 named as a realistic sophomore ECE software course"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "15-316 Software Foundations of Security and Privacy",
+          "aliases": [
+            "15-316",
+            "15316",
+            "316",
+            "Software Foundations of Security and Privacy"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 14,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "A CS logic elective. Known to CS majors picking electives.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/nhdh3h/",
+              "type": "reddit",
+              "date": "2021-05",
+              "note": "Asks about the workload of 15-316: Software Foundations of Security & Privacy"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/msbfbc/",
+              "type": "reddit",
+              "date": "2021-04",
+              "note": "Thread title pairs 17-355 with 15-316 Software Foundations of Security and Privacy"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "14-741 Introduction to Information Security",
+          "aliases": [
+            "14-741",
+            "14741",
+            "741",
+            "Intro to Information Security",
+            "Introduction to Information Security"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 4,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "The INI's core security course. Grad-only.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/nyf25y/",
+              "type": "reddit",
+              "date": "2021-06",
+              "note": "An incoming MS Information Security student lists 14-741 intro to information security"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1jm5jiz/",
+              "type": "reddit",
+              "date": "2025-03",
+              "note": "A program requirement list shows 14-741: Introduction to Information Security in the Information Security Core"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "17-334 Usable Privacy and Security",
+          "aliases": [
+            "17-334",
+            "17334",
+            "334",
+            "05-436",
+            "05436",
+            "19-534",
+            "19534",
+            "Usable Privacy and Security"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "A cross-listed HCI/S3D/EPP course. Few students take it.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/stathv/",
+              "type": "reddit",
+              "date": "2022-02",
+              "note": "19-534 Usable Privacy and Security, cross-listed as 05-436 and 17-334"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "CyberCorps Scholarship for Service",
+          "aliases": [
+            "Scholarship for Service",
+            "SFS",
+            "CyberCorps",
+            "SFS@CMU",
+            "CyberCorps SFS"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 2,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "An NSF full-tuition security scholarship run through INI and Heinz. Known mostly to US-citizen grad students.",
+          "evidence": [
+            {
+              "url": "https://cylab.cmu.edu/education/sfs/index.html",
+              "type": "official",
+              "date": "2025",
+              "note": "CyberCorps Scholarship for Service (SFS) at Carnegie Mellon University"
+            },
+            {
+              "url": "https://www.cmu.edu/ini/news/2025/sfs-award-2025.html",
+              "type": "official",
+              "date": "2025",
+              "note": "NSF renewed CMU's CyberCorps SFS funding; 260+ SFS@CMU alumni"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1alinam/comment/kphlqwo/",
+              "type": "reddit",
+              "date": "2024-02",
+              "note": "An INI student points US applicants to SFS and other government security scholarships"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Mayhem",
+          "aliases": [
+            "Mayhem cyber reasoning system",
+            "Mayhem CRS",
+            "DARPA Cyber Grand Challenge",
+            "Cyber Grand Challenge"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 2,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "ForAllSecure's autonomous hacking system won the 2016 DARPA Cyber Grand Challenge. ForAllSecure itself is already on the list, so the system name is a deeper cut.",
+          "evidence": [
+            {
+              "url": "https://www.youtube.com/watch?v=qVf74s44920",
+              "type": "other",
+              "date": "2016-07",
+              "note": "CMU video: spinoff ForAllSecure is a finalist in the DARPA Cyber Grand Challenge, a hacking contest between computers"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "SEI Tor attack (Silk Road 2.0 case)",
+          "aliases": [
+            "Tor attack",
+            "Tor hack",
+            "CMU Tor hack",
+            "Silk Road 2.0",
+            "Silk Road",
+            "Tor unmasking"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 4,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "SEI researchers ran Tor relays in 2014 that de-anonymized users; a federal judge confirmed in 2016 that their data reached the FBI in the Silk Road 2.0 case. A controversial episode that security people still bring up.",
+          "evidence": [
+            {
+              "url": "https://www.helpnetsecurity.com/2016/02/25/fbi-subpoenaed-carnegie-mellon-university-for-tor-using-suspects-ip-address/",
+              "type": "news",
+              "date": "2016-02",
+              "note": "The FBI subpoenaed CMU for a Tor-using suspect's IP address"
+            },
+            {
+              "url": "https://reason.com/2016/03/02/fbi-beat-tor-anonymity-via-academic-rese/",
+              "type": "news",
+              "date": "2016-03",
+              "note": "Court filings in the Silk Road 2.0 case tie the de-anonymization to SEI research"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Data Privacy Day",
+          "aliases": [
+            "CyLab Data Privacy Day",
+            "Privacy Day",
+            "Data Privacy Day at CMU"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "An annual January CyLab celebration. Only people already near CyLab know it.",
+          "evidence": [
+            {
+              "url": "https://www.youtube.com/watch?v=YeE8BkNPYtg",
+              "type": "other",
+              "date": "2018-03",
+              "note": "CyLab asks attendees at Carnegie Mellon's Data Privacy Day celebration (Jan 26, 2018) what data privacy means to them"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "SEI CERT Coding Standards",
+          "aliases": [
+            "CERT C Coding Standard",
+            "CERT Secure Coding",
+            "CERT C",
+            "SEI CERT C",
+            "Secure coding standards"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "CERT/CC's widely used secure-coding rules for C, C++ and Java. Known to practitioners, not to most students.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/nvjoqg/",
+              "type": "reddit",
+              "date": "2021-06",
+              "note": "A thread on 14-735 Secure Coding (related course; the standards themselves are documented at sei.cmu.edu)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "aliasSuggestions": []
+    },
+    {
+      "id": "daily-20261222-name-a-cmu-president-or-provost-past-or",
+      "q": "Name a CMU president or provost (past or present)",
+      "status": "shipped",
+      "existingPrompt": "Name a CMU president or provost (past or present)",
+      "inclusionRule": "A person who has served as president or provost (including interim, or the equivalent senior VP for academic affairs) of Carnegie Tech / Carnegie Mellon.",
+      "edgeCases": [
+        "Checked the official past-presidents and past-provosts pages: every name on them is already live, and none of the sources found mention an acting president",
+        "Nathan Urban confirmed as interim provost 2014-2015 (cmu.edu past-provosts page)"
+      ],
+      "answers": [],
+      "aliasSuggestions": [
+        {
+          "answer": "John Crecine",
+          "alias": "Pat Crecine"
+        }
+      ]
+    },
+    {
+      "id": "daily-20261222-name-a-job-title-on-a-cmu-course-s-teach",
+      "q": "Name a job title on a CMU course's teaching staff",
+      "status": "shipped",
+      "existingPrompt": "Name a job title on a CMU course's teaching staff",
+      "inclusionRule": "A title or role held by someone who teaches or helps run a CMU course.",
+      "edgeCases": [
+        "Undergraduate TA folds into TA as an alias suggestion",
+        "Research-track titles count because research faculty teach courses"
+      ],
+      "answers": [
+        {
+          "canonical": "Professor of the Practice",
+          "aliases": [
+            "Professor of Practice",
+            "Distinguished Professor of the Practice",
+            "Associate Professor of the Practice",
+            "Assistant Professor of the Practice"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 2,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "A formal SCS faculty track (assistant, associate and full ranks). The ETC and HCII use it for industry people who teach.",
+          "evidence": [
+            {
+              "url": "https://scsdeans.cs.cmu.edu/policy/professor-practice.html",
+              "type": "official",
+              "date": "undated",
+              "note": "SCS policy for Professor of the Practice appointments at three ranks"
+            },
+            {
+              "url": "https://www.instagram.com/cmuetc/p/Df7d1v6loS0/",
+              "type": "social",
+              "date": "2026-11",
+              "note": "Jesse Schell is described as an ETC Distinguished Professor of the Practice"
+            },
+            {
+              "url": "https://www.youtube.com/watch?v=Mgg8STdBJDw",
+              "type": "social",
+              "date": "2021-06",
+              "note": "Panel lists an HCII Professor of Practice"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Distinguished Service Professor",
+          "aliases": [
+            "Distinguished Service Prof"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 3,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "A title used mostly at Heinz College and EPP for practitioners who teach. Several Heinz instructors hold it.",
+          "evidence": [
+            {
+              "url": "https://www.youtube.com/watch?v=o7dsDykC-v8",
+              "type": "social",
+              "date": "2025-08",
+              "note": "Heinz College video features a Distinguished Service Professor talking about an AI program"
+            },
+            {
+              "url": "https://www.youtube.com/watch?v=LC2uNB2PoHA",
+              "type": "social",
+              "date": "2023-03",
+              "note": "Heinz Distinguished Service Professor of Digital Media and Marketing"
+            },
+            {
+              "url": "https://www.youtube.com/watch?v=jjns3eyUJEQ",
+              "type": "social",
+              "date": "2026-10",
+              "note": "A Distinguished Service Professor of Engineering and Public Policy"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Research Professor",
+          "aliases": [
+            "Associate Research Professor",
+            "Assistant Research Professor",
+            "Research faculty"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 2,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "The research track (assistant, associate, full), common in the Robotics Institute and SCS. Research faculty also teach courses.",
+          "evidence": [
+            {
+              "url": "https://www.instagram.com/cmuroboticsinstitute/p/DWmVMXFERlS/",
+              "type": "social",
+              "date": "2026-04",
+              "note": "RI Research Professor named in an award post"
+            },
+            {
+              "url": "https://www.youtube.com/watch?v=aMYlSfOuvYY",
+              "type": "social",
+              "date": "2025-10",
+              "note": "An RI research professor who also directs the SCS AI major"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Artist Lecturer",
+          "aliases": [
+            "Artist lecturer in music",
+            "Artist Lecturer in Cello",
+            "Artist Lecturer in Bagpipe"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 3,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "The School of Music's title for performing musicians who teach lessons and ensembles. Several posts use it.",
+          "evidence": [
+            {
+              "url": "https://www.instagram.com/cmumusic/reel/Daddbj9pZcm/",
+              "type": "social",
+              "date": "undated",
+              "note": "School of Music post names an Artist Lecturer in Cello"
+            },
+            {
+              "url": "https://www.youtube.com/watch?v=4RB7oGdDUZE",
+              "type": "social",
+              "date": "2022-12",
+              "note": "The Director of Piping is an Artist Lecturer in Bagpipe"
+            },
+            {
+              "url": "https://www.youtube.com/watch?v=hKqtZMZgeCs",
+              "type": "social",
+              "date": "2020-05",
+              "note": "The Jazz Orchestra director is an Artist Lecturer in Saxophone"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Systems Scientist",
+          "aliases": [
+            "Senior Systems Scientist",
+            "Principal Systems Scientist",
+            "Project Scientist"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 2,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Special-faculty research titles, mostly in the RI. Some of these people teach or co-teach courses. Lenient keep.",
+          "evidence": [
+            {
+              "url": "https://www.instagram.com/cmuroboticsinstitute/p/DNig_23u4Va/",
+              "type": "social",
+              "date": "2025-08",
+              "note": "RI post names a Senior Systems Scientist"
+            },
+            {
+              "url": "https://www.youtube.com/watch?v=NTK7HgBFxOw",
+              "type": "social",
+              "date": "2023-09",
+              "note": "New Faculty Lightning Talk by an RI systems scientist"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Course administrator",
+          "aliases": [
+            "Course coordinator",
+            "Course admin",
+            "Academic program coordinator"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 2,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Big courses have a staff member who handles waitlists, logistics and extensions. r/cmu commenters tell students to email them.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/10mty3x/comment/j65n1rg/",
+              "type": "reddit",
+              "date": "2023-01",
+              "note": "Commenter says to email the course administrator about space in a class"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1k9946s/comment/mpfa9jj/",
+              "type": "reddit",
+              "date": "2025-04",
+              "note": "Student mentions the course coordinator's advice about a summer course"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Mentor TA",
+          "aliases": [
+            "Mentor",
+            "Assigned mentor TA",
+            "251 mentor"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "In 15-251 each student is assigned a mentor TA, separate from office hours. A large intro-theory course, so many SCS students know it.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1lweu08/comment/n2ekuf8/",
+              "type": "reddit",
+              "date": "2025-07",
+              "note": "Commenter explains that every 15-251 student gets a mentor TA"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "aliasSuggestions": [
+        {
+          "answer": "TA",
+          "alias": "Undergraduate TA"
+        },
+        {
+          "answer": "TA",
+          "alias": "UTA"
+        },
+        {
+          "answer": "TA",
+          "alias": "Undergrad TA"
+        }
+      ]
+    },
+    {
+      "id": "daily-20261222-name-a-hill-or-set-of-stairs-cmu-student",
+      "q": "Name a hill or set of stairs CMU students climb",
+      "status": "shipped",
+      "existingPrompt": "Name a hill or set of stairs CMU students climb",
+      "inclusionRule": "A named hill, slope, street or staircase on or near CMU's campus that students climb on foot.",
+      "edgeCases": [
+        "Squirrel Hill counts as a hill students bike or walk up from campus, not as a neighbourhood answer",
+        "Generic 'stairs' without a place is rejected"
+      ],
+      "answers": [
+        {
+          "canonical": "CFA stairs",
+          "aliases": [
+            "CFA steps",
+            "College of Fine Arts stairs",
+            "Stairs in front of CFA"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 2,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "The steps in front of the College of Fine Arts building. Architecture students' stories on r/cmu mention walking down them after reviews.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/t987o8/",
+              "type": "reddit",
+              "date": "2022-03",
+              "note": "SoArch Tattler story has students going down the CFA stairs"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1gf4orh/",
+              "type": "reddit",
+              "date": "2024-10",
+              "note": "Another SoArch Tattler story mentions the CFA stairs"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Donner Ditch",
+          "aliases": [
+            "Donner hill",
+            "The ditch by Donner",
+            "Donner Ditch stairs"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 1,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "A sunken lawn next to Donner House with a basketball court and swings. Students walk down into it and climb back out. The Tartan names it too.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/z80ix1/",
+              "type": "reddit",
+              "date": "2022-11",
+              "note": "Post asks what is being built in Donner Ditch, next to the basketball court"
+            },
+            {
+              "url": "https://www.sidechat.lol/",
+              "type": "social",
+              "date": "2025-11",
+              "note": "Post about a broken swing in Donner Ditch"
+            },
+            {
+              "url": "https://thetartan.org/2010/10/25/news/fire",
+              "type": "studentPress",
+              "date": "2010-10",
+              "note": "The Tartan reports a demonstration held in Donner Ditch"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Mellon Institute stairs",
+          "aliases": [
+            "Mellon Institute steps",
+            "MI steps",
+            "Mellon Institute front steps"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "The big front steps of the Mellon Institute building on Fifth Ave, used as Gotham City Hall in a Batman film.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1q42ng7/",
+              "type": "reddit",
+              "date": "2026-01",
+              "note": "Photo post of the Mellon Institute stairs"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Morewood Gardens stairs",
+          "aliases": [
+            "E-Tower stairs",
+            "Morewood stairs",
+            "Morewood E-Tower stairwell"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "An r/cmu thread says the Morewood Gardens and E-Tower elevators were limited to medical use, so residents took the stairs to high floors. Check before shipping, this may have changed.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/13qp2fv/comment/jlislp8/",
+              "type": "reddit",
+              "date": "2023-05",
+              "note": "Student asks whether they would have to climb to the 7th floor because the elevators are for medical use"
+            },
+            {
+              "url": "https://www.sidechat.lol/",
+              "type": "social",
+              "date": "2025-12",
+              "note": "Post tells Morewood freshmen to take the stairs instead of the elevator to floor 2"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Porter Hall stairs",
+          "aliases": [
+            "Porter stairs",
+            "Stairs into Porter",
+            "Porter to Baker stairs"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 2,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Part of the climb from Forbes to Baker: NSH, Wean, the Mall, then up the stairs in Porter.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1mzeih6/comment/nau7pc7/",
+              "type": "reddit",
+              "date": "2025-08",
+              "note": "Commenter gives a route from Forbes that climbs stairs in NSH, Wean and Porter to reach Baker"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1nsc01j/comment/nh1qq8f/",
+              "type": "reddit",
+              "date": "2025-09",
+              "note": "Mentions the stairs into Porter on the Schenley side"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Squirrel Hill",
+          "aliases": [
+            "Squirrel Hill hill",
+            "Up to Squirrel Hill",
+            "Forbes up to Squirrel Hill"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 2,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "The neighbourhood where many students live sits on a large hill. Students say biking or walking back up is harder than going to Shadyside.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1tob73b/comment/oo5yc8l/",
+              "type": "reddit",
+              "date": "2026-05",
+              "note": "Commenter says Shadyside is easy by bike but Squirrel Hill is on a large hill"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1cs1pw0/comment/l4218q7/",
+              "type": "reddit",
+              "date": "2024-05",
+              "note": "Squirrel Hill resident suggests biking up Schenley Drive because it is less steep than Forbes"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "aliasSuggestions": [
+        {
+          "answer": "Wean stairs",
+          "alias": "Wean 4 to Wean 8"
+        },
+        {
+          "answer": "Stairs by WQED",
+          "alias": "Stairs from Fifth and Clyde"
+        }
+      ]
+    },
+    {
+      "id": "daily-20261222-name-something-cmu-students-do-when-it-s",
+      "q": "Name something CMU students do when it snows",
+      "status": "shipped",
+      "existingPrompt": "Name something CMU students do when it snows",
+      "inclusionRule": "Something CMU students actually do (or are known to do) when it snows.",
+      "edgeCases": [
+        "Sledding variants on other named hills are listed separately only when a new place is named",
+        "Bundling up in general is too generic; buying snow boots is kept because incoming students ask about it so often"
+      ],
+      "answers": [
+        {
+          "canonical": "Buy snow boots",
+          "aliases": [
+            "Snow boots",
+            "Winter boots",
+            "Get boots",
+            "Wear snow boots"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 2,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Incoming students ask r/cmu which snow boots to buy. Upper-years answer that waterproof boots matter more because of slush.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1ud4w7k/",
+              "type": "reddit",
+              "date": "2026-06",
+              "note": "Incoming freshman asks for snow boot recommendations for Pittsburgh winters"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1cimarf/comment/l2c3v1d/",
+              "type": "reddit",
+              "date": "2024-05",
+              "note": "Commenter says you only need snow boots on about five days"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Go to class anyway",
+          "aliases": [
+            "Classes still happen",
+            "Trudge to class",
+            "Walk to class in the snow",
+            "CMU never cancels"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 2,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "A running joke: CMU almost never cancels classes for snow, so students trudge in. Alumni on r/cmu say even the 1993 blizzard didn't close it.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1qkbouo/comment/o15l6ib/",
+              "type": "reddit",
+              "date": "2026-01",
+              "note": "Alum says only one day was cancelled in their whole time at CMU, despite foot-plus snowfalls"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1i5xx2b/comment/m8buca0/",
+              "type": "reddit",
+              "date": "2025-01",
+              "note": "Alum says everything in Pittsburgh closed for the 1993 blizzard except CMU"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "See snow for the first time",
+          "aliases": [
+            "First snow",
+            "Never seen snow",
+            "Experience snow for the first time",
+            "See snow"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Students from warm places and abroad mention seeing snow for the first time. The first snowy day is a campus event in itself.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/o0r06g/",
+              "type": "reddit",
+              "date": "2021-06",
+              "note": "Admit lists never having seen snow as a con"
+            },
+            {
+              "url": "https://www.sidechat.lol/",
+              "type": "social",
+              "date": "2025-12",
+              "note": "Post says the student body looks happiest on the first snowy day"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Sled on Beeler Street",
+          "aliases": [
+            "Beeler Street",
+            "Beeler",
+            "Sled down Beeler"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Beeler is a steep street off Forbes near campus housing. A Sidechat post asks for a sled taken on Beeler to be returned.",
+          "evidence": [
+            {
+              "url": "https://www.sidechat.lol/",
+              "type": "social",
+              "date": "2026-01",
+              "note": "Post about a sled taken from someone on Beeler during the January snowstorm"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Watch people sled",
+          "aliases": [
+            "Watch the sledders",
+            "Watch people sled on Flagstaff",
+            "Study at Scaife and watch sledding"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Students stuck studying watch sledders on Flagstaff from windows such as Scaife's.",
+          "evidence": [
+            {
+              "url": "https://www.sidechat.lol/",
+              "type": "social",
+              "date": "2026-01",
+              "note": "Post about studying in Scaife while watching people sled on Flagstaff"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Knock the heads off snowmen",
+          "aliases": [
+            "Decapitate snowmen",
+            "Destroy snowmen",
+            "Snowman cemetery",
+            "Knock over snowmen"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 2,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "After a snowfall, Sidechat noticed the campus snowmen losing their heads, calling it a snowman cemetery.",
+          "evidence": [
+            {
+              "url": "https://www.sidechat.lol/",
+              "type": "social",
+              "date": "2025-12",
+              "note": "Post asks what happened to all the snowmen's heads"
+            },
+            {
+              "url": "https://www.sidechat.lol/",
+              "type": "social",
+              "date": "2025-12",
+              "note": "Post says campus is turning into a snowman cemetery"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Ski down Forbes",
+          "aliases": [
+            "Ski down Forbes Avenue",
+            "Ski on Forbes",
+            "Skiing down Forbes"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 2,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Alumni remember people skiing down Forbes Avenue in the Blizzard of '93. A deep cut.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1i5xx2b/comment/m88lnrl/",
+              "type": "reddit",
+              "date": "2025-01",
+              "note": "Alum: in the 1993 blizzard people were skiing down Forbes"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1qkbouo/comment/o16h1uv/",
+              "type": "reddit",
+              "date": "2026-01",
+              "note": "Another alum also remembers skiing down Forbes in 1993"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Take the indoor route",
+          "aliases": [
+            "Walk through buildings",
+            "Stay indoors between buildings",
+            "Go through Gates",
+            "Use the internal bridges"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 2,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "In winter students chain buildings and bridges (Gates, Wean, Porter, Baker) to stay inside between classes.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1mzeih6/comment/nau7pc7/",
+              "type": "reddit",
+              "date": "2025-08",
+              "note": "Route advice says to go through Gates in winter"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1pxd4cx/comment/nwa67gb/",
+              "type": "reddit",
+              "date": "2025-12",
+              "note": "Commenter says internal bridges let you get around without much time outside"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "aliasSuggestions": [
+        {
+          "answer": "Order delivery",
+          "alias": "Order GoPuff in a snowstorm"
+        },
+        {
+          "answer": "Build a snowman",
+          "alias": "Snowman on the Cut"
+        }
+      ]
+    },
+    {
+      "id": "daily-20261222-name-something-at-cmu-that-s-always-brea",
+      "q": "Name something at CMU that's always breaking down, going offline or out of order",
+      "status": "shipped",
+      "existingPrompt": "Name something at CMU that's always breaking down, going offline or out of order",
+      "inclusionRule": "A CMU system, machine, service or facility students complain is frequently down, broken or out of order.",
+      "edgeCases": [
+        "Third-party sites with no CMU tie (AO3, Claude, Hypixel) are rejected",
+        "Handshake is kept loosely because CMU's career center runs it"
+      ],
+      "answers": [
+        {
+          "canonical": "Stellic",
+          "aliases": [
+            "Stellic down",
+            "Degree audit",
+            "Stellic not loading"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 2,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "CMU's degree-planning tool. Several r/cmu and Sidechat posts ask whether Stellic is down.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/ycgk6v/",
+              "type": "reddit",
+              "date": "2022-10",
+              "note": "Post asks whether Stellic is down, website won't load"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1p17xvi/",
+              "type": "reddit",
+              "date": "2025-11",
+              "note": "Post opens with 'since Stellic is down'"
+            },
+            {
+              "url": "https://www.sidechat.lol/",
+              "type": "social",
+              "date": "2025-11",
+              "note": "Two posts the same day ask if Stellic is down, stuck on a loading screen"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Gradescope",
+          "aliases": [
+            "Gradescope down",
+            "Gradescope outage"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 2,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Used for homework and exams across many courses. Sidechat asks whether it is down near deadlines and grade checks.",
+          "evidence": [
+            {
+              "url": "https://www.sidechat.lol/",
+              "type": "social",
+              "date": "2026-11",
+              "note": "Post asks if Gradescope is down"
+            },
+            {
+              "url": "https://www.sidechat.lol/",
+              "type": "social",
+              "date": "2026-05",
+              "note": "Post complains Gradescope is down while calculating grades"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Air conditioning",
+          "aliases": [
+            "AC",
+            "Dorm AC",
+            "AC units",
+            "No AC"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Dorm AC that half works, plus several dorms with no AC at all. Pairs with the live Heating answer.",
+          "evidence": [
+            {
+              "url": "https://www.sidechat.lol/",
+              "type": "social",
+              "date": "2025-10",
+              "note": "Post says their AC doesn't work half the time and asks for full control of the units"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/12q9349/comment/jgpfx2x/",
+              "type": "reddit",
+              "date": "2023-04",
+              "note": "Commenter lists no AC as E-Tower's downside"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Piazza",
+          "aliases": [
+            "Piazza down",
+            "Piazza not loading"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Course Q&A forum many CMU classes use. An r/cmu post asks if anyone else can't load it.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/tvdquq/",
+              "type": "reddit",
+              "date": "2022-04",
+              "note": "Post titled 'piazza not working?'"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "AFS",
+          "aliases": [
+            "Andrew File System",
+            "unix.andrew",
+            "Andrew machines",
+            "AFS down"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "CMU's Andrew/AFS servers that CS courses ssh into. An r/cmu post was titled 'ssh AFS down'.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/q2r4oh/",
+              "type": "reddit",
+              "date": "2021-10",
+              "note": "Post titled 'ssh AFS down' (body removed)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Outlets",
+          "aliases": [
+            "Charging outlets",
+            "Power outlets",
+            "Library outlets",
+            "Broken outlet"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Dead charging outlets at library study spots.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/xiugoi/",
+              "type": "reddit",
+              "date": "2022-09",
+              "note": "Post: the charging outlet next to my library study spot doesn't work anymore"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Soda machine",
+          "aliases": [
+            "Soda fountain",
+            "Drink machine",
+            "UC soda machine",
+            "Fountain drinks"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "A dining complaint post says the UC soda machine was out when they went for a drink.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1j1zwhb/",
+              "type": "reddit",
+              "date": "2025-03",
+              "note": "Dining complaint post mentions the UC soda machine being out"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Handshake",
+          "aliases": [
+            "Handshake down",
+            "Handshake not working"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "The career-services job portal. One Sidechat post asks if it's broken. Loose keep.",
+          "evidence": [
+            {
+              "url": "https://www.sidechat.lol/",
+              "type": "social",
+              "date": "2026-03",
+              "note": "Post asks whether Handshake is not working"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "aliasSuggestions": [
+        {
+          "answer": "ID card readers",
+          "alias": "ID card doesn't work at other dorms"
+        }
+      ]
+    },
+    {
+      "id": "daily-20261222-name-a-big-annual-student-run-show-at-cm",
+      "q": "Name a big annual student-run show at CMU (dance, fashion, music or culture)",
+      "status": "shipped",
+      "existingPrompt": "Name a big annual student-run show at CMU (dance, fashion, music or culture)",
+      "inclusionRule": "An annual (or recurring) student-run show at CMU Pittsburgh: dance, fashion, music, theatre or culture. One-off events and other schools' events are excluded.",
+      "edgeCases": [
+        "ASA Curtain Call was billed as a first-ever talent show, so it is held out until it recurs",
+        "Holi is a cultural celebration, not a show; left out",
+        "School of Drama's Actors' Showcase is faculty-run, not student-run; left out"
+      ],
+      "answers": [
+        {
+          "canonical": "Abhinaya Showcase",
+          "aliases": [
+            "CMU Abhinaya Showcase",
+            "Abhinaya",
+            "Abhinaya spring showcase"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Listed by Student Affairs as a student-driven tradition: the Indian classical dance group's annual spring showcase in the Studio Theatre.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/student-affairs/sit/traditions/student-driven.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Student-driven traditions page lists the annual CMU Abhinaya Showcase in spring"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/11x2qd8/comment/jdn477y/",
+              "type": "reddit",
+              "date": "2023-03",
+              "note": "Abhinaya describes itself as CMU's Indian classical dance group"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "C# Harvest Concert",
+          "aliases": [
+            "Harvest Concert",
+            "C# fall concert",
+            "C Sharp Harvest Concert",
+            "C# Singers concert"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "C# Singers' annual fall benefit concert for the Greater Pittsburgh Community Food Bank, with all their groups and Joyful Noise.",
+          "evidence": [
+            {
+              "url": "https://www.instagram.com/cmucsharp/p/DfVdn2ay-Vh/",
+              "type": "social",
+              "date": "2026-11",
+              "note": "C# announces its annual Harvest concert benefitting the food bank"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Mr. Heartthrob",
+          "aliases": [
+            "Mr Heartthrob",
+            "Alpha Phi Mr. Heartthrob",
+            "Heartthrob"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Alpha Phi's spring talent show and fundraiser during Heart Health Week.",
+          "evidence": [
+            {
+              "url": "https://www.instagram.com/cmupanhel/p/DYx0Uo0IEff/",
+              "type": "social",
+              "date": "2026-05",
+              "note": "Panhel post says Alpha Phi hosts Mr. Heartthrob, a talent showcase and fundraiser, each spring"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "ACDC Showcase",
+          "aliases": [
+            "ACDC spring showcase",
+            "Chinese dance showcase",
+            "ACDC"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 2,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "The Chinese dance company's own showcase, separate from its DS pieces. Posts call it 'ACDC showcase next semester'.",
+          "evidence": [
+            {
+              "url": "https://www.instagram.com/cmuacdc/p/Dga2tIbpA3f/",
+              "type": "social",
+              "date": "2026-12",
+              "note": "ACDC member profile mentions a solo in a showcase"
+            },
+            {
+              "url": "https://www.instagram.com/cmuacdc/p/DesnE--RpO4/",
+              "type": "social",
+              "date": "2026-10",
+              "note": "Open-to-all dance recruitment says the piece will be performed at the ACDC showcase next semester"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Step Up",
+          "aliases": [
+            "Street Styles Step Up",
+            "Step Up battle",
+            "Street Styles battle"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "CMU Street Styles' end-of-year exhibition crew battle.",
+          "evidence": [
+            {
+              "url": "https://cmustreetstyles.carrd.co/",
+              "type": "social",
+              "date": "undated",
+              "note": "Street Styles' page describes Step Up, its end-of-year exhibition crew battle"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "KPDC Spring Showcase",
+          "aliases": [
+            "KPDC showcase",
+            "K-pop dance showcase",
+            "Kpop Dance Crew showcase"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "A K-pop dance crew's spring showcase in UC Rangos, listed on TartanConnect. Check it's a CMU group and that it recurs.",
+          "evidence": [
+            {
+              "url": "https://tartanconnect.cmu.edu/web/rsvp_boot?id=1932567",
+              "type": "official",
+              "date": "2025-04",
+              "note": "TartanConnect event: KPDC Spring 2025 Showcase, UC Rangos"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Counterpoint fall charity concert",
+          "aliases": [
+            "Counterpoint concert",
+            "Counterpoint charity concert"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "The women's and nonbinary a cappella group says it hosts its own charity concert every fall.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1n9379o/comment/nckwjj0/",
+              "type": "reddit",
+              "date": "2025-09",
+              "note": "Counterpoint member says the group hosts its own charity concert in the fall"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "aliasSuggestions": [
+        {
+          "answer": "Dancers' Symposium",
+          "alias": "DS"
+        },
+        {
+          "answer": "Diwali",
+          "alias": "Mayur Diwali"
+        }
+      ]
+    }
+  ]
+}

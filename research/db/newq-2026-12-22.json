@@ -1,0 +1,4246 @@
+{
+  "category": "newq-2026-12-22",
+  "researchedAt": "2026-12-22",
+  "prompts": [
+    {
+      "id": "newq-20261222-piano-on-campus",
+      "q": "Name a place at CMU (a building, dorm or room) where you can find a piano",
+      "status": "proposed",
+      "inclusionRule": "A building, residence hall or named room used by CMU, current or within about the last five years, that has a piano or digital piano students can play (even if access is limited to residents or music students). Pianos at Pitt and the Carnegie Library do not count.",
+      "edgeCases": [
+        "Kresge Theatre and Alumni Concert Hall sit inside CFA but are separate answers from the CFA practice rooms",
+        "WQED Studio B is off campus but holds a CMU School of Music piano open to students; check the owner is fine with it as the gem",
+        "Margaret Morrison 119 (academic building) and Margaret Morrison Commons (housing) are separate answers; the bare alias \"Margaret Morrison\" goes to the hall",
+        "Pitt's William Pitt Union and the Carnegie Library of Pittsburgh (Oakland) were mentioned on r/cmu and are excluded",
+        "Dorm pianos change; review yearly"
+      ],
+      "answers": [
+        {
+          "canonical": "CFA practice rooms",
+          "aliases": [
+            "CFA",
+            "College of Fine Arts",
+            "CFA mezzanine",
+            "Practice rooms",
+            "School of Music practice rooms",
+            "CFA piano hallway"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Where the School of Music keeps its practice pianos; the first answer anyone gives.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cfa/music/about/facilities.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Practice rooms on the CFA mezzanine floor, renovated 2012 and 2016"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1uofbq1/comment/ovrttqx/",
+              "type": "reddit",
+              "date": "2026-07",
+              "note": "Comment: pianos on the CFA mezzanine, ID needed for the hallway"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Morewood Gardens piano rooms",
+          "aliases": [
+            "Morewood Gardens",
+            "Morewood",
+            "MG",
+            "Morewood practice rooms"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "tryhard",
+          "tierRationale": "The dorm piano answer everyone who has asked r/cmu lands on: two first-floor piano rooms.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/housing/about-us/news/2020/morewood-gardens.html",
+              "type": "official",
+              "date": "2020",
+              "note": "Housing lists piano practice rooms among Morewood amenities"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1gyl9xe/comment/lyqrudo/",
+              "type": "reddit",
+              "date": "2024-11",
+              "note": "Resident: two piano rooms in Morewood"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Mudge House grand piano",
+          "aliases": [
+            "Mudge",
+            "Mudge House",
+            "Mudge piano",
+            "Mudge piano room"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Known to Mudge residents and anyone who has heard it from the lounge.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/10e1cq1/comment/j4t4ffm/",
+              "type": "reddit",
+              "date": "2023-01",
+              "note": "Comment: the Mudge piano is public, loud and sounds nice"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1uimqcf/comment/oui76yp/",
+              "type": "reddit",
+              "date": "2026-06",
+              "note": "Comment: a grand piano in Mudge"
+            },
+            {
+              "url": "https://thetartan.org/2014/1/27/news/crime",
+              "type": "studentPress",
+              "date": "2014-01",
+              "note": "Tartan police blotter mentions a party in the Mudge House piano room"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Kresge Theatre",
+          "aliases": [
+            "Kresge",
+            "Kresge Recital Hall",
+            "Kresge backstage"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Five keyboard instruments backstage, including four Steinway concert grands.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cfa/music/pdf-documents/academic-documents/handbooks/piano-policy-2023.pdf",
+              "type": "official",
+              "date": "2023-03",
+              "note": "Piano policy lists five keyboards in Kresge, one (the \"Mehrabian\") always unlocked"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/14ag7kx/comment/joejuc6/",
+              "type": "reddit",
+              "date": "2023-06",
+              "note": "Comment on Steinways kept backstage in Kresge"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Alumni Concert Hall",
+          "aliases": [
+            "ACH",
+            "Alumni Concert Hall piano"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "CFA hall with an always-unlocked Steinway D on stage.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cfa/music/pdf-documents/academic-documents/handbooks/piano-policy-2023.pdf",
+              "type": "official",
+              "date": "2023-03",
+              "note": "The ACH piano is a Steinway Model D, always unlocked for rehearsals and recitals; ACH also holds a celesta and a harpsichord"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Fifth Avenue Commons music rooms",
+          "aliases": [
+            "Fifth Avenue Commons",
+            "Fifth Ave Commons",
+            "Fifth and Clyde",
+            "5th and Clyde",
+            "Fifth & Clyde",
+            "Fifth Avenue Neighborhood Commons",
+            "Jam room",
+            "Music/jam room"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "New housing commons with a reservable jam room and a digital piano.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/housing/our-communities/commons/fifth-avenue-neighborhood-commons.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Large music/jam room with a digital piano and a small music room, reservable in 25Live"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1uofbq1/comment/ow2pci6/",
+              "type": "reddit",
+              "date": "2026-07",
+              "note": "Comment: pianos in the Fifth Avenue commons"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Stever House",
+          "aliases": [
+            "Stever",
+            "Stever piano"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "First-floor piano in a big first-year dorm.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1uimqcf/comment/oui76yp/",
+              "type": "reddit",
+              "date": "2026-06",
+              "note": "Comment: a piano on the first floor of Stever"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Forbes-Beeler Apartments music room",
+          "aliases": [
+            "Forbes Beeler",
+            "Forbes and Beeler",
+            "Forbes-Beeler"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Newer upperclass housing with a music room and electric piano.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1ddharj/comment/l85i79g/",
+              "type": "reddit",
+              "date": "2024-06",
+              "note": "Comment: the new housing at Forbes and Beeler has music rooms with electric pianos"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Margaret Morrison Commons music room",
+          "aliases": [
+            "Margaret Morrison Commons",
+            "MM Commons",
+            "Margaret Morrison Apartments"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "A small reservable music room with a digital piano in the housing commons.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/housing/our-communities/commons/margaret-morrison-commons.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Small music room with a digital piano and music stands, up to four people, one-hour reservations"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "West Wing piano room",
+          "aliases": [
+            "West Wing",
+            "West Wing piano"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "A dorm piano room few non-residents know about.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/14ag7kx/comment/job22gh/",
+              "type": "reddit",
+              "date": "2023-06",
+              "note": "Comment: a room in West Wing or Resnik with a grand piano"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/14ag7kx/comment/joe77kt/",
+              "type": "reddit",
+              "date": "2023-06",
+              "note": "Follow-up: West Wing had a summer camp using the piano room"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Donner House practice rooms",
+          "aliases": [
+            "Donner",
+            "Donner House",
+            "Donner Hall"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Desk-key practice rooms in Donner.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/10e1cq1/comment/j4oj13e/",
+              "type": "reddit",
+              "date": "2023-01",
+              "note": "Comment: Donner and Morewood have practice rooms; ask the desk attendant for the key"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Residence on Fifth parlor piano",
+          "aliases": [
+            "Residence on Fifth",
+            "Res on Fifth",
+            "The Res",
+            "Res on 5th"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "A baby grand in a front parlor, no key needed.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/10e1cq1/comment/j4oj13e/",
+              "type": "reddit",
+              "date": "2023-01",
+              "note": "Comment: the Res on 5th has a baby grand in a front parlor, no key required"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Hall of the Arts",
+          "aliases": [
+            "Hall of Arts"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Renovated 2020 with chamber rehearsal rooms; pianos likely but not confirmed.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cfa/music/about/facilities.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Hall of the Arts reopened 2020 with studios and chamber rehearsal rooms; pianos not listed"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Mellon Institute Auditorium",
+          "aliases": [
+            "Mellon Institute",
+            "MI Auditorium",
+            "Mellon Institute piano"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "A Steinway B lives on stage in the Mellon Institute, a building most think of as labs.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cfa/music/pdf-documents/academic-documents/handbooks/piano-policy-2023.pdf",
+              "type": "official",
+              "date": "2023-03",
+              "note": "The Mellon piano: Steinway Model B, always unlocked for recitals"
+            },
+            {
+              "url": "https://www.cmu.edu/cfa/music/about/facilities.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Mellon Institute Auditorium seats 350"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Margaret Morrison 119",
+          "aliases": [
+            "MM 119",
+            "MM119",
+            "Margaret Morrison",
+            "Margaret Morrison Carnegie Hall",
+            "SoA grad lounge"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "A 9-foot Baldwin concert grand in a Margaret Morrison room; the SoA grad lounge in the same building also has one.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cfa/music/pdf-documents/academic-documents/handbooks/piano-policy-2023.pdf",
+              "type": "official",
+              "date": "2023-03",
+              "note": "MM119 piano: Baldwin Model D 9 ft concert grand, always unlocked"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/14ag7kx/comment/jod6pec/",
+              "type": "reddit",
+              "date": "2023-06",
+              "note": "Comment: a piano in the School of Architecture grad lounge in Margaret Morrison"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Robolounge in Newell-Simon Hall",
+          "aliases": [
+            "Robolounge",
+            "NSH",
+            "Newell-Simon",
+            "Newell-Simon Hall"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "An electric piano in the Robotics Institute lounge.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/14ag7kx/comment/joel4da/",
+              "type": "reddit",
+              "date": "2023-06",
+              "note": "Comment: the Robolounge at NSH has an electric piano"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "WQED Studio B",
+          "aliases": [
+            "WQED",
+            "Studio B",
+            "WQED studio"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "scotty",
+          "tierRationale": "The gem: the School of Music keeps a Steinway D concert grand in Studio B at WQED, the public TV station in Oakland, open to its students for rehearsal and recording.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cfa/music/pdf-documents/academic-documents/handbooks/piano-policy-2023.pdf",
+              "type": "official",
+              "date": "2023-03",
+              "note": "CMU piano policy: the Studio B piano, a Steinway Model D, always unlocked for faculty and students; it must never be moved off its plywood board on the Studio B dance floor"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ]
+    },
+    {
+      "id": "newq-20261222-makerspaces",
+      "q": "Name a makerspace, shop or fab lab on CMU's campus (past or present)",
+      "status": "proposed",
+      "inclusionRule": "A named physical space at CMU's Pittsburgh campus (Oakland, including CMU buildings just off the main campus) where students, or one department's or club's students, build or fabricate things with tools: makerspaces, wood, metal or machine shops, fab labs, cleanrooms used for student fabrication, scene and costume shops. Individual machines and courses do not count.",
+      "edgeCases": [
+        "TechSpark sub-rooms (FabLab, Machine Shop, Wood Shop, High Bay), the Hamerschlag Maker Wing and Ansys Hall are aliases of TechSpark, not separate answers",
+        "IDeATe's Fabrication Lab, Wood Shop and Media Lab are aliases of IDeATe; the Physical Computing Lab and Soft Technologies Studio are separate answers. Check with the owner whether to fold them in too",
+        "Bare generic names ('wood shop', 'machine shop', 'metal shop', 'fab lab') are not accepted, because several answers have one",
+        "Mill 19 (Hazelwood) is excluded: an off-campus research site, not a student shop",
+        "Project Olympus (Henry St) and the EDIE Makerspace (Craig St) are just off the main campus; included as CMU facilities in Oakland",
+        "Hacker Fab is both a course (18-469D/18-669) and a physical student-built fab; included as the space",
+        "Club rooms (Roboclub, Scotch'n'Soda, CMR) count because they hold shops with tools; buggy team garages were not verified and are left out",
+        "Tools themselves (laser cutter, waterjet) belong to the separate TechSpark-machines prompt"
+      ],
+      "answers": [
+        {
+          "canonical": "TechSpark",
+          "aliases": [
+            "Tech Spark",
+            "TechSpark makerspace",
+            "Ansys Hall",
+            "ANSYS Hall",
+            "Hamerschlag Maker Wing",
+            "Maker Wing",
+            "Graduate Maker Wing",
+            "TechSpark FabLab",
+            "TechSpark Machine Shop",
+            "TechSpark Wood Shop",
+            "TechSpark High Bay"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 4,
+            "studentPress": 0,
+            "reddit": 12,
+            "social": 2,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "CMU's largest makerspace and the first answer almost everyone gives; r/cmu calls it a 'maker space on steroids'.",
+          "evidence": [
+            {
+              "url": "https://engineering.cmu.edu/techspark/facilities/fab-lab.html",
+              "type": "official",
+              "date": "undated",
+              "note": "TechSpark FabLab, High Bay, Machine Shop, Wood Shop, Hot Metals; Hamerschlag Hall C124"
+            },
+            {
+              "url": "https://www.cmu.edu/swartz-center-for-entrepreneurship/education-and-resources/makerspaces/index.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Lists TechSpark at Level C, Hamerschlag Hall and ANSYS Hall"
+            },
+            {
+              "url": "https://www.cmu.edu/cdfd/buildings/ansys/index.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Ansys Hall connects to the Graduate Maker Wing in Hamerschlag Hall; together with the Nanofab they form the engineering maker ecosystem"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1bx437c/comment/kyeltjg/",
+              "type": "reddit",
+              "date": "2024-04",
+              "note": "Student says TechSpark is by far the largest, with wood and machine shops nicer than any they had seen"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "IDeATe (Hunt Library basement)",
+          "aliases": [
+            "IDeATe",
+            "Ideate",
+            "IDeATe labs",
+            "IDeATe Fabrication Lab",
+            "IDeATe Fab Lab",
+            "IDeATe Wood Shop",
+            "IDeATe Media Lab",
+            "Hunt basement",
+            "Hunt Library basement",
+            "Hunt Library makerspace"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 5,
+            "studentPress": 0,
+            "reddit": 10,
+            "social": 2,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Second answer most students give; IDeATe courses and open fabrication hours run out of the Hunt Library basement.",
+          "evidence": [
+            {
+              "url": "https://ideate.cmu.edu/news-and-announcements/2025/october/fab-lab-spotlight.html",
+              "type": "official",
+              "date": "2025-10",
+              "note": "IDeATe Fabrication Lab, room A5 in the Hunt Library basement, with laser cutters and 3D printers"
+            },
+            {
+              "url": "https://ideate.cmu.edu/news-and-announcements/2025/november/wood_shop_spotlight.html",
+              "type": "official",
+              "date": "2025-11",
+              "note": "IDeATe Wood Shop in Hunt A30; names the Fabrication Lab, Media Lab, Physical Computing Lab and Soft Technologies Studio"
+            },
+            {
+              "url": "https://www.cmu.edu/swartz-center-for-entrepreneurship/education-and-resources/makerspaces/index.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Open Fabrication Hours in the Hunt Library basement"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1fehjqa/comment/lmq7kua/",
+              "type": "reddit",
+              "date": "2024-09",
+              "note": "Student mentions the fabrication labs in the Hunt basement"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Roboclub (Robotics Club shop)",
+          "aliases": [
+            "Roboclub",
+            "Robotics Club",
+            "CMU Robotics Club",
+            "Roboclub shop",
+            "Roboclub makerspace"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 15,
+            "social": 10,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "tryhard",
+          "tierRationale": "The 'clever' answer: a student-run makerspace in the Cohon Center lower level (LL89) with a machine shop, laser cutter and 3D printer farm, recommended again and again on r/cmu.",
+          "evidence": [
+            {
+              "url": "https://roboclub.org/about/",
+              "type": "reference",
+              "date": "undated",
+              "note": "Club calls itself a makerspace and social space at its core; room LL89 of the Cohon University Center"
+            },
+            {
+              "url": "https://www.cmu.edu/cohon-university-center/images/floor-plans/cohon-center-building-map-ll.pdf",
+              "type": "official",
+              "date": "undated",
+              "note": "Cohon Center lower-level map lists the Robotics Club"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1evb8c5/comment/liwmhrt/",
+              "type": "reddit",
+              "date": "2024-08",
+              "note": "Student describes Roboclub as a student-run makerspace you can just show up to"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1rm47nu/comment/o9gbrpm/",
+              "type": "reddit",
+              "date": "2026-03",
+              "note": "Student calls Roboclub the number one space on campus for building things"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Morewood Gardens Makerspace",
+          "aliases": [
+            "Morewood makerspace",
+            "Morewood Gardens makerspace",
+            "Morewood Makerspace A",
+            "Dorm makerspace"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 3,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "tryhard",
+          "tierRationale": "The answer residents land on: a 24/7 first-floor makerspace in a first-year dorm, with sewing machine and soldering stations.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/housing/about-us/news/2017/makerspace-refreshed.html",
+              "type": "official",
+              "date": "2017",
+              "note": "Housing news on the refreshed Morewood Gardens Makerspace A"
+            },
+            {
+              "url": "https://admission-pantheon.cmu.edu/stories/archives/2025/november/my-favorite-makerspaces-at-carnegie-mellon",
+              "type": "official",
+              "date": "2025-11",
+              "note": "Admissions student blog: first floor of Morewood Gardens, open 24/7, sewing machine and soldering stations"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1fr5w40/comment/lpani7m/",
+              "type": "reddit",
+              "date": "2024-09",
+              "note": "Student points freshmen in Morewood to its makerspace"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1sdmnc1/comment/oel8fpc/",
+              "type": "reddit",
+              "date": "2026-04",
+              "note": "Student lists a makerspace among Morewood's amenities"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "dFAB (Design Fabrication Lab)",
+          "aliases": [
+            "dFAB",
+            "DFAB",
+            "Digital Fabrication Lab",
+            "Design Fabrication Lab",
+            "Architecture fab lab",
+            "dFAB lab"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 15,
+            "social": 5,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Every architecture student lives here; the SoArch Tattler series on r/cmu is full of DFAB lore. Others learn of it within a year.",
+          "evidence": [
+            {
+              "url": "https://www.architecture.cmu.edu/school/facilities/design-fabrication-lab",
+              "type": "official",
+              "date": "undated",
+              "note": "School of Architecture Design Fabrication Lab (dFAB), C-level of Margaret Morrison"
+            },
+            {
+              "url": "https://www.cmu.edu/homepage/creativity/2008/summer/dfab.shtml",
+              "type": "official",
+              "date": "2008",
+              "note": "CMU homepage feature on the dFAB opening"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/14wd9xf/",
+              "type": "reddit",
+              "date": "2023-07",
+              "note": "SoArch Tattler post about the DFAB computer heist"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/12ef4nr/comment/jfbq3hj/",
+              "type": "reddit",
+              "date": "2023-04",
+              "note": "Student tells an applicant to check out Dfab for digital design and fabrication"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Drama scene shop (Purnell Center)",
+          "aliases": [
+            "Scene shop",
+            "Purnell scene shop",
+            "School of Drama scene shop",
+            "Drama scene shop",
+            "Drama prop shop",
+            "Purnell prop shop",
+            "Drama paint shop"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Known to anyone near Drama or Purnell; it builds the scenery and props for School of Drama shows.",
+          "evidence": [
+            {
+              "url": "https://drama.cmu.edu/about/facilities",
+              "type": "official",
+              "date": "undated",
+              "note": "Scene shop in the Purnell Center, with metal shop, prop shop and paint shop areas"
+            },
+            {
+              "url": "https://www.cmu.edu/piper/news/archives/2015/january/giving-props.html",
+              "type": "official",
+              "date": "2015-01",
+              "note": "Piper story on the Drama props shop"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1gqghbk/comment/lx1p2wg/",
+              "type": "reddit",
+              "date": "2024-11",
+              "note": "Drama student mentions a technical director working in 'our scene shop'"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Drama Costume Studio (Purnell Center)",
+          "aliases": [
+            "Costume shop",
+            "Costume Studio",
+            "Drama costume shop",
+            "Purnell costume shop"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "A real build space (third floor of Purnell) that few non-Drama students think of.",
+          "evidence": [
+            {
+              "url": "https://drama.cmu.edu/about/facilities",
+              "type": "official",
+              "date": "undated",
+              "note": "Costume Studio makes and maintains costumes for all School of Drama productions"
+            },
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2020/february/costumes-create-onstage-magic.html",
+              "type": "official",
+              "date": "2020-02",
+              "note": "CMU News on the costume shop, third floor of Purnell"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "ArchSHOP (Architecture Shop, CFA)",
+          "aliases": [
+            "ArchSHOP",
+            "Arch Shop",
+            "Architecture Shop",
+            "Architecture woodshop",
+            "CFA woodshop",
+            "CFA wood shop",
+            "SoArch woodshop"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 12,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Architecture students know it well; others only know 'the CFA woodshop' by rumour.",
+          "evidence": [
+            {
+              "url": "https://www.architecture.cmu.edu/school/facilities/architecture-shop",
+              "type": "official",
+              "date": "undated",
+              "note": "ArchSHOP, main work area CFA A9 with a metal shop in CFA A17; open to Architecture students, faculty and staff"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1397v1r/comment/jj1eoen/",
+              "type": "reddit",
+              "date": "2023-05",
+              "note": "Student advises talking to the woodshop director in CFA, who usually only lets archies use it"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/vsbak9/",
+              "type": "reddit",
+              "date": "2022-07",
+              "note": "SoArch Tattler post 'The Woodshop Heist'"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "School of Art Wood Shop (Doherty Hall)",
+          "aliases": [
+            "Art wood shop",
+            "Art woodshop",
+            "School of Art woodshop",
+            "Doherty wood shop",
+            "Doherty Hall woodshop"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Art students' shop, and a surprise to most students: School of Art shops sit in Doherty Hall, a science building.",
+          "evidence": [
+            {
+              "url": "https://art.cmu.edu/facilities/3d/",
+              "type": "official",
+              "date": "undated",
+              "note": "Wood Shop and tool room in Doherty Hall"
+            },
+            {
+              "url": "https://art.cmu.edu/undergraduate/resources/",
+              "type": "official",
+              "date": "undated",
+              "note": "Wood Shop access limited to students enrolled in a School of Art course"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "School of Art Metal Shop (Doherty Hall)",
+          "aliases": [
+            "Art metal shop",
+            "Art Metal Studio",
+            "School of Art metal shop",
+            "Doherty metal shop",
+            "Doherty Hall metal shop"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Large-scale metalworking for art students in Doherty D200; rarely thought of outside the School of Art.",
+          "evidence": [
+            {
+              "url": "https://art.cmu.edu/facilities/3d/",
+              "type": "official",
+              "date": "undated",
+              "note": "Metal Studio (Metal Shop) in Doherty Hall"
+            },
+            {
+              "url": "https://art.cmu.edu/wp-content/uploads/2023/11/Shop-Safety-Guidelines-2023.pdf",
+              "type": "official",
+              "date": "2023-11",
+              "note": "School of Art shop guidelines list the Metal Shop as Doherty D200"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Moldmaking + Casting Studio (Doherty Hall)",
+          "aliases": [
+            "Moldmaking and Casting Studio",
+            "Casting studio",
+            "Mold making studio",
+            "Art casting studio"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "A School of Art studio (Doherty B303/B306) that only art students would name.",
+          "evidence": [
+            {
+              "url": "https://art.cmu.edu/wp-content/uploads/2023/11/Shop-Safety-Guidelines-2023.pdf",
+              "type": "official",
+              "date": "2023-11",
+              "note": "Lists the Moldmaking + Casting Studio, rooms B303 and B306, Doherty Hall, alongside the Soft Sculpture Lab B307 and CNC Router D200B"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "IDeATe Physical Computing Lab",
+          "aliases": [
+            "Physical Computing Lab",
+            "PhysComp Lab",
+            "Phys Comp Lab",
+            "Hunt A10"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "A named IDeATe room (Hunt A10) for electronics and prototype assembly; IDeATe students know it by name.",
+          "evidence": [
+            {
+              "url": "https://ideate.cmu.edu/spaces/physical-computing.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Physical Computing Lab, Hunt A10: worktables, soldering systems, oscilloscopes"
+            },
+            {
+              "url": "https://ideate.cmu.edu/news-and-announcements/2025/november/wood_shop_spotlight.html",
+              "type": "official",
+              "date": "2025-11",
+              "note": "Lists Physical Computing among IDeATe spaces"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "IDeATe Soft Technologies Studio",
+          "aliases": [
+            "Soft Technologies Studio",
+            "Soft Tech Studio",
+            "IDeATe sewing lab",
+            "Sewing lab"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "The IDeATe sewing and textiles studio; students ask about its sewing machines.",
+          "evidence": [
+            {
+              "url": "https://ideate.cmu.edu/news-and-announcements/2025/november/wood_shop_spotlight.html",
+              "type": "official",
+              "date": "2025-11",
+              "note": "Names the Soft Technologies Studio among IDeATe spaces"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1ka36cu/comment/mpote1k/",
+              "type": "reddit",
+              "date": "2025-04",
+              "note": "Student recommends TechSpark and the IDeATe sewing lab"
+            },
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "undated",
+              "note": "Sidechat post (local corpus id 687a7108e5821dc2) asks whether the IDeATe lab sewing machines are free to use (paraphrased)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Bertucci Nanotechnology Laboratory (Scott Hall Nanofab)",
+          "aliases": [
+            "Nanofab",
+            "Scott Hall Nanofab",
+            "CMU Nanofab",
+            "Bertucci Nanotechnology Lab",
+            "Bertucci Nanofab",
+            "Scott Hall cleanroom",
+            "Nanofab cleanroom"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 4,
+            "studentPress": 0,
+            "reddit": 2,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "An 8,500 sq ft cleanroom in Scott Hall where students fabricate nanoscale devices; ECE and materials students know it, few others name it.",
+          "evidence": [
+            {
+              "url": "https://nanofab.ece.cmu.edu/about/index.html",
+              "type": "official",
+              "date": "undated",
+              "note": "CMU Nanofab, Claire and John Bertucci Nanotechnology Laboratory"
+            },
+            {
+              "url": "https://www.cmu.edu/cdfd/buildings/ansys/index.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Scott Hall Nanofab was the first launch of the College of Engineering's maker ecosystem"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1kcders/comment/mqixy9p/",
+              "type": "reddit",
+              "date": "2025-05",
+              "note": "Student mentions the nanofab lab as one of a handful in the country"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "JPMorgan Chase AI Maker Space (Tepper Quad)",
+          "aliases": [
+            "AI Maker Space",
+            "AI Makerspace",
+            "Tepper AI Maker Space",
+            "JPMorgan AI Maker Space",
+            "JPMorgan Chase AI Makerspace"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 3,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Known to students after a year in Tepper Quad; r/cmu mentions its expensive robots.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/swartz-center-for-entrepreneurship/education-and-resources/makerspaces/index.html",
+              "type": "official",
+              "date": "undated",
+              "note": "JPMorgan Chase AI Makerspace, Tepper Quad first floor, 1,900 sq ft with robotics area and drone zone"
+            },
+            {
+              "url": "https://www.cs.cmu.edu/initiatives/ai-maker-space/facilities",
+              "type": "official",
+              "date": "undated",
+              "note": "SCS AI Maker Space facilities page"
+            },
+            {
+              "url": "https://www.ri.cmu.edu/interdisciplinary-collaboration-a-look-into-the-ai-maker-space",
+              "type": "official",
+              "date": "2024-11",
+              "note": "Robotics Institute feature on the AI Maker Space"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1s5evrf/comment/ocvkhf0/",
+              "type": "reddit",
+              "date": "2026-03",
+              "note": "Student says Tepper has an AI makerspace full of expensive robots that any student can use"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Lane Makerspace (Swartz Center)",
+          "aliases": [
+            "Lane Makerspace",
+            "Swartz Center makerspace",
+            "Swartz makerspace"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "A small makerspace for approved startups on the Swartz Center's third floor in Tepper Quad; only founders know it.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/swartz-center-for-entrepreneurship/education-and-resources/makerspaces/index.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Lane Makerspace, Swartz Center, Tepper Quad third floor, open 24/7 to approved entrepreneurs and startups"
+            },
+            {
+              "url": "https://admission-pantheon.cmu.edu/stories/archives/2025/november/my-favorite-makerspaces-at-carnegie-mellon",
+              "type": "official",
+              "date": "2025-11",
+              "note": "Admissions student blog mentions the Swartz Center makerspaces for entrepreneurs"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Project Olympus Makerspace",
+          "aliases": [
+            "Project Olympus",
+            "Olympus makerspace"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "CMU's startup incubator on Henry Street has its own makerspace, which hardly any students know.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/swartz-center-for-entrepreneurship/education-and-resources/makerspaces/index.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Project Olympus Makerspace, 4620 Henry St, for approved startups"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "EDIE Makerspace",
+          "aliases": [
+            "EDIE makerspace",
+            "Integrated Innovation Institute makerspace",
+            "III makerspace"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "A small makerspace for Engineering Design, Innovation and Entrepreneurship students; harder for others to access.",
+          "evidence": [
+            {
+              "url": "https://admission-pantheon.cmu.edu/stories/archives/2025/november/my-favorite-makerspaces-at-carnegie-mellon",
+              "type": "official",
+              "date": "2025-11",
+              "note": "Admissions student blog: EDIE Makerspace, Integrated Innovation Institute on Craig Street, with 3D printers and soldering stations"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Scotch'n'Soda scene shop (The Dungeon)",
+          "aliases": [
+            "The Dungeon",
+            "Scotch'n'Soda shop",
+            "Scotch n Soda shop",
+            "SnS scene shop",
+            "SnS shop"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Student theatre's basement scene shop in the Cohon Center, which members call The Dungeon; a deep cut outside theatre circles.",
+          "evidence": [
+            {
+              "url": "https://www.snstheatre.org/about",
+              "type": "reference",
+              "date": "undated",
+              "note": "Scotch'n'Soda calls its scene shop 'The Dungeon', with props, lighting, paint and power tools"
+            },
+            {
+              "url": "https://www.cmu.edu/cohon-university-center/images/floor-plans/cohon-center-building-map-ll.pdf",
+              "type": "official",
+              "date": "undated",
+              "note": "Cohon Center lower-level map lists Scotch'n'Soda"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1mm7q4s/comment/n8lbst6/",
+              "type": "reddit",
+              "date": "2025-08",
+              "note": "Student says Roboclub, Scotch N Soda and FSAE all have large club rooms with machinery"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Carnegie Mellon Racing shop",
+          "aliases": [
+            "CMR shop",
+            "CMR club room",
+            "Carnegie Mellon Racing",
+            "FSAE shop",
+            "Formula SAE shop",
+            "CMR garage"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 2,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "The Formula SAE team builds its cars in its own shop; known to engineers, rarely named by others. Exact room not confirmed.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1mm7q4s/comment/n8lbst6/",
+              "type": "reddit",
+              "date": "2025-08",
+              "note": "Student says FSAE has a large club room with machinery"
+            },
+            {
+              "url": "https://www.linkedin.com/",
+              "type": "social",
+              "date": "undated",
+              "note": "LinkedIn post (local corpus id f929904b6f98a674): alum recalls Saturdays in the CMR club room (paraphrased; name withheld)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Hacker Fab",
+          "aliases": [
+            "HackerFab",
+            "Hacker Fab lab",
+            "CMU Hacker Fab"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 6,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "scotty",
+          "tierRationale": "Surprising and true: CMU ECE students build a working chip fab by hand, starting with an empty room and boxes of equipment, and they publish it all open-source. Other schools have copied it. Official ECE news and its own ece.cmu.edu site back it.",
+          "evidence": [
+            {
+              "url": "https://www.ece.cmu.edu/news-and-events/story/2023/06/hacker-fab.html",
+              "type": "official",
+              "date": "2023-06",
+              "note": "ECE news: Hacker Fab lets students fabricate computer chips by hand and build DIY fab equipment without a traditional cleanroom, inspired by alum Sam Zeloof"
+            },
+            {
+              "url": "https://hackerfab.ece.cmu.edu/",
+              "type": "official",
+              "date": "undated",
+              "note": "The Hacker Fab @ CMU site, an open-source semiconductor fab"
+            },
+            {
+              "url": "https://courses.ece.cmu.edu/18469D",
+              "type": "official",
+              "date": "undated",
+              "note": "Course 18-469D starts with an empty room and boxes of equipment and aims to end with a facility that can make transistors"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1oihi4l/",
+              "type": "reddit",
+              "date": "2025-10",
+              "note": "Student asks about the Hacker Fab courses 18-410 and 18-469"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ]
+    },
+    {
+      "id": "newq-20261222-way-to-earn-cmu-units-besides-a-lecture-course",
+      "q": "Name a way to earn CMU units or credit besides taking a regular lecture course",
+      "status": "proposed",
+      "inclusionRule": "An official route that puts units or credit on a CMU record without a standard semester lecture course: credit by exam or transfer, special course types (StuCo, PE, ROTC, research, thesis, internship, lessons) or programs (study abroad, exchanges, DC semester, Pre-College). Each answer is a mechanism or program, not a named course.",
+      "edgeCases": [
+        "Placement exams (math calculus assessment exams) give a prerequisite waiver, not credit, so they are excluded",
+        "Kiltie Band is non-credit per its own attendance policy, so it is excluded",
+        "Auditing earns no units (grade O), so it is excluded",
+        "Regular CMU summer-session courses are ordinary lecture courses, so they are excluded",
+        "Army and Air Force ROTC are hosted at Pitt. Only Naval Science 32-xxx is in the CMU catalog. Accept 'ROTC' generally",
+        "Independent study and research for credit overlap. They are kept separate because departments use separate course numbers (e.g. Bio 03-210 vs 03-445)",
+        "'Teach a StuCo' and 'Take a StuCo' are separate answers. Plain 'StuCo' maps to taking one",
+        "CS Academy and Pre-College credit are earned in high school but appear on a CMU transcript",
+        "Dual enrollment credit is decided by each college and is often refused"
+      ],
+      "answers": [
+        {
+          "canonical": "AP credit",
+          "aliases": [
+            "AP",
+            "Advanced Placement",
+            "AP exams",
+            "AP scores"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 160,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Every incoming first-year has AP credit on their mind. r/cmu has 160+ mentions.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/registrar/registration/ap-transfer-credit.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Registrar: CMU may grant advanced placement and credit for AP scores of 4 and 5"
+            },
+            {
+              "url": "https://www.cmu.edu/hub/registrar/docs/ap-credit.pdf",
+              "type": "official",
+              "date": "2025-03",
+              "note": "AP equivalency chart, e.g. AP CS A score of 5 gives 15-112"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1d7iz3m/comment/l7oocl8/",
+              "type": "reddit",
+              "date": "2024-06",
+              "note": "Most classes take the AP credit and let you skip the course"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Take a StuCo",
+          "aliases": [
+            "StuCo",
+            "StuCos",
+            "Student-taught course",
+            "Student College",
+            "98-xxx"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 92,
+            "social": 64,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "The example in the prompt and a first-semester staple. Pass/no-pass courses worth 3 free-elective units.",
+          "evidence": [
+            {
+              "url": "https://coursecatalog.web.cmu.edu/aboutcmu/undergraduate-options/student-taught-courses/",
+              "type": "official",
+              "date": "undated",
+              "note": "Catalog: students teach courses on any topic; instructors and students get 3 elective units, pass/no pass"
+            },
+            {
+              "url": "https://www.cmu.edu/stuco/faq/index.html",
+              "type": "official",
+              "date": "undated",
+              "note": "98-xxx numbers. Passing gives 3 free-elective units, and at most 9 such units count toward a degree"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1du7evr/comment/lcj1eig/",
+              "type": "reddit",
+              "date": "2024-07",
+              "note": "StuCos don't count against the max-units threshold"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Transfer credit from another school",
+          "aliases": [
+            "Transfer credit",
+            "Summer classes elsewhere",
+            "Community college",
+            "Summer transfer credit",
+            "Take a class at another college"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 93,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Taking a gen-ed at a community college or home-state school over the summer is a common r/cmu question.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/policies/student-and-student-life/transfer-credit-evaluation-and-assignment.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Each academic department reviews and sets transfer course credit"
+            },
+            {
+              "url": "https://cmu.edu/hub/registrar/student-records/transcripts/legend.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Transcript legend lists TR = Transfer Credit"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1albhkz/",
+              "type": "reddit",
+              "date": "2024-02",
+              "note": "First-year CS student asks whether summer courses at the University of Florida will transfer"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1f2m8tp/comment/lk9wuii/",
+              "type": "reddit",
+              "date": "2024-08",
+              "note": "Student arranging summer-session gen-ed transfer credit with an advisor"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Study abroad",
+          "aliases": [
+            "Semester abroad",
+            "Exchange program",
+            "Study away"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 87,
+            "social": 12,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tryhard",
+          "tierRationale": "The clever 'not a CMU class' answer. A planned study-abroad term gives CMU credit.",
+          "evidence": [
+            {
+              "url": "https://coursecatalog.web.cmu.edu/aboutcmu/undergraduate-options/study-abroad/",
+              "type": "official",
+              "date": "undated",
+              "note": "Catalog: a well-planned program lets a student receive credit for study abroad and still graduate on time"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1cwoe8i/comment/l50hhew/",
+              "type": "reddit",
+              "date": "2024-05",
+              "note": "Student says CMU was lenient in transferring study-abroad credit"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "IB credit",
+          "aliases": [
+            "IB",
+            "International Baccalaureate",
+            "IB HL"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 7,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "The AP equivalent for IB students. Only Higher Level scores of 6 or 7 count.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/registrar/registration/ap-transfer-credit.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Registrar: IB credit applies only to HL exams with scores of 6 or 7"
+            },
+            {
+              "url": "https://www.cmu.edu/hub/registrar/docs/ib-credit.pdf",
+              "type": "official",
+              "date": "undated",
+              "note": "IB equivalency chart"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1uwf2a7/",
+              "type": "reddit",
+              "date": "2026-07",
+              "note": "Student says an IB Math AA HL 7 gives 21-122 credit"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Undergraduate research for credit",
+          "aliases": [
+            "Research for credit",
+            "Research",
+            "Research units",
+            "03-445"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 10,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Joining a lab for units instead of pay is common by sophomore year.",
+          "evidence": [
+            {
+              "url": "https://cmu.edu/bio/research/ugr/rfc.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Biology: Research for Credit 03-445 (1-18 units), Honors Research 03-545"
+            },
+            {
+              "url": "https://www.cmu.edu/cbd/education/courses-offered/02-500-undergrad-research-in-comp-bio.html",
+              "type": "official",
+              "date": "undated",
+              "note": "02-500: supervised research for academic credit in Computational Biology"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1jmj12p/comment/mkcwids/",
+              "type": "reddit",
+              "date": "2025-03",
+              "note": "Advice on emailing faculty about RA or research-for-credit positions"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Physical education class",
+          "aliases": [
+            "PE",
+            "PE class",
+            "Phys ed",
+            "69-xxx",
+            "Gym class"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 13,
+            "social": 4,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "3-unit PE courses like pickleball, archery, fencing or horseback riding are a known easy few units.",
+          "evidence": [
+            {
+              "url": "https://coursecatalog.web.cmu.edu/aboutcmu/athletics/courses/",
+              "type": "official",
+              "date": "undated",
+              "note": "Catalog lists 69-xxx courses, mostly 3 units: Pickleball, Archery, Fencing, Intro to Horseback Riding, Lifeguard Training"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/161esvt/comment/jxryovj/",
+              "type": "reddit",
+              "date": "2023-08",
+              "note": "PE instructors expect drops and let nearly everyone who shows up join"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "CMU Pre-College credit",
+          "aliases": [
+            "Pre-College",
+            "Pre-College Summer Session",
+            "Summer Session pre-college"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 111,
+            "social": 38,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Many admits took Pre-College. Summer Session students take real CMU courses and get a CMU transcript.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/pre-college/academic-programs/summer-session.html",
+              "type": "official",
+              "date": "undated",
+              "note": "High school students enroll in CMU college courses, earn credit and get a Carnegie Mellon transcript"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1jnu1ij/",
+              "type": "reddit",
+              "date": "2025-03",
+              "note": "Incoming SCS student plans to use classes taken at CMU during Pre-College"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Cross-register at another Pittsburgh school",
+          "aliases": [
+            "Cross-registration",
+            "PCHE",
+            "Take a class at Pitt",
+            "Pitt class"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 41,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Real but under-used. One PCHE course per semester at Pitt, Duquesne, Chatham and others.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/registrar/registration/cross/outgoing.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Registrar: CMU students may cross-register at PCHE schools"
+            },
+            {
+              "url": "https://www.cmu.edu/hub/registrar/registration/cross/incoming.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Full-time students at the ten PCHE schools may cross-register for one course per semester"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/13kwmbw/comment/jkq3l70/",
+              "type": "reddit",
+              "date": "2023-05",
+              "note": "Says most people aren't aware of cross-registration and mentions using Pitt for a core requirement"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/12gsi2x/comment/jfm6pgx/",
+              "type": "reddit",
+              "date": "2023-04",
+              "note": "Suggests cross-registering for Sanskrit at Pitt"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Internship for credit",
+          "aliases": [
+            "Internship",
+            "Internship credit",
+            "Summer internship course",
+            "18-499"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Departments offer internship courses (18-499 ECE, 52-590 BXA, English internships). Few people think of them because most internships are paid.",
+          "evidence": [
+            {
+              "url": "https://courses.ece.cmu.edu/18499",
+              "type": "official",
+              "date": "undated",
+              "note": "ECE 18-499 Summer Internship: puts the internship on the transcript"
+            },
+            {
+              "url": "https://www.cmu.edu/hss/english/student-experience/internships.html",
+              "type": "official",
+              "date": "undated",
+              "note": "English: a 9-unit internship needs 120-140 hours on site"
+            },
+            {
+              "url": "https://www.cmu.edu/dietrich/students/undergraduate/experiential-learning/internships/index.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Dietrich internships for credit"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Independent study",
+          "aliases": [
+            "Directed study",
+            "Reading course",
+            "99-405"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 21,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Known, but you only learn it after finding a faculty sponsor.",
+          "evidence": [
+            {
+              "url": "https://cmu.edu/bio/research/ugr/rfc.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Biology Independent Study 03-210: 1 unit is 1 hour of work a week"
+            },
+            {
+              "url": "https://www.hcii.cmu.edu/academics/independent-study",
+              "type": "official",
+              "date": "undated",
+              "note": "HCII independent study page"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/nrdls3/",
+              "type": "reddit",
+              "date": "2021-06",
+              "note": "Student describes a 6-unit independent study set up with a professor"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Senior honors thesis",
+          "aliases": [
+            "Honors thesis",
+            "Senior thesis",
+            "Thesis",
+            "Senior Honors Program"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 9,
+            "social": 2,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Only seniors do it. Dietrich's thesis is an 18-unit, two-semester sequence.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/dietrich/students/undergraduate/programs/senior-honors/",
+              "type": "official",
+              "date": "undated",
+              "note": "Dietrich Senior Honors Program: 2-semester, 18-unit thesis sequence plus 66-400 Honors Colloquium"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/14tbxen/comment/jr1whxj/",
+              "type": "reddit",
+              "date": "2023-07",
+              "note": "Alum says research with a professor became their senior thesis"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "TA for credit",
+          "aliases": [
+            "TA",
+            "Teaching assistant",
+            "Be a TA for units",
+            "85-294"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Most TAs are paid. Some departments let you take units instead, e.g. Psychology's 85-294.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/dietrich/psychology/undergraduate/current-students/research-and-internships/teaching-assistantships.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Psychology TAs can choose pay or course credit through 85-294 Teaching Assistant Course"
+            },
+            {
+              "url": "https://www.cmu.edu/dietrich/students/undergraduate/resources/ta-opportunities/ta-by-dept.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Dietrich TA information by department"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Dual enrollment credit",
+          "aliases": [
+            "Dual enrollment",
+            "College in high school",
+            "Dual credit"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 3,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Some admits bring college classes taken in high school. CMU decides by school, and many are not accepted.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1dr1lac/comment/lat673r/",
+              "type": "reddit",
+              "date": "2024-06",
+              "note": "Says at CMU each school decides whether dual-enrollment credit is awarded"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1jnu1ij/",
+              "type": "reddit",
+              "date": "2025-03",
+              "note": "Incoming student plans to transfer free-elective dual-enrollment credits"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Teach a StuCo",
+          "aliases": [
+            "StuCo instructor",
+            "StuCo practicum",
+            "98-000"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Everyone knows you can take a StuCo. Fewer know the instructors also get 3 units through the 98-000 practicum.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/stuco/faq/index.html",
+              "type": "official",
+              "date": "undated",
+              "note": "StuCo instructors receive 3 free-elective units per course through the StuCo Practicum, 98-000"
+            },
+            {
+              "url": "https://coursecatalog.web.cmu.edu/aboutcmu/undergraduate-options/student-taught-courses/",
+              "type": "official",
+              "date": "undated",
+              "note": "Catalog: instructors and students receive 3 elective units"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "SURA",
+          "aliases": [
+            "Summer Undergraduate Research Apprenticeship",
+            "99-270"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 5,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "A summer research course with university-funded units, meant for students new to research. Known mostly to URO applicants.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/uro/summer%20research%20fellowships/sura/index.html",
+              "type": "official",
+              "date": "undated",
+              "note": "URO: SURA awards university-funded elective credit, 3 units per 45 hours up to 12 units for 180"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1jvig1e/comment/mmg4287/",
+              "type": "reddit",
+              "date": "2025-04",
+              "note": "SURA is research for credit meant for freshmen. SURF is the paid program"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1khxfff/",
+              "type": "reddit",
+              "date": "2025-05",
+              "note": "Student surprised to see SURA units billed, having expected them to be free"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "ROTC Naval Science courses",
+          "aliases": [
+            "ROTC",
+            "NROTC",
+            "Naval ROTC",
+            "Naval Science",
+            "32-xxx"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 15,
+            "social": 6,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Naval ROTC is hosted at CMU and its 32-xxx courses carry CMU units. Few non-cadets know.",
+          "evidence": [
+            {
+              "url": "https://coursecatalog.web.cmu.edu/aboutcmu/rotc/courses/",
+              "type": "official",
+              "date": "undated",
+              "note": "Catalog lists 32-xxx ROTC courses, e.g. 32-101 Introduction to Naval Science (6 units) and the 3-unit Naval Laboratory"
+            },
+            {
+              "url": "https://www.cmu.edu/veterans/rotc/index.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Naval ROTC is hosted at CMU. Army and Air Force ROTC units are hosted at Pitt"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "CMU Washington Semester Program",
+          "aliases": [
+            "Washington Semester",
+            "CMU/WSP",
+            "DC semester",
+            "Semester in DC"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 8,
+            "social": 2,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "A full 48-unit semester interning in DC. Mostly policy and IR students know it.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cmist/washington-center/washington-semester-program/academics.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Students earn 48 units: a 24-unit internship seminar plus two 12-unit seminars, while interning about 24 hours a week"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/12956kn/comment/jfulew5/",
+              "type": "reddit",
+              "date": "2023-04",
+              "note": "IR major describes doing an internship and classes in the Washington Semester Program"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Private music lessons for credit",
+          "aliases": [
+            "Music lessons",
+            "Studio lessons",
+            "Music Extension lessons",
+            "Voice lessons"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Non-majors can take School of Music studio lessons for credit, for a fee. Almost no one thinks of it.",
+          "evidence": [
+            {
+              "url": "https://cmu.edu/cfa/music/current-students/faq-how-tos/non-major-faq.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Elective studio lessons are open to all students through Music Extension, for credit or non-credit. A fee applies either way"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Cambridge A-Level credit",
+          "aliases": [
+            "A-Levels",
+            "A Level credit",
+            "Cambridge A-Levels",
+            "Cambridge International"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 4,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "A third exam route beside AP and IB, known mainly to international students.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/registrar/docs/cambridge-credit.pdf",
+              "type": "official",
+              "date": "undated",
+              "note": "Registrar's Cambridge Advanced Level Credit Policy"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/744bx3/comment/l6y7g8l/",
+              "type": "reddit",
+              "date": "2024-06",
+              "note": "Student notes that CMU's site only mentions Cambridge A-Levels, not AQA or Edexcel"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1lsxyr5/",
+              "type": "reddit",
+              "date": "2025-07",
+              "note": "Student shares the cambridge-credit.pdf table"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Semester at CMU-Qatar",
+          "aliases": [
+            "CMU-Q exchange",
+            "CMU Qatar",
+            "Qatar exchange",
+            "Campus exchange"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 3,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Pittsburgh students can spend a semester at the Doha campus and earn regular CMU units. Rarely done.",
+          "evidence": [
+            {
+              "url": "https://www.qatar.cmu.edu/student-experience/campus-exchange-pittsburgh/",
+              "type": "official",
+              "date": "undated",
+              "note": "Exchange students register for a semester at the other CMU campus and take courses that apply to their degrees"
+            },
+            {
+              "url": "https://www.cmu.edu/oie/administrators/exchange/docs/q-exch-procedure.pdf",
+              "type": "official",
+              "date": "undated",
+              "note": "OIE campus-exchange procedure for Qatar"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/12ijx6o/comment/jfv37vo/",
+              "type": "reddit",
+              "date": "2023-04",
+              "note": "Alum says they studied at CMU-Q for a semester abroad"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "CS Academy credit by exam",
+          "aliases": [
+            "CMU CS Academy",
+            "CS Academy exam",
+            "15-111"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 2,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "scotty",
+          "tierRationale": "High schoolers in CMU CS Academy's College Programming course can pass a CMU-graded final at their own school and get a CMU transcript for 15-111, which counts as the 15-112 prerequisite. Real credit by exam that almost no one knows about.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/registrar/registration/vnd/cs-academy.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Registrar: credit only for CPCS participants who enroll in and pass the CMU-supplied, CMU-graded exam, which produces a transcript"
+            },
+            {
+              "url": "https://csd.cs.cmu.edu/news/carnegie-mellon-universitys-cs-academy-pilots-academic-credit-by-examination-model",
+              "type": "official",
+              "date": "2023-01",
+              "note": "CSD news: pilot of transcripted credit by exam, $200 test, fulfils the 15-112 prerequisite"
+            },
+            {
+              "url": "https://csd.cmu.edu/course/15111/s25",
+              "type": "official",
+              "date": "2025",
+              "note": "15-111 College Programming and Computer Science (College in High School) course page"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ]
+    },
+    {
+      "id": "newq-20261222-tests-outside-courses",
+      "q": "Name a test, audition or assessment CMU students may have to take that isn't a regular course exam",
+      "status": "proposed",
+      "inclusionRule": "An official test, audition, review or screening that CMU (a department, school, office or CMU-hosted unit) requires or administers outside a course's own quizzes, midterms and finals: placement and proficiency exams, admission auditions and portfolio reviews, juries, PhD qualifiers and reviews, and required health or certification tests. External tests CMU merely accepts or requires for admission (AP, SAT/ACT, GRE, TOEFL/IELTS/Duolingo) do not count.",
+      "edgeCases": [
+        "AP/IB exams, SAT/ACT, GRE and TOEFL/IELTS/Duolingo are excluded: CMU accepts them but does not administer them. The owner may want TOEFL/IELTS as a lenient answer",
+        "Tartan Testing (COVID, 2021-22) and the Drama cut system are past practices; kept because many current students and alumni lived them",
+        "Audition and portfolio review are admission steps taken before students enroll; kept because the prompt says 'may have to take'",
+        "Navy PRT is administered by CMU's NROTC unit (cmu.edu/nrotc); Army ROTC fitness tests run through Pitt's battalion and are not separately included",
+        "Fundamentals of Engineering (FE) exam is external (NCEES) and is excluded; so are student-club auditions (a cappella, Scotch'n'Soda, Kiltie Band)",
+        "No evidence found that CMU or Carnegie Tech ever had a swim test; do not accept it",
+        "'English placement exam' is folded into First-Year Writing placement; harmony and solfege placement are merged into one answer",
+        "Thesis or dissertation defense is plausible but was not sourced as a CMU-specific item; consider adding as lenient"
+      ],
+      "answers": [
+        {
+          "canonical": "Math placement exam",
+          "aliases": [
+            "Calculus placement exam",
+            "Calc placement",
+            "Calculus assessment exam",
+            "Math placement",
+            "Math placement test",
+            "Precalculus placement exam",
+            "21-120 placement|21120 placement",
+            "21-122 placement|21122 placement"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 31,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "The first thing any incoming student thinks of; taken during orientation week for 21-090, 21-120, 21-122 and 21-259.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/math/undergrad/exams/calculus-assessment-exams.html",
+              "type": "official",
+              "date": "undated",
+              "note": "In-person placement exams during orientation week for 21-090, 21-120, 21-122 and 21-259; passing gives a prerequisite waiver, not credit"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/14zx7tq/",
+              "type": "reddit",
+              "date": "2023-07",
+              "note": "Incoming student asks about the placement tests for 21-120 and 21-122"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1upirmo/",
+              "type": "reddit",
+              "date": "2026-07",
+              "note": "Incoming SCS student asks whether to bother with the calc placement exams during orientation week"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Computer science placement exam",
+          "aliases": [
+            "CS placement exam",
+            "CS placement test",
+            "CS assessment",
+            "15-112 placement exam|15112 placement exam",
+            "Placing out of 15-112|Placing out of 15112",
+            "112 placement",
+            "Programming placement exam"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 24,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Every incoming CS-curious student hears about testing out of 15-112; many r/cmu threads each summer.",
+          "evidence": [
+            {
+              "url": "https://cmu.edu/first-year-orientation/preparing-for-cmu/course-registration.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Optional computer science placement exam for eligible students starting early July; also listed for Dietrich and SCS students"
+            },
+            {
+              "url": "https://www.cs.cmu.edu/~15122-archive/f25/about.shtml",
+              "type": "official",
+              "date": "2025-08",
+              "note": "15-122 prerequisites allow students who did very well on the CS Assessment on Canvas"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1ckj5ce/",
+              "type": "reddit",
+              "date": "2024-05",
+              "note": "Incoming SCS student without AP CS wants to place out of 15-112 with the placement test"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1ddm5zr/",
+              "type": "reddit",
+              "date": "2024-06",
+              "note": "Asks what score is needed to pass the CS placement test to skip 15-112"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Audition",
+          "aliases": [
+            "Auditions",
+            "Music audition",
+            "Drama audition",
+            "School of Music audition",
+            "School of Drama audition",
+            "BXA audition",
+            "Musical theatre audition"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 40,
+            "social": 30,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tryhard",
+          "tierRationale": "The 'clever' non-exam answer most players land on: CFA drama and music applicants must audition.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/admission/majors-programs/college-of-fine-arts/school-of-drama",
+              "type": "official",
+              "date": "undated",
+              "note": "School of Drama admission page (audition/interview based admission)"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1anqmfk/",
+              "type": "reddit",
+              "date": "2024-02",
+              "note": "Applicant asks what School of Music auditions are like"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1iw21lq/",
+              "type": "reddit",
+              "date": "2025-02",
+              "note": "Applicant preparing for a BXA violin audition"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1lr9r65/",
+              "type": "reddit",
+              "date": "2025-07",
+              "note": "Applicant asks about the classical monologue for the musical theatre audition"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Language placement exam",
+          "aliases": [
+            "Language placement",
+            "Language placement test",
+            "Spanish placement exam",
+            "Chinese placement test",
+            "French placement exam",
+            "Modern Languages placement test",
+            "Foreign language placement"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 8,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Taken online in the summer by anyone continuing a language; common but not the first thing people name.",
+          "evidence": [
+            {
+              "url": "https://cmu.edu/first-year-orientation/preparing-for-cmu/course-registration.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Online language placement exam run by Languages, Cultures and Applied Linguistics for students continuing language study, taken in summer"
+            },
+            {
+              "url": "https://www.cmu.edu/teaching/assessment/examples/programlevel-bycollege/hss/program_placementtest-ML.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Modern Languages placement test is scored online automatically; everyone who studied the language before is directed to take it"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/jr9w1j/",
+              "type": "reddit",
+              "date": "2020-11",
+              "note": "Student asks what the Spanish placement exam covered"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/vkul3i/",
+              "type": "reddit",
+              "date": "2022-06",
+              "note": "Incoming student asks what 'Semester level: 5' means on Chinese placement results"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "First-Year Writing placement",
+          "aliases": [
+            "Writing placement",
+            "Writing placement exam",
+            "Writing placement test",
+            "FYW placement",
+            "76-101 placement|76101 placement",
+            "English placement exam",
+            "English placement test",
+            "Informed self-placement",
+            "Self-informed placement"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 5,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Summer Canvas exam for multilingual students that decides 76-100 vs 76-101; architecture and art students also get an English placement exam.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/dietrich/english/academic-programs/writing-and-communication/fyw-course-placement.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Informed self-placement with an online Canvas exam from early June to late July; exemptions for AP 5, IB 7, or four years of US/Canada/UK high school"
+            },
+            {
+              "url": "https://cmu.edu/first-year-orientation/preparing-for-cmu/course-registration.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Lists an online English placement exam for multilingual students and a required English Placement Exam for School of Architecture students"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1dn78c8/",
+              "type": "reddit",
+              "date": "2024-06",
+              "note": "Student cramming for the writing placement test"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1mrygdy/",
+              "type": "reddit",
+              "date": "2025-08",
+              "note": "Student asked to do an interview after submitting the essay for 76-100/76-101 self-informed placement"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Physics placement exam",
+          "aliases": [
+            "Physics placement",
+            "Physics placement test",
+            "33-141 placement|33141 placement",
+            "Physics I placement"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 3,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "MCS and CIT students can test out of Physics I during orientation; known to science/engineering students.",
+          "evidence": [
+            {
+              "url": "https://cmu.edu/first-year-orientation/preparing-for-cmu/course-registration.html",
+              "type": "official",
+              "date": "undated",
+              "note": "MCS students can take optional math, physics (if eligible) and biology (if eligible) placement exams during orientation week"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1ttrjwv/comment/ovy3vbo/",
+              "type": "reddit",
+              "date": "2026-07",
+              "note": "Incoming student wants to skip 33-141 with the placement exam"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1lq3j9c/comment/n1jcega/",
+              "type": "reddit",
+              "date": "2025-07",
+              "note": "Comment notes math and physics have placement exams to get out of classes"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Architecture portfolio review",
+          "aliases": [
+            "Portfolio review",
+            "Portfolio",
+            "Arch portfolio review",
+            "Design portfolio review",
+            "Art portfolio review"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 6,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Applicants to Architecture (and Art/Design) present a portfolio; known to CFA students and applicants.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/kpdnx1/",
+              "type": "reddit",
+              "date": "2021-01",
+              "note": "Applicant asks about CMU Architecture's portfolio review session"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/107252d/",
+              "type": "reddit",
+              "date": "2023-01",
+              "note": "Applicant missed the sign-up for the online Architecture portfolio review"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1qf1r72/",
+              "type": "reddit",
+              "date": "2026-01",
+              "note": "Applicant's Architecture portfolio review is that Sunday"
+            },
+            {
+              "url": "https://art.cmu.edu/undergraduate/portfolio-apply/",
+              "type": "official",
+              "date": "undated",
+              "note": "School of Art portfolio guidance for applicants"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Tartan Testing",
+          "aliases": [
+            "COVID test",
+            "COVID testing",
+            "Tartan Testing COVID",
+            "Weekly COVID test",
+            "Asymptomatic COVID test",
+            "Saliva test"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 5,
+            "reddit": 13,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Weekly asymptomatic COVID testing required of on-campus students in 2021-22; anyone there then remembers it, but it is past.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2021/january/tartan-testing.html",
+              "type": "official",
+              "date": "2021-01",
+              "note": "Launch of the Tartan Testing asymptomatic COVID-19 program; on-campus students expected to test weekly"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/l687wv/",
+              "type": "reddit",
+              "date": "2021-01",
+              "note": "Student describes a Tartan Testing COVID test on campus"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/s3ahuw/",
+              "type": "reddit",
+              "date": "2022-01",
+              "note": "Unvaccinated/exempt students needed weekly Tartan Testing"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "PhD qualifying exam",
+          "aliases": [
+            "Quals",
+            "Qual",
+            "Qualifying exam",
+            "Qualifier",
+            "Qualifiers",
+            "ECE quals",
+            "Qualifying oral exam"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 3,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Well known among grad students and anyone who knows a PhD student; ECE, Math, EPP and MechE all have one.",
+          "evidence": [
+            {
+              "url": "https://www.ece.cmu.edu/academics/phd-ece/qualifying-exam.html",
+              "type": "official",
+              "date": "undated",
+              "note": "ECE PhD students must first sit the qualifying exam by their fourth semester and pass by the fifth"
+            },
+            {
+              "url": "https://www.cmu.edu/math/grad/phd/requirements2024.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Math PhD students must pass the Qualifying Oral Examination by the end of the fifth semester"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1adp8px/comment/kk5kcy2/",
+              "type": "reddit",
+              "date": "2024-01",
+              "note": "MechE PhD comment says the qualifying exam has been made easier"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Mathematics Maturity Survey",
+          "aliases": [
+            "Math Maturity Survey",
+            "MMS",
+            "Math maturity exam",
+            "Math maturity test"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 20,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "A 2.5-hour proof-readiness exam for would-be math majors who want 21-242; very CMU, known mostly in MCS.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/math/undergrad/exams/mathematics-maturity-survey.html",
+              "type": "official",
+              "date": "undated",
+              "note": "2.5-hour paper exam at 8 AM Monday of orientation week; places first-years into honors 21-242 or other advanced courses"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/15mrqo9/",
+              "type": "reddit",
+              "date": "2023-08",
+              "note": "Student registered for the Math Maturity Survey asks how hard it is"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1jvworu/",
+              "type": "reddit",
+              "date": "2025-04",
+              "note": "Student asks what kinds of questions are on the MMS"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Chemistry placement exam",
+          "aliases": [
+            "Chem placement exam",
+            "Chemistry placement",
+            "Chem placement",
+            "Honors chem placement exam",
+            "09-107 placement|09107 placement"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 2,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Only MCS/CIT chem-takers deciding on Honors Chemistry know it; no official page found.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1urvvgg/",
+              "type": "reddit",
+              "date": "2026-07",
+              "note": "Incoming student weighs taking the Honors Chem placement exam vs Modern Chem II with AP credit"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1utrari/",
+              "type": "reddit",
+              "date": "2026-07",
+              "note": "Incoming student plans to take the placement exam for honors chemistry"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Economics placement exam",
+          "aliases": [
+            "Econ placement exam",
+            "Econ placement",
+            "73-102 placement|73102 placement",
+            "Microeconomics placement exam",
+            "Tepper placement exam"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Listed for Dietrich and Tepper first-years but rarely talked about.",
+          "evidence": [
+            {
+              "url": "https://cmu.edu/first-year-orientation/preparing-for-cmu/course-registration.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Dietrich students can take Calculus, Economics and Computer Science placement exams in the summer; Tepper runs course placement exams from June"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1vnhbxx/",
+              "type": "reddit",
+              "date": "2026-08",
+              "note": "Post titled '73-102 placement exam?'"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Music jury",
+          "aliases": [
+            "Jury",
+            "Juries",
+            "Music juries",
+            "Performance jury",
+            "End-of-semester jury",
+            "Sophomore comprehensive review"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 4,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Every School of Music studio student plays a jury each semester; outsiders rarely think of it.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cfa/music/current-students/guidelines-forms/juries.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Students in Major Studio or BXA Studio must perform a jury each semester"
+            },
+            {
+              "url": "https://www.cmu.edu/cfa/music/current-students/student-policies/performance-policies.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Sophomore voice majors take a comprehensive review that replaces the second-semester jury"
+            },
+            {
+              "url": "https://www.cmu.edu/cfa/music/current-students/guidelines-forms/pdf-documents/jury-form-fillable.pdf",
+              "type": "official",
+              "date": "undated",
+              "note": "Jury comment and grading form"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "ITA test",
+          "aliases": [
+            "International Teaching Assistant test",
+            "ITA certification",
+            "ITA exam",
+            "TA English test",
+            "English fluency test for TAs"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 4,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Required by CMU policy and Pennsylvania law for non-native English-speaking TAs; known to international grad students.",
+          "evidence": [
+            {
+              "url": "https://cmu.edu/student-success/programs/ita-certification/index.html",
+              "type": "official",
+              "date": "undated",
+              "note": "ITA certification run by Student Academic Success Center"
+            },
+            {
+              "url": "https://www.cmu.edu/policies/faculty/evaluation-certification-english-fluency-instructors.html",
+              "type": "official",
+              "date": "undated",
+              "note": "University policy on English fluency certification of instructors, including TAs for undergrad and grad classes"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1fy1rfr/",
+              "type": "reddit",
+              "date": "2024-10",
+              "note": "Post explains CMU requires non-native English speakers who want to TA to take the ITA test"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "TB screening",
+          "aliases": [
+            "TB test",
+            "Tuberculosis test",
+            "Tuberculosis screening",
+            "IGRA",
+            "IGRA blood test",
+            "QuantiFERON",
+            "TB blood test"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 2,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "A health-form requirement before arrival; people forget it until it causes a hold.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/health-services/new-students/index.html",
+              "type": "official",
+              "date": "undated",
+              "note": "New students complete a Tuberculosis Screening Form, followed by a blood IGRA test if indicated"
+            },
+            {
+              "url": "https://www.cmu.edu/policies/student-and-student-life/immunizations.html",
+              "type": "official",
+              "date": "undated",
+              "note": "All students must follow the screening protocol for tuberculosis"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1enqbo9/",
+              "type": "reddit",
+              "date": "2024-08",
+              "note": "Student wonders if an incomplete TB test is causing a hold"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Music theory placement test",
+          "aliases": [
+            "Harmony placement test",
+            "Harmony placement",
+            "Solfege placement test",
+            "Solfege placement",
+            "Solfège placement",
+            "Ear training placement"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Only School of Music and BXA music students take these in late summer; almost nobody else knows.",
+          "evidence": [
+            {
+              "url": "https://cmu.edu/first-year-orientation/preparing-for-cmu/course-registration.html",
+              "type": "official",
+              "date": "undated",
+              "note": "School of Music and BXA Music students take a Harmony placement test and a Solfege placement test (late July/early August, or at orientation for BXA)"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1guqkr1/comment/lxwq6c2/",
+              "type": "reddit",
+              "date": "2024-11",
+              "note": "Comment lists Solfege and Harmony as core School of Music classes"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Beginning Piano Test",
+          "aliases": [
+            "Piano test",
+            "Piano proficiency test",
+            "Piano proficiency",
+            "Keyboard proficiency",
+            "57-294|57294"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "A 0-unit 'course' (57-294) that music minors take to skip Beginning Piano; deep cut.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cfa/music/pdf-documents/academic-documents/checklists/undergraduate/MinorinMusic2011.pdf",
+              "type": "official",
+              "date": "2011",
+              "note": "Minor in Music checklist lists 57-294 Beginning Piano Test, 0 units, as the alternative to 57-329/330 Beginning Piano"
+            },
+            {
+              "url": "https://www.cmu.edu/cfa/music/programs/undergraduate-programs/undergrad-music-minors.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Beginning Piano is required of students who do not pass a piano proficiency test"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/g24yh9/",
+              "type": "reddit",
+              "date": "2020-04",
+              "note": "New music minor asks about the prerequisite Beginning Piano Test"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Biology placement exam",
+          "aliases": [
+            "Bio placement exam",
+            "Biology placement",
+            "Bio placement",
+            "Modern Biology placement",
+            "03-121 placement|03121 placement"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Listed only for eligible MCS students at orientation; no student chatter found.",
+          "evidence": [
+            {
+              "url": "https://cmu.edu/first-year-orientation/preparing-for-cmu/course-registration.html",
+              "type": "official",
+              "date": "undated",
+              "note": "MCS students can take optional biology placement exams (if eligible) during orientation week"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Drama cut",
+          "aliases": [
+            "The cut",
+            "Cut system",
+            "Getting cut",
+            "Drama cut system",
+            "School of Drama cut"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 1,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "School of Drama used to drop students each semester if faculty judged their progress weak; now abolished, known only through alumni stories.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2025/february/josh-gad-returns-to-the-school-of-drama",
+              "type": "official",
+              "date": "2025-02",
+              "note": "Describes the now-extinct cut system, in which students were cut if professors didn't think they were making enough progress; 'the cut system was eventually cut'"
+            },
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2019/may/broadway-skinner.html",
+              "type": "official",
+              "date": "2019-05",
+              "note": "1992 alum recalls that they cut performers every semester"
+            },
+            {
+              "url": "https://newsinteractive.post-gazette.com/carnegie-mellon-university-school-of-drama-star-factory-patrick-wilson-susan-tsu-john-wells-myhala-herrold-purnell-center/",
+              "type": "news",
+              "date": "undated",
+              "note": "Post-Gazette feature recounts a freshman warned he would be cut unless he improved"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Navy PRT",
+          "aliases": [
+            "PRT",
+            "Physical Readiness Test",
+            "NROTC fitness test",
+            "ROTC fitness test",
+            "Marine PFT",
+            "Physical Fitness Test"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Only NROTC midshipmen (CMU hosts the Pittsburgh NROTC unit) take it; nearly no one else thinks of it.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/nrotc/battalion/physical%20fitness%20standards/index.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Navy options must score 'good' or better on each part of the Navy PRT (1.5-mile run, planks, push-ups); Marine options need 225+ on the PFT"
+            },
+            {
+              "url": "https://www.cmu.edu/nrotc/prospective/life/fitness/index.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Twice-weekly battalion PT; midshipmen below standard get remedial PT"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Black Friday",
+          "aliases": [
+            "Doctoral Student Review",
+            "DSR",
+            "CSD Black Friday",
+            "Black Friday review",
+            "PhD Black Friday"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "scotty",
+          "tierRationale": "CSD faculty meet at the end of every semester to review every PhD student's progress, a meeting long called 'Black Friday'. It was renamed the Doctoral Student Review; almost unknown outside SCS PhDs.",
+          "evidence": [
+            {
+              "url": "https://www.scs.cmu.edu/event-type/meeting?page=10",
+              "type": "official",
+              "date": "2018-05",
+              "note": "SCS events calendar lists 'Computer Science Doctoral Student Review (Black Friday)' sessions on May 17-18, 2018 in Gates 6115, split by area; May 2017 'Computer Science Department \"Black Friday\"' sessions also listed"
+            },
+            {
+              "url": "https://scs-phd-deans-committee.github.io/welcome-to-scs",
+              "type": "official",
+              "date": "undated",
+              "note": "SCS PhD Dean's committee guide: Black Friday is the formal PhD progress review at the end of each semester, now known as the Doctoral Student Review"
+            },
+            {
+              "url": "https://csd.cmu.edu/calendar/doctoral-student-review-dsr-s25-aigraphicstheory",
+              "type": "official",
+              "date": "2025-05",
+              "note": "CSD calendar entry for Doctoral Student Review (DSR) S25, AI/Graphics/Theory, years 1-3"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ]
+    },
+    {
+      "id": "newq-20261222-reasons-for-a-cmu-hold",
+      "q": "Name a reason CMU can put a hold on your registration or student account",
+      "status": "proposed",
+      "inclusionRule": "A cause of an official CMU hold or block on registration, SIO access, enrollment status, transcripts or the diploma, as shown in SIO or described by a CMU office. Each answer is the reason (e.g., unpaid balance). Office and form names are aliases.",
+      "edgeCases": [
+        "Housing, dining, health insurance and other charges count only through the unpaid-balance answer (they are aliases), not as separate answers",
+        "Not choosing health insurance is excluded: CMU auto-enrolls you and posts a charge. It is not a hold unless that charge goes unpaid",
+        "Federal loan exit counseling is excluded: CMU sends reminders, but no CMU page says it holds the diploma or transcript (other schools do)",
+        "The fall 2021 COVID vaccine rule led to administrative suspension, not a registration hold, so it is excluded",
+        "Academic and disciplinary suspension are enrollment statuses, not SIO 'holds', but they block registration. They are kept because players will say them. Check with the owner",
+        "Safer Scotties courses, OIE check-in and the final high school transcript are required, but no source confirms a hold. They are marked unverified",
+        "The Heinz new-student hold is folded into the advising hold"
+      ],
+      "answers": [
+        {
+          "canonical": "Unpaid student account balance",
+          "aliases": [
+            "Unpaid balance",
+            "Unpaid bill",
+            "Unpaid tuition",
+            "Past due balance",
+            "Owing money",
+            "Financial hold",
+            "Student Accounts hold",
+            "SAO hold",
+            "Unpaid housing charges",
+            "Unpaid dining charges"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "The first thing anyone says. CMU's own financial obligation terms name the hold.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/sfs/billing/sfo.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Student Financial Obligation Terms: if any amount is past due, CMU may place a financial hold that can block registering, receiving your diploma and, where the law allows, transcripts"
+            },
+            {
+              "url": "https://www.cmu.edu/hub/registrar/registration/steps/index.html",
+              "type": "official",
+              "date": "undated",
+              "note": "HUB registration steps: a financial hold placed by Student Accounts shows a warning where your registration start time would be"
+            },
+            {
+              "url": "https://www.cmu.edu/es/forms/s3-student-record-update-guide.pdf",
+              "type": "official",
+              "date": "2026-05",
+              "note": "S3 guide: status BB Ineligible to Enroll often means a financial hold, which prevents registration; S3/S4 administrative suspensions are financial holds"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Academic advising hold (meet with your advisor)",
+          "aliases": [
+            "Advising hold",
+            "Advisor hold",
+            "Academic hold",
+            "Meet with your advisor",
+            "Department hold",
+            "Scheduling hold",
+            "Haven't met with advisor",
+            "Heinz registration hold"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 3,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Every student hears 'talk to your advisor to lift the hold'. The HUB page names the academic hold placed by your department.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/registrar/registration/steps/index.html",
+              "type": "official",
+              "date": "undated",
+              "note": "HUB: 'an academic hold placed by your department' blocks registration; contact your academic advisor"
+            },
+            {
+              "url": "https://www.heinz.cmu.edu/admitted-students/full-time/enrolling-student-portal/registration-course-description-advising",
+              "type": "official",
+              "date": "undated",
+              "note": "Heinz College: incoming students get a registration hold and must meet their academic advisor in August"
+            },
+            {
+              "url": "https://www.cmu.edu/es/s3-project/docs/advising-roster-guide.pdf",
+              "type": "official",
+              "date": "2020-11",
+              "note": "S3 Advising Roster Guide: advisors can add or remove registration holds in bulk and must type a reason"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/o6sizv/",
+              "type": "reddit",
+              "date": "2021-06",
+              "note": "Incoming master's student complains some students' registration holds were lifted 40 minutes early"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Missing immunization records",
+          "aliases": [
+            "Immunizations",
+            "Immunization hold",
+            "Vaccine records",
+            "Vaccination records",
+            "Health hold",
+            "UHS hold",
+            "Health forms",
+            "Immunization Record Form",
+            "HealthConnect clearances",
+            "MMR",
+            "Meningitis vaccine",
+            "Missing vaccines"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": true
+          },
+          "suggestedTier": "tryhard",
+          "tierRationale": "The clever answer: everyone gets nagged by HealthConnect before arrival, and UHS says it causes a registration block.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/health-services/new-students/index.html",
+              "type": "official",
+              "date": "undated",
+              "note": "UHS New Students: failure to comply with health form and immunization requirements results in a class registration block and removal from university housing"
+            },
+            {
+              "url": "https://www.cmu.edu/policies/student-and-student-life/immunizations.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Immunization policy: UHS notifies the Registrar, who changes the student's status to not enrolled until requirements are met; housing residents are removed"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Tuberculosis (TB) screening not done",
+          "aliases": [
+            "TB screening",
+            "TB test",
+            "Tuberculosis screening",
+            "TB form",
+            "IGRA test"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Many new students fill in the TB form, but few remember it as its own cause of a block.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/health-services/new-students/index.html",
+              "type": "official",
+              "date": "undated",
+              "note": "UHS: you must meet the requirements for vaccine compliance and TB screening; failure to comply with these requirements results in a class registration block"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Not accepting the Student Financial Obligation terms",
+          "aliases": [
+            "Student Financial Obligation",
+            "SFO terms",
+            "Financial obligation agreement",
+            "Financial Responsibility Agreement",
+            "Financial terms in SIO"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "You click through it once in SIO and forget it, but SIO access is withheld until you accept.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/sfs/billing/sfo.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Students must acknowledge the financial obligation terms one time before SIO access is granted"
+            },
+            {
+              "url": "https://www.cmu.edu/student-affairs/cm-student-handbook/academic/student-financial-obligations.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Student Handbook: students must accept the terms once before they can access Student Information Online"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Unpaid parking citations or boot fees",
+          "aliases": [
+            "Parking tickets",
+            "Parking citations",
+            "Parking fines",
+            "Boot fee",
+            "Booted car",
+            "Unpaid parking"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Only drivers know, but citation fines can go onto your student account.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/transportation/citations/internal-enforcement.pdf",
+              "type": "official",
+              "date": "undated",
+              "note": "CMU Parking enforcement rules: fines and fees may be added to a Student Account, with authorization from the HUB; a fourth citation gets the car booted"
+            },
+            {
+              "url": "https://www.cmu.edu/sfs/billing/sfo.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Any past-due amount on the student account can bring a financial hold"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Unreturned library books",
+          "aliases": [
+            "Library books",
+            "Library fines",
+            "Overdue library book",
+            "Lost library book",
+            "Library replacement charge",
+            "Library block"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "A classic guess. CMU has no fines on books, but it charges a replacement fee at 30 days overdue and blocks the library account. One r/cmu commenter says the diploma can be held.",
+          "evidence": [
+            {
+              "url": "https://www.library.cmu.edu/borrow",
+              "type": "official",
+              "date": "undated",
+              "note": "CMU Libraries: no fines on books, a replacement charge at 30 days overdue, a $25 processing fee, and a blocked borrowing account until resolved"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/14e5v88/comment/jotjm8x/",
+              "type": "reddit",
+              "date": "2023-06",
+              "note": "In a thread about never returning a library book: they charge you, and if you don't pay they can hold back your diploma"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Academic suspension",
+          "aliases": [
+            "Academic action",
+            "Suspended for grades",
+            "Low GPA",
+            "Bad grades",
+            "Academic probation",
+            "Drop from program",
+            "S1 status"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Students know academic actions exist after their first semester grades. Suspension sets a status that prevents registering.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/es/forms/s3-student-record-update-guide.pdf",
+              "type": "official",
+              "date": "2026-05",
+              "note": "S3 guide: S1 Suspension/Academic is for poor academic performance or inadequate progress, set by the department through academic action letters"
+            },
+            {
+              "url": "https://www.cmu.edu/es/docs/advisor-guide.pdf",
+              "type": "official",
+              "date": "2022-01",
+              "note": "Advising Toolkit: Suspension/Academic is assigned by letter or email from the department"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Disciplinary suspension (student conduct)",
+          "aliases": [
+            "Conduct hold",
+            "Disciplinary hold",
+            "Student conduct",
+            "Community standards",
+            "OCSI",
+            "Disciplinary suspension",
+            "Conduct suspension"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Students know you can be suspended for conduct, but rarely think of it as a hold.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/es/forms/s3-student-record-update-guide.pdf",
+              "type": "official",
+              "date": "2026-05",
+              "note": "S3 guide: S2 Suspension/Disciplinary covers academic integrity violations and disciplinary actions per the Dean of Students"
+            },
+            {
+              "url": "https://www.cmu.edu/es/docs/advisor-guide.pdf",
+              "type": "official",
+              "date": "2022-01",
+              "note": "Advising Toolkit: Suspension/Disciplinary is assigned by letter from the department and OCSI"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Returning from a leave of absence without approval",
+          "aliases": [
+            "Leave of absence",
+            "LOA",
+            "Return from leave",
+            "Petition to return",
+            "Return from leave petition",
+            "On leave"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Known only to people who took leave: the hold stays until the return petition is approved and the account is cleared.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/docs/return-loa.pdf",
+              "type": "official",
+              "date": "undated",
+              "note": "Petition to Return from Leave of Absence has a 'Release of University Hold' line signed by the Senior Associate Registrar and a Student Accounts review of holds"
+            },
+            {
+              "url": "https://cmu.guide/loareturn/",
+              "type": "reference",
+              "date": "undated",
+              "note": "Unofficial student guide: you cannot register until the registration hold in SIO is removed, about two business days after the return decision"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Unfinished Safer Scotties online courses",
+          "aliases": [
+            "Safer Scotties",
+            "Navigating Substance Use",
+            "Healthy Relationships",
+            "Anti-Hazing course",
+            "Required online modules",
+            "Alcohol course",
+            "Canvas modules"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Every first-year is told to finish them by August 12. Many schools put a hold on for this, but no CMU page says CMU does.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/health-services/new-students/index.html",
+              "type": "official",
+              "date": "undated",
+              "note": "UHS: all new undergraduates must complete Safer Scotties Navigating Substance Use, Healthy Relationships and Anti-Hazing by August 12. The page states no hold, so the consequence is unconfirmed"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Missing OIE immigration check-in",
+          "aliases": [
+            "OIE check-in",
+            "Immigration check-in",
+            "SEVIS registration",
+            "OIE hold",
+            "International student check-in",
+            "Immigration e-form",
+            "MyOIE"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "International students know check-in is mandatory, but OIE pages give loss of status, not an SIO hold, as the penalty.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/oie/community-connections/orientation/index.html",
+              "type": "official",
+              "date": "undated",
+              "note": "OIE: new F-1/J-1 students must attend the mandatory orientation and SEVIS registration. No CMU page found describes it as a registration hold"
+            },
+            {
+              "url": "https://www.cmu.edu/oie/faq/pre-arrival-new-student.html",
+              "type": "official",
+              "date": "undated",
+              "note": "OIE FAQ: skipping check-in puts legal immigration status at risk"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Missing final high school transcript",
+          "aliases": [
+            "Final transcript",
+            "High school transcript",
+            "Final official transcript",
+            "Proof of graduation",
+            "Proof of degree"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "A deep cut: Admission requires it before fall classes, and federal aid is not paid out without it. No source names a hold.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/admission/admission/admission-faq",
+              "type": "official",
+              "date": "undated",
+              "note": "Admission FAQ: enrolling students must have a final transcript sent before fall classes; federal aid will not be disbursed to the account without it"
+            },
+            {
+              "url": "https://www.heinz.cmu.edu/admitted-students/full-time/admitted-student-portal/conditional-enrollment",
+              "type": "official",
+              "date": "undated",
+              "note": "Heinz: conditionally admitted graduate students must provide a final official transcript before the first class"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Degree withheld for a pending academic integrity case",
+          "aliases": [
+            "Academic integrity",
+            "Cheating case",
+            "Academic integrity case",
+            "Withheld degree",
+            "Plagiarism case",
+            "Diploma hold"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Few students know the Dean of Students can stop a degree from being certified until an integrity case ends.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/student-affairs/cm-student-handbook/academic-integrity-actions/withholding-a-degree.html",
+              "type": "official",
+              "date": "undated",
+              "note": "Student Handbook: the dean of students may direct that a degree not be certified by the registrar, and so not awarded, until academic integrity proceedings and all outcomes are done"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Enrolled in a CMU Online graduate certificate",
+          "aliases": [
+            "CMU Online",
+            "Online certificate",
+            "Online graduate certificate",
+            "Certificate program"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "A deep cut. Every online certificate student has a hold that stops self-registration, because the CMU Online team registers them.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/online/welcome/pdfs/handbook-software-engineering-with-ai-ay26-27.pdf",
+              "type": "official",
+              "date": "undated",
+              "note": "CMU Online handbook: all students in the online graduate certificate program have a 'hold' on their account that stops self-registration; the CMU Online team registers them"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Taking the CS Academy 15-111 exam as a non-degree student",
+          "aliases": [
+            "CS Academy",
+            "15-111",
+            "CS Academy exam",
+            "Non-degree student",
+            "CS Academy petition"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Almost no one has heard of this. CS Academy students approved to take the 15-111 exam accept a registration hold that limits them to that course.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/registrar/registration/vnd/docs/cs-academy-petition.pdf",
+              "type": "official",
+              "date": "undated",
+              "note": "CS Academy petition: 'my CMU course option will be restricted to 15-111 and ... I will have a registration hold on my account to prevent me from registering for other CMU courses'"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Cross-registering from another Pittsburgh school (PCHE)",
+          "aliases": [
+            "PCHE",
+            "Cross-registration",
+            "Cross registration",
+            "Cross-registered student",
+            "Pitt cross-registration",
+            "Pittsburgh Council on Higher Education"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "scotty",
+          "tierRationale": "The gem: a hold that means nothing is wrong. Students from Pitt, Duquesne and other PCHE schools see 'There is a registration hold' in SIO, placed on purpose so the Registrar can enroll them, and they don't need to do anything about it.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/registrar/registration/cross/incoming.html",
+              "type": "official",
+              "date": "undated",
+              "note": "HUB: PCHE students see 'There is a registration hold. In order to resolve the hold, please contact your advisor.' The hold is placed 'so that the Registrar's Office may register you independently', and they are still registered for the approved course"
+            },
+            {
+              "url": "https://www.cmu.edu/hub/registrar/registration/cross/resources.html",
+              "type": "official",
+              "date": "undated",
+              "note": "HUB enrollment resources repeat the registration hold notice for cross-registered students"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ]
+    }
+  ]
+}
