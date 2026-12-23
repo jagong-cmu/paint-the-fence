@@ -1,29 +1,29 @@
 # Pipeline report
 
-Run 2026-12-22 (applied). Gate: 16+ answers not rejected on review (single-source and unverified ones count and ship one tier rarer), a Freshman answer and exactly one gem.
+Run 2026-12-23 (applied). Gate: 16+ answers not rejected on review (single-source and unverified ones count and ship one tier rarer), a Freshman answer and exactly one gem.
 
-**Bank after the run:** 370 prompts (44 Pittsburgh), 26503 answers.
+**Bank after the run:** 370 prompts (44 Pittsburgh), 26569 answers.
 
 ## New prompts that passed (0)
 
 
 ## Merged into live prompts (15)
 
-- `daily-20261222-name-a-fee-or-charge-cmu-students-pay-on` → Name a fee or charge CMU students pay (on the bill or around campus): +9 (5 single-source/unverified, shipped one tier rarer)
-- `daily-20261222-name-a-place-to-park-a-car-at-or-near-cm` → Name a place to park a car at or near CMU (a lot, garage or kind of spot): +6 (3 single-source/unverified, shipped one tier rarer)
-- `daily-20261222-name-something-cmu-students-complain-abo` → Name something CMU students complain about with campus dining: +7 (5 single-source/unverified, shipped one tier rarer)
-- `daily-20261222-name-something-at-cmu-with-an-animal-in` → Name something at CMU with an animal in its name: +7
-- `daily-20261222-name-a-reason-cmu-students-email-a-profe` → Name a reason CMU students email a professor: +10 (6 single-source/unverified, shipped one tier rarer)
-- `daily-20261222-name-a-cmu-group-with-a-greek-letter-nam` → Name a CMU group with a Greek-letter name that isn't a social fraternity or sorority (past or present): +2
-- `daily-20261222-name-a-device-cmu-students-hook-up-to-cm` → Name a device CMU students hook up to CMU-DEVICE (the Wi-Fi for game consoles, TVs and gadgets): +7 (7 single-source/unverified, shipped one tier rarer)
-- `daily-20261222-name-a-place-to-get-coffee-on-cmu-s-camp` → Name a place to get coffee on CMU's campus (past or present): +6 (3 single-source/unverified, shipped one tier rarer)
-- `daily-20261222-name-something-at-or-from-cmu-about-cybe` → Name something at or from CMU about cybersecurity, privacy or hacking: +10 (3 single-source/unverified, shipped one tier rarer)
-- `daily-20261222-name-a-cmu-president-or-provost-past-or` → Name a CMU president or provost (past or present): +0
-- `daily-20261222-name-a-job-title-on-a-cmu-course-s-teach` → Name a job title on a CMU course's teaching staff: +7 (3 single-source/unverified, shipped one tier rarer)
-- `daily-20261222-name-a-hill-or-set-of-stairs-cmu-student` → Name a hill or set of stairs CMU students climb: +6 (6 single-source/unverified, shipped one tier rarer)
-- `daily-20261222-name-something-cmu-students-do-when-it-s` → Name something CMU students do when it snows: +8 (4 single-source/unverified, shipped one tier rarer)
-- `daily-20261222-name-something-at-cmu-that-s-always-brea` → Name something at CMU that's always breaking down, going offline or out of order: +8 (7 single-source/unverified, shipped one tier rarer)
-- `daily-20261222-name-a-big-annual-student-run-show-at-cm` → Name a big annual student-run show at CMU (dance, fashion, music or culture): +7 (6 single-source/unverified, shipped one tier rarer)
+- `daily-20261223-1-name-a-cmu-acronym-that-spells-an-actual` → Name a CMU acronym that spells an actual word: +4 (3 single-source/unverified, shipped one tier rarer)
+- `daily-20261223-2-name-something-at-cmu-with-a-non-english` → Name something at CMU with a non-English word in its name: +3 (1 single-source/unverified, shipped one tier rarer)
+- `daily-20261223-3-name-something-cmu-students-wait-in-line` → Name something CMU students wait in line for: +4 (4 single-source/unverified, shipped one tier rarer)
+- `daily-20261223-4-name-something-at-cmu-tied-to-the-u-s-mi` → Name something at CMU tied to the U.S. military (any era): +7 (3 single-source/unverified, shipped one tier rarer)
+- `daily-20261223-5-name-a-cmu-name-people-often-misspell-li` → Name a CMU name people often misspell (like "Carnegie Melon"): +8 (7 single-source/unverified, shipped one tier rarer)
+- `daily-20261223-6-name-a-cmu-robot-team-company-center-or-` → Name a CMU robot, team, company, center or project that has to do with cars, driving or racing: +2 (3 single-source/unverified, shipped one tier rarer)
+- `daily-20261223-7-name-an-ice-cream-dessert-or-bakery-spot` → Name an ice cream, dessert or bakery spot near CMU (past or present): +4 (4 single-source/unverified, shipped one tier rarer)
+- `daily-20261223-8-name-a-pizza-place-near-cmu-past-or-pres` → Name a pizza place near CMU (past or present): +3 (3 single-source/unverified, shipped one tier rarer)
+- `daily-20261223-9-name-a-cuisine-you-can-eat-on-cmu-s-camp` → Name a cuisine you can eat on CMU's campus (dining spots or food trucks): +1 (2 single-source/unverified, shipped one tier rarer)
+- `daily-20261223-10-name-something-inside-doherty-hall` → Name something inside Doherty Hall: +7 (1 single-source/unverified, shipped one tier rarer)
+- `daily-20261223-11-name-something-inside-baker-hall-or-port` → Name something inside Baker Hall or Porter Hall: +4 (3 single-source/unverified, shipped one tier rarer)
+- `daily-20261223-12-name-something-inside-hamerschlag-robert` → Name something inside Hamerschlag, Roberts, Scott or Ansys Hall: +6
+- `daily-20261223-13-name-a-website-or-app-a-cmu-course-makes` → Name a website or app a CMU course makes you use: +5 (3 single-source/unverified, shipped one tier rarer)
+- `daily-20261223-14-name-a-subscription-app-or-software-cmu-` → Name a subscription, app or software CMU gives students for free: +7 (3 single-source/unverified, shipped one tier rarer)
+- `daily-20261223-15-name-something-or-someone-at-cmu-called-` → Name something (or someone) at CMU called Andrew or Andy: +1 (1 single-source/unverified, shipped one tier rarer)
 
 ## Did not pass (0)
 

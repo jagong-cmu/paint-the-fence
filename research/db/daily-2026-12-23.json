@@ -1,0 +1,2549 @@
+{
+  "category": "daily-2026-12-23",
+  "researchedAt": "2026-12-23",
+  "prompts": [
+    {
+      "id": "daily-20261223-1-name-a-cmu-acronym-that-spells-an-actual",
+      "q": "Name a CMU acronym that spells an actual word",
+      "status": "shipped",
+      "existingPrompt": "Name a CMU acronym that spells an actual word",
+      "inclusionRule": "An official CMU Pittsburgh program, group, lab, project or robot whose acronym or initialism is itself an ordinary English word (or a name students say as a word).",
+      "edgeCases": [
+        "CHIMP counts: the CMU Highly Intelligent Mobile Platform robot is also a primate",
+        "Soar is spelled as a word in the cognitive-architecture literature"
+      ],
+      "answers": [
+        {
+          "canonical": "SALSA",
+          "aliases": [
+            "Spanish and Latin Student Association",
+            "Salsa club"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "SALSA is the Spanish and Latin Student Association; the acronym is also a dance and a sauce.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/student-diversity/student-resources/student-groups.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Student-group list names SALSA (Spanish and Latin Student Association)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "CREATE Lab",
+          "aliases": [
+            "Community Robotics, Education and Technology Empowerment Lab",
+            "CREATE"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "CREATE (Community Robotics, Education and Technology Empowerment) is the Robotics Institute lab behind GigaPan and Arduino-style projects.",
+          "evidence": [
+            {
+              "url": "https://www.cmucreatelab.org/",
+              "type": "official",
+              "date": "2026",
+              "note": "Lab site gives the expansion"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Soar",
+          "aliases": [
+            "SOAR cognitive architecture",
+            "State Operator And Result"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Soar, the cognitive architecture from Allen Newell and colleagues, started at CMU; the name is often described as an acronym.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Soar_(cognitive_architecture)",
+              "type": "reference",
+              "date": "2026",
+              "note": "Wikipedia: originated with Newell, Laird and Rosenbloom at CMU"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "CHIMP",
+          "aliases": [
+            "CMU Highly Intelligent Mobile Platform",
+            "CHIMP robot"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Tartan Rescue built CHIMP (CMU Highly Intelligent Mobile Platform) for the DARPA Robotics Challenge.",
+          "evidence": [
+            {
+              "url": "https://www.ri.cmu.edu/",
+              "type": "official",
+              "date": "2026",
+              "note": "Robotics Institute DARPA Robotics Challenge entry; not re-fetched this run"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "aliasSuggestions": []
+    },
+    {
+      "id": "daily-20261223-2-name-something-at-cmu-with-a-non-english",
+      "q": "Name something at CMU with a non-English word in its name",
+      "status": "shipped",
+      "existingPrompt": "Name something at CMU with a non-English word in its name",
+      "inclusionRule": "A place, group, event or thing at CMU Pittsburgh whose name contains a word from another language.",
+      "edgeCases": [
+        "Yella's is from Arabic yalla (let's go); etymology not confirmed by the dining page"
+      ],
+      "answers": [
+        {
+          "canonical": "Tazza D'Oro",
+          "aliases": [
+            "Tazza d'Oro",
+            "Tazza D'Oro Cafe",
+            "Tazza"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Italian for \"cup of gold\"; the Tepper Quad cafe in Rohr Commons.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/dining/news/2020/pdf/diningmap_01_spring2020-min.pdf",
+              "type": "official",
+              "date": "2026",
+              "note": "Dining map lists Rohr Commons - Tazza D'Oro"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Tahini",
+          "aliases": [
+            "Tahini kosher",
+            "Tahini Cohon"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Tahini is the Arabic/Hebrew word for sesame paste; the family-run kosher concept at CMU.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/dining",
+              "type": "official",
+              "date": "2026",
+              "note": "Dining pages name Tahini as a kosher concept"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Yella's",
+          "aliases": [
+            "Yellas",
+            "Yalla",
+            "Yella"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "New 2026 dining concept in Cohon Center; the name echoes Arabic yalla.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/dining/news/2026/newindining2026.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Dining news lists Yella's among 2026 concepts"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "aliasSuggestions": []
+    },
+    {
+      "id": "daily-20261223-3-name-something-cmu-students-wait-in-line",
+      "q": "Name something CMU students wait in line for",
+      "status": "shipped",
+      "existingPrompt": "Name something CMU students wait in line for",
+      "inclusionRule": "A thing, event or service at CMU Pittsburgh that students routinely queue for.",
+      "edgeCases": [
+        "Student Senate free crepes and boba count under Free food"
+      ],
+      "answers": [
+        {
+          "canonical": "Spring Carnival midway games",
+          "aliases": [
+            "Midway games",
+            "Carnival midway",
+            "Midway",
+            "Milk bottle toss"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 1,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Midway game lines are part of Carnival, though booths and rides already appear.",
+          "evidence": [
+            {
+              "url": "https://digitalcollections.library.cmu.edu/node/91534",
+              "type": "archive",
+              "date": "2026",
+              "note": "Archive photo shows students waiting in line for a Midway game"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "The HUB",
+          "aliases": [
+            "Hub",
+            "Enrollment Services",
+            "Hub Student Services"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Students queue at the HUB for forms, transcripts and ID issues.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/",
+              "type": "official",
+              "date": "2026",
+              "note": "HUB page; line anecdote not independently sourced"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Laundry machines",
+          "aliases": [
+            "Laundry",
+            "Dorm laundry",
+            "Washers and dryers"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Dorm laundry rooms fill up at peak times.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/housing/",
+              "type": "official",
+              "date": "2026",
+              "note": "Housing page; no queue evidence found"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Room draw",
+          "aliases": [
+            "Housing selection",
+            "Housing lottery",
+            "Room selection"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Housing selection day means waiting for your time slot.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/housing/",
+              "type": "official",
+              "date": "2026",
+              "note": "Housing page; no queue evidence found"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Dunkin truck",
+          "aliases": [
+            "Dunkin' food truck",
+            "Dunkin truck line"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "A Sidechat post jokes about the long line at a Dunkin food truck on campus.",
+          "evidence": [
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026",
+              "note": "One campus post (April 2026) paraphrased: people queue for the Dunkin truck instead of walking to the shop"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "aliasSuggestions": []
+    },
+    {
+      "id": "daily-20261223-4-name-something-at-cmu-tied-to-the-u-s-mi",
+      "q": "Name something at CMU tied to the U.S. military (any era)",
+      "status": "shipped",
+      "existingPrompt": "Name something at CMU tied to the U.S. military (any era)",
+      "inclusionRule": "A program, unit, project, event or person at CMU Pittsburgh with a documented link to the U.S. armed forces or defense research, any era.",
+      "edgeCases": [
+        "Crusher and Gladiator are defense-funded NREC robots"
+      ],
+      "answers": [
+        {
+          "canonical": "Army Specialized Training Program",
+          "aliases": [
+            "ASTP",
+            "WWII Army training program"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Carnegie Tech trained Army ASTP students in WWII; Kurt Vonnegut was one.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2025/october/the-wwii-army-specialized-training-program-at-carnegie-tech",
+              "type": "official",
+              "date": "2026",
+              "note": "CMU news on the WWII ASTP at Carnegie Tech"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Steel City Naval ROTC",
+          "aliases": [
+            "Steel City NROTC",
+            "Naval ROTC unit"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "The Steel City NROTC unit (1987) serves CMU, Pitt and Duquesne.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/about/military-education-and-workforce-preparation",
+              "type": "official",
+              "date": "2026",
+              "note": "Military education page"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Robotics Academy Navy partnership",
+          "aliases": [
+            "Navy Robotics Academy",
+            "Robotics Academy sailor training"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "A pilot training Navy sailors as robotics specialists.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/about/military-education-and-workforce-preparation",
+              "type": "official",
+              "date": "2026",
+              "note": "Military education page"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Data Driven Leadership (Army ATEC)",
+          "aliases": [
+            "Army Test and Evaluation Command program",
+            "Heinz College Army program",
+            "ATEC"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Heinz College program with U.S. Army Test and Evaluation Command.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/about/military-education-and-workforce-preparation",
+              "type": "official",
+              "date": "2026",
+              "note": "Military education page"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "DARPA Subterranean Challenge",
+          "aliases": [
+            "DARPA SubT",
+            "Team Explorer",
+            "SubT Challenge"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "CMU and Oregon State entered as Team Explorer.",
+          "evidence": [
+            {
+              "url": "https://www.ri.cmu.edu/project/darpa-subterranean-challenge-team-explorer/",
+              "type": "official",
+              "date": "2026",
+              "note": "RI project page"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "DARPA Robotics Challenge",
+          "aliases": [
+            "Tartan Rescue",
+            "DRC"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Tartan Rescue entered CHIMP in the DARPA Robotics Challenge.",
+          "evidence": [
+            {
+              "url": "https://www.ri.cmu.edu/",
+              "type": "official",
+              "date": "2026",
+              "note": "RI; not re-fetched this run"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Gladiator",
+          "aliases": [
+            "Gladiator UGV",
+            "Gladiator unmanned ground vehicle"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "NREC built the Gladiator tactical unmanned ground vehicle for the Marine Corps.",
+          "evidence": [
+            {
+              "url": "https://www.nrec.ri.cmu.edu/",
+              "type": "official",
+              "date": "2026",
+              "note": "NREC; not re-fetched this run"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Navy V-12 program",
+          "aliases": [
+            "V-12",
+            "Navy V-12"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Carnegie Tech reportedly hosted the WWII Navy V-12 officer training program.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/about/military-education-and-workforce-preparation",
+              "type": "official",
+              "date": "2026",
+              "note": "Recalled from general knowledge; confirm"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "aliasSuggestions": []
+    },
+    {
+      "id": "daily-20261223-5-name-a-cmu-name-people-often-misspell-li",
+      "q": "Name a CMU name people often misspell (like \"Carnegie Melon\")",
+      "status": "shipped",
+      "existingPrompt": "Name a CMU name people often misspell (like \"Carnegie Melon\")",
+      "inclusionRule": "A CMU person, place, building, unit or mascot whose spelling people commonly get wrong.",
+      "edgeCases": [
+        "Misspelling claims come from general student experience"
+      ],
+      "answers": [
+        {
+          "canonical": "Wean Hall",
+          "aliases": [
+            "Wean",
+            "Ween Hall",
+            "Wein Hall"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Often written Ween or Wein.",
+          "evidence": [
+            {
+              "url": "https://www.library.cmu.edu/history",
+              "type": "official",
+              "date": "2026",
+              "note": "Name confirmed; misspelling from experience"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Tepper",
+          "aliases": [
+            "Tepper Quad",
+            "Tepper School of Business",
+            "Tipper"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Tepper is frequently written Tepper or Tipper.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/dining/news/2020/pdf/diningmap_01_spring2020-min.pdf",
+              "type": "official",
+              "date": "2026",
+              "note": "Name confirmed"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Scotty",
+          "aliases": [
+            "Scottie",
+            "Scotty the Scottie Dog"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "The mascot is spelled Scotty, not Scottie.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/brand/brand-guidelines/visual-identity/mascot.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Brand guide spelling"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Posner",
+          "aliases": [
+            "Posner Center",
+            "Posner Hall"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Posner Center / Posner Hall is often misspelled.",
+          "evidence": [
+            {
+              "url": "https://www.library.cmu.edu/history",
+              "type": "official",
+              "date": "2026",
+              "note": "Name appears in library history"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Gesling Stadium",
+          "aliases": [
+            "Gesling",
+            "Gessling"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Often written Gessling.",
+          "evidence": [
+            {
+              "url": "https://athletics.cmu.edu/",
+              "type": "official",
+              "date": "2026",
+              "note": "Athletics site"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Scaife Hall",
+          "aliases": [
+            "Scaife",
+            "Schaife",
+            "Scaffe"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Hard-to-spell building name.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "official",
+              "date": "2026",
+              "note": "Recalled; confirm"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Heinz College",
+          "aliases": [
+            "Heinz",
+            "Hines College"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Occasionally written Hines.",
+          "evidence": [
+            {
+              "url": "https://www.heinz.cmu.edu/",
+              "type": "official",
+              "date": "2026",
+              "note": "Name only"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Kresge Theatre",
+          "aliases": [
+            "Kresge",
+            "Kresgie"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Kresge is easy to misspell.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cfa/",
+              "type": "official",
+              "date": "2026",
+              "note": "Name only"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "aliasSuggestions": []
+    },
+    {
+      "id": "daily-20261223-6-name-a-cmu-robot-team-company-center-or-",
+      "q": "Name a CMU robot, team, company, center or project that has to do with cars, driving or racing",
+      "status": "shipped",
+      "existingPrompt": "Name a CMU robot, team, company, center or project that has to do with cars, driving or racing",
+      "inclusionRule": "A CMU Pittsburgh robot, team, spinout, lab or project about vehicles, self-driving, driving or racing.",
+      "edgeCases": [
+        "Kodiak Robotics rejected: no CMU origin found"
+      ],
+      "answers": [
+        {
+          "canonical": "Tartan Racing",
+          "aliases": [
+            "Tartan Racing team",
+            "Urban Challenge team"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "The team that built Boss.",
+          "evidence": [
+            {
+              "url": "https://www.cs.cmu.edu/~tartanrace/tech.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Boss developed by Tartan Racing"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "RobotWits",
+          "aliases": [
+            "Robot Wits",
+            "RobotWits Inc"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Motion-planning spinout acquired by Waymo in 2021.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2021/august/robotwits-helps-pave-waymos-way.html",
+              "type": "official",
+              "date": "2026",
+              "note": "CMU news"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Locomation",
+          "aliases": [
+            "Locomation Inc"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Pittsburgh autonomous-truck company founded by people from CMU robotics.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Locomation",
+              "type": "reference",
+              "date": "2026",
+              "note": "CMU tie from general knowledge; confirm"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "H1ghlander",
+          "aliases": [
+            "Highlander",
+            "Red Team Highlander"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Red Team second robotic Hummer for the 2005 DARPA Grand Challenge.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/DARPA_Grand_Challenge_(2005)",
+              "type": "reference",
+              "date": "2026",
+              "note": "Red Team vehicles Sandstorm and H1ghlander"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Red Team",
+          "aliases": [
+            "Red Team Racing",
+            "Red Whittaker team"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Red Whittaker led the CMU Red Team in DARPA Grand Challenges.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/DARPA_Grand_Challenge_(2005)",
+              "type": "reference",
+              "date": "2026",
+              "note": "Grand Challenge entries"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "aliasSuggestions": []
+    },
+    {
+      "id": "daily-20261223-7-name-an-ice-cream-dessert-or-bakery-spot",
+      "q": "Name an ice cream, dessert or bakery spot near CMU (past or present)",
+      "status": "shipped",
+      "existingPrompt": "Name an ice cream, dessert or bakery spot near CMU (past or present)",
+      "inclusionRule": "An ice cream, dessert or bakery shop in Oakland, Squirrel Hill, Shadyside or Bloomfield that CMU students could walk or bus to, past or present.",
+      "edgeCases": [
+        "Klavon's (Strip District) rejected as too far",
+        "Pgh Crepes is a vendor at student events rather than a storefront"
+      ],
+      "answers": [
+        {
+          "canonical": "The Oakland Bakery & Market",
+          "aliases": [
+            "Oakland Bakery",
+            "Oakland Bakery and Market"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Oakland bakery with doughnuts and pastries.",
+          "evidence": [
+            {
+              "url": "https://www.visitpittsburgh.com/neighborhoods/oakland/",
+              "type": "reference",
+              "date": "2026",
+              "note": "Visit Pittsburgh Oakland guide"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Gluuteny Bakery",
+          "aliases": [
+            "Gluuteny"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Gluten-free bakery on Murray Ave in Squirrel Hill.",
+          "evidence": [
+            {
+              "url": "https://www.visitpittsburgh.com/blog/best-bakeries-in-pittsburgh",
+              "type": "reference",
+              "date": "2026",
+              "note": "Visit Pittsburgh bakery list"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Pgh Crepes",
+          "aliases": [
+            "Pittsburgh Crepes",
+            "PGH Crepes"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Crepe vendor that Student Senate books for campus events.",
+          "evidence": [
+            {
+              "url": "https://www.instagram.com/cmusenate/",
+              "type": "social",
+              "date": "2026",
+              "note": "Senate Instagram post (Oct 2026) announcing Pgh Crepes is back"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Dunkin'",
+          "aliases": [
+            "Dunkin Donuts",
+            "Dunkin"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "A Dunkin shop is a short walk from campus; students mention walking to the actual Dunkin.",
+          "evidence": [
+            {
+              "url": "https://sidechat.lol/",
+              "type": "social",
+              "date": "2026",
+              "note": "Sidechat post (Apr 2026) referencing the nearby Dunkin"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "aliasSuggestions": []
+    },
+    {
+      "id": "daily-20261223-8-name-a-pizza-place-near-cmu-past-or-pres",
+      "q": "Name a pizza place near CMU (past or present)",
+      "status": "shipped",
+      "existingPrompt": "Name a pizza place near CMU (past or present)",
+      "inclusionRule": "A pizza shop in Oakland, Squirrel Hill, Shadyside or Bloomfield near CMU, past or present.",
+      "edgeCases": [
+        "Fiori's (Brookline) rejected as not near"
+      ],
+      "answers": [
+        {
+          "canonical": "Little Nippers Pizza",
+          "aliases": [
+            "Little Nippers"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Oakland-area pizza listed in a local food list.",
+          "evidence": [
+            {
+              "url": "https://lv.foursquare.com/abhinavsharma/list/oakland-noms",
+              "type": "reference",
+              "date": "2026",
+              "note": "Foursquare Oakland list"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Pizza Parma",
+          "aliases": [
+            "Parma Pizza"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Oakland pizzeria mentioned in Pitt News local eats.",
+          "evidence": [
+            {
+              "url": "https://pittnews.com/article/123015/arts-and-entertainment/local-eats-oakland-around-pittsburgh/",
+              "type": "studentPress",
+              "date": "2026",
+              "note": "Pitt News local eats; not fully checked"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Pizzeria Davide",
+          "aliases": [
+            "Davide"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Squirrel Hill pizzeria.",
+          "evidence": [
+            {
+              "url": "https://www.visitpittsburgh.com/",
+              "type": "reference",
+              "date": "2026",
+              "note": "Recalled; confirm location"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "aliasSuggestions": []
+    },
+    {
+      "id": "daily-20261223-9-name-a-cuisine-you-can-eat-on-cmu-s-camp",
+      "q": "Name a cuisine you can eat on CMU's campus (dining spots or food trucks)",
+      "status": "shipped",
+      "existingPrompt": "Name a cuisine you can eat on CMU's campus (dining spots or food trucks)",
+      "inclusionRule": "A cuisine served by a CMU dining location or campus food truck.",
+      "edgeCases": [],
+      "answers": [
+        {
+          "canonical": "Comfort food",
+          "aliases": [
+            "Home-style food",
+            "Yellas comfort food"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Yella's in Cohon Center serves comfort food.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/dining/news/2026/newindining2026.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Dining news 2026"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Middle Eastern",
+          "aliases": [
+            "Tahini",
+            "Falafel",
+            "Halal Middle Eastern"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Tahini and similar concepts serve Middle Eastern food.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/dining",
+              "type": "official",
+              "date": "2026",
+              "note": "Dining pages"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Sushi",
+          "aliases": [
+            "Sushi rolls"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Grab-and-go sushi appears at campus markets.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/dining/",
+              "type": "official",
+              "date": "2026",
+              "note": "Not confirmed"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "aliasSuggestions": []
+    },
+    {
+      "id": "daily-20261223-10-name-something-inside-doherty-hall",
+      "q": "Name something inside Doherty Hall",
+      "status": "shipped",
+      "existingPrompt": "Name something inside Doherty Hall",
+      "inclusionRule": "A room, lab, department or feature located in Doherty Hall.",
+      "edgeCases": [],
+      "answers": [
+        {
+          "canonical": "Chemical Engineering department",
+          "aliases": [
+            "ChemE department",
+            "ChemE offices",
+            "Chemical Engineering"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "ChemE offices and conference rooms are in Doherty.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cheme/computing/documentation/reserving-conference-rooms.html",
+              "type": "official",
+              "date": "2026",
+              "note": "ChemE conference rooms are Doherty rooms"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Chemical engineering research labs",
+          "aliases": [
+            "ChemE research labs",
+            "ChemE labs"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Five floors of research labs, one per research area.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/homepage/environment/2009/spring/doherty-hall.shtml",
+              "type": "official",
+              "date": "2026",
+              "note": "Doherty Hall feature"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Aerosol science lab",
+          "aliases": [
+            "Aerosol lab"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Lab facilities include aerosol science.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/homepage/environment/2009/spring/doherty-hall.shtml",
+              "type": "official",
+              "date": "2026",
+              "note": "Doherty Hall feature"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Bacterial and cell culture lab",
+          "aliases": [
+            "Cell culture lab",
+            "Bioengineering lab"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Lab facilities include bacterial and cell culture.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/homepage/environment/2009/spring/doherty-hall.shtml",
+              "type": "official",
+              "date": "2026",
+              "note": "Doherty Hall feature"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Optical microscopy lab",
+          "aliases": [
+            "Microscopy lab"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Lab facilities include optical microscopy.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/homepage/environment/2009/spring/doherty-hall.shtml",
+              "type": "official",
+              "date": "2026",
+              "note": "Doherty Hall feature"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Computational modeling lab",
+          "aliases": [
+            "Computational modeling"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Lab facilities include computational modeling.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/homepage/environment/2009/spring/doherty-hall.shtml",
+              "type": "official",
+              "date": "2026",
+              "note": "Doherty Hall feature"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "DH 2122",
+          "aliases": [
+            "Doherty 2122"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "A Doherty teaching room.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/computing/services/teach-learn/tes/classrooms/locations/doherty.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Classroom list"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "aliasSuggestions": []
+    },
+    {
+      "id": "daily-20261223-11-name-something-inside-baker-hall-or-port",
+      "q": "Name something inside Baker Hall or Porter Hall",
+      "status": "shipped",
+      "existingPrompt": "Name something inside Baker Hall or Porter Hall",
+      "inclusionRule": "A room, lab, department or feature located in Baker Hall or Porter Hall.",
+      "edgeCases": [
+        "Hamerschlag bas-relief rejected: placement unconfirmed"
+      ],
+      "answers": [
+        {
+          "canonical": "Baker Hall 140",
+          "aliases": [
+            "BH 140",
+            "Baker 140 labs",
+            "BH 140A"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Public computer labs 140A and 140B.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/computing/services/teach-learn/tes/computer-labs/locations/baker-labs.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Baker labs page"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Economics department",
+          "aliases": [
+            "Economics",
+            "Dietrich economics"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Baker Hall houses several Dietrich departments including Economics.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/enrollment/admission/walkingtours/tour_4.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Walking tour"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Baker Hall 235A",
+          "aliases": [
+            "BH 235A"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "A Baker classroom.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/es/classroom-project/index.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Classroom renovation list"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Porter Hall A22",
+          "aliases": [
+            "PH A22"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "A Porter classroom.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/es/classroom-project/index.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Classroom renovation list"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "aliasSuggestions": []
+    },
+    {
+      "id": "daily-20261223-12-name-something-inside-hamerschlag-robert",
+      "q": "Name something inside Hamerschlag, Roberts, Scott or Ansys Hall",
+      "status": "shipped",
+      "existingPrompt": "Name something inside Hamerschlag, Roberts, Scott or Ansys Hall",
+      "inclusionRule": "A room, lab, department or feature located in Hamerschlag, Roberts, Scott or Ansys Hall.",
+      "edgeCases": [
+        "No usable Roberts Hall source found"
+      ],
+      "answers": [
+        {
+          "canonical": "High Bay Maker Space",
+          "aliases": [
+            "Ansys high bay",
+            "High bay",
+            "Ansys maker space"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Ansys Hall high bay with full-size manufacturing capability.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cdfd/buildings/ansys/index.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Ansys Hall page"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "College of Engineering Dean's Office",
+          "aliases": [
+            "Engineering dean's office",
+            "CIT dean's office"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Ansys Hall houses the dean's office.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cdfd/buildings/ansys/index.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Ansys Hall page"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Mechanical Engineering department",
+          "aliases": [
+            "MechE department",
+            "MechE offices",
+            "MechE"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "ME is in Ansys Hall.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cdfd/buildings/ansys/index.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Ansys Hall page"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Graduate Maker Wing",
+          "aliases": [
+            "Grad Maker Wing"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Hamerschlag maker wing with additive manufacturing.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/computing/services/teach-learn/tes/classrooms/locations/hamerschlag.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Hamerschlag classrooms page"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Additive manufacturing lab",
+          "aliases": [
+            "3D printers",
+            "3D printing lab"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Lab with 3D printers in Hamerschlag.",
+          "evidence": [
+            {
+              "url": "https://engineering.cmu.edu/next/about/visit-us.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Engineering visit page"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Ansys office suite",
+          "aliases": [
+            "Ansys company offices"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Dedicated suite for the simulation software company.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cdfd/buildings/ansys/index.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Ansys Hall page"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "aliasSuggestions": []
+    },
+    {
+      "id": "daily-20261223-13-name-a-website-or-app-a-cmu-course-makes",
+      "q": "Name a website or app a CMU course makes you use",
+      "status": "shipped",
+      "existingPrompt": "Name a website or app a CMU course makes you use",
+      "inclusionRule": "A website, app or online tool that a CMU course requires students to use.",
+      "edgeCases": [
+        "Campuswire and Jupyter not on official CMU pages; Jupyter confirmed by Reddit"
+      ],
+      "answers": [
+        {
+          "canonical": "Respondus LockDown Browser",
+          "aliases": [
+            "LockDown Browser",
+            "Respondus"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Used for proctored online exams.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/canvas/tools/index.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Canvas tools list; Reddit posts mention taking exams in it"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Turnitin",
+          "aliases": [
+            "Turnitin Feedback Studio",
+            "PeerMark"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Plagiarism checker and peer review tool.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/canvas/tools/index.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Canvas tools list"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "NameCoach",
+          "aliases": [
+            "Name Coach"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Name pronunciation tool in Canvas.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/canvas/tools/index.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Canvas tools list"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Jupyter Notebook",
+          "aliases": [
+            "Jupyter",
+            "JupyterHub",
+            "Jupyter Notebooks"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Used in data and ML courses.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/",
+              "type": "reddit",
+              "date": "2026",
+              "note": "Reddit posts on courses using Jupyter notebooks"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Campuswire",
+          "aliases": [
+            "Campuswire Q&A"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Q&A platform some courses use.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/teaching/online/tools/index.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Not found on CMU pages"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "GitHub",
+          "aliases": [
+            "Git",
+            "GitHub Enterprise"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Used for course repos.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/computing/news/2024/software-cmu.html",
+              "type": "official",
+              "date": "2026",
+              "note": "CMU computing page"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Virtual Andrew",
+          "aliases": [
+            "vLab",
+            "CMU vLab"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Remote desktop used in some courses.",
+          "evidence": [
+            {
+              "url": "https://cmu.edu/computing/services/endpoint/software/virtual-andrew.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Virtual Andrew page"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "aliasSuggestions": []
+    },
+    {
+      "id": "daily-20261223-14-name-a-subscription-app-or-software-cmu-",
+      "q": "Name a subscription, app or software CMU gives students for free",
+      "status": "shipped",
+      "existingPrompt": "Name a subscription, app or software CMU gives students for free",
+      "inclusionRule": "A subscription, app or software that CMU provides to students at no extra cost.",
+      "edgeCases": [
+        "Student eligibility for Copilot and NotebookLM not stated"
+      ],
+      "answers": [
+        {
+          "canonical": "Visual Studio",
+          "aliases": [
+            "Microsoft Visual Studio",
+            "Azure Dev Tools"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Available via the software page.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/computing/software/",
+              "type": "official",
+              "date": "2026",
+              "note": "CMU software list"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Box",
+          "aliases": [
+            "Box cloud storage"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Cloud storage for students.",
+          "evidence": [
+            {
+              "url": "http://www.cmu.edu/computing/start/students.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Student tools"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Duo",
+          "aliases": [
+            "Duo Security",
+            "Duo 2FA"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Two-factor authentication.",
+          "evidence": [
+            {
+              "url": "http://www.cmu.edu/computing/start/students.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Student tools"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Xfinity on Campus",
+          "aliases": [
+            "Xfinity TV",
+            "Campus cable TV"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Streaming TV in residence halls.",
+          "evidence": [
+            {
+              "url": "http://www.cmu.edu/computing/start/students.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Student tools"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Microsoft Copilot",
+          "aliases": [
+            "Copilot"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Listed in CMU software news.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/computing/news/2024/software-cmu.html",
+              "type": "official",
+              "date": "2026",
+              "note": "CMU computing news"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "NotebookLM",
+          "aliases": [
+            "Google NotebookLM"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Google tool in CMU software news.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/computing/news/2024/software-cmu.html",
+              "type": "official",
+              "date": "2026",
+              "note": "CMU computing news"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "SAS OnDemand for Academics",
+          "aliases": [
+            "SAS"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Stats software.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/computing/software/",
+              "type": "official",
+              "date": "2026",
+              "note": "CMU software list"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "GitHub Enterprise Cloud",
+          "aliases": [
+            "GitHub Enterprise"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Listed in CMU computing.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/computing/news/2024/software-cmu.html",
+              "type": "official",
+              "date": "2026",
+              "note": "CMU computing news"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "aliasSuggestions": []
+    },
+    {
+      "id": "daily-20261223-15-name-something-or-someone-at-cmu-called-",
+      "q": "Name something (or someone) at CMU called Andrew or Andy",
+      "status": "shipped",
+      "existingPrompt": "Name something (or someone) at CMU called Andrew or Andy",
+      "inclusionRule": "A thing or person at CMU Pittsburgh whose name includes Andrew or Andy.",
+      "edgeCases": [],
+      "answers": [
+        {
+          "canonical": "Andrew Witkin",
+          "aliases": [
+            "Witkin"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Late CMU computer-science professor known for graphics.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Andrew_Witkin",
+              "type": "reference",
+              "date": "2026",
+              "note": "Wikipedia; not checked"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "aliasSuggestions": []
+    }
+  ]
+}
