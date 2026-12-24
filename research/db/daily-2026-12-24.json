@@ -1,0 +1,3638 @@
+{
+  "category": "daily-2026-12-24",
+  "researchedAt": "2026-12-24",
+  "prompts": [
+    {
+      "id": "daily-20261224-1-name-a-cmu-shuttle-route-shuttle-stop-or",
+      "q": "Name a CMU shuttle route, shuttle stop or NightSafe/Escort zone (past or present)",
+      "status": "shipped",
+      "existingPrompt": "Name a CMU shuttle route, shuttle stop or NightSafe/Escort zone (past or present)",
+      "inclusionRule": "Any current or former CMU shuttle route, named shuttle/NightSafe/Escort stop or pickup point, or NightSafe/Escort zone",
+      "edgeCases": [],
+      "answers": [
+        {
+          "canonical": "Bayard St stop",
+          "aliases": [
+            "Bayard Street stop",
+            "N. Bellefield & Bayard",
+            "Bellefield and Bayard",
+            "N. Dithridge & Bayard",
+            "Dithridge and Bayard"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "A/AB route stop; moved from N. Dithridge & Bayard to N. Bellefield & Bayard in Sept 2026",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/transportation/transport/shuttle.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Stop relocation notice for A & AB routes"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Henry Street stop",
+          "aliases": [
+            "Henry St",
+            "Henry Street",
+            "S Craig & Henry"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Bakery Square routes loop via S Dithridge > Henry; NightSafe page says bus departs from Henry Street",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/transportation/transport/shuttle.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Bakery Square Long/Short route sequences end at Henry"
+            },
+            {
+              "url": "https://www.cmu.edu/transportation/transport/nightsafe.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Departure point named as Henry Street"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Beechwood Blvd & Forbes Ave stop",
+          "aliases": [
+            "Beechwood and Forbes",
+            "Beechwood Blvd stop",
+            "Beechwood stop"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "C Route (Squirrel Hill) stop, relocated in Sept 2026",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/transportation/transport/shuttle.html",
+              "type": "official",
+              "date": "2026",
+              "note": "C route stop relocation notice"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Shady Ave & Alder St stop",
+          "aliases": [
+            "Shady and Alder",
+            "Alder St stop",
+            "Shady Ave stop"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "B Route stop in East Shadyside near the Fitness Factory, per an r/cmu commenter; B route does run Penn > Shady",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/#reddit%20r%2Fcmu%20comments%20corpus",
+              "type": "reddit",
+              "date": "2024",
+              "note": "Commenter says the B shuttle stop at Shady Ave at Alder St is two blocks from Fitness Factory"
+            },
+            {
+              "url": "https://www.cmu.edu/transportation/transport/shuttle.html",
+              "type": "official",
+              "date": "2026",
+              "note": "B route sequence includes Shady"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Combined zone (Blue/Green or Red/Yellow)",
+          "aliases": [
+            "Blue/Green Combined",
+            "Blue/Green Zones Combined",
+            "Red/Yellow Combined",
+            "Red/Yellow Zones Combined",
+            "Combined zone"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "NightSafe/Escort schedule runs merged Blue/Green and Red/Yellow zones at low-demand hours",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/transportation/transport/nightsafe.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Lists Blue/Green Zones Combined and Red/Yellow Zones Combined"
+            },
+            {
+              "url": "https://cmu.edu/transportation/transport/escort.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Same combined zones on Escort schedule"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "aliasSuggestions": [
+        {
+          "answer": "Mill 19 shuttle",
+          "alias": "Composite St & Tullymet St"
+        },
+        {
+          "answer": "A, B, AB or C Route",
+          "alias": "Squirrel Hill route"
+        }
+      ]
+    },
+    {
+      "id": "daily-20261224-2-name-a-reason-to-go-to-the-cohon-univers",
+      "q": "Name a reason to go to the Cohon University Center (an errand or activity, not a room name)",
+      "status": "shipped",
+      "existingPrompt": "Name a reason to go to the Cohon University Center (an errand or activity, not a room name)",
+      "inclusionRule": "An errand or activity students do inside the Cohon University Center",
+      "edgeCases": [],
+      "answers": [
+        {
+          "canonical": "Watch a movie in McConomy",
+          "aliases": [
+            "Watch a movie",
+            "Movie",
+            "Movies",
+            "AB Films",
+            "Film screening",
+            "See a movie"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "McConomy Auditorium (445 seats) hosts AB Films screenings; alum recalls going to movies at the UC as a freshman",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cohon-university-center/center-facilities/index.html",
+              "type": "official",
+              "date": "2026",
+              "note": "McConomy Auditorium listed as a UC facility"
+            },
+            {
+              "url": "https://www.cmu.edu/#reddit%20r%2Fcmu%20comments%20corpus",
+              "type": "reddit",
+              "date": "2024",
+              "note": "Alum says they went to movies at the UC freshman year"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Play pool, foosball or air hockey in the Scotland Yard game room",
+          "aliases": [
+            "Play pool",
+            "Billiards",
+            "Foosball",
+            "Air hockey",
+            "Shuffleboard",
+            "Game room",
+            "Scotland Yard"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Lower-level Scotland Yard game room has pool, foosball, air hockey (do NOT add bare 'Pool' alias: collides with Swim; ping-pong already in scotty)",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cohon-university-center/center-facilities/scotland-yard/index.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Game room with ping pong, pool, foosball"
+            },
+            {
+              "url": "https://thetartan.org/2020/2/3/forum/maps",
+              "type": "studentPress",
+              "date": "2020",
+              "note": "Mentions the game room in the UC basement"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Pray in the prayer room",
+          "aliases": [
+            "Pray",
+            "Prayer",
+            "Prayer room",
+            "Jummah",
+            "Friday prayer",
+            "Meditate"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "24-hour multi-faith prayer room with ablution room in lower level; MSA holds Jummah there",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cohon-university-center/center-facilities/prayer-room/index.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Prayer room open 24 hours"
+            },
+            {
+              "url": "https://www.cmu.edu/#reddit%20r%2Fcmu%20comments%20corpus",
+              "type": "reddit",
+              "date": "2024",
+              "note": "Commenter notes MSA Jummah prayers in the UC prayer room"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Buy snacks at Entropy",
+          "aliases": [
+            "Entropy",
+            "Entropy+",
+            "Snacks",
+            "Convenience store",
+            "Buy snacks",
+            "Groceries"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Entropy convenience store sits around the corner from the UC pool; frequently mentioned on r/cmu",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/#reddit%20r%2Fcmu%20comments%20corpus",
+              "type": "reddit",
+              "date": "2024",
+              "note": "Multiple comments describe buying drinks/snacks at Entropy in the UC"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Shower or use the locker room",
+          "aliases": [
+            "Shower",
+            "Locker room",
+            "Locker",
+            "Weigh yourself",
+            "Scale",
+            "Change for the gym"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Students use UC gym locker rooms, showers and scales; Sidechat/Reddit posts about the locker-room scales",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/#sidechat%20corpus",
+              "type": "social",
+              "date": "2025",
+              "note": "Paraphrase: student asks whether the UC gym locker-room scales are broken"
+            },
+            {
+              "url": "https://www.cmu.edu/#reddit%20r%2Fcmu%20posts%20corpus",
+              "type": "reddit",
+              "date": "2026",
+              "note": "Post asks if the UC gym locker-room scales still exist"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Use the vending machines",
+          "aliases": [
+            "Vending machine",
+            "Vending",
+            "Basement vending machine"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "r/cmu commenter says the UC basement vending machine is cheaper than Entropy",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/#reddit%20r%2Fcmu%20comments%20corpus",
+              "type": "reddit",
+              "date": "2024",
+              "note": "UC basement vending machine recommended as cheaper than Entropy"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Attend a service or wedding in the Wright-Rogal Chapel",
+          "aliases": [
+            "Chapel",
+            "Wright-Rogal Chapel",
+            "Church service",
+            "Wedding",
+            "Religious service"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Wright-Rogal Chapel is a UC facility used for services and ceremonies",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cohon-university-center/center-facilities/index.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Wright-Rogal Chapel listed among UC facilities"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Hang out in the Graduate Student Lounge",
+          "aliases": [
+            "Graduate Student Lounge",
+            "Grad lounge",
+            "Grad student lounge"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "UC hosts a Graduate Student Lounge; grad-student errand",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cohon-university-center/center-facilities/index.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Graduate Student Lounge listed among UC facilities"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "aliasSuggestions": [
+        {
+          "answer": "Ask the Info Desk",
+          "alias": "Reserve a room"
+        },
+        {
+          "answer": "Study",
+          "alias": "Andy's Alcove"
+        }
+      ]
+    },
+    {
+      "id": "daily-20261224-3-name-a-job-title-of-cmu-staff-a-student",
+      "q": "Name a job title of CMU staff a student might go see outside class (like academic advisor or housefellow)",
+      "status": "shipped",
+      "existingPrompt": "Name a job title of CMU staff a student might go see outside class (like academic advisor or housefellow)",
+      "inclusionRule": "A CMU staff job title a student might seek out outside of class",
+      "edgeCases": [],
+      "answers": [
+        {
+          "canonical": "Academic coach",
+          "aliases": [
+            "SASC academic coach",
+            "Academic coaching",
+            "Learning coach",
+            "Student Academic Success Center coach"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "SASC offers 1:1 academic coaching; recommended repeatedly on r/cmu",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/student-success/",
+              "type": "official",
+              "date": "2026",
+              "note": "SASC academic coaching"
+            },
+            {
+              "url": "https://www.cmu.edu/#reddit%20r%2Fcmu%20comments%20corpus",
+              "type": "reddit",
+              "date": "2024",
+              "note": "Several commenters recommend 1:1 academic coaching at SASC"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Study abroad advisor",
+          "aliases": [
+            "Study abroad adviser",
+            "Study abroad coordinator",
+            "Study abroad counselor"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "OIE study abroad advisors; multiple r/cmu mentions",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/#reddit%20r%2Fcmu%20comments%20corpus",
+              "type": "reddit",
+              "date": "2024",
+              "note": "Multiple commenters mention meeting CMU study abroad advisors"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Psychiatrist",
+          "aliases": [
+            "CaPS psychiatrist",
+            "Psych",
+            "Psychiatric nurse practitioner"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "CaPS employs psychiatrists distinct from counselors; commonly mentioned on r/cmu",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/#reddit%20r%2Fcmu%20comments%20corpus",
+              "type": "reddit",
+              "date": "2024",
+              "note": "Students describe being referred to a CaPS psychiatrist"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "IT help desk consultant",
+          "aliases": [
+            "Help desk",
+            "IT help desk",
+            "Computing Services",
+            "Computing Services Help Center",
+            "IT support",
+            "Tech support"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Computing Services Help Center handles Andrew account issues; r/cmu students contact the help desk",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/#reddit%20r%2Fcmu%20posts%20corpus",
+              "type": "reddit",
+              "date": "2024",
+              "note": "Graduate asks about contacting the help desk for Andrew account migration"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Communication consultant",
+          "aliases": [
+            "Writing consultant",
+            "Writing tutor",
+            "Global Communication Center consultant",
+            "GCC consultant",
+            "Writing center"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Global Communication Center offers 1:1 consultations on writing/presentations",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/student-success/programs/gcc/",
+              "type": "official",
+              "date": "2026",
+              "note": "GCC consultations (URL not fetched this run)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Community Advisor",
+          "aliases": [
+            "CA",
+            "RA",
+            "Resident assistant",
+            "Resident advisor",
+            "Community adviser"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "CMU's RA equivalent; student staff employed by Housing/Residential Education, so reviewer may judge it not 'staff'",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/#reddit%20r%2Fcmu%20comments%20corpus",
+              "type": "reddit",
+              "date": "2024",
+              "note": "Community advisors referenced in dorm discussions"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Dining dietitian",
+          "aliases": [
+            "Dietitian",
+            "Nutritionist",
+            "Campus nutritionist",
+            "Registered dietitian"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "r/cmu commenter advises emailing Dining Services nutritionists about allergies",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/#reddit%20r%2Fcmu%20comments%20corpus",
+              "type": "reddit",
+              "date": "2024",
+              "note": "Commenter suggests talking to campus nutritionists through dining services"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Fellowships advisor",
+          "aliases": [
+            "Fellowship advisor",
+            "Scholarships advisor",
+            "Fellowships and Scholarships Office",
+            "Prestigious scholarships advisor"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "CMU Fellowships & Scholarships Office advises on Rhodes/Fulbright etc.; title not confirmed this run",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/#reddit%20r%2Fcmu%20comments%20corpus",
+              "type": "reddit",
+              "date": "2024",
+              "note": "Fellowships mentioned ~24 times; office exists"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Undergraduate Research Office advisor",
+          "aliases": [
+            "URO advisor",
+            "URO",
+            "SURG advisor",
+            "Undergraduate research advisor"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "URO runs SURG/SURF grants and advises students; frequent r/cmu mentions",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/#reddit%20r%2Fcmu%20comments%20corpus",
+              "type": "reddit",
+              "date": "2024",
+              "note": "URO/SURG mentioned frequently"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "aliasSuggestions": [
+        {
+          "answer": "International student advisor",
+          "alias": "OIE"
+        },
+        {
+          "answer": "CaPS counselor",
+          "alias": "Psychologist"
+        }
+      ]
+    },
+    {
+      "id": "daily-20261224-4-name-a-degree-department-or-course-cmu-w",
+      "q": "Name a degree, department or course CMU was the first to offer",
+      "status": "shipped",
+      "existingPrompt": "Name a degree, department or course CMU was the first to offer",
+      "inclusionRule": "A degree, department or course CMU (or Carnegie Tech) is credibly claimed to have offered first",
+      "edgeCases": [],
+      "answers": [
+        {
+          "canonical": "PhD in Machine Learning",
+          "aliases": [
+            "Machine Learning PhD",
+            "ML PhD",
+            "Machine learning doctorate",
+            "First ML PhD"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "SCS describes MLD as having the world's first PhD program in Machine Learning (distinct from the department, like Robotics PhD vs RI)",
+          "evidence": [
+            {
+              "url": "https://www.scs.cmu.edu/academics/resources/masters-overview-comp-data-2020-09-15.pdf",
+              "type": "official",
+              "date": "2020",
+              "note": "Refers to the world's first PhD program in Machine Learning"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Master's in Automated Science",
+          "aliases": [
+            "MS in Automated Science",
+            "Automated Science: Biological Experimentation",
+            "MSAS",
+            "Automated science master's"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "SCS calls it the world's first professional master's in automated science (self-claim)",
+          "evidence": [
+            {
+              "url": "https://www.scs.cmu.edu/academics/resources/masters-overview-comp-data-2020-09-15.pdf",
+              "type": "official",
+              "date": "2020",
+              "note": "World's first professional Master's Program in automated science"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "MS in Artificial Intelligence and Innovation",
+          "aliases": [
+            "MSAII",
+            "AI and Innovation",
+            "AI & Innovation master's"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "SCS claims it is the world's first MS combining AI with innovation; narrow self-claim, may be contested",
+          "evidence": [
+            {
+              "url": "https://www.scs.cmu.edu/academics/resources/masters-overview-comp-data-2020-09-15.pdf",
+              "type": "official",
+              "date": "2020",
+              "note": "World's first M.S. program combining AI with Innovation"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "MS in Security, Technology and International Relations",
+          "aliases": [
+            "MS STAIR",
+            "MS-STAIR",
+            "STAIR",
+            "Security Technology and International Relations"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "CMIST director calls it the first master's at the intersection of international relations and 21st-century tech (2024)",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cmist/news-events/news/2024/november/cmist-launches-ms-stair.html",
+              "type": "official",
+              "date": "2024",
+              "note": "Described as the first Masters degree at that intersection"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "aliasSuggestions": [
+        {
+          "answer": "Industrial design degree",
+          "alias": "First degree-granting industrial design program"
+        },
+        {
+          "answer": "Information Networking Institute",
+          "alias": "First information networking center"
+        }
+      ]
+    },
+    {
+      "id": "daily-20261224-5-name-an-off-campus-coffee-shop-or-caf-cm",
+      "q": "Name an off-campus coffee shop or café CMU students go to (past or present)",
+      "status": "shipped",
+      "existingPrompt": "Name an off-campus coffee shop or café CMU students go to (past or present)",
+      "inclusionRule": "An off-campus coffee shop or café CMU students go to, current or closed",
+      "edgeCases": [],
+      "answers": [
+        {
+          "canonical": "Rose Tea Cafe",
+          "aliases": [
+            "Rose Tea",
+            "Rose Tea Cafe Express"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Taiwanese café on S Craig St; one of the most-mentioned off-campus spots on r/cmu and Sidechat (more meal than coffee, reviewer may judge)",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/#reddit%20r%2Fcmu%20comments%20corpus",
+              "type": "reddit",
+              "date": "2024",
+              "note": "Many comments recommend Rose Tea Cafe on Craig"
+            },
+            {
+              "url": "https://www.cmu.edu/#sidechat%20corpus",
+              "type": "social",
+              "date": "2025",
+              "note": "Paraphrase: students trade favorite Rose Tea orders"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Crêpes Parisiennes",
+          "aliases": [
+            "Crepes Parisiennes",
+            "Crepe place",
+            "Crêpes place on Craig"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 1,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Craig St crêperie-café; CMU lists it as a cozy café, The Tartan reviewed it and named it a top date spot, and r/cmu names it as a favorite off-campus coffee spot",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/admission/campus-experience/off-campus-dining-options",
+              "type": "official",
+              "date": "2026",
+              "note": "Listed as a cozy café on S Craig"
+            },
+            {
+              "url": "https://www.cmu.edu/#thetartan.org%20(Le%20Melon%20review%20%2F%20Staff%20Favorites%3A%20Date%20Spots%2C%20other.jsonl%20corpus)",
+              "type": "studentPress",
+              "date": "2019",
+              "note": "Tartan review and staff date-spot pick"
+            },
+            {
+              "url": "https://www.cmu.edu/#reddit%20r%2Fcmu%20comments%20corpus",
+              "type": "reddit",
+              "date": "2024",
+              "note": "Several comments name it as a favorite near-campus coffee spot"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Café Carnegie",
+          "aliases": [
+            "Cafe Carnegie",
+            "Carnegie Museum café",
+            "Museum café"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Café inside Carnegie Museum of Natural History, listed in CMU off-campus dining",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/admission/campus-experience/off-campus-dining-options",
+              "type": "official",
+              "date": "2026",
+              "note": "Café Carnegie, 4400 Forbes Ave"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Café Phipps",
+          "aliases": [
+            "Cafe Phipps",
+            "Phipps café"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Café inside Phipps Conservatory, listed in CMU off-campus dining",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/admission/campus-experience/off-campus-dining-options",
+              "type": "official",
+              "date": "2026",
+              "note": "Café Phipps, 1 Schenley Drive"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Crazy Mocha",
+          "aliases": [
+            "Crazy Mocha Coffee"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 2,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Craig St crêperie-café; CMU lists it as a cozy café, The Tartan reviewed it and named it a top date spot, and r/cmu names it as a favorite off-campus coffee spot",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Crazy_Mocha_Coffee_Company",
+              "type": "reference",
+              "date": "2021",
+              "note": "Pittsburgh coffeehouse chain"
+            },
+            {
+              "url": "https://www.foodboss.com/pittsburgh-pa/crazy-mocha-carnegie-library-main-4400-forbes-ave-pittsburgh-delivery",
+              "type": "reference",
+              "date": "2020",
+              "note": "Crazy Mocha Carnegie Library Main location"
+            },
+            {
+              "url": "https://www.cmu.edu/#thetartan.org%20(Le%20Melon%20review%20%2F%20Staff%20Favorites%3A%20Date%20Spots%2C%20other.jsonl%20corpus)",
+              "type": "studentPress",
+              "date": "2019",
+              "note": "Tartan review and staff date-spot pick"
+            },
+            {
+              "url": "https://www.cmu.edu/#reddit%20r%2Fcmu%20comments%20corpus",
+              "type": "reddit",
+              "date": "2024",
+              "note": "Several comments name it as a favorite near-campus coffee spot"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "La Gourmandine",
+          "aliases": [
+            "La Gourmandine Bakery"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "French bakery-café; r/cmu commenter compares its croissant prices to La Prima's",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/#reddit%20r%2Fcmu%20comments%20corpus",
+              "type": "reddit",
+              "date": "2024",
+              "note": "Croissants cheaper at La Gourmandine in Oakland than La Prima"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Square Cafe",
+          "aliases": [
+            "The Square Cafe"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Regent Square brunch café reviewed by The Tartan's food column, reached by the 61B",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/#thetartan.org%20(Brunch%2FBar%20Buddies%20column%2C%20in%20other.jsonl%20corpus)",
+              "type": "studentPress",
+              "date": "2018",
+              "note": "Tartan columnist rides the 61B past Frick Park to Square Cafe"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Five Points Artisan Bakeshop",
+          "aliases": [
+            "Five Points",
+            "Five Points Bakery"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Squirrel Hill bakery-café on an r/cmu list of student food spots",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/#reddit%20r%2Fcmu%20comments%20corpus",
+              "type": "reddit",
+              "date": "2024",
+              "note": "Five Points Bakery listed among off-campus spots"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Saxbys",
+          "aliases": [
+            "Saxbys Pitt",
+            "Cathedral of Learning Saxbys"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Saxbys on Pitt's campus (Cathedral of Learning, Hillman); plausible CMU student spot, CMU attendance unconfirmed",
+          "evidence": [
+            {
+              "url": "https://pittnews.com/article/200117/arts-and-entertainment/exploring-the-oakland-coffee-scene-one-latte-at-a-time/",
+              "type": "studentPress",
+              "date": "2025",
+              "note": "Saxbys in Cathedral of Learning listed in Oakland coffee scene"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "aliasSuggestions": [
+        {
+          "answer": "Starbucks",
+          "alias": "Forbes and Atwood Starbucks"
+        },
+        {
+          "answer": "Redhawk Coffee",
+          "alias": "Redhawk Meyran"
+        }
+      ]
+    },
+    {
+      "id": "daily-20261224-6-name-a-place-near-cmu-to-get-food-late-a",
+      "q": "Name a place near CMU to get food late at night (past or present)",
+      "status": "shipped",
+      "existingPrompt": "Name a place near CMU to get food late at night (past or present)",
+      "inclusionRule": "An eatery, store or food spot on or near CMU known for being open late (roughly past 11pm), current or historical.",
+      "edgeCases": [],
+      "answers": [
+        {
+          "canonical": "Stephanie's - Market C",
+          "aliases": [
+            "Market C",
+            "Stephanie's",
+            "Mellon Institute market"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "24-hour self-service market on the 4th floor of Mellon Institute; replaced the original Stephanie's in 2018",
+          "evidence": [
+            {
+              "url": "https://apps.studentaffairs.cmu.edu/dining/conceptinfo/?page=soups",
+              "type": "official",
+              "date": "2026",
+              "note": "Dining listing shows Stephanie's - Market C, Mellon Institute Room 401, OPEN 24 HRS"
+            },
+            {
+              "url": "https://www.cmu.edu/piper/briefs/2018/august/dining-news.html",
+              "type": "official",
+              "date": "2018",
+              "note": "Piper: Stephanie's closed for a new AVI Market C, a 24-hour self-service store"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "The Egg Shoppe",
+          "aliases": [
+            "Egg Shoppe",
+            "Egg Shop"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "The Tartan called it the only late-night Resnik location; later pickup-only, then closed",
+          "evidence": [
+            {
+              "url": "https://thetartan.org",
+              "type": "studentPress",
+              "date": "2020s",
+              "note": "Tartan dining review: the Egg Shoppe is the only late-night Resnik location"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1gz88ah/",
+              "type": "reddit",
+              "date": "2024",
+              "note": "Comment: Egg Shoppe was Grubhub-pickup only and then had not been open for a year"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "MorePizza",
+          "aliases": [
+            "More Pizza",
+            "Morewood pizza"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 2,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Historical pizza counter in the old Morewood cafeteria (1980s), open later than Entropy",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/170sldb/",
+              "type": "reddit",
+              "date": "2023",
+              "note": "Alum describes MorePizza in a Morewood storeroom, open later than Entropy; late-night bad pizza"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1n2ew4s/",
+              "type": "reddit",
+              "date": "2025",
+              "note": "Second alum mention of MorePizza (same commenter style; treat as one source)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Wing Zone",
+          "aliases": [],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Tartan freshman guide pitched Wing Zone on Baum Blvd for a late-night wing run (historical)",
+          "evidence": [
+            {
+              "url": "https://thetartan.org",
+              "type": "studentPress",
+              "date": "2000s",
+              "note": "Tartan restaurant guide: 'You can't be in college and not make a late-night wing run.' 4903 Baum Blvd"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Razzy Fresh",
+          "aliases": [
+            "Razzy"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Craig St froyo spot; a Tartan letter lists 'late nights at Razzy' among CMU memories",
+          "evidence": [
+            {
+              "url": "https://thetartan.org",
+              "type": "studentPress",
+              "date": "2010s",
+              "note": "Letter to the Editor names late nights at Razzy alongside Greek Sing and Carnival"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "aliasSuggestions": []
+    },
+    {
+      "id": "daily-20261224-7-name-something-you-can-do-with-your-cmu",
+      "q": "Name something you can do with your CMU ID card",
+      "status": "shipped",
+      "existingPrompt": "Name something you can do with your CMU ID card",
+      "inclusionRule": "A real use or perk of the CMU ID card (access, payment, transit, discounts, borrowing).",
+      "edgeCases": [],
+      "answers": [
+        {
+          "canonical": "Get a Carnegie Library card",
+          "aliases": [
+            "Carnegie Library of Pittsburgh card",
+            "CLP library card",
+            "Public library card"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "The student ID works as proof of address for a CLP card if you live on campus",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/",
+              "type": "reddit",
+              "date": "2025",
+              "note": "Two r/cmu comments: the student ID works as proof of address for on-campus residents"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Borrow gym equipment",
+          "aliases": [
+            "Borrow a basketball",
+            "Equipment loans",
+            "Gym equipment checkout"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "The gym desk lends out balls and other equipment against your student ID",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/",
+              "type": "reddit",
+              "date": "2025",
+              "note": "Comment: the gym desk loaned out basketballs and other equipment for free using your student ID"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Borrow a laptop or equipment",
+          "aliases": [
+            "Laptop loan",
+            "Check out a laptop",
+            "Equipment checkout",
+            "IDeATe Lending"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Alum says you could check out a laptop from your department with the ID; current lending desks also use it",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1ewsqlz/",
+              "type": "reddit",
+              "date": "2024",
+              "note": "Alum: about 25 years ago you could check out a laptop from your department using your student ID"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "aliasSuggestions": [
+        {
+          "answer": "Ride the bus for free",
+          "alias": "Incline"
+        },
+        {
+          "answer": "Ride the bus for free",
+          "alias": "Light rail"
+        },
+        {
+          "answer": "Ride the bus for free",
+          "alias": "The T"
+        },
+        {
+          "answer": "Student discounts",
+          "alias": "Student rush tickets"
+        },
+        {
+          "answer": "Student discounts",
+          "alias": "Cultural Trust discount"
+        },
+        {
+          "answer": "Print",
+          "alias": "Copy"
+        }
+      ]
+    },
+    {
+      "id": "daily-20261224-8-name-a-place-on-or-next-to-cmu-s-campus",
+      "q": "Name a place on or next to CMU's campus to work out or play sports",
+      "status": "shipped",
+      "existingPrompt": "Name a place on or next to CMU's campus to work out or play sports",
+      "inclusionRule": "A CMU athletic or fitness facility, or a sports venue directly bordering campus (mainly Schenley Park).",
+      "edgeCases": [],
+      "answers": [
+        {
+          "canonical": "Outdoor basketball court",
+          "aliases": [
+            "Basketball court",
+            "Donner basketball court",
+            "Outdoor court"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "ID+ lists an outdoor basketball court among CMU recreation facilities; students place it by Donner",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/idplus/services/index.html",
+              "type": "official",
+              "date": "2026",
+              "note": "ID card grants access to ... racquetball courts, outdoor basketball court"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/z80ix1/",
+              "type": "reddit",
+              "date": "2022",
+              "note": "Post: the Donner ditch construction is right next to the basketball court"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Schenley Park Ice Rink",
+          "aliases": [
+            "Schenley ice rink",
+            "Ice rink",
+            "Skating rink",
+            "Schenley Park Skating Rink",
+            "Schenley rink"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "City-run outdoor skating rink in Schenley Park, next to campus",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/",
+              "type": "reddit",
+              "date": "2025",
+              "note": "Comment: CMU is next to Schenley Park, which has an ice skating rink"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Schenley_Park",
+              "type": "reference",
+              "date": "2026",
+              "note": "Schenley Park amenities include the skating rink"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Bob O'Connor Golf Course",
+          "aliases": [
+            "Schenley Park golf course",
+            "Golf course",
+            "Bob O'Connor",
+            "Schenley golf course"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Public golf course in Schenley Park, uphill from campus; often mentioned by students",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/",
+              "type": "reddit",
+              "date": "2024",
+              "note": "Many r/cmu comments about parking by the Bob O'Connor golf course and walking in"
+            },
+            {
+              "url": "https://en.wikipedia.org/wiki/Schenley_Park",
+              "type": "reference",
+              "date": "2026",
+              "note": "The park contains the Bob O'Connor Golf Course"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Schenley Park Pool",
+          "aliases": [
+            "Schenley pool",
+            "Schenley Park swimming pool",
+            "City pool"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "City public pool in Schenley Park; a commenter lists pools among the park's amenities",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/",
+              "type": "reddit",
+              "date": "2024",
+              "note": "Comment lists Schenley Park's pools, trails and golf course"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Schenley Park disc golf",
+          "aliases": [
+            "Disc golf",
+            "Frisbee golf",
+            "Disc golf course"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "A repeated r/cmu comment says the parks next to campus have disc golf; course not confirmed",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/",
+              "type": "reddit",
+              "date": "2023",
+              "note": "One user, several posts: 'great parks next to campus (disc golf, hiking, biking)'"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Golf simulator",
+          "aliases": [
+            "Highmark golf simulator",
+            "Golf sim"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "A student asks whether the golf PE class uses the simulator in the Highmark Center",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/",
+              "type": "reddit",
+              "date": "2025",
+              "note": "Post asks if the golf course uses a driving range or the simulator in Highmark Center; not confirmed"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "aliasSuggestions": [
+        {
+          "answer": "Intramural Field",
+          "alias": "Soccer field"
+        },
+        {
+          "answer": "Intramural Field",
+          "alias": "Soccer fields"
+        }
+      ]
+    },
+    {
+      "id": "daily-20261224-9-name-something-you-can-buy-at-the-univer",
+      "q": "Name something you can buy at The University Store (CMU's campus store)",
+      "status": "shipped",
+      "existingPrompt": "Name something you can buy at The University Store (CMU's campus store)",
+      "inclusionRule": "A product or product type sold at CMU's University Store, in store or online.",
+      "edgeCases": [],
+      "answers": [
+        {
+          "canonical": "Sweatpants",
+          "aliases": [
+            "Joggers",
+            "Sweats",
+            "Shorts",
+            "Bottoms",
+            "Matching set",
+            "Sweatsuit"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "The store site has a Bottoms category; Instagram promotes matching sets",
+          "evidence": [
+            {
+              "url": "https://bookstore.web.cmu.edu/",
+              "type": "official",
+              "date": "2026",
+              "note": "Store navigation includes Tops, Sweatshirts, Bottoms, Outerwear"
+            },
+            {
+              "url": "https://www.instagram.com/carnegiemellonstores/",
+              "type": "social",
+              "date": "2026-10-19",
+              "note": "Post promotes a new matching set in store and online"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Spring Carnival T-shirt",
+          "aliases": [
+            "Carnival tee",
+            "Carnival shirt",
+            "Carnival T-shirt"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "The store sells a student-designed Spring Carnival tee each year",
+          "evidence": [
+            {
+              "url": "https://www.instagram.com/carnegiemellonstores/",
+              "type": "social",
+              "date": "2026-04-07",
+              "note": "'Our 2026 Spring Carnival Tee is here', designed by a student"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Flag",
+          "aliases": [
+            "CMU flag",
+            "Pennant",
+            "Banner"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "An r/cmu reply points to a roughly 2x3 ft CMU flag sold on the bookstore site",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/",
+              "type": "reddit",
+              "date": "2025",
+              "note": "Reply: look online at the bookstore, it's the same flag, about 2 x 3 feet"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Hello Kitty merch",
+          "aliases": [
+            "Hello Kitty",
+            "Hello Kitty x CMU",
+            "Sanrio"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "The store carries a Hello Kitty CMU line, promoted at Halloween",
+          "evidence": [
+            {
+              "url": "https://www.instagram.com/carnegiemellonstores/",
+              "type": "social",
+              "date": "2026-10-31",
+              "note": "Hello Kitty is 15% off today and tomorrow, in store and online"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "CMU chair",
+          "aliases": [
+            "Chair",
+            "Captain's chair",
+            "Rocking chair"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Store promos exclude 'chairs' alongside regalia and diploma frames, so they sell CMU chairs",
+          "evidence": [
+            {
+              "url": "https://www.instagram.com/carnegiemellonstores/",
+              "type": "social",
+              "date": "2026",
+              "note": "15%-off promo exclusions: technology, regalia, diploma frames, chairs and clearance"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Phone wallet",
+          "aliases": [
+            "Phone wallet sticker",
+            "Stick-on wallet",
+            "Card holder"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "A student bought a CMU stick-on phone wallet at the bookstore to hold their ID",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/",
+              "type": "reddit",
+              "date": "2026",
+              "note": "Comment: first day, got the CMU wallet sticker for the phone from the CMU bookstore"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "aliasSuggestions": [
+        {
+          "answer": "Art supplies",
+          "alias": "Drawing pens"
+        },
+        {
+          "answer": "Art supplies",
+          "alias": "Inks"
+        },
+        {
+          "answer": "T-shirt",
+          "alias": "Character tee"
+        },
+        {
+          "answer": "Graduation stole",
+          "alias": "Grad stole"
+        }
+      ]
+    },
+    {
+      "id": "daily-20261224-10-name-a-cmu-office-or-student-service-kno",
+      "q": "Name a CMU office or student service known by its acronym (like CaPS)",
+      "status": "shipped",
+      "existingPrompt": "Name a CMU office or student service known by its acronym (like CaPS)",
+      "inclusionRule": "A CMU office, student service or student-facing administrative body commonly called by its acronym.",
+      "edgeCases": [],
+      "answers": [
+        {
+          "canonical": "SIO",
+          "aliases": [
+            "Student Information Online"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "CMU's student portal for registration, grades and billing; mentioned all the time on r/cmu",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hub/",
+              "type": "official",
+              "date": "2026",
+              "note": "The HUB points students to SIO (Student Information Online)"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/",
+              "type": "reddit",
+              "date": "2025",
+              "note": "About 19 corpus mentions of 'the SIO' / 'SIO'"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "JFC",
+          "aliases": [
+            "Joint Funding Committee"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "The student government committee that allocates the activities fee to orgs; often in The Tartan",
+          "evidence": [
+            {
+              "url": "https://thetartan.org",
+              "type": "studentPress",
+              "date": "2010s-2020s",
+              "note": "Many Tartan articles mention the Joint Funding Committee (JFC)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "GSA",
+          "aliases": [
+            "Graduate Student Assembly"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "CMU's graduate student government, known as the GSA",
+          "evidence": [
+            {
+              "url": "https://thetartan.org",
+              "type": "studentPress",
+              "date": "2020s",
+              "note": "'The Undergraduate Student Senate and the Graduate Student Assembly (GSA)'"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "IEX",
+          "aliases": [
+            "IEX Office",
+            "Office for Institutional Equity and Title IX",
+            "Title IX Office"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "The Title IX office's official shorthand is the 'IEX Office'",
+          "evidence": [
+            {
+              "url": "https://cmu.edu/policies/administrative-and-governance/sexual-misconduct/title-ix-coordinator.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Office for Institutional Equity and Title IX (\"IEX Office\")"
+            },
+            {
+              "url": "https://www.cmu.edu/title-ix/resources-and-information/files/faqs-about-iex-office-2024.pdf",
+              "type": "official",
+              "date": "2024",
+              "note": "FAQs about the IEX Office"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "HPP",
+          "aliases": [
+            "Health Professions Program",
+            "Pre-health advising"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "CMU's pre-med and pre-health advising office",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/hpp/",
+              "type": "official",
+              "date": "2026",
+              "note": "Health Professions Program (HPP)"
+            },
+            {
+              "url": "https://thetartan.org",
+              "type": "studentPress",
+              "date": "2010s",
+              "note": "'The Health Professions Program (HPP)'"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "CoSO",
+          "aliases": [
+            "Committee on Student Organizations"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "The body that recognizes new student organizations",
+          "evidence": [
+            {
+              "url": "https://thetartan.org",
+              "type": "studentPress",
+              "date": "2010s",
+              "note": "Tartan mentions the Committee on Student Organizations (CoSO)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "UCAB",
+          "aliases": [
+            "University Center Allocation Board"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "The board that allocated UC space to student orgs",
+          "evidence": [
+            {
+              "url": "https://thetartan.org",
+              "type": "studentPress",
+              "date": "2000s-2010s",
+              "note": "Tartan mentions the University Center Allocation Board (UCAB)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "CMU/WSP",
+          "aliases": [
+            "WSP",
+            "Washington Semester Program",
+            "CMU in Washington"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "CMU's semester-in-DC program, called WSP in The Tartan",
+          "evidence": [
+            {
+              "url": "https://thetartan.org",
+              "type": "studentPress",
+              "date": "2010s",
+              "note": "Tartan mentions the Washington Semester Program (WSP)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "aliasSuggestions": [
+        {
+          "answer": "FSL",
+          "alias": "OFSL"
+        }
+      ]
+    },
+    {
+      "id": "daily-20261224-11-name-a-cmu-pun-or-mash-up-word-like-tous",
+      "q": "Name a CMU pun or mash-up word (like \"Touse\" for top house)",
+      "status": "shipped",
+      "existingPrompt": "Name a CMU pun or mash-up word (like \"Touse\" for top house)",
+      "inclusionRule": "A CMU-specific pun, portmanteau or blended name (place, org, event, publication or student slang). Includes CMU nicknames from other prompts if they are real blends.",
+      "edgeCases": [],
+      "answers": [
+        {
+          "canonical": "StuCo",
+          "aliases": [
+            "Stuco",
+            "Student College"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "A blend of Student + College, the name for CMU's student-taught courses. Every student meets it, but few think of it as a mash-up.",
+          "evidence": [
+            {
+              "url": "https://www.instagram.com/explore/tags/stuco/",
+              "type": "social",
+              "date": "2026",
+              "note": "StuCo (student-taught 98-xxx courses) is mentioned throughout the corpus, e.g. a Fifth Year Scholar teaching a StuCo"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Geagle",
+          "aliases": [
+            "G-Eagle"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Giant Eagle squashed into one word. It is already in the bank as a place nickname.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/#prompts.js%20(nickname%20prompt)",
+              "type": "reference",
+              "date": "2026",
+              "note": "Already a grad answer in 'Name a nickname CMU students use for a building...'"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Wesnik",
+          "aliases": [
+            "West Wing and Resnik"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "A portmanteau of West Wing and Resnik, the paired dorms. Already in the bank as a nickname.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/#prompts.js%20(nickname%20prompt)",
+              "type": "reference",
+              "date": "2026",
+              "note": "Grad answer in the nickname prompt"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "ResFi",
+          "aliases": [
+            "Res on Fifth",
+            "Rez on Fifth"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Residence on Fifth clipped into a blend. Already in the bank as a nickname.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/#prompts.js%20(nickname%20prompt)",
+              "type": "reference",
+              "date": "2026",
+              "note": "Grad answer in the nickname prompt"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Schlounge",
+          "aliases": [
+            "Schlag lounge"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Hamerschlag + lounge. A textbook mash-up, already in the bank as a nickname.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/#prompts.js%20(nickname%20prompt)",
+              "type": "reference",
+              "date": "2026",
+              "note": "Tenured answer in the nickname prompt"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Phlounge",
+          "aliases": [
+            "Physics lounge"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Physics + lounge, the same pattern as Schlounge.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/#prompts.js%20(nickname%20prompt)",
+              "type": "reference",
+              "date": "2026",
+              "note": "Tenured answer in the nickname prompt"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Morbid Gardens",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "A pun on Morewood Gardens. Already in the bank as a nickname.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/#prompts.js%20(nickname%20prompt)",
+              "type": "reference",
+              "date": "2026",
+              "note": "Tenured answer in the nickname prompt"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Plaidvocates",
+          "aliases": [
+            "Plaid Advocates"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Plaid + advocates, a peer-support group run by student-athletes.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2018/11/12/sports/athleteprofile",
+              "type": "studentPress",
+              "date": "2018",
+              "note": "Tartan athlete profile: the subject is president of Plaidvocates, a student-athlete peer-to-peer support organization with representatives on every team"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Tepperspectives",
+          "aliases": [
+            "Tepperspectives Podcast"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Tepper + perspectives, the business school's official publication and podcast (tepperspectives.cmu.edu).",
+          "evidence": [
+            {
+              "url": "https://tepperspectives.cmu.edu",
+              "type": "official",
+              "date": "2026",
+              "note": "Official Tepper articles, videos and podcasts site. The #Tepperspectives tag is used on CMU Tepper Instagram"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "aliasSuggestions": []
+    },
+    {
+      "id": "daily-20261224-12-name-something-you-can-borrow-or-check-o",
+      "q": "Name something you can borrow or check out at CMU (not a book)",
+      "status": "shipped",
+      "existingPrompt": "Name something you can borrow or check out at CMU (not a book)",
+      "inclusionRule": "A physical item (or car share) a CMU student can borrow, check out or rent short-term from a CMU office, library, desk or club. Not books.",
+      "edgeCases": [],
+      "answers": [
+        {
+          "canonical": "Sewing machine",
+          "aliases": [
+            "Sewing machines"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "The IDeATe Lending office in Hunt A29 lends sewing machines.",
+          "evidence": [
+            {
+              "url": "https://ideate.cmu.edu/resources/lending/",
+              "type": "official",
+              "date": "2025",
+              "note": "IDeATe page: the lending office has battery-powered hand tools, computer peripherals, sewing machines and more"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1fr5w40",
+              "type": "reddit",
+              "date": "2024",
+              "note": "Commenter points to IDeATe in the Hunt basement having sewing machines to check out"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Camping gear",
+          "aliases": [
+            "Tent",
+            "Tents",
+            "Sleeping bag",
+            "Sleeping bags",
+            "Backpacks",
+            "Outdoor gear",
+            "Explorers Club gear"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "The Explorers Club storeroom lends tents, sleeping bags, Ridgerests, cook kits and backpacks. The page is old and the policy may have changed.",
+          "evidence": [
+            {
+              "url": "https://www.contrib.andrew.cmu.edu/org/explorers/storeroom/index.html",
+              "type": "official",
+              "date": "older",
+              "note": "Club storeroom page lists Sierra Designs tents, REI 20F sleeping bags, EMS backpacks and MSR cook kits, with gear checkout policies"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Zipcar",
+          "aliases": [
+            "Zipcars",
+            "Car share",
+            "Zip car"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Students book Zipcars parked on campus at a CMU discount. It is closer to renting than borrowing.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1cwxbvz",
+              "type": "reddit",
+              "date": "2024",
+              "note": "Commenter says you can rent a Zipcar for day trips, discounted through CMU"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Tables",
+          "aliases": [
+            "Folding tables",
+            "Outdoor tables",
+            "Indoor tables",
+            "Tabling tables"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "The Cohon Center Info Desk lends indoor and outdoor tables, reserved through 25Live.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/cohon-university-center/information-desk/info-desk-services.html",
+              "type": "official",
+              "date": "2025",
+              "note": "Info Desk lends table tennis gear, picnic mats, hand trucks, supplies, and indoor/outdoor tables by 25Live reservation"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "USB drive",
+          "aliases": [
+            "USB",
+            "USBs",
+            "Flash drive",
+            "USB stick",
+            "Thumb drive"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "An older library fee table lists USBs among the tech gadgets you can borrow. It is undated and may no longer apply.",
+          "evidence": [
+            {
+              "url": "https://library.cmu.edu/services/techlending",
+              "type": "official",
+              "date": "undated",
+              "note": "Search snippet of a CMU Libraries fee table: tech gadgets (calculators, phone chargers, Mac chargers, USBs), 50 cents an hour overdue"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Software installation discs",
+          "aliases": [
+            "Installation discs",
+            "Install discs",
+            "Software discs"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "The SCS Help Center lends installation discs for some software.",
+          "evidence": [
+            {
+              "url": "https://www.computing.scs.cmu.edu/help-support/lending-policy",
+              "type": "official",
+              "date": "2025",
+              "note": "SCS lends loaner laptops, video adapters, USB optical drives and installation discs"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Gym locker",
+          "aliases": [
+            "Locker",
+            "Lockers",
+            "Rented locker"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "There are free day lockers at the gym, or you can rent one for the year.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1l0rfdc",
+              "type": "reddit",
+              "date": "2025",
+              "note": "Commenter: free lockers in the locker room, or pay to rent a locker for about $150 a year; also a paid towel service"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Microfridge",
+          "aliases": [
+            "Micro fridge",
+            "Mini fridge rental",
+            "Fridge"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Housing lets residents rent a microfridge for the year. It is a rental, not a loan, so the reviewer may want to cut it.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/housing/resident-services/amenities.html",
+              "type": "official",
+              "date": "2025",
+              "note": "Residents can rent a microfridge for the academic year"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/p8jkm1",
+              "type": "reddit",
+              "date": "2021",
+              "note": "Post saying microfridge rentals sold out"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "aliasSuggestions": [
+        {
+          "answer": "Cables|Charging cable|HDMI cable|USB-C cable|AV cables|Dongle",
+          "alias": "Video adapter"
+        },
+        {
+          "answer": "Portable DVD drive|DVD drive|External DVD drive|CD drive",
+          "alias": "USB optical drive"
+        },
+        {
+          "answer": "Microphone|Microphones|Mic|Mics",
+          "alias": "Classroom microphone"
+        }
+      ]
+    },
+    {
+      "id": "daily-20261224-13-name-something-at-cmu-with-a-color-in-it",
+      "q": "Name something at CMU with a color in its name (plaid counts)",
+      "status": "shipped",
+      "existingPrompt": "Name something at CMU with a color in its name (plaid counts)",
+      "inclusionRule": "A CMU place, program, org, event, service, robot, buggy or nickname whose name includes a color word (or plaid/tartan-as-plaid).",
+      "edgeCases": [],
+      "answers": [
+        {
+          "canonical": "Escort zone colors",
+          "aliases": [
+            "Red Zone",
+            "Blue Zone",
+            "Green Zone",
+            "Yellow Zone",
+            "Red Escort",
+            "Blue Escort",
+            "Green Escort",
+            "Yellow Escort"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "The Escort/NightSafe zones are named Red, Blue, Green and Yellow. They are already in the shuttle prompt, and students also say 'Red Escort'.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/#prompts.js%20(shuttle%20prompt)",
+              "type": "reference",
+              "date": "2026",
+              "note": "Blue/Green/Red Zone (grad) and Yellow Zone (scotty) in the shuttle/Escort prompt"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1h4dng5",
+              "type": "reddit",
+              "date": "2024",
+              "note": "Sublet ad near the C/B shuttle and Red Escort"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Purple Pantry",
+          "aliases": [
+            "The Purple Pantry"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "CMU Dining's free food and essentials pantry.",
+          "evidence": [
+            {
+              "url": "https://www.instagram.com/chartwellsatcmu/reel/DcBibCORcyX/",
+              "type": "social",
+              "date": "2026",
+              "note": "CMU Dining posts say the Purple Pantry is stocked, offering free food and essentials to the CMU community"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Redhawk Coffee",
+          "aliases": [
+            "Red Hawk Coffee",
+            "Redhawk",
+            "Red Hawk"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "The campus coffee spot, already in the bank under the animal prompt. 'Red' is the color.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/#prompts.js%20(animal%20prompt)",
+              "type": "reference",
+              "date": "2026",
+              "note": "Grad answer in the animal prompt"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Red Robot",
+          "aliases": [
+            "Red Robot hackathon",
+            "Red Robot competition"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Roboclub's yearly robotics hackathon (for example November 6-8, 2026).",
+          "evidence": [
+            {
+              "url": "https://www.instagram.com/cmuroboticsclub/p/DfklFIqFM-Z/",
+              "type": "social",
+              "date": "2026",
+              "note": "Roboclub posts about another successful Red Robot, with sponsors QNX and NVIDIA"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1ybadwk",
+              "type": "reddit",
+              "date": "2026",
+              "note": "Commenter: Red Robot happens every year and takes alumni mentors/judges"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Plaidvocates",
+          "aliases": [
+            "Plaid Advocates"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "A peer-support group run by student-athletes. 'Plaid' counts.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2018/11/12/sports/athleteprofile",
+              "type": "studentPress",
+              "date": "2018",
+              "note": "Tartan names Plaidvocates as a student-athlete-run peer support organization"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Yellow Ribbon Program",
+          "aliases": [
+            "Yellow Ribbon",
+            "Yellow Ribbon scholarship"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 2,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "CMU takes part in the VA Yellow Ribbon program for veterans' tuition, which Tepper veterans mention. It is a national program, so it is borderline.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/11g3ndr",
+              "type": "reddit",
+              "date": "2023",
+              "note": "Veteran says CMU gave them a Yellow Ribbon veteran scholarship to cover the rest"
+            },
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/18euin9",
+              "type": "reddit",
+              "date": "2023",
+              "note": "Admitted Tepper MBA asks about the GI Bill plus Yellow Ribbon"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Black Magic",
+          "aliases": [
+            "Black Magic buggy",
+            "CIA Black Magic"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 1,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "A CIA buggy that placed 3rd in the 1986 men's prelims.",
+          "evidence": [
+            {
+              "url": "https://www.youtube.com/watch?v=uTgsaXsYrlY",
+              "type": "archive",
+              "date": "1986",
+              "note": "Buggy Alumni Association footage, 1986 Men's Prelims: CIA A (Black Magic)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Blue Haze",
+          "aliases": [
+            "Blue Haze buggy",
+            "SDC Blue Haze"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 1,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "An SDC buggy that raced in 1986.",
+          "evidence": [
+            {
+              "url": "https://www.youtube.com/watch?v=JsFEViHU9ak",
+              "type": "archive",
+              "date": "1986",
+              "note": "Buggy Alumni Association footage, 1986 Men's Prelims Heat 2: SDC C (Blue Haze)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "aliasSuggestions": []
+    },
+    {
+      "id": "daily-20261224-14-name-something-at-cmu-with-a-number-in-i",
+      "q": "Name something at CMU with a number in its name (not a course, room or floor number)",
+      "status": "shipped",
+      "existingPrompt": "Name something at CMU with a number in its name (not a course, room or floor number)",
+      "inclusionRule": "A CMU building, address, program, event, org, bus route or product whose name contains a numeral or number word (Fifth counts). Not course, room or floor numbers.",
+      "edgeCases": [],
+      "answers": [
+        {
+          "canonical": "Fifth Neville",
+          "aliases": [
+            "Fifth and Neville",
+            "Fifth & Neville",
+            "5th and Neville",
+            "Fifth n Neville"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "The CMU apartment building at 4705 Fifth Ave, bought in 2018, next to Fifth and Clyde. Sidechat mentions it often.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/housing/about-us/news/2018/fifth-neville.html",
+              "type": "official",
+              "date": "2018",
+              "note": "CMU Housing announces buying Fifth Neville, across from Residence on Fifth"
+            },
+            {
+              "url": "https://www.cmu.edu/#sidechat%20corpus",
+              "type": "social",
+              "date": "2026",
+              "note": "Several posts about living in Fifth Neville (heat, elevator, a fire rumor)"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "5000 Forbes Avenue",
+          "aliases": [
+            "5000 Forbes",
+            "5000 Forbes Ave"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "CMU's official street address.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu",
+              "type": "official",
+              "date": "2026",
+              "note": "University address 5000 Forbes Avenue, Pittsburgh PA 15213. It appears 5 times in the corpus"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "61 buses",
+          "aliases": [
+            "61C",
+            "61A",
+            "61B",
+            "61D",
+            "The 61",
+            "61C bus",
+            "61D bus"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "The PRT 61 routes run along Forbes past campus. They are the main student buses, so they fit the general-student Pittsburgh rule.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/",
+              "type": "reddit",
+              "date": "2026",
+              "note": "61C/61D/61A/61B mentioned more than 80 times across r/cmu and Sidechat"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "S3D",
+          "aliases": [
+            "Software and Societal Systems Department",
+            "S3D department"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "An SCS department (formerly ISR) that has a number in its name.",
+          "evidence": [
+            {
+              "url": "https://s3d.cmu.edu",
+              "type": "official",
+              "date": "2026",
+              "note": "Software and Societal Systems Department, abbreviated S3D. It appears 14 times in the corpus"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "1000plus",
+          "aliases": [
+            "1000+",
+            "One Thousand Plus",
+            "1000 Plus"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "A student volunteer and leadership initiative. It is already a tenured answer in the bucket-list prompt.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2009/3/23/pillbox/relax",
+              "type": "studentPress",
+              "date": "2009",
+              "note": "As part of the 1000plus initiative, an Emerging Leaders team gives out free plants"
+            },
+            {
+              "url": "https://www.cmu.edu/#prompts.js%20(bucket-list%20prompt)",
+              "type": "reference",
+              "date": "2026",
+              "note": "'Volunteer for 1000plus' in the bucket-list prompt"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Fifth Year Scholars",
+          "aliases": [
+            "Fifth Year Scholar",
+            "Fifth-Year Scholars Program",
+            "5th Year Scholars"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "A university fellowship that funds an extra, tuition-free year for a project.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2017/11/20/pillbox/copositopera",
+              "type": "studentPress",
+              "date": "2017",
+              "note": "Fifth Year Scholars: a university-sponsored fellowship funding an additional year of study"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Three Minute Thesis",
+          "aliases": [
+            "3MT",
+            "3 Minute Thesis"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "CMU's doctoral research-talk competition.",
+          "evidence": [
+            {
+              "url": "https://thetartan.org/2022/4/11/scitech/roundup",
+              "type": "studentPress",
+              "date": "2022",
+              "note": "Eight doctoral students competed in Carnegie Mellon's Three Minute Thesis competition"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Tarang 2.0",
+          "aliases": [
+            "Tarang",
+            "Tarang 2025"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "The CMU Indian Ensemble's concert (November 2026). Only club social media covers it.",
+          "evidence": [
+            {
+              "url": "https://www.instagram.com/cmuindianensemble/reel/DflBXdJqTcZ/",
+              "type": "social",
+              "date": "2026",
+              "note": "CMU Indian Ensemble promotes Tarang 2.0 on Friday, November 13"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "One Night in Beijing",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "A student culture show, already a tenured answer in the annual-shows prompt. 'One' is the number word.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/#prompts.js%20(annual%20shows%20prompt)",
+              "type": "reference",
+              "date": "2026",
+              "note": "Tenured answer in the big annual student-run show prompt"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Three Rivers Battalion",
+          "aliases": [
+            "Army ROTC Three Rivers Battalion"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "The Army ROTC battalion CMU shares with Pitt. It is an alias in the Pitt-shared prompt.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/#prompts.js%20(shared%20with%20Pitt%20prompt)",
+              "type": "reference",
+              "date": "2026",
+              "note": "Alias of Army ROTC in the shared-with-Pitt prompt"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Detachment 730",
+          "aliases": [
+            "Det 730",
+            "AFROTC Detachment 730"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "The Air Force ROTC unit for CMU and Pitt. It is an alias in the Pitt-shared prompt.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/#prompts.js%20(shared%20with%20Pitt%20prompt)",
+              "type": "reference",
+              "date": "2026",
+              "note": "Alias of Air Force ROTC in the shared-with-Pitt prompt"
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "aliasSuggestions": []
+    },
+    {
+      "id": "daily-20261224-15-name-an-indian-or-other-south-asian-rest",
+      "q": "Name an Indian or other South Asian restaurant near CMU (past or present)",
+      "status": "shipped",
+      "existingPrompt": "Name an Indian or other South Asian restaurant near CMU (past or present)",
+      "inclusionRule": "A South Asian (Indian, Pakistani, Bangladeshi, Nepali, Sri Lankan) restaurant, food truck or campus spot in or near Oakland, Shadyside, Squirrel Hill or Bloomfield.",
+      "edgeCases": [],
+      "answers": [],
+      "aliasSuggestions": [
+        {
+          "answer": "Kohli's|Kohli's Indian Imports|Kohlis",
+          "alias": "Kohli's Indian"
+        },
+        {
+          "answer": "Taste of India|Taste of India CMU",
+          "alias": "Taste of India Resnik"
+        }
+      ]
+    }
+  ]
+}

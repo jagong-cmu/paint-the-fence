@@ -1,29 +1,29 @@
 # Pipeline report
 
-Run 2026-12-23 (applied). Gate: 16+ answers not rejected on review (single-source and unverified ones count and ship one tier rarer), a Freshman answer and exactly one gem.
+Run 2026-12-24 (applied). Gate: 16+ answers not rejected on review (single-source and unverified ones count and ship one tier rarer), a Freshman answer and exactly one gem.
 
-**Bank after the run:** 370 prompts (44 Pittsburgh), 26569 answers.
+**Bank after the run:** 370 prompts (44 Pittsburgh), 26668 answers.
 
 ## New prompts that passed (0)
 
 
 ## Merged into live prompts (15)
 
-- `daily-20261223-1-name-a-cmu-acronym-that-spells-an-actual` → Name a CMU acronym that spells an actual word: +4 (3 single-source/unverified, shipped one tier rarer)
-- `daily-20261223-2-name-something-at-cmu-with-a-non-english` → Name something at CMU with a non-English word in its name: +3 (1 single-source/unverified, shipped one tier rarer)
-- `daily-20261223-3-name-something-cmu-students-wait-in-line` → Name something CMU students wait in line for: +4 (4 single-source/unverified, shipped one tier rarer)
-- `daily-20261223-4-name-something-at-cmu-tied-to-the-u-s-mi` → Name something at CMU tied to the U.S. military (any era): +7 (3 single-source/unverified, shipped one tier rarer)
-- `daily-20261223-5-name-a-cmu-name-people-often-misspell-li` → Name a CMU name people often misspell (like "Carnegie Melon"): +8 (7 single-source/unverified, shipped one tier rarer)
-- `daily-20261223-6-name-a-cmu-robot-team-company-center-or-` → Name a CMU robot, team, company, center or project that has to do with cars, driving or racing: +2 (3 single-source/unverified, shipped one tier rarer)
-- `daily-20261223-7-name-an-ice-cream-dessert-or-bakery-spot` → Name an ice cream, dessert or bakery spot near CMU (past or present): +4 (4 single-source/unverified, shipped one tier rarer)
-- `daily-20261223-8-name-a-pizza-place-near-cmu-past-or-pres` → Name a pizza place near CMU (past or present): +3 (3 single-source/unverified, shipped one tier rarer)
-- `daily-20261223-9-name-a-cuisine-you-can-eat-on-cmu-s-camp` → Name a cuisine you can eat on CMU's campus (dining spots or food trucks): +1 (2 single-source/unverified, shipped one tier rarer)
-- `daily-20261223-10-name-something-inside-doherty-hall` → Name something inside Doherty Hall: +7 (1 single-source/unverified, shipped one tier rarer)
-- `daily-20261223-11-name-something-inside-baker-hall-or-port` → Name something inside Baker Hall or Porter Hall: +4 (3 single-source/unverified, shipped one tier rarer)
-- `daily-20261223-12-name-something-inside-hamerschlag-robert` → Name something inside Hamerschlag, Roberts, Scott or Ansys Hall: +6
-- `daily-20261223-13-name-a-website-or-app-a-cmu-course-makes` → Name a website or app a CMU course makes you use: +5 (3 single-source/unverified, shipped one tier rarer)
-- `daily-20261223-14-name-a-subscription-app-or-software-cmu-` → Name a subscription, app or software CMU gives students for free: +7 (3 single-source/unverified, shipped one tier rarer)
-- `daily-20261223-15-name-something-or-someone-at-cmu-called-` → Name something (or someone) at CMU called Andrew or Andy: +1 (1 single-source/unverified, shipped one tier rarer)
+- `daily-20261224-1-name-a-cmu-shuttle-route-shuttle-stop-or` → Name a CMU shuttle route, shuttle stop or NightSafe/Escort zone (past or present): +5 (1 single-source/unverified, shipped one tier rarer)
+- `daily-20261224-2-name-a-reason-to-go-to-the-cohon-univers` → Name a reason to go to the Cohon University Center (an errand or activity, not a room name): +8 (2 single-source/unverified, shipped one tier rarer)
+- `daily-20261224-3-name-a-job-title-of-cmu-staff-a-student` → Name a job title of CMU staff a student might go see outside class (like academic advisor or housefellow): +9 (4 single-source/unverified, shipped one tier rarer)
+- `daily-20261224-4-name-a-degree-department-or-course-cmu-w` → Name a degree, department or course CMU was the first to offer: +4 (3 single-source/unverified, shipped one tier rarer)
+- `daily-20261224-5-name-an-off-campus-coffee-shop-or-caf-cm` → Name an off-campus coffee shop or café CMU students go to (past or present): +9 (4 single-source/unverified, shipped one tier rarer)
+- `daily-20261224-6-name-a-place-near-cmu-to-get-food-late-a` → Name a place near CMU to get food late at night (past or present): +5 (4 single-source/unverified, shipped one tier rarer)
+- `daily-20261224-7-name-something-you-can-do-with-your-cmu` → Name something you can do with your CMU ID card: +3 (3 single-source/unverified, shipped one tier rarer)
+- `daily-20261224-8-name-a-place-on-or-next-to-cmu-s-campus` → Name a place on or next to CMU's campus to work out or play sports: +6 (3 single-source/unverified, shipped one tier rarer)
+- `daily-20261224-9-name-something-you-can-buy-at-the-univer` → Name something you can buy at The University Store (CMU's campus store): +6 (3 single-source/unverified, shipped one tier rarer)
+- `daily-20261224-10-name-a-cmu-office-or-student-service-kno` → Name a CMU office or student service known by its acronym (like CaPS): +8 (3 single-source/unverified, shipped one tier rarer)
+- `daily-20261224-11-name-a-cmu-pun-or-mash-up-word-like-tous` → Name a CMU pun or mash-up word (like "Touse" for top house): +9 (1 single-source/unverified, shipped one tier rarer)
+- `daily-20261224-12-name-something-you-can-borrow-or-check-o` → Name something you can borrow or check out at CMU (not a book): +8 (4 single-source/unverified, shipped one tier rarer)
+- `daily-20261224-13-name-something-at-cmu-with-a-color-in-it` → Name something at CMU with a color in its name (plaid counts): +8 (4 single-source/unverified, shipped one tier rarer)
+- `daily-20261224-14-name-something-at-cmu-with-a-number-in-i` → Name something at CMU with a number in its name (not a course, room or floor number): +11 (1 single-source/unverified, shipped one tier rarer)
+- `daily-20261224-15-name-an-indian-or-other-south-asian-rest` → Name an Indian or other South Asian restaurant near CMU (past or present): +0
 
 ## Did not pass (0)
 
@@ -31,6 +31,7 @@ Run 2026-12-23 (applied). Gate: 16+ answers not rejected on review (single-sourc
 ## Live prompts retired by the bank gate (0)
 
 
-## Matching fixes (0)
+## Matching fixes (1)
 
+- Name something you can borrow or check out at CMU (not a book): dropped alias "Tablet" of "iPad"
 

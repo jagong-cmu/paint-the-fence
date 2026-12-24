@@ -1,0 +1,3128 @@
+{
+  "category": "newq-2026-12-24",
+  "researchedAt": "2026-12-24",
+  "prompts": [
+    {
+      "id": "newq-20261224-1-name-a-word-phrase-or-term-coined-or-fir",
+      "q": "Name a word, phrase or term coined (or first popularized) at CMU or by CMU researchers",
+      "status": "proposed",
+      "inclusionRule": "A word, phrase, acronym or named concept first coined or popularized by people working at Carnegie Tech / CMU, while there. Excludes eponyms (theorems/effects named after CMU people, covered by another prompt), product names and course nicknames.",
+      "edgeCases": [],
+      "answers": [
+        {
+          "canonical": "Smiley emoticon :-)",
+          "aliases": [
+            "emoticon",
+            "smiley",
+            ":-)",
+            "smiley face"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Scott Fahlman proposed :-) and :-( on a CMU bboard in 1982; the most famous CMU-born term.",
+          "evidence": [
+            {
+              "url": "https://www.cs.cmu.edu/~sef/sefSmiley.htm",
+              "type": "official",
+              "date": "2026",
+              "note": "Fahlman's own page on the 1982 CMU bboard post (the symbol was coined here; the word 'emoticon' came later)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "CAPTCHA",
+          "aliases": [
+            "Completely Automated Public Turing test to tell Computers and Humans Apart"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tryhard",
+          "tierRationale": "Coined in 2000 at CMU by von Ahn, Blum, Hopper and Langford; the 'clever' pick everyone reaches for.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/CAPTCHA",
+              "type": "reference",
+              "date": "2026",
+              "note": "Term coined in 2003 paper by von Ahn, Blum, Hopper, Langford (CMU); work began 2000."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "reCAPTCHA",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Developed at CMU in 2007 by Luis von Ahn's group, later bought by Google.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/ReCAPTCHA",
+              "type": "reference",
+              "date": "2026",
+              "note": "Originally developed at Carnegie Mellon's main Pittsburgh campus; acquired by Google 2009."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Computational thinking",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Jeannette Wing's 2006 CACM essay, written as head of CMU CS, made the phrase a movement (Papert used it once in 1980).",
+          "evidence": [
+            {
+              "url": "https://www.cs.cmu.edu/~15110-s13/Wing06-ct.pdf",
+              "type": "official",
+              "date": "2026",
+              "note": "Wing, 'Computational Thinking', CACM 2006, CMU."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Bounded rationality",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Herbert Simon's term (Models of Man, 1957), written at Carnegie Tech; core of his 1978 Nobel.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Bounded_rationality",
+              "type": "reference",
+              "date": "2026",
+              "note": "Term coined by Herbert A. Simon."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Satisficing",
+          "aliases": [
+            "satisfice"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "scotty",
+          "tierRationale": "Herbert Simon coined 'satisficing' (satisfy + suffice) in 1956 at Carnegie Tech: settling for good enough instead of the best. A real English word now, and almost nobody knows it was born at CMU.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Satisficing",
+              "type": "reference",
+              "date": "2026",
+              "note": "Introduced by Herbert A. Simon in 1956 (Psychological Review, 'Rational choice and the structure of the environment')."
+            },
+            {
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/1978/simon/facts/",
+              "type": "official",
+              "date": "2026",
+              "note": "Simon, Carnegie Mellon, 1978 Nobel for decision-making research."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Rational expectations",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "John Muth introduced the term in 1961 while at Carnegie Tech's GSIA.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Rational_expectations",
+              "type": "reference",
+              "date": "2026",
+              "note": "Concept first proposed by John F. Muth (1961), then at Carnegie Institute of Technology."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Time inconsistency",
+          "aliases": [
+            "dynamic inconsistency",
+            "rules vs discretion"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Kydland and Prescott's 1977 'Rules Rather than Discretion', written at CMU; cited in their 2004 Nobel.",
+          "evidence": [
+            {
+              "url": "https://www.nobelprize.org/prizes/economic-sciences/2004/press-release/",
+              "type": "official",
+              "date": "2026",
+              "note": "Nobel citation: time consistency of economic policy; Kydland at CMU."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Human computation",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Title and coinage of Luis von Ahn's 2005 CMU PhD thesis.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Human-based_computation",
+              "type": "reference",
+              "date": "2026",
+              "note": "'Human computation' coined by von Ahn in his 2005 CMU dissertation."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Games with a purpose",
+          "aliases": [
+            "GWAP"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "von Ahn's CMU term for games like the ESP Game that make players label data.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Human-based_computation_game",
+              "type": "reference",
+              "date": "2026",
+              "note": "GWAP, von Ahn at CMU."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Cloudlet",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Mahadev Satyanarayanan coined 'cloudlet' (2009) at CMU; a founding idea of edge computing.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Cloudlet",
+              "type": "reference",
+              "date": "2026",
+              "note": "Term coined by Satyanarayanan, Bahl, Caceres, Davies (2009)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "CERT",
+          "aliases": [
+            "Computer Emergency Response Team",
+            "CERT/CC"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "CMU's SEI set up the first CERT in 1988 after the Morris worm; the name became generic for incident teams.",
+          "evidence": [
+            {
+              "url": "https://www.sei.cmu.edu/about/divisions/cert/",
+              "type": "official",
+              "date": "2026",
+              "note": "CERT Division founded 1988 at SEI."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Capability Maturity Model",
+          "aliases": [
+            "CMM",
+            "CMMI"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Created at CMU's Software Engineering Institute (Watts Humphrey) in the late 1980s.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Capability_Maturity_Model",
+              "type": "reference",
+              "date": "2026",
+              "note": "Developed at SEI, Carnegie Mellon."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "GOMS",
+          "aliases": [
+            "Goals Operators Methods Selection rules",
+            "keystroke-level model"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Card, Moran and Newell's 1983 HCI model; Newell was CMU faculty.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/GOMS",
+              "type": "reference",
+              "date": "2026",
+              "note": "Card, Moran & Newell, The Psychology of Human-Computer Interaction (1983)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Physical symbol system",
+          "aliases": [
+            "physical symbol system hypothesis"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Newell and Simon's 1975 Turing Award lecture term.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Physical_symbol_system",
+              "type": "reference",
+              "date": "2026",
+              "note": "Formulated by Allen Newell and Herbert Simon."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Means-ends analysis",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Problem-solving technique named in Newell, Shaw and Simon's General Problem Solver work at Carnegie Tech.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Means%E2%80%93ends_analysis",
+              "type": "reference",
+              "date": "2026",
+              "note": "Introduced with GPS by Newell and Simon."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Organizational slack",
+          "aliases": [
+            "behavioral theory of the firm"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Cyert and March coined both in 'A Behavioral Theory of the Firm' (1963), written at Carnegie Tech.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Behavioral_theory_of_the_firm",
+              "type": "reference",
+              "date": "2026",
+              "note": "Cyert & March, 1963, Carnegie Institute of Technology."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Occupancy grid",
+          "aliases": [
+            "occupancy grid mapping"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Hans Moravec and Alberto Elfes introduced occupancy grids for robot mapping at CMU in 1985.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Occupancy_grid_mapping",
+              "type": "reference",
+              "date": "2026",
+              "note": "Moravec & Elfes, 1985, CMU."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Protocol analysis",
+          "aliases": [
+            "think-aloud protocol analysis"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Ericsson and Simon's 1980/1984 method name for analyzing think-aloud data, from CMU (think-aloud itself is older).",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Protocol_analysis",
+              "type": "reference",
+              "date": "2026",
+              "note": "Ericsson & Simon, Protocol Analysis (1984)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Cognitive Tutor",
+          "aliases": [],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "John Anderson's CMU tutoring systems; name carried into Carnegie Learning.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Cognitive_tutor",
+              "type": "reference",
+              "date": "2026",
+              "note": "Developed at CMU by Anderson, Koedinger et al."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Hot-cold empathy gap",
+          "aliases": [
+            "empathy gap"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "George Loewenstein's term, coined at CMU.",
+          "evidence": [
+            {
+              "url": "https://en.wikipedia.org/wiki/Hot-cold_empathy_gap",
+              "type": "reference",
+              "date": "2026",
+              "note": "Concept coined by Loewenstein (CMU)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Privacy nutrition label",
+          "aliases": [
+            "privacy label"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Lorrie Cranor's CMU lab proposed 'privacy nutrition labels' in 2009; Apple's App Store adopted the idea in 2020.",
+          "evidence": [
+            {
+              "url": "https://cups.cs.cmu.edu/soups/2009/proceedings/a4-kelley.pdf",
+              "type": "official",
+              "date": "2026",
+              "note": "CMU CUPS lab privacy nutrition label project (Kelley, Bresee, Cranor, Reeder 2009)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ]
+    },
+    {
+      "id": "newq-20261224-2-name-a-reason-cmu-students-skip-a-lectur",
+      "q": "Name a reason CMU students skip a lecture",
+      "status": "proposed",
+      "inclusionRule": "A reason students give for missing a lecture or recitation (honest, lazy or official). Not course drops.",
+      "edgeCases": [],
+      "answers": [
+        {
+          "canonical": "Overslept",
+          "aliases": [
+            "slept in",
+            "too tired",
+            "sleep",
+            "snoozed my alarm",
+            "sleeping in",
+            "alarm"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "The top reason across Sidechat (snooze-to-skip jokes).",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/#sidechat%20corpus",
+              "type": "social",
+              "date": "2026",
+              "note": "Several 2025-26 posts joke that hitting snooze leads straight to skipping class."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Lecture is recorded",
+          "aliases": [
+            "Panopto",
+            "recorded lecture",
+            "can watch it later",
+            "lecture recordings"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Panopto recordings come up constantly on r/cmu and Sidechat.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/iinrv0",
+              "type": "reddit",
+              "date": "2026",
+              "note": "Students ask about Panopto lecture videos."
+            },
+            {
+              "url": "https://www.cmu.edu/#sidechat%20corpus",
+              "type": "social",
+              "date": "2026",
+              "note": "Student says they watch Panopto recordings at night instead."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Homework due for another class",
+          "aliases": [
+            "finishing homework",
+            "deadline",
+            "working on a problem set",
+            "other class's assignment"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tryhard",
+          "tierRationale": "Sidechat jokes that skipping to do that class's work 'cancels out'.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/#sidechat%20corpus",
+              "type": "social",
+              "date": "2026",
+              "note": "Post jokes that skipping class but doing work for it during that time cancels out."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Attendance isn't graded",
+          "aliases": [
+            "no attendance",
+            "attendance not required",
+            "not mandatory"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Students check syllabi for attendance before skipping.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1lcalyv",
+              "type": "reddit",
+              "date": "2026",
+              "note": "Student asks if a course requires attendance or can be skipped."
+            },
+            {
+              "url": "https://www.cmu.edu/#sidechat%20corpus",
+              "type": "social",
+              "date": "2026",
+              "note": "Post about checking the syllabus before skipping."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Sick",
+          "aliases": [
+            "illness",
+            "flu",
+            "cold",
+            "CMU plague",
+            "COVID"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Standard excused reason.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/#sidechat%20corpus",
+              "type": "social",
+              "date": "2026",
+              "note": "Frequent posts about being sick and missing class."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Bad weather",
+          "aliases": [
+            "rain",
+            "snow",
+            "too cold",
+            "weather"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Pittsburgh rain/snow keeps people in bed.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/#sidechat%20corpus",
+              "type": "social",
+              "date": "2026",
+              "note": "Weather complaints tied to not wanting to walk to class."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Studying for an exam",
+          "aliases": [
+            "exam in another class",
+            "midterm prep",
+            "cramming"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Common r/cmu explanation.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/#r%2Fcmu%20corpus",
+              "type": "reddit",
+              "date": "2026",
+              "note": "Students mention skipping lecture to study for another midterm."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Lecture isn't useful",
+          "aliases": [
+            "learn better from YouTube",
+            "professor reads slides",
+            "self-study",
+            "notes are online"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "r/cmu posts say they learn better skipping and watching YouTube.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/#r%2Fcmu%20corpus",
+              "type": "reddit",
+              "date": "2026",
+              "note": "2020s post: student says they're better served skipping lecture and watching YouTube."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "8 a.m. class",
+          "aliases": [
+            "too early",
+            "early class",
+            "8am"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "The early-morning lecture is the classic skip.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/#sidechat%20corpus",
+              "type": "social",
+              "date": "2026",
+              "note": "Posts dreading early classes."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Hungover",
+          "aliases": [
+            "out late",
+            "partied the night before",
+            "hangover"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Weekend-night fallout.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/#sidechat%20corpus",
+              "type": "social",
+              "date": "2026",
+              "note": "Paraphrased posts about recovering after going out."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Job interview",
+          "aliases": [
+            "interview",
+            "career fair",
+            "TOC",
+            "recruiting",
+            "superday"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Recruiting season pulls people out of class.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/#r%2Fcmu%20corpus",
+              "type": "reddit",
+              "date": "2026",
+              "note": "Students ask how to miss class for interviews/career fair."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Leaving early for break",
+          "aliases": [
+            "flight home",
+            "going home early",
+            "Thanksgiving travel"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Cheap flights before breaks.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/#r%2Fcmu%20corpus",
+              "type": "reddit",
+              "date": "2026",
+              "note": "Posts about leaving before break and missing classes."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Booth or Buggy during Carnival week",
+          "aliases": [
+            "Booth build",
+            "Buggy",
+            "Carnival",
+            "Spring Carnival"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Booth build crunch eats the week before Carnival.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/#sidechat%20corpus",
+              "type": "social",
+              "date": "2026",
+              "note": "Carnival-week posts about booth hours and missed classes."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Hackathon",
+          "aliases": [
+            "TartanHacks",
+            "HackCMU"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Weekend-into-Monday hackathon fatigue.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/#sidechat%20corpus",
+              "type": "social",
+              "date": "2026",
+              "note": "Lenient: implied by hackathon all-nighter posts."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Mental health day",
+          "aliases": [
+            "burnout",
+            "needed a break",
+            "self-care"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Common on Sidechat.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/#sidechat%20corpus",
+              "type": "social",
+              "date": "2026",
+              "note": "Posts about taking a day off from classes for mental health."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "TA shift or office hours clash",
+          "aliases": [
+            "TA duties",
+            "went to office hours instead",
+            "schedule clash"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "r/cmu thread on a TA position clashing with lecture.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/s6c9v1",
+              "type": "reddit",
+              "date": "2026",
+              "note": "TA shift clashes with a class; asks whether attendance is needed."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Varsity or club team travel",
+          "aliases": [
+            "away game",
+            "sports travel",
+            "club commitment"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Excused athletic travel.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/#r%2Fcmu%20corpus",
+              "type": "reddit",
+              "date": "2026",
+              "note": "Lenient."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Religious holiday",
+          "aliases": [
+            "religious observance"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "CMU has a formal student religious-accommodation request process for missed class.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/wellbeing/images/grid-images/cmu_student_religious_accommodation_request_form.pdf",
+              "type": "official",
+              "date": "2026",
+              "note": "CMU student religious accommodation request form (routes to instructor)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Up all night painting or guarding the Fence",
+          "aliases": [
+            "painting the Fence",
+            "guarding the Fence",
+            "Fence"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 1,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "scotty",
+          "tierRationale": "The Fence may only be painted between midnight and sunrise, and groups often camp out to guard their paint job, so painters roll into morning class wrecked or not at all.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/stugov/fence/index.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Fence must be painted between midnight and sunrise; painting outside that window is vandalism."
+            },
+            {
+              "url": "https://newsinteractive.post-gazette.com/thedigs/2014/09/19/the-fence-on-cmu-campus/",
+              "type": "news",
+              "date": "2014",
+              "note": "Groups post at least two guards, sometimes camping overnight in a tent."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ]
+    },
+    {
+      "id": "newq-20261224-3-name-something-cmu-students-brag-or-flex",
+      "q": "Name something CMU students brag or flex about",
+      "status": "proposed",
+      "inclusionRule": "Achievements, stats or sufferings CMU students show off or humble-brag about (stress-culture flexes count).",
+      "edgeCases": [],
+      "answers": [
+        {
+          "canonical": "Not sleeping",
+          "aliases": [
+            "all-nighters",
+            "no sleep",
+            "sleep deprivation",
+            "pulled an all-nighter"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "CMU stress-culture flex number one.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/#sidechat%20corpus",
+              "type": "social",
+              "date": "2026",
+              "note": "Many posts compare hours of sleep / all-nighters."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "How many units they're taking",
+          "aliases": [
+            "units",
+            "overloading",
+            "60 units",
+            "overload"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "r/cmu has many 60-80 unit overload threads.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/hk09fd",
+              "type": "reddit",
+              "date": "2026",
+              "note": "Workload/overload discussions; other threads cite 61-80 unit semesters."
+            },
+            {
+              "url": "https://www.cmu.edu/#research%2Fdata%2Fsocial%2Fother.jsonl%20(The%20Tartan%20archive)",
+              "type": "studentPress",
+              "date": "2026",
+              "note": "Tartan article quotes an ECE integrated-master's student taking 75 units in his last semester."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Internship or job offer",
+          "aliases": [
+            "internship",
+            "offer",
+            "FAANG",
+            "quant offer",
+            "Palantir internship"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tryhard",
+          "tierRationale": "Sidechat: people flexing quant and Palantir internships.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/#sidechat%20corpus",
+              "type": "social",
+              "date": "2026",
+              "note": "Posts about someone flexing a Palantir internship and a quant return offer."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Salary",
+          "aliases": [
+            "TC",
+            "total comp",
+            "return offer",
+            "comp"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "$600k quant return-offer flex on Sidechat.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/#sidechat%20corpus",
+              "type": "social",
+              "date": "2026",
+              "note": "Friend flexing a large quant return offer."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "GPA",
+          "aliases": [
+            "4.0",
+            "Dean's List",
+            "grades"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Grade talk everywhere.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/j6fdut",
+              "type": "reddit",
+              "date": "2026",
+              "note": "Grade/GPA discussion."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "A brutal class",
+          "aliases": [
+            "15-213",
+            "15-251",
+            "hard classes",
+            "weed-out class",
+            "18-213"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Survival of 213/251 is a badge.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/#sidechat%20corpus",
+              "type": "social",
+              "date": "2026",
+              "note": "Posts about surviving 213."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Being in SCS",
+          "aliases": [
+            "CS major",
+            "School of Computer Science",
+            "their major"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Major prestige.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/#sidechat%20corpus",
+              "type": "social",
+              "date": "2026",
+              "note": "Roasts of SCS students flexing their school."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Double major",
+          "aliases": [
+            "minors",
+            "multiple majors",
+            "triple major"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Common CMU overachiever flex.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/#r%2Fcmu%20corpus",
+              "type": "reddit",
+              "date": "2026",
+              "note": "Lenient."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Hours spent on homework",
+          "aliases": [
+            "FCE hours",
+            "hours in lab",
+            "hours in Gates"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "FCE-hour comparisons on r/cmu.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/#r%2Fcmu%20corpus",
+              "type": "reddit",
+              "date": "2026",
+              "note": "Students compute FCE hours for semesters."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "LeetCode",
+          "aliases": [
+            "LeetCode count",
+            "problems solved"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Recruiting grind.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/#r%2Fcmu%20corpus",
+              "type": "reddit",
+              "date": "2026",
+              "note": "LeetCode threads."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Hackathon wins",
+          "aliases": [
+            "hackathon",
+            "won TartanHacks"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Resume flex.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/#r%2Fcmu%20corpus",
+              "type": "reddit",
+              "date": "2026",
+              "note": "Lenient."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Research",
+          "aliases": [
+            "publications",
+            "paper",
+            "research lab"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Undergrad research flex.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/#r%2Fcmu%20corpus",
+              "type": "reddit",
+              "date": "2026",
+              "note": "Lenient."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Getting to class without going outside",
+          "aliases": [
+            "indoor route",
+            "never going outside"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Sidechat: people flexing ways to go class to class without stepping outside.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/#sidechat%20corpus",
+              "type": "social",
+              "date": "2026",
+              "note": "Post notes everyone flexing their indoor routes between classes."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Sidechat leaderboard",
+          "aliases": [
+            "karma",
+            "Sidechat karma",
+            "all-time leaderboard"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Multiple Sidechat posts brag about leaderboard rank.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/#sidechat%20corpus",
+              "type": "social",
+              "date": "2026",
+              "note": "Several posts about being on the CMU Sidechat all-time/summer leaderboard."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Booth or Buggy hours",
+          "aliases": [
+            "booth hours",
+            "Buggy",
+            "Carnival"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Carnival-season flex.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/#sidechat%20corpus",
+              "type": "social",
+              "date": "2026",
+              "note": "Lenient."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Graduating early",
+          "aliases": [
+            "integrated master's",
+            "IMB",
+            "five-year master's",
+            "3-year degree"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "r/cmu: friends taking 80+ units to finish undergrad+master's in 3 years.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/#r%2Fcmu%20corpus",
+              "type": "reddit",
+              "date": "2026",
+              "note": "Comment about overloading to finish undergrad and master's in three years."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "TAing a course",
+          "aliases": [
+            "TA",
+            "TA hoodie"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "TA hoodies get shown off.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/#sidechat%20corpus",
+              "type": "social",
+              "date": "2026",
+              "note": "Post about how people look in their TA hoodies."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Taking grad courses",
+          "aliases": [
+            "grad-level classes",
+            "700-level"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Undergrad-in-grad-class flex.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/#r%2Fcmu%20corpus",
+              "type": "reddit",
+              "date": "2026",
+              "note": "Lenient."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Poker winnings",
+          "aliases": [
+            "poker money"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Sidechat roast of a poker-money flex.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/#sidechat%20corpus",
+              "type": "social",
+              "date": "2026",
+              "note": "Post mocks someone flexing poker money."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "A top spot or joke name on the 15-213 scoreboard",
+          "aliases": [
+            "Autolab scoreboard",
+            "scoreboard nickname",
+            "213 scoreboard",
+            "leaderboard"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "scotty",
+          "tierRationale": "CMU's own Autolab grader shows class scoreboards under nicknames students pick, so people fight for #1 on lab rankings and sneak joke names onto the 213 board. Most non-CS students have never heard of it.",
+          "evidence": [
+            {
+              "url": "https://docs.autolabproject.com/",
+              "type": "official",
+              "date": "2026",
+              "note": "Autolab (built at CMU) supports per-assessment scoreboards showing student-chosen nicknames."
+            },
+            {
+              "url": "https://www.cmu.edu/#sidechat%20corpus",
+              "type": "social",
+              "date": "2026",
+              "note": "2025 post celebrates a joke nickname surviving all semester on the 213 scoreboard."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ]
+    },
+    {
+      "id": "newq-20261224-4-name-a-reason-cmu-students-head-over-to",
+      "q": "Name a reason CMU students head over to Pitt's campus",
+      "status": "proposed",
+      "inclusionRule": "Things that take CMU students to the University of Pittsburgh's side of Oakland: Pitt buildings, events and programs, or spots on or right next to Pitt's campus.",
+      "edgeCases": [],
+      "answers": [
+        {
+          "canonical": "Study in the Cathedral of Learning",
+          "aliases": [
+            "Cathedral of Learning",
+            "Cathy",
+            "Cathedral",
+            "Commons Room"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "The obvious one: Hogwarts-style Commons Room studying.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1wohtnt",
+              "type": "reddit",
+              "date": "2026",
+              "note": "Study-spot threads list the Cathedral."
+            },
+            {
+              "url": "https://www.cmu.edu/#sidechat%20corpus",
+              "type": "social",
+              "date": "2026",
+              "note": "Cathedral mentioned often (48 corpus hits)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Parties",
+          "aliases": [
+            "Pitt parties",
+            "Pitt frats",
+            "going out",
+            "frat parties"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "r/cmu advice: Pitt frats for nights out.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1s9pwkr",
+              "type": "reddit",
+              "date": "2026",
+              "note": "Commenter suggests Pitt frats for nights out."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Take a class at Pitt",
+          "aliases": [
+            "cross-registration",
+            "cross-register",
+            "PCHE"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tryhard",
+          "tierRationale": "Cross-registration threads are common.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/kczf6e",
+              "type": "reddit",
+              "date": "2026",
+              "note": "Cross-registration at Pitt question."
+            },
+            {
+              "url": "https://www.cmu.edu/hub/registrar/registration/cross/outgoing.html",
+              "type": "official",
+              "date": "2026",
+              "note": "PCHE cross-registration."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Hillman Library",
+          "aliases": [
+            "Pitt library",
+            "Hillman"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Newly renovated; r/cmu asks if CMU students can use it.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1ngo4mw",
+              "type": "reddit",
+              "date": "2026",
+              "note": "2025 thread about studying at Pitt's renovated Hillman Library."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "See friends at Pitt",
+          "aliases": [
+            "friends",
+            "dating someone at Pitt",
+            "Pitt friends"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Cross-campus friendships.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/#sidechat%20corpus",
+              "type": "social",
+              "date": "2026",
+              "note": "Posts about Pitt friends and Pitt students at CMU spots."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Food on Forbes or in South Oakland",
+          "aliases": [
+            "Forbes Ave",
+            "South Oakland",
+            "Oakland food",
+            "Atwood",
+            "Semple"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Pitt-side Oakland food strip.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/#r%2Fcmu%20corpus",
+              "type": "reddit",
+              "date": "2026",
+              "note": "Oakland restaurant threads (82 corpus hits for Forbes/South Oakland)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Doctor or hospital at UPMC Presbyterian",
+          "aliases": [
+            "UPMC",
+            "UPMC Presby",
+            "hospital",
+            "urgent care"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "UPMC's Oakland hospitals sit on Pitt's campus.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/mm7o2h",
+              "type": "reddit",
+              "date": "2026",
+              "note": "UPMC vaccine thread."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Pitt basketball game",
+          "aliases": [
+            "Petersen Events Center",
+            "The Pete",
+            "Pitt Panthers game"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Games at the Pete on Pitt's upper campus.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/#r%2Fcmu%20corpus",
+              "type": "reddit",
+              "date": "2026",
+              "note": "Lenient: Pitt game mentions."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Nationality Rooms",
+          "aliases": [
+            "Nationality Rooms tour"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Inside the Cathedral; the classic visitor tour.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/1j8zdn2",
+              "type": "official",
+              "date": "2026",
+              "note": "Lenient: Cathedral/Nationality Rooms as a landmark CMU students visit; official Pitt site blocked automated fetch."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Research or volunteering at Pitt or UPMC",
+          "aliases": [
+            "UPMC volunteering",
+            "Pitt lab",
+            "research at Pitt",
+            "shadowing"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Pre-meds volunteer at UPMC Presby.",
+          "evidence": [
+            {
+              "url": "https://www.reddit.com/r/cmu/comments/hspw77",
+              "type": "reddit",
+              "date": "2026",
+              "note": "Thread on volunteering at UPMC Presbyterian."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Event at the William Pitt Union",
+          "aliases": [
+            "WPU",
+            "William Pitt Union",
+            "Pitt event"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Talks and events at Pitt's student union.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/#r%2Fcmu%20corpus",
+              "type": "reddit",
+              "date": "2026",
+              "note": "WPU mentions (15 hits)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Schenley Plaza",
+          "aliases": [
+            "Schenley Plaza carousel",
+            "the Porch"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Lawn, carousel and food between Pitt and the Carnegie Library.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/#r%2Fcmu%20corpus",
+              "type": "reddit",
+              "date": "2026",
+              "note": "Schenley Plaza mentions."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Carnegie Library (Oakland main branch)",
+          "aliases": [
+            "Carnegie Library of Pittsburgh",
+            "CLP Main"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Across Forbes from the Cathedral; included as Pitt-side Oakland.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/#r%2Fcmu%20corpus",
+              "type": "reddit",
+              "date": "2026",
+              "note": "Main library mentions."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Heinz Memorial Chapel",
+          "aliases": [
+            "Heinz Chapel"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Concerts and visits at Pitt's chapel.",
+          "evidence": [
+            {
+              "url": "https://www.heinzchapel.pitt.edu/",
+              "type": "official",
+              "date": "2026",
+              "note": "Pitt's Heinz Memorial Chapel."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Bigelow Bash",
+          "aliases": [
+            "Pitt concert"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Pitt's spring concert on Bigelow Blvd.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/#r%2Fcmu%20corpus",
+              "type": "reddit",
+              "date": "2026",
+              "note": "Lenient, unverified."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Pitt hackathon",
+          "aliases": [
+            "SteelCity Hacks"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Pitt-run hackathon.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/#r%2Fcmu%20corpus",
+              "type": "reddit",
+              "date": "2026",
+              "note": "Lenient, unverified."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Air Force ROTC",
+          "aliases": [
+            "AFROTC",
+            "Detachment 730",
+            "ROTC"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "scotty",
+          "tierRationale": "CMU has no Air Force ROTC of its own; CMU cadets belong to Pitt's Detachment 730, whose office is room 2917 in the Cathedral of Learning.",
+          "evidence": [
+            {
+              "url": "https://www.studentaffairs.pitt.edu/rotc/detachment-730",
+              "type": "official",
+              "date": "2026",
+              "note": "Det 730 hosted at Pitt; serves CMU among 15 crosstown schools."
+            },
+            {
+              "url": "https://www.studentaffairs.pitt.edu/rotc/air-force-rotc-det-730/contact-us",
+              "type": "official",
+              "date": "2026",
+              "note": "Address: 2917 Cathedral of Learning."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ]
+    },
+    {
+      "id": "newq-20261224-5-name-something-cmu-students-wear-an-item",
+      "q": "Name something CMU students wear (an item, a brand or a whole look), on campus or at a CMU event",
+      "status": "proposed",
+      "inclusionRule": "Clothing, shoes, bags or accessories CMU students are known for wearing day to day or at CMU events. Brands count.",
+      "edgeCases": [],
+      "answers": [
+        {
+          "canonical": "CMU hoodie",
+          "aliases": [
+            "hoodie",
+            "CMU sweatshirt",
+            "CMU merch"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Default campus outfit.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/#sidechat%20corpus",
+              "type": "social",
+              "date": "2026",
+              "note": "Hoodies come up repeatedly (20 hits)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Puffer jacket",
+          "aliases": [
+            "puffer",
+            "North Face jacket",
+            "North Face"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Pittsburgh winter uniform.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/#sidechat%20corpus",
+              "type": "social",
+              "date": "2026",
+              "note": "Posts about a stolen puffer; North Face sightings."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Canada Goose",
+          "aliases": [
+            "Canada Goose jacket"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tryhard",
+          "tierRationale": "The status winter coat everyone names.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/#sidechat%20corpus",
+              "type": "social",
+              "date": "2026",
+              "note": "Joke post about Canada Goose wearers getting robbed."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "North Face backpack",
+          "aliases": [
+            "backpack"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Campus-crush posts describe North Face backpacks.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/#sidechat%20corpus",
+              "type": "social",
+              "date": "2026",
+              "note": "Crush posts describe North Face backpacks."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Company swag",
+          "aliases": [
+            "Jane Street shirt",
+            "career fair swag",
+            "company t-shirt"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Career-fair shirts become wardrobe.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/#sidechat%20corpus",
+              "type": "social",
+              "date": "2026",
+              "note": "Swag mentions (27 hits)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "TA hoodie",
+          "aliases": [
+            "course hoodie",
+            "112 TA hoodie"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Course TA teams print hoodies.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/#sidechat%20corpus",
+              "type": "social",
+              "date": "2026",
+              "note": "Post about how people look in their TA hoodies."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Club or Booth t-shirt",
+          "aliases": [
+            "Booth shirt",
+            "Carnival shirt",
+            "club shirt",
+            "org shirt"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Orgs print shirts every Carnival.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/#sidechat%20corpus",
+              "type": "social",
+              "date": "2026",
+              "note": "Lenient."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Sweatpants",
+          "aliases": [
+            "pajamas",
+            "PJs"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Rolled-out-of-bed look.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/#sidechat%20corpus",
+              "type": "social",
+              "date": "2026",
+              "note": "Posts about blue sweatpants and pajamas to get food."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Longchamp bag",
+          "aliases": [
+            "Longchamp",
+            "Le Pliage"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Sidechat: at least three Longchamps every walk across campus.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/#sidechat%20corpus",
+              "type": "social",
+              "date": "2026",
+              "note": "Post says they see at least three Longchamp bags every time they cross campus."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Patagonia",
+          "aliases": [
+            "Patagonia fleece",
+            "Patagonia vest"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Sidechat roast of Patagonia wearers.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/#sidechat%20corpus",
+              "type": "social",
+              "date": "2026",
+              "note": "Patagonia wearer roast."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Uniqlo",
+          "aliases": [
+            "Uniqlo shirt"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Sidechat jokes about Uniqlo shirts.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/#sidechat%20corpus",
+              "type": "social",
+              "date": "2026",
+              "note": "Uniqlo jokes."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "All black",
+          "aliases": [
+            "all-black outfit",
+            "architecture-student black"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "CFA/architecture stereotype.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/#sidechat%20corpus",
+              "type": "social",
+              "date": "2026",
+              "note": "Lenient."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Lululemon",
+          "aliases": [
+            "Lululemon bag",
+            "leggings"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Stolen-Lululemon-bag post.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/#sidechat%20corpus",
+              "type": "social",
+              "date": "2026",
+              "note": "Post about a Lululemon bag taken from Morewood laundry."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Suit for the career fair",
+          "aliases": [
+            "business casual",
+            "suit",
+            "quarter-zip"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "TOC/STEM fair outfits.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/#r%2Fcmu%20corpus",
+              "type": "reddit",
+              "date": "2026",
+              "note": "Career fair dress threads."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Beanie",
+          "aliases": [
+            "knit hat"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Winter staple.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/#sidechat%20corpus",
+              "type": "social",
+              "date": "2026",
+              "note": "Lost-beanie and street-style posts."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Rain jacket",
+          "aliases": [
+            "raincoat",
+            "Columbia jacket"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 1,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Pittsburgh rain.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/#r%2Fcmu%20corpus",
+              "type": "reddit",
+              "date": "2026",
+              "note": "Lenient."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Kilt",
+          "aliases": [
+            "Kiltie Band kilt",
+            "Highland dress"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Kiltie Band and pipers wear kilts at games and events.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2021/august/tartan-traditions.html",
+              "type": "official",
+              "date": "2026",
+              "note": "Tartan traditions incl. pipers and Kiltie Band."
+            },
+            {
+              "url": "https://www.cmu.edu/#sidechat%20corpus",
+              "type": "social",
+              "date": "2026",
+              "note": "Kiltie Band in kilts mentioned."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Tartan-lined graduation hood",
+          "aliases": [
+            "Commencement hood",
+            "tartan hood",
+            "academic hood",
+            "regalia"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 2,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "scotty",
+          "tierRationale": "Every CMU academic hood is lined with tartan plaid, a design first commissioned in 1967 just for the hoods. It is now one of the university's official 'colors'.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/news/stories/archives/2019/may/regalia-commencement.html",
+              "type": "official",
+              "date": "2026",
+              "note": "All Carnegie Mellon hoods are lined with Tartan plaid; tartan first commissioned in 1967 for academic hoods."
+            },
+            {
+              "url": "https://www.cmu.edu/commencement/graduates/cap-and-gown.html",
+              "type": "official",
+              "date": "2026",
+              "note": "CMU cap and gown page."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ]
+    }
+  ]
+}
