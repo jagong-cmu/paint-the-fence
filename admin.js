@@ -63,7 +63,7 @@ async function unlock(candidate) {
     if (store) await loadRange();
     await loadBankEdits(); // which questions are in play shapes every day's set
     selectDay(today);
-    if (!store) setStatus('status', "Saving is off: the site's Redis store isn't connected yet (Vercel → Storage → Upstash for Redis).", true);
+    if (!store) setStatus('status', "Saving is off: the site's store isn't connected yet (set DATABASE_URL in the Vercel project).", true);
   } catch (e) {
     key = '';
     try { localStorage.removeItem(KEY_STORE); } catch { /* not kept */ }

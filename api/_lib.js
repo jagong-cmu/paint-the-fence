@@ -1,25 +1,29 @@
-// Shared by the Vercel functions (files starting with _ are not routes): the Upstash store and the admin check.
+// Shared by the Vercel functions (files starting with _ are not routes): the store and the admin check.
 import { createHash, timingSafeEqual } from 'node:crypto';
+import { connect, pgPipeline } from './_pg.js';
 
-const URL_ = process.env.KV_REST_API_URL ?? process.env.UPSTASH_REDIS_REST_URL;
-const TOKEN = process.env.KV_REST_API_TOKEN ?? process.env.UPSTASH_REDIS_REST_TOKEN;
+// The store is Supabase Postgres (api/_pg.js), spoken to in Redis commands. DATABASE_URL is its connection string.
+const DATABASE_URL = process.env.DATABASE_URL;
 const ADMIN = process.env.ADMIN_PASSWORD;
 
-// The local server (scripts/serve.js) hands in an in-memory store so the account functions run without Upstash.
+// The local server (scripts/serve.js) and the tests hand in an in-memory store (api/_mem-redis.js) instead.
 let local = null;
 export const useLocalStore = (run) => { local = run; };
-export const storeReady = () => Boolean(local || (URL_ && TOKEN));
+export const storeReady = () => Boolean(local || DATABASE_URL);
 
+let sql = null; // one small pool per warm function instance
 export async function redis(commands) {
-  if (!commands.length) return []; // Upstash refuses an empty pipeline (an empty leaderboard asks for no details)
+  if (!commands.length) return []; // nothing to ask (an empty leaderboard asks for no details)
   if (local) return commands.map((c) => local(c));
-  const res = await fetch(`${URL_}/pipeline`, {
-    method: 'POST',
-    headers: { Authorization: `Bearer ${TOKEN}`, 'Content-Type': 'application/json' },
-    body: JSON.stringify(commands),
-  });
-  if (!res.ok) throw new Error(`store answered ${res.status}`);
-  return (await res.json()).map((r) => r.result);
+  if (!DATABASE_URL) throw new Error('store is not configured');
+  sql ??= connect(DATABASE_URL);
+  return pgPipeline(sql, commands);
+}
+// For scripts: close the pool so the process can exit.
+export async function closeStore() {
+  const s = sql;
+  sql = null;
+  if (s) await s.end({ timeout: 5 });
 }
 
 const digest = (s) => createHash('sha256').update(String(s)).digest();

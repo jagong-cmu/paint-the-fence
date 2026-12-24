@@ -32,7 +32,7 @@ When the seventh prompt is done the panel grows into the end screen: the pole en
 The histogram needs somewhere to keep counts, which a static site does not have:
 
 - `scores.js` holds the shared rules (bucketing, validation, standing). The game, the server and the tests all import it.
-- `api/scores.js` is a Vercel function: `GET /api/scores?day=N` reads a day, `POST /api/scores {day, score}` adds one finished game. It stores one Redis hash of bucket counts per day in Upstash, over REST, and needs `KV_REST_API_URL` and `KV_REST_API_TOKEN` (or the `UPSTASH_REDIS_REST_*` pair) in the project's environment. Without them it answers 503 and the game says other players' scores aren't available.
+- `api/scores.js` is a Vercel function: `GET /api/scores?day=N` reads a day, `POST /api/scores {day, score}` adds one finished game. It stores one Redis-style hash of bucket counts per day. The store (`api/_lib.js`, `api/_pg.js`) is Supabase Postgres, table `mellion.kv`, spoken to in Redis commands: each pipeline runs in one transaction on an in-memory Redis (`api/_mem-redis.js`) seeded with the keys it touches, and only changed keys are written back. It needs `DATABASE_URL` (the Supabase transaction pooler connection string, port 6543) in the project's environment. Without it it answers 503 and the game says other players' scores aren't available.
 - `npm start` serves the same API from memory, so locally the graph only ever contains games played against that server and empties when it stops.
 
 Only bucket counts are stored: no names, no answers, no identifiers. Each browser submits once per day (a flag in localStorage), which keeps honest players from double counting but is not cheat-proof. Unlimited mode is not counted.
@@ -58,7 +58,7 @@ How it fits together:
 - Sessions are a random token in an `HttpOnly; SameSite=Lax` cookie (`Secure` on https). Only its SHA-256 is stored, and it lasts 60 days. `POST`s from another origin are refused. New accounts are limited per address each hour.
 - **Leaderboard data is collected now, but there is no board yet:** `mellion:board:day:N` (each player's first finish of that daily climb, counted only when finished within a day of it), `mellion:board:daily-total` and `mellion:board:unlimited` (best run). Scores are reported by the browser, so they are as cheatable as the score graph. Before the board goes public, have the server re-judge answers against the day's prompts.
 
-Setup on Vercel (accounts use the same Upstash store as the score graph):
+Setup on Vercel (accounts use the same store as the score graph):
 
 1. In Google Cloud Console → APIs & Services → Credentials, create an **OAuth client ID** (Web application). Add the authorized redirect URI `https://mellion.fun/api/auth` (and `http://localhost:8080/api/auth` for local testing). The consent screen only needs the `openid` and `email` scopes.
 2. Set `GOOGLE_CLIENT_ID` and `GOOGLE_CLIENT_SECRET` in the Vercel project. Optionally set `AUTH_ORIGIN=https://mellion.fun` to pin the redirect URI whatever host a request arrives on.
@@ -166,4 +166,4 @@ The logo is the Arcade wordmark: ONE IN A in gold over MELLION in Press Start 2P
 4. **Stats and streaks**: done, with optional accounts (see Accounts). Next: the public leaderboards, with answers re-judged on the server.
 5. **Party mode**: real-time multiplayer. Needs a WebSocket server (e.g. PartyKit, Cloudflare Durable Objects or Supabase Realtime).
 6. **Themed packs**: e.g. SCS-only, Drama, Buggy history.
-7. **Deploy**: deploy on Vercel so `api/scores.js` runs, and attach an Upstash Redis store. GitHub Pages still serves the game, but without the score distribution.
+7. **Deploy**: deploy on Vercel so `api/scores.js` runs, and set `DATABASE_URL` to the Postgres store (`node scripts/import-redis-backup.js backup.json` copies an Upstash backup's `mellion:` keys into it). GitHub Pages still serves the game, but without the score distribution.

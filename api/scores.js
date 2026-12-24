@@ -1,7 +1,7 @@
 // Vercel function: GET /api/scores?day=N returns the day's score distribution;
 // POST /api/scores { day, score } adds one finished game to it and returns the new distribution.
-// Storage is an Upstash Redis database reached over its REST API (one hash of bucket counts per day).
-// Needs KV_REST_API_URL + KV_REST_API_TOKEN (or UPSTASH_REDIS_REST_URL + UPSTASH_REDIS_REST_TOKEN).
+// Storage is the store in api/_lib.js (Supabase Postgres, spoken to in Redis commands): one hash of bucket counts per day.
+// Needs DATABASE_URL (the Postgres connection string).
 // A game sends its score once (game.js remembers it sent it), so an address sending more than SCORES_PER_HOUR in an
 // hour is flooding the chart: past that its scores aren't counted, but it is still shown the chart, so a crowded
 // campus network never sees an error.

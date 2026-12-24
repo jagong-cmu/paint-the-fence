@@ -9,7 +9,7 @@ import { verifiedScore, promptsFor, rankRows, runRepeats, questionsOf, BOARD_SIZ
 import { LEARNED_KEY } from '../learned.js';
 import { scheduleKey } from '../schedule.js';
 import { BANK_KEY } from '../bank.js';
-import { createMemRedis } from '../scripts/mem-redis.js';
+import { createMemRedis } from '../api/_mem-redis.js';
 
 process.env.GOOGLE_CLIENT_ID = 'client-id';
 process.env.GOOGLE_CLIENT_SECRET = 'client-secret';

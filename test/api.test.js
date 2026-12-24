@@ -1,13 +1,14 @@
 // The Vercel functions, called directly with a fake request and response. The store points at a closed port, so
 // anything that gets as far as the store answers 502: a 400 proves the request was turned away before that.
+// The tests that need a working store hand the functions an in-memory one (useLocalStore).
 import test from 'node:test';
 import assert from 'node:assert/strict';
 
-process.env.KV_REST_API_URL = 'http://127.0.0.1:9';
-process.env.KV_REST_API_TOKEN = 'test';
+process.env.DATABASE_URL = 'postgres://test:test@127.0.0.1:9/test';
 process.env.ADMIN_PASSWORD = 'secret';
 const { default: scores } = await import('../api/scores.js');
 const { default: learned } = await import('../api/learned.js');
+const { useLocalStore } = await import('../api/_lib.js');
 
 async function call(handler, req) {
   const out = { headers: {} };
@@ -34,7 +35,7 @@ test('api/learned: the CDN keeps the admin copy apart from the public one', asyn
   }
 });
 
-// A fake Upstash: just the commands these handlers send, kept in memory for one test.
+// A fake store: just the commands these handlers send, kept in memory for one test.
 function fakeStore() {
   const mem = new Map();
   const run = ([cmd, key, ...a]) => {
@@ -48,9 +49,8 @@ function fakeStore() {
     if (cmd === 'SMEMBERS') return [...(mem.get(key) ?? new Set())];
     return 1; // EXPIRE, LPUSH, LTRIM, HINCRBY and the other counters: not looked at here
   };
-  const real = globalThis.fetch;
-  globalThis.fetch = async (url, init) => ({ ok: true, json: async () => JSON.parse(init.body).map((c) => ({ result: run(c) })) });
-  return { mem, restore: () => { globalThis.fetch = real; } };
+  useLocalStore(run);
+  return { mem, restore: () => useLocalStore(null) };
 }
 const { default: reports } = await import('../api/reports.js');
 const { default: event } = await import('../api/event.js');

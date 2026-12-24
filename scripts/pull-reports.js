@@ -1,11 +1,13 @@
 // Downloads player reports from the live store and writes research/reports.json, grouped by prompt.
-//   KV_REST_API_URL=... KV_REST_API_TOKEN=... node scripts/pull-reports.js
-// (or UPSTASH_REDIS_REST_URL / UPSTASH_REDIS_REST_TOKEN; `vercel env pull` puts them in .env.local)
+//   DATABASE_URL=... node scripts/pull-reports.js      (or: node --env-file=.env.local scripts/pull-reports.js;
+//   `vercel env pull` puts DATABASE_URL in .env.local)
 // Running against the local server instead: node scripts/pull-reports.js --local [port]
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { KINDS } from '../reports.js';
+import { redis, closeStore } from '../api/_lib.js';
+import { KEY } from '../api/reports.js';
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 const args = process.argv.slice(2);
@@ -14,12 +16,10 @@ if (args[0] === '--local') {
   const r = await fetch(`http://localhost:${Number(args[1]) || 8080}/api/reports`);
   reports = await r.json();
 } else {
-  const url = process.env.KV_REST_API_URL ?? process.env.UPSTASH_REDIS_REST_URL;
-  const token = process.env.KV_REST_API_TOKEN ?? process.env.UPSTASH_REDIS_REST_TOKEN;
-  if (!url || !token) throw new Error('set KV_REST_API_URL and KV_REST_API_TOKEN (see the comment at the top)');
-  const r = await fetch(`${url}/lrange/mellion:reports/0/-1`, { headers: { Authorization: `Bearer ${token}` } });
-  if (!r.ok) throw new Error(`store answered ${r.status}`);
-  reports = (await r.json()).result.map((s) => { try { return JSON.parse(s); } catch { return null; } }).filter(Boolean);
+  if (!process.env.DATABASE_URL) throw new Error('set DATABASE_URL (see the comment at the top)');
+  const [raws] = await redis([['LRANGE', KEY, 0, -1]]);
+  await closeStore();
+  reports = raws.map((s) => { try { return JSON.parse(s); } catch { return null; } }).filter(Boolean);
 }
 
 // Group by prompt, then by what was said, so ten people suggesting the same answer read as one line with a count.

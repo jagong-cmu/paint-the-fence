@@ -4,21 +4,14 @@
 //   - bounces and timeouts the matcher would now accept, and what as (read these: are they right?)
 //   - logged hits that would now score a different answer, or none
 //   - the bounces still missed that it now calls vague ("More than one answer fits")
-//   KV_REST_API_URL=... KV_REST_API_TOKEN=... node scripts/autocorrect-report.js
-// (or UPSTASH_REDIS_REST_URL / UPSTASH_REDIS_REST_TOKEN, or KV_REST_API_READ_ONLY_TOKEN: it only reads.
-// `vercel env pull` puts them in .env.local.) Typed text is kept for KEEP_DAYS (stats.js), top answers only.
+//   DATABASE_URL=... node scripts/autocorrect-report.js      (or: node --env-file=.env.local scripts/autocorrect-report.js;
+//   `vercel env pull` puts DATABASE_URL in .env.local.) It only reads. Typed text is kept for KEEP_DAYS (stats.js), top answers only.
 import PROMPTS from '../prompts.js';
 import { judge } from '../logic.js';
 import { learnedList, mergeLearned, LEARNED_KEY } from '../learned.js';
+import { redis, closeStore } from '../api/_lib.js';
 
-const url = process.env.KV_REST_API_URL ?? process.env.UPSTASH_REDIS_REST_URL;
-const token = process.env.KV_REST_API_READ_ONLY_TOKEN ?? process.env.KV_REST_API_TOKEN ?? process.env.UPSTASH_REDIS_REST_TOKEN;
-if (!url || !token) throw new Error('set KV_REST_API_URL and KV_REST_API_TOKEN (see the comment at the top)');
-async function redis(commands) {
-  const res = await fetch(`${url}/pipeline`, { method: 'POST', headers: { Authorization: `Bearer ${token}` }, body: JSON.stringify(commands) });
-  if (!res.ok) throw new Error(`store answered ${res.status}`);
-  return (await res.json()).map((r) => r.result);
-}
+if (!process.env.DATABASE_URL) throw new Error('set DATABASE_URL (see the comment at the top)');
 
 const keys = [];
 let cursor = '0';
@@ -28,6 +21,7 @@ do {
   keys.push(...found.filter((k) => /:(typed|bounced)$/.test(k)));
 } while (cursor !== '0');
 const [learned, ...sets] = await redis([['HGETALL', LEARNED_KEY], ...keys.map((k) => ['ZRANGE', k, 0, -1, 'WITHSCORES'])]);
+await closeStore();
 
 const prompts = PROMPTS.map((p) => structuredClone(p));
 mergeLearned(prompts, learnedList(learned));

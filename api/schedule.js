@@ -7,30 +7,14 @@
 //   POST /api/schedule { day, picks }    admin: save a day's picks (question texts, up to 7)
 //   DELETE /api/schedule?day=N           admin: clear a day, back to the automatic set
 // Admin calls send the password in the x-admin-key header; it must match the ADMIN_PASSWORD env var.
-// Storage: the same Upstash Redis store as api/scores.js, one key per picked day.
-import { createHash, timingSafeEqual } from 'node:crypto';
+// Storage: the same store as api/scores.js (api/_lib.js), one key per picked day.
 import PROMPTS from '../prompts.js';
 import { dayNumber } from '../logic.js';
 import { cleanPicks, publicDay, daySet, MAX_RANGE, scheduleKey as key } from '../schedule.js';
 import { BANK_KEY, decodeEdits, retired } from '../bank.js';
+import { redis, storeReady, adminReady, isAdmin } from './_lib.js';
 
-const URL_ = process.env.KV_REST_API_URL ?? process.env.UPSTASH_REDIS_REST_URL;
-const TOKEN = process.env.KV_REST_API_TOKEN ?? process.env.UPSTASH_REDIS_REST_TOKEN;
-const ADMIN = process.env.ADMIN_PASSWORD;
 const QUESTIONS = new Set(PROMPTS.map((p) => p.q));
-
-async function redis(commands) {
-  const res = await fetch(`${URL_}/pipeline`, {
-    method: 'POST',
-    headers: { Authorization: `Bearer ${TOKEN}`, 'Content-Type': 'application/json' },
-    body: JSON.stringify(commands),
-  });
-  if (!res.ok) throw new Error(`store answered ${res.status}`);
-  return (await res.json()).map((r) => r.result);
-}
-
-const digest = (s) => createHash('sha256').update(String(s)).digest();
-const isAdmin = (req) => Boolean(ADMIN) && timingSafeEqual(digest(req.headers['x-admin-key'] ?? ''), digest(ADMIN));
 const parse = (raw) => { try { return JSON.parse(raw); } catch { return null; } };
 
 export default async function handler(req, res) {
@@ -38,11 +22,11 @@ export default async function handler(req, res) {
   const q = req.query ?? {};
   const wantsAdmin = req.method !== 'GET' || q.check || q.from;
   if (wantsAdmin) {
-    if (!ADMIN) return res.status(503).json({ error: 'admin password is not set' });
+    if (!adminReady()) return res.status(503).json({ error: 'admin password is not set' });
     if (!isAdmin(req)) return res.status(401).json({ error: 'wrong password' });
-    if (q.check) return res.status(200).json({ ok: true, store: Boolean(URL_ && TOKEN) });
+    if (q.check) return res.status(200).json({ ok: true, store: storeReady() });
   }
-  if (!URL_ || !TOKEN) {
+  if (!storeReady()) {
     // No store yet: the game quietly plays the automatic set; the admin page says what is missing.
     return wantsAdmin ? res.status(503).json({ error: 'schedule store is not configured' }) : res.status(200).json({ day: Number(q.day), picks: null });
   }

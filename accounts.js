@@ -118,7 +118,7 @@ export function computeStats(days, today, unlimited = {}) {
   };
 }
 
-// ---- Store keys (Upstash Redis). The leaderboard sets are filled now so the board has history from day one. ----
+// ---- Store keys (Redis commands, kept in Postgres: api/_pg.js). The leaderboard sets are filled now so the board has history from day one. ----
 export const K = {
   user: (uid) => `mellion:user:${uid}`, // hash: name, created, google, email, cmu?
   username: (name) => `mellion:username:${usernameKey(name)}`, // -> uid

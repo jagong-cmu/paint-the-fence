@@ -6,7 +6,7 @@ import assert from 'node:assert/strict';
 import { TIERS, dayNumber } from '../logic.js';
 import { usernameProblem, cleanDay, cleanResult, mergeDay, computeStats, isCmuDomain, K } from '../accounts.js';
 import { offensiveName } from '../names.js';
-import { createMemRedis } from '../scripts/mem-redis.js';
+import { createMemRedis } from '../api/_mem-redis.js';
 
 process.env.GOOGLE_CLIENT_ID = 'client-id';
 process.env.GOOGLE_CLIENT_SECRET = 'client-secret';

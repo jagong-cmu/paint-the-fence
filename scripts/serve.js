@@ -13,7 +13,7 @@ import PROMPTS from '../prompts.js';
 import { cleanPicks, publicDay, daySet, MAX_RANGE, scheduleKey } from '../schedule.js';
 import { BANK_KEY, decodeEdits, retired, nextEdit, saveCommands, bulkEdits } from '../bank.js';
 import { cleanEvent, eventCommands, statsQuery } from '../stats.js';
-import { createMemRedis } from './mem-redis.js';
+import { createMemRedis } from '../api/_mem-redis.js';
 import { useLocalStore } from '../api/_lib.js';
 import auth from '../api/auth.js';
 import account from '../api/account.js';
@@ -128,7 +128,7 @@ async function schedule(req, res, url) {
   return send(405, { error: 'method not allowed' });
 }
 
-// The in-memory Redis (mem-redis.js) behind the stats stand-ins, and handed to the real account functions
+// The in-memory Redis (api/_mem-redis.js) behind the stats stand-ins, and handed to the real account functions
 // (api/auth.js, api/account.js), which run here unchanged. Accounts last until the server stops.
 const memRedis = createMemRedis();
 useLocalStore(memRedis);
