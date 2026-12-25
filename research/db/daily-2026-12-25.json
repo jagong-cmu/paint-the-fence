@@ -1,0 +1,4145 @@
+{
+  "category": "daily-2026-12-25",
+  "researchedAt": "2026-12-25",
+  "prompts": [
+    {
+      "id": "daily-20261225-1-nameacmuclubwithorinitsname",
+      "q": "Name a CMU club with \"@\", \"&\", \"#\" or \"+\" in its name",
+      "status": "shipped",
+      "existingPrompt": "Name a CMU club with \"@\", \"&\", \"#\" or \"+\" in its name",
+      "inclusionRule": "A CMU student org whose official name contains @, &, # or +",
+      "edgeCases": [],
+      "answers": [
+        {
+          "canonical": "INTERSECT@CMU",
+          "aliases": [
+            "Intersect@CMU",
+            "Intersect at CMU",
+            "INTERSECT"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Seen several times in student posts about events.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/#",
+              "type": "social",
+              "date": "2026",
+              "note": "Local social/Reddit corpus (paraphrased, no handles)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Antifascist Action @ CMU",
+          "aliases": [
+            "Antifascist Action at CMU",
+            "Antifascist Action",
+            "AFA@CMU"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Appears twice in social posts.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/#",
+              "type": "social",
+              "date": "2026",
+              "note": "Local social/Reddit corpus (paraphrased, no handles)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Decarb @ CMU",
+          "aliases": [
+            "Decarb@CMU",
+            "Decarb at CMU",
+            "Decarb"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Climate/decarbonization student group named in an Instagram post.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/#",
+              "type": "social",
+              "date": "2026",
+              "note": "Local social/Reddit corpus (paraphrased, no handles)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Playground @ CMU",
+          "aliases": [
+            "Playground@CMU",
+            "Playground at CMU"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Named once in a post crediting a piece of writing.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/#",
+              "type": "social",
+              "date": "2026",
+              "note": "Local social/Reddit corpus (paraphrased, no handles)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "aliasSuggestions": []
+    },
+    {
+      "id": "daily-20261225-2-namesomethingthathappensinacmure",
+      "q": "Name something that happens in a CMU recitation",
+      "status": "shipped",
+      "existingPrompt": "Name something that happens in a CMU recitation",
+      "inclusionRule": "Something that happens during a CMU recitation section",
+      "edgeCases": [],
+      "answers": [
+        {
+          "canonical": "Being cold-called",
+          "aliases": [
+            "Cold calling",
+            "Cold calling",
+            "Getting called on",
+            "Called on by the TA"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Common recitation format in math/CS; TAs call on students.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "2026",
+              "note": "General CMU knowledge; not individually confirmed on a page."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Homework hints",
+          "aliases": [
+            "Homework tips",
+            "Homework hints",
+            "Hints for the homework",
+            "Homework tips",
+            "HW tips"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "TAs preview tricky parts of the upcoming assignment.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "2026",
+              "note": "General CMU knowledge; not individually confirmed on a page."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Poll questions",
+          "aliases": [
+            "Clicker questions",
+            "Polls",
+            "Poll Everywhere",
+            "Clicker questions",
+            "Clickers",
+            "Concept check"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Some sections use live polls or concept checks.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "2026",
+              "note": "General CMU knowledge; not individually confirmed on a page."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Past exam problems",
+          "aliases": [
+            "Old exam problems",
+            "Practice exam",
+            "Practice exam questions",
+            "Past exams"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Recitations often work through old exam questions.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "2026",
+              "note": "General CMU knowledge; not individually confirmed on a page."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Mini-lecture",
+          "aliases": [
+            "Mini lecture",
+            "Short lecture",
+            "TA lecture"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "TAs sometimes re-teach a topic before problems.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "2026",
+              "note": "General CMU knowledge; not individually confirmed on a page."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Pair programming",
+          "aliases": [
+            "Partner coding",
+            "Pair programming",
+            "Partner coding",
+            "Coding in pairs"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Used in programming recitations.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "2026",
+              "note": "General CMU knowledge; not individually confirmed on a page."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Falling asleep",
+          "aliases": [
+            "Napping",
+            "Falling asleep",
+            "Napping",
+            "Sleeping",
+            "Nodding off"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "8:30-style recitation slots; relatable.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "2026",
+              "note": "General CMU knowledge; not individually confirmed on a page."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "aliasSuggestions": []
+    },
+    {
+      "id": "daily-20261225-3-namesomethingyoudseeorhearatoffi",
+      "q": "Name something you'd see or hear at office hours for a CMU course",
+      "status": "shipped",
+      "existingPrompt": "Name something you'd see or hear at office hours for a CMU course",
+      "inclusionRule": "Something you would see or hear at CMU course office hours",
+      "edgeCases": [],
+      "answers": [
+        {
+          "canonical": "Rubber duck debugging",
+          "aliases": [
+            "Rubber duck",
+            "Explaining your code out loud",
+            "Rubber ducking"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Students find the bug while explaining it to a TA.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "2026",
+              "note": "General CMU knowledge; not individually confirmed on a page."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Candy bowl",
+          "aliases": [
+            "Snacks on the table",
+            "Candy bowl",
+            "Candy",
+            "Snacks",
+            "Free snacks"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Some course staff stock snacks.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "2026",
+              "note": "General CMU knowledge; not individually confirmed on a page."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Crying",
+          "aliases": [
+            "Stressed students",
+            "Crying",
+            "Stressed students",
+            "Panic",
+            "Someone crying"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Relatable deadline-week scene.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "2026",
+              "note": "General CMU knowledge; not individually confirmed on a page."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Students working at shared tables",
+          "aliases": [
+            "Working at tables",
+            "Study groups at office hours",
+            "Group work"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Students camp in the room between turns.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "2026",
+              "note": "General CMU knowledge; not individually confirmed on a page."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Printouts of code",
+          "aliases": [
+            "Printouts",
+            "Printed code",
+            "Printed handout"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Some students bring printed code or solutions.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "2026",
+              "note": "General CMU knowledge; not individually confirmed on a page."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Sign-in sheet",
+          "aliases": [
+            "Sign in sheet",
+            "Signing in",
+            "Sign-in"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Queue sheet or tool used to track visits.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "2026",
+              "note": "General CMU knowledge; not individually confirmed on a page."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Hunt Library or lounge hours",
+          "aliases": [
+            "Hunt Library",
+            "Lounge",
+            "Study lounge"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Office hours often run in lounges and library rooms.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "2026",
+              "note": "General CMU knowledge; not individually confirmed on a page."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "aliasSuggestions": []
+    },
+    {
+      "id": "daily-20261225-4-namesomethingwithwheelsyouhaveto",
+      "q": "Name something with wheels you have to dodge on or around CMU's campus",
+      "status": "shipped",
+      "existingPrompt": "Name something with wheels you have to dodge on or around CMU's campus",
+      "inclusionRule": "A wheeled thing a pedestrian dodges on or around the Pittsburgh campus",
+      "edgeCases": [],
+      "answers": [
+        {
+          "canonical": "Construction truck",
+          "aliases": [
+            "Construction trucks",
+            "Dump truck",
+            "Cement truck",
+            "Construction vehicle",
+            "Work truck"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Campus construction brings trucks onto walkways and streets.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "2026",
+              "note": "General CMU knowledge; not individually confirmed on a page."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Facilities truck or van",
+          "aliases": [
+            "Facilities van",
+            "Facilities truck",
+            "Grounds truck",
+            "Maintenance truck",
+            "Utility vehicle"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Facilities vehicles share campus paths.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "2026",
+              "note": "General CMU knowledge; not individually confirmed on a page."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Delivery robot",
+          "aliases": [
+            "Delivery robots",
+            "Sidewalk robot",
+            "Starship robot",
+            "Robot delivery"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Sidewalk delivery robots operate in Oakland (Pitt side confirmed publicly).",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "2026",
+              "note": "General CMU knowledge; not individually confirmed on a page."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Stroller",
+          "aliases": [
+            "Strollers",
+            "Baby stroller",
+            "Pram"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Faculty and neighborhood families on shared paths.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "2026",
+              "note": "General CMU knowledge; not individually confirmed on a page."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Hoverboard",
+          "aliases": [
+            "Hoverboards",
+            "Self-balancing board"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Occasional campus sighting.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "2026",
+              "note": "General CMU knowledge; not individually confirmed on a page."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Pitt shuttle",
+          "aliases": [
+            "Pitt bus",
+            "Pitt shuttle",
+            "Pitt bus",
+            "Pitt Shuttle",
+            "University of Pittsburgh shuttle"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Pitt shuttles run Forbes/Fifth near campus.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "2026",
+              "note": "General CMU knowledge; not individually confirmed on a page."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Ambulance or fire truck",
+          "aliases": [
+            "Ambulance",
+            "Fire truck",
+            "Emergency vehicle",
+            "Fire engine",
+            "Paramedics"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Emergency vehicles on Forbes and Margaret Morrison.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "2026",
+              "note": "General CMU knowledge; not individually confirmed on a page."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Dolly or hand truck",
+          "aliases": [
+            "Dolly",
+            "Hand truck",
+            "Cart",
+            "Delivery cart"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Deliveries and event setup use hand carts.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "2026",
+              "note": "General CMU knowledge; not individually confirmed on a page."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "aliasSuggestions": []
+    },
+    {
+      "id": "daily-20261225-5-nameacmucareercenterresourceorre",
+      "q": "Name a CMU career-center resource or recruiting event",
+      "status": "shipped",
+      "existingPrompt": "Name a CMU career-center resource or recruiting event",
+      "inclusionRule": "A CPDC/career-center resource or recruiting event at CMU",
+      "edgeCases": [],
+      "answers": [
+        {
+          "canonical": "STEAM Career Fair",
+          "aliases": [
+            "STEAM Career Fair",
+            "Steam fair",
+            "STEAM fair"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "A student post announced the STEAM career fair.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/#",
+              "type": "social",
+              "date": "2026",
+              "note": "Local social/Reddit corpus (paraphrased, no handles)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Master's Career Center",
+          "aliases": [
+            "Master's Career Center",
+            "MCC",
+            "Masters Career Center",
+            "Graduate Career Center"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Named in official CMU program pages as a career service for master's students.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/#",
+              "type": "social",
+              "date": "2026",
+              "note": "Local social/Reddit corpus (paraphrased, no handles)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Tie-tying workshop",
+          "aliases": [
+            "Tie tying",
+            "Tie tying 101",
+            "How to tie a tie"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Career Closet posted a tie-tying 101 event.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/#",
+              "type": "social",
+              "date": "2026",
+              "note": "Local social/Reddit corpus (paraphrased, no handles)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Professional headshot booth",
+          "aliases": [
+            "Headshot booth",
+            "Headshots",
+            "Professional headshots",
+            "Free headshots"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Headshot booth in the Cohon University Center reported on r/cmu.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/#",
+              "type": "social",
+              "date": "2026",
+              "note": "Local social/Reddit corpus (paraphrased, no handles)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "HireVue and Big Interview prep",
+          "aliases": [
+            "HireVue",
+            "Big Interview",
+            "Interview tools workshop",
+            "Video interview prep"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "CPDC graduate workshop covered industry interview tools.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/#",
+              "type": "social",
+              "date": "2026",
+              "note": "Local social/Reddit corpus (paraphrased, no handles)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Coffee chats",
+          "aliases": [
+            "Coffee chat",
+            "Networking coffee chat",
+            "Alumni coffee chat"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Common networking practice; clubs run them for recruiting.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/#",
+              "type": "social",
+              "date": "2026",
+              "note": "Local social/Reddit corpus (paraphrased, no handles)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Professional treks",
+          "aliases": [
+            "Professional trek",
+            "Career trek",
+            "Company trek",
+            "Treks",
+            "Career treks"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Official CMU post: 113 undergrads joined professional treks last year.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/#",
+              "type": "social",
+              "date": "2026",
+              "note": "Local social/Reddit corpus (paraphrased, no handles)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Recruiter office hours",
+          "aliases": [
+            "Recruiter office hours",
+            "Employer office hours",
+            "Employer drop-in"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Firms hold recruiter office hours on campus.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/#",
+              "type": "social",
+              "date": "2026",
+              "note": "Local social/Reddit corpus (paraphrased, no handles)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Networking night",
+          "aliases": [
+            "Networking events",
+            "Networking event",
+            "Networking events",
+            "Networking night",
+            "Employer networking"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Employer networking events are frequently advertised.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/#",
+              "type": "social",
+              "date": "2026",
+              "note": "Local social/Reddit corpus (paraphrased, no handles)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "aliasSuggestions": []
+    },
+    {
+      "id": "daily-20261225-6-namesomethingcmugradsdorightafte",
+      "q": "Name something CMU grads do right after graduation besides a full-time job",
+      "status": "shipped",
+      "existingPrompt": "Name something CMU grads do right after graduation besides a full-time job",
+      "inclusionRule": "Something a CMU grad does right after graduating that is not a full-time job",
+      "edgeCases": [],
+      "answers": [
+        {
+          "canonical": "Teach English abroad",
+          "aliases": [
+            "JET Programme",
+            "JET",
+            "Teaching English abroad",
+            "English teaching"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Common post-grad option for new graduates.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "2026",
+              "note": "General CMU knowledge; not individually confirmed on a page."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Watson Fellowship",
+          "aliases": [
+            "Watson",
+            "Watson Fellow",
+            "Thomas J. Watson Fellowship"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Year-long self-designed fellowship.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "2026",
+              "note": "General CMU knowledge; not individually confirmed on a page."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Gates Cambridge Scholarship",
+          "aliases": [
+            "Gates Cambridge",
+            "Cambridge scholarship",
+            "Gates Scholar"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Postgraduate scholarship at Cambridge.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "2026",
+              "note": "General CMU knowledge; not individually confirmed on a page."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Part-time work",
+          "aliases": [
+            "Temp work",
+            "Part-time job",
+            "Temp work",
+            "Contract work",
+            "Gig work"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Stopgap before a full-time role.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "2026",
+              "note": "General CMU knowledge; not individually confirmed on a page."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Volunteer abroad",
+          "aliases": [
+            "Volunteering",
+            "Volunteer",
+            "Volunteer abroad"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Volunteer service after graduation.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "2026",
+              "note": "General CMU knowledge; not individually confirmed on a page."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Take time off",
+          "aliases": [
+            "Rest",
+            "Take a break",
+            "Rest",
+            "Relax",
+            "Do nothing",
+            "Sleep"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Burnout recovery after senior year.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "2026",
+              "note": "General CMU knowledge; not individually confirmed on a page."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Get married",
+          "aliases": [
+            "Wedding",
+            "Get married",
+            "Wedding",
+            "Marriage"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Life events after graduation.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "2026",
+              "note": "General CMU knowledge; not individually confirmed on a page."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Study for the MCAT or LSAT",
+          "aliases": [
+            "Study for MCAT",
+            "Study for LSAT",
+            "MCAT",
+            "LSAT",
+            "Take the GRE",
+            "GRE"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Exam prep before professional school.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "2026",
+              "note": "General CMU knowledge; not individually confirmed on a page."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Second bachelor's degree",
+          "aliases": [
+            "Second degree",
+            "Another bachelor's",
+            "Second bachelors"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Return for another degree.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "2026",
+              "note": "General CMU knowledge; not individually confirmed on a page."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Join the family business",
+          "aliases": [
+            "Family business"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Returning to work in a family firm.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "2026",
+              "note": "General CMU knowledge; not individually confirmed on a page."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "aliasSuggestions": []
+    },
+    {
+      "id": "daily-20261225-7-nameamexicanorlatinamericanspotn",
+      "q": "Name a Mexican or Latin American spot near CMU (past or present)",
+      "status": "shipped",
+      "existingPrompt": "Name a Mexican or Latin American spot near CMU (past or present)",
+      "inclusionRule": "A Mexican or Latin American restaurant or food spot near CMU, current or past",
+      "edgeCases": [],
+      "answers": [
+        {
+          "canonical": "Cozumel",
+          "aliases": [
+            "Cozumel Mexican",
+            "Cozumel Walnut"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Tartan food guide lists Cozumel on Walnut St as Mexican food with a fun name.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "2026",
+              "note": "Local corpus plus a Tartan food guide listing."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Condado Tacos",
+          "aliases": [
+            "Condado",
+            "Condado Tacos Pittsburgh"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Reddit favorites list and a CMU event giving out Condado taco bowls.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "2026",
+              "note": "Local corpus plus a Tartan food guide listing."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Peruvian spot in the UC",
+          "aliases": [
+            "New Peruvian place",
+            "Peruvian chicken"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "A Sidechat post praised a new Peruvian chicken place in the University Center; vendor name not confirmed.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "2026",
+              "note": "Local corpus plus a Tartan food guide listing."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "aliasSuggestions": []
+    },
+    {
+      "id": "daily-20261225-8-namesomethingalreadyinyourcmudor",
+      "q": "Name something already in your CMU dorm room when you move in",
+      "status": "shipped",
+      "existingPrompt": "Name something already in your CMU dorm room when you move in",
+      "inclusionRule": "Furniture or fixtures that come with a CMU dorm room",
+      "edgeCases": [],
+      "answers": [
+        {
+          "canonical": "Lofted bed",
+          "aliases": [
+            "Loft bed",
+            "Bed loft",
+            "Lofted beds",
+            "Lofts"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Older alumni mention lofted beds in Scobell/Henderson; students now say CMU no longer offers them.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "2026",
+              "note": "General CMU knowledge; not individually confirmed on a page."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Light switch",
+          "aliases": [
+            "Light switches",
+            "Switch"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Standard fixture.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "2026",
+              "note": "General CMU knowledge; not individually confirmed on a page."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Door lock",
+          "aliases": [
+            "Key",
+            "Door lock",
+            "Lock",
+            "Key",
+            "Card access",
+            "Door key"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Rooms have a lock; key or card access depends on the hall.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "2026",
+              "note": "General CMU knowledge; not individually confirmed on a page."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Cinder block walls",
+          "aliases": [
+            "Cinderblock",
+            "Cinder block",
+            "Painted walls",
+            "Walls"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Common wall finish in older halls.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "2026",
+              "note": "General CMU knowledge; not individually confirmed on a page."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Fire evacuation map",
+          "aliases": [
+            "Evacuation map",
+            "Evacuation plan",
+            "Fire exit map",
+            "Fire map"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Posted near the room door.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "2026",
+              "note": "General CMU knowledge; not individually confirmed on a page."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Floor",
+          "aliases": [
+            "Carpet",
+            "Carpet",
+            "Flooring",
+            "Tile floor",
+            "Linoleum",
+            "Floor"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Hall rooms have either carpet or tile.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "2026",
+              "note": "General CMU knowledge; not individually confirmed on a page."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Under-bed storage space",
+          "aliases": [
+            "Under bed storage",
+            "Under-bed space",
+            "Bed height"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Adjustable bed height allows storage underneath.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "2026",
+              "note": "General CMU knowledge; not individually confirmed on a page."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Room condition form",
+          "aliases": [
+            "Room inventory form",
+            "Room condition report",
+            "RCR"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Move-in paperwork documenting what is in the room.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "2026",
+              "note": "General CMU knowledge; not individually confirmed on a page."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "aliasSuggestions": []
+    },
+    {
+      "id": "daily-20261225-9-namesomethingcmuroommatesfightab",
+      "q": "Name something CMU roommates fight about (or settle in a roommate agreement)",
+      "status": "shipped",
+      "existingPrompt": "Name something CMU roommates fight about (or settle in a roommate agreement)",
+      "inclusionRule": "A topic roommates argue about or cover in a roommate agreement",
+      "edgeCases": [],
+      "answers": [
+        {
+          "canonical": "Fridge space",
+          "aliases": [
+            "Shared fridge",
+            "Fridge",
+            "Fridge space",
+            "Mini fridge",
+            "Microfridge"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Shared appliance disputes.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "2026",
+              "note": "General CMU knowledge; not individually confirmed on a page."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Cooking smells",
+          "aliases": [
+            "Cooking",
+            "Food smells",
+            "Microwave smells"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Common complaint.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "2026",
+              "note": "General CMU knowledge; not individually confirmed on a page."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Getting locked out",
+          "aliases": [
+            "Locked out",
+            "Lockouts",
+            "Forgetting key",
+            "Locking the door"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Key and door etiquette.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "2026",
+              "note": "General CMU knowledge; not individually confirmed on a page."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Shared supplies",
+          "aliases": [
+            "Toilet paper",
+            "Cleaning supplies",
+            "Paper towels",
+            "Soap",
+            "Supplies"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Who buys shared items.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "2026",
+              "note": "General CMU knowledge; not individually confirmed on a page."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Rearranging furniture",
+          "aliases": [
+            "Moving furniture",
+            "Furniture"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Layout negotiation.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "2026",
+              "note": "General CMU knowledge; not individually confirmed on a page."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Pets and plants",
+          "aliases": [
+            "Plants",
+            "Pets",
+            "Fish tank",
+            "Fish"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "What living things are allowed.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "2026",
+              "note": "General CMU knowledge; not individually confirmed on a page."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "TV or show volume",
+          "aliases": [
+            "TV",
+            "Watching TV",
+            "Shows",
+            "Volume"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Media habits in a shared room.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "2026",
+              "note": "General CMU knowledge; not individually confirmed on a page."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Online class calls in the room",
+          "aliases": [
+            "Zoom calls",
+            "Online class",
+            "Interviews in the room",
+            "Interview calls"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Taking Zoom or interview calls in a shared room.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "2026",
+              "note": "General CMU knowledge; not individually confirmed on a page."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "aliasSuggestions": []
+    },
+    {
+      "id": "daily-20261225-10-namesomethinginsidecmushighmarkc",
+      "q": "Name something inside CMU's Highmark Center (health, wellness and athletics)",
+      "status": "shipped",
+      "existingPrompt": "Name something inside CMU's Highmark Center (health, wellness and athletics)",
+      "inclusionRule": "A space, service or feature inside the Highmark Center for Health, Wellness and Athletics",
+      "edgeCases": [],
+      "answers": [
+        {
+          "canonical": "Bleachers",
+          "aliases": [
+            "Seating",
+            "Stands",
+            "Spectator seating",
+            "Arena seating"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Arena spectator seating.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "2026",
+              "note": "General CMU knowledge; not individually confirmed on a page."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Pharmacy",
+          "aliases": [
+            "UHS pharmacy",
+            "Campus pharmacy",
+            "Prescriptions"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Pharmacy lockers are already listed; the pharmacy itself serves UHS.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "2026",
+              "note": "General CMU knowledge; not individually confirmed on a page."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Immunizations",
+          "aliases": [
+            "Vaccinations",
+            "Flu shots",
+            "Allergy shots",
+            "Immunization clinic",
+            "Vaccines"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "UHS clinical service.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "2026",
+              "note": "General CMU knowledge; not individually confirmed on a page."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Dietitian office",
+          "aliases": [
+            "Registered dietitian",
+            "Nutrition services",
+            "Nutritionist"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Part of wellness services.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "2026",
+              "note": "General CMU knowledge; not individually confirmed on a page."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Athletics offices",
+          "aliases": [
+            "Coaches' offices",
+            "Coaches offices",
+            "Athletics department"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Varsity staff office space.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "2026",
+              "note": "General CMU knowledge; not individually confirmed on a page."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Front desk",
+          "aliases": [
+            "Lobby",
+            "Front desk",
+            "Lobby",
+            "Welcome desk",
+            "Entrance"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Public entry area.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "2026",
+              "note": "General CMU knowledge; not individually confirmed on a page."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Ice baths",
+          "aliases": [
+            "Cold plunge",
+            "Ice bath",
+            "Cold plunge",
+            "Hydrotherapy",
+            "Whirlpool"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Common sports-medicine feature.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "2026",
+              "note": "General CMU knowledge; not individually confirmed on a page."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "aliasSuggestions": []
+    },
+    {
+      "id": "daily-20261225-11-nameaseasonalsightoncmuscampusso",
+      "q": "Name a seasonal sight on CMU's campus (something that tells you the time of year)",
+      "status": "shipped",
+      "existingPrompt": "Name a seasonal sight on CMU's campus (something that tells you the time of year)",
+      "inclusionRule": "A sight on CMU's campus that signals the time of year",
+      "edgeCases": [],
+      "answers": [
+        {
+          "canonical": "Carnival rides",
+          "aliases": [
+            "Midway rides",
+            "Ferris wheel",
+            "Rides",
+            "Midway"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Spring Carnival Midway.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "2026",
+              "note": "General CMU knowledge; not individually confirmed on a page."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Orientation tent",
+          "aliases": [
+            "Welcome tent",
+            "Mall tent",
+            "Orientation banners",
+            "Orientation"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Fall orientation setup.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "2026",
+              "note": "General CMU knowledge; not individually confirmed on a page."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Pumpkins",
+          "aliases": [
+            "Jack-o-lanterns",
+            "Pumpkin decorations",
+            "Halloween decorations"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Autumn decor.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "2026",
+              "note": "General CMU knowledge; not individually confirmed on a page."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Holiday lights",
+          "aliases": [
+            "Christmas lights",
+            "Lights on trees",
+            "Holiday decorations"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Winter decor.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "2026",
+              "note": "General CMU knowledge; not individually confirmed on a page."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Winter coats and boots",
+          "aliases": [
+            "Puffy coats",
+            "Boots",
+            "Winter coats",
+            "Coats"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Winter dress.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "2026",
+              "note": "General CMU knowledge; not individually confirmed on a page."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Umbrellas",
+          "aliases": [
+            "Rain",
+            "Rain jackets",
+            "Umbrella"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Spring and fall rain.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "2026",
+              "note": "General CMU knowledge; not individually confirmed on a page."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Hammocks",
+          "aliases": [
+            "Hammock",
+            "Hammocking",
+            "Slacklines",
+            "Slackline"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Hammocks and slacklines on the lawns in warm weather.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "2026",
+              "note": "General CMU knowledge; not individually confirmed on a page."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Pollen",
+          "aliases": [
+            "Allergies",
+            "Pollen season",
+            "Sneezing",
+            "Yellow pollen"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Spring allergies.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "2026",
+              "note": "General CMU knowledge; not individually confirmed on a page."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Graduation banners",
+          "aliases": [
+            "Commencement banners",
+            "Congratulations banners"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Late-spring banners.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "2026",
+              "note": "General CMU knowledge; not individually confirmed on a page."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Cicadas",
+          "aliases": [
+            "Cicada",
+            "Periodical cicadas"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Brood years bring cicadas to Pittsburgh.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "2026",
+              "note": "General CMU knowledge; not individually confirmed on a page."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "aliasSuggestions": []
+    },
+    {
+      "id": "daily-20261225-12-nameacmucoursestudentscallaweedo",
+      "q": "Name a CMU course students call a weed-out or the hardest class they took",
+      "status": "shipped",
+      "existingPrompt": "Name a CMU course students call a weed-out or the hardest class they took",
+      "inclusionRule": "A course CMU students name as a weed-out or hardest class",
+      "edgeCases": [],
+      "answers": [
+        {
+          "canonical": "15-214 Principles of Software Construction",
+          "aliases": [
+            "15-214",
+            "214",
+            "15214",
+            "Software Construction",
+            "Principles of Software Construction"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Widely discussed hard SCS requirement.",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "CMU Schedule of Classes (local scrape)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "15-451 Algorithm Design and Analysis",
+          "aliases": [
+            "15-451",
+            "451",
+            "15451",
+            "Algorithm Design and Analysis"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Known as a tough algorithms course.",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "CMU Schedule of Classes (local scrape)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "21-120 Differential and Integral Calculus",
+          "aliases": [
+            "21-120",
+            "120",
+            "21120",
+            "Calc 1",
+            "Differential and Integral Calculus"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Large first-year math gate.",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "CMU Schedule of Classes (local scrape)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "21-122 Integration and Approximation",
+          "aliases": [
+            "21-122",
+            "122 calc",
+            "21122",
+            "Calc 2",
+            "Integration and Approximation"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Second semester of the calculus sequence.",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "CMU Schedule of Classes (local scrape)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "33-142 Physics II for Engineering Students",
+          "aliases": [
+            "33-142",
+            "33142",
+            "Physics II",
+            "Physics 2",
+            "Phys 2"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Follow-up to 33-141.",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "CMU Schedule of Classes (local scrape)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "15-440 Distributed Systems",
+          "aliases": [
+            "15-440",
+            "440",
+            "15440",
+            "Distributed Systems"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Known as a heavy systems project course.",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "CMU Schedule of Classes (local scrape)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "15-441 Networking and the Internet",
+          "aliases": [
+            "15-441",
+            "441",
+            "15441",
+            "Networking and the Internet",
+            "Computer Networks"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Project-heavy networking course.",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "CMU Schedule of Classes (local scrape)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "15-418 Parallel Computer Architecture and Programming",
+          "aliases": [
+            "15-418",
+            "418",
+            "15418",
+            "Parallel Computer Architecture"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Known as demanding.",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "CMU Schedule of Classes (local scrape)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "15-411 Compiler Design",
+          "aliases": [
+            "15-411",
+            "411",
+            "15411",
+            "Compiler Design",
+            "Compilers"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Famous project course.",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "CMU Schedule of Classes (local scrape)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "18-447 Introduction to Computer Architecture",
+          "aliases": [
+            "18-447",
+            "447",
+            "18447",
+            "Computer Architecture"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Known as demanding ECE course.",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "CMU Schedule of Classes (local scrape)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "21-228 Discrete Mathematics",
+          "aliases": [
+            "21-228",
+            "228",
+            "21228",
+            "Discrete Mathematics",
+            "Discrete Math"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Proof-heavy math course.",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "CMU Schedule of Classes (local scrape)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "aliasSuggestions": []
+    },
+    {
+      "id": "daily-20261225-13-nameakindofemaileverycmustudentg",
+      "q": "Name a kind of email every CMU student gets",
+      "status": "shipped",
+      "existingPrompt": "Name a kind of email every CMU student gets",
+      "inclusionRule": "A kind of email every CMU student receives",
+      "edgeCases": [],
+      "answers": [
+        {
+          "canonical": "Free food email",
+          "aliases": [
+            "Free food",
+            "Free food alert",
+            "Free food list"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Mailing list notifies of leftover food.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "2026",
+              "note": "General CMU knowledge; not individually confirmed on a page."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Computing Services maintenance notice",
+          "aliases": [
+            "Outage notice",
+            "Planned maintenance",
+            "Maintenance notification",
+            "Computing Services"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "IT outages announced by email.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "2026",
+              "note": "General CMU knowledge; not individually confirmed on a page."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Library notices",
+          "aliases": [
+            "Library due date",
+            "Overdue book",
+            "Library email",
+            "Library fines"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Due-date reminders.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "2026",
+              "note": "General CMU knowledge; not individually confirmed on a page."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Financial aid email",
+          "aliases": [
+            "Financial aid",
+            "FAFSA",
+            "Scholarship email",
+            "Aid"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Aid communications.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "2026",
+              "note": "General CMU knowledge; not individually confirmed on a page."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Required training reminder",
+          "aliases": [
+            "Mandatory training",
+            "Compliance training",
+            "Title IX training",
+            "Required training"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Compliance deadlines.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "2026",
+              "note": "General CMU knowledge; not individually confirmed on a page."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Health requirement email",
+          "aliases": [
+            "Immunization reminder",
+            "Health compliance",
+            "UHS immunization",
+            "Vaccine reminder"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Health forms deadline.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "2026",
+              "note": "General CMU knowledge; not individually confirmed on a page."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Orientation email",
+          "aliases": [
+            "Welcome email",
+            "Orientation info",
+            "First-year email"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Pre-arrival mass emails.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "2026",
+              "note": "General CMU knowledge; not individually confirmed on a page."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Calendar invite",
+          "aliases": [
+            "Calendar invites",
+            "Google Calendar invite",
+            "Meeting invite"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Event and meeting invites.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "2026",
+              "note": "General CMU knowledge; not individually confirmed on a page."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Weekly events digest",
+          "aliases": [
+            "Events digest",
+            "Campus digest",
+            "Newsletter",
+            "Weekly digest"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "University-wide digests.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "2026",
+              "note": "General CMU knowledge; not individually confirmed on a page."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Dean's message",
+          "aliases": [
+            "Dean's email",
+            "Dean message",
+            "College dean email"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "College-level announcements.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "2026",
+              "note": "General CMU knowledge; not individually confirmed on a page."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "aliasSuggestions": []
+    },
+    {
+      "id": "daily-20261225-14-nameagameorcompetitionthatcmusai",
+      "q": "Name a game or competition that CMU's AI programs, robots or student teams have competed in",
+      "status": "shipped",
+      "existingPrompt": "Name a game or competition that CMU's AI programs, robots or student teams have competed in",
+      "inclusionRule": "A game or contest CMU AI programs, robots or student teams have entered",
+      "edgeCases": [],
+      "answers": [
+        {
+          "canonical": "General Game Playing",
+          "aliases": [
+            "GGP",
+            "General game playing competition"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Annual AAAI general-game-playing competition.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "2026",
+              "note": "General CMU knowledge; not individually confirmed on a page."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Mario AI Competition",
+          "aliases": [
+            "Mario AI",
+            "Super Mario AI"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Platformer-AI contest.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "2026",
+              "note": "General CMU knowledge; not individually confirmed on a page."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "StarCraft AI Competition",
+          "aliases": [
+            "StarCraft",
+            "StarCraft AI",
+            "AIIDE StarCraft"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Real-time-strategy AI competition.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "2026",
+              "note": "General CMU knowledge; not individually confirmed on a page."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Student Cluster Competition",
+          "aliases": [
+            "Cluster Competition",
+            "SC Student Cluster Competition"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Supercomputing student competition.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "2026",
+              "note": "General CMU knowledge; not individually confirmed on a page."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "NASA Lunabotics",
+          "aliases": [
+            "Lunabotics",
+            "NASA Robotic Mining Competition"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Student lunar-excavation robot contest.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "2026",
+              "note": "General CMU knowledge; not individually confirmed on a page."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Netflix Prize",
+          "aliases": [
+            "Netflix competition",
+            "Netflix Challenge"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Recommendation challenge with many teams.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "2026",
+              "note": "General CMU knowledge; not individually confirmed on a page."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "ImageNet challenge",
+          "aliases": [
+            "ILSVRC",
+            "ImageNet",
+            "ImageNet competition"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Vision benchmark contest.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "2026",
+              "note": "General CMU knowledge; not individually confirmed on a page."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Hackathons",
+          "aliases": [
+            "Hackathon",
+            "TartanHacks",
+            "HackCMU"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Student teams compete at hackathons.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "2026",
+              "note": "General CMU knowledge; not individually confirmed on a page."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Connect Four",
+          "aliases": [
+            "Computer Go",
+            "Computer Go",
+            "Go",
+            "Connect 4",
+            "Connect Four"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 1,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Classic game-AI targets.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "2026",
+              "note": "General CMU knowledge; not individually confirmed on a page."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "aliasSuggestions": []
+    },
+    {
+      "id": "daily-20261225-15-nameacmucluborteamwithwomenorgir",
+      "q": "Name a CMU club or team with \"Women\" or \"Girls\" in its name",
+      "status": "shipped",
+      "existingPrompt": "Name a CMU club or team with \"Women\" or \"Girls\" in its name",
+      "inclusionRule": "A CMU club or team whose name includes Women or Girls",
+      "edgeCases": [],
+      "answers": [
+        {
+          "canonical": "Women's Soccer (varsity)",
+          "aliases": [
+            "Women's Soccer",
+            "Varsity Women's Soccer"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Varsity team listed by Tartan Athletics.",
+          "evidence": [
+            {
+              "url": "https://athletics.cmu.edu/",
+              "type": "official",
+              "date": "2026",
+              "note": "CMU Athletics team list."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Women's Basketball (varsity)",
+          "aliases": [
+            "Women's Basketball",
+            "Varsity Women's Basketball"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Varsity team.",
+          "evidence": [
+            {
+              "url": "https://athletics.cmu.edu/",
+              "type": "official",
+              "date": "2026",
+              "note": "CMU Athletics team list."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Women's Volleyball (varsity)",
+          "aliases": [
+            "Women's Volleyball",
+            "Varsity Women's Volleyball"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Varsity team.",
+          "evidence": [
+            {
+              "url": "https://athletics.cmu.edu/",
+              "type": "official",
+              "date": "2026",
+              "note": "CMU Athletics team list."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Women's Swimming and Diving",
+          "aliases": [
+            "Women's Swimming",
+            "Women's Swim",
+            "Women's Swimming & Diving"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Varsity team.",
+          "evidence": [
+            {
+              "url": "https://athletics.cmu.edu/",
+              "type": "official",
+              "date": "2026",
+              "note": "CMU Athletics team list."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Women's Tennis",
+          "aliases": [
+            "Women's Tennis",
+            "Varsity Women's Tennis"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Varsity team.",
+          "evidence": [
+            {
+              "url": "https://athletics.cmu.edu/",
+              "type": "official",
+              "date": "2026",
+              "note": "CMU Athletics team list."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Women's Track and Field",
+          "aliases": [
+            "Women's Track",
+            "Women's Track & Field"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Varsity team.",
+          "evidence": [
+            {
+              "url": "https://athletics.cmu.edu/",
+              "type": "official",
+              "date": "2026",
+              "note": "CMU Athletics team list."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Women's Cross Country",
+          "aliases": [
+            "Women's XC",
+            "Women's Cross-Country"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Varsity team.",
+          "evidence": [
+            {
+              "url": "https://athletics.cmu.edu/",
+              "type": "official",
+              "date": "2026",
+              "note": "CMU Athletics team list."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Women's Rugby",
+          "aliases": [
+            "Women's Club Rugby",
+            "Tartan Women's Rugby",
+            "Rugby Women"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Club rugby side.",
+          "evidence": [
+            {
+              "url": "https://athletics.cmu.edu/",
+              "type": "official",
+              "date": "2026",
+              "note": "CMU Athletics team list."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Women's Club Ice Hockey",
+          "aliases": [
+            "Women's Hockey",
+            "Women's Ice Hockey"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Possible club team.",
+          "evidence": [
+            {
+              "url": "https://athletics.cmu.edu/",
+              "type": "official",
+              "date": "2026",
+              "note": "CMU Athletics team list."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Women in Data Science",
+          "aliases": [
+            "WiDS",
+            "Women in Data Science and AI"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Common campus chapter name.",
+          "evidence": [
+            {
+              "url": "https://athletics.cmu.edu/",
+              "type": "official",
+              "date": "2026",
+              "note": "CMU Athletics team list."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Women in Economics",
+          "aliases": [
+            "Women in Econ"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Department student group.",
+          "evidence": [
+            {
+              "url": "https://athletics.cmu.edu/",
+              "type": "official",
+              "date": "2026",
+              "note": "CMU Athletics team list."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "aliasSuggestions": []
+    }
+  ]
+}
