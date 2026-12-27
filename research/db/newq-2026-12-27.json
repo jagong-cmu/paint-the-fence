@@ -1,0 +1,3827 @@
+{
+ "category": "newq-2026-12-27",
+ "researchedAt": "2026-12-27",
+ "prompts": [
+  {
+   "id": "newq-20261227-1-analysis",
+   "q": "Name a CMU course with \"Analysis\" or \"Analytics\" in its title",
+   "status": "proposed",
+   "inclusionRule": "A course whose official title contains the word(s) in the prompt, offered on the Pittsburgh campus in the last few semesters (not special topics, independent study, research, thesis or 600+ graduate-only).",
+   "edgeCases": [],
+   "answers": [
+    {
+     "canonical": "15-451 Algorithm Design and Analysis",
+     "aliases": [
+      "15-451",
+      "15451",
+      "Algorithm Design and Analysis"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "freshman",
+     "tierRationale": "60 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "21-256 Multivariate Analysis",
+     "aliases": [
+      "21-256",
+      "21256",
+      "Multivariate Analysis"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "freshman",
+     "tierRationale": "47 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "21-355 Principles of Real Analysis I",
+     "aliases": [
+      "21-355",
+      "21355",
+      "Principles of Real Analysis I"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "upper",
+     "tierRationale": "20 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "70-208 Regression Analysis",
+     "aliases": [
+      "70-208",
+      "70208",
+      "Regression Analysis"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "upper",
+     "tierRationale": "18 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "70-374 Data Mining & Business Analytics",
+     "aliases": [
+      "70-374",
+      "70374",
+      "Data Mining & Business Analytics"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "upper",
+     "tierRationale": "13 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "09-207 Techniques in Quantitative Analysis",
+     "aliases": [
+      "09-207",
+      "09207",
+      "Techniques in Quantitative Analysis"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "upper",
+     "tierRationale": "12 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "70-492 Investment Analysis",
+     "aliases": [
+      "70-492",
+      "70492",
+      "Investment Analysis"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "grad",
+     "tierRationale": "12 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "03-117 Frontiers, Analysis, and Discovery in Biological Sciences",
+     "aliases": [
+      "03-117",
+      "03117",
+      "Frontiers, Analysis, and Discovery in Biological Sciences"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "grad",
+     "tierRationale": "11 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "09-221 Laboratory I: Introduction to Chemical Analysis",
+     "aliases": [
+      "09-221",
+      "09221",
+      "Laboratory I: Introduction to Chemical Analysis"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "grad",
+     "tierRationale": "11 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "42-302 Biomedical Engineering Systems Modeling and Analysis",
+     "aliases": [
+      "42-302",
+      "42302",
+      "Biomedical Engineering Systems Modeling and Analysis"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "grad",
+     "tierRationale": "10 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "48-324 Structural Design 2: Materials and Analysis",
+     "aliases": [
+      "48-324",
+      "48324",
+      "Structural Design 2: Materials and Analysis"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "grad",
+     "tierRationale": "9 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "09-208 Techniques for Organic Synthesis and Analysis",
+     "aliases": [
+      "09-208",
+      "09208",
+      "Techniques for Organic Synthesis and Analysis"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "grad",
+     "tierRationale": "8 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "21-269 Vector Analysis",
+     "aliases": [
+      "21-269",
+      "21269",
+      "Vector Analysis"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "8 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "57-408 Form and Analysis",
+     "aliases": [
+      "57-408",
+      "57408",
+      "Form and Analysis"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "8 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "21-356 Principles of Real Analysis II",
+     "aliases": [
+      "21-356",
+      "21356",
+      "Principles of Real Analysis II"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "7 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "70-467 Machine Learning for Business Analytics",
+     "aliases": [
+      "70-467",
+      "70467",
+      "Machine Learning for Business Analytics"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "7 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "70-469 End to End Business Analytics",
+     "aliases": [
+      "70-469",
+      "70469",
+      "End to End Business Analytics"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "7 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "88-223 Decision Analysis",
+     "aliases": [
+      "88-223",
+      "88223",
+      "Decision Analysis"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "7 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "84-338 Analysis of US Presidential Powers",
+     "aliases": [
+      "84-338",
+      "84338",
+      "Analysis of US Presidential Powers"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "6 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "95-466 Advanced Business Analytics",
+     "aliases": [
+      "95-466",
+      "95466",
+      "Advanced Business Analytics"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "6 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "70-498 Business Language Analytics: Mining Financial Texts and Graphs",
+     "aliases": [
+      "70-498",
+      "70498",
+      "Business Language Analytics: Mining Financial Texts and Graphs"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "5 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "03-221 Genomes, Evolution, and Disease: Introduction to Quantitative Genetic Analysis",
+     "aliases": [
+      "03-221",
+      "03221",
+      "Genomes, Evolution, and Disease: Introduction to Quantitative Genetic Analysis"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "4 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "09-222 Laboratory II: Organic Synthesis and Analysis",
+     "aliases": [
+      "09-222",
+      "09222",
+      "Laboratory II: Organic Synthesis and Analysis"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "4 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "12-471 Applied Data Analytics for Civil and Environmental Systems",
+     "aliases": [
+      "12-471",
+      "12471",
+      "Applied Data Analytics for Civil and Environmental Systems"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "scotty",
+     "tierRationale": "4 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    }
+   ]
+  },
+  {
+   "id": "newq-20261227-2-communication",
+   "q": "Name a CMU course with \"Communication\" or \"Communications\" in its title",
+   "status": "proposed",
+   "inclusionRule": "A course whose official title contains the word(s) in the prompt, offered on the Pittsburgh campus in the last few semesters (not special topics, independent study, research, thesis or 600+ graduate-only).",
+   "edgeCases": [],
+   "answers": [
+    {
+     "canonical": "70-340 Business Communications",
+     "aliases": [
+      "70-340",
+      "70340",
+      "Business Communications"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "freshman",
+     "tierRationale": "50 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "94-401 Acting for Leadership and Communication",
+     "aliases": [
+      "94-401",
+      "94401",
+      "Acting for Leadership and Communication"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "freshman",
+     "tierRationale": "22 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "90-401 Media & Communication Design I",
+     "aliases": [
+      "90-401",
+      "90401",
+      "Media & Communication Design I"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "upper",
+     "tierRationale": "11 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "76-327 Equity & Communication: Strategies for Institutional Change",
+     "aliases": [
+      "76-327",
+      "76327",
+      "Equity & Communication: Strategies for Institutional Change"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "upper",
+     "tierRationale": "6 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "51-262 Communication and Digital Design Fundamentals",
+     "aliases": [
+      "51-262",
+      "51262",
+      "Communication and Digital Design Fundamentals"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "upper",
+     "tierRationale": "5 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "76-302 Communication Support Tutoring Practicum",
+     "aliases": [
+      "76-302",
+      "76302",
+      "Communication Support Tutoring Practicum"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "upper",
+     "tierRationale": "5 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "51-228 Communications Studio II: Designing Communications for Interactions",
+     "aliases": [
+      "51-228",
+      "51228",
+      "Communications Studio II: Designing Communications for Interactions"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "grad",
+     "tierRationale": "4 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "51-239 Prototyping Lab II: Communications",
+     "aliases": [
+      "51-239",
+      "51239",
+      "Prototyping Lab II: Communications"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "grad",
+     "tierRationale": "4 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "51-261 Communication & Digital Design Fundamentals",
+     "aliases": [
+      "51-261",
+      "51261",
+      "Communication & Digital Design Fundamentals"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "grad",
+     "tierRationale": "4 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "51-330 Communications Studio IV: Designing Communications for Social Systems",
+     "aliases": [
+      "51-330",
+      "51330",
+      "Communications Studio IV: Designing Communications for Social Systems"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "grad",
+     "tierRationale": "4 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "70-354 Communication: Social Media in Action",
+     "aliases": [
+      "70-354",
+      "70354",
+      "Communication: Social Media in Action"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "grad",
+     "tierRationale": "4 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "12-215 Professional Communication in Civil & Environmental Engineering",
+     "aliases": [
+      "12-215",
+      "12215",
+      "Professional Communication in Civil & Environmental Engineering"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "grad",
+     "tierRationale": "3 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "51-323 Communications Studio III: Designing for Complex Communication Systems",
+     "aliases": [
+      "51-323",
+      "51323",
+      "Communications Studio III: Designing for Complex Communication Systems"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "3 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "70-333 Communication Design for Business",
+     "aliases": [
+      "70-333",
+      "70333",
+      "Communication Design for Business"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "3 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "70-483 Advertising and Marketing Communications",
+     "aliases": [
+      "70-483",
+      "70483",
+      "Advertising and Marketing Communications"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "3 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "76-483 Research Methods in Technical & Professional Communication",
+     "aliases": [
+      "76-483",
+      "76483",
+      "Research Methods in Technical & Professional Communication"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "3 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "76-494 Healthcare Communications",
+     "aliases": [
+      "76-494",
+      "76494",
+      "Healthcare Communications"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "3 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "51-201 Communications Studio I: Understanding Form & Context",
+     "aliases": [
+      "51-201",
+      "51201",
+      "Communications Studio I: Understanding Form & Context"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "2 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "51-203 Prototyping Lab I: Communications",
+     "aliases": [
+      "51-203",
+      "51203",
+      "Prototyping Lab I: Communications"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "2 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "70-347 Entrepreneurship Communication",
+     "aliases": [
+      "70-347",
+      "70347",
+      "Entrepreneurship Communication"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "2 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "82-254 Korean Media & Professional Communication: Building Career-Ready Language Skills",
+     "aliases": [
+      "82-254",
+      "82254",
+      "Korean Media & Professional Communication: Building Career-Ready Language Skills"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "1 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "98-396 The Mandarin Gateway: Communication and Culture Decoded",
+     "aliases": [
+      "98-396",
+      "98396",
+      "The Mandarin Gateway: Communication and Culture Decoded"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "scotty",
+     "tierRationale": "1 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    }
+   ]
+  },
+  {
+   "id": "newq-20261227-3-management",
+   "q": "Name a CMU course with \"Management\" or \"Manager\" in its title",
+   "status": "proposed",
+   "inclusionRule": "A course whose official title contains the word(s) in the prompt, offered on the Pittsburgh campus in the last few semesters (not special topics, independent study, research, thesis or 600+ graduate-only).",
+   "edgeCases": [],
+   "answers": [
+    {
+     "canonical": "70-371 Operations Management",
+     "aliases": [
+      "70-371",
+      "70371",
+      "Operations Management"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "freshman",
+     "tierRationale": "24 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "70-401 Management Game",
+     "aliases": [
+      "70-401",
+      "70401",
+      "Management Game"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "freshman",
+     "tierRationale": "18 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "94-413 Project Management",
+     "aliases": [
+      "94-413",
+      "94413",
+      "Project Management"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "upper",
+     "tierRationale": "15 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "12-411 Project Management for Engineering and Construction",
+     "aliases": [
+      "12-411",
+      "12411",
+      "Project Management for Engineering and Construction"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "upper",
+     "tierRationale": "9 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "54-339 Stage Management Seminar",
+     "aliases": [
+      "54-339",
+      "54339",
+      "Stage Management Seminar"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "upper",
+     "tierRationale": "7 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "54-453 Production Management Workshop",
+     "aliases": [
+      "54-453",
+      "54453",
+      "Production Management Workshop"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "upper",
+     "tierRationale": "7 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "70-455 Data Management Fundamentals",
+     "aliases": [
+      "70-455",
+      "70455",
+      "Data Management Fundamentals"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "grad",
+     "tierRationale": "7 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "94-408 Management Consulting",
+     "aliases": [
+      "94-408",
+      "94408",
+      "Management Consulting"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "grad",
+     "tierRationale": "7 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "95-451 Making Products Count: Data Science for Product Managers",
+     "aliases": [
+      "95-451",
+      "95451",
+      "Making Products Count: Data Science for Product Managers"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "grad",
+     "tierRationale": "7 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "70-437 Strategic Management and Innovation",
+     "aliases": [
+      "70-437",
+      "70437",
+      "Strategic Management and Innovation"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "grad",
+     "tierRationale": "6 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "70-471 Supply Chain Management",
+     "aliases": [
+      "70-471",
+      "70471",
+      "Supply Chain Management"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "grad",
+     "tierRationale": "6 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "70-452 Introduction to Product Management",
+     "aliases": [
+      "70-452",
+      "70452",
+      "Introduction to Product Management"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "grad",
+     "tierRationale": "5 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "48-517 Carnival Pavilion Project Management",
+     "aliases": [
+      "48-517",
+      "48517",
+      "Carnival Pavilion Project Management"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "4 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "54-270 Advanced Stage Management",
+     "aliases": [
+      "54-270",
+      "54270",
+      "Advanced Stage Management"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "4 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "54-330 Introduction to Stage Management",
+     "aliases": [
+      "54-330",
+      "54330",
+      "Introduction to Stage Management"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "4 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "54-334 Production Resource Management",
+     "aliases": [
+      "54-334",
+      "54334",
+      "Production Resource Management"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "4 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "54-368 Introduction to Lighting Management",
+     "aliases": [
+      "54-368",
+      "54368",
+      "Introduction to Lighting Management"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "4 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "54-468 Theater Management",
+     "aliases": [
+      "54-468",
+      "54468",
+      "Theater Management"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "4 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "67-306 Management of Computer and Information Systems",
+     "aliases": [
+      "67-306",
+      "67306",
+      "Management of Computer and Information Systems"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "4 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "70-485 Brand Management",
+     "aliases": [
+      "70-485",
+      "70485",
+      "Brand Management"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "4 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "95-455 Information Security Risk Management",
+     "aliases": [
+      "95-455",
+      "95455",
+      "Information Security Risk Management"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "4 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "32-201 Leadership & Management",
+     "aliases": [
+      "32-201",
+      "32201",
+      "Leadership & Management"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "3 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "54-271 Technical Management",
+     "aliases": [
+      "54-271",
+      "54271",
+      "Technical Management"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "3 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "54-274 Seminar in Costume Management",
+     "aliases": [
+      "54-274",
+      "54274",
+      "Seminar in Costume Management"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "scotty",
+     "tierRationale": "3 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    }
+   ]
+  },
+  {
+   "id": "newq-20261227-4-learning",
+   "q": "Name a CMU course with \"Learning\" in its title",
+   "status": "proposed",
+   "inclusionRule": "A course whose official title contains the word(s) in the prompt, offered on the Pittsburgh campus in the last few semesters (not special topics, independent study, research, thesis or 600+ graduate-only).",
+   "edgeCases": [],
+   "answers": [
+    {
+     "canonical": "17-445 Machine Learning in Production",
+     "aliases": [
+      "17-445",
+      "17445",
+      "Machine Learning in Production"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "freshman",
+     "tierRationale": "42 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "07-280 Artificial Intelligence and Machine Learning I",
+     "aliases": [
+      "07-280",
+      "07280",
+      "Artificial Intelligence and Machine Learning I"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "freshman",
+     "tierRationale": "18 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "66-310 Reflecting on Experiential Learning",
+     "aliases": [
+      "66-310",
+      "66310",
+      "Reflecting on Experiential Learning"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "upper",
+     "tierRationale": "18 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "11-485 Introduction to Deep Learning",
+     "aliases": [
+      "11-485",
+      "11485",
+      "Introduction to Deep Learning"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "upper",
+     "tierRationale": "15 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "10-301 Introduction to Machine Learning",
+     "aliases": [
+      "10-301",
+      "10301",
+      "Introduction to Machine Learning"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "upper",
+     "tierRationale": "14 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "82-139 Chinese Learning Through Cultural Practices and Community Engagement",
+     "aliases": [
+      "82-139",
+      "82139",
+      "Chinese Learning Through Cultural Practices and Community Engagement"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "upper",
+     "tierRationale": "14 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "99-361 IDeATe Portal: Learning about Learning",
+     "aliases": [
+      "99-361",
+      "99361",
+      "IDeATe Portal: Learning about Learning"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "grad",
+     "tierRationale": "10 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "05-434 Machine Learning in Practice",
+     "aliases": [
+      "05-434",
+      "05434",
+      "Machine Learning in Practice"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "grad",
+     "tierRationale": "7 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "18-461 Introduction to Machine Learning for Engineers",
+     "aliases": [
+      "18-461",
+      "18461",
+      "Introduction to Machine Learning for Engineers"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "grad",
+     "tierRationale": "7 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "39-210 Experiential Learning I",
+     "aliases": [
+      "39-210",
+      "39210",
+      "Experiential Learning I"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "grad",
+     "tierRationale": "7 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "39-220 Experiential Learning II",
+     "aliases": [
+      "39-220",
+      "39220",
+      "Experiential Learning II"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "grad",
+     "tierRationale": "7 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "39-310 Experiential Learning III",
+     "aliases": [
+      "39-310",
+      "39310",
+      "Experiential Learning III"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "grad",
+     "tierRationale": "7 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "70-467 Machine Learning for Business Analytics",
+     "aliases": [
+      "70-467",
+      "70467",
+      "Machine Learning for Business Analytics"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "7 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "11-441 Machine Learning with Graphs",
+     "aliases": [
+      "11-441",
+      "11441",
+      "Machine Learning with Graphs"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "5 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "17-320 Machine Learning and Sensing for Healthcare",
+     "aliases": [
+      "17-320",
+      "17320",
+      "Machine Learning and Sensing for Healthcare"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "5 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "18-340 Hardware Arithmetic for Machine Learning",
+     "aliases": [
+      "18-340",
+      "18340",
+      "Hardware Arithmetic for Machine Learning"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "5 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "03-365 Neural Correlates of Learning and Memory",
+     "aliases": [
+      "03-365",
+      "03365",
+      "Neural Correlates of Learning and Memory"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "4 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "05-292 IDeATe: Learning in Museums",
+     "aliases": [
+      "05-292",
+      "05292",
+      "IDeATe: Learning in Museums"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "4 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "10-335 Art and Machine Learning",
+     "aliases": [
+      "10-335",
+      "10335",
+      "Art and Machine Learning"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "4 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "10-422 Foundations of Learning, Game Theory, and Their Connections",
+     "aliases": [
+      "10-422",
+      "10422",
+      "Foundations of Learning, Game Theory, and Their Connections"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "4 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "15-442 Machine Learning Systems",
+     "aliases": [
+      "15-442",
+      "15442",
+      "Machine Learning Systems"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "4 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "18-444 Embedded Machine Learning",
+     "aliases": [
+      "18-444",
+      "18444",
+      "Embedded Machine Learning"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "4 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "27-537 Data Analytics and Machine Learning for Materials Science",
+     "aliases": [
+      "27-537",
+      "27537",
+      "Data Analytics and Machine Learning for Materials Science"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "4 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "51-486 Designing Experiences for Learning",
+     "aliases": [
+      "51-486",
+      "51486",
+      "Designing Experiences for Learning"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "scotty",
+     "tierRationale": "4 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    }
+   ]
+  },
+  {
+   "id": "newq-20261227-5-methods",
+   "q": "Name a CMU course with \"Method\" or \"Methods\" in its title",
+   "status": "proposed",
+   "inclusionRule": "A course whose official title contains the word(s) in the prompt, offered on the Pittsburgh campus in the last few semesters (not special topics, independent study, research, thesis or 600+ graduate-only).",
+   "edgeCases": [],
+   "answers": [
+    {
+     "canonical": "36-202 Methods for Statistics & Data Science",
+     "aliases": [
+      "36-202",
+      "36202",
+      "Methods for Statistics & Data Science"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "freshman",
+     "tierRationale": "51 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "21-369 Numerical Methods",
+     "aliases": [
+      "21-369",
+      "21369",
+      "Numerical Methods"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "freshman",
+     "tierRationale": "10 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "85-310 Research Methods in Cognitive Psychology",
+     "aliases": [
+      "85-310",
+      "85310",
+      "Research Methods in Cognitive Psychology"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "upper",
+     "tierRationale": "9 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "24-370 Mechanical Design: Methods and Applications",
+     "aliases": [
+      "24-370",
+      "24370",
+      "Mechanical Design: Methods and Applications"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "upper",
+     "tierRationale": "6 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "85-300 Introduction to Research Methods",
+     "aliases": [
+      "85-300",
+      "85300",
+      "Introduction to Research Methods"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "upper",
+     "tierRationale": "6 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "57-557 Vocal Methods",
+     "aliases": [
+      "57-557",
+      "57557",
+      "Vocal Methods"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "upper",
+     "tierRationale": "5 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "06-262 Mathematical Methods of Chemical Engineering",
+     "aliases": [
+      "06-262",
+      "06262",
+      "Mathematical Methods of Chemical Engineering"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "grad",
+     "tierRationale": "4 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "19-351 Applied Methods for Technology-Policy Analysis",
+     "aliases": [
+      "19-351",
+      "19351",
+      "Applied Methods for Technology-Policy Analysis"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "grad",
+     "tierRationale": "4 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "33-232 Mathematical Methods of Physics",
+     "aliases": [
+      "33-232",
+      "33232",
+      "Mathematical Methods of Physics"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "grad",
+     "tierRationale": "4 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "36-402 Advanced Methods for Data Analysis",
+     "aliases": [
+      "36-402",
+      "36402",
+      "Advanced Methods for Data Analysis"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "grad",
+     "tierRationale": "4 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "57-362 Woodwind Methods",
+     "aliases": [
+      "57-362",
+      "57362",
+      "Woodwind Methods"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "grad",
+     "tierRationale": "4 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "57-363 String Methods",
+     "aliases": [
+      "57-363",
+      "57363",
+      "String Methods"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "grad",
+     "tierRationale": "4 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "85-350 Social Research Methods",
+     "aliases": [
+      "85-350",
+      "85350",
+      "Social Research Methods"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "4 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "85-370 Cognitive Neuropsychology Research Methods",
+     "aliases": [
+      "85-370",
+      "85370",
+      "Cognitive Neuropsychology Research Methods"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "4 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "90-475 Methods of Policy Analysis: Future of Work",
+     "aliases": [
+      "90-475",
+      "90475",
+      "Methods of Policy Analysis: Future of Work"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "4 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "02-512 Computational Methods for Biological Modeling and Simulation",
+     "aliases": [
+      "02-512",
+      "02512",
+      "Computational Methods for Biological Modeling and Simulation"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "3 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "09-231 Mathematical Methods for Chemists",
+     "aliases": [
+      "09-231",
+      "09231",
+      "Mathematical Methods for Chemists"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "3 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "19-301 Decision Making Methods for Engineers and Scientists",
+     "aliases": [
+      "19-301",
+      "19301",
+      "Decision Making Methods for Engineers and Scientists"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "3 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "27-534 Methods of Computational Materials Science",
+     "aliases": [
+      "27-534",
+      "27534",
+      "Methods of Computational Materials Science"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "3 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "49-306 Engineering Design Methods & Tools",
+     "aliases": [
+      "49-306",
+      "49306",
+      "Engineering Design Methods & Tools"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "3 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "57-360 Brass Methods",
+     "aliases": [
+      "57-360",
+      "57360",
+      "Brass Methods"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "3 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "57-361 Percussion Methods",
+     "aliases": [
+      "57-361",
+      "57361",
+      "Percussion Methods"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "3 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "76-483 Research Methods in Technical & Professional Communication",
+     "aliases": [
+      "76-483",
+      "76483",
+      "Research Methods in Technical & Professional Communication"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "tenured",
+     "tierRationale": "3 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    },
+    {
+     "canonical": "85-309 Statistical Concepts and Methods for Behavioral and Social Science",
+     "aliases": [
+      "85-309",
+      "85309",
+      "Statistical Concepts and Methods for Behavioral and Social Science"
+     ],
+     "verification": "verified",
+     "prevalence": {
+      "official": 1,
+      "studentPress": 0,
+      "reddit": 0,
+      "social": 0,
+      "news": 0,
+      "archive": 0,
+      "reference": 0,
+      "firstMonth": false
+     },
+     "suggestedTier": "scotty",
+     "tierRationale": "3 Pittsburgh sections 2024-2027 in the Schedule of Classes.",
+     "evidence": [
+      {
+       "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+       "type": "official",
+       "date": "2026",
+       "note": "CMU Schedule of Classes."
+      }
+     ],
+     "humanTier": null,
+     "humanStatus": null,
+     "humanNotes": ""
+    }
+   ]
+  }
+ ]
+}
