@@ -1,0 +1,1460 @@
+{
+  "category": "daily-2026-12-29",
+  "researchedAt": "2026-12-29",
+  "prompts": [
+    {
+      "id": "daily-20261229-3",
+      "q": "Name a neighborhood or place a 61 or 71 bus takes you to from CMU",
+      "status": "shipped",
+      "existingPrompt": "Name a neighborhood or place a 61 or 71 bus takes you to from CMU",
+      "inclusionRule": "Same inclusion rule as the live prompt.",
+      "edgeCases": [],
+      "answers": [
+        {
+          "canonical": "Oakland",
+          "aliases": [
+            "Pitt campus area"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Both routes run through Oakland; general knowledge.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "2026",
+              "note": "Both routes run through Oakland; general knowledge."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "University of Pittsburgh",
+          "aliases": [
+            "Pitt",
+            "Cathedral of Learning",
+            "Schenley Plaza"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Routes run along Forbes past Pitt; general knowledge.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "2026",
+              "note": "Routes run along Forbes past Pitt; general knowledge."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "aliasSuggestions": []
+    },
+    {
+      "id": "daily-20261229-4",
+      "q": "Name a Chinese or Taiwanese restaurant near CMU (past or present)",
+      "status": "shipped",
+      "existingPrompt": "Name a Chinese or Taiwanese restaurant near CMU (past or present)",
+      "inclusionRule": "Same inclusion rule as the live prompt.",
+      "edgeCases": [],
+      "answers": [
+        {
+          "canonical": "Revolution Noodle",
+          "aliases": [
+            "Rev Noodle",
+            "Rev Noodle CUC"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "The Tartan 2022-10-03 interview with the owner of the CUC's Revolution Noodle; Instagram 'Best restaurant at CMU' posts.",
+          "evidence": [
+            {
+              "url": "https://www.instagram.com/",
+              "type": "social",
+              "date": "2026",
+              "note": "The Tartan 2022-10-03 interview with the owner of the CUC's Revolution Noodle; Instagram 'Best restaurant at CMU' posts."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Sesame Inn",
+          "aliases": [],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Squirrel Hill Chinese restaurant; general knowledge, not confirmed in corpus.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "2026",
+              "note": "Squirrel Hill Chinese restaurant; general knowledge, not confirmed in corpus."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "aliasSuggestions": []
+    },
+    {
+      "id": "daily-20261229-5",
+      "q": "Name a selling point in an off-campus apartment or sublet ad aimed at CMU students",
+      "status": "shipped",
+      "existingPrompt": "Name a selling point in an off-campus apartment or sublet ad aimed at CMU students",
+      "inclusionRule": "Same inclusion rule as the live prompt.",
+      "edgeCases": [],
+      "answers": [
+        {
+          "canonical": "Balcony",
+          "aliases": [],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "General knowledge of sublet listings.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "2026",
+              "note": "General knowledge of sublet listings."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Summer sublet",
+          "aliases": [
+            "Sublet for the summer"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "General knowledge.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "2026",
+              "note": "General knowledge."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Bike storage",
+          "aliases": [
+            "Bike room"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "General knowledge.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "2026",
+              "note": "General knowledge."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Flexible move-in date",
+          "aliases": [
+            "Flexible move in"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "General knowledge.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "2026",
+              "note": "General knowledge."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Near Craig Street",
+          "aliases": [
+            "Walk to Craig Street"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "General knowledge.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "2026",
+              "note": "General knowledge."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Roommate wanted",
+          "aliases": [
+            "Looking for a roommate"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "General knowledge.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "2026",
+              "note": "General knowledge."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "aliasSuggestions": []
+    },
+    {
+      "id": "daily-20261229-6",
+      "q": "Name an event at CMU's Family Weekend or Homecoming Weekend (any year)",
+      "status": "shipped",
+      "existingPrompt": "Name an event at CMU's Family Weekend or Homecoming Weekend (any year)",
+      "inclusionRule": "Same inclusion rule as the live prompt.",
+      "edgeCases": [],
+      "answers": [
+        {
+          "canonical": "Mini Raceday",
+          "aliases": [
+            "Mini Buggy race"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Instagram buggy post (Homecoming weekend Mini Raceday featuring independent teams), paraphrased.",
+          "evidence": [
+            {
+              "url": "https://www.instagram.com/",
+              "type": "social",
+              "date": "2026",
+              "note": "Instagram buggy post (Homecoming weekend Mini Raceday featuring independent teams), paraphrased."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Club showcases",
+          "aliases": [
+            "Student org showcase"
+          ],
+          "verification": "single-source",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Instagram Scotty Saturday posts describe club showcases, mini-golf and treats.",
+          "evidence": [
+            {
+              "url": "https://www.instagram.com/",
+              "type": "social",
+              "date": "2026",
+              "note": "Instagram Scotty Saturday posts describe club showcases, mini-golf and treats."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Class reunions",
+          "aliases": [
+            "Reunion gatherings",
+            "Alumni reunions"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Alumni Instagram posts for Homecoming Weekend; general knowledge.",
+          "evidence": [
+            {
+              "url": "https://www.instagram.com/",
+              "type": "reference",
+              "date": "2026",
+              "note": "Alumni Instagram posts for Homecoming Weekend; general knowledge."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "aliasSuggestions": []
+    },
+    {
+      "id": "daily-20261229-7",
+      "q": "Name a CMU club whose name alliterates (two or more key words start with the same sound)",
+      "status": "shipped",
+      "existingPrompt": "Name a CMU club whose name alliterates (two or more key words start with the same sound)",
+      "inclusionRule": "Same inclusion rule as the live prompt.",
+      "edgeCases": [],
+      "answers": [
+        {
+          "canonical": "Scotch'n'Soda Theatre",
+          "aliases": [
+            "Scotch and Soda",
+            "Scotch'n'Soda"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "CMU's student-run theatre; general knowledge.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "2026",
+              "note": "CMU's student-run theatre; general knowledge."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Kappa Kappa Psi",
+          "aliases": [
+            "KKPsi"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "National band service fraternity; chapter existence at CMU not confirmed.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "2026",
+              "note": "National band service fraternity; chapter existence at CMU not confirmed."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "aliasSuggestions": []
+    },
+    {
+      "id": "daily-20261229-8",
+      "q": "Name a company whose name, or whose founder's or boss's name, is on something at CMU",
+      "status": "shipped",
+      "existingPrompt": "Name a company whose name, or whose founder's or boss's name, is on something at CMU",
+      "inclusionRule": "Same inclusion rule as the live prompt.",
+      "edgeCases": [],
+      "answers": [
+        {
+          "canonical": "Westinghouse",
+          "aliases": [
+            "Westinghouse Electric"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "General knowledge; confirm a CMU namesake before relying on it.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "2026",
+              "note": "General knowledge; confirm a CMU namesake before relying on it."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "aliasSuggestions": []
+    },
+    {
+      "id": "daily-20261229-9",
+      "q": "Name something you'd see, hear or blame at a 3 a.m. fire alarm in a CMU dorm",
+      "status": "shipped",
+      "existingPrompt": "Name something you'd see, hear or blame at a 3 a.m. fire alarm in a CMU dorm",
+      "inclusionRule": "Same inclusion rule as the live prompt.",
+      "edgeCases": [],
+      "answers": [
+        {
+          "canonical": "Voice announcement over the loudspeaker",
+          "aliases": [
+            "PA announcement"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "General dorm knowledge.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "2026",
+              "note": "General dorm knowledge."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Sleeping through it",
+          "aliases": [],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "General dorm knowledge.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "2026",
+              "note": "General dorm knowledge."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Group chat blowing up",
+          "aliases": [
+            "Dorm group chat"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "General dorm knowledge.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "2026",
+              "note": "General dorm knowledge."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "aliasSuggestions": []
+    },
+    {
+      "id": "daily-20261229-10",
+      "q": "Name a CMU student dance group (past or present)",
+      "status": "shipped",
+      "existingPrompt": "Name a CMU student dance group (past or present)",
+      "inclusionRule": "Same inclusion rule as the live prompt.",
+      "edgeCases": [],
+      "answers": [
+        {
+          "canonical": "Disco Deewane",
+          "aliases": [
+            "CMU Deewane",
+            "Deewane"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 1,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Instagram @cmudeewane posts (Raas team, Beat of Raas 2019 exhibition act).",
+          "evidence": [
+            {
+              "url": "https://www.instagram.com/",
+              "type": "social",
+              "date": "2026",
+              "note": "Instagram @cmudeewane posts (Raas team, Beat of Raas 2019 exhibition act)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "aliasSuggestions": []
+    },
+    {
+      "id": "daily-20261229-11",
+      "q": "Name a CMU religious, faith or spiritual student group",
+      "status": "shipped",
+      "existingPrompt": "Name a CMU religious, faith or spiritual student group",
+      "inclusionRule": "Same inclusion rule as the live prompt.",
+      "edgeCases": [],
+      "answers": [
+        {
+          "canonical": "Latter-day Saints Student Association",
+          "aliases": [
+            "LDSSA",
+            "LDS Student Association"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "General knowledge of campus groups; not confirmed in TartanConnect export.",
+          "evidence": [
+            {
+              "url": "https://tartanconnect.cmu.edu/",
+              "type": "studentPress",
+              "date": "2026",
+              "note": "General knowledge of campus groups; not confirmed in TartanConnect export."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Orthodox Christian Fellowship",
+          "aliases": [
+            "OCF"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Common national campus ministry; CMU chapter not confirmed.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "2026",
+              "note": "Common national campus ministry; CMU chapter not confirmed."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Sikh Students Association",
+          "aliases": [
+            "Sikh Student Association"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Not confirmed.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "2026",
+              "note": "Not confirmed."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "aliasSuggestions": []
+    },
+    {
+      "id": "daily-20261229-12",
+      "q": "Name a CMU maker or shop course (TechSpark, IDeATe or a shop class)",
+      "status": "shipped",
+      "existingPrompt": "Name a CMU maker or shop course (TechSpark, IDeATe or a shop class)",
+      "inclusionRule": "Same inclusion rule as the live prompt.",
+      "edgeCases": [],
+      "answers": [
+        {
+          "canonical": "48-112 Digital Fabrication Skills",
+          "aliases": [
+            "48-112",
+            "48112",
+            "Digital Fabrication Skills"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Schedule of Classes (local scrape): 23 Pittsburgh sections 2024-2027.",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Schedule of Classes (local scrape): 23 Pittsburgh sections 2024-2027."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "18-021 Introduction to Printed Circuit Boards Fabrication",
+          "aliases": [
+            "18-021",
+            "18021",
+            "Introduction to Printed Circuit Boards Fabrication"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Schedule of Classes (local scrape): 14 Pittsburgh sections 2024-2027.",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Schedule of Classes (local scrape): 14 Pittsburgh sections 2024-2027."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "54-264 Intro to Welding (MIG & TIG)",
+          "aliases": [
+            "54-264",
+            "54264",
+            "Intro to Welding (MIG & TIG)"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Schedule of Classes (local scrape): 7 Pittsburgh sections 2024-2027.",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Schedule of Classes (local scrape): 7 Pittsburgh sections 2024-2027."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "53-330 IDeATe: Inflatables",
+          "aliases": [
+            "53-330",
+            "53330",
+            "IDeATe: Inflatables"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Schedule of Classes (local scrape): 4 Pittsburgh sections 2024-2027.",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Schedule of Classes (local scrape): 4 Pittsburgh sections 2024-2027."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "62-478 IDeATe: digiTOOL",
+          "aliases": [
+            "62-478",
+            "62478",
+            "IDeATe: digiTOOL"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Schedule of Classes (local scrape): 8 Pittsburgh sections 2024-2027.",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Schedule of Classes (local scrape): 8 Pittsburgh sections 2024-2027."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "62-150 IDeATe Portal: Introduction to Textile Media",
+          "aliases": [
+            "62-150",
+            "62150",
+            "IDeATe Portal: Introduction to Textile Media"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Schedule of Classes (local scrape): 16 Pittsburgh sections 2024-2027.",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Schedule of Classes (local scrape): 16 Pittsburgh sections 2024-2027."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "16-224 IDeATe: Patterns in Motion: An Introduction to Weaving and Robotics",
+          "aliases": [
+            "16-224",
+            "16224",
+            "IDeATe: Patterns in Motion: An Introduction to Weaving and Robotics"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Schedule of Classes (local scrape): 4 Pittsburgh sections 2024-2027.",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Schedule of Classes (local scrape): 4 Pittsburgh sections 2024-2027."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "54-265 Advanced Fabrication 1",
+          "aliases": [
+            "54-265",
+            "54265",
+            "Advanced Fabrication 1"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Schedule of Classes (local scrape): 4 Pittsburgh sections 2024-2027.",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Schedule of Classes (local scrape): 4 Pittsburgh sections 2024-2027."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "48-545 Design Fabrication",
+          "aliases": [
+            "48-545",
+            "48545",
+            "Design Fabrication"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Schedule of Classes (local scrape): 4 Pittsburgh sections 2024-2027.",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Schedule of Classes (local scrape): 4 Pittsburgh sections 2024-2027."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "60-230 Intermediate Studio: Digital Fabrication",
+          "aliases": [
+            "60-230",
+            "60230",
+            "Intermediate Studio: Digital Fabrication"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Schedule of Classes (local scrape): 5 Pittsburgh sections 2024-2027.",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Schedule of Classes (local scrape): 5 Pittsburgh sections 2024-2027."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "62-112 Introduction to 3D Print Casting",
+          "aliases": [
+            "62-112",
+            "62112",
+            "Introduction to 3D Print Casting"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Schedule of Classes (local scrape): 1 Pittsburgh sections 2024-2027.",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Schedule of Classes (local scrape): 1 Pittsburgh sections 2024-2027."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "16-480 IDeATe: Creative Soft Robotics",
+          "aliases": [
+            "16-480",
+            "16480",
+            "IDeATe: Creative Soft Robotics"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Schedule of Classes (local scrape): 4 Pittsburgh sections 2024-2027.",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Schedule of Classes (local scrape): 4 Pittsburgh sections 2024-2027."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "54-272 Scenic Fabrication and Installation",
+          "aliases": [
+            "54-272",
+            "54272",
+            "Scenic Fabrication and Installation"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Schedule of Classes (local scrape): 4 Pittsburgh sections 2024-2027.",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Schedule of Classes (local scrape): 4 Pittsburgh sections 2024-2027."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "15-294 Rapid Prototyping Technologies",
+          "aliases": [
+            "15-294",
+            "15294",
+            "Rapid Prototyping Technologies"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Schedule of Classes (local scrape): 4 Pittsburgh sections 2024-2027.",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Schedule of Classes (local scrape): 4 Pittsburgh sections 2024-2027."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "aliasSuggestions": []
+    },
+    {
+      "id": "daily-20261229-13",
+      "q": "Name something on a CMU \"before you graduate\" bucket list",
+      "status": "shipped",
+      "existingPrompt": "Name something on a CMU \"before you graduate\" bucket list",
+      "inclusionRule": "Same inclusion rule as the live prompt.",
+      "edgeCases": [],
+      "answers": [
+        {
+          "canonical": "Eat a Primanti Bros sandwich",
+          "aliases": [
+            "Primanti Bros",
+            "Primantis"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Pittsburgh student bucket-list staple.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "2026",
+              "note": "Pittsburgh student bucket-list staple."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Ride the Duquesne Incline",
+          "aliases": [
+            "Duquesne Incline",
+            "Incline"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Pittsburgh student bucket-list staple.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "2026",
+              "note": "Pittsburgh student bucket-list staple."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Visit Phipps Conservatory",
+          "aliases": [
+            "Phipps"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Phipps is next to campus; free for students.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "2026",
+              "note": "Phipps is next to campus; free for students."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Pull an all-nighter at Hunt Library",
+          "aliases": [
+            "All-nighter",
+            "All nighter"
+          ],
+          "verification": "unverified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "General knowledge; student press.",
+          "evidence": [
+            {
+              "url": "https://www.cmu.edu/",
+              "type": "reference",
+              "date": "2026",
+              "note": "General knowledge; student press."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "aliasSuggestions": []
+    },
+    {
+      "id": "daily-20261229-14",
+      "q": "Name a CMU club that sounds made up but is real",
+      "status": "shipped",
+      "existingPrompt": "Name a CMU club that sounds made up but is real",
+      "inclusionRule": "Same inclusion rule as the live prompt.",
+      "edgeCases": [],
+      "answers": [
+        {
+          "canonical": "Birding@CMU",
+          "aliases": [
+            "Birding Club"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "TartanConnect club export.",
+          "evidence": [
+            {
+              "url": "https://tartanconnect.cmu.edu/",
+              "type": "studentPress",
+              "date": "2026",
+              "note": "TartanConnect club export."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "Puzzlehunt CMU",
+          "aliases": [
+            "Puzzlehunt Club"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 0,
+            "studentPress": 1,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "TartanConnect club export.",
+          "evidence": [
+            {
+              "url": "https://tartanconnect.cmu.edu/",
+              "type": "studentPress",
+              "date": "2026",
+              "note": "TartanConnect club export."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ],
+      "aliasSuggestions": []
+    }
+  ]
+}
