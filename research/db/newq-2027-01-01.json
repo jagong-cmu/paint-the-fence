@@ -1,0 +1,3736 @@
+{
+  "category": "newq-2027-01-01",
+  "researchedAt": "2027-01-01",
+  "prompts": [
+    {
+      "id": "newq-20270101-security",
+      "q": "Name a CMU course with \"Security\" or \"Privacy\" in its title",
+      "status": "proposed",
+      "inclusionRule": "A course whose official title contains the word(s) in the prompt, offered on the Pittsburgh campus in the last few semesters (not special topics, independent study, research, thesis, colloquium, internship or 600+ graduate-only).",
+      "edgeCases": [],
+      "aliasSuggestions": [],
+      "answers": [
+        {
+          "canonical": "15-330 Introduction to Computer Security",
+          "aliases": [
+            "15-330",
+            "15330",
+            "Introduction to Computer Security"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Course in the Schedule of Classes (9 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (9 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "17-334 Usable Privacy and Security",
+          "aliases": [
+            "17-334",
+            "17334",
+            "Usable Privacy and Security"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Course in the Schedule of Classes (9 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (9 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "15-316 Software Foundations of Security and Privacy",
+          "aliases": [
+            "15-316",
+            "15316",
+            "Software Foundations of Security and Privacy"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Course in the Schedule of Classes (7 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (7 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "17-331 Information Security, Privacy and Policy in the Age of AI",
+          "aliases": [
+            "17-331",
+            "17331",
+            "Information Security, Privacy and Policy in the Age of AI"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tryhard",
+          "tierRationale": "Course in the Schedule of Classes (5 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (5 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "18-334 Network Security",
+          "aliases": [
+            "18-334",
+            "18334",
+            "Network Security"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Course in the Schedule of Classes (4 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (4 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "18-335 Secure Software Systems",
+          "aliases": [
+            "18-335",
+            "18335",
+            "Secure Software Systems"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Course in the Schedule of Classes (4 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (4 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "67-380 Information Systems Security",
+          "aliases": [
+            "67-380",
+            "67380",
+            "Information Systems Security"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Course in the Schedule of Classes (4 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (4 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "67-427 Privacy and Security Capstone",
+          "aliases": [
+            "67-427",
+            "67427",
+            "Privacy and Security Capstone"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Course in the Schedule of Classes (4 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (4 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "84-304 Analysis of Current US National Security Priorities",
+          "aliases": [
+            "84-304",
+            "84304",
+            "Analysis of Current US National Security Priorities"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Course in the Schedule of Classes (4 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (4 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "84-370 Nuclear Security & Arms Control",
+          "aliases": [
+            "84-370",
+            "84370",
+            "Nuclear Security & Arms Control"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Course in the Schedule of Classes (4 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (4 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "95-455 Information Security Risk Management",
+          "aliases": [
+            "95-455",
+            "95455",
+            "Information Security Risk Management"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Course in the Schedule of Classes (4 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (4 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "17-333 Privacy Policy, Law, and Technology",
+          "aliases": [
+            "17-333",
+            "17333",
+            "Privacy Policy, Law, and Technology"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Course in the Schedule of Classes (3 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (3 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "84-372 Space and National Security",
+          "aliases": [
+            "84-372",
+            "84372",
+            "Space and National Security"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Course in the Schedule of Classes (3 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (3 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "95-452 Introduction to Information Security Management",
+          "aliases": [
+            "95-452",
+            "95452",
+            "Introduction to Information Security Management"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Course in the Schedule of Classes (3 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (3 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "17-435 Microarchitectural Security",
+          "aliases": [
+            "17-435",
+            "17435",
+            "Microarchitectural Security"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Course in the Schedule of Classes (2 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (2 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "18-436 Browser Security",
+          "aliases": [
+            "18-436",
+            "18436",
+            "Browser Security"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Course in the Schedule of Classes (2 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (2 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "84-341 Transnational Criminal Networks & International Security",
+          "aliases": [
+            "84-341",
+            "84341",
+            "Transnational Criminal Networks & International Security"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Course in the Schedule of Classes (2 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (2 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "17-336 DevOps: Engineering for Secure Development and Deployment",
+          "aliases": [
+            "17-336",
+            "17336",
+            "DevOps: Engineering for Secure Development and Deployment"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Course in the Schedule of Classes (1 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (1 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "17-339 The Surveillance Society: Understanding Privacy in Today?s Digital World",
+          "aliases": [
+            "17-339",
+            "17339",
+            "The Surveillance Society: Understanding Privacy in Today?s Digital World"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Course in the Schedule of Classes (1 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (1 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "67-365 Human-Centered Security and Privacy: A Psychological and Usable Approach",
+          "aliases": [
+            "67-365",
+            "67365",
+            "Human-Centered Security and Privacy: A Psychological and Usable Approach"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Course in the Schedule of Classes (1 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (1 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "84-200 Security War Game Simulation",
+          "aliases": [
+            "84-200",
+            "84200",
+            "Security War Game Simulation"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Course in the Schedule of Classes (1 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (1 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "84-347 Congress & National Security",
+          "aliases": [
+            "84-347",
+            "84347",
+            "Congress & National Security"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "scotty",
+          "tierRationale": "Course in the Schedule of Classes (1 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (1 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ]
+    },
+    {
+      "id": "newq-20270101-american",
+      "q": "Name a CMU course with \"American\", \"America\" or \"U.S.\" in its title",
+      "status": "proposed",
+      "inclusionRule": "A course whose official title contains the word(s) in the prompt, offered on the Pittsburgh campus in the last few semesters (not special topics, independent study, research, thesis, colloquium, internship or 600+ graduate-only).",
+      "edgeCases": [],
+      "aliasSuggestions": [],
+      "answers": [
+        {
+          "canonical": "57-480 History of Black American Music",
+          "aliases": [
+            "57-480",
+            "57480",
+            "History of Black American Music"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Course in the Schedule of Classes (10 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (10 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "79-331 Body Politics: Women and Health in America",
+          "aliases": [
+            "79-331",
+            "79331",
+            "Body Politics: Women and Health in America"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Course in the Schedule of Classes (9 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (9 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "79-175 Moneyball Nation: Data in American Life",
+          "aliases": [
+            "79-175",
+            "79175",
+            "Moneyball Nation: Data in American Life"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Course in the Schedule of Classes (6 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (6 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "19-213 The American Railroad: Decline and Renaissance in the Age of Deregulation",
+          "aliases": [
+            "19-213",
+            "19213",
+            "The American Railroad: Decline and Renaissance in the Age of Deregulation"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tryhard",
+          "tierRationale": "Course in the Schedule of Classes (4 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (4 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "66-133 DC Grand Challenge Seminar: We're Not Beyond Race: Race and Identity in America",
+          "aliases": [
+            "66-133",
+            "66133",
+            "DC Grand Challenge Seminar: We're Not Beyond Race: Race and Identity in America"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Course in the Schedule of Classes (4 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (4 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "66-145 DC First Year Seminar: Appalachia: Development, Decline, and Identity in America",
+          "aliases": [
+            "66-145",
+            "66145",
+            "DC First Year Seminar: Appalachia: Development, Decline, and Identity in America"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Course in the Schedule of Classes (4 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (4 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "76-317 Contemporary American Fiction",
+          "aliases": [
+            "76-317",
+            "76317",
+            "Contemporary American Fiction"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Course in the Schedule of Classes (4 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (4 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "79-112 Introduction to Asian American History",
+          "aliases": [
+            "79-112",
+            "79112",
+            "Introduction to Asian American History"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Course in the Schedule of Classes (4 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (4 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "79-242 African American History: Reconstruction to the Present",
+          "aliases": [
+            "79-242",
+            "79242",
+            "African American History: Reconstruction to the Present"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Course in the Schedule of Classes (4 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (4 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "82-343 Cultures of Latin America",
+          "aliases": [
+            "82-343",
+            "82343",
+            "Cultures of Latin America"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Course in the Schedule of Classes (4 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (4 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "84-306 Latin American Politics",
+          "aliases": [
+            "84-306",
+            "84306",
+            "Latin American Politics"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Course in the Schedule of Classes (4 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (4 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "84-325 Contemporary American Foreign Policy",
+          "aliases": [
+            "84-325",
+            "84325",
+            "Contemporary American Foreign Policy"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Course in the Schedule of Classes (4 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (4 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "48-371 City & Suburb: American House and Housing Since 1850",
+          "aliases": [
+            "48-371",
+            "48371",
+            "City & Suburb: American House and Housing Since 1850"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Course in the Schedule of Classes (3 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (3 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "76-211 Model Minorities?: Introduction to Asian American Studies",
+          "aliases": [
+            "76-211",
+            "76211",
+            "Model Minorities?: Introduction to Asian American Studies"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Course in the Schedule of Classes (3 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (3 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "79-212 Jim Crow America",
+          "aliases": [
+            "79-212",
+            "79212",
+            "Jim Crow America"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Course in the Schedule of Classes (3 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (3 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "79-288 Bananas, Baseball, and Borders: Latin America and the United States",
+          "aliases": [
+            "79-288",
+            "79288",
+            "Bananas, Baseball, and Borders: Latin America and the United States"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Course in the Schedule of Classes (3 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (3 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "79-296 Religion in American Politics",
+          "aliases": [
+            "79-296",
+            "79296",
+            "Religion in American Politics"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Course in the Schedule of Classes (3 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (3 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "79-299 Jewish American History: From New Amsterdam to Pittsburgh",
+          "aliases": [
+            "79-299",
+            "79299",
+            "Jewish American History: From New Amsterdam to Pittsburgh"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Course in the Schedule of Classes (3 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (3 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "79-355 Fake News: \"Truth\" in the History of American Journalism",
+          "aliases": [
+            "79-355",
+            "79355",
+            "Fake News: \"Truth\" in the History of American Journalism"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Course in the Schedule of Classes (3 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (3 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "84-104 Decision Processes in American Political Institutions",
+          "aliases": [
+            "84-104",
+            "84104",
+            "Decision Processes in American Political Institutions"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Course in the Schedule of Classes (3 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (3 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "84-309 American Political Divides and Great Debates",
+          "aliases": [
+            "84-309",
+            "84309",
+            "American Political Divides and Great Debates"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Course in the Schedule of Classes (3 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (3 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "84-355 Democracy's Data: Analytics and Insights into American Elections",
+          "aliases": [
+            "84-355",
+            "84355",
+            "Democracy's Data: Analytics and Insights into American Elections"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Course in the Schedule of Classes (3 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (3 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "48-440 American Regions & Regionalism: An Architectural History of People, Place, and P",
+          "aliases": [
+            "48-440",
+            "48440",
+            "American Regions & Regionalism: An Architectural History of People, Place, and P"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Course in the Schedule of Classes (2 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (2 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "79-120 Introduction to African American History: Black Americans and the World",
+          "aliases": [
+            "79-120",
+            "79120",
+            "Introduction to African American History: Black Americans and the World"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "scotty",
+          "tierRationale": "Course in the Schedule of Classes (2 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (2 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ]
+    },
+    {
+      "id": "newq-20270101-creative",
+      "q": "Name a CMU course with \"Creative\", \"Creativity\" or \"Creation\" in its title",
+      "status": "proposed",
+      "inclusionRule": "A course whose official title contains the word(s) in the prompt, offered on the Pittsburgh campus in the last few semesters (not special topics, independent study, research, thesis, colloquium, internship or 600+ graduate-only).",
+      "edgeCases": [],
+      "aliasSuggestions": [],
+      "answers": [
+        {
+          "canonical": "15-104 Introduction to Computing for Creative Practice",
+          "aliases": [
+            "15-104",
+            "15104",
+            "Introduction to Computing for Creative Practice"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Course in the Schedule of Classes (14 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (14 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "70-416 New Venture Creation",
+          "aliases": [
+            "70-416",
+            "70416",
+            "New Venture Creation"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Course in the Schedule of Classes (8 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (8 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "54-476 Media Creation Studio",
+          "aliases": [
+            "54-476",
+            "54476",
+            "Media Creation Studio"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Course in the Schedule of Classes (5 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (5 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "76-464 Creative Nonfiction Workshop",
+          "aliases": [
+            "76-464",
+            "76464",
+            "Creative Nonfiction Workshop"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tryhard",
+          "tierRationale": "Course in the Schedule of Classes (5 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (5 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "16-480 IDeATe: Creative Soft Robotics",
+          "aliases": [
+            "16-480",
+            "16480",
+            "IDeATe: Creative Soft Robotics"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Course in the Schedule of Classes (4 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (4 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "51-506 Design Fusion: Creative Concepting",
+          "aliases": [
+            "51-506",
+            "51506",
+            "Design Fusion: Creative Concepting"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Course in the Schedule of Classes (4 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (4 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "57-584 Engineering Creative Interactions: Music + AI",
+          "aliases": [
+            "57-584",
+            "57584",
+            "Engineering Creative Interactions: Music + AI"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Course in the Schedule of Classes (4 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (4 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "16-223 IDeATe Portal: Creative Kinetic Systems",
+          "aliases": [
+            "16-223",
+            "16223",
+            "IDeATe Portal: Creative Kinetic Systems"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Course in the Schedule of Classes (3 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (3 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "16-375 IDeATe: Robotics for Creative Practice",
+          "aliases": [
+            "16-375",
+            "16375",
+            "IDeATe: Robotics for Creative Practice"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Course in the Schedule of Classes (3 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (3 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "51-365 Creative Technology Sprints",
+          "aliases": [
+            "51-365",
+            "51365",
+            "Creative Technology Sprints"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Course in the Schedule of Classes (3 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (3 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "53-546 Creative Story Development for Emerging Technologies",
+          "aliases": [
+            "53-546",
+            "53546",
+            "Creative Story Development for Emerging Technologies"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Course in the Schedule of Classes (3 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (3 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "60-212 Intermediate Studio: Creative Coding",
+          "aliases": [
+            "60-212",
+            "60212",
+            "Intermediate Studio: Creative Coding"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Course in the Schedule of Classes (3 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (3 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "76-261 Intro to Writing Creative Nonfiction",
+          "aliases": [
+            "76-261",
+            "76261",
+            "Intro to Writing Creative Nonfiction"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Course in the Schedule of Classes (3 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (3 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "76-313 Creative Visual Storytelling in Film Production",
+          "aliases": [
+            "76-313",
+            "76313",
+            "Creative Visual Storytelling in Film Production"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Course in the Schedule of Classes (3 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (3 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "82-183 AI for the Humanities: Learning, Reflection, and Creative Practices",
+          "aliases": [
+            "82-183",
+            "82183",
+            "AI for the Humanities: Learning, Reflection, and Creative Practices"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Course in the Schedule of Classes (3 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (3 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "82-277 Otaku and Japanese Pop Culture: From Stigma to Creativity",
+          "aliases": [
+            "82-277",
+            "82277",
+            "Otaku and Japanese Pop Culture: From Stigma to Creativity"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Course in the Schedule of Classes (3 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (3 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "57-214 Tomorrow Never Knows: The Beatles at the Height of Their Creative Genius",
+          "aliases": [
+            "57-214",
+            "57214",
+            "Tomorrow Never Knows: The Beatles at the Height of Their Creative Genius"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Course in the Schedule of Classes (2 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (2 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "60-348 Working for Yourself in the Creative Marketplace",
+          "aliases": [
+            "60-348",
+            "60348",
+            "Working for Yourself in the Creative Marketplace"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Course in the Schedule of Classes (2 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (2 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "60-350 Professional Development for Creative Practices",
+          "aliases": [
+            "60-350",
+            "60350",
+            "Professional Development for Creative Practices"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Course in the Schedule of Classes (2 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (2 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "76-251 Exploring Creative Writing in Community",
+          "aliases": [
+            "76-251",
+            "76251",
+            "Exploring Creative Writing in Community"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Course in the Schedule of Classes (2 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (2 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "76-381 AI Filmmaking and Creative Arts Lab",
+          "aliases": [
+            "76-381",
+            "76381",
+            "AI Filmmaking and Creative Arts Lab"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Course in the Schedule of Classes (2 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (2 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "82-182 Everyday Creativity: Craft Making, Language, and Community",
+          "aliases": [
+            "82-182",
+            "82182",
+            "Everyday Creativity: Craft Making, Language, and Community"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Course in the Schedule of Classes (2 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (2 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "57-561 AI & Creative Practice: Making and Thinking with Machines",
+          "aliases": [
+            "57-561",
+            "57561",
+            "AI & Creative Practice: Making and Thinking with Machines"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Course in the Schedule of Classes (1 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (1 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "60-412 Advanced Studio: Advanced Creative Code",
+          "aliases": [
+            "60-412",
+            "60412",
+            "Advanced Studio: Advanced Creative Code"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "scotty",
+          "tierRationale": "Course in the Schedule of Classes (1 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (1 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ]
+    },
+    {
+      "id": "newq-20270101-story",
+      "q": "Name a CMU course with \"Story\", \"Narrative\" or \"Fiction\" in its title",
+      "status": "proposed",
+      "inclusionRule": "A course whose official title contains the word(s) in the prompt, offered on the Pittsburgh campus in the last few semesters (not special topics, independent study, research, thesis, colloquium, internship or 600+ graduate-only).",
+      "edgeCases": [],
+      "aliasSuggestions": [],
+      "answers": [
+        {
+          "canonical": "76-260 Introduction to Writing Fiction",
+          "aliases": [
+            "76-260",
+            "76260",
+            "Introduction to Writing Fiction"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Course in the Schedule of Classes (14 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (14 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "76-278 Japanese Film and Literature: The Art of Storytelling",
+          "aliases": [
+            "76-278",
+            "76278",
+            "Japanese Film and Literature: The Art of Storytelling"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Course in the Schedule of Classes (13 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (13 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "33-120 Science and Science Fiction",
+          "aliases": [
+            "33-120",
+            "33120",
+            "Science and Science Fiction"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Course in the Schedule of Classes (7 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (7 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "76-460 Fiction Workshop",
+          "aliases": [
+            "76-460",
+            "76460",
+            "Fiction Workshop"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tryhard",
+          "tierRationale": "Course in the Schedule of Classes (7 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (7 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "76-462 Advanced Fiction Workshop",
+          "aliases": [
+            "76-462",
+            "76462",
+            "Advanced Fiction Workshop"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Course in the Schedule of Classes (6 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (6 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "76-317 Contemporary American Fiction",
+          "aliases": [
+            "76-317",
+            "76317",
+            "Contemporary American Fiction"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Course in the Schedule of Classes (4 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (4 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "82-285 Podcasting: Language and Culture Through Storytelling",
+          "aliases": [
+            "82-285",
+            "82285",
+            "Podcasting: Language and Culture Through Storytelling"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Course in the Schedule of Classes (4 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (4 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "98-502 Student Taught Courses (StuCo): Introduction to Writing Dystopian Fiction",
+          "aliases": [
+            "98-502",
+            "98502",
+            "Student Taught Courses (StuCo): Introduction to Writing Dystopian Fiction"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Course in the Schedule of Classes (4 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (4 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "53-322 IDeATe: Little Games/Big Stories: Indie Tabletop Roleplaying Game Studio",
+          "aliases": [
+            "53-322",
+            "53322",
+            "IDeATe: Little Games/Big Stories: Indie Tabletop Roleplaying Game Studio"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Course in the Schedule of Classes (3 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (3 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "53-546 Creative Story Development for Emerging Technologies",
+          "aliases": [
+            "53-546",
+            "53546",
+            "Creative Story Development for Emerging Technologies"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Course in the Schedule of Classes (3 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (3 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "76-220 Mystery! From Detective Fiction to True Crime",
+          "aliases": [
+            "76-220",
+            "76220",
+            "Mystery! From Detective Fiction to True Crime"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Course in the Schedule of Classes (3 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (3 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "76-236 CMU Prison Education Project: The Art of Personal Narrative",
+          "aliases": [
+            "76-236",
+            "76236",
+            "CMU Prison Education Project: The Art of Personal Narrative"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Course in the Schedule of Classes (3 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (3 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "76-313 Creative Visual Storytelling in Film Production",
+          "aliases": [
+            "76-313",
+            "76313",
+            "Creative Visual Storytelling in Film Production"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Course in the Schedule of Classes (3 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (3 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "76-374 Mediated Narrative",
+          "aliases": [
+            "76-374",
+            "76374",
+            "Mediated Narrative"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Course in the Schedule of Classes (3 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (3 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "82-235 Fables, Legends and Stories from Ancient Chinese Civilization",
+          "aliases": [
+            "82-235",
+            "82235",
+            "Fables, Legends and Stories from Ancient Chinese Civilization"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Course in the Schedule of Classes (3 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (3 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "82-237 Animated Storytelling: Chinese Culture in Motion",
+          "aliases": [
+            "82-237",
+            "82237",
+            "Animated Storytelling: Chinese Culture in Motion"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Course in the Schedule of Classes (3 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (3 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "82-265 Third Cinema: People, Language, and Culture in Documentary Storytelling",
+          "aliases": [
+            "82-265",
+            "82265",
+            "Third Cinema: People, Language, and Culture in Documentary Storytelling"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Course in the Schedule of Classes (3 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (3 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "51-283 Narratives in Space and Time",
+          "aliases": [
+            "51-283",
+            "51283",
+            "Narratives in Space and Time"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Course in the Schedule of Classes (2 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (2 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "51-300 Crafting Visually-Driven Narratives",
+          "aliases": [
+            "51-300",
+            "51300",
+            "Crafting Visually-Driven Narratives"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Course in the Schedule of Classes (2 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (2 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "53-323 IDEATE Storytelling Through Effects Animation",
+          "aliases": [
+            "53-323",
+            "53323",
+            "IDEATE Storytelling Through Effects Animation"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Course in the Schedule of Classes (2 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (2 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "60-352 Critical Studies: Epic Adventure: Art as Uncommon Storytelling",
+          "aliases": [
+            "60-352",
+            "60352",
+            "Critical Studies: Epic Adventure: Art as Uncommon Storytelling"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Course in the Schedule of Classes (2 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (2 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "60-474 Advanced DP3: The Weight of Images: Making Stories and Books with Photographs",
+          "aliases": [
+            "60-474",
+            "60474",
+            "Advanced DP3: The Weight of Images: Making Stories and Books with Photographs"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Course in the Schedule of Classes (2 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (2 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "62-362 IDeATe Portal: Spatial Storytelling and Computational Landscapes",
+          "aliases": [
+            "62-362",
+            "62362",
+            "IDeATe Portal: Spatial Storytelling and Computational Landscapes"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Course in the Schedule of Classes (2 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (2 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "62-474 The Weight of Images: Making Stories and Books with Photographs",
+          "aliases": [
+            "62-474",
+            "62474",
+            "The Weight of Images: Making Stories and Books with Photographs"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "scotty",
+          "tierRationale": "Course in the Schedule of Classes (2 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (2 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ]
+    },
+    {
+      "id": "newq-20270101-war",
+      "q": "Name a CMU course with \"War\", \"Conflict\" or \"Peace\" in its title",
+      "status": "proposed",
+      "inclusionRule": "A course whose official title contains the word(s) in the prompt, offered on the Pittsburgh campus in the last few semesters (not special topics, independent study, research, thesis, colloquium, internship or 600+ graduate-only).",
+      "edgeCases": [],
+      "aliasSuggestions": [],
+      "answers": [
+        {
+          "canonical": "70-321 Negotiation and Conflict Resolution",
+          "aliases": [
+            "70-321",
+            "70321",
+            "Negotiation and Conflict Resolution"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Course in the Schedule of Classes (8 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (8 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "98-288 Student Taught Courses (StuCo): Star Wars: The Course Awakens",
+          "aliases": [
+            "98-288",
+            "98288",
+            "Student Taught Courses (StuCo): Star Wars: The Course Awakens"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Course in the Schedule of Classes (7 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (7 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "79-230 The Arab-Israeli Conflict and Peace Process Through 1948 to Present",
+          "aliases": [
+            "79-230",
+            "79230",
+            "The Arab-Israeli Conflict and Peace Process Through 1948 to Present"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "freshman",
+          "tierRationale": "Course in the Schedule of Classes (5 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (5 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "62-360 Photographers and Photography Since World War II",
+          "aliases": [
+            "62-360",
+            "62360",
+            "Photographers and Photography Since World War II"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tryhard",
+          "tierRationale": "Course in the Schedule of Classes (4 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (4 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "84-322 Nonviolent Conflict and Revolution",
+          "aliases": [
+            "84-322",
+            "84322",
+            "Nonviolent Conflict and Revolution"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Course in the Schedule of Classes (4 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (4 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "84-323 War and Peace in the Contemporary Middle East",
+          "aliases": [
+            "84-323",
+            "84323",
+            "War and Peace in the Contemporary Middle East"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Course in the Schedule of Classes (4 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (4 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "84-387 Remote Systems and the Cyber Domain in Conflict",
+          "aliases": [
+            "84-387",
+            "84387",
+            "Remote Systems and the Cyber Domain in Conflict"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Course in the Schedule of Classes (4 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (4 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "84-274 An Introduction to Technology and War",
+          "aliases": [
+            "84-274",
+            "84274",
+            "An Introduction to Technology and War"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "upper",
+          "tierRationale": "Course in the Schedule of Classes (3 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (3 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "84-363 Click. Hack. Rule: Understanding the Power & Peril of Cyber Conflict",
+          "aliases": [
+            "84-363",
+            "84363",
+            "Click. Hack. Rule: Understanding the Power & Peril of Cyber Conflict"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Course in the Schedule of Classes (3 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (3 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "84-390 Social Media, Technology, and Conflict",
+          "aliases": [
+            "84-390",
+            "84390",
+            "Social Media, Technology, and Conflict"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Course in the Schedule of Classes (3 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (3 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "79-243 America's Forever Civil War",
+          "aliases": [
+            "79-243",
+            "79243",
+            "America's Forever Civil War"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Course in the Schedule of Classes (2 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (2 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "79-272 Coexistence and Conflict: Muslims, Christians and Jews in Spain and Portugal",
+          "aliases": [
+            "79-272",
+            "79272",
+            "Coexistence and Conflict: Muslims, Christians and Jews in Spain and Portugal"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "grad",
+          "tierRationale": "Course in the Schedule of Classes (2 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (2 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "79-302 Killer Robots? The Ethics, Law, and Politics of Drones and A.I. in War",
+          "aliases": [
+            "79-302",
+            "79302",
+            "Killer Robots? The Ethics, Law, and Politics of Drones and A.I. in War"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Course in the Schedule of Classes (2 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (2 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "79-387 Battle Ground of Ideologies: The Spanish Civil War and Legacies of Fascism",
+          "aliases": [
+            "79-387",
+            "79387",
+            "Battle Ground of Ideologies: The Spanish Civil War and Legacies of Fascism"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Course in the Schedule of Classes (2 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (2 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "84-388 Concepts of War and Cyber War",
+          "aliases": [
+            "84-388",
+            "84388",
+            "Concepts of War and Cyber War"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Course in the Schedule of Classes (2 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (2 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "99-445 US Role in the Conflict between Israel, Palestine, and Gaza",
+          "aliases": [
+            "99-445",
+            "99445",
+            "US Role in the Conflict between Israel, Palestine, and Gaza"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Course in the Schedule of Classes (2 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (2 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "66-131 DC Grand Challenge First-Year Seminar: Culture, Sports, and Conflict in/and VR",
+          "aliases": [
+            "66-131",
+            "66131",
+            "DC Grand Challenge First-Year Seminar: Culture, Sports, and Conflict in/and VR"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Course in the Schedule of Classes (1 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (1 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "79-223 Mexico: From the Aztec Empire to the Drug War",
+          "aliases": [
+            "79-223",
+            "79223",
+            "Mexico: From the Aztec Empire to the Drug War"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Course in the Schedule of Classes (1 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (1 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "79-246 War, Genocide, and Gender in Modern Europe",
+          "aliases": [
+            "79-246",
+            "79246",
+            "War, Genocide, and Gender in Modern Europe"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Course in the Schedule of Classes (1 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (1 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "84-200 Security War Game Simulation",
+          "aliases": [
+            "84-200",
+            "84200",
+            "Security War Game Simulation"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "tenured",
+          "tierRationale": "Course in the Schedule of Classes (1 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (1 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        },
+        {
+          "canonical": "98-412 War, Power, and Resistance: Just War Theory in The Hunger Games",
+          "aliases": [
+            "98-412",
+            "98412",
+            "War, Power, and Resistance: Just War Theory in The Hunger Games"
+          ],
+          "verification": "verified",
+          "prevalence": {
+            "official": 1,
+            "studentPress": 0,
+            "reddit": 0,
+            "social": 0,
+            "news": 0,
+            "archive": 0,
+            "reference": 0,
+            "firstMonth": false
+          },
+          "suggestedTier": "scotty",
+          "tierRationale": "Course in the Schedule of Classes (1 Pittsburgh sections 2024-2027).",
+          "evidence": [
+            {
+              "url": "https://enr-apps.as.cmu.edu/open/SOC/SoCServlet/",
+              "type": "official",
+              "date": "2026",
+              "note": "Course in the Schedule of Classes (1 Pittsburgh sections 2024-2027)."
+            }
+          ],
+          "humanTier": null,
+          "humanStatus": null,
+          "humanNotes": ""
+        }
+      ]
+    }
+  ]
+}
